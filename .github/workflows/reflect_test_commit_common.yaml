@@ -913,7 +913,7 @@ jobs:
       - name: Prepare compilation for ${{ matrix.framework }}
         shell: pwsh
         run: |
-          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert . | Out-String).Trim()
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./bin/${{ matrix.framework }} | Out-String).Trim()
           if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
             throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
           }
@@ -1375,7 +1375,7 @@ jobs:
       - name: Prepare compilation for ${{ matrix.framework }}
         shell: pwsh
         run: |
-          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert . | Out-String).Trim()
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./bin/${{ matrix.framework }} | Out-String).Trim()
           if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
             throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
           }
@@ -1858,7 +1858,7 @@ jobs:
       - name: Prepare compilation for ${{ matrix.framework }}
         shell: pwsh
         run: |
-          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert . | Out-String).Trim()
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./bin/${{ matrix.framework }} | Out-String).Trim()
           if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
             throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
           }

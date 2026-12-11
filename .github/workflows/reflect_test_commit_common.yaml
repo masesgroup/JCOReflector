@@ -471,11 +471,17 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN_INHERITED }}
 
       - name: Prepare compilation for ${{ matrix.framework }}
-        run: java -cp ./bin/${{ matrix.framework }}/JCOReflector.jar org.mases.jcobridge.netreflection.JCOReflector -preparejar ./jcobridge
+        shell: pwsh
+        run: |
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./jcobridge | Out-String).Trim()
+          if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
+            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+          }
+          "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
       - name: Build Java test source file for ${{ matrix.framework }}
         continue-on-error: ${{ inputs.ForceExecution == true }}
-        run: javac -cp ./jcobridge/JCOBridge.jar;./bin/${{ matrix.framework }}/JCOReflector.jar ./tests/jvm/java/src/generics/*.java ./tests/jvm/java/src/hierarchy/*.java ./tests/jvm/java/src/mscorlib/*.java ./tests/jvm/java/src/nettest/*.java ./tests/jvm/java/src/refout/*.java
+        run: javac -cp ${{ env.RT_DIR }}/JCOBridge.jar;./bin/${{ matrix.framework }}/JCOReflector.jar ./tests/jvm/java/src/generics/*.java ./tests/jvm/java/src/hierarchy/*.java ./tests/jvm/java/src/mscorlib/*.java ./tests/jvm/java/src/nettest/*.java ./tests/jvm/java/src/refout/*.java
 
       - name: Prepare extra argument
         if: matrix.framework == 'net11.0'
@@ -613,7 +619,13 @@ jobs:
         run: echo "JCOBRIDGE_CoreCLRVersion=11" >> $GITHUB_ENV        
 
       - name: Prepare compilation for ${{ matrix.framework }}
-        run: java -cp ./bin/${{ matrix.framework }}/JCOReflector.jar org.mases.jcobridge.netreflection.JCOReflector -preparejar ./jcobridge
+        shell: pwsh
+        run: |
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./jcobridge | Out-String).Trim()
+          if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
+            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+          }
+          "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
       - name: Build Scala test source file for ${{ matrix.framework }}
         continue-on-error: ${{ inputs.ForceExecution == true }}
@@ -621,7 +633,7 @@ jobs:
         run: |
           cd ./tests/jvm/scala
           mkdir output
-          ..\..\..\bin\scala-${{ env.SCALARELEASE }}\bin\scalac -toolcp "../../../bin/${{ matrix.framework }}/*;../../../jcobridge/*" -d ./output ./src/main/scala/generics/* ./src/main/scala/hierarchy/* ./src/main/scala/mscorlib/* ./src/main/scala/nettest/* ./src/main/scala/refout/*
+          ..\..\..\bin\scala-${{ env.SCALARELEASE }}\bin\scalac -toolcp "../../../bin/${{ matrix.framework }}/*;${{ env.RT_DIR }}/*" -d ./output ./src/main/scala/generics/* ./src/main/scala/hierarchy/* ./src/main/scala/mscorlib/* ./src/main/scala/nettest/* ./src/main/scala/refout/*
 
       - name: Run Scala tests
         env:
@@ -750,7 +762,13 @@ jobs:
         run: echo "JCOBRIDGE_CoreCLRVersion=11" >> $GITHUB_ENV        
 
       - name: Prepare compilation for ${{ matrix.framework }}
-        run: java -cp ./bin/${{ matrix.framework }}/JCOReflector.jar org.mases.jcobridge.netreflection.JCOReflector -preparejar ./jcobridge
+        shell: pwsh
+        run: |
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./jcobridge | Out-String).Trim()
+          if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
+            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+          }
+          "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
       - name: Build Kotlin test source file
         shell: pwsh
@@ -901,7 +919,13 @@ jobs:
           key: JCOReflector_${{ github.run_number }}_${{ github.run_attempt }}_bin_clojure_${{ github.sha }}
         
       - name: Prepare compilation for ${{ matrix.framework }}
-        run: java -cp ./bin/${{ matrix.framework }}/JCOReflector.jar org.mases.jcobridge.netreflection.JCOReflector -preparejar ./jcobridge
+        shell: pwsh
+        run: |
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./jcobridge | Out-String).Trim()
+          if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
+            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+          }
+          "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
         
       - name: Build Clojure test source files
         shell: pwsh
@@ -915,7 +939,7 @@ jobs:
           if ($namespaces.Count -eq 0) { throw "No Clojure test sources found" }
           Write-Host "Compiling $($namespaces.Count) namespace(s): $($namespaces -join ' ')"
           $classes = (Resolve-Path tests/jvm/clojure/classes).Path
-          java -cp "./bin/${{ matrix.framework }}/*;./jcobridge/*;./tests/jvm/clojure/target/dependency/*;./tests/jvm/clojure/src/main/clojure;./tests/jvm/clojure/classes" `
+          java -cp "./bin/${{ matrix.framework }}/*;${{ env.RT_DIR }}/*;./tests/jvm/clojure/target/dependency/*;./tests/jvm/clojure/src/main/clojure;./tests/jvm/clojure/classes" `
             "-Dclojure.compile.path=$classes" `
             clojure.lang.Compile $namespaces
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
@@ -1024,11 +1048,17 @@ jobs:
         run: echo "JCOBRIDGE_CoreCLRVersion=11" >> $GITHUB_ENV        
 
       - name: Prepare compilation for ${{ matrix.framework }}
-        run: java -cp ./bin/${{ matrix.framework }}/JCOReflector.jar org.mases.jcobridge.netreflection.JCOReflector -preparejar ./jcobridge
+        shell: pwsh
+        run: |
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./jcobridge | Out-String).Trim()
+          if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
+            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+          }
+          "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
       - name: Build Java test source file
         continue-on-error: ${{ inputs.ForceExecution == true }}
-        run: javac -cp ./bin/${{ matrix.framework }}/JCOReflector.jar:./jcobridge/JCOBridge.jar ./tests/jvm/java/src/generics/*.java ./tests/jvm/java/src/hierarchy/*.java ./tests/jvm/java/src/mscorlib/*.java ./tests/jvm/java/src/nettest/*.java ./tests/jvm/java/src/refout/*.java
+        run: javac -cp ./bin/${{ matrix.framework }}/JCOReflector.jar:${{ env.RT_DIR }}/JCOBridge.jar ./tests/jvm/java/src/generics/*.java ./tests/jvm/java/src/hierarchy/*.java ./tests/jvm/java/src/mscorlib/*.java ./tests/jvm/java/src/nettest/*.java ./tests/jvm/java/src/refout/*.java
 
       - name: Run Java tests
         env:
@@ -1130,14 +1160,20 @@ jobs:
         run: echo "JCOBRIDGE_CoreCLRVersion=11" >> $GITHUB_ENV        
 
       - name: Prepare compilation for ${{ matrix.framework }}
-        run: java -cp ./bin/${{ matrix.framework }}/JCOReflector.jar org.mases.jcobridge.netreflection.JCOReflector -preparejar ./jcobridge
+        shell: pwsh
+        run: |
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./jcobridge | Out-String).Trim()
+          if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
+            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+          }
+          "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
       - name: Build Scala test source file
         continue-on-error: ${{ inputs.ForceExecution == true }}
         run: |
           source "$HOME/.sdkman/bin/sdkman-init.sh"
           mkdir ./tests/jvm/scala/output
-          scalac -cp "./bin/${{ matrix.framework }}/*:./jcobridge/*" -d ./tests/jvm/scala/output ./tests/jvm/scala/src/main/scala/generics/* ./tests/jvm/scala/src/main/scala/hierarchy/* ./tests/jvm/scala/src/main/scala/mscorlib/* ./tests/jvm/scala/src/main/scala/nettest/* ./tests/jvm/scala/src/main/scala/refout/*
+          scalac -cp "./bin/${{ matrix.framework }}/*:${{ env.RT_DIR }}/*" -d ./tests/jvm/scala/output ./tests/jvm/scala/src/main/scala/generics/* ./tests/jvm/scala/src/main/scala/hierarchy/* ./tests/jvm/scala/src/main/scala/mscorlib/* ./tests/jvm/scala/src/main/scala/nettest/* ./tests/jvm/scala/src/main/scala/refout/*
         
       - name: Run Scala tests
         env:
@@ -1232,7 +1268,13 @@ jobs:
         run: echo "JCOBRIDGE_CoreCLRVersion=11" >> $GITHUB_ENV        
 
       - name: Prepare compilation for ${{ matrix.framework }}
-        run: java -cp ./bin/${{ matrix.framework }}/JCOReflector.jar org.mases.jcobridge.netreflection.JCOReflector -preparejar ./jcobridge
+        shell: pwsh
+        run: |
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./jcobridge | Out-String).Trim()
+          if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
+            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+          }
+          "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
       - name: Build Kotlin test source file
         continue-on-error: ${{ inputs.ForceExecution == true }}
@@ -1347,7 +1389,13 @@ jobs:
           key: JCOReflector_${{ github.run_number }}_${{ github.run_attempt }}_bin_clojure_${{ github.sha }}
       
       - name: Prepare compilation for ${{ matrix.framework }}
-        run: java -cp ./bin/${{ matrix.framework }}/JCOReflector.jar org.mases.jcobridge.netreflection.JCOReflector -preparejar ./jcobridge
+        shell: pwsh
+        run: |
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./jcobridge | Out-String).Trim()
+          if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
+            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+          }
+          "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
       
       - name: Build Clojure test source files
         continue-on-error: ${{ inputs.ForceExecution == true }}
@@ -1359,7 +1407,7 @@ jobs:
           if [ ${#NAMESPACES[@]} -eq 0 ]; then echo "No Clojure test sources found"; exit 1; fi
           echo "Compiling in order: ${NAMESPACES[*]}"
           
-          java -cp './bin/${{ matrix.framework }}/*:./jcobridge/*:./tests/jvm/clojure/target/dependency/*:./tests/jvm/clojure/src/main/clojure:./tests/jvm/clojure/classes' \
+          java -cp './bin/${{ matrix.framework }}/*:${{ env.RT_DIR }}/*:./tests/jvm/clojure/target/dependency/*:./tests/jvm/clojure/src/main/clojure:./tests/jvm/clojure/classes' \
             -Dclojure.compile.path=$PWD/tests/jvm/clojure/classes \
             clojure.lang.Compile "${NAMESPACES[@]}"
 
@@ -1471,11 +1519,17 @@ jobs:
         run: echo "JCOBRIDGE_CoreCLRVersion=11" >> $GITHUB_ENV        
 
       - name: Prepare compilation for ${{ matrix.framework }}
-        run: java -cp ./bin/${{ matrix.framework }}/JCOReflector.jar org.mases.jcobridge.netreflection.JCOReflector -preparejar ./jcobridge
+        shell: pwsh
+        run: |
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./jcobridge | Out-String).Trim()
+          if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
+            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+          }
+          "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
       - name: Build Java test source file
         continue-on-error: ${{ inputs.ForceExecution == true }}
-        run: javac -cp ./bin/${{ matrix.framework }}/JCOReflector.jar:./jcobridge/JCOBridge.jar ./tests/jvm/java/src/generics/*.java ./tests/jvm/java/src/hierarchy/*.java ./tests/jvm/java/src/mscorlib/*.java ./tests/jvm/java/src/nettest/*.java ./tests/jvm/java/src/refout/*.java
+        run: javac -cp ./bin/${{ matrix.framework }}/JCOReflector.jar:${{ env.RT_DIR }}/JCOBridge.jar ./tests/jvm/java/src/generics/*.java ./tests/jvm/java/src/hierarchy/*.java ./tests/jvm/java/src/mscorlib/*.java ./tests/jvm/java/src/nettest/*.java ./tests/jvm/java/src/refout/*.java
 
       - name: Run Java tests
         env:
@@ -1584,13 +1638,19 @@ jobs:
         run: echo "JCOBRIDGE_CoreCLRVersion=11" >> $GITHUB_ENV        
 
       - name: Prepare compilation for ${{ matrix.framework }}
-        run: java -cp ./bin/${{ matrix.framework }}/JCOReflector.jar org.mases.jcobridge.netreflection.JCOReflector -preparejar ./jcobridge
+        shell: pwsh
+        run: |
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./jcobridge | Out-String).Trim()
+          if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
+            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+          }
+          "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
       - name: Build Scala test source file
         continue-on-error: ${{ inputs.ForceExecution == true }}
         run: |
           mkdir ./tests/jvm/scala/output
-          ${{ env.SCALA_BIN }}/scalac -cp "./bin/${{ matrix.framework }}/*:./jcobridge/*" -d ./tests/jvm/scala/output ./tests/jvm/scala/src/main/scala/generics/* ./tests/jvm/scala/src/main/scala/hierarchy/* ./tests/jvm/scala/src/main/scala/mscorlib/* ./tests/jvm/scala/src/main/scala/nettest/* ./tests/jvm/scala/src/main/scala/refout/*
+          ${{ env.SCALA_BIN }}/scalac -cp "./bin/${{ matrix.framework }}/*:${{ env.RT_DIR }}/*" -d ./tests/jvm/scala/output ./tests/jvm/scala/src/main/scala/generics/* ./tests/jvm/scala/src/main/scala/hierarchy/* ./tests/jvm/scala/src/main/scala/mscorlib/* ./tests/jvm/scala/src/main/scala/nettest/* ./tests/jvm/scala/src/main/scala/refout/*
 
       - name: Run Scala tests
         env:
@@ -1693,7 +1753,13 @@ jobs:
         run: echo "JCOBRIDGE_CoreCLRVersion=11" >> $GITHUB_ENV        
 
       - name: Prepare compilation for ${{ matrix.framework }}
-        run: java -cp ./bin/${{ matrix.framework }}/JCOReflector.jar org.mases.jcobridge.netreflection.JCOReflector -preparejar ./jcobridge
+        shell: pwsh
+        run: |
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./jcobridge | Out-String).Trim()
+          if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
+            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+          }
+          "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
       - name: Build Kotlin test source file
         continue-on-error: ${{ inputs.ForceExecution == true }}
@@ -1814,7 +1880,13 @@ jobs:
           key: JCOReflector_${{ github.run_number }}_${{ github.run_attempt }}_bin_clojure_${{ github.sha }}
      
       - name: Prepare compilation for ${{ matrix.framework }}
-        run: java -cp ./bin/${{ matrix.framework }}/JCOReflector.jar org.mases.jcobridge.netreflection.JCOReflector -preparejar ./jcobridge
+        shell: pwsh
+        run: |
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./jcobridge | Out-String).Trim()
+          if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
+            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+          }
+          "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
      
       - name: Build Clojure test source files
         continue-on-error: ${{ inputs.ForceExecution == true }}
@@ -1828,7 +1900,7 @@ jobs:
           
           if [ ${#NAMESPACES[@]} -eq 0 ]; then echo "No Clojure test sources found"; exit 1; fi
           echo "Compiling in order: ${NAMESPACES[*]}"
-          java -cp './bin/${{ matrix.framework }}/*:./jcobridge/*:./tests/jvm/clojure/target/dependency/*:./tests/jvm/clojure/src/main/clojure:./tests/jvm/clojure/classes' \
+          java -cp './bin/${{ matrix.framework }}/*:${{ env.RT_DIR }}/*:./tests/jvm/clojure/target/dependency/*:./tests/jvm/clojure/src/main/clojure:./tests/jvm/clojure/classes' \
            -Dclojure.compile.path=$PWD/tests/jvm/clojure/classes \
            clojure.lang.Compile "${NAMESPACES[@]}"
 

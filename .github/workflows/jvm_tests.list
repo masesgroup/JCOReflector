@@ -18,45 +18,45 @@
 # -----------------------------------------------------------------------------
 
 # --- generics ----------------------------------------------------------------
-generics.GenericAlternateEqualityComparerIsReflected -preparetemprt
-generics.GenericCastToGenericTypes -preparetemprt
-generics.GenericConstructedEventHandlerTypeIsResolved -preparetemprt
-generics.GenericClosedEventHandlerTypeIsResolved -preparetemprt
-generics.GenericClosedTypeArgumentsAreResolved -preparetemprt
-generics.GenericInheritedInterfaceMethodsAreConsistent -preparetemprt
-generics.GenericExceptionTypeArgumentStaysRaw -preparetemprt
-generics.GenericRefStructTypesAreNotExported -preparetemprt
-generics.GenericConstructedReturnTypeIsResolved -preparetemprt
-generics.GenericNestedConstructedArgumentsAreResolved -preparetemprt
-generics.GenericConstructedPropertyTypeIsResolved -preparetemprt
-generics.GenericConstructedParameterTypeInConstructor -preparetemprt
-generics.GenericConstructedParameterTypeIsResolved -preparetemprt
-generics.AnonymousSubclassConstruction -preparetemprt
-generics.EqualsGenericRenameOnEqualityComparer -preparetemprt
-generics.GenericCollectionAddAndGet -preparetemprt
-generics.GenericComparisonDelegateSortsAList -preparetemprt
-generics.GenericDictionaryWithTwoTypeArguments -preparetemprt
-generics.GenericExceptionExposesBoundType -preparetemprt
-generics.MissingAnonymousSubclassFails -preparetemprt
-generics.RemoveByKeyRenameOnKeyedCollection -preparetemprt
+generics.GenericAlternateEqualityComparerIsReflected -preparedefaultrtandrun
+generics.GenericCastToGenericTypes -preparedefaultrtandrun
+generics.GenericConstructedEventHandlerTypeIsResolved -preparedefaultrtandrun
+generics.GenericClosedEventHandlerTypeIsResolved -preparedefaultrtandrun
+generics.GenericClosedTypeArgumentsAreResolved -preparedefaultrtandrun
+generics.GenericInheritedInterfaceMethodsAreConsistent -preparedefaultrtandrun
+generics.GenericExceptionTypeArgumentStaysRaw -preparedefaultrtandrun
+generics.GenericRefStructTypesAreNotExported -preparedefaultrtandrun
+generics.GenericConstructedReturnTypeIsResolved -preparedefaultrtandrun
+generics.GenericNestedConstructedArgumentsAreResolved -preparedefaultrtandrun
+generics.GenericConstructedPropertyTypeIsResolved -preparedefaultrtandrun
+generics.GenericConstructedParameterTypeInConstructor -preparedefaultrtandrun
+generics.GenericConstructedParameterTypeIsResolved -preparedefaultrtandrun
+generics.AnonymousSubclassConstruction -preparedefaultrtandrun
+generics.EqualsGenericRenameOnEqualityComparer -preparedefaultrtandrun
+generics.GenericCollectionAddAndGet -preparedefaultrtandrun
+generics.GenericComparisonDelegateSortsAList -preparedefaultrtandrun
+generics.GenericDictionaryWithTwoTypeArguments -preparedefaultrtandrun
+generics.GenericExceptionExposesBoundType -preparedefaultrtandrun
+generics.MissingAnonymousSubclassFails -preparedefaultrtandrun
+generics.RemoveByKeyRenameOnKeyedCollection -preparedefaultrtandrun
 
 # --- hierarchy / mscorlib ----------------------------------------------------
-hierarchy.HelloHierarchy -preparetemprt
-hierarchy.HelloInterfaces -preparetemprt
-mscorlib.HelloLock -preparetemprt
-mscorlib.HelloNET -preparetemprt
-mscorlib.HelloNETEvent -preparetemprt
-mscorlib.HelloIterator -preparetemprt
+hierarchy.HelloHierarchy -preparedefaultrtandrun
+hierarchy.HelloInterfaces -preparedefaultrtandrun
+mscorlib.HelloLock -preparedefaultrtandrun
+mscorlib.HelloNET -preparedefaultrtandrun
+mscorlib.HelloNETEvent -preparedefaultrtandrun
+mscorlib.HelloIterator -preparedefaultrtandrun
 
 # --- nettest: Java on Linux/macOS needs '-server 127.0.0.1' ------------------
-[java,windows]  nettest.HelloNETSocket -preparetemprt
-[java,!windows] nettest.HelloNETSocket -server 127.0.0.1 -preparetemprt
-[!java]         nettest.HelloNETSocket -preparetemprt
+[java,windows]  nettest.HelloNETSocket -preparedefaultrtandrun
+[java,!windows] nettest.HelloNETSocket -server 127.0.0.1 -preparedefaultrtandrun
+[!java]         nettest.HelloNETSocket -preparedefaultrtandrun
 
-[java,windows]  nettest.HelloNETSocket -async -preparetemprt
-[java,!windows] nettest.HelloNETSocket -async -server 127.0.0.1 -preparetemprt
-[!java]         nettest.HelloNETSocket -async -preparetemprt
+[java,windows]  nettest.HelloNETSocket -async -preparedefaultrtandrun
+[java,!windows] nettest.HelloNETSocket -async -server 127.0.0.1 -preparedefaultrtandrun
+[!java]         nettest.HelloNETSocket -async -preparedefaultrtandrun
 
 # --- refout ------------------------------------------------------------------
-refout.HelloRefOutBase -preparetemprt
-refout.HelloRefOut -preparetemprt
+refout.HelloRefOutBase -preparedefaultrtandrun
+refout.HelloRefOut -preparedefaultrtandrun

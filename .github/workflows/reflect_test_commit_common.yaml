@@ -450,10 +450,8 @@ jobs:
           if (-not (Test-Path -LiteralPath $env:TARGET_DIR)) {
             throw "Folder not found: $env:TARGET_DIR"
           }
-      
-          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force |
-            Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } |
-            Remove-Item -Recurse -Force
+          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force | Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } | Remove-Item -Recurse -Force
+          dir $env:TARGET_DIR
 
       - name: Set up JDK distribution
         if: ${{ matrix.jdk_vendor != 'graalvm' }}
@@ -585,10 +583,8 @@ jobs:
           if (-not (Test-Path -LiteralPath $env:TARGET_DIR)) {
             throw "Folder not found: $env:TARGET_DIR"
           }
-      
-          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force |
-            Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } |
-            Remove-Item -Recurse -Force
+          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force | Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } | Remove-Item -Recurse -Force
+          dir $env:TARGET_DIR
 
       - name: Restore Scala bin from cache
         uses: actions/cache/restore@v6
@@ -736,10 +732,8 @@ jobs:
           if (-not (Test-Path -LiteralPath $env:TARGET_DIR)) {
             throw "Folder not found: $env:TARGET_DIR"
           }
-      
-          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force |
-            Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } |
-            Remove-Item -Recurse -Force
+          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force | Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } | Remove-Item -Recurse -Force
+          dir $env:TARGET_DIR
 
       - name: Set up JDK distribution
         if: ${{ matrix.jdk_vendor != 'graalvm' }}
@@ -885,10 +879,8 @@ jobs:
           if (-not (Test-Path -LiteralPath $env:TARGET_DIR)) {
             throw "Folder not found: $env:TARGET_DIR"
           }
-      
-          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force |
-            Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } |
-            Remove-Item -Recurse -Force
+          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force | Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } | Remove-Item -Recurse -Force
+          dir $env:TARGET_DIR
 
       - name: Set up JDK distribution
         if: ${{ matrix.jdk_vendor != 'graalvm' }}
@@ -1022,10 +1014,8 @@ jobs:
           if (-not (Test-Path -LiteralPath $env:TARGET_DIR)) {
             throw "Folder not found: $env:TARGET_DIR"
           }
-      
-          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force |
-            Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } |
-            Remove-Item -Recurse -Force
+          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force | Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } | Remove-Item -Recurse -Force
+          dir $env:TARGET_DIR
 
       - name: Set up JDK distribution
         if: ${{ matrix.jdk_vendor != 'graalvm' }}
@@ -1125,10 +1115,8 @@ jobs:
           if (-not (Test-Path -LiteralPath $env:TARGET_DIR)) {
             throw "Folder not found: $env:TARGET_DIR"
           }
-      
-          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force |
-            Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } |
-            Remove-Item -Recurse -Force
+          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force | Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } | Remove-Item -Recurse -Force
+          dir $env:TARGET_DIR
 
       - name: Set up JDK distribution
         if: ${{ matrix.jdk_vendor != 'graalvm' }}
@@ -1242,10 +1230,8 @@ jobs:
           if (-not (Test-Path -LiteralPath $env:TARGET_DIR)) {
             throw "Folder not found: $env:TARGET_DIR"
           }
-      
-          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force |
-            Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } |
-            Remove-Item -Recurse -Force
+          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force | Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } | Remove-Item -Recurse -Force
+          dir $env:TARGET_DIR
 
       - name: Set up JDK distribution
         if: ${{ matrix.jdk_vendor != 'graalvm' }}
@@ -1355,10 +1341,8 @@ jobs:
           if (-not (Test-Path -LiteralPath $env:TARGET_DIR)) {
             throw "Folder not found: $env:TARGET_DIR"
           }
-      
-          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force |
-            Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } |
-            Remove-Item -Recurse -Force
+          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force | Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } | Remove-Item -Recurse -Force
+          dir $env:TARGET_DIR
 
       - name: Set up JDK distribution
         if: ${{ matrix.jdk_vendor != 'graalvm' }}
@@ -1493,10 +1477,8 @@ jobs:
           if (-not (Test-Path -LiteralPath $env:TARGET_DIR)) {
             throw "Folder not found: $env:TARGET_DIR"
           }
-      
-          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force |
-            Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } |
-            Remove-Item -Recurse -Force
+          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force | Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } | Remove-Item -Recurse -Force
+          dir $env:TARGET_DIR
 
       - name: Set up JDK distribution
         if: ${{ matrix.jdk_vendor != 'graalvm' }}
@@ -1604,10 +1586,8 @@ jobs:
           if (-not (Test-Path -LiteralPath $env:TARGET_DIR)) {
             throw "Folder not found: $env:TARGET_DIR"
           }
-      
-          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force |
-            Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } |
-            Remove-Item -Recurse -Force
+          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force | Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } | Remove-Item -Recurse -Force
+          dir $env:TARGET_DIR
 
       - name: Set up JDK distribution
         if: ${{ matrix.jdk_vendor != 'graalvm' }}
@@ -1727,10 +1707,8 @@ jobs:
           if (-not (Test-Path -LiteralPath $env:TARGET_DIR)) {
             throw "Folder not found: $env:TARGET_DIR"
           }
-      
-          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force |
-            Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } |
-            Remove-Item -Recurse -Force
+          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force | Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } | Remove-Item -Recurse -Force
+          dir $env:TARGET_DIR
 
       - name: Set up JDK distribution
         if: ${{ matrix.jdk_vendor != 'graalvm' }}
@@ -1846,11 +1824,9 @@ jobs:
           if (-not (Test-Path -LiteralPath $env:TARGET_DIR)) {
             throw "Folder not found: $env:TARGET_DIR"
           }
-      
-          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force |
-            Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } |
-            Remove-Item -Recurse -Force
-
+          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force | Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } | Remove-Item -Recurse -Force
+          dir $env:TARGET_DIR
+            
       - name: Set up JDK distribution
         if: ${{ matrix.jdk_vendor != 'graalvm' }}
         uses: actions/setup-java@v6

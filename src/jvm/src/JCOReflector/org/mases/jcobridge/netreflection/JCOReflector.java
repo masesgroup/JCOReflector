@@ -418,27 +418,26 @@ public class JCOReflector {
                 setInstanceByAssembly(true);
             } else if (string.toLowerCase().equals("-logfilename")) {
                 setLogFilename(args[++index]);
-            } else if (string.toLowerCase().equals("-preparejar")) {
-                String folder = args[++index];
-                JCOReflectorRuntime.prepareJAR(folder);
-                prepareDone(JCOReflectorRuntime.getRTFolder());
-            } else if (string.toLowerCase().equals("-preparetempjar")) {
-                JCOReflectorRuntime.prepareJAR(null);
-                prepareDone(JCOReflectorRuntime.getRTFolder());
-            } else if (string.toLowerCase().equals("-preparert")) {
-                String folder = args[++index];
-                JCOReflectorRuntime.prepareRT(folder);
-                prepareDone(JCOReflectorRuntime.getRTFolder());
-            } else if (string.toLowerCase().equals("-preparetemprt")) {
-                JCOReflectorRuntime.prepareRT(null);
-                prepareDone(JCOReflectorRuntime.getRTFolder());
-            } else if (string.toLowerCase().equals("-preparertandrun")) {
-                String folder = args[++index];
-                JCOReflectorRuntime.prepareRT(folder);
-                initRT();
-            } else if (string.toLowerCase().equals("-preparetemprtandrun")) {
-                JCOReflectorRuntime.prepareRT(null);
-                initRT();
+            } else if (string.toLowerCase().startsWith("-prepare")) {
+				String lower = string.toLowerCase();
+				String folder = null;
+				boolean rt = lower.contains("rt");
+				boolean jar = lower.contains("jar");
+				boolean run = lower.endsWith("run");
+				if (!lower.contains("default")) {
+					folder = args[++index];
+				}
+				if (rt) {
+					JCOReflectorRuntime.prepareRT(folder);
+				}
+				if (jar) {
+					JCOReflectorRuntime.prepareJAR(folder);
+				}
+				if (run) {
+					initRT();
+				} else {
+					prepareDone(JCOReflectorRuntime.getRTFolder());
+				}
             } else if (string.toLowerCase().equals("-path")) {
                 registerPath(args[++index]);
             } else if (string.toLowerCase().equals("-scopedon")) {

@@ -46,7 +46,7 @@
   (.getConstructor List_1 (into-array Class [Integer/TYPE])))
 
 (defn -main [& args]
-  (JCOReflector/setCommandLineArgs (into-array String args))
+  (JCOReflector/init (into-array String args))
   (try
     (test-generic-constructed-parameter-type-in-constructor)
     (Console/WriteLine "Exiting with success")

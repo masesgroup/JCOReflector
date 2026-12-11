@@ -30,7 +30,7 @@ import system.Environment
 object HelloIterator {
     @JvmStatic
     fun main(args: Array<String>) {
-        JCOReflector.setCommandLineArgs(args)
+        JCOReflector.init(args)
         try {
             //Get an iterable array and populate a sorted array
             val ld = Environment.GetLogicalDrives()

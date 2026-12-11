@@ -40,7 +40,7 @@ object GenericInheritedInterfaceMethodsAreConsistent {
 
   @throws[Throwable]
   def main(args: Array[String]): Unit = {
-    JCOReflector.setCommandLineArgs(args)
+    JCOReflector.init(args)
     try {
       testGenericInheritedInterfaceMethodsAreConsistent()
       Console.WriteLine("Exiting with success")

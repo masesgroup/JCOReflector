@@ -50,7 +50,7 @@
         (.getMethod c "GetHashCode" (into-array Class [IJCOBridgeReflected]))))))
 
 (defn -main [& args]
-  (JCOReflector/setCommandLineArgs (into-array String args))
+  (JCOReflector/init (into-array String args))
   (try
     (test-generic-alternate-equality-comparer-is-reflected)
     (Console/WriteLine "Exiting with success")

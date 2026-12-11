@@ -52,7 +52,7 @@
         (throw (AssertionError. "Expected 1 element in the range"))))))
 
 (defn -main [& args]
-  (JCOReflector/setCommandLineArgs (into-array String args))
+  (JCOReflector/init (into-array String args))
   (try
     (test-generic-constructed-return-type-is-resolved)
     (Console/WriteLine "Exiting with success")

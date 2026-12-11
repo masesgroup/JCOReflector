@@ -43,7 +43,7 @@
       (throw (AssertionError. "Expected construction without {} to fail")))))
 
 (defn -main [& args]
-  (JCOReflector/setCommandLineArgs (into-array String args))
+  (JCOReflector/init (into-array String args))
   (try
     (test-missing-anonymous-subclass-fails)
     (Console/WriteLine "Exiting with success")

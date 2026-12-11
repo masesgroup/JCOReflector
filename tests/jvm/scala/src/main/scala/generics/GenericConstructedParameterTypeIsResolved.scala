@@ -42,7 +42,7 @@ object GenericConstructedParameterTypeIsResolved {
 
   @throws[Throwable]
   def main(args: Array[String]): Unit = {
-    JCOReflector.setCommandLineArgs(args)
+    JCOReflector.init(args)
     try {
       testGenericConstructedParameterTypeIsResolved()
       Console.WriteLine("Exiting with success")

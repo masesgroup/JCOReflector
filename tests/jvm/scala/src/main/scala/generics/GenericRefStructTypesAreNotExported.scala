@@ -40,7 +40,7 @@ object GenericRefStructTypesAreNotExported {
 
   @throws[Throwable]
   def main(args: Array[String]): Unit = {
-    JCOReflector.setCommandLineArgs(args)
+    JCOReflector.init(args)
     try {
       testGenericRefStructTypesAreNotExported()
       Console.WriteLine("Exiting with success")

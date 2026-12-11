@@ -39,7 +39,7 @@ object GenericExceptionTypeArgumentStaysRaw {
     @Throws(Throwable::class)
     @JvmStatic
     fun main(args: Array<kotlin.String>) {
-        JCOReflector.setCommandLineArgs(args)
+        JCOReflector.init(args)
         try {
             testGenericExceptionTypeArgumentStaysRaw()
             Console.WriteLine("Exiting with success")

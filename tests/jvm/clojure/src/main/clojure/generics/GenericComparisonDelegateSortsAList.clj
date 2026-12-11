@@ -145,7 +145,7 @@
       (throw (AssertionError. "Plain Java types must not satisfy the IJCOBridgeReflected bound")))))
 
 (defn -main [& args]
-  (JCOReflector/setCommandLineArgs (into-array String args))
+  (JCOReflector/init (into-array String args))
   (try
     (test-generic-comparison-delegate-sorts-a-list)
     (test-native-types-in-generic-members)

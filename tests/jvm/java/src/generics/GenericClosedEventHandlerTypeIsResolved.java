@@ -43,7 +43,7 @@ import system.runtime.exceptionservices.*;
 public class GenericClosedEventHandlerTypeIsResolved {
 
     public static void main(String[] args) throws Throwable {
-        JCOReflector.setCommandLineArgs(args);
+        JCOReflector.init(args);
         try {
             testGenericClosedEventHandlerTypeIsResolved();
             Console.WriteLine("Exiting with success");

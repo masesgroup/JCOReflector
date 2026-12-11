@@ -30,7 +30,7 @@ import system.Environment
 
 object HelloIterator {
   def main(args: scala.Array[String]): Unit = {
-    JCOReflector.setCommandLineArgs(args)
+    JCOReflector.init(args)
     try {
       //Get an iterable array and populate a sorted array
       Environment.GetLogicalDrives.foreach(Console.WriteLine(_)) //System.out.println(_); viable Alternative

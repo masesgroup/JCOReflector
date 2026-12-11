@@ -37,7 +37,7 @@ object GenericRefStructTypesAreNotExported {
     @Throws(Throwable::class)
     @JvmStatic
     fun main(args: Array<kotlin.String>) {
-        JCOReflector.setCommandLineArgs(args)
+        JCOReflector.init(args)
         try {
             testGenericRefStructTypesAreNotExported()
             Console.WriteLine("Exiting with success")

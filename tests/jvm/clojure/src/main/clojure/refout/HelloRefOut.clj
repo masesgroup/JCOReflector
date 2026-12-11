@@ -26,7 +26,7 @@
            [system Console Environment UInt32]))
 
 (defn -main [& args]
-  (JCOReflector/setCommandLineArgs (into-array String args))
+  (JCOReflector/init (into-array String args))
   (try
     (let [^UInt32 i (UInt32/Parse "0")]
       (dotimes [value 1000]

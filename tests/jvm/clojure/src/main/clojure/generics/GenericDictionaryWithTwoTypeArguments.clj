@@ -41,7 +41,7 @@
       (throw (AssertionError. "Expected 1 entry after Add")))))
 
 (defn -main [& args]
-  (JCOReflector/setCommandLineArgs (into-array String args))
+  (JCOReflector/init (into-array String args))
   (try
     (test-generic-dictionary-with-two-type-arguments)
     (Console/WriteLine "Exiting with success")

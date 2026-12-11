@@ -41,7 +41,7 @@ object GenericCastToGenericTypes {
 
   @throws[Throwable]
   def main(args: Array[String]): Unit = {
-    JCOReflector.setCommandLineArgs(args)
+    JCOReflector.init(args)
     try {
       testGenericCastToGenericTypes()
       Console.WriteLine("Exiting with success")

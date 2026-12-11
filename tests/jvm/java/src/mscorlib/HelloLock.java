@@ -32,7 +32,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
 
 public class HelloLock {
     public static void main(String[] args) {
-        JCOReflector.setCommandLineArgs(args);
+        JCOReflector.init(args);
         try {
             system.Object object = new system.Object();
             AtomicBoolean lockTaken = new AtomicBoolean(false);

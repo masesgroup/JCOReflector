@@ -36,7 +36,7 @@
       (throw (AssertionError. (str "IEnumerable<Exception> must stay the raw IEnumerable_1, got " parameter))))))
 
 (defn -main [& args]
-  (JCOReflector/setCommandLineArgs (into-array String args))
+  (JCOReflector/init (into-array String args))
   (try
     (test-generic-exception-type-argument-stays-raw)
     (Console/WriteLine "Exiting with success")

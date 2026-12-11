@@ -42,7 +42,7 @@ object GenericConstructedPropertyTypeIsResolved {
 
   @throws[Throwable]
   def main(args: Array[String]): Unit = {
-    JCOReflector.setCommandLineArgs(args)
+    JCOReflector.init(args)
     try {
       testGenericConstructedPropertyTypeIsResolved()
       Console.WriteLine("Exiting with success")

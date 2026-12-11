@@ -28,7 +28,7 @@
    :main true))
 
 (defn -main [& args]
-  (JCOReflector/setCommandLineArgs (into-array String args))
+  (JCOReflector/init (into-array String args))
   (try
     ;; Get an iterable array and populate a sorted array
     (let [ld (Environment/GetLogicalDrives)]

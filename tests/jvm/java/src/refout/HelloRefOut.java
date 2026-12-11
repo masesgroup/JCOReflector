@@ -32,7 +32,7 @@ import system.UInt32;
 
 public class HelloRefOut {
     public static void main(String[] args) {
-        JCOReflector.setCommandLineArgs(args);
+        JCOReflector.init(args);
         try {
             Integer value = 0;
             UInt32 i = UInt32.Parse(value.toString());

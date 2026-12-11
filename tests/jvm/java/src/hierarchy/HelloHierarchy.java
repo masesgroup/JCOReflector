@@ -32,7 +32,7 @@ import system.text.Encoding;
 
 public class HelloHierarchy {
     public static void main(String[] args) {
-        JCOReflector.setCommandLineArgs(args);
+        JCOReflector.init(args);
         try {
             String fileinputname = "input.txt";
             String fileoutputname = "output.txt";

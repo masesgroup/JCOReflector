@@ -28,7 +28,7 @@
            [system.text Encoding]))
 
 (defn -main [& args]
-  (JCOReflector/setCommandLineArgs (into-array String args))
+  (JCOReflector/init (into-array String args))
   (try
     (let [filename "test.txt"]
       (when-not (File/Exists filename)

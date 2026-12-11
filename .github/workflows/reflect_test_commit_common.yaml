@@ -441,7 +441,18 @@ jobs:
           enableCrossOsArchive: true
           path: ./bin/
           key: JCOReflector_${{ github.run_number }}_${{ github.run_attempt }}_windows_bin_${{ matrix.framework }}_${{ github.sha }}
- 
+          
+      - name: Keep only .jar files
+        shell: pwsh
+        env:
+          TARGET_DIR: ./bin/${{ matrix.framework }}
+        run: |
+          if (-not (Test-Path -LiteralPath $env:TARGET_DIR)) {
+            throw "Folder not found: $env:TARGET_DIR"
+          }
+          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force | Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } | Remove-Item -Recurse -Force
+          dir $env:TARGET_DIR
+
       - name: Set up JDK distribution
         if: ${{ matrix.jdk_vendor != 'graalvm' }}
         uses: actions/setup-java@v6
@@ -457,9 +468,18 @@ jobs:
           distribution: 'graalvm' # See 'Supported distributions' for available options
           github-token: ${{ secrets.GITHUB_TOKEN_INHERITED }}
 
+      - name: Prepare compilation for ${{ matrix.framework }}
+        shell: pwsh
+        run: |
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./jcobridge | Out-String).Trim()
+          if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
+            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+          }
+          "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+
       - name: Build Java test source file for ${{ matrix.framework }}
         continue-on-error: ${{ inputs.ForceExecution == true }}
-        run: javac -cp ./bin/${{ matrix.framework }}/JCOReflector.jar ./tests/jvm/java/src/generics/*.java ./tests/jvm/java/src/hierarchy/*.java ./tests/jvm/java/src/mscorlib/*.java ./tests/jvm/java/src/nettest/*.java ./tests/jvm/java/src/refout/*.java
+        run: javac -cp ${{ env.RT_DIR }}/JCOBridge.jar;./bin/${{ matrix.framework }}/JCOReflector.jar ./tests/jvm/java/src/generics/*.java ./tests/jvm/java/src/hierarchy/*.java ./tests/jvm/java/src/mscorlib/*.java ./tests/jvm/java/src/nettest/*.java ./tests/jvm/java/src/refout/*.java
 
       - name: Prepare extra argument
         if: matrix.framework == 'net11.0'
@@ -555,6 +575,17 @@ jobs:
           path: ./bin/
           key: JCOReflector_${{ github.run_number }}_${{ github.run_attempt }}_windows_bin_${{ matrix.framework }}_${{ github.sha }}
 
+      - name: Keep only .jar files
+        shell: pwsh
+        env:
+          TARGET_DIR: ./bin/${{ matrix.framework }}
+        run: |
+          if (-not (Test-Path -LiteralPath $env:TARGET_DIR)) {
+            throw "Folder not found: $env:TARGET_DIR"
+          }
+          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force | Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } | Remove-Item -Recurse -Force
+          dir $env:TARGET_DIR
+
       - name: Restore Scala bin from cache
         uses: actions/cache/restore@v6
         with:
@@ -583,13 +614,22 @@ jobs:
         shell: bash
         run: echo "JCOBRIDGE_CoreCLRVersion=11" >> $GITHUB_ENV        
 
+      - name: Prepare compilation for ${{ matrix.framework }}
+        shell: pwsh
+        run: |
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./jcobridge | Out-String).Trim()
+          if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
+            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+          }
+          "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+
       - name: Build Scala test source file for ${{ matrix.framework }}
         continue-on-error: ${{ inputs.ForceExecution == true }}
         shell: cmd
         run: |
           cd ./tests/jvm/scala
           mkdir output
-          ..\..\..\bin\scala-${{ env.SCALARELEASE }}\bin\scalac -toolcp "../../../bin/${{ matrix.framework }}/*" -d ./output ./src/main/scala/generics/* ./src/main/scala/hierarchy/* ./src/main/scala/mscorlib/* ./src/main/scala/nettest/* ./src/main/scala/refout/*
+          ..\..\..\bin\scala-${{ env.SCALARELEASE }}\bin\scalac -toolcp "../../../bin/${{ matrix.framework }}/*;${{ env.RT_DIR }}/*" -d ./output ./src/main/scala/generics/* ./src/main/scala/hierarchy/* ./src/main/scala/mscorlib/* ./src/main/scala/nettest/* ./src/main/scala/refout/*
 
       - name: Run Scala tests
         env:
@@ -684,6 +724,17 @@ jobs:
           path: ./bin/
           key: JCOReflector_${{ github.run_number }}_${{ github.run_attempt }}_windows_bin_${{ matrix.framework }}_${{ github.sha }}
 
+      - name: Keep only .jar files
+        shell: pwsh
+        env:
+          TARGET_DIR: ./bin/${{ matrix.framework }}
+        run: |
+          if (-not (Test-Path -LiteralPath $env:TARGET_DIR)) {
+            throw "Folder not found: $env:TARGET_DIR"
+          }
+          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force | Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } | Remove-Item -Recurse -Force
+          dir $env:TARGET_DIR
+
       - name: Set up JDK distribution
         if: ${{ matrix.jdk_vendor != 'graalvm' }}
         uses: actions/setup-java@v6
@@ -703,6 +754,15 @@ jobs:
         if: matrix.framework == 'net11.0'
         shell: bash
         run: echo "JCOBRIDGE_CoreCLRVersion=11" >> $GITHUB_ENV        
+
+      - name: Prepare compilation for ${{ matrix.framework }}
+        shell: pwsh
+        run: |
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./jcobridge | Out-String).Trim()
+          if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
+            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+          }
+          "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
       - name: Build Kotlin test source file
         shell: pwsh
@@ -811,6 +871,17 @@ jobs:
           path: ./bin/
           key: JCOReflector_${{ github.run_number }}_${{ github.run_attempt }}_windows_bin_${{ matrix.framework }}_${{ github.sha }}
 
+      - name: Keep only .jar files
+        shell: pwsh
+        env:
+          TARGET_DIR: ./bin/${{ matrix.framework }}
+        run: |
+          if (-not (Test-Path -LiteralPath $env:TARGET_DIR)) {
+            throw "Folder not found: $env:TARGET_DIR"
+          }
+          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force | Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } | Remove-Item -Recurse -Force
+          dir $env:TARGET_DIR
+
       - name: Set up JDK distribution
         if: ${{ matrix.jdk_vendor != 'graalvm' }}
         uses: actions/setup-java@v6
@@ -839,6 +910,15 @@ jobs:
           path: ./tests/jvm/clojure/target/dependency
           key: JCOReflector_${{ github.run_number }}_${{ github.run_attempt }}_bin_clojure_${{ github.sha }}
         
+      - name: Prepare compilation for ${{ matrix.framework }}
+        shell: pwsh
+        run: |
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./bin/${{ matrix.framework }} | Out-String).Trim()
+          if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
+            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+          }
+          "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+        
       - name: Build Clojure test source files
         shell: pwsh
         continue-on-error: ${{ inputs.ForceExecution == true || matrix.framework == 'net462' }}
@@ -851,7 +931,7 @@ jobs:
           if ($namespaces.Count -eq 0) { throw "No Clojure test sources found" }
           Write-Host "Compiling $($namespaces.Count) namespace(s): $($namespaces -join ' ')"
           $classes = (Resolve-Path tests/jvm/clojure/classes).Path
-          java -cp "./bin/${{ matrix.framework }}/*;./tests/jvm/clojure/target/dependency/*;./tests/jvm/clojure/src/main/clojure;./tests/jvm/clojure/classes" `
+          java -cp "./bin/${{ matrix.framework }}/*;${{ env.RT_DIR }}/*;./tests/jvm/clojure/target/dependency/*;./tests/jvm/clojure/src/main/clojure;./tests/jvm/clojure/classes" `
             "-Dclojure.compile.path=$classes" `
             clojure.lang.Compile $namespaces
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
@@ -926,6 +1006,17 @@ jobs:
           path: ./bin/
           key: JCOReflector_${{ github.run_number }}_${{ github.run_attempt }}_linux_bin_${{ matrix.framework }}_${{ github.sha }}
 
+      - name: Keep only .jar files
+        shell: pwsh
+        env:
+          TARGET_DIR: ./bin/${{ matrix.framework }}
+        run: |
+          if (-not (Test-Path -LiteralPath $env:TARGET_DIR)) {
+            throw "Folder not found: $env:TARGET_DIR"
+          }
+          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force | Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } | Remove-Item -Recurse -Force
+          dir $env:TARGET_DIR
+
       - name: Set up JDK distribution
         if: ${{ matrix.jdk_vendor != 'graalvm' }}
         uses: actions/setup-java@v6
@@ -946,9 +1037,18 @@ jobs:
         shell: bash
         run: echo "JCOBRIDGE_CoreCLRVersion=11" >> $GITHUB_ENV        
 
+      - name: Prepare compilation for ${{ matrix.framework }}
+        shell: pwsh
+        run: |
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./jcobridge | Out-String).Trim()
+          if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
+            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+          }
+          "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+
       - name: Build Java test source file
         continue-on-error: ${{ inputs.ForceExecution == true }}
-        run: javac -cp ./bin/${{ matrix.framework }}/JCOReflector.jar ./tests/jvm/java/src/generics/*.java ./tests/jvm/java/src/hierarchy/*.java ./tests/jvm/java/src/mscorlib/*.java ./tests/jvm/java/src/nettest/*.java ./tests/jvm/java/src/refout/*.java
+        run: javac -cp ./bin/${{ matrix.framework }}/JCOReflector.jar:${{ env.RT_DIR }}/JCOBridge.jar ./tests/jvm/java/src/generics/*.java ./tests/jvm/java/src/hierarchy/*.java ./tests/jvm/java/src/mscorlib/*.java ./tests/jvm/java/src/nettest/*.java ./tests/jvm/java/src/refout/*.java
 
       - name: Run Java tests
         env:
@@ -1007,6 +1107,17 @@ jobs:
           path: ./bin/
           key: JCOReflector_${{ github.run_number }}_${{ github.run_attempt }}_linux_bin_${{ matrix.framework }}_${{ github.sha }}
 
+      - name: Keep only .jar files
+        shell: pwsh
+        env:
+          TARGET_DIR: ./bin/${{ matrix.framework }}
+        run: |
+          if (-not (Test-Path -LiteralPath $env:TARGET_DIR)) {
+            throw "Folder not found: $env:TARGET_DIR"
+          }
+          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force | Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } | Remove-Item -Recurse -Force
+          dir $env:TARGET_DIR
+
       - name: Set up JDK distribution
         if: ${{ matrix.jdk_vendor != 'graalvm' }}
         uses: actions/setup-java@v6
@@ -1036,12 +1147,21 @@ jobs:
         shell: bash
         run: echo "JCOBRIDGE_CoreCLRVersion=11" >> $GITHUB_ENV        
 
+      - name: Prepare compilation for ${{ matrix.framework }}
+        shell: pwsh
+        run: |
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./jcobridge | Out-String).Trim()
+          if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
+            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+          }
+          "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+
       - name: Build Scala test source file
         continue-on-error: ${{ inputs.ForceExecution == true }}
         run: |
           source "$HOME/.sdkman/bin/sdkman-init.sh"
           mkdir ./tests/jvm/scala/output
-          scalac -cp "./bin/${{ matrix.framework }}/*" -d ./tests/jvm/scala/output ./tests/jvm/scala/src/main/scala/generics/* ./tests/jvm/scala/src/main/scala/hierarchy/* ./tests/jvm/scala/src/main/scala/mscorlib/* ./tests/jvm/scala/src/main/scala/nettest/* ./tests/jvm/scala/src/main/scala/refout/*
+          scalac -cp "./bin/${{ matrix.framework }}/*:${{ env.RT_DIR }}/*" -d ./tests/jvm/scala/output ./tests/jvm/scala/src/main/scala/generics/* ./tests/jvm/scala/src/main/scala/hierarchy/* ./tests/jvm/scala/src/main/scala/mscorlib/* ./tests/jvm/scala/src/main/scala/nettest/* ./tests/jvm/scala/src/main/scala/refout/*
         
       - name: Run Scala tests
         env:
@@ -1102,6 +1222,17 @@ jobs:
           path: ./bin/
           key: JCOReflector_${{ github.run_number }}_${{ github.run_attempt }}_linux_bin_${{ matrix.framework }}_${{ github.sha }}
 
+      - name: Keep only .jar files
+        shell: pwsh
+        env:
+          TARGET_DIR: ./bin/${{ matrix.framework }}
+        run: |
+          if (-not (Test-Path -LiteralPath $env:TARGET_DIR)) {
+            throw "Folder not found: $env:TARGET_DIR"
+          }
+          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force | Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } | Remove-Item -Recurse -Force
+          dir $env:TARGET_DIR
+
       - name: Set up JDK distribution
         if: ${{ matrix.jdk_vendor != 'graalvm' }}
         uses: actions/setup-java@v6
@@ -1121,6 +1252,15 @@ jobs:
         if: matrix.framework == 'net11.0'
         shell: bash
         run: echo "JCOBRIDGE_CoreCLRVersion=11" >> $GITHUB_ENV        
+
+      - name: Prepare compilation for ${{ matrix.framework }}
+        shell: pwsh
+        run: |
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./jcobridge | Out-String).Trim()
+          if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
+            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+          }
+          "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
       - name: Build Kotlin test source file
         continue-on-error: ${{ inputs.ForceExecution == true }}
@@ -1193,6 +1333,17 @@ jobs:
           path: ./bin/
           key: JCOReflector_${{ github.run_number }}_${{ github.run_attempt }}_linux_bin_${{ matrix.framework }}_${{ github.sha }}
 
+      - name: Keep only .jar files
+        shell: pwsh
+        env:
+          TARGET_DIR: ./bin/${{ matrix.framework }}
+        run: |
+          if (-not (Test-Path -LiteralPath $env:TARGET_DIR)) {
+            throw "Folder not found: $env:TARGET_DIR"
+          }
+          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force | Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } | Remove-Item -Recurse -Force
+          dir $env:TARGET_DIR
+
       - name: Set up JDK distribution
         if: ${{ matrix.jdk_vendor != 'graalvm' }}
         uses: actions/setup-java@v6
@@ -1221,6 +1372,15 @@ jobs:
           path: ./tests/jvm/clojure/target/dependency
           key: JCOReflector_${{ github.run_number }}_${{ github.run_attempt }}_bin_clojure_${{ github.sha }}
       
+      - name: Prepare compilation for ${{ matrix.framework }}
+        shell: pwsh
+        run: |
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./bin/${{ matrix.framework }} | Out-String).Trim()
+          if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
+            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+          }
+          "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+      
       - name: Build Clojure test source files
         continue-on-error: ${{ inputs.ForceExecution == true }}
         run: |
@@ -1231,7 +1391,7 @@ jobs:
           if [ ${#NAMESPACES[@]} -eq 0 ]; then echo "No Clojure test sources found"; exit 1; fi
           echo "Compiling in order: ${NAMESPACES[*]}"
           
-          java -cp './bin/${{ matrix.framework }}/*:./tests/jvm/clojure/target/dependency/*:./tests/jvm/clojure/src/main/clojure:./tests/jvm/clojure/classes' \
+          java -cp './bin/${{ matrix.framework }}/*:${{ env.RT_DIR }}/*:./tests/jvm/clojure/target/dependency/*:./tests/jvm/clojure/src/main/clojure:./tests/jvm/clojure/classes' \
             -Dclojure.compile.path=$PWD/tests/jvm/clojure/classes \
             clojure.lang.Compile "${NAMESPACES[@]}"
 
@@ -1309,6 +1469,17 @@ jobs:
           path: ./bin/
           key: JCOReflector_${{ github.run_number }}_${{ github.run_attempt }}_linux_bin_${{ matrix.framework }}_${{ github.sha }}
 
+      - name: Keep only .jar files
+        shell: pwsh
+        env:
+          TARGET_DIR: ./bin/${{ matrix.framework }}
+        run: |
+          if (-not (Test-Path -LiteralPath $env:TARGET_DIR)) {
+            throw "Folder not found: $env:TARGET_DIR"
+          }
+          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force | Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } | Remove-Item -Recurse -Force
+          dir $env:TARGET_DIR
+
       - name: Set up JDK distribution
         if: ${{ matrix.jdk_vendor != 'graalvm' }}
         uses: actions/setup-java@v6
@@ -1329,9 +1500,18 @@ jobs:
         shell: bash
         run: echo "JCOBRIDGE_CoreCLRVersion=11" >> $GITHUB_ENV        
 
+      - name: Prepare compilation for ${{ matrix.framework }}
+        shell: pwsh
+        run: |
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./jcobridge | Out-String).Trim()
+          if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
+            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+          }
+          "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+
       - name: Build Java test source file
         continue-on-error: ${{ inputs.ForceExecution == true }}
-        run: javac -cp ./bin/${{ matrix.framework }}/JCOReflector.jar ./tests/jvm/java/src/generics/*.java ./tests/jvm/java/src/hierarchy/*.java ./tests/jvm/java/src/mscorlib/*.java ./tests/jvm/java/src/nettest/*.java ./tests/jvm/java/src/refout/*.java
+        run: javac -cp ./bin/${{ matrix.framework }}/JCOReflector.jar:${{ env.RT_DIR }}/JCOBridge.jar ./tests/jvm/java/src/generics/*.java ./tests/jvm/java/src/hierarchy/*.java ./tests/jvm/java/src/mscorlib/*.java ./tests/jvm/java/src/nettest/*.java ./tests/jvm/java/src/refout/*.java
 
       - name: Run Java tests
         env:
@@ -1398,6 +1578,17 @@ jobs:
           path: ./bin/
           key: JCOReflector_${{ github.run_number }}_${{ github.run_attempt }}_linux_bin_${{ matrix.framework }}_${{ github.sha }}
 
+      - name: Keep only .jar files
+        shell: pwsh
+        env:
+          TARGET_DIR: ./bin/${{ matrix.framework }}
+        run: |
+          if (-not (Test-Path -LiteralPath $env:TARGET_DIR)) {
+            throw "Folder not found: $env:TARGET_DIR"
+          }
+          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force | Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } | Remove-Item -Recurse -Force
+          dir $env:TARGET_DIR
+
       - name: Set up JDK distribution
         if: ${{ matrix.jdk_vendor != 'graalvm' }}
         uses: actions/setup-java@v6
@@ -1426,11 +1617,20 @@ jobs:
         shell: bash
         run: echo "JCOBRIDGE_CoreCLRVersion=11" >> $GITHUB_ENV        
 
+      - name: Prepare compilation for ${{ matrix.framework }}
+        shell: pwsh
+        run: |
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./jcobridge | Out-String).Trim()
+          if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
+            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+          }
+          "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+
       - name: Build Scala test source file
         continue-on-error: ${{ inputs.ForceExecution == true }}
         run: |
           mkdir ./tests/jvm/scala/output
-          ${{ env.SCALA_BIN }}/scalac -cp "./bin/${{ matrix.framework }}/*" -d ./tests/jvm/scala/output ./tests/jvm/scala/src/main/scala/generics/* ./tests/jvm/scala/src/main/scala/hierarchy/* ./tests/jvm/scala/src/main/scala/mscorlib/* ./tests/jvm/scala/src/main/scala/nettest/* ./tests/jvm/scala/src/main/scala/refout/*
+          ${{ env.SCALA_BIN }}/scalac -cp "./bin/${{ matrix.framework }}/*:${{ env.RT_DIR }}/*" -d ./tests/jvm/scala/output ./tests/jvm/scala/src/main/scala/generics/* ./tests/jvm/scala/src/main/scala/hierarchy/* ./tests/jvm/scala/src/main/scala/mscorlib/* ./tests/jvm/scala/src/main/scala/nettest/* ./tests/jvm/scala/src/main/scala/refout/*
 
       - name: Run Scala tests
         env:
@@ -1499,6 +1699,17 @@ jobs:
           path: ./bin/
           key: JCOReflector_${{ github.run_number }}_${{ github.run_attempt }}_linux_bin_${{ matrix.framework }}_${{ github.sha }}
 
+      - name: Keep only .jar files
+        shell: pwsh
+        env:
+          TARGET_DIR: ./bin/${{ matrix.framework }}
+        run: |
+          if (-not (Test-Path -LiteralPath $env:TARGET_DIR)) {
+            throw "Folder not found: $env:TARGET_DIR"
+          }
+          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force | Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } | Remove-Item -Recurse -Force
+          dir $env:TARGET_DIR
+
       - name: Set up JDK distribution
         if: ${{ matrix.jdk_vendor != 'graalvm' }}
         uses: actions/setup-java@v6
@@ -1518,6 +1729,15 @@ jobs:
         if: matrix.framework == 'net11.0'
         shell: bash
         run: echo "JCOBRIDGE_CoreCLRVersion=11" >> $GITHUB_ENV        
+
+      - name: Prepare compilation for ${{ matrix.framework }}
+        shell: pwsh
+        run: |
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./jcobridge | Out-String).Trim()
+          if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
+            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+          }
+          "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
       - name: Build Kotlin test source file
         continue-on-error: ${{ inputs.ForceExecution == true }}
@@ -1596,6 +1816,17 @@ jobs:
           path: ./bin/
           key: JCOReflector_${{ github.run_number }}_${{ github.run_attempt }}_linux_bin_${{ matrix.framework }}_${{ github.sha }}
 
+      - name: Keep only .jar files
+        shell: pwsh
+        env:
+          TARGET_DIR: ./bin/${{ matrix.framework }}
+        run: |
+          if (-not (Test-Path -LiteralPath $env:TARGET_DIR)) {
+            throw "Folder not found: $env:TARGET_DIR"
+          }
+          Get-ChildItem -LiteralPath $env:TARGET_DIR -Force | Where-Object { $_.PSIsContainer -or $_.Extension -ine '.jar' } | Remove-Item -Recurse -Force
+          dir $env:TARGET_DIR
+            
       - name: Set up JDK distribution
         if: ${{ matrix.jdk_vendor != 'graalvm' }}
         uses: actions/setup-java@v6
@@ -1624,6 +1855,15 @@ jobs:
           path: ./tests/jvm/clojure/target/dependency
           key: JCOReflector_${{ github.run_number }}_${{ github.run_attempt }}_bin_clojure_${{ github.sha }}
      
+      - name: Prepare compilation for ${{ matrix.framework }}
+        shell: pwsh
+        run: |
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./bin/${{ matrix.framework }} | Out-String).Trim()
+          if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
+            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+          }
+          "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+     
       - name: Build Clojure test source files
         continue-on-error: ${{ inputs.ForceExecution == true }}
         run: |
@@ -1636,7 +1876,7 @@ jobs:
           
           if [ ${#NAMESPACES[@]} -eq 0 ]; then echo "No Clojure test sources found"; exit 1; fi
           echo "Compiling in order: ${NAMESPACES[*]}"
-          java -cp './bin/${{ matrix.framework }}/*:./tests/jvm/clojure/target/dependency/*:./tests/jvm/clojure/src/main/clojure:./tests/jvm/clojure/classes' \
+          java -cp './bin/${{ matrix.framework }}/*:${{ env.RT_DIR }}/*:./tests/jvm/clojure/target/dependency/*:./tests/jvm/clojure/src/main/clojure:./tests/jvm/clojure/classes' \
            -Dclojure.compile.path=$PWD/tests/jvm/clojure/classes \
            clojure.lang.Compile "${NAMESPACES[@]}"
 

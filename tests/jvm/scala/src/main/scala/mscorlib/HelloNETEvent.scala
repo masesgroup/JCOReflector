@@ -33,7 +33,7 @@ import system.timers.Timer
 
 object HelloNETEvent {
   def main(args: scala.Array[String]): Unit = {
-    JCOReflector.setCommandLineArgs(args)
+    JCOReflector.init(args)
     val timer = new Timer
     try {
       val elapsed = new TimerElapsed

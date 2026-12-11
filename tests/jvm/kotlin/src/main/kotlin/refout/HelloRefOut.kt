@@ -32,7 +32,7 @@ import system.Console
 object HelloRefOut {
     @JvmStatic
     fun main(args: Array<String>) {
-        JCOReflector.setCommandLineArgs(args)
+        JCOReflector.init(args)
         try {
             var value = 0
             val i: UInt32 = UInt32.Parse(value.toString())

@@ -44,7 +44,7 @@ import system.threading.tasks.*;
 public class GenericClosedTypeArgumentsAreResolved {
 
     public static void main(String[] args) throws Throwable {
-        JCOReflector.setCommandLineArgs(args);
+        JCOReflector.init(args);
         try {
             testGenericClosedTypeArgumentsAreResolved();
             Console.WriteLine("Exiting with success");

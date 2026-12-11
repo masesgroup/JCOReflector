@@ -48,7 +48,7 @@
       (throw (AssertionError. "Expected a non-null collection of defined types")))))
 
 (defn -main [& args]
-  (JCOReflector/setCommandLineArgs (into-array String args))
+  (JCOReflector/init (into-array String args))
   (try
     (test-generic-closed-type-arguments-are-resolved)
     (Console/WriteLine "Exiting with success")

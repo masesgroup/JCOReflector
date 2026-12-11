@@ -42,7 +42,7 @@ import system.collections.objectmodel.*;
 public class EqualsGenericRenameOnEqualityComparer {
 
     public static void main(String[] args) throws Throwable {
-        JCOReflector.setCommandLineArgs(args);
+        JCOReflector.init(args);
         try {
             testEqualsGenericRenameOnEqualityComparer();
             Console.WriteLine("Exiting with success");

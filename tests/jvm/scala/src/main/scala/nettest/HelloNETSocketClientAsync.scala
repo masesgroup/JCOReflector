@@ -98,7 +98,7 @@ object HelloNETSocketClientAsync { // The port number for the remote device.
 
   @throws[Throwable]
   def main(args: scala.Array[String]): Unit = {
-    JCOReflector.setCommandLineArgs(args)
+    JCOReflector.init(args)
     try {
         connectDone = new ManualResetEvent(false)
         sendDone = new ManualResetEvent(false)

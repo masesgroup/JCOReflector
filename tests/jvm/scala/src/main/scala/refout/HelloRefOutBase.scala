@@ -29,7 +29,7 @@ import java.util.concurrent.atomic._
 
 object HelloRefOutBase {
   def main(args: Array[String]): Unit = {
-    JCOReflector.setCommandLineArgs(args)
+    JCOReflector.init(args)
     try {
       var isOK = true
       var testVal = ""

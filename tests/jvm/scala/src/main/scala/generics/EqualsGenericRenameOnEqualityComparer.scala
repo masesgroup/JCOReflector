@@ -40,7 +40,7 @@ import system.Environment
 object EqualsGenericRenameOnEqualityComparer {
   @throws[Throwable]
   def main(args: Array[String]): Unit = {
-    JCOReflector.setCommandLineArgs(args)
+    JCOReflector.init(args)
     try {
       testEqualsGenericRenameOnEqualityComparer()
       Console.WriteLine("Exiting with success")

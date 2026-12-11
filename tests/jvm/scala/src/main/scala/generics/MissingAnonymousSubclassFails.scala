@@ -43,7 +43,7 @@ import system.collections.objectmodel._
 object MissingAnonymousSubclassFails {
   @throws[Throwable]
   def main(args: Array[String]): Unit = {
-    JCOReflector.setCommandLineArgs(args)
+    JCOReflector.init(args)
     try {
       testMissingAnonymousSubclassFails()
       Console.WriteLine("Exiting with success")

@@ -32,7 +32,7 @@ import system.text.Encoding;
 object HelloHierarchy {
     @JvmStatic
     fun main(args: Array<String>) {
-        JCOReflector.setCommandLineArgs(args)
+        JCOReflector.init(args)
         try {
             val fileinputname = "input.txt"
             val fileoutputname = "output.txt"

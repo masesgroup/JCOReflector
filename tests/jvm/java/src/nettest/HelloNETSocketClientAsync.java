@@ -110,7 +110,7 @@ public class HelloNETSocketClientAsync {
     }
 
     public static void main(String[] args) throws Throwable {
-        JCOReflector.setCommandLineArgs(args);
+        JCOReflector.init(args);
         try {
             connectDone = new ManualResetEvent(false);
             sendDone = new ManualResetEvent(false);

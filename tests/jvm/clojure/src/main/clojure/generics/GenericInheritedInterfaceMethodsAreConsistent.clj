@@ -54,7 +54,7 @@
         (assert-offer-message-is-parameterized implementation)))))
 
 (defn -main [& args]
-  (JCOReflector/setCommandLineArgs (into-array String args))
+  (JCOReflector/init (into-array String args))
   (try
     (test-generic-inherited-interface-methods-are-consistent)
     (Console/WriteLine "Exiting with success")

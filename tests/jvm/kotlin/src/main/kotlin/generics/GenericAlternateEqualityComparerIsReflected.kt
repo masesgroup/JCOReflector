@@ -37,7 +37,7 @@ object GenericAlternateEqualityComparerIsReflected {
     @Throws(Throwable::class)
     @JvmStatic
     fun main(args: Array<kotlin.String>) {
-        JCOReflector.setCommandLineArgs(args)
+        JCOReflector.init(args)
         try {
             testGenericAlternateEqualityComparerIsReflected()
             Console.WriteLine("Exiting with success")

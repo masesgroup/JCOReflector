@@ -44,7 +44,7 @@ object GenericDictionaryWithTwoTypeArguments {
     @Throws(Throwable::class)
     @JvmStatic
     fun main(args: Array<kotlin.String>) {
-        JCOReflector.setCommandLineArgs(args)
+        JCOReflector.init(args)
         try {
             testGenericDictionaryWithTwoTypeArguments()
             Console.WriteLine("Exiting with success")

@@ -31,7 +31,7 @@ import system.collections._
 
 object HelloInterfaces {
   def main(args: scala.Array[String]): Unit = {
-    JCOReflector.setCommandLineArgs(args)
+    JCOReflector.init(args)
     try { //Create and populate a sorted array
       val sr = new SortedList
       sr.Add(new NetObject("Hello"), new NetObject("test"))

@@ -30,7 +30,7 @@ import java.util.concurrent.atomic.*;
 
 public class HelloRefOutBase {
     public static void main(String[] args) {
-        JCOReflector.setCommandLineArgs(args);
+        JCOReflector.init(args);
         try {
             boolean isOK = true;
             String testVal;

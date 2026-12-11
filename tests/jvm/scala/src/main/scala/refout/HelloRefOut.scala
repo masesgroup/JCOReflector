@@ -31,7 +31,7 @@ import system.UInt32
 
 object HelloRefOut {
     def main(args: Array[String]): Unit = {
-        JCOReflector.setCommandLineArgs(args)
+        JCOReflector.init(args)
         try {
             var value = 0
             val i = UInt32.Parse(value.toString)

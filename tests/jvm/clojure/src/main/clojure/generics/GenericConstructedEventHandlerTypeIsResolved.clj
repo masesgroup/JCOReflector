@@ -37,7 +37,7 @@
                            EventHandler_1 Progress_1 "T"))
 
 (defn -main [& args]
-  (JCOReflector/setCommandLineArgs (into-array String args))
+  (JCOReflector/init (into-array String args))
   (try
     (test-generic-constructed-event-handler-type-is-resolved)
     (Console/WriteLine "Exiting with success")

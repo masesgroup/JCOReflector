@@ -40,6 +40,8 @@ jobs:
 
       - run: (Get-Content ${{ github.workspace }}\src\net\CLI\JCOReflectorCLI.nuspec).Replace('<version>${{ inputs.CurrentVersion }}</version>', '<version>${{ inputs.NewVersion }}</version>') | Set-Content ${{ github.workspace }}\src\net\CLI\JCOReflectorCLI.nuspec
 
+      - run: (Get-Content ${{ github.workspace }}\src\jvm\src\JCOReflector\org\mases\jcobridge\netreflection\JCOReflector.java).Replace('_scopedOnVersion = "${{ inputs.CurrentVersion }}.0";', '_scopedOnVersion = "${{ inputs.NewVersion }}.0";') | Set-Content ${{ github.workspace }}\src\jvm\src\JCOReflector\org\mases\jcobridge\netreflection\JCOReflector.java
+
       - name: Request a PR to commit changes
         uses: peter-evans/create-pull-request@v8
         with:

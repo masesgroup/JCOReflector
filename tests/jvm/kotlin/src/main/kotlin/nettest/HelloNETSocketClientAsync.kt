@@ -115,7 +115,7 @@ object HelloNETSocketClientAsync {
     @Throws(Throwable::class)
     @JvmStatic
     fun main(args: Array<String>) {
-        JCOReflector.setCommandLineArgs(args)
+        JCOReflector.init(args)
         connectDone = ManualResetEvent(false)
         sendDone = ManualResetEvent(false)
         receiveDone = ManualResetEvent(false)

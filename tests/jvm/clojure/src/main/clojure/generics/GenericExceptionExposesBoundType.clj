@@ -46,7 +46,7 @@
           (throw (AssertionError. "getDetail() must return IJCOBridgeReflected")))))))
 
 (defn -main [& args]
-  (JCOReflector/setCommandLineArgs (into-array String args))
+  (JCOReflector/init (into-array String args))
   (try
     (test-generic-exception-exposes-bound-type)
     (Console/WriteLine "Exiting with success")

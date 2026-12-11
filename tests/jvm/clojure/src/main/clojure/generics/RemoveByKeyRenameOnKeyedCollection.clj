@@ -43,7 +43,7 @@
       (throw (AssertionError. "KeyedCollection_2 still redeclares Contains(T)")))))
 
 (defn -main [& args]
-  (JCOReflector/setCommandLineArgs (into-array String args))
+  (JCOReflector/init (into-array String args))
   (try
     (test-remove-by-key-rename-on-keyed-collection)
     (Console/WriteLine "Exiting with success")

@@ -40,9 +40,50 @@ To work with another framework, change only the artifact id, for example to `jco
 
 A few things to know:
 
-- The artifacts embed the JCOBridge runtime, so JCOBridge does not have to be added as a separate dependency.
-- The minimum Java version is Java , and a .NET runtime matching the artifact must be available on the machine. See the project README for the full list of supported versions.
+- The artifacts embed the JCOBridge runtime (`JCOBridge.jar` and the native libraries) as resources, so JCOBridge does not have to be added as a separate dependency. The JVM cannot load a jar nested in another jar, so the runtime must be extracted once and `JCOBridge.jar` added to the classpath: see [Preparing the runtime](#preparing-the-runtime).
+- The minimum Java version is Java 8, and a .NET runtime matching the artifact must be available on the machine. See the project README for the full list of supported versions.
 - JCOBridge has its own licensing, independent of the MIT license of JCOReflector: [JCOBridge 2.6.\*](https://www.jcobridge.com) can be used for free without any obligations. A commercial license must be purchased — or the software uninstalled — if you derive direct or indirect income from its usage.
+
+### Using the latest changes (snapshots)
+
+The snapshots of the artifacts are active: the latest changes can be used before the next release by selecting the `SNAPSHOT` version of the artifact, for example `<next-version>-SNAPSHOT` for `jcoreflector_net10.0`. Snapshots are not published on Maven Central: add the snapshot repository to the project.
+
+With Maven:
+
+```xml
+<repositories>
+    <repository>
+        <id>central-snapshots</id>
+        <url>https://central.sonatype.com/repository/maven-snapshots/</url>
+        <releases><enabled>false</enabled></releases>
+        <snapshots><enabled>true</enabled></snapshots>
+    </repository>
+</repositories>
+
+<dependency>
+    <groupId>com.masesgroup</groupId>
+    <artifactId>jcoreflector_net10.0</artifactId>
+    <version><next-version>-SNAPSHOT</version>
+</dependency>
+```
+
+and with Gradle:
+
+```groovy
+repositories {
+    mavenCentral()
+    maven { url 'https://central.sonatype.com/repository/maven-snapshots/' }
+}
+
+dependencies {
+    implementation 'com.masesgroup:jcoreflector_net10.0:<next-version>-SNAPSHOT'
+}
+```
+
+The available snapshot versions are listed in the `maven-metadata.xml` file of the artifact in the snapshot repository.
+
+> [!WARNING]
+> A snapshot can change at any time and it is not meant for production use.
 
 ## Initializing the runtime
 
@@ -54,29 +95,47 @@ import system.Console;
 
 public class Hello {
     public static void main(String[] args) throws Throwable {
-        JCOReflector.setCommandLineArgs(args);
+        JCOReflector.init(args);
         Console.WriteLine("Hello from .NET");
     }
 }
 ```
 
-No explicit initialization of the runtime is needed. JCOReflector starts everything the first time a reflected class is used: at that moment it initializes JCOBridge, which loads the CLR in the same process, and then serves every following request.
+Once the runtime files are available (see [Preparing the runtime](#preparing-the-runtime)), no other initialization is needed. JCOReflector starts everything the first time a reflected class is used: at that moment it initializes JCOBridge, which loads the CLR in the same process, and then serves every following request.
 
-`setCommandLineArgs` only stores the command-line arguments of the application. They are handed to JCOBridge when the runtime initializes, so the call must come before the first use of a reflected class; once the runtime is initialized, the call is silently ignored. The call is optional: without it JCOBridge receives no arguments.
+`init` stores the command-line arguments of the application, which are handed to JCOBridge when the runtime initializes, and applies the options it recognizes (see below). The call must come before the first use of a reflected class; once the runtime is initialized, the arguments are silently ignored. The call is optional: without it JCOBridge receives no arguments. `setCommandLineArgs(args)` only stores the arguments, without interpreting any option.
 
 The same call is used in the other JVM languages:
 
 ```scala
-JCOReflector.setCommandLineArgs(args)
+JCOReflector.init(args)
 ```
 
 ```kotlin
-JCOReflector.setCommandLineArgs(args)
+JCOReflector.init(args)
 ```
 
 ```clojure
-(JCOReflector/setCommandLineArgs (into-array String args))
+(JCOReflector/init (into-array String args))
 ```
+
+### Command-line options
+
+`init` interprets the following options and leaves the other arguments to the application. Each one has an equivalent setting that can be applied from code:
+
+| Option | Effect | Equivalent setting |
+|:---|:---|:---|
+| `-debug` | Enables the flag that reports debug information | `setDebug(true)` |
+| `-logging` | Enables the logging mechanism | `setLogging(true)` |
+| `-logfilename <file>` | Name of the file used by the logging mechanism (`JCOBridge.log` by default) | `setLogFilename(file)` |
+| `-instancebyassembly` | Creates a bridge instance for each assembly instead of a single global one | `setInstanceByAssembly(true)` |
+| `-path <path>` | Adds a search path for the assemblies | `registerPath(path)` |
+| `-scopedon <name>`, `-scopedonversion <version>` | ScopedOn name and version handed to JCOBridge: see the [JCOBridge](https://www.jcobridge.com) documentation | `setScopedOn(name)`, `setScopedOnVersion(version)` |
+| `-prepare...` | Prepares the runtime, see [Preparing the runtime](#preparing-the-runtime) | `initRT(folder)`, `initTempRT()`, `initDefaultRT()` |
+
+The options are processed in the order they are given. `-logfilename`, `-instancebyassembly` and `-path` have effect only before the runtime initializes, and are silently ignored afterwards. A `-prepare...` option ends the process (except the `andrun` variants), so the other options must come before it.
+
+The options are meant for the applications that pass their arguments to `init`: the flags are applied to the process that will use the reflected classes. When `JCOReflector` is started directly as the main class, the process ends right after the options are processed, so only the `-prepare...` ones have a visible effect.
 
 ### Other settings
 
@@ -99,6 +158,65 @@ The following ones can be changed at any time:
 
 JCOReflector writes its own messages to a `JCOReflector.log` file, created in the working directory of the application.
 
+## Preparing the runtime
+
+> [!NOTE]
+> The `-prepare...` options and the `initDefaultRT` method are not available in version 2.0.0.0: use a [snapshot](#using-the-latest-changes-snapshots) until the next release.
+
+The JCOBridge runtime is embedded in the artifact as a set of files (`JCOBridge.jar`, native libraries, ...). They must be extracted to a folder, and `JCOBridge.jar` must be in the classpath when the application starts. This is done in two steps.
+
+### Step 1: prepare the runtime
+
+Run it once, with the JCOReflector jar only:
+
+```
+java -cp jcoreflector_net10.0-2.0.0.0.jar org.mases.jcobridge.netreflection.JCOReflector -preparedefaultrt
+```
+
+The command extracts the runtime into the `runtime` folder of the working directory, prints the absolute path of the folder (and nothing else) and exits. The exit code is 0 only if the runtime is ready, so the output can be captured by a script:
+
+```bash
+RT_DIR=$(java -cp jcoreflector_net10.0-2.0.0.0.jar org.mases.jcobridge.netreflection.JCOReflector -preparedefaultrt)
+```
+
+```powershell
+$rtDir = (& java -cp jcoreflector_net10.0-2.0.0.0.jar org.mases.jcobridge.netreflection.JCOReflector -preparedefaultrt | Out-String).Trim()
+if ($LASTEXITCODE -ne 0 -or -not $rtDir) { throw "JCOReflector -preparedefaultrt failed" }
+```
+
+The option has the form `-prepare[default|temp](rt|jar|rtjar)[andrun]`:
+
+| Part | Meaning |
+|:---|:---|
+| *(nothing)* | The folder follows as the next argument: `-preparert <folder>` |
+| `default` | The `runtime` folder of the working directory |
+| `temp` | A new temporary folder (not with `rtjar`) |
+| `rt` | The whole runtime: `JCOBridge.jar` and the native libraries |
+| `jar` | Only `JCOBridge.jar` |
+| `rtjar` | Both, in the same folder |
+| `andrun` | After the preparation the process continues and initializes the runtime (only with `rt`): `JCOBridge.jar` must already be in the classpath |
+
+The preparation can be repeated: if the folder already contains the runtime of the same artifact nothing is written; if it contains the runtime of another version only the files extracted by the previous run are replaced, and the other files of the folder are never touched.
+
+> [!NOTE]
+> A `-prepare...` option given to `init` ends with the process exit, except for the `andrun` variants.
+
+### Step 2: run the application
+
+Add `JCOBridge.jar` of the prepared folder to the classpath (`;` instead of `:` on Windows):
+
+```
+java -cp "app.jar:jcoreflector_net10.0-2.0.0.0.jar:runtime/JCOBridge.jar" Hello
+```
+
+The same classpath is needed to compile the sources that use the reflected classes:
+
+```
+javac -cp "jcoreflector_net10.0-2.0.0.0.jar:$RT_DIR/JCOBridge.jar" Hello.java
+```
+
+The runtime can also be prepared from code, when `JCOBridge.jar` is already in the classpath: `JCOReflector.initDefaultRT()`, `JCOReflector.initTempRT()` and `JCOReflector.initRT(folder)` prepare the runtime and initialize it. They return `false` if the preparation fails (see `JCOReflector.log`).
+
 ## Reflecting assemblies with the JCOReflector tool
 
 The published artifacts are produced by the reflection tool, and the same tool can reflect other assemblies or other framework versions.
@@ -113,7 +231,7 @@ or
 
 > dotnet build JCOReflector\JCOReflectorCLI.sln
 
-Within the folder bin you will find four subfolders:
+Within the folder bin you will find three subfolders:
 
 - **net462** (available only on Windows platform)
 - **net10.0** (available on .NET 10 supported platforms)
@@ -146,7 +264,7 @@ The stages work on the same source folder (`src/jvm`), so the output of one is t
 
 #### Reflect
 
-The reflect job lists the assemblies to start from and the generator options. This is the one for .NET 10 (.NET 11 one differ only in the assembly version):
+The reflect job lists the assemblies to start from and the generator options. This is the one for .NET 10 (the .NET 11 one differs only in the assembly version):
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>

@@ -51,6 +51,15 @@ public class JCOReflector {
     static boolean _initialized = false;
     static String[] _commandLineArgs = new String[0];
     static Object global_bw_lock = new Object();
+    /**
+     * Default folder of the runtime, relative to the working directory
+     */
+    public static final String DEFAULT_RUNTIME_FOLDER = "runtime";
+
+    // -prepare[default|temp](rt|jar|rtjar)[andrun]:
+    // without default/temp a folder follows, default is DEFAULT_RUNTIME_FOLDER, temp is a temporary folder
+    static final java.util.regex.Pattern PREPARE_OPTION = java.util.regex.Pattern
+            .compile("-prepare(default|temp)?(rtjar|rt|jar)(andrun)?");
     static BufferedWriter global_bw = getWriter();
 
     static BufferedWriter getWriter() {
@@ -419,25 +428,37 @@ public class JCOReflector {
             } else if (string.toLowerCase().equals("-logfilename")) {
                 setLogFilename(args[++index]);
             } else if (string.toLowerCase().startsWith("-prepare")) {
-				String lower = string.toLowerCase();
-				String folder = null;
-				boolean rt = lower.contains("rt");
-				boolean jar = lower.contains("jar");
-				boolean run = lower.endsWith("run");
-				if (!lower.contains("default")) {
-					folder = args[++index];
-				}
-				if (rt) {
-					JCOReflectorRuntime.prepareRT(folder);
-				}
-				if (jar) {
-					JCOReflectorRuntime.prepareJAR(folder);
-				}
-				if (run) {
-					initRT();
-				} else {
-					prepareDone(JCOReflectorRuntime.getRTFolder());
-				}
+                java.util.regex.Matcher m = PREPARE_OPTION.matcher(string.toLowerCase());
+                if (!m.matches() || (m.group(3) != null && m.group(2).equals("jar"))) {
+                    System.err.println("JCOReflector: unknown option " + string);
+                    System.exit(2);
+                }
+                String mode = m.group(1);
+                String folder = null; // null: temporary folder
+                if (mode == null) {
+                    if (index + 1 >= args.length) {
+                        System.err.println("JCOReflector: option " + string + " requires a folder");
+                        System.exit(2);
+                    }
+                    folder = args[++index];
+                } else if (mode.equals("default")) {
+                    folder = DEFAULT_RUNTIME_FOLDER;
+                } else if (m.group(2).equals("rtjar")) {
+                    System.err.println("JCOReflector: " + string + " would use two different temporary folders, "
+                            + "use the default folder or specify one");
+                    System.exit(2);
+                }
+                if (m.group(2).contains("rt")) {
+                    JCOReflectorRuntime.prepareRT(folder);
+                }
+                if (m.group(2).contains("jar")) {
+                    JCOReflectorRuntime.prepareJAR(folder);
+                }
+                if (m.group(3) != null) {
+                    initRT();
+                } else {
+                    prepareDone(JCOReflectorRuntime.getRTFolder());
+                }
             } else if (string.toLowerCase().equals("-path")) {
                 registerPath(args[++index]);
             } else if (string.toLowerCase().equals("-scopedon")) {
@@ -456,6 +477,18 @@ public class JCOReflector {
      */
     public static boolean initTempRT() {
         return initRT(null);
+    }
+
+    /**
+     * Invoke this method to prepare the JCOBridge runtime in the default folder
+     * ({@link #DEFAULT_RUNTIME_FOLDER}, relative to the working directory) and
+     * initialize it
+     * 
+     * @return true if the runtime was initialized, otherwise see JCOReflector.log
+     *         to check possible error conditions
+     */
+    public static boolean initDefaultRT() {
+        return initRT(DEFAULT_RUNTIME_FOLDER);
     }
 
     /**

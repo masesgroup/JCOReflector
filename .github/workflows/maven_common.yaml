@@ -159,10 +159,30 @@ jobs:
         env:
           JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF8
 
+      # actions/cache stores the paths relative to the workspace: the file must be inside it to be
+      # restored on another OS (a path like ~/.m2 is not restored where expected)
+      - name: Copy the jar of the ${{ inputs.framework }} Maven artifact in the workspace
+        if: ${{ !inputs.publish && inputs.use_run_cache }}
+        shell: pwsh
+        env:
+          FRAMEWORK: ${{ inputs.framework }}
+        run: |
+          $fw = $env:FRAMEWORK
+          $dir = Join-Path $HOME ".m2/repository/com/masesgroup/jcoreflector_$fw"
+          $jar = Get-ChildItem -LiteralPath $dir -Recurse -File -Filter "jcoreflector_$fw-*.jar" |
+            Where-Object { $_.Name -notmatch '-(sources|javadoc)\.jar$' } |
+            Select-Object -First 1
+          if (-not $jar) { throw "Maven artifact jar not found in $dir" }
+          # bin/<framework>/JCOReflector.jar is also the name of the jar made by the CreateJars job: they must never meet
+          if (Test-Path -LiteralPath "bin/$fw/JCOReflector.jar") { throw "bin/$fw/JCOReflector.jar already exists" }
+          Copy-Item -LiteralPath $jar.FullName -Destination "bin/$fw/JCOReflector.jar"
+          Write-Host "Using $($jar.FullName)"
+          Get-Item "bin/$fw/JCOReflector.jar"
+
       - name: Save the ${{ inputs.framework }} Maven artifact in cache
         if: ${{ !inputs.publish && inputs.use_run_cache }}
         uses: actions/cache/save@v6
         with:
           enableCrossOsArchive: true
-          path: ~/.m2/repository/com/masesgroup/jcoreflector_${{ inputs.framework }}
+          path: ./bin/${{ inputs.framework }}/JCOReflector.jar
           key: JCOReflector_${{ github.run_number }}_${{ github.run_attempt }}_maven_${{ inputs.framework }}_${{ github.sha }}

@@ -41,7 +41,7 @@ import java.lang.reflect.*;
 public class JCOReflector {
     static boolean _fallbackOnNativeParse = false;
     static String _scopedOn = "JCOReflector";
-    static String _scopedOnVersion = "2.0.0.0";
+    static String _scopedOnVersion = "2.0.1.0";
     static boolean _isLogging = false;
     static String _loggingFilename = "JCOBridge.log";
     static boolean _useFullname = false;

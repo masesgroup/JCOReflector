@@ -1,0 +1,38 @@
+name: Restore the Maven artifact
+description: >
+  Restores from the run cache the JCOReflector artifact built by maven_common.yaml and
+  copies its jar as bin/<framework>/JCOReflector.jar: the tests use only the Maven artifact,
+  nothing else of the bin folder is available.
+
+inputs:
+  framework:
+    description: 'Framework of the artifact: net462, net10.0 or net11.0'
+    required: true
+
+runs:
+  using: composite
+  steps:
+    - name: Restore the ${{ inputs.framework }} Maven artifact from cache
+      uses: actions/cache/restore@v6
+      with:
+        fail-on-cache-miss: true
+        enableCrossOsArchive: true
+        path: ~/.m2/repository/com/masesgroup/jcoreflector_${{ inputs.framework }}
+        key: JCOReflector_${{ github.run_number }}_${{ github.run_attempt }}_maven_${{ inputs.framework }}_${{ github.sha }}
+
+    - name: Copy the jar of the ${{ inputs.framework }} Maven artifact
+      shell: pwsh
+      env:
+        FRAMEWORK: ${{ inputs.framework }}
+      run: |
+        $fw = $env:FRAMEWORK
+        $dir = Join-Path $HOME ".m2/repository/com/masesgroup/jcoreflector_$fw"
+        $jar = Get-ChildItem -LiteralPath $dir -Recurse -File -Filter "jcoreflector_$fw-*.jar" |
+          Where-Object { $_.Name -notmatch '-(sources|javadoc)\.jar$' } |
+          Select-Object -First 1
+        if (-not $jar) { throw "Maven artifact jar not found in $dir" }
+        $dest = Join-Path (Get-Location) "bin/$fw"
+        New-Item -ItemType Directory -Force -Path $dest | Out-Null
+        Copy-Item -LiteralPath $jar.FullName -Destination (Join-Path $dest 'JCOReflector.jar') -Force
+        Write-Host "Using $($jar.FullName)"
+        Get-ChildItem -LiteralPath $dest

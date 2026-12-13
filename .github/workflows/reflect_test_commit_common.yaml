@@ -387,7 +387,7 @@ jobs:
         run: |
           $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./bin/${{ matrix.framework }} | Out-String).Trim()
           if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
-            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+            throw "Failed JCOReflector -preparert (exit=$LASTEXITCODE, output='$rtDir')"
           }
           "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
@@ -403,7 +403,7 @@ jobs:
       - name: Run Java tests
         env:
           TESTS_LANG: java
-          TESTS_RUNNER: 'java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar;./tests/jvm/java/src/"'
+          TESTS_RUNNER: 'java -cp "${{ env.RT_DIR }}/JCOBridge.jar;./bin/${{ matrix.framework }}/JCOReflector.jar;./tests/jvm/java/src/"'
           FORCE_EXECUTION: ${{ inputs.ForceExecution }}
         run: python .github/workflows/run_jvm_tests.py
 
@@ -519,7 +519,7 @@ jobs:
         run: |
           $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./bin/${{ matrix.framework }} | Out-String).Trim()
           if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
-            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+            throw "Failed JCOReflector -preparert (exit=$LASTEXITCODE, output='$rtDir')"
           }
           "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
@@ -646,7 +646,7 @@ jobs:
         run: |
           $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./bin/${{ matrix.framework }} | Out-String).Trim()
           if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
-            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+            throw "Failed JCOReflector -preparert (exit=$LASTEXITCODE, output='$rtDir')"
           }
           "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
@@ -787,7 +787,7 @@ jobs:
         run: |
           $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./bin/${{ matrix.framework }} | Out-String).Trim()
           if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
-            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+            throw "Failed JCOReflector -preparert (exit=$LASTEXITCODE, output='$rtDir')"
           }
           "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
         
@@ -900,7 +900,7 @@ jobs:
         run: |
           $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./bin/${{ matrix.framework }} | Out-String).Trim()
           if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
-            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+            throw "Failed JCOReflector -preparert (exit=$LASTEXITCODE, output='$rtDir')"
           }
           "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
@@ -911,7 +911,7 @@ jobs:
       - name: Run Java tests
         env:
           TESTS_LANG: java
-          TESTS_RUNNER: 'java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar:./tests/jvm/java/src/"'
+          TESTS_RUNNER: 'java -cp "${{ env.RT_DIR }}/JCOBridge.jar:./bin/${{ matrix.framework }}/JCOReflector.jar:./tests/jvm/java/src/"'
           FORCE_EXECUTION: ${{ inputs.ForceExecution }}
         run: python3 .github/workflows/run_jvm_tests.py
 
@@ -996,7 +996,7 @@ jobs:
         run: |
           $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./bin/${{ matrix.framework }} | Out-String).Trim()
           if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
-            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+            throw "Failed JCOReflector -preparert (exit=$LASTEXITCODE, output='$rtDir')"
           }
           "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
@@ -1088,7 +1088,7 @@ jobs:
         run: |
           $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./bin/${{ matrix.framework }} | Out-String).Trim()
           if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
-            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+            throw "Failed JCOReflector -preparert (exit=$LASTEXITCODE, output='$rtDir')"
           }
           "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
@@ -1193,7 +1193,7 @@ jobs:
         run: |
           $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./bin/${{ matrix.framework }} | Out-String).Trim()
           if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
-            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+            throw "Failed JCOReflector -preparert (exit=$LASTEXITCODE, output='$rtDir')"
           }
           "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
       
@@ -1307,7 +1307,7 @@ jobs:
         run: |
           $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./bin/${{ matrix.framework }} | Out-String).Trim()
           if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
-            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+            throw "Failed JCOReflector -preparert (exit=$LASTEXITCODE, output='$rtDir')"
           }
           "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
@@ -1318,7 +1318,7 @@ jobs:
       - name: Run Java tests
         env:
           TESTS_LANG: java
-          TESTS_RUNNER: 'java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar:./tests/jvm/java/src/"'
+          TESTS_RUNNER: 'java -cp "${{ env.RT_DIR }}/JCOBridge.jar:./bin/${{ matrix.framework }}/JCOReflector.jar:./tests/jvm/java/src/"'
           FORCE_EXECUTION: ${{ inputs.ForceExecution }}
         run: python3 .github/workflows/run_jvm_tests.py
 
@@ -1410,7 +1410,7 @@ jobs:
         run: |
           $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./bin/${{ matrix.framework }} | Out-String).Trim()
           if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
-            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+            throw "Failed JCOReflector -preparert (exit=$LASTEXITCODE, output='$rtDir')"
           }
           "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
@@ -1509,7 +1509,7 @@ jobs:
         run: |
           $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./bin/${{ matrix.framework }} | Out-String).Trim()
           if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
-            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+            throw "Failed JCOReflector -preparert (exit=$LASTEXITCODE, output='$rtDir')"
           }
           "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
@@ -1620,7 +1620,7 @@ jobs:
         run: |
           $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./bin/${{ matrix.framework }} | Out-String).Trim()
           if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
-            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+            throw "Failed JCOReflector -preparert (exit=$LASTEXITCODE, output='$rtDir')"
           }
           "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
      

@@ -16,11 +16,8 @@ JCOReflector is the mirror of JNet: where JNet generates C# bindings for JVM cla
 - [JCOReflectorGUI](https://github.com/masesgroup/JCOReflector): Graphical UI for configuring and running reflection
 
 ## Generated Assemblies
-JCOReflector produces JARs covering most of the .NET Framework / .NET 8/9/10 class library:
-- System (Console, IO, Collections, etc.)
-- Microsoft.ML (ML.NET)
-- Azure SDKs
-- Any custom .NET assembly you reflect
+
+JCOReflector produces JARs for the .NET class library (System, IO, Collections, etc.). Other assemblies, such as NuGet packages (ML.NET, Azure SDK) and third-party or custom DLLs, are not pre-generated: reflect them with JCOReflector, or with NuReflector for NuGet packages.
 
 ## GitHub Repository
 - [JCOReflector](https://github.com/masesgroup/JCOReflector): Source code, issues, releases, and contributions

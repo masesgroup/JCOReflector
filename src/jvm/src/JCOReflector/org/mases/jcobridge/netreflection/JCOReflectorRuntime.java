@@ -37,6 +37,8 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipInputStream;
+import java.net.*;
+import java.lang.reflect.*;
 
 /**
  * Extracts the JCOBridge files embedded in the JCOReflector jar.
@@ -54,12 +56,12 @@ class JCOReflectorRuntime {
 
     public static boolean addToClasspath(File jarFile) {
         try {
-            writeLog(String.format("Adding %s to classpath resolution.", jarFile.toString()));
+            JCOReflector.writeLog(String.format("Adding %s to classpath resolution.", jarFile.toString()));
             String version = System.getProperty("java.version");
             if (version == null)
                 version = System.getProperty("java.runtime.version");
 
-            writeLog(String.format("Runtime version is %s.", (version != null) ? version : "No version identified"));
+            JCOReflector.writeLog(String.format("Runtime version is %s.", (version != null) ? version : "No version identified"));
 
             URL url = jarFile.toURI().toURL();
             if (Integer.parseInt(version.substring(0, version.indexOf('.', 0))) < 9) {
@@ -72,10 +74,10 @@ class JCOReflectorRuntime {
                 URL[] urls = new URL[1];
                 urls[0] = url;
                 ClassLoader loader = new URLClassLoader(urls);
-                return JCOReflectorRuntime.singleLoader("org.mases.jcobridge.JCException", loader);
+                return singleLoader("org.mases.jcobridge.JCException", loader);
             }
         } catch (Exception e) {
-            writeLog(e.toString());
+            JCOReflector.writeLog(e.toString());
             return false;
         }
     }

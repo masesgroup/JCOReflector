@@ -24,6 +24,8 @@
 
 package org.mases.jcobridge.netreflection;
 
+import java.io.*;
+
 /**
  * Main class to manage {@link JCOReflector} features
  */

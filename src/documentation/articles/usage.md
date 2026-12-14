@@ -11,11 +11,11 @@ This article covers the three things needed to work with JCOReflector: using the
 
 JCOReflector publishes one artifact for each .NET flavor, all in the `com.masesgroup` group. They differ only in the artifact id:
 
-| .NET flavor | Artifact id |
-|:---|:---|
-| .NET Framework (Windows only) | [`jcoreflector_net462`](https://central.sonatype.com/artifact/com.masesgroup/jcoreflector_net462) |
-| .NET 10 | [`jcoreflector_net10.0`](https://central.sonatype.com/artifact/com.masesgroup/jcoreflector_net10.0) |
-| .NET 11 | [`jcoreflector_net11.0`](https://central.sonatype.com/artifact/com.masesgroup/jcoreflector_net11.0) |
+| .NET flavor | Artifact id | Maven Central | Javadoc |
+|:---|:---|:--:|:--:|
+| .NET Framework (Windows only) | `jcoreflector_net462` | [![Maven Central](https://img.shields.io/maven-central/v/com.masesgroup/jcoreflector_net462.svg?label=Maven%20Central)](https://central.sonatype.com/artifact/com.masesgroup/jcoreflector_net462) | [![.NET Framework 4.6.2+ Javadoc](https://img.shields.io/badge/Javadoc-view-blue?logo=openjdk&logoColor=white)](https://jcoreflector.masesgroup.com/net462/index.html) |
+| .NET 10 | `jcoreflector_net10.0` | [![Maven Central](https://img.shields.io/maven-central/v/com.masesgroup/jcoreflector_net10.0.svg?label=Maven%20Central)](https://central.sonatype.com/artifact/com.masesgroup/jcoreflector_net10.0) | [![.NET 10 Javadoc](https://img.shields.io/badge/Javadoc-view-blue?logo=openjdk&logoColor=white)](https://jcoreflector.masesgroup.com/net10.0/index.html) |
+| .NET 11 | `jcoreflector_net11.0` | [![Maven Central](https://img.shields.io/maven-central/v/com.masesgroup/jcoreflector_net11.0.svg?label=Maven%20Central)](https://central.sonatype.com/artifact/com.masesgroup/jcoreflector_net11.0) | [![.NET 11 Javadoc](https://img.shields.io/badge/Javadoc-view-blue?logo=openjdk&logoColor=white)](https://jcoreflector.masesgroup.com/net11.0/index.html) |
 
 With Maven, add the dependency for the flavor you want to use:
 
@@ -36,7 +36,7 @@ implementation 'com.masesgroup:jcoreflector_net462:2.0.0.0'
 To work with another framework, change only the artifact id, for example to `jcoreflector_net10.0`. The Java code does not change, as long as the classes it uses exist in the framework you selected.
 
 > [!NOTE]
-> The version shown above is the one published when this article was written. Check the Maven Central page of the artifact for the latest one.
+> The version shown above is the one published when this article was written. The Maven Central badge in the table shows the latest one.
 
 A few things to know:
 
@@ -46,7 +46,10 @@ A few things to know:
 
 ### Using the latest changes (snapshots)
 
-The snapshots of the artifacts are active: the latest changes can be used before the next release by selecting the `SNAPSHOT` version of the artifact, for example `<next-version>-SNAPSHOT` for `jcoreflector_net10.0`. Snapshots are not published on Maven Central: add the snapshot repository to the project.
+The snapshots of the artifacts are active: the latest changes can be used before the next release by selecting the `SNAPSHOT` version of the artifact, for example `2.0.1.0-SNAPSHOT` for `jcoreflector_net10.0`. Snapshots are not published on Maven Central: add the snapshot repository to the project.
+
+> [!NOTE]
+> The current snapshot version is `2.0.1.0-SNAPSHOT`. It follows the version of the project and is updated every time the version changes.
 
 With Maven:
 
@@ -63,7 +66,7 @@ With Maven:
 <dependency>
     <groupId>com.masesgroup</groupId>
     <artifactId>jcoreflector_net10.0</artifactId>
-    <version><next-version>-SNAPSHOT</version>
+    <version>2.0.1.0-SNAPSHOT</version>
 </dependency>
 ```
 
@@ -76,7 +79,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'com.masesgroup:jcoreflector_net10.0:<next-version>-SNAPSHOT'
+    implementation 'com.masesgroup:jcoreflector_net10.0:2.0.1.0-SNAPSHOT'
 }
 ```
 

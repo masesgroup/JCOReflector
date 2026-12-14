@@ -385,9 +385,9 @@ jobs:
       - name: Prepare compilation for ${{ matrix.framework }}
         shell: pwsh
         run: |
-          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./bin/${{ matrix.framework }} | Out-String).Trim()
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparejar ./bin/${{ matrix.framework }} | Out-String).Trim()
           if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
-            throw "Failed JCOReflector -preparert (exit=$LASTEXITCODE, output='$rtDir')"
+            throw "Failed JCOReflector -preparejar (exit=$LASTEXITCODE, output='$rtDir')"
           }
           "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
@@ -517,9 +517,9 @@ jobs:
       - name: Prepare compilation for ${{ matrix.framework }}
         shell: pwsh
         run: |
-          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./bin/${{ matrix.framework }} | Out-String).Trim()
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparejar ./bin/${{ matrix.framework }} | Out-String).Trim()
           if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
-            throw "Failed JCOReflector -preparert (exit=$LASTEXITCODE, output='$rtDir')"
+            throw "Failed JCOReflector -preparejar (exit=$LASTEXITCODE, output='$rtDir')"
           }
           "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
@@ -560,12 +560,11 @@ jobs:
         jdk_vendor: ${{ fromJSON(needs.prepare_matrix_data.outputs.matrix_jdk_vendor) }}
         jdk_version: ${{ fromJSON(needs.prepare_matrix_data.outputs.matrix_jdk_version) }} # only LTS versions
         exclude:
+          # the Kotlin compiler does not run on JDK 8/11
+          - jdk_version: 8
+          - jdk_version: 11
           - os: windows-11-arm
             framework: net462
-          - os: windows-11-arm
-            jdk_version: 8
-          - os: windows-11-arm
-            jdk_version: 11
           - os: windows-11-arm
             jdk_version: 17
           - os: windows-11-arm
@@ -583,16 +582,6 @@ jobs:
           - os: windows-11-arm
             jdk_vendor: temurin
             jdk_version: 25
-          - jdk_vendor: microsoft
-            jdk_version: 8
-          - jdk_vendor: oracle
-            jdk_version: 8
-          - jdk_vendor: oracle
-            jdk_version: 11
-          - jdk_vendor: graalvm
-            jdk_version: 8
-          - jdk_vendor: graalvm
-            jdk_version: 11
 
     runs-on: ${{ matrix.os }}
       
@@ -644,9 +633,9 @@ jobs:
       - name: Prepare compilation for ${{ matrix.framework }}
         shell: pwsh
         run: |
-          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./bin/${{ matrix.framework }} | Out-String).Trim()
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparejar ./bin/${{ matrix.framework }} | Out-String).Trim()
           if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
-            throw "Failed JCOReflector -preparert (exit=$LASTEXITCODE, output='$rtDir')"
+            throw "Failed JCOReflector -preparejar (exit=$LASTEXITCODE, output='$rtDir')"
           }
           "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
@@ -898,9 +887,9 @@ jobs:
       - name: Prepare compilation for ${{ matrix.framework }}
         shell: pwsh
         run: |
-          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./bin/${{ matrix.framework }} | Out-String).Trim()
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparejar ./bin/${{ matrix.framework }} | Out-String).Trim()
           if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
-            throw "Failed JCOReflector -preparert (exit=$LASTEXITCODE, output='$rtDir')"
+            throw "Failed JCOReflector -preparejar (exit=$LASTEXITCODE, output='$rtDir')"
           }
           "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
@@ -994,9 +983,9 @@ jobs:
       - name: Prepare compilation for ${{ matrix.framework }}
         shell: pwsh
         run: |
-          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./bin/${{ matrix.framework }} | Out-String).Trim()
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparejar ./bin/${{ matrix.framework }} | Out-String).Trim()
           if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
-            throw "Failed JCOReflector -preparert (exit=$LASTEXITCODE, output='$rtDir')"
+            throw "Failed JCOReflector -preparejar (exit=$LASTEXITCODE, output='$rtDir')"
           }
           "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
@@ -1034,16 +1023,9 @@ jobs:
         jdk_vendor: ${{ fromJSON(needs.prepare_matrix_data.outputs.matrix_jdk_vendor) }}
         jdk_version: ${{ fromJSON(needs.prepare_matrix_data.outputs.matrix_jdk_version) }} # only LTS versions
         exclude:
-          - jdk_vendor: microsoft
-            jdk_version: 8
-          - jdk_vendor: oracle
-            jdk_version: 8
-          - jdk_vendor: oracle
-            jdk_version: 11
-          - jdk_vendor: graalvm
-            jdk_version: 8
-          - jdk_vendor: graalvm
-            jdk_version: 11
+          # the Kotlin compiler does not run on JDK 8/11
+          - jdk_version: 8
+          - jdk_version: 11
 
     runs-on: ${{ matrix.os }}
 
@@ -1086,9 +1068,9 @@ jobs:
       - name: Prepare compilation for ${{ matrix.framework }}
         shell: pwsh
         run: |
-          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./bin/${{ matrix.framework }} | Out-String).Trim()
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparejar ./bin/${{ matrix.framework }} | Out-String).Trim()
           if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
-            throw "Failed JCOReflector -preparert (exit=$LASTEXITCODE, output='$rtDir')"
+            throw "Failed JCOReflector -preparejar (exit=$LASTEXITCODE, output='$rtDir')"
           }
           "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
@@ -1305,9 +1287,9 @@ jobs:
       - name: Prepare compilation for ${{ matrix.framework }}
         shell: pwsh
         run: |
-          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./bin/${{ matrix.framework }} | Out-String).Trim()
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparejar ./bin/${{ matrix.framework }} | Out-String).Trim()
           if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
-            throw "Failed JCOReflector -preparert (exit=$LASTEXITCODE, output='$rtDir')"
+            throw "Failed JCOReflector -preparejar (exit=$LASTEXITCODE, output='$rtDir')"
           }
           "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
@@ -1408,9 +1390,9 @@ jobs:
       - name: Prepare compilation for ${{ matrix.framework }}
         shell: pwsh
         run: |
-          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./bin/${{ matrix.framework }} | Out-String).Trim()
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparejar ./bin/${{ matrix.framework }} | Out-String).Trim()
           if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
-            throw "Failed JCOReflector -preparert (exit=$LASTEXITCODE, output='$rtDir')"
+            throw "Failed JCOReflector -preparejar (exit=$LASTEXITCODE, output='$rtDir')"
           }
           "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
@@ -1447,18 +1429,9 @@ jobs:
         jdk_vendor: ${{ fromJSON(needs.prepare_matrix_data.outputs.matrix_jdk_vendor) }}
         jdk_version: ${{ fromJSON(needs.prepare_matrix_data.outputs.matrix_jdk_version) }} # only LTS versions
         exclude:
-          - jdk_vendor: temurin
-            jdk_version: 8
-          - jdk_vendor: microsoft
-            jdk_version: 8
-          - jdk_vendor: oracle
-            jdk_version: 8
-          - jdk_vendor: oracle
-            jdk_version: 11
-          - jdk_vendor: graalvm
-            jdk_version: 8
-          - jdk_vendor: graalvm
-            jdk_version: 11
+          # the Kotlin compiler does not run on JDK 8/11
+          - jdk_version: 8
+          - jdk_version: 11
 
     runs-on: ${{ matrix.os }}
 
@@ -1507,9 +1480,9 @@ jobs:
       - name: Prepare compilation for ${{ matrix.framework }}
         shell: pwsh
         run: |
-          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./bin/${{ matrix.framework }} | Out-String).Trim()
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparejar ./bin/${{ matrix.framework }} | Out-String).Trim()
           if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
-            throw "Failed JCOReflector -preparert (exit=$LASTEXITCODE, output='$rtDir')"
+            throw "Failed JCOReflector -preparejar (exit=$LASTEXITCODE, output='$rtDir')"
           }
           "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 

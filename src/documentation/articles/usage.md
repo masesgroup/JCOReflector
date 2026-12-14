@@ -135,6 +135,7 @@ JCOReflector.init(args)
 | `-path <path>` | Adds a search path for the assemblies | `registerPath(path)` |
 | `-scopedon <name>`, `-scopedonversion <version>` | ScopedOn name and version handed to JCOBridge: see the [JCOBridge](https://www.jcobridge.com) documentation | `setScopedOn(name)`, `setScopedOnVersion(version)` |
 | `-prepare...` | Prepares the runtime, see [Preparing the runtime](#preparing-the-runtime) | `initRT(folder)`, `initTempRT()`, `initDefaultRT()` |
+| `-init...` | Deprecated since 2.0.1 | `initRT(folder)`, `initTempRT()` |
 
 The options are processed in the order they are given. `-logfilename`, `-instancebyassembly` and `-path` have effect only before the runtime initializes, and are silently ignored afterwards. A `-prepare...` option ends the process (except the `andrun` variants), so the other options must come before it.
 

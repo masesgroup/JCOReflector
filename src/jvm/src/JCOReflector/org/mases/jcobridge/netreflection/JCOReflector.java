@@ -427,6 +427,9 @@ public class JCOReflector {
                 setInstanceByAssembly(true);
             } else if (string.toLowerCase().equals("-logfilename")) {
                 setLogFilename(args[++index]);
+            } else if (string.toLowerCase().equals("-initrt") || string.toLowerCase().equals("-inittemprt")) {
+                System.err.println("JCOReflector: option deprecated; use -prepare... instead");
+                System.exit(2);
             } else if (string.toLowerCase().startsWith("-prepare")) {
                 java.util.regex.Matcher m = PREPARE_OPTION.matcher(string.toLowerCase());
                 if (!m.matches() || (m.group(3) != null && m.group(2).equals("jar"))) {

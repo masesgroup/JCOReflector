@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.yourpackage</groupId>
+    <artifactId>your-artifact</artifactId>
+    <version>1.0.0-SNAPSHOT</version>
+
+    <!--
+      The JCOReflector artifact embeds the JCOBridge runtime as nested files that the JVM cannot load
+      from the classpath. Two steps, as described in the "Preparing the runtime" section of the docs:
+
+        1. mvn exec:exec@prepare-jar      once: extracts JCOBridge.jar into ./jcobridge
+        2. mvn compile exec:exec@run      builds and runs YourMainClass: its first run also extracts
+                                          the runtime into ./runtime (-preparedefaultrtandrun)
+
+      After step 1 the profile "jcobridge-prepared" is activated by the existence of the extracted
+      jar and puts it on the compile classpath. Run step 1 again when the version of the
+      JCOReflector artifact changes.
+    -->
+
+    <properties>
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <jcoreflector.version>2.0.1.0-SNAPSHOT</jcoreflector.version>
+    </properties>
+
+    <!-- Needed only for a SNAPSHOT version: remove it when using a released version -->
+    <repositories>
+        <repository>
+            <id>central-snapshots</id>
+            <url>https://central.sonatype.com/repository/maven-snapshots/</url>
+            <releases><enabled>false</enabled></releases>
+            <snapshots><enabled>true</enabled></snapshots>
+        </repository>
+    </repositories>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.masesgroup</groupId>
+            <artifactId>jcoreflector_net10.0</artifactId>
+            <version>${jcoreflector.version}</version>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <!-- Builds the Maven dependency classpath string into ${maven.runtime.classpath} -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-dependency-plugin</artifactId>
+                <version>3.8.1</version>
+                <executions>
+                    <execution>
+                        <id>build-classpath</id>
+                        <phase>validate</phase>
+                        <goals>
+                            <goal>build-classpath</goal>
+                        </goals>
+                        <configuration>
+                            <outputProperty>maven.runtime.classpath</outputProperty>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+
+            <!--
+              Both executions have no phase: they run only when requested (mvn exec:exec@id).
+              They fork a JVM: the "-prepare..." options end the process with System.exit, which
+              would stop Maven if they were run in its own JVM (exec:java).
+            -->
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>exec-maven-plugin</artifactId>
+                <version>3.5.0</version>
+                <executions>
+                    <!-- Step 1: extracts the embedded JCOBridge.jar; it prints the folder and exits -->
+                    <execution>
+                        <id>prepare-jar</id>
+                        <goals>
+                            <goal>exec</goal>
+                        </goals>
+                        <configuration>
+                            <executable>java</executable>
+                            <arguments>
+                                <argument>-cp</argument>
+                                <classpath/>
+                                <argument>org.mases.jcobridge.netreflection.JCOReflector</argument>
+                                <argument>-preparejar</argument>
+                                <argument>${project.basedir}/jcobridge</argument>
+                            </arguments>
+                        </configuration>
+                    </execution>
+
+                    <!-- Step 2: runs YOUR main class, which calls JCOReflector.init(args): -->
+                    <!-- -preparedefaultrtandrun extracts the runtime into ./runtime and goes on -->
+                    <execution>
+                        <id>run</id>
+                        <goals>
+                            <goal>exec</goal>
+                        </goals>
+                        <configuration>
+                            <executable>java</executable>
+                            <arguments>
+                                <argument>-cp</argument>
+                                <argument>${project.build.outputDirectory}${path.separator}${maven.runtime.classpath}${path.separator}${project.basedir}/runtime/JCOBridge.jar</argument>
+                                <argument>com.yourpackage.YourMainClass</argument>
+                                <argument>-preparedefaultrtandrun</argument>
+                            </arguments>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
+
+    <profiles>
+        <!--
+          Active only when step 1 has already extracted the jar (a profile is evaluated when Maven
+          starts, so the jar cannot be created and used in the same build). The system scope
+          dependency is part of the compile classpath.
+          Maven warns about system paths inside the project: it is expected.
+        -->
+        <profile>
+            <id>jcobridge-prepared</id>
+            <activation>
+                <file>
+                    <exists>${basedir}/jcobridge/JCOBridge.jar</exists>
+                </file>
+            </activation>
+            <dependencies>
+                <dependency>
+                    <groupId>JCOBridge</groupId>
+                    <artifactId>JCOBridge</artifactId>
+                    <version>prepared</version>
+                    <scope>system</scope>
+                    <systemPath>${project.basedir}/jcobridge/JCOBridge.jar</systemPath>
+                </dependency>
+            </dependencies>
+        </profile>
+    </profiles>
+</project>

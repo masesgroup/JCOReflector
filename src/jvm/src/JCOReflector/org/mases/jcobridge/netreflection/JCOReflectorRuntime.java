@@ -52,6 +52,34 @@ import java.util.zip.ZipInputStream;
 class JCOReflectorRuntime {
     static String _runtimeFolder = null;
 
+    public static boolean addToClasspath(File jarFile) {
+        try {
+            writeLog(String.format("Adding %s to classpath resolution.", jarFile.toString()));
+            String version = System.getProperty("java.version");
+            if (version == null)
+                version = System.getProperty("java.runtime.version");
+
+            writeLog(String.format("Runtime version is %s.", (version != null) ? version : "No version identified"));
+
+            URL url = jarFile.toURI().toURL();
+            if (Integer.parseInt(version.substring(0, version.indexOf('.', 0))) < 9) {
+                URLClassLoader classLoader = (URLClassLoader) ClassLoader.getSystemClassLoader();
+                Method method = URLClassLoader.class.getDeclaredMethod("addURL", URL.class);
+                method.setAccessible(true);
+                method.invoke(classLoader, url);
+                return true;
+            } else {
+                URL[] urls = new URL[1];
+                urls[0] = url;
+                ClassLoader loader = new URLClassLoader(urls);
+                return JCOReflectorRuntime.singleLoader("org.mases.jcobridge.JCException", loader);
+            }
+        } catch (Exception e) {
+            writeLog(e.toString());
+            return false;
+        }
+    }
+
     /**
      * Extracts JCOBridge.jar (the JCOBridge classes) to the folder.
      * 

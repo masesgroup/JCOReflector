@@ -26,15 +26,6 @@ package org.mases.jcobridge.netreflection;
 
 import org.mases.jcobridge.JCOBridge;
 
-import java.util.zip.ZipEntry;
-import java.util.zip.ZipInputStream;
-import java.net.*;
-import java.nio.file.Files;
-import java.nio.file.Path;
-import java.nio.file.Paths;
-import java.io.*;
-import java.lang.reflect.*;
-
 /**
  * Main class to manage {@link JCOReflector} features
  */
@@ -358,34 +349,6 @@ public class JCOReflector {
         }
     }
 
-    static boolean addToClasspath(File jarFile) {
-        try {
-            writeLog(String.format("Adding %s to classpath resolution.", jarFile.toString()));
-            String version = System.getProperty("java.version");
-            if (version == null)
-                version = System.getProperty("java.runtime.version");
-
-            writeLog(String.format("Runtime version is %s.", (version != null) ? version : "No version identified"));
-
-            URL url = jarFile.toURI().toURL();
-            if (Integer.parseInt(version.substring(0, version.indexOf('.', 0))) < 9) {
-                URLClassLoader classLoader = (URLClassLoader) ClassLoader.getSystemClassLoader();
-                Method method = URLClassLoader.class.getDeclaredMethod("addURL", URL.class);
-                method.setAccessible(true);
-                method.invoke(classLoader, url);
-                return true;
-            } else {
-                URL[] urls = new URL[1];
-                urls[0] = url;
-                ClassLoader loader = new URLClassLoader(urls);
-                return JCOReflectorRuntime.singleLoader("org.mases.jcobridge.JCException", loader);
-            }
-        } catch (Exception e) {
-            writeLog(e.toString());
-            return false;
-        }
-    }
-
     /**
      * Command-line entry point, to prepare the runtime without writing any code, e.g.
      * {@code java -cp JCOReflector.jar org.mases.jcobridge.netreflection.JCOReflector -preparert <folder>}
@@ -427,9 +390,16 @@ public class JCOReflector {
                 setInstanceByAssembly(true);
             } else if (string.toLowerCase().equals("-logfilename")) {
                 setLogFilename(args[++index]);
-            } else if (string.toLowerCase().equals("-initrt") || string.toLowerCase().equals("-inittemprt")) {
-                System.err.println("JCOReflector: option deprecated; use -prepare... instead");
-                System.exit(2);
+            } else if (string.toLowerCase().equals("-initrt")) {
+                // kept for backward compatibility: same as -preparertandrun <folder>
+                if (index + 1 >= args.length) {
+                    System.err.println("JCOReflector: option " + string + " requires a folder");
+                    System.exit(2);
+                }
+                initRT(args[++index]);
+            } else if (string.toLowerCase().equals("-inittemprt")) {
+                // kept for backward compatibility: same as -preparetemprtandrun
+                initTempRT();
             } else if (string.toLowerCase().startsWith("-prepare")) {
                 java.util.regex.Matcher m = PREPARE_OPTION.matcher(string.toLowerCase());
                 if (!m.matches() || (m.group(3) != null && m.group(2).equals("jar"))) {

@@ -32,8 +32,8 @@ If applicable, add screenshots to help explain your problem.
      - Version: [e.g. 22.04]
  - .NET
    - [ ] .NET Framework
-   - [ ] .NET 8
-   - [ ] .NET 9
+   - [ ] .NET 10
+   - [ ] .NET 11
  - JVM
    - [ ] Oracle - Version: [e.g. 11]
    - [ ] GraalVM - Version: [e.g. 11]

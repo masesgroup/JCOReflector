@@ -24,6 +24,7 @@
 
 package org.mases.jcobridge.netreflection;
 
+import org.mases.jcobridge.JCOBridge;
 import java.io.*;
 
 /**

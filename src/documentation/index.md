@@ -393,6 +393,9 @@ The folder [src/jvm/src](/src/jvm/src) contains all reflected classes generated 
 |:---:	|:---:	|:---:	|
 |![FrameworkStatistic](https://docs.google.com/spreadsheets/d/e/2PACX-1vTe94B4KWTddOWDnIHGRkHHPq23g_oPzZUfmVU3ls1lEUwNQmG_T4Zi7xCCNkb0RMqkT8LblRNW7aT9/pubchart?oid=935306611&format=image) | ![Net10Statistic](https://docs.google.com/spreadsheets/d/e/2PACX-1vTe94B4KWTddOWDnIHGRkHHPq23g_oPzZUfmVU3ls1lEUwNQmG_T4Zi7xCCNkb0RMqkT8LblRNW7aT9/pubchart?oid=1926760119&format=image)| ![Net11Statistic](https://docs.google.com/spreadsheets/d/e/2PACX-1vTe94B4KWTddOWDnIHGRkHHPq23g_oPzZUfmVU3ls1lEUwNQmG_T4Zi7xCCNkb0RMqkT8LblRNW7aT9/pubchart?oid=54021714&format=image)|
 
+> [!NOTE]
+> The snapshots of the artifacts are active: the latest changes can be used before the next release by selecting the `SNAPSHOT` version of the artifact. See [Using JCOReflector](articles/usage.md#using-the-latest-changes-snapshots).
+
 ## Runtime engine
 
 JCOReflector uses [JCOBridge](https://www.jcobridge.com), and its [features](https://www.jcobridge.com/features/), to obtain many benefits:

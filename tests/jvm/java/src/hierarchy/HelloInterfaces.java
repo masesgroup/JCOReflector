@@ -32,7 +32,7 @@ import system.collections.*;
 
 public class HelloInterfaces {
     public static void main(String[] args) {
-        JCOReflector.setCommandLineArgs(args);
+        JCOReflector.init(args);
         try {
             //Create and populate a sorted array
             SortedList sr = new SortedList();

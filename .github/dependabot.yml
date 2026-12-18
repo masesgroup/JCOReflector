@@ -19,3 +19,19 @@ updates:
     directory: "/"
     schedule:
       interval: weekly
+
+  # base POMs embedded in JCOReflectorEngine and used by the tool to generate the published POMs
+  - package-ecosystem: maven
+    directories:
+      - "/src/net/engine/POMJCOReflector"
+      - "/src/net/engine/POMExtension"
+    schedule:
+      interval: weekly
+    groups:
+      maven-plugins:
+        patterns:
+          - "*"
+    ignore:
+      # placeholders replaced by the tool: not real artifacts
+      - dependency-name: "com.masesgroup:*"
+      - dependency-name: "JCOBridge:JCOBridge"

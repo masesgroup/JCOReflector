@@ -34,7 +34,7 @@ import system.timers.Timer;
 
 public class HelloNETEvent {
     public static void main(String[] args) {
-        JCOReflector.setCommandLineArgs(args);
+        JCOReflector.init(args);
         try (Timer timer = new Timer();) {
             TimerElapsed elapsed = new TimerElapsed();
 

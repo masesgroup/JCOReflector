@@ -49,7 +49,7 @@
       (assert-missing equatable "Equals" IJCOBridgeReflected))))
 
 (defn -main [& args]
-  (JCOReflector/setCommandLineArgs (into-array String args))
+  (JCOReflector/init (into-array String args))
   (try
     (test-equals-generic-rename-on-equality-comparer)
     (Console/WriteLine "Exiting with success")

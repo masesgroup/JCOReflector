@@ -42,6 +42,9 @@ jobs:
 
       - run: (Get-Content ${{ github.workspace }}\src\jvm\src\JCOReflector\org\mases\jcobridge\netreflection\JCOReflector.java).Replace('_scopedOnVersion = "${{ inputs.CurrentVersion }}.0";', '_scopedOnVersion = "${{ inputs.NewVersion }}.0";') | Set-Content ${{ github.workspace }}\src\jvm\src\JCOReflector\org\mases\jcobridge\netreflection\JCOReflector.java
 
+      # only the snapshot version: the examples with the released version must not change
+      - run: (Get-Content ${{ github.workspace }}\src\documentation\articles\usage.md).Replace('${{ inputs.CurrentVersion }}.0-SNAPSHOT', '${{ inputs.NewVersion }}.0-SNAPSHOT') | Set-Content ${{ github.workspace }}\src\documentation\articles\usage.md
+
       - name: Request a PR to commit changes
         uses: peter-evans/create-pull-request@v8
         with:

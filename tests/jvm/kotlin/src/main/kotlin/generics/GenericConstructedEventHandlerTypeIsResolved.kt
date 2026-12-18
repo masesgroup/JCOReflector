@@ -37,7 +37,7 @@ object GenericConstructedEventHandlerTypeIsResolved {
     @Throws(Throwable::class)
     @JvmStatic
     fun main(args: Array<kotlin.String>) {
-        JCOReflector.setCommandLineArgs(args)
+        JCOReflector.init(args)
         try {
             testGenericConstructedEventHandlerTypeIsResolved()
             Console.WriteLine("Exiting with success")

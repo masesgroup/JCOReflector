@@ -38,7 +38,7 @@
           (throw (AssertionError. (str name " is a ref struct and must not be exported"))))))))
 
 (defn -main [& args]
-  (JCOReflector/setCommandLineArgs (into-array String args))
+  (JCOReflector/init (into-array String args))
   (try
     (test-generic-ref-struct-types-are-not-exported)
     (Console/WriteLine "Exiting with success")

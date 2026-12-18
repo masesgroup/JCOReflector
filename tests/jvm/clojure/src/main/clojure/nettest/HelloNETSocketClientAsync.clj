@@ -104,7 +104,7 @@
       (Console/WriteLine (.getMessage e)))))
 
 (defn -main [& args]
-  (JCOReflector/setCommandLineArgs (into-array String args))
+  (JCOReflector/init (into-array String args))
   (try
     (reset! connectDone (ManualResetEvent. false))
     (reset! sendDone (ManualResetEvent. false))

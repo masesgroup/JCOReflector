@@ -30,7 +30,7 @@
    :main true))
 
 (defn -main [& args]
-  (JCOReflector/setCommandLineArgs (into-array String args))
+  (JCOReflector/init (into-array String args))
   (try
     (let [fileinputname  "input.txt"
           fileoutputname "output.txt"

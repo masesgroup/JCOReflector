@@ -42,7 +42,7 @@ import system.collections.objectmodel.*;
 public class GenericExceptionExposesBoundType {
 
     public static void main(String[] args) throws Throwable {
-        JCOReflector.setCommandLineArgs(args);
+        JCOReflector.init(args);
         try {
             testGenericExceptionExposesBoundType();
             Console.WriteLine("Exiting with success");

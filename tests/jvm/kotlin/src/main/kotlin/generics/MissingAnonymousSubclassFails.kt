@@ -44,7 +44,7 @@ object MissingAnonymousSubclassFails {
     @Throws(Throwable::class)
     @JvmStatic
     fun main(args: Array<kotlin.String>) {
-        JCOReflector.setCommandLineArgs(args)
+        JCOReflector.init(args)
         try {
             testMissingAnonymousSubclassFails()
             Console.WriteLine("Exiting with success")

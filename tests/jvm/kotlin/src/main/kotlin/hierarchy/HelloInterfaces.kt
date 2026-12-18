@@ -33,7 +33,7 @@ import system.collections.SortedList
 object HelloInterfaces {
     @JvmStatic
     fun main(args: Array<String>) {
-        JCOReflector.setCommandLineArgs(args)
+        JCOReflector.init(args)
         try {
             //Create and populate a sorted array
             val sr = SortedList()

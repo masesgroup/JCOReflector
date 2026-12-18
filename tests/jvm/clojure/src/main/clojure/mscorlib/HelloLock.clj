@@ -29,7 +29,7 @@
    :main true))
 
 (defn -main [& args]
-  (JCOReflector/setCommandLineArgs (into-array String args))
+  (JCOReflector/init (into-array String args))
   (try
     (let [object     (system.Object.)
           lockTaken  (AtomicBoolean. false)]

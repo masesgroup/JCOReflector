@@ -18,45 +18,45 @@
 # -----------------------------------------------------------------------------
 
 # --- generics ----------------------------------------------------------------
-generics.GenericAlternateEqualityComparerIsReflected
-generics.GenericCastToGenericTypes
-generics.GenericConstructedEventHandlerTypeIsResolved
-generics.GenericClosedEventHandlerTypeIsResolved
-generics.GenericClosedTypeArgumentsAreResolved
-generics.GenericInheritedInterfaceMethodsAreConsistent
-generics.GenericExceptionTypeArgumentStaysRaw
-generics.GenericRefStructTypesAreNotExported
-generics.GenericConstructedReturnTypeIsResolved
-generics.GenericNestedConstructedArgumentsAreResolved
-generics.GenericConstructedPropertyTypeIsResolved
-generics.GenericConstructedParameterTypeInConstructor
-generics.GenericConstructedParameterTypeIsResolved
-generics.AnonymousSubclassConstruction
-generics.EqualsGenericRenameOnEqualityComparer
-generics.GenericCollectionAddAndGet
-generics.GenericComparisonDelegateSortsAList
-generics.GenericDictionaryWithTwoTypeArguments
-generics.GenericExceptionExposesBoundType
-generics.MissingAnonymousSubclassFails
-generics.RemoveByKeyRenameOnKeyedCollection
+generics.GenericAlternateEqualityComparerIsReflected -preparedefaultrtandrun
+generics.GenericCastToGenericTypes -preparedefaultrtandrun
+generics.GenericConstructedEventHandlerTypeIsResolved -preparedefaultrtandrun
+generics.GenericClosedEventHandlerTypeIsResolved -preparedefaultrtandrun
+generics.GenericClosedTypeArgumentsAreResolved -preparedefaultrtandrun
+generics.GenericInheritedInterfaceMethodsAreConsistent -preparedefaultrtandrun
+generics.GenericExceptionTypeArgumentStaysRaw -preparedefaultrtandrun
+generics.GenericRefStructTypesAreNotExported -preparedefaultrtandrun
+generics.GenericConstructedReturnTypeIsResolved -preparedefaultrtandrun
+generics.GenericNestedConstructedArgumentsAreResolved -preparedefaultrtandrun
+generics.GenericConstructedPropertyTypeIsResolved -preparedefaultrtandrun
+generics.GenericConstructedParameterTypeInConstructor -preparedefaultrtandrun
+generics.GenericConstructedParameterTypeIsResolved -preparedefaultrtandrun
+generics.AnonymousSubclassConstruction -preparedefaultrtandrun
+generics.EqualsGenericRenameOnEqualityComparer -preparedefaultrtandrun
+generics.GenericCollectionAddAndGet -preparedefaultrtandrun
+generics.GenericComparisonDelegateSortsAList -preparedefaultrtandrun
+generics.GenericDictionaryWithTwoTypeArguments -preparedefaultrtandrun
+generics.GenericExceptionExposesBoundType -preparedefaultrtandrun
+generics.MissingAnonymousSubclassFails -preparedefaultrtandrun
+generics.RemoveByKeyRenameOnKeyedCollection -preparedefaultrtandrun
 
 # --- hierarchy / mscorlib ----------------------------------------------------
-hierarchy.HelloHierarchy
-hierarchy.HelloInterfaces
-mscorlib.HelloLock
-mscorlib.HelloNET
-mscorlib.HelloNETEvent
-mscorlib.HelloIterator
+hierarchy.HelloHierarchy -preparedefaultrtandrun
+hierarchy.HelloInterfaces -preparedefaultrtandrun
+mscorlib.HelloLock -preparedefaultrtandrun
+mscorlib.HelloNET -preparedefaultrtandrun
+mscorlib.HelloNETEvent -preparedefaultrtandrun
+mscorlib.HelloIterator -preparedefaultrtandrun
 
 # --- nettest: Java on Linux/macOS needs '-server 127.0.0.1' ------------------
-[java,windows]  nettest.HelloNETSocket
-[java,!windows] nettest.HelloNETSocket -server 127.0.0.1
-[!java]         nettest.HelloNETSocket
+[java,windows]  nettest.HelloNETSocket -preparedefaultrtandrun
+[java,!windows] nettest.HelloNETSocket -server 127.0.0.1 -preparedefaultrtandrun
+[!java]         nettest.HelloNETSocket -preparedefaultrtandrun
 
-[java,windows]  nettest.HelloNETSocket -async
-[java,!windows] nettest.HelloNETSocket -async -server 127.0.0.1
-[!java]         nettest.HelloNETSocket -async
+[java,windows]  nettest.HelloNETSocket -async -preparedefaultrtandrun
+[java,!windows] nettest.HelloNETSocket -async -server 127.0.0.1 -preparedefaultrtandrun
+[!java]         nettest.HelloNETSocket -async -preparedefaultrtandrun
 
 # --- refout ------------------------------------------------------------------
-refout.HelloRefOutBase
-refout.HelloRefOut
+refout.HelloRefOutBase -preparedefaultrtandrun
+refout.HelloRefOut -preparedefaultrtandrun

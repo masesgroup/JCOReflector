@@ -35,7 +35,7 @@
       (throw (AssertionError. "Expected a non-null List_1 instance")))))
 
 (defn -main [& args]
-  (JCOReflector/setCommandLineArgs (into-array String args))
+  (JCOReflector/init (into-array String args))
   (try
     (test-anonymous-subclass-construction)
     (Console/WriteLine "Exiting with success")

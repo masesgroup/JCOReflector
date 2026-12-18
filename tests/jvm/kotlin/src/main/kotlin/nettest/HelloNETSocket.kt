@@ -43,7 +43,7 @@ object HelloNETSocket {
     )
     @JvmStatic
     fun main(args: Array<String>) {
-        JCOReflector.setCommandLineArgs(args)
+        JCOReflector.init(args)
         var x = 0
         while (x < args.size) {
             val arg = args[x]

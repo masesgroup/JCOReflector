@@ -44,7 +44,7 @@ object GenericExceptionExposesBoundType {
     @Throws(Throwable::class)
     @JvmStatic
     fun main(args: Array<kotlin.String>) {
-        JCOReflector.setCommandLineArgs(args)
+        JCOReflector.init(args)
         try {
             testGenericExceptionExposesBoundType()
             Console.WriteLine("Exiting with success")

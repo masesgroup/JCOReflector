@@ -46,7 +46,7 @@ object GenericCollectionAddAndGet {
     @Throws(Throwable::class)
     @JvmStatic
     fun main(args: Array<kotlin.String>) {
-        JCOReflector.setCommandLineArgs(args)
+        JCOReflector.init(args)
         try {
             testGenericCollectionAddAndGet()
             Console.WriteLine("Exiting with success")

@@ -43,7 +43,7 @@ object GenericClosedTypeArgumentsAreResolved {
 
   @throws[Throwable]
   def main(args: Array[String]): Unit = {
-    JCOReflector.setCommandLineArgs(args)
+    JCOReflector.init(args)
     try {
       testGenericClosedTypeArgumentsAreResolved()
       Console.WriteLine("Exiting with success")

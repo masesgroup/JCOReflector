@@ -33,7 +33,7 @@ import system.text._
 
 object HelloHierarchy {
   def main(args: scala.Array[String]): Unit = {
-    JCOReflector.setCommandLineArgs(args)
+    JCOReflector.init(args)
     try {
       val fileinputname = "input.txt"
       val fileoutputname = "output.txt"

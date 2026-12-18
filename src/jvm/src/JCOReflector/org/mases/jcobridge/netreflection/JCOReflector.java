@@ -25,15 +25,7 @@
 package org.mases.jcobridge.netreflection;
 
 import org.mases.jcobridge.JCOBridge;
-
-import java.util.zip.ZipEntry;
-import java.util.zip.ZipInputStream;
-import java.net.*;
-import java.nio.file.Files;
-import java.nio.file.Path;
-import java.nio.file.Paths;
 import java.io.*;
-import java.lang.reflect.*;
 
 /**
  * Main class to manage {@link JCOReflector} features
@@ -42,7 +34,6 @@ public class JCOReflector {
     static boolean _fallbackOnNativeParse = false;
     static String _scopedOn = "JCOReflector";
     static String _scopedOnVersion = "2.0.1.0";
-    static String _runtimeFolder = null;
     static boolean _isLogging = false;
     static String _loggingFilename = "JCOBridge.log";
     static boolean _useFullname = false;
@@ -52,16 +43,25 @@ public class JCOReflector {
     static boolean _initialized = false;
     static String[] _commandLineArgs = new String[0];
     static Object global_bw_lock = new Object();
+    /**
+     * Default folder of the runtime, relative to the working directory
+     */
+    public static final String DEFAULT_RUNTIME_FOLDER = "runtime";
+
+    // -prepare[default|temp](rt|jar|rtjar)[andrun]:
+    // without default/temp a folder follows, default is DEFAULT_RUNTIME_FOLDER, temp is a temporary folder
+    static final java.util.regex.Pattern PREPARE_OPTION = java.util.regex.Pattern
+            .compile("-prepare(default|temp)?(rtjar|rt|jar)(andrun)?");
     static BufferedWriter global_bw = getWriter();
 
     static BufferedWriter getWriter() {
         try {
             return new BufferedWriter(new FileWriter("JCOReflector.log"));
         } catch (IOException e) {
-            e.printStackTrace();
-            System.exit(1);
+            // e.g. read-only current folder: the log is disabled, the process must go on
+            System.err.println("JCOReflector: unable to create JCOReflector.log, logging is disabled: " + e);
+            return null;
         }
-        return null;
     }
 
     /**
@@ -338,6 +338,8 @@ public class JCOReflector {
     }
 
     static void writeLog(BufferedWriter bw, String msg) {
+        if (bw == null)
+            return;
         try {
             bw.write(msg);
             bw.newLine();
@@ -348,118 +350,28 @@ public class JCOReflector {
         }
     }
 
-    static void unzip(String zipFilePath, String destDirectory) throws IOException {
-        writeLog(String.format("Extracting %s", zipFilePath));
-        File destDir = new File(destDirectory);
-        if (!destDir.exists()) {
-            destDir.mkdir();
-        }
-        try (ZipInputStream zipIn = new ZipInputStream(new FileInputStream(zipFilePath))) {
-            ZipEntry entry = zipIn.getNextEntry();
-            while (entry != null) {
-                String filePath = destDirectory + File.separator + entry.getName();
-                if (!entry.isDirectory()) {
-                    extractFile(zipIn, filePath);
-                    if (!System.getProperty("os.name").contains("Windows")) {
-                        try {
-                            Runtime.getRuntime().exec(new String[] { "chmod", "755", filePath }).waitFor();
-                        } catch (Throwable e) {
-                            writeLog(e);
-                        }
-                    }
-                } else {
-                    File dir = new File(filePath);
-                    dir.mkdirs();
-                }
-                zipIn.closeEntry();
-                entry = zipIn.getNextEntry();
-            }
-        }
+    /**
+     * Command-line entry point, to prepare the runtime without writing any code, e.g.
+     * {@code java -cp JCOReflector.jar org.mases.jcobridge.netreflection.JCOReflector -preparert <folder>}
+     * prints the folder and exits.
+     * 
+     * @param args command-line arguments, see {@link #init(String[])}
+     */
+    public static void main(String[] args) {
+        init(args);
     }
 
-    static void extractFile(ZipInputStream zipIn, String filePath) throws IOException {
-        final int BUFFER_SIZE = 4096;
-        try (BufferedOutputStream bos = new BufferedOutputStream(new FileOutputStream(filePath))) {
-            byte[] bytesIn = new byte[BUFFER_SIZE];
-            int read = 0;
-            while ((read = zipIn.read(bytesIn)) != -1) {
-                bos.write(bytesIn, 0, read);
-            }
+    /**
+     * Ends a "prepare" command-line option: only the folder goes to the standard output (so
+     * it can be captured by a script), the exit code is 0 only if the preparation succeeded.
+     */
+    private static void prepareDone(String folder) {
+        if (folder == null) {
+            System.err.println("JCOReflector: runtime preparation failed, see JCOReflector.log");
+            System.exit(1);
         }
-    }
-
-    static String extractAndReturnPath(String pathToJar) {
-        final String containerFileName = "JCOBridge.zip";
-        try {
-            Path tmpPath = (pathToJar == null) ? Files.createTempDirectory(JCOReflector.class.getName())
-                    : Paths.get(pathToJar);
-            String targetFolder = tmpPath.toString();
-            writeLog(String.format("Destination folder is %s", targetFolder));
-            File extractedLibFile = new File(targetFolder, containerFileName);
-            // Extract file into the current directory
-            try (InputStream reader = JCOReflector.class.getResourceAsStream(containerFileName);
-                    FileOutputStream writer = new FileOutputStream(extractedLibFile);) {
-                if (reader == null) {
-                    writeLog("Missing embedded JCOBridge resource. "
-                            + "If available will be used the JCOBridge.jar in the classpath."
-                            + "If not available the application will fail with some exceptions.");
-                    return null;
-                }
-                byte[] buffer = new byte[1024];
-                int bytesRead = 0;
-                while ((bytesRead = reader.read(buffer)) != -1) {
-                    writer.write(buffer, 0, bytesRead);
-                }
-            }
-            unzip(extractedLibFile.toString(), targetFolder);
-            return targetFolder;
-        } catch (IOException e) {
-            writeLog(e.toString());
-            return null;
-        }
-    }
-
-    static boolean singleLoader(String className, ClassLoader loader) throws ClassNotFoundException {
-        Class clazz = Class.forName(className, true, loader);
-        if (clazz == null) {
-            writeLog(String.format("Unable to find %s in %s", className, loader.toString()));
-        } else {
-            String loadPath = clazz.getClassLoader().getResource(className.replace(".", "/") + ".class").getFile();
-            writeLog(String.format("%s loaded from %s", className, loadPath));
-        }
-        return true;
-    }
-
-    static boolean addToClasspath(File jarFile) {
-        try {
-            writeLog(String.format("Adding %s to classpath resolution.", jarFile.toString()));
-            String version = System.getProperty("java.version");
-            if (version == null)
-                version = System.getProperty("java.runtime.version");
-
-            writeLog(String.format("Runtime version is %s.", (version != null) ? version : "No version identified"));
-
-            URL url = jarFile.toURI().toURL();
-            if (Integer.parseInt(version.substring(0, version.indexOf('.', 0))) < 9) {
-                URLClassLoader classLoader = (URLClassLoader) ClassLoader.getSystemClassLoader();
-                Method method = URLClassLoader.class.getDeclaredMethod("addURL", URL.class);
-                method.setAccessible(true);
-                method.invoke(classLoader, url);
-                return true;
-            } else {
-                URL[] urls = new URL[1];
-                urls[0] = url;
-                ClassLoader loader = new URLClassLoader(urls);
-                return singleLoader("org.mases.jcobridge.JCException", loader);
-            }
-        } catch (Exception e) {
-            writeLog(e.toString());
-            return false;
-        }
-    }
-
-    static String getRTFolder() {
-        return _runtimeFolder;
+        System.out.println(folder);
+        System.exit(0);
     }
 
     /**
@@ -480,9 +392,47 @@ public class JCOReflector {
             } else if (string.toLowerCase().equals("-logfilename")) {
                 setLogFilename(args[++index]);
             } else if (string.toLowerCase().equals("-initrt")) {
+                // kept for backward compatibility: same as -preparertandrun <folder>
+                if (index + 1 >= args.length) {
+                    System.err.println("JCOReflector: option " + string + " requires a folder");
+                    System.exit(2);
+                }
                 initRT(args[++index]);
             } else if (string.toLowerCase().equals("-inittemprt")) {
+                // kept for backward compatibility: same as -preparetemprtandrun
                 initTempRT();
+            } else if (string.toLowerCase().startsWith("-prepare")) {
+                java.util.regex.Matcher m = PREPARE_OPTION.matcher(string.toLowerCase());
+                if (!m.matches() || (m.group(3) != null && m.group(2).equals("jar"))) {
+                    System.err.println("JCOReflector: unknown option " + string);
+                    System.exit(2);
+                }
+                String mode = m.group(1);
+                String folder = null; // null: temporary folder
+                if (mode == null) {
+                    if (index + 1 >= args.length) {
+                        System.err.println("JCOReflector: option " + string + " requires a folder");
+                        System.exit(2);
+                    }
+                    folder = args[++index];
+                } else if (mode.equals("default")) {
+                    folder = DEFAULT_RUNTIME_FOLDER;
+                } else if (m.group(2).equals("rtjar")) {
+                    System.err.println("JCOReflector: " + string + " would use two different temporary folders, "
+                            + "use the default folder or specify one");
+                    System.exit(2);
+                }
+                if (m.group(2).contains("rt")) {
+                    JCOReflectorRuntime.prepareRT(folder);
+                }
+                if (m.group(2).contains("jar")) {
+                    JCOReflectorRuntime.prepareJAR(folder);
+                }
+                if (m.group(3) != null) {
+                    initRT();
+                } else {
+                    prepareDone(JCOReflectorRuntime.getRTFolder());
+                }
             } else if (string.toLowerCase().equals("-path")) {
                 registerPath(args[++index]);
             } else if (string.toLowerCase().equals("-scopedon")) {
@@ -504,21 +454,55 @@ public class JCOReflector {
     }
 
     /**
-     * Invoke this method to initialize JCOBridge runtime to a user defined folder
+     * Invoke this method to prepare the JCOBridge runtime in the default folder
+     * ({@link #DEFAULT_RUNTIME_FOLDER}, relative to the working directory) and
+     * initialize it
      * 
-     * @param pathToUse The user defined path used for JCOBridge runtime
+     * @return true if the runtime was initialized, otherwise see JCOReflector.log
+     *         to check possible error conditions
+     */
+    public static boolean initDefaultRT() {
+        return initRT(DEFAULT_RUNTIME_FOLDER);
+    }
+
+    /**
+     * Invoke this method to prepare the JCOBridge runtime in a user defined folder
+     * and initialize it
+     * 
+     * @param pathToUse The user defined path used for JCOBridge runtime, null for a
+     *                  temporary folder
      * 
      * @return true if the runtime was initialized, otherwise see JCOReflector.log
      *         to check possible error conditions
      */
     public static boolean initRT(String pathToUse) {
-        writeLog("Initialize RT to %s", pathToUse != null ? pathToUse : "Temporary folder");
-        // try extract from resources
-        _runtimeFolder = extractAndReturnPath(pathToUse);
-        if (JCOReflector.getRTFolder() != null && JCOReflector.getRTFolder() != "") {
-            writeLog("Setting RT folder to %s", _runtimeFolder);
-            org.mases.jcobridge.JCOBridge.setNativePath(_runtimeFolder);
+        JCOReflectorRuntime.prepareRT(pathToUse);
+        return initRT();
+    }
+
+    /**
+     * Invoke this method to initialize JCOBridge runtime from the folder previously
+     * prepared (see the prepare command-line options).
+     * <p>
+     * JCOBridge.jar must already be in the classpath: on Java 9 or later a jar cannot be
+     * added to the classpath of a running application.
+     * 
+     * @return true if the runtime was initialized, otherwise see JCOReflector.log
+     *         to check possible error conditions
+     */
+    public static boolean initRT() {
+        String s = JCOReflectorRuntime.getRTFolder();
+        if (s == null || s.isEmpty()) {
+            writeLog("Runtime folder not prepared: nothing to initialize");
+            return false;
         }
-        return _runtimeFolder != null;
+        writeLog("Setting RT folder to %s", s);
+        try {
+            org.mases.jcobridge.JCOBridge.setNativePath(s);
+        } catch (NoClassDefFoundError e) {
+            writeLog("JCOBridge classes not found: add %s%sJCOBridge.jar to the classpath", s, File.separator);
+            return false;
+        }
+        return true;
     }
 }

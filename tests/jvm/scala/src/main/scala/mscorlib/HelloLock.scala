@@ -31,7 +31,7 @@ import java.util.concurrent.atomic.AtomicBoolean
 
 object HelloLock {
   def main(args: Array[String]): Unit = {
-    JCOReflector.setCommandLineArgs(args)
+    JCOReflector.init(args)
     try {
       val obj = new system.Object
       val lockTaken = new AtomicBoolean(false)

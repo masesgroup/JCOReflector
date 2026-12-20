@@ -39,7 +39,8 @@
     "resource": [
       {
         "files": [
-          "images/**"
+          "images/**",
+          "scripts/**"
         ]
       },
       {

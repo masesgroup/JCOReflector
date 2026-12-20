@@ -101,20 +101,28 @@
 <tr>
 <th style="text-align: left;">.NET flavor</th>
 <th style="text-align: left;">Artifact id</th>
+<th style="text-align: center;">Maven Central</th>
+<th style="text-align: center;">Javadoc</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td style="text-align: left;">.NET Framework (Windows only)</td>
-<td style="text-align: left;"><a href="https://central.sonatype.com/artifact/com.masesgroup/jcoreflector_net462"><code>jcoreflector_net462</code></a></td>
+<td style="text-align: left;"><code>jcoreflector_net462</code></td>
+<td style="text-align: center;"><a href="https://central.sonatype.com/artifact/com.masesgroup/jcoreflector_net462"><img src="https://img.shields.io/maven-central/v/com.masesgroup/jcoreflector_net462.svg?label=Maven%20Central" alt="Maven Central"></a></td>
+<td style="text-align: center;"><a href="https://jcoreflector.masesgroup.com/net462/index.html"><img src="https://img.shields.io/badge/Javadoc-view-blue?logo=openjdk&amp;logoColor=white" alt=".NET Framework 4.6.2+ Javadoc"></a></td>
 </tr>
 <tr>
 <td style="text-align: left;">.NET 10</td>
-<td style="text-align: left;"><a href="https://central.sonatype.com/artifact/com.masesgroup/jcoreflector_net10.0"><code>jcoreflector_net10.0</code></a></td>
+<td style="text-align: left;"><code>jcoreflector_net10.0</code></td>
+<td style="text-align: center;"><a href="https://central.sonatype.com/artifact/com.masesgroup/jcoreflector_net10.0"><img src="https://img.shields.io/maven-central/v/com.masesgroup/jcoreflector_net10.0.svg?label=Maven%20Central" alt="Maven Central"></a></td>
+<td style="text-align: center;"><a href="https://jcoreflector.masesgroup.com/net10.0/index.html"><img src="https://img.shields.io/badge/Javadoc-view-blue?logo=openjdk&amp;logoColor=white" alt=".NET 10 Javadoc"></a></td>
 </tr>
 <tr>
 <td style="text-align: left;">.NET 11</td>
-<td style="text-align: left;"><a href="https://central.sonatype.com/artifact/com.masesgroup/jcoreflector_net11.0"><code>jcoreflector_net11.0</code></a></td>
+<td style="text-align: left;"><code>jcoreflector_net11.0</code></td>
+<td style="text-align: center;"><a href="https://central.sonatype.com/artifact/com.masesgroup/jcoreflector_net11.0"><img src="https://img.shields.io/maven-central/v/com.masesgroup/jcoreflector_net11.0.svg?label=Maven%20Central" alt="Maven Central"></a></td>
+<td style="text-align: center;"><a href="https://jcoreflector.masesgroup.com/net11.0/index.html"><img src="https://img.shields.io/badge/Javadoc-view-blue?logo=openjdk&amp;logoColor=white" alt=".NET 11 Javadoc"></a></td>
 </tr>
 </tbody>
 </table>
@@ -131,14 +139,51 @@
 <p>To work with another framework, change only the artifact id, for example to <code>jcoreflector_net10.0</code>. The Java code does not change, as long as the classes it uses exist in the framework you selected.</p>
 <div class="NOTE">
 <h5>Note</h5>
-<p>The version shown above is the one published when this article was written. Check the Maven Central page of the artifact for the latest one.</p>
+<p>The version shown above is the one published when this article was written. The Maven Central badge in the table shows the latest one.</p>
 </div>
 <p>A few things to know:</p>
 <ul>
-<li>The artifacts embed the JCOBridge runtime, so JCOBridge does not have to be added as a separate dependency.</li>
-<li>The minimum Java version is Java , and a .NET runtime matching the artifact must be available on the machine. See the project README for the full list of supported versions.</li>
+<li>The artifacts embed the JCOBridge runtime (<code>JCOBridge.jar</code> and the native libraries) as resources, so JCOBridge does not have to be added as a separate dependency. The JVM cannot load a jar nested in another jar, so the runtime must be extracted once and <code>JCOBridge.jar</code> added to the classpath: see <a href="#preparing-the-runtime">Preparing the runtime</a>.</li>
+<li>The minimum Java version is Java 8, and a .NET runtime matching the artifact must be available on the machine. See the project README for the full list of supported versions.</li>
 <li>JCOBridge has its own licensing, independent of the MIT license of JCOReflector: <a href="https://www.jcobridge.com">JCOBridge 2.6.*</a> can be used for free without any obligations. A commercial license must be purchased — or the software uninstalled — if you derive direct or indirect income from its usage.</li>
 </ul>
+<h3 id="using-the-latest-changes-snapshots">Using the latest changes (snapshots)</h3>
+<p>The snapshots of the artifacts are active: the latest changes can be used before the next release by selecting the <code>SNAPSHOT</code> version of the artifact, for example <code>2.0.1.0-SNAPSHOT</code> for <code>jcoreflector_net10.0</code>. Snapshots are not published on Maven Central: add the snapshot repository to the project.</p>
+<div class="NOTE">
+<h5>Note</h5>
+<p>The current snapshot version is <code>2.0.1.0-SNAPSHOT</code>. It follows the version of the project and is updated every time the version changes.</p>
+</div>
+<p>With Maven:</p>
+<pre><code class="lang-xml">&lt;repositories&gt;
+    &lt;repository&gt;
+        &lt;id&gt;central-snapshots&lt;/id&gt;
+        &lt;url&gt;https://central.sonatype.com/repository/maven-snapshots/&lt;/url&gt;
+        &lt;releases&gt;&lt;enabled&gt;false&lt;/enabled&gt;&lt;/releases&gt;
+        &lt;snapshots&gt;&lt;enabled&gt;true&lt;/enabled&gt;&lt;/snapshots&gt;
+    &lt;/repository&gt;
+&lt;/repositories&gt;
+
+&lt;dependency&gt;
+    &lt;groupId&gt;com.masesgroup&lt;/groupId&gt;
+    &lt;artifactId&gt;jcoreflector_net10.0&lt;/artifactId&gt;
+    &lt;version&gt;2.0.1.0-SNAPSHOT&lt;/version&gt;
+&lt;/dependency&gt;
+</code></pre>
+<p>and with Gradle:</p>
+<pre><code class="lang-groovy">repositories {
+    mavenCentral()
+    maven { url 'https://central.sonatype.com/repository/maven-snapshots/' }
+}
+
+dependencies {
+    implementation 'com.masesgroup:jcoreflector_net10.0:2.0.1.0-SNAPSHOT'
+}
+</code></pre>
+<p>The available snapshot versions are listed in the <code>maven-metadata.xml</code> file of the artifact in the snapshot repository.</p>
+<div class="WARNING">
+<h5>Warning</h5>
+<p>A snapshot can change at any time and it is not meant for production use.</p>
+</div>
 <h2 id="initializing-the-runtime">Initializing the runtime</h2>
 <p>All the examples of the project start with the same call:</p>
 <pre><code class="lang-java">import org.mases.jcobridge.netreflection.JCOReflector;
@@ -146,20 +191,75 @@ import system.Console;
 
 public class Hello {
     public static void main(String[] args) throws Throwable {
-        JCOReflector.setCommandLineArgs(args);
+        JCOReflector.init(args);
         Console.WriteLine(&quot;Hello from .NET&quot;);
     }
 }
 </code></pre>
-<p>No explicit initialization of the runtime is needed. JCOReflector starts everything the first time a reflected class is used: at that moment it initializes JCOBridge, which loads the CLR in the same process, and then serves every following request.</p>
-<p><code>setCommandLineArgs</code> only stores the command-line arguments of the application. They are handed to JCOBridge when the runtime initializes, so the call must come before the first use of a reflected class; once the runtime is initialized, the call is silently ignored. The call is optional: without it JCOBridge receives no arguments.</p>
+<p>Once the runtime files are available (see <a href="#preparing-the-runtime">Preparing the runtime</a>), no other initialization is needed. JCOReflector starts everything the first time a reflected class is used: at that moment it initializes JCOBridge, which loads the CLR in the same process, and then serves every following request.</p>
+<p><code>init</code> stores the command-line arguments of the application, which are handed to JCOBridge when the runtime initializes, and applies the options it recognizes (see below). The call must come before the first use of a reflected class; once the runtime is initialized, the arguments are silently ignored. The call is optional: without it JCOBridge receives no arguments. <code>setCommandLineArgs(args)</code> only stores the arguments, without interpreting any option.</p>
 <p>The same call is used in the other JVM languages:</p>
-<pre><code class="lang-scala">JCOReflector.setCommandLineArgs(args)
+<pre><code class="lang-scala">JCOReflector.init(args)
 </code></pre>
-<pre><code class="lang-kotlin">JCOReflector.setCommandLineArgs(args)
+<pre><code class="lang-kotlin">JCOReflector.init(args)
 </code></pre>
-<pre><code class="lang-clojure">(JCOReflector/setCommandLineArgs (into-array String args))
+<pre><code class="lang-clojure">(JCOReflector/init (into-array String args))
 </code></pre>
+<h3 id="command-line-options">Command-line options</h3>
+<p><code>init</code> interprets the following options and leaves the other arguments to the application. Each one has an equivalent setting that can be applied from code:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Option</th>
+<th style="text-align: left;">Effect</th>
+<th style="text-align: left;">Equivalent setting</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>-debug</code></td>
+<td style="text-align: left;">Enables the flag that reports debug information</td>
+<td style="text-align: left;"><code>setDebug(true)</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>-logging</code></td>
+<td style="text-align: left;">Enables the logging mechanism</td>
+<td style="text-align: left;"><code>setLogging(true)</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>-logfilename &lt;file&gt;</code></td>
+<td style="text-align: left;">Name of the file used by the logging mechanism (<code>JCOBridge.log</code> by default)</td>
+<td style="text-align: left;"><code>setLogFilename(file)</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>-instancebyassembly</code></td>
+<td style="text-align: left;">Creates a bridge instance for each assembly instead of a single global one</td>
+<td style="text-align: left;"><code>setInstanceByAssembly(true)</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>-path &lt;path&gt;</code></td>
+<td style="text-align: left;">Adds a search path for the assemblies</td>
+<td style="text-align: left;"><code>registerPath(path)</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>-scopedon &lt;name&gt;</code>, <code>-scopedonversion &lt;version&gt;</code></td>
+<td style="text-align: left;">ScopedOn name and version handed to JCOBridge: see the <a href="https://www.jcobridge.com">JCOBridge</a> documentation</td>
+<td style="text-align: left;"><code>setScopedOn(name)</code>, <code>setScopedOnVersion(version)</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>-prepare...</code></td>
+<td style="text-align: left;">Prepares the runtime, see <a href="#preparing-the-runtime">Preparing the runtime</a></td>
+<td style="text-align: left;"><code>initRT(folder)</code>, <code>initTempRT()</code>, <code>initDefaultRT()</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>-init...</code></td>
+<td style="text-align: left;">Deprecated since 2.0.1</td>
+<td style="text-align: left;"><code>initRT(folder)</code>, <code>initTempRT()</code></td>
+</tr>
+</tbody>
+</table>
+<p>The options are processed in the order they are given. <code>-logfilename</code>, <code>-instancebyassembly</code> and <code>-path</code> have effect only before the runtime initializes, and are silently ignored afterwards. A <code>-prepare...</code> option ends the process (except the <code>andrun</code> variants), so the other options must come before it.</p>
+<p>The options are meant for the applications that pass their arguments to <code>init</code>: the flags are applied to the process that will use the reflected classes. When <code>JCOReflector</code> is started directly as the main class, the process ends right after the options are processed, so only the <code>-prepare...</code> ones have a visible effect.</p>
 <h3 id="other-settings">Other settings</h3>
 <p><code>JCOReflector</code> offers a few more static settings. Some of them can be applied only before the runtime initializes, and are silently ignored afterwards:</p>
 <table>
@@ -212,6 +312,232 @@ public class Hello {
 </tbody>
 </table>
 <p>JCOReflector writes its own messages to a <code>JCOReflector.log</code> file, created in the working directory of the application.</p>
+<h2 id="preparing-the-runtime">Preparing the runtime</h2>
+<div class="NOTE">
+<h5>Note</h5>
+<p>The <code>-prepare...</code> options and the <code>initDefaultRT</code> method are not available in version 2.0.0.0: use a <a href="#using-the-latest-changes-snapshots">snapshot</a> until the next release.</p>
+</div>
+<p>The JCOBridge runtime is embedded in the artifact as a set of files (<code>JCOBridge.jar</code>, native libraries, ...). They must be extracted to a folder, and <code>JCOBridge.jar</code> must be in the classpath when the application starts. This is done in two steps.</p>
+<h3 id="step-1-prepare-the-runtime">Step 1: prepare the runtime</h3>
+<p>Run it once, with the JCOReflector jar only:</p>
+<pre><code>java -cp jcoreflector_net10.0-2.0.0.0.jar org.mases.jcobridge.netreflection.JCOReflector -preparedefaultrt
+</code></pre>
+<p>The command extracts the runtime into the <code>runtime</code> folder of the working directory, prints the absolute path of the folder (and nothing else) and exits. The exit code is 0 only if the runtime is ready, so the output can be captured by a script:</p>
+<pre><code class="lang-bash">RT_DIR=$(java -cp jcoreflector_net10.0-2.0.0.0.jar org.mases.jcobridge.netreflection.JCOReflector -preparedefaultrt)
+</code></pre>
+<pre><code class="lang-powershell">$rtDir = (&amp; java -cp jcoreflector_net10.0-2.0.0.0.jar org.mases.jcobridge.netreflection.JCOReflector -preparedefaultrt | Out-String).Trim()
+if ($LASTEXITCODE -ne 0 -or -not $rtDir) { throw &quot;JCOReflector -preparedefaultrt failed&quot; }
+</code></pre>
+<p>The option has the form <code>-prepare[default|temp](rt|jar|rtjar)[andrun]</code>:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Part</th>
+<th style="text-align: left;">Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><em>(nothing)</em></td>
+<td style="text-align: left;">The folder follows as the next argument: <code>-preparert &lt;folder&gt;</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>default</code></td>
+<td style="text-align: left;">The <code>runtime</code> folder of the working directory</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>temp</code></td>
+<td style="text-align: left;">A new temporary folder (not with <code>rtjar</code>)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>rt</code></td>
+<td style="text-align: left;">The whole runtime: <code>JCOBridge.jar</code> and the native libraries</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>jar</code></td>
+<td style="text-align: left;">Only <code>JCOBridge.jar</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>rtjar</code></td>
+<td style="text-align: left;">Both, in the same folder</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>andrun</code></td>
+<td style="text-align: left;">After the preparation the process continues and initializes the runtime (only with <code>rt</code>): <code>JCOBridge.jar</code> must already be in the classpath</td>
+</tr>
+</tbody>
+</table>
+<p>The preparation can be repeated: if the folder already contains the runtime of the same artifact nothing is written; if it contains the runtime of another version only the files extracted by the previous run are replaced, and the other files of the folder are never touched.</p>
+<div class="NOTE">
+<h5>Note</h5>
+<p>A <code>-prepare...</code> option given to <code>init</code> ends with the process exit, except for the <code>andrun</code> variants.</p>
+</div>
+<h3 id="step-2-run-the-application">Step 2: run the application</h3>
+<p>Add <code>JCOBridge.jar</code> of the prepared folder to the classpath (<code>;</code> instead of <code>:</code> on Windows):</p>
+<pre><code>java -cp &quot;app.jar:jcoreflector_net10.0-2.0.0.0.jar:runtime/JCOBridge.jar&quot; Hello
+</code></pre>
+<p>The same classpath is needed to compile the sources that use the reflected classes:</p>
+<pre><code>javac -cp &quot;jcoreflector_net10.0-2.0.0.0.jar:$RT_DIR/JCOBridge.jar&quot; Hello.java
+</code></pre>
+<p>The runtime can also be prepared from code, when <code>JCOBridge.jar</code> is already in the classpath: <code>JCOReflector.initDefaultRT()</code>, <code>JCOReflector.initTempRT()</code> and <code>JCOReflector.initRT(folder)</code> prepare the runtime and initialize it. They return <code>false</code> if the preparation fails (see <code>JCOReflector.log</code>).</p>
+<h3 id="maven-projects">Maven projects</h3>
+<p>In a Maven project the two steps are two executions of the <code>exec-maven-plugin</code>, both run on request (they have no phase, so the build does not run them), and <code>JCOBridge.jar</code> is added to the compile classpath by a profile that is active only when the jar has already been extracted:</p>
+<ol>
+<li><code>mvn exec:exec@prepare-jar</code> extracts <code>JCOBridge.jar</code> into the <code>jcobridge</code> folder of the project, once;</li>
+<li><code>mvn compile exec:exec@run</code> compiles the project, with <code>JCOBridge.jar</code> in the classpath, and runs the main class with <code>-preparedefaultrtandrun</code>: its first run extracts the runtime into the <code>runtime</code> folder.</li>
+</ol>
+<p>The preparation runs in a forked JVM (<code>exec:exec</code>, not <code>exec:java</code>) because the <code>-prepare...</code> options end the process. A profile is evaluated when Maven starts, so the jar cannot be extracted and used in the same build: run step 1 again when the version of the JCOReflector artifact changes. The main class is yours, and it calls <code>JCOReflector.init(args)</code>:</p>
+<pre><code class="lang-java">package com.yourpackage;
+
+import org.mases.jcobridge.netreflection.JCOReflector;
+import system.Console;
+
+public class YourMainClass {
+    public static void main(String[] args) throws Throwable {
+        JCOReflector.init(args);
+        Console.WriteLine(&quot;Hello from .NET&quot;);
+    }
+}
+</code></pre>
+<p>This is the <code>pom.xml</code> of the project:</p>
+<pre><code class="lang-xml">&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;project xmlns=&quot;http://maven.apache.org/POM/4.0.0&quot;
+         xmlns:xsi=&quot;http://www.w3.org/2001/XMLSchema-instance&quot;
+         xsi:schemaLocation=&quot;http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd&quot;&gt;
+    &lt;modelVersion&gt;4.0.0&lt;/modelVersion&gt;
+
+    &lt;groupId&gt;com.yourpackage&lt;/groupId&gt;
+    &lt;artifactId&gt;your-artifact&lt;/artifactId&gt;
+    &lt;version&gt;1.0.0-SNAPSHOT&lt;/version&gt;
+
+
+    &lt;properties&gt;
+        &lt;maven.compiler.source&gt;17&lt;/maven.compiler.source&gt;
+        &lt;maven.compiler.target&gt;17&lt;/maven.compiler.target&gt;
+        &lt;project.build.sourceEncoding&gt;UTF-8&lt;/project.build.sourceEncoding&gt;
+        &lt;jcoreflector.version&gt;2.0.1.0-SNAPSHOT&lt;/jcoreflector.version&gt;
+    &lt;/properties&gt;
+
+    &lt;!-- Needed only for a SNAPSHOT version: remove it when using a released version --&gt;
+    &lt;repositories&gt;
+        &lt;repository&gt;
+            &lt;id&gt;central-snapshots&lt;/id&gt;
+            &lt;url&gt;https://central.sonatype.com/repository/maven-snapshots/&lt;/url&gt;
+            &lt;releases&gt;&lt;enabled&gt;false&lt;/enabled&gt;&lt;/releases&gt;
+            &lt;snapshots&gt;&lt;enabled&gt;true&lt;/enabled&gt;&lt;/snapshots&gt;
+        &lt;/repository&gt;
+    &lt;/repositories&gt;
+
+    &lt;dependencies&gt;
+        &lt;dependency&gt;
+            &lt;groupId&gt;com.masesgroup&lt;/groupId&gt;
+            &lt;artifactId&gt;jcoreflector_net10.0&lt;/artifactId&gt;
+            &lt;version&gt;${jcoreflector.version}&lt;/version&gt;
+        &lt;/dependency&gt;
+    &lt;/dependencies&gt;
+
+    &lt;build&gt;
+        &lt;plugins&gt;
+            &lt;!-- Builds the Maven dependency classpath string into ${maven.runtime.classpath} --&gt;
+            &lt;plugin&gt;
+                &lt;groupId&gt;org.apache.maven.plugins&lt;/groupId&gt;
+                &lt;artifactId&gt;maven-dependency-plugin&lt;/artifactId&gt;
+                &lt;version&gt;3.8.1&lt;/version&gt;
+                &lt;executions&gt;
+                    &lt;execution&gt;
+                        &lt;id&gt;build-classpath&lt;/id&gt;
+                        &lt;phase&gt;validate&lt;/phase&gt;
+                        &lt;goals&gt;
+                            &lt;goal&gt;build-classpath&lt;/goal&gt;
+                        &lt;/goals&gt;
+                        &lt;configuration&gt;
+                            &lt;outputProperty&gt;maven.runtime.classpath&lt;/outputProperty&gt;
+                        &lt;/configuration&gt;
+                    &lt;/execution&gt;
+                &lt;/executions&gt;
+            &lt;/plugin&gt;
+
+            &lt;!--
+              Both executions have no phase: they run only when requested (mvn exec:exec@id).
+              They fork a JVM: the &quot;-prepare...&quot; options end the process with System.exit, which
+              would stop Maven if they were run in its own JVM (exec:java).
+            --&gt;
+            &lt;plugin&gt;
+                &lt;groupId&gt;org.codehaus.mojo&lt;/groupId&gt;
+                &lt;artifactId&gt;exec-maven-plugin&lt;/artifactId&gt;
+                &lt;version&gt;3.5.0&lt;/version&gt;
+                &lt;executions&gt;
+                    &lt;!-- Step 1: extracts the embedded JCOBridge.jar; it prints the folder and exits --&gt;
+                    &lt;execution&gt;
+                        &lt;id&gt;prepare-jar&lt;/id&gt;
+                        &lt;goals&gt;
+                            &lt;goal&gt;exec&lt;/goal&gt;
+                        &lt;/goals&gt;
+                        &lt;configuration&gt;
+                            &lt;executable&gt;java&lt;/executable&gt;
+                            &lt;arguments&gt;
+                                &lt;argument&gt;-cp&lt;/argument&gt;
+                                &lt;classpath/&gt;
+                                &lt;argument&gt;org.mases.jcobridge.netreflection.JCOReflector&lt;/argument&gt;
+                                &lt;argument&gt;-preparejar&lt;/argument&gt;
+                                &lt;argument&gt;${project.basedir}/jcobridge&lt;/argument&gt;
+                            &lt;/arguments&gt;
+                        &lt;/configuration&gt;
+                    &lt;/execution&gt;
+
+                    &lt;!-- Step 2: runs YOUR main class, which calls JCOReflector.init(args): --&gt;
+                    &lt;!-- -preparedefaultrtandrun extracts the runtime into ./runtime and goes on --&gt;
+                    &lt;execution&gt;
+                        &lt;id&gt;run&lt;/id&gt;
+                        &lt;goals&gt;
+                            &lt;goal&gt;exec&lt;/goal&gt;
+                        &lt;/goals&gt;
+                        &lt;configuration&gt;
+                            &lt;executable&gt;java&lt;/executable&gt;
+                            &lt;arguments&gt;
+                                &lt;argument&gt;-cp&lt;/argument&gt;
+                                &lt;argument&gt;${project.build.outputDirectory}${path.separator}${maven.runtime.classpath}${path.separator}${project.basedir}/runtime/JCOBridge.jar&lt;/argument&gt;
+                                &lt;argument&gt;com.yourpackage.YourMainClass&lt;/argument&gt;
+                                &lt;argument&gt;-preparedefaultrtandrun&lt;/argument&gt;
+                            &lt;/arguments&gt;
+                        &lt;/configuration&gt;
+                    &lt;/execution&gt;
+                &lt;/executions&gt;
+            &lt;/plugin&gt;
+        &lt;/plugins&gt;
+    &lt;/build&gt;
+
+    &lt;profiles&gt;
+        &lt;!--
+          Active only when step 1 has already extracted the jar (a profile is evaluated when Maven
+          starts, so the jar cannot be created and used in the same build). The system scope
+          dependency is part of the compile classpath.
+          Maven warns about system paths inside the project: it is expected.
+        --&gt;
+        &lt;profile&gt;
+            &lt;id&gt;jcobridge-prepared&lt;/id&gt;
+            &lt;activation&gt;
+                &lt;file&gt;
+                    &lt;exists&gt;${basedir}/jcobridge/JCOBridge.jar&lt;/exists&gt;
+                &lt;/file&gt;
+            &lt;/activation&gt;
+            &lt;dependencies&gt;
+                &lt;dependency&gt;
+                    &lt;groupId&gt;JCOBridge&lt;/groupId&gt;
+                    &lt;artifactId&gt;JCOBridge&lt;/artifactId&gt;
+                    &lt;version&gt;prepared&lt;/version&gt;
+                    &lt;scope&gt;system&lt;/scope&gt;
+                    &lt;systemPath&gt;${project.basedir}/jcobridge/JCOBridge.jar&lt;/systemPath&gt;
+                &lt;/dependency&gt;
+            &lt;/dependencies&gt;
+        &lt;/profile&gt;
+    &lt;/profiles&gt;
+&lt;/project&gt;
+</code></pre>
+<div class="NOTE">
+<h5>Note</h5>
+<p>Maven warns about the system path inside the project directory: it is expected. Add <code>jcobridge/</code>, <code>runtime/</code> and <code>JCOReflector.log</code> to the files ignored by the version control.</p>
+</div>
 <h2 id="reflecting-assemblies-with-the-jcoreflector-tool">Reflecting assemblies with the JCOReflector tool</h2>
 <p>The published artifacts are produced by the reflection tool, and the same tool can reflect other assemblies or other framework versions.</p>
 <h3 id="getting-the-tool">Getting the tool</h3>
@@ -223,7 +549,7 @@ public class Hello {
 <blockquote>
 <p>dotnet build JCOReflector\JCOReflectorCLI.sln</p>
 </blockquote>
-<p>Within the folder bin you will find four subfolders:</p>
+<p>Within the folder bin you will find three subfolders:</p>
 <ul>
 <li><strong>net462</strong> (available only on Windows platform)</li>
 <li><strong>net10.0</strong> (available on .NET 10 supported platforms)</li>
@@ -280,7 +606,7 @@ public class Hello {
 </table>
 <p>The stages work on the same source folder (<code>src/jvm</code>), so the output of one is the input of the next. The <code>win19</code> files are the Windows variants, with backslash paths and the location of the JDK on the CI runner; the <code>linux</code> ones use forward slashes and a relative <code>jdk</code> folder. When running a job on your machine, adapt these paths to your environment.</p>
 <h4 id="reflect">Reflect</h4>
-<p>The reflect job lists the assemblies to start from and the generator options. This is the one for .NET 10 (.NET 11 one differ only in the assembly version):</p>
+<p>The reflect job lists the assemblies to start from and the generator options. This is the one for .NET 10 (the .NET 11 one differs only in the assembly version):</p>
 <pre><code class="lang-xml">&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;
 &lt;ReflectorEventArgs xmlns:xsd=&quot;http://www.w3.org/2001/XMLSchema&quot; xmlns:xsi=&quot;http://www.w3.org/2001/XMLSchema-instance&quot;&gt;
   &lt;LogLevel&gt;Error&lt;/LogLevel&gt;

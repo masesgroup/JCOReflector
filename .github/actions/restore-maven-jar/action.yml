@@ -1,0 +1,40 @@
+name: Restore the Maven artifact
+description: >
+  Restores from the run cache the JCOReflector artifact built by maven_common.yaml as
+  bin/<framework>/JCOReflector.jar: the tests use only the Maven artifact, nothing else of the
+  bin folder is available.
+
+inputs:
+  framework:
+    description: 'Framework of the artifact: net462, net10.0 or net11.0'
+    required: true
+
+runs:
+  using: composite
+  steps:
+    # bin/<framework>/JCOReflector.jar is also the name of the jar made by the CreateJars job:
+    # if it is already there, the test would not use only the Maven artifact
+    - name: Check that no other JCOReflector jar is present
+      shell: pwsh
+      env:
+        FRAMEWORK: ${{ inputs.framework }}
+      run: |
+        $jar = "bin/$($env:FRAMEWORK)/JCOReflector.jar"
+        if (Test-Path -LiteralPath $jar) { throw "$jar already exists: the tests must use only the Maven artifact" }
+
+    - name: Restore the ${{ inputs.framework }} Maven artifact from cache
+      uses: actions/cache/restore@v6
+      with:
+        fail-on-cache-miss: true
+        enableCrossOsArchive: true
+        path: ./bin/${{ inputs.framework }}/JCOReflector.jar
+        key: JCOReflector_${{ github.run_number }}_${{ github.run_attempt }}_maven_${{ inputs.framework }}_${{ github.sha }}
+
+    - name: Check the ${{ inputs.framework }} Maven artifact
+      shell: pwsh
+      env:
+        FRAMEWORK: ${{ inputs.framework }}
+      run: |
+        $jar = "bin/$($env:FRAMEWORK)/JCOReflector.jar"
+        if (-not (Test-Path -LiteralPath $jar)) { throw "Maven artifact not found: $jar" }
+        Get-Item -LiteralPath $jar

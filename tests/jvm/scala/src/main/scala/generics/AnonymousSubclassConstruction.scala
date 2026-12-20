@@ -43,7 +43,7 @@ import system.collections.objectmodel._
 object AnonymousSubclassConstruction {
   @throws[Throwable]
   def main(args: Array[String]): Unit = {
-    JCOReflector.setCommandLineArgs(args)
+    JCOReflector.init(args)
     try {
       testAnonymousSubclassConstruction()
       Console.WriteLine("Exiting with success")

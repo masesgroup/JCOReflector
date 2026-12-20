@@ -41,7 +41,7 @@ public class HelloNETSocket {
     public static void main(String[] args)
             throws ArgumentNullException, InvalidOperationException, SecurityException, Throwable {
 
-        JCOReflector.setCommandLineArgs(args);
+        JCOReflector.init(args);
         try {
             for (int x = 0; x < args.length; x++) {
                 String arg = args[x];

@@ -53,7 +53,7 @@ import system.collections.objectmodel._
 object GenericComparisonDelegateSortsAList {
   @throws[Throwable]
   def main(args: Array[String]): Unit = {
-    JCOReflector.setCommandLineArgs(args)
+    JCOReflector.init(args)
     try {
       testGenericComparisonDelegateSortsAList()
       testNativeTypesInGenericMembers()

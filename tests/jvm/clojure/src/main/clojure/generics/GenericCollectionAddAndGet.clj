@@ -46,7 +46,7 @@
         (throw (AssertionError. "Fetched element differs from the added on"))))))
 
 (defn -main [& args]
-  (JCOReflector/setCommandLineArgs (into-array String args))
+  (JCOReflector/init (into-array String args))
   (try
     (test-generic-collection-add-and-get)
     (Console/WriteLine "Exiting with success")

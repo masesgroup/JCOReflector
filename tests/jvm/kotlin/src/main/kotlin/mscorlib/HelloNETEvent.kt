@@ -32,7 +32,7 @@ import system.timers.Timer
 object HelloNETEvent {
     @JvmStatic
     fun main(args: Array<String>) {
-        JCOReflector.setCommandLineArgs(args)
+        JCOReflector.init(args)
         try {
             Timer().use { timer ->
                 val elapsed = TimerElapsed()

@@ -41,7 +41,7 @@ object HelloNETSocket {
   @throws[SecurityException]
   @throws[Throwable]
   def main(args: Array[String]): Unit = {
-    JCOReflector.setCommandLineArgs(args)
+    JCOReflector.init(args)
     try {
         var x = 0
         while ( {

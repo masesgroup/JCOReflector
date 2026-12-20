@@ -40,7 +40,7 @@ import system.Environment
 object GenericExceptionExposesBoundType {
   @throws[Throwable]
   def main(args: Array[String]): Unit = {
-    JCOReflector.setCommandLineArgs(args)
+    JCOReflector.init(args)
     try {
       testGenericExceptionExposesBoundType()
       Console.WriteLine("Exiting with success")

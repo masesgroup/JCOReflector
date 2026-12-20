@@ -1,0 +1,48 @@
+# This is a basic workflow to help you get started with Actions
+
+name: "Change copyright"
+
+# Controls when the action will run. Triggers the workflow on push
+# events but only for the master branch
+on:
+  workflow_dispatch:
+    inputs:
+      CurrentYear:
+        description: 'The current year'
+        required: true
+        type: string
+      NewYear:
+        description: 'The new year'
+        required: true
+        type: string
+        
+# This workflow contains one job called "build_documentation"
+jobs:
+  update_version:
+    # The type of runner that the job will run on
+    runs-on: ubuntu-latest
+
+    # Steps represent a sequence of tasks that will be executed as part of the job
+    steps:     
+      # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: '1'
+
+      - run: find ./src -type f -exec sed -i 's/-${{ inputs.CurrentYear }}/-${{ inputs.NewYear }}/g' {} +
+      - run: find ./tests -type f -exec sed -i 's/-${{ inputs.CurrentYear }}/-${{ inputs.NewYear }}/g' {} +
+      
+      - name: Request a PR to commit changes
+        uses: peter-evans/create-pull-request@v8
+        with:
+          branch: update-copyright-${{ github.run_number }}
+          add-paths: ./*.*
+          commit-message: Update copyright from ${{ inputs.CurrentYear }} to ${{ inputs.NewYear }}
+          title: Update copyright from ${{ inputs.CurrentYear }} to ${{ inputs.NewYear }}
+          body: |
+            Automated changes by GitHub action fix #889
+          reviewers: masesdevelopers
+          assignees: masesdevelopers
+          labels: enhancement, java, JCOReflector, .NET
+          delete-branch: true
+          

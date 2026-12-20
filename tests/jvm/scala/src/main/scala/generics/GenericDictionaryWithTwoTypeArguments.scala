@@ -43,7 +43,7 @@ import system.collections.objectmodel._
 object GenericDictionaryWithTwoTypeArguments {
   @throws[Throwable]
   def main(args: Array[String]): Unit = {
-    JCOReflector.setCommandLineArgs(args)
+    JCOReflector.init(args)
     try {
       testGenericDictionaryWithTwoTypeArguments()
       Console.WriteLine("Exiting with success")

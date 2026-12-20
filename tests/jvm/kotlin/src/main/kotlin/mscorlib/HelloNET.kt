@@ -35,7 +35,7 @@ import system.text.Encoding
 object HelloNET {
     @JvmStatic
     fun main(args: Array<String>) {
-        JCOReflector.setCommandLineArgs(args)
+        JCOReflector.init(args)
         try {
             val filename = "test.txt"
             if (!File.Exists(filename)) {

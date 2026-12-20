@@ -103,8 +103,8 @@
     <EmbeddedResource Include="JCObjectReflectorClassObjectGetPropertyArrayDeprecated.template" />
     <EmbeddedResource Include="JCObjectReflectorClassSetPropertyDeprecated.template" />
 
-    <EmbeddedResource Include="JCOPOMExtension.template" />
-    <EmbeddedResource Include="JCOPOMJCOReflector.template" />
+    <EmbeddedResource Include="POMExtension\pom.xml" LogicalName="$(RootNamespace).JCOPOMExtension.template" />
+    <EmbeddedResource Include="POMJCOReflector\pom.xml" LogicalName="$(RootNamespace).JCOPOMJCOReflector.template" />
 
     <EmbeddedResource Include="JCOReflectorOptions.template" />
   </ItemGroup>

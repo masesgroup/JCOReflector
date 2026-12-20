@@ -41,7 +41,7 @@ object GenericNestedConstructedArgumentsAreResolved {
 
   @throws[Throwable]
   def main(args: Array[String]): Unit = {
-    JCOReflector.setCommandLineArgs(args)
+    JCOReflector.init(args)
     try {
       testGenericNestedConstructedArgumentsAreResolved()
       Console.WriteLine("Exiting with success")

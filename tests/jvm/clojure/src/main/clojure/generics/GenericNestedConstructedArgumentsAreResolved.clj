@@ -54,7 +54,7 @@
                 (throw (AssertionError. (str "Expected type variable " expected " of the dictionary, got " argument)))))))))))
 
 (defn -main [& args]
-  (JCOReflector/setCommandLineArgs (into-array String args))
+  (JCOReflector/init (into-array String args))
   (try
     (test-generic-nested-constructed-arguments-are-resolved)
     (Console/WriteLine "Exiting with success")

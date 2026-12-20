@@ -74,7 +74,7 @@
     (check "Int64" (.get val-long) (system.Int64/Parse test-val))))
 
 (defn -main [& args]
-  (JCOReflector/setCommandLineArgs (into-array String args))
+  (JCOReflector/init (into-array String args))
   (try
     ;; the vector forces every test to run, so all the messages are printed
     (let [results [(test-boolean) (test-byte) (test-double)

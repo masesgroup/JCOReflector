@@ -43,7 +43,7 @@ import system.threading.tasks.*;
 public class GenericExceptionTypeArgumentStaysRaw {
 
     public static void main(String[] args) throws Throwable {
-        JCOReflector.setCommandLineArgs(args);
+        JCOReflector.init(args);
         try {
             testGenericExceptionTypeArgumentStaysRaw();
             Console.WriteLine("Exiting with success");

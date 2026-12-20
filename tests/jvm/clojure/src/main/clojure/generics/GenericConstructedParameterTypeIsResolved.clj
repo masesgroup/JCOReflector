@@ -58,7 +58,7 @@
       (throw (AssertionError. (str "Java action must be invoked once per element, got " @calls))))))
 
 (defn -main [& args]
-  (JCOReflector/setCommandLineArgs (into-array String args))
+  (JCOReflector/init (into-array String args))
   (try
     (test-generic-constructed-parameter-type-is-resolved)
     (Console/WriteLine "Exiting with success")

@@ -54,7 +54,7 @@
       (when-not (= 1 (.getCount values)) (throw (AssertionError. "Expected 1 value"))))))
 
 (defn -main [& args]
-  (JCOReflector/setCommandLineArgs (into-array String args))
+  (JCOReflector/init (into-array String args))
   (try
     (test-generic-constructed-property-type-is-resolved)
     (Console/WriteLine "Exiting with success")

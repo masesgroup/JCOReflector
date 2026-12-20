@@ -217,6 +217,15 @@ jobs:
         shell: bash
         run: echo "JCOBRIDGE_CoreCLRVersion=11" >> $GITHUB_ENV
 
+      - name: Prepare compilation for ${{ matrix.framework }}
+        shell: pwsh
+        run: |
+          $rtDir = (& java -cp "./bin/${{ matrix.framework }}/JCOReflector.jar" org.mases.jcobridge.netreflection.JCOReflector -preparert ./bin/${{ matrix.framework }} | Out-String).Trim()
+          if ($LASTEXITCODE -ne 0 -or -not $rtDir) {
+            throw "JCOReflector -preparert fallito (exit=$LASTEXITCODE, output='$rtDir')"
+          }
+          "RT_DIR=$rtDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+
       - name: Build Clojure test source files
         shell: pwsh
         continue-on-error: ${{ inputs.ForceExecution == true || matrix.framework == 'net462' }}
@@ -229,7 +238,7 @@ jobs:
           if ($namespaces.Count -eq 0) { throw "No Clojure test sources found" }
           Write-Host "Compiling: $($namespaces -join ' ')"
           $classes = (Resolve-Path tests/jvm/clojure/classes).Path
-          java -cp "./bin/${{ matrix.framework }}/*;./tests/jvm/clojure/target/dependency/*;./tests/jvm/clojure/src/main/clojure;./tests/jvm/clojure/classes" `
+          java -cp "./bin/${{ matrix.framework }}/*;${{ env.RT_DIR }}/*;./tests/jvm/clojure/target/dependency/*;./tests/jvm/clojure/src/main/clojure;./tests/jvm/clojure/classes" `
             "-Dclojure.compile.path=$classes" `
             clojure.lang.Compile @namespaces
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }

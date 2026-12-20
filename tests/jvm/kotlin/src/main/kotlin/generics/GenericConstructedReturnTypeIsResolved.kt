@@ -39,7 +39,7 @@ object GenericConstructedReturnTypeIsResolved {
     @Throws(Throwable::class)
     @JvmStatic
     fun main(args: Array<kotlin.String>) {
-        JCOReflector.setCommandLineArgs(args)
+        JCOReflector.init(args)
         try {
             testGenericConstructedReturnTypeIsResolved()
             Console.WriteLine("Exiting with success")

@@ -46,7 +46,7 @@
     (Invoke [] (f))))
 
 (defn -main [& args]
-  (JCOReflector/setCommandLineArgs (into-array String args))
+  (JCOReflector/init (into-array String args))
   (try
     (let [{:keys [async? address]} (parse-args args)
           thread-server (system.threading.Thread.

@@ -59,7 +59,7 @@
       (throw (AssertionError. (str "The message must name the target type, got: " message))))))
 
 (defn -main [& args]
-  (JCOReflector/setCommandLineArgs (into-array String args))
+  (JCOReflector/init (into-array String args))
   (try
     (test-generic-cast-to-generic-types)
     (Console/WriteLine "Exiting with success")

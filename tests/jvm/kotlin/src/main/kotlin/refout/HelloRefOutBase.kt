@@ -37,7 +37,7 @@ import java.util.concurrent.atomic.AtomicReference
 object HelloRefOutBase {
     @JvmStatic
     fun main(args: Array<String>) {
-        JCOReflector.setCommandLineArgs(args)
+        JCOReflector.init(args)
         try {
             var isOK = true
             var testVal: String

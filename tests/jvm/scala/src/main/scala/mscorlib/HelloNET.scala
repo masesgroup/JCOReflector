@@ -31,7 +31,7 @@ import system.text.Encoding
 
 object HelloNET {
 	def main(args: scala.Array[String]): Unit = {
-		JCOReflector.setCommandLineArgs(args)
+		JCOReflector.init(args)
 		try {
 			val filename = "test.txt"
 			var result = ""

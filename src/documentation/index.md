@@ -20,6 +20,9 @@ JCOReflector is a comprehensive suite of libraries and tools to use Java™/JVM�
 | **.NET 10** | ![.NET 10 commercial users](https://api.scarf.sh/v2/packages/Masesgroup/48418723-04ae-4b40-8cb4-573993e3e626/commercial-users-badge) | ![.NET 10 downloads](https://api.scarf.sh/v2/packages/Masesgroup/48418723-04ae-4b40-8cb4-573993e3e626/downloads-badge) | [![Maven Central](https://img.shields.io/maven-central/v/com.masesgroup/jcoreflector_net10.0.svg?label=Maven%20Central)](https://central.sonatype.com/artifact/com.masesgroup/jcoreflector_net10.0) | [![.NET 10 Javadoc](https://img.shields.io/badge/Javadoc-view-blue?logo=openjdk&logoColor=white)](https://jcoreflector.masesgroup.com/net10.0/index.html) |
 | **.NET 11** | ![.NET 11 commercial users](https://api.scarf.sh/v2/packages/Masesgroup/1ea9d698-586a-4b2a-9c5c-c6ca9035d155/commercial-users-badge) | ![.NET 11 downloads](https://api.scarf.sh/v2/packages/Masesgroup/1ea9d698-586a-4b2a-9c5c-c6ca9035d155/downloads-badge) | [![Maven Central](https://img.shields.io/maven-central/v/com.masesgroup/jcoreflector_net11.0.svg?label=Maven%20Central)](https://central.sonatype.com/artifact/com.masesgroup/jcoreflector_net11.0) | [![.NET 11 Javadoc](https://img.shields.io/badge/Javadoc-view-blue?logo=openjdk&logoColor=white)](https://jcoreflector.masesgroup.com/net11.0/index.html) |
 
+> [!NOTE]
+> The snapshots of the artifacts are active: the latest changes can be used before the next release by selecting the `SNAPSHOT` version of the artifact. See [Using JCOReflector](src/documentation/articles/usage.md#using-the-latest-changes-snapshots).
+
 ### 🟡 Deprecated Maven Artifacts with Extended Support
 
 | Target | Commercial users | Downloads | Maven Central | Javadoc |

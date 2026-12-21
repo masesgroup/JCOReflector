@@ -966,6 +966,16 @@
       "version": ""
     },
     {
+      "type": "Resource",
+      "source_relative_path": "scripts/api-embed.js",
+      "output": {
+        "resource": {
+          "relative_path": "scripts/api-embed.js"
+        }
+      },
+      "version": ""
+    },
+    {
       "type": "Toc",
       "source_relative_path": "toc.yml",
       "output": {

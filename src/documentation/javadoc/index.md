@@ -28,7 +28,7 @@ Reference documentation (Javadoc) of the .NET API reflected in Java. Pick a vers
 <iframe id="jb-api-frame" class="jb-api-frame" style="display:block;width:100%;height:calc(100vh - 17rem);min-height:32rem;border:1px solid var(--bs-border-color,#888);border-radius:.5rem;background:#fff" title="JCOReflector API documentation" src="/net11.0/index.html" loading="lazy"></iframe>
 </div>
 
-<script src="scripts/api-embed.js"></script>
+<script src="../scripts/api-embed.js"></script>
 
 <noscript>
 

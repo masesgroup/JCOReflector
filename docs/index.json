@@ -317,6 +317,6 @@
   "javadoc/index.html": {
     "href": "javadoc/index.html",
     "title": "JCOReflector (a .NET Java wrapper) | MASES Group website - JCOReflector",
-    "summary": "Select a version: .NET Framework 4.6.1+ .NET Framework 4.6.2+ .NET 5 .NET 6 .NET 7 .NET 8 .NET 9 .NET 10"
+    "summary": "JCOReflector (a .NET Java wrapper) Reference documentation (Javadoc) of the .NET API reflected in Java. Pick a version below. The address of this page follows the version and the page you are reading, so you can copy it and share a link to a single class or method. Version .NET 11 (latest) .NET 10 .NET 9 .NET 8 .NET 7 .NET 6 .NET 5 .NET Framework 4.6.2+ .NET Framework 4.6.1+ Open in a new tab Full screen This version of the documentation is not published yet. Pick another version, or open it in a new tab. Without JavaScript, open the documentation directly: .NET 11, .NET 10, .NET 9, .NET 8, .NET 7, .NET 6, .NET 5, .NET Framework 4.6.2+, .NET Framework 4.6.1+."
   }
 }

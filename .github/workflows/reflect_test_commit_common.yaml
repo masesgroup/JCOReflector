@@ -1014,7 +1014,7 @@ jobs:
         if: ${{ always() }}
         with:
           if-no-files-found: ignore
-          name: Errors_scala_tests_${{ matrix.framework }}_${{ matrix.framework }}_${{ matrix.jdk_vendor }}_${{ matrix.jdk_version }}
+          name: Errors_scala_tests_${{ matrix.os }}_${{ matrix.framework }}_${{ matrix.jdk_vendor }}_${{ matrix.jdk_version }}
           path: ./**/hs_err_*
           retention-days: 1
 
@@ -1105,7 +1105,7 @@ jobs:
         if: ${{ always() }}
         with:
           if-no-files-found: ignore
-          name: Errors_kotlin_tests_${{ matrix.framework }}_${{ matrix.framework }}_${{ matrix.jdk_vendor }}_${{ matrix.jdk_version }}
+          name: Errors_kotlin_tests_${{ matrix.os }}_${{ matrix.framework }}_${{ matrix.jdk_vendor }}_${{ matrix.jdk_version }}
           path: ./**/hs_err_*
           retention-days: 1
 
@@ -1213,7 +1213,7 @@ jobs:
         if: ${{ always() }}
         with:
           if-no-files-found: ignore
-          name: Errors_clojure_tests_${{ matrix.framework }}_${{ matrix.framework }}_${{ matrix.jdk_vendor }}_${{ matrix.jdk_version }}
+          name: Errors_clojure_tests_${{ matrix.os }}_${{ matrix.framework }}_${{ matrix.jdk_vendor }}_${{ matrix.jdk_version }}
           path: ./**/hs_err_*
           retention-days: 1
 

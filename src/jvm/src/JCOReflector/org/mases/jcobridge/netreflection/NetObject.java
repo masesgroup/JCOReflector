@@ -75,7 +75,18 @@ public class NetObject implements IJCOBridgeReflected {
     }
 
     // --- COLD-PATH AND HOT-PATH MANAGEMENT FOR CLR GENERICS ---
-    private static final java.util.concurrent.ConcurrentHashMap<Class<?>, String> clrGenericNameCache = new java.util.concurrent.ConcurrentHashMap<>();
+    private static final java.util.concurrent.ConcurrentHashMap<Class<?>, GenericInfo> clrGenericCache = new java.util.concurrent.ConcurrentHashMap<>();
+
+    // what is learnt from a generic subclass: every instance of it needs both values
+    private static final class GenericInfo {
+        final String clrName;
+        final Class<?>[] argumentClasses;
+
+        GenericInfo(String clrName, Class<?>[] argumentClasses) {
+            this.clrName = clrName;
+            this.argumentClasses = argumentClasses;
+        }
+    }
 
     /**
      * The concrete classes resolved for each generic type argument, captured once in
@@ -128,9 +139,9 @@ public class NetObject implements IJCOBridgeReflected {
         Class<?> currentClass = getClass();
         
         // Check the cache to see if this anonymous class has already been analyzed
-        String fullGenericClrName = clrGenericNameCache.get(currentClass);
+        GenericInfo info = clrGenericCache.get(currentClass);
         
-        if (fullGenericClrName == null) {
+        if (info == null) {
             java.lang.reflect.Type superclass = currentClass.getGenericSuperclass();
             
             if (superclass instanceof java.lang.reflect.ParameterizedType) {
@@ -160,11 +171,9 @@ public class NetObject implements IJCOBridgeReflected {
                     }
                 }
                 clrGenericsSpec.append("]");
-                this.genericArgumentClasses = resolvedClasses; // cache for later "new T(...)" replacements
-                
                 // Compose the final name (e.g., "System.Collections.Generic.List`1[System.String]")
-                fullGenericClrName = genericJCOClassName + clrGenericsSpec.toString();
-                clrGenericNameCache.put(currentClass, fullGenericClrName);
+                info = new GenericInfo(genericJCOClassName + clrGenericsSpec.toString(), resolvedClasses);
+                clrGenericCache.put(currentClass, info);
             } else {
                 throw new IllegalArgumentException(
                     "JCOReflector Error: Generic instances require the anonymous class curly braces syntax {}.\n" +
@@ -173,10 +182,12 @@ public class NetObject implements IJCOBridgeReflected {
             }
         }
         
+        this.genericArgumentClasses = info.argumentClasses; // for later "new T(...)" replacements
+        
         // Get the concrete type dynamically from the bridge and invoke NewObject correctly
         try {
             
-            JCType concreteType = JCOBridgeInstance.getInstance(getJCOAssemblyName()).GetType(fullGenericClrName);
+            JCType concreteType = JCOBridgeInstance.getInstance(getJCOAssemblyName()).GetType(info.clrName);
             return (JCObject) concreteType.NewObject(constructorArgs);
         } catch (JCNativeException e) {
             throw translateException(e);

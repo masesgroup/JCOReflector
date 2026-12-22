@@ -38,6 +38,7 @@ public class GenericNativeTypeArguments {
             testStringList();
             testDictionary();
             testReadBack();
+            testSecondInstance();
             Console.WriteLine("Exiting with success");
             Environment.Exit(0);
         } catch (Throwable tre) {
@@ -77,6 +78,15 @@ public class GenericNativeTypeArguments {
         List_1<NetString> names = new List_1<NetString>() {};
         names.Add(NetString.valueOf("abc"));
         check("abc".equals(names.ToArray()[0].getValue()), "String read back");
+    }
+
+    // the two lists come from the same anonymous class
+    static void testSecondInstance() throws Throwable {
+        for (int i = 0; i < 2; i++) {
+            List_1<Int32> numbers = new List_1<Int32>() {};
+            numbers.Add(Int32.valueOf(i));
+            check(numbers.ToArray()[0].getValue() == i, "Read back from instance " + i);
+        }
     }
 
     static void check(boolean condition, java.lang.String message) {

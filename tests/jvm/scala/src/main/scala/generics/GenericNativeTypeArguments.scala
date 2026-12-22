@@ -37,6 +37,7 @@ object GenericNativeTypeArguments {
       testStringList()
       testDictionary()
       testReadBack()
+      testSecondInstance()
       Console.WriteLine("Exiting with success")
       Environment.Exit(0)
     } catch {
@@ -66,6 +67,15 @@ object GenericNativeTypeArguments {
     map.Add(NetString.valueOf("one"), Int32.valueOf(1))
     check(map.ContainsKey(NetString.valueOf("one")), "ContainsKey")
     check(map.ContainsValue(Int32.valueOf(1)), "ContainsValue")
+  }
+
+  // the two lists come from the same anonymous class
+  def testSecondInstance(): Unit = {
+    for (i <- 0 to 1) {
+      val numbers = new List_1[Int32]() {}
+      numbers.Add(Int32.valueOf(i))
+      check(numbers.ToArray()(0).getValue == i, "Read back from instance " + i)
+    }
   }
 
   def testReadBack(): Unit = {

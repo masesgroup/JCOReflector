@@ -35,7 +35,7 @@ import system.collections.generic.List_1;
 public class GenericStaticFactoryGenerated {
 
     public static void main(java.lang.String[] args) throws Throwable {
-        org.mases.jcobridge.netreflection.JCOReflector.setCommandLineArgs(args);
+        org.mases.jcobridge.netreflection.JCOReflector.init(args);
         try {
             testComparerCreate();
             Console.WriteLine("Exiting with success");

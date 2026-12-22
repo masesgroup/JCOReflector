@@ -382,7 +382,26 @@ public class NetObject implements IJCOBridgeReflected {
         if (classInstance instanceof JCObject || classInstance instanceof IJCOBridgeReflected) {
             return new NetType(classInstance);
         }
+        // a Java value has no .NET object to ask: its class tells which type the bridge creates
+        java.lang.String clrName = clrNameOf(classInstance);
+        if (clrName != null) {
+            return new NetType(bridge.GetType(clrName + ", "
+                    + (JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName)));
+        }
         return new NetType(getJCOType());
+    }
+
+    private static java.lang.String clrNameOf(java.lang.Object value) {
+        if (value instanceof java.lang.Boolean) return "System.Boolean";
+        if (value instanceof java.lang.Byte) return "System.Byte";
+        if (value instanceof java.lang.Character) return "System.Char";
+        if (value instanceof java.lang.Short) return "System.Int16";
+        if (value instanceof java.lang.Integer) return "System.Int32";
+        if (value instanceof java.lang.Long) return "System.Int64";
+        if (value instanceof java.lang.Float) return "System.Single";
+        if (value instanceof java.lang.Double) return "System.Double";
+        if (value instanceof java.lang.String) return "System.String";
+        return null;
     }
 
     boolean IsAssignableFrom(IJCOBridgeReflected second) throws Throwable {

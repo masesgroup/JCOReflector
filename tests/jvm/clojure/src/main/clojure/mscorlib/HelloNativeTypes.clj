@@ -22,7 +22,8 @@
 
 (ns mscorlib.HelloNativeTypes
   (:gen-class)
-  (:import [org.mases.jcobridge.netreflection JCOReflector NetObject NetString]
+  (:import [org.mases.jcobridge JCType]
+           [org.mases.jcobridge.netreflection JCOReflector NetObject NetString NetType]
            [system Console Convert Environment Int16 Int32 Int64]
            [system.collections Queue]))
 
@@ -67,6 +68,19 @@
   (check (= 232 (Convert/ToInt32 (NetObject. (system.Char/valueOf \u00e8)))) "System.Char")
   (check (= 200 (Convert/ToInt32 (NetObject. (system.Byte/valueOf (unchecked-byte 200))))) "System.Byte above 127"))
 
+;; a plain NetObject knows nothing but the value it holds
+(defn- check-type [^NetObject wrapper ^JCType expected]
+  (let [^JCType actual (.getJCOInstance (.GetType (NetObject. (.getJCOInstance wrapper))))]
+    (check (NetType/IsAssignableFrom expected actual)
+           (str "GetType of " (.getJCOClassName wrapper)))))
+
+(defn- test-get-type []
+  (check-type (Int32/valueOf 5) Int32/classType)
+  (check-type (NetString/valueOf "abc") NetString/classType)
+  (check-type (system.Byte/valueOf (unchecked-byte 200)) system.Byte/classType)
+  (check-type (system.Char/valueOf \a) system.Char/classType)
+  (check-type (system.Single/valueOf (float 1)) system.Single/classType))
+
 (defn- test-float-is-rejected []
   (check (try
            (system.Float. (Float/valueOf (float 1)))
@@ -83,6 +97,7 @@
     (test-float-is-rejected)
     (test-returned-as-net-object)
     (test-dot-net-types)
+    (test-get-type)
     (Console/WriteLine "Exiting with success")
     (Environment/Exit 0)
     (catch Throwable tre

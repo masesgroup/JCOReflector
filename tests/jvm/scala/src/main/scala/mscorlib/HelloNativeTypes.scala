@@ -24,6 +24,7 @@
 
 package mscorlib
 
+import org.mases.jcobridge.JCType
 import org.mases.jcobridge.netreflection._
 import system.{Console, Convert, Environment, Int16, Int32, Int64}
 import system.collections.Queue
@@ -39,6 +40,7 @@ object HelloNativeTypes {
       testFloatIsRejected()
       testReturnedAsNetObject()
       testDotNetTypes()
+      testGetType()
       Console.WriteLine("Exiting with success")
       Environment.Exit(0)
     } catch {
@@ -89,6 +91,20 @@ object HelloNativeTypes {
     check(system.Char.valueOf('a').CompareTo('b') < 0, "Char.CompareTo")
     check(Convert.ToInt32(new NetObject(system.Char.valueOf('\u00e8'))) == 232, "System.Char")
     check(Convert.ToInt32(new NetObject(system.Byte.valueOf(200.toByte))) == 200, "System.Byte above 127")
+  }
+
+  def testGetType(): Unit = {
+    checkType(Int32.valueOf(5), Int32.classType)
+    checkType(NetString.valueOf("abc"), NetString.classType)
+    checkType(system.Byte.valueOf(200.toByte), system.Byte.classType)
+    checkType(system.Char.valueOf('a'), system.Char.classType)
+    checkType(system.Single.valueOf(1f), system.Single.classType)
+  }
+
+  // a plain NetObject knows nothing but the value it holds
+  private def checkType(wrapper: NetObject, expected: JCType): Unit = {
+    val actual = new NetObject(wrapper.getJCOInstance).GetType().getJCOInstance.asInstanceOf[JCType]
+    check(NetType.IsAssignableFrom(expected, actual), "GetType of " + wrapper.getJCOClassName)
   }
 
   def testFloatIsRejected(): Unit = {

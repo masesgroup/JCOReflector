@@ -401,6 +401,8 @@ Members which use a native .NET type take and return the Java type directly: the
 | `System.Double` | `double` | `double` | `system.Double` |
 | `System.String` | `string` | `java.lang.String` | `org.mases.jcobridge.netreflection.NetString` |
 
+`System.Byte` is unsigned, the Java `byte` is signed: `(byte) 200` is 200 in .NET, but reads as -56 in Java. Use `java.lang.Byte.toUnsignedInt(value)` to get 200.
+
 `System.Single` and `float` are the same .NET type: `float` is the C# name of `System.Single`. The wrapper is named after the .NET type, so use `system.Single`. `system.Float` is deprecated and its constructor throws an exception, because .NET has no `System.Float`.
 
 ### Wrapper classes
@@ -431,7 +433,7 @@ int number = system.Int32.cast(queue.Dequeue()).getValue();
 java.lang.String text = NetString.cast(queue.Dequeue()).getValue();
 ```
 
-`GetType` on a `NetObject` which holds a Java value returns `System.Object`.
+`GetType` on a `NetObject` which holds a Java value returns the .NET type of the table above, for example `System.Int32` for a `java.lang.Integer`.
 
 > [!NOTE]
 > `system.Boolean`, `system.Byte` and `system.Double` have the same simple name of classes in `java.lang`: with `import system.*;` write their full name.

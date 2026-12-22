@@ -54,7 +54,7 @@ import system.collections.generic.Comparer_1;
 public class GenericStaticFactoryOnClosedType {
 
     public static void main(String[] args) throws Throwable {
-        JCOReflector.setCommandLineArgs(args);
+        JCOReflector.init(args);
         try {
             testStaticFactoryOnClosedGenericType();
             Console.WriteLine("Exiting with success");

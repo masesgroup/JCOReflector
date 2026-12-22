@@ -107,6 +107,57 @@ namespace MASES.JCOReflector.Engine
             return CheckExportingAvoidanceMap(fullname, method.Name);
         }
 
+        // A static, non generic method of a generic class which returns that same class and takes only
+        // delegates, as Comparer<T>.Create(Comparison<T>)
+        static bool IsGenericFactory(Type type, MethodInfo method)
+        {
+            if (!EnableGenerics || !type.IsGenericTypeDefinition || method.IsGenericMethod) return false;
+            var returnType = method.ReturnType;
+            if (!returnType.IsGenericType || returnType.GetGenericTypeDefinition() != type) return false;
+            if (!returnType.GetGenericArguments().SequenceEqual(type.GetGenericArguments())) return false;
+            var parameters = method.GetParameters();
+            return parameters.Length != 0 && parameters.All(p => typeof(Delegate).IsAssignableFrom(p.ParameterType));
+        }
+
+        static string ExportGenericFactory(Type type, MethodInfo method, IList<Type> imports)
+        {
+            var typeParameters = type.GetGenericArguments();
+            var bounds = string.Join(", ", typeParameters.Select(t => $"{t.Name} extends IJCOBridgeReflected"));
+            var arguments = string.Join(", ", typeParameters.Select(t => t.Name));
+            var className = type.GetJavaClassName(type.Assembly);
+
+            var inputParams = typeParameters.Select(t => $"java.lang.Class<{t.Name}> typeArgument{t.Name}").ToList();
+            var typeArguments = string.Join(", ", typeParameters.Select(t => "typeArgument" + t.Name));
+            var invokeParams = new StringBuilder();
+
+            foreach (var parameter in method.GetParameters())
+            {
+                bool isPrimitive, isManaged, isSpecial, isArray;
+                string defaultPrimitiveValue;
+                var paramType = ConvertType(imports, parameter.ParameterType, out isPrimitive, out defaultPrimitiveValue, out isManaged, out isSpecial, out isArray);
+                if (!isManaged) return string.Empty;
+                paramType = paramType.Split('`')[0];
+                if (IsResolvableConstructedGeneric(parameter.ParameterType))
+                {
+                    paramType = ResolveGenericTypeName(parameter.ParameterType, imports);
+                }
+                var paramName = ReplaceSinglekeyword(parameter.Name);
+                inputParams.Add($"{paramType} {paramName}");
+                invokeParams.Append($", {paramName} == null ? null : {paramName}.getJCOInstance()");
+            }
+
+            var code = new StringBuilder();
+            code.AppendLine("    @SuppressWarnings(\"unchecked\")");
+            code.AppendLine($"    public static <{bounds}> {className}<{arguments}> {method.Name}({string.Join(", ", inputParams)}) throws Throwable {{");
+            code.AppendLine($"        java.lang.Class<?>[] typeArguments = new java.lang.Class<?>[] {{ {typeArguments} }};");
+            code.AppendLine($"        java.lang.Object handle = invokeOnClosedType(className, assemblyFullName, assemblyShortName, typeArguments, \"{method.Name}\"{invokeParams});");
+            code.AppendLine($"        {className}<{arguments}> result = new {className}<{arguments}>(handle);");
+            code.AppendLine("        result.setGenericArgumentClasses(typeArguments);");
+            code.AppendLine("        return result;");
+            code.AppendLine("    }");
+            return code.ToString();
+        }
+
         static string ExportMethods(this Type type, IList<Type> imports, IList<Type> implementableInterfaces, bool withInheritance, string destFolder, string assemblyname, out string returnEnumeratorType, out string returnInterfaceSection)
         {
             bool isInterface = false;
@@ -241,7 +292,17 @@ namespace MASES.JCOReflector.Engine
 
                     if (item.IsStatic && referencesClassLevelGenericParameter)
                     {
-                        // Not representable in Java: a static context cannot see the class's own type parameter.
+                        // A static context cannot see the class's own type parameter: factories are emitted
+                        // with an explicit Class<T> argument, the other members are skipped.
+                        if (!isInterface && IsGenericFactory(type, item))
+                        {
+                            var factory = ExportGenericFactory(type, item, imports);
+                            if (!string.IsNullOrEmpty(factory))
+                            {
+                                methodBuilder.AppendLine(CompleteMemberJavadoc(factory, type));
+                                Interlocked.Increment(ref implementedMethods);
+                            }
+                        }
                         continue;
                     }
 

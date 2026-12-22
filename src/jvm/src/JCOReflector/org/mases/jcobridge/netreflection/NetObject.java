@@ -195,6 +195,42 @@ public class NetObject implements IJCOBridgeReflected {
     }
 
     /**
+     * Invokes a static method on a closed generic type. Used by the generated factories.
+     *
+     * @param genericClassName the full name of the .NET generic type
+     * @param assemblyFullName the full name of its assembly
+     * @param assemblyShortName the short name of its assembly
+     * @param typeArguments the reflected classes of the type arguments
+     * @param method the name of the static method
+     * @param args the arguments of the method
+     * @return the value returned by the bridge
+     * @throws Throwable if a type argument is not a reflected class, or if the call fails
+     */
+    protected static java.lang.Object invokeOnClosedType(java.lang.String genericClassName, java.lang.String assemblyFullName,
+            java.lang.String assemblyShortName, Class<?>[] typeArguments, java.lang.String method, java.lang.Object... args) throws Throwable {
+        StringBuilder name = new StringBuilder(genericClassName).append('[');
+        for (int i = 0; i < typeArguments.length; i++) {
+            if (i > 0) name.append(", ");
+            name.append((java.lang.String) typeArguments[i].getField("className").get(null));
+        }
+        name.append("], ").append(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
+        try {
+            return JCOBridgeInstance.getInstance(assemblyFullName).GetType(name.toString()).Invoke(method, args);
+        } catch (JCNativeException e) {
+            throw translateException(e);
+        }
+    }
+
+    /**
+     * Sets the classes of the type arguments of an instance created from a .NET object.
+     *
+     * @param typeArguments the reflected classes of the type arguments
+     */
+    protected void setGenericArgumentClasses(Class<?>... typeArguments) {
+        this.genericArgumentClasses = typeArguments.clone();
+    }
+
+    /**
      * A shared instance without an underlying .NET object.
      */
     public final static NetObject Null = new NetObject();

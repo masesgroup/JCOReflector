@@ -385,6 +385,57 @@ This is the `pom.xml` of the project:
 > [!NOTE]
 > Maven warns about the system path inside the project directory: it is expected. Add `jcobridge/`, `runtime/` and `JCOReflector.log` to the files ignored by the version control.
 
+## Native types
+
+Members which use a native .NET type take and return the Java type directly: the bridge converts the value.
+
+| .NET type | C# name | Java type | Wrapper class |
+|---|---|---|---|
+| `System.Boolean` | `bool` | `boolean` | `system.Boolean` |
+| `System.Byte` | `byte` | `byte` | `system.Byte` |
+| `System.Char` | `char` | `char` | `system.Char` |
+| `System.Int16` | `short` | `short` | `system.Int16` |
+| `System.Int32` | `int` | `int` | `system.Int32` |
+| `System.Int64` | `long` | `long` | `system.Int64` |
+| `System.Single` | `float` | `float` | `system.Single` |
+| `System.Double` | `double` | `double` | `system.Double` |
+| `System.String` | `string` | `java.lang.String` | `org.mases.jcobridge.netreflection.NetString` |
+
+`System.Single` and `float` are the same .NET type: `float` is the C# name of `System.Single`. The wrapper is named after the .NET type, so use `system.Single`. `system.Float` is deprecated and its constructor throws an exception, because .NET has no `System.Float`.
+
+### Wrapper classes
+
+Java does not allow primitives where a reflected object is needed, for example as a type argument of a generic type, and it has no user-defined implicit conversions. Create the wrapper with `valueOf` and read the value with `getValue`:
+
+```java
+List_1<system.Int32> numbers = new List_1<system.Int32>() {};
+numbers.Add(system.Int32.valueOf(5));
+int first = numbers.ToArray()[0].getValue();
+
+Dictionary_2<NetString, system.Single> map = new Dictionary_2<NetString, system.Single>() {};
+map.Add(NetString.valueOf("one"), system.Single.valueOf(1.0f));
+```
+
+A wrapper created with `valueOf` holds the Java value, not a .NET object: `Equals` and `CompareTo` with a value of the same type are computed in Java (`NetString` has no local `CompareTo`), and members such as `ToString(String format)` are not available.
+
+### Casting returned values
+
+A member declared to return `System.Object` returns a `NetObject`. Use the `cast` method of the wrapper to get the value:
+
+```java
+Queue queue = new Queue();
+queue.Enqueue(system.Int32.valueOf(5));
+queue.Enqueue(NetString.valueOf("abc"));
+
+int number = system.Int32.cast(queue.Dequeue()).getValue();
+java.lang.String text = NetString.cast(queue.Dequeue()).getValue();
+```
+
+`GetType` on a `NetObject` which holds a Java value returns `System.Object`.
+
+> [!NOTE]
+> `system.Boolean`, `system.Byte` and `system.Double` have the same simple name of classes in `java.lang`: with `import system.*;` write their full name.
+
 ## Reflecting assemblies with the JCOReflector tool
 
 The published artifacts are produced by the reflection tool, and the same tool can reflect other assemblies or other framework versions.

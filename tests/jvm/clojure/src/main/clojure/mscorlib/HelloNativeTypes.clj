@@ -23,7 +23,7 @@
 (ns mscorlib.HelloNativeTypes
   (:gen-class)
   (:import [org.mases.jcobridge.netreflection JCOReflector NetObject NetString]
-           [system Console Environment Int16 Int32 Int64]
+           [system Console Convert Environment Int16 Int32 Int64]
            [system.collections Queue]))
 
 (defn- check [condition ^String message]
@@ -60,6 +60,13 @@
     (check (= 5 (.getValue (Int32/cast (.Dequeue queue)))) "Int32 dequeued")
     (check (= "abc" (.getValue (NetString/cast (.Dequeue queue)))) "String dequeued")))
 
+;; .NET itself reads the value: it shows what the bridge created
+(defn- test-dot-net-types []
+  (check (= \a (system.Char/Parse "a")) "Char.Parse")
+  (check (neg? (.CompareTo (system.Char/valueOf \a) (char \b))) "Char.CompareTo")
+  (check (= 232 (Convert/ToInt32 (NetObject. (system.Char/valueOf \u00e8)))) "System.Char")
+  (check (= 200 (Convert/ToInt32 (NetObject. (system.Byte/valueOf (unchecked-byte 200))))) "System.Byte above 127"))
+
 (defn- test-float-is-rejected []
   (check (try
            (system.Float. (Float/valueOf (float 1)))
@@ -75,6 +82,7 @@
     (test-wrappers-cross-the-bridge)
     (test-float-is-rejected)
     (test-returned-as-net-object)
+    (test-dot-net-types)
     (Console/WriteLine "Exiting with success")
     (Environment/Exit 0)
     (catch Throwable tre

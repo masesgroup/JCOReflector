@@ -39,6 +39,7 @@ public class HelloNativeTypes {
             testWrappersCrossTheBridge();
             testFloatIsRejected();
             testReturnedAsNetObject();
+            testDotNetTypes();
             Console.WriteLine("Exiting with success");
             Environment.Exit(0);
         } catch (Throwable tre) {
@@ -80,6 +81,14 @@ public class HelloNativeTypes {
         queue.Enqueue(NetString.valueOf("abc"));
         check(Int32.cast(queue.Dequeue()).getValue() == 5, "Int32 dequeued");
         check("abc".equals(NetString.cast(queue.Dequeue()).getValue()), "String dequeued");
+    }
+
+    // .NET itself reads the value: it shows what the bridge created
+    static void testDotNetTypes() throws Throwable {
+        check(system.Char.Parse("a") == 'a', "Char.Parse");
+        check(system.Char.valueOf('a').CompareTo('b') < 0, "Char.CompareTo");
+        check(Convert.ToInt32(new NetObject(system.Char.valueOf('\u00e8'))) == 232, "System.Char");
+        check(Convert.ToInt32(new NetObject(system.Byte.valueOf((byte) 200))) == 200, "System.Byte above 127");
     }
 
     static void testFloatIsRejected() throws Throwable {

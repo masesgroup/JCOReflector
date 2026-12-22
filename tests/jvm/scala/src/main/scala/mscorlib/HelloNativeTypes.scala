@@ -25,7 +25,7 @@
 package mscorlib
 
 import org.mases.jcobridge.netreflection._
-import system.{Console, Environment, Int16, Int32, Int64}
+import system.{Console, Convert, Environment, Int16, Int32, Int64}
 import system.collections.Queue
 
 object HelloNativeTypes {
@@ -38,6 +38,7 @@ object HelloNativeTypes {
       testWrappersCrossTheBridge()
       testFloatIsRejected()
       testReturnedAsNetObject()
+      testDotNetTypes()
       Console.WriteLine("Exiting with success")
       Environment.Exit(0)
     } catch {
@@ -80,6 +81,14 @@ object HelloNativeTypes {
     queue.Enqueue(NetString.valueOf("abc"))
     check(Int32.cast(queue.Dequeue()).getValue == 5, "Int32 dequeued")
     check(NetString.cast(queue.Dequeue()).getValue == "abc", "String dequeued")
+  }
+
+  // .NET itself reads the value: it shows what the bridge created
+  def testDotNetTypes(): Unit = {
+    check(system.Char.Parse("a") == 'a', "Char.Parse")
+    check(system.Char.valueOf('a').CompareTo('b') < 0, "Char.CompareTo")
+    check(Convert.ToInt32(new NetObject(system.Char.valueOf('\u00e8'))) == 232, "System.Char")
+    check(Convert.ToInt32(new NetObject(system.Byte.valueOf(200.toByte))) == 200, "System.Byte above 127")
   }
 
   def testFloatIsRejected(): Unit = {

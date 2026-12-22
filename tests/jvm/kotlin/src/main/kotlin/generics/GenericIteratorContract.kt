@@ -55,10 +55,10 @@ object GenericIteratorContract {
     private fun iteratorOf(enumerable: Any): Iterator<*> = (enumerable as Iterable<*>).iterator()
 
     /** The number of the elements left in the iterator, with one hasNext() for each next(). */
-    private fun drain(it: Iterator<*>): Int {
+    private fun drain(iterator: Iterator<*>): Int {
         var n = 0
-        while (it.hasNext()) {
-            it.next()
+        while (iterator.hasNext()) {
+            iterator.next()
             n++
         }
         return n
@@ -84,39 +84,39 @@ object GenericIteratorContract {
 
     /** hasNext() does not move the iterator: asking twice leaves all the elements. */
     private fun testHasNextDoesNotMoveTheIterator() {
-        val it = iteratorOf(newList(3))
-        it.hasNext()
-        it.hasNext()
-        assertEquals("elements of a list after two hasNext", 3, drain(it))
+        val iterator = iteratorOf(newList(3))
+        iterator.hasNext()
+        iterator.hasNext()
+        assertEquals("elements of a list after two hasNext", 3, drain(iterator))
 
-        val setIt = iteratorOf(newHashSet(3))
-        setIt.hasNext()
-        setIt.hasNext()
-        assertEquals("elements of a hash set after two hasNext", 3, drain(setIt))
+        val setIterator = iteratorOf(newHashSet(3))
+        setIterator.hasNext()
+        setIterator.hasNext()
+        assertEquals("elements of a hash set after two hasNext", 3, drain(setIterator))
     }
 
     /** What the Clojure sequences do: a hasNext() as a check for emptiness, then the usual loop. */
     private fun testEmptinessCheckBeforeTheLoop() {
-        val it = iteratorOf(newList(3))
-        if (!it.hasNext()) {
+        val iterator = iteratorOf(newList(3))
+        if (!iterator.hasNext()) {
             throw AssertionError("The list is not empty")
         }
-        assertEquals("elements after the emptiness check", 3, drain(it))
+        assertEquals("elements after the emptiness check", 3, drain(iterator))
     }
 
     /** next() must work also without a hasNext() before it. */
     private fun testNextWithoutHasNext() {
-        val it = iteratorOf(newList(3))
-        repeat(3) { it.next() }
-        assertFalse("hasNext after the last next", it.hasNext())
+        val iterator = iteratorOf(newList(3))
+        repeat(3) { iterator.next() }
+        assertFalse("hasNext after the last next", iterator.hasNext())
     }
 
     /** The end is stable: hasNext() keeps answering false, and an empty collection has no elements. */
     private fun testEndOfTheIteration() {
-        val it = iteratorOf(newList(1))
-        assertEquals("elements of a list with one element", 1, drain(it))
-        assertFalse("first hasNext at the end", it.hasNext())
-        assertFalse("second hasNext at the end", it.hasNext())
+        val iterator = iteratorOf(newList(1))
+        assertEquals("elements of a list with one element", 1, drain(iterator))
+        assertFalse("first hasNext at the end", iterator.hasNext())
+        assertFalse("second hasNext at the end", iterator.hasNext())
 
         val empty = iteratorOf(newList(0))
         assertFalse("hasNext of an empty list", empty.hasNext())

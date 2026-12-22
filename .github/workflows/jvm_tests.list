@@ -18,6 +18,7 @@
 # -----------------------------------------------------------------------------
 
 # --- generics ----------------------------------------------------------------
+[java, clojure] generics.GenericIteratorContract -preparedefaultrtandrun
 generics.GenericAlternateEqualityComparerIsReflected -preparedefaultrtandrun
 generics.GenericCastToGenericTypes -preparedefaultrtandrun
 generics.GenericConstructedEventHandlerTypeIsResolved -preparedefaultrtandrun

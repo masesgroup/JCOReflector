@@ -132,8 +132,11 @@ public class Boolean extends NetObject  {
      * @throws java.lang.Throwable in case of error during cast operation
      */
     public static Boolean cast(IJCOBridgeReflected from) throws Throwable {
-        NetType.AssertCast(classType, from);
-        return new Boolean(from.getJCOInstance());
+        java.lang.Object value = from.getJCOInstance();
+        // a Java value, for example held by a NetObject, has no .NET object to check
+        if (!(value instanceof java.lang.Boolean))
+            NetType.AssertCast(classType, from);
+        return new Boolean(value);
     }
 
     // Constructors section

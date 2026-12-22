@@ -132,8 +132,11 @@ public class Byte extends NetObject  {
      * @throws java.lang.Throwable in case of error during cast operation
      */
     public static Byte cast(IJCOBridgeReflected from) throws Throwable {
-        NetType.AssertCast(classType, from);
-        return new Byte(from.getJCOInstance());
+        java.lang.Object value = from.getJCOInstance();
+        // a Java value, for example held by a NetObject, has no .NET object to check
+        if (!(value instanceof java.lang.Byte))
+            NetType.AssertCast(classType, from);
+        return new Byte(value);
     }
 
     // Constructors section

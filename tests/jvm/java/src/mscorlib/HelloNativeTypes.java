@@ -38,6 +38,7 @@ public class HelloNativeTypes {
             testValueWrappers();
             testWrappersCrossTheBridge();
             testFloatIsRejected();
+            testReturnedAsNetObject();
             Console.WriteLine("Exiting with success");
             Environment.Exit(0);
         } catch (Throwable tre) {
@@ -69,6 +70,16 @@ public class HelloNativeTypes {
         check(queue.Contains(Int32.valueOf(5)), "Int32 not found");
         check(queue.Contains(NetString.valueOf("abc")), "String not found");
         check(!queue.Contains(Int64.valueOf(5)), "the value must reach .NET as Int32, not Int64");
+    }
+
+    static void testReturnedAsNetObject() throws Throwable {
+        check(new NetObject(Int32.valueOf(5)).getJCOInstance() != null, "NetObject lost the value");
+
+        Queue queue = new Queue();
+        queue.Enqueue(Int32.valueOf(5));
+        queue.Enqueue(NetString.valueOf("abc"));
+        check(Int32.cast(queue.Dequeue()).getValue() == 5, "Int32 dequeued");
+        check("abc".equals(NetString.cast(queue.Dequeue()).getValue()), "String dequeued");
     }
 
     static void testFloatIsRejected() throws Throwable {

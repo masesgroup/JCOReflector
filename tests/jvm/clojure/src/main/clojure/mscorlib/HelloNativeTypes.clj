@@ -22,7 +22,7 @@
 
 (ns mscorlib.HelloNativeTypes
   (:gen-class)
-  (:import [org.mases.jcobridge.netreflection JCOReflector NetString]
+  (:import [org.mases.jcobridge.netreflection JCOReflector NetObject NetString]
            [system Console Environment Int16 Int32 Int64]
            [system.collections Queue]))
 
@@ -52,6 +52,14 @@
     (check (.Contains queue (NetString/valueOf "abc")) "String not found")
     (check (not (.Contains queue (Int64/valueOf 5))) "the value must reach .NET as Int32, not Int64")))
 
+(defn- test-returned-as-net-object []
+  (check (some? (.getJCOInstance (NetObject. (Int32/valueOf 5)))) "NetObject lost the value")
+  (let [queue (Queue.)]
+    (.Enqueue queue (Int32/valueOf 5))
+    (.Enqueue queue (NetString/valueOf "abc"))
+    (check (= 5 (.getValue (Int32/cast (.Dequeue queue)))) "Int32 dequeued")
+    (check (= "abc" (.getValue (NetString/cast (.Dequeue queue)))) "String dequeued")))
+
 (defn- test-float-is-rejected []
   (check (try
            (system.Float. (Float/valueOf (float 1)))
@@ -66,6 +74,7 @@
     (test-value-wrappers)
     (test-wrappers-cross-the-bridge)
     (test-float-is-rejected)
+    (test-returned-as-net-object)
     (Console/WriteLine "Exiting with success")
     (Environment/Exit 0)
     (catch Throwable tre

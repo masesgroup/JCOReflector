@@ -201,8 +201,7 @@ public class NetObject implements IJCOBridgeReflected {
      */
     public NetObject(Object instance) {
         if (instance instanceof IJCOBridgeReflected) {
-            if (((IJCOBridgeReflected) instance).getJCOInstance() instanceof JCObject)
-                classInstance = (JCObject) ((IJCOBridgeReflected) instance).getJCOInstance();
+            classInstance = ((IJCOBridgeReflected) instance).getJCOInstance();
         } else {
             classInstance = instance;
         }

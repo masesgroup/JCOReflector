@@ -132,8 +132,11 @@ public class Int64 extends NetObject  {
      * @throws java.lang.Throwable in case of error during cast operation
      */
     public static Int64 cast(IJCOBridgeReflected from) throws Throwable {
-        NetType.AssertCast(classType, from);
-        return new Int64(from.getJCOInstance());
+        java.lang.Object value = from.getJCOInstance();
+        // a Java value, for example held by a NetObject, has no .NET object to check
+        if (!(value instanceof java.lang.Long))
+            NetType.AssertCast(classType, from);
+        return new Int64(value);
     }
 
     // Constructors section

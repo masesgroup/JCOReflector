@@ -37,15 +37,15 @@ public class Int32 extends NetObject  {
     /**
      * Fully assembly qualified name: mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
      */
-    public static final String assemblyFullName = "mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089";
+    public static final java.lang.String assemblyFullName = "mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089";
     /**
      * Assembly name: mscorlib
      */
-    public static final String assemblyShortName = "mscorlib";
+    public static final java.lang.String assemblyShortName = "mscorlib";
     /**
      * Qualified class name: System.Int32
      */
-    public static final String className = "System.Int32";
+    public static final java.lang.String className = "System.Int32";
     static JCOBridge bridge = JCOBridgeInstance.getInstance(assemblyFullName);
     /**
      * The type managed from JCOBridge. See {@link JCType}
@@ -56,7 +56,7 @@ public class Int32 extends NetObject  {
 
     static JCType createType() {
         try {
-            String classToCreate = className + ", "
+            java.lang.String classToCreate = className + ", "
                     + (JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
             if (JCOReflector.getDebug())
                 JCOReflector.writeLog("Creating %s", classToCreate);
@@ -71,7 +71,7 @@ public class Int32 extends NetObject  {
         }
     }
 
-    void addReference(String ref) throws Throwable {
+    void addReference(java.lang.String ref) throws Throwable {
         try {
             bridge.AddReference(ref);
         } catch (JCNativeException jcne) {
@@ -83,24 +83,38 @@ public class Int32 extends NetObject  {
         super(instance);
         if (instance instanceof JCObject) {
             classInstance = (JCObject) instance;
-        } else
-            throw new Exception("Cannot manage object, it is not a JCObject");
+        } else if (!(instance instanceof java.lang.Integer))
+            throw new Exception("Cannot manage object, it is not a JCObject or a java.lang.Integer");
     }
 
-    public String getJCOAssemblyName() {
+    /**
+     * Wraps a Java value: the bridge converts it to {@code System} type when it is passed to .NET.
+     */
+    public static Int32 valueOf(int value) throws Throwable {
+        return new Int32(java.lang.Integer.valueOf(value));
+    }
+
+    public int getValue() {
+        java.lang.Object value = getJCOInstance();
+        if (value instanceof java.lang.Integer)
+            return (java.lang.Integer) value;
+        throw new UnsupportedOperationException("The instance does not hold a Java value.");
+    }
+
+    public java.lang.String getJCOAssemblyName() {
         return assemblyFullName;
     }
 
-    public String getJCOClassName() {
+    public java.lang.String getJCOClassName() {
         return className;
     }
 
-    public String getJCOObjectName() {
+    public java.lang.String getJCOObjectName() {
         return className + ", " + (JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
     }
 
     public java.lang.Object getJCOInstance() {
-        return classInstance;
+        return super.getJCOInstance();
     }
 
     public void setJCOInstance(JCObject instance) {
@@ -127,8 +141,9 @@ public class Int32 extends NetObject  {
     // Methods section
     
     public boolean Equals(int obj) throws Throwable {
-        if (classInstance == null)
-            throw new UnsupportedOperationException("classInstance is null.");
+        if (classInstance == null) {
+            return getValue() == obj;
+        }
         try {
             return (boolean)classInstance.Invoke("Equals", obj);
         } catch (JCNativeException jcne) {
@@ -167,8 +182,9 @@ public class Int32 extends NetObject  {
     }
 
     public int CompareTo(int value) throws Throwable {
-        if (classInstance == null)
-            throw new UnsupportedOperationException("classInstance is null.");
+        if (classInstance == null) {
+            return java.lang.Integer.compare(getValue(), value);
+        }
         try {
             return (int)classInstance.Invoke("CompareTo", value);
         } catch (JCNativeException jcne) {

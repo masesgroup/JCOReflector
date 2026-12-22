@@ -205,7 +205,7 @@ namespace MASES.JCOReflector.Engine
                 case "System.Boolean": retType = "boolean"; defaultPrimitiveValue = "false"; break;
                 case "System.Byte": retType = "byte"; defaultPrimitiveValue = "0"; break;
                 case "System.Char": retType = "char"; defaultPrimitiveValue = "0"; break;
-                case "System.Float": retType = "float"; defaultPrimitiveValue = "0.0f"; break;
+                case "System.Single": retType = "float"; defaultPrimitiveValue = "0.0f"; break;
                 case "System.Double": retType = "double"; defaultPrimitiveValue = "0"; break;
                 case "System.Int64": retType = "long"; defaultPrimitiveValue = "0"; break;
                 case "System.Int32": retType = "int"; defaultPrimitiveValue = "0"; break;

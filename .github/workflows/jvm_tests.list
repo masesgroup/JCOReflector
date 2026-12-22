@@ -39,7 +39,7 @@ generics.GenericDictionaryWithTwoTypeArguments -preparedefaultrtandrun
 generics.GenericExceptionExposesBoundType -preparedefaultrtandrun
 generics.MissingAnonymousSubclassFails -preparedefaultrtandrun
 generics.RemoveByKeyRenameOnKeyedCollection -preparedefaultrtandrun
-[java] generics.GenericNativeTypeArguments -preparedefaultrtandrun
+generics.GenericNativeTypeArguments -preparedefaultrtandrun
 
 # --- hierarchy / mscorlib ----------------------------------------------------
 hierarchy.HelloHierarchy -preparedefaultrtandrun
@@ -48,7 +48,7 @@ mscorlib.HelloLock -preparedefaultrtandrun
 mscorlib.HelloNET -preparedefaultrtandrun
 mscorlib.HelloNETEvent -preparedefaultrtandrun
 mscorlib.HelloIterator -preparedefaultrtandrun
-[java] mscorlib.HelloNativeTypes -preparedefaultrtandrun
+mscorlib.HelloNativeTypes -preparedefaultrtandrun
 
 # --- nettest: Java on Linux/macOS needs '-server 127.0.0.1' ------------------
 [java,windows]  nettest.HelloNETSocket -preparedefaultrtandrun

@@ -309,7 +309,7 @@ Parsed assemblies are:
 > * PresentationUI, Version=10.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35
 > * System.DirectoryServices, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a
 
-> * Analyzed Types = 28987
+> * Analyzed Types = 28988
 >   * Enumerators = 25
 >   * Delegates = 415
 >   * Classes
@@ -330,8 +330,8 @@ Parsed assemblies are:
 >       * Duplicated Methods = 1049
 >     * Properties = 18922
 >     * Events = 1826
-> * Discarded Types = 21163
->   * Non Public = 21056
+> * Discarded Types = 21164
+>   * Non Public = 21057
 >   * Generic = 39
 >   * Internals = 20
 

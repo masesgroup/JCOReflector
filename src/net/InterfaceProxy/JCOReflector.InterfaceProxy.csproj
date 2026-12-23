@@ -8,6 +8,9 @@
 		<Product>MASES.JCOReflectorProxy</Product>
 		<OutputPath>..\..\..\bin\</OutputPath>
 	</PropertyGroup>
+	<ItemGroup>
+		<PackageReference Include="MASES.JCOBridge" Version="2.6.10" />
+	</ItemGroup>
 	<ItemGroup Condition="'$(TargetFramework)' == 'net462'">
 		<PackageReference Include="System.Reflection.DispatchProxy" Version="4.8.2" />
 	</ItemGroup>

@@ -25,6 +25,7 @@
 using System;
 using System.Linq;
 using System.Reflection;
+using MASES.JCOBridge.C2JBridge;
 
 namespace MASES.JCOReflector.Proxy
 {
@@ -34,6 +35,12 @@ namespace MASES.JCOReflector.Proxy
     /// <summary>Implements any public interface forwarding its members to a <see cref="JavaInterfaceHandler"/>.</summary>
     public class JavaInterfaceProxy : DispatchProxy
     {
+        // Convert<TReturn>(object): the type is known only at runtime
+        static readonly MethodInfo ConvertMethod = typeof(JCOBridgeExtensions).GetMethods()
+            .Single(m => m.Name == "Convert" && m.IsGenericMethodDefinition
+                         && m.GetParameters().Length == 1
+                         && m.GetParameters()[0].ParameterType == typeof(object));
+
         JavaInterfaceHandler _handler;
 
         /// <summary>Creates the proxy of an interface. Not generic, so that it can be invoked from Java.</summary>
@@ -58,10 +65,9 @@ namespace MASES.JCOReflector.Proxy
                     throw new InvalidOperationException($"The Java implementation of {targetMethod.Name} returned no value.");
                 return null;
             }
-            // a Java int which arrives as another numeric type is converted to the declared one
-            return !returnType.IsInstanceOfType(result) && result is IConvertible
-                ? Convert.ChangeType(result, returnType)
-                : result;
+            if (returnType.IsInstanceOfType(result)) return result;
+            // a value from Java arrives as a JavaObject, which only the bridge can convert
+            return ConvertMethod.MakeGenericMethod(returnType).Invoke(null, new[] { result });
         }
     }
 }

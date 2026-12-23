@@ -18,7 +18,7 @@
 # -----------------------------------------------------------------------------
 
 # --- generics ----------------------------------------------------------------
-[java] generics.GenericStaticFactoryGenerated -preparedefaultrtandrun
+generics.GenericStaticFactoryGenerated -preparedefaultrtandrun
 generics.GenericAlternateEqualityComparerIsReflected -preparedefaultrtandrun
 generics.GenericCastToGenericTypes -preparedefaultrtandrun
 generics.GenericConstructedEventHandlerTypeIsResolved -preparedefaultrtandrun

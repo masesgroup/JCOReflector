@@ -29,8 +29,38 @@ Several categories of .NET generic APIs are excluded on purpose, because there i
 - **`ref struct` types** (`Span<T>`, `ReadOnlySpan<T>`, and similar). These wrap a native pointer or stack reference that cannot be boxed, cannot cross the bridge as an object, and have no JVM equivalent. The type itself, and any member that uses it as a parameter or return type, is skipped entirely.
 - **"Generic math" interfaces** (`System.Numerics.INumber<TSelf>` and the whole family: `IBinaryInteger`, `IFloatingPointIeee754`, the `I*Operators` interfaces, plus `IParsable`/`ISpanParsable`/`IUtf8SpanParsable`). These rely on C# **static abstract interface members**, a language feature with no Java counterpart at all — a Java interface can never declare a static abstract member. Their operator interfaces are also bound to `TResult = bool`, which can never satisfy the `IJCOBridgeReflected` bound. The whole family is excluded: in practice every generic interface of `System.Numerics`, plus `IParsable`, `ISpanParsable` and `IUtf8SpanParsable`, is matched by pattern.
 - **Method-level type parameters with no construction point.** A class-level type parameter (e.g. the `T` in `List<T>`) can be resolved at runtime because the anonymous-subclass trick captures its `Class<?>` when the instance is built. A type parameter that belongs to a single **method** instead (e.g. `Array.Empty<T>()`, `MemoryMarshal.GetArrayDataReference<T>(T[])`) has no such capture point — there is no moment where the caller supplies a `Class<T>` — so these members are skipped rather than emitting code that cannot compile.
-- **A generic class-level parameter used from a `static` member.** In .NET, each closed generic instantiation (`Foo<int>`, `Foo<string>`) has its own independent static state, so a static member can reference the class's own type parameter. In Java there is exactly one shared class per raw type regardless of how many parameterizations exist, so a static context can never see a class-level type parameter. Such members are skipped.
+- **A generic class-level parameter used from a `static` member.** In .NET, each closed generic instantiation (`Foo<int>`, `Foo<string>`) has its own independent static state, so a static member can reference the class's own type parameter. In Java there is exactly one shared class per raw type regardless of how many parameterizations exist, so a static context can never see a class-level type parameter. Such members are skipped, except the factories described in [Static factories of generic types](#static-factories-of-generic-types).
 - **Genuine erasure collisions.** Some pairs of distinct .NET members become identical once Java erasure removes their type arguments — two overloads (`Task.WhenAny(IEnumerable<Task>)` vs `WhenAny<TResult>(IEnumerable<Task<TResult>>)`), an array parameter next to a `params T[]` (`ImmutableArray<T>.AddRange`), or an inherited member whose erased signature collides with one from a base type or interface. Where a rename keeps both members usable (see [Renaming](#renaming-to-avoid-erasure-collisions) below) that is preferred; where no rename is possible without misrepresenting the API (e.g. two overloads whose only difference disappears entirely under erasure), the losing member is skipped.
+
+## Static factories of generic types
+
+A static method is reflected even if it uses the class-level type parameter when all of these are true:
+
+- it is not itself a generic method;
+- it returns the class which declares it;
+- all its parameters are delegates.
+
+`Comparer<T>.Create(Comparison<T>)` is an example. The generated method takes the class of each type argument explicitly. When a delegate parameter is typed with the same type arguments, a second overload reads them from the delegate:
+
+```java
+Comparison_1<system.Int32> descending = new Comparison_1<system.Int32>() {
+    @Override
+    public int Invoke(system.Int32 x, system.Int32 y) {
+        return java.lang.Integer.compare(y.getValue(), x.getValue());
+    }
+};
+
+Comparer_1<system.Int32> explicit = Comparer_1.Create(system.Int32.class, descending);
+Comparer_1<system.Int32> inferred = Comparer_1.Create(descending);
+```
+
+The second overload needs a delegate whose class fixes the type arguments, as the anonymous subclass above does: otherwise it throws `IllegalArgumentException`. `EqualityComparer<T>.Create` has only the explicit overload, because its `Func` parameters are raw, and it exists only for the frameworks which declare it (.NET 8 or later).
+
+`Comparer_1` does not declare `IComparer_1`. To pass it where an `IComparer_1` is expected, wrap its .NET object:
+
+```java
+list.Sort(new IComparer_1Implementation<system.Int32>(explicit.getJCOInstance()));
+```
 
 ## Bound limitations
 
@@ -88,7 +118,7 @@ An instance member that has a `ref` or `out` parameter of a class-level type par
 
 Generics affect `ref` and `out` parameters only through the general limits described above:
 
-- A **static** member that uses a class-level type parameter, including as a `ref` or `out` parameter, is not reflected.
+- A **static** member that uses a class-level type parameter, including as a `ref` or `out` parameter, is not reflected, unless it is one of the [static factories](#static-factories-of-generic-types).
 - A method whose return type is a **method-level** type parameter is not reflected, even if it has `ref` parameters. For example, the generic `Interlocked.CompareExchange<T>(ref T, T, T)` and `Interlocked.Exchange<T>(ref T, T)` are skipped, and only the `object` overloads, taking a `JCORefOut<NetObject>`, are generated.
 - Two overloads that differ only by what is inside a `JCORefOut<...>` have the same signature after Java erasure, because `JCORefOut<T>` and `JCORefOut<NetObject>` both erase to `JCORefOut`. Only the first one is generated.
 
@@ -185,6 +215,14 @@ Members:
 `SyndicationElementExtensionCollection.Add`, `ImmutableArray<T>.AddRange`, `Sse41.Extract` and `TryFormat` are genuine Java erasure collisions between distinct .NET overloads or members (an array next to a `params T[]`, or an inherited explicit-interface member next to a real public one). They cannot be fixed without misrepresenting the .NET API and are expected to stay, unless a better approach turns up.
 
 A whole-type entry (one without a member list) also stops the type itself from being exported as its own file. Skipping only its members would leave the type's `Implementation` class generated anyway, still missing members inherited from non-excluded interfaces such as `IComparable` or `IFormattable`.
+
+### Returned generic objects
+
+An object returned by a member, for example the list returned by `List<T>.GetRange`, does not receive the classes of the type arguments. Its members which have to build a `T`, such as `ToArray`, fail. The static factories above set them.
+
+### Interfaces cannot be implemented in Java
+
+A Java class which implements a generated interface has no .NET object, so it cannot be passed to .NET. Only delegates call back into Java. See [issue #496](https://github.com/masesgroup/JCOReflector/issues/496).
 
 ### Root causes still open
 

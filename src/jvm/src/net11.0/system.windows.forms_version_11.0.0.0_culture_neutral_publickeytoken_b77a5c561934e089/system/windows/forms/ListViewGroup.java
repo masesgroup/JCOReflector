@@ -354,10 +354,9 @@ public class ListViewGroup extends NetObject  {
         java.lang.Object retObjectTag = null;
         try {
             retObjectTag = classInstance.Get("Tag");
-            JCObject val = (JCObject)retObjectTag;
-            return new NetObject(val);
+            return new NetObject(retObjectTag);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTag != null ? retObjectTag.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTag != null ? retObjectTag.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -641,10 +640,9 @@ public class ListViewGroup extends NetObject  {
         java.lang.Object retObjectFooterAlignment = null;
         try {
             retObjectFooterAlignment = classInstance.Get("FooterAlignment");
-            JCObject val = (JCObject)retObjectFooterAlignment;
-            return new HorizontalAlignment(val);
+            return new HorizontalAlignment(retObjectFooterAlignment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFooterAlignment != null ? retObjectFooterAlignment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFooterAlignment != null ? retObjectFooterAlignment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -687,10 +685,9 @@ public class ListViewGroup extends NetObject  {
         java.lang.Object retObjectHeaderAlignment = null;
         try {
             retObjectHeaderAlignment = classInstance.Get("HeaderAlignment");
-            JCObject val = (JCObject)retObjectHeaderAlignment;
-            return new HorizontalAlignment(val);
+            return new HorizontalAlignment(retObjectHeaderAlignment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaderAlignment != null ? retObjectHeaderAlignment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaderAlignment != null ? retObjectHeaderAlignment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -733,10 +730,9 @@ public class ListViewGroup extends NetObject  {
         java.lang.Object retObjectListView = null;
         try {
             retObjectListView = classInstance.Get("ListView");
-            JCObject val = (JCObject)retObjectListView;
-            return new ListView(val);
+            return new ListView(retObjectListView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectListView != null ? retObjectListView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectListView != null ? retObjectListView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -772,10 +768,9 @@ public class ListViewGroup extends NetObject  {
         java.lang.Object retObjectCollapsedState = null;
         try {
             retObjectCollapsedState = classInstance.Get("CollapsedState");
-            JCObject val = (JCObject)retObjectCollapsedState;
-            return new ListViewGroupCollapsedState(val);
+            return new ListViewGroupCollapsedState(retObjectCollapsedState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCollapsedState != null ? retObjectCollapsedState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCollapsedState != null ? retObjectCollapsedState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

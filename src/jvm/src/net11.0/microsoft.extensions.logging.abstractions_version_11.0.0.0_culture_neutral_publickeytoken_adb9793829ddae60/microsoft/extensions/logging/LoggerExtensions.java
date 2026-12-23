@@ -186,10 +186,9 @@ public class LoggerExtensions extends NetObject  {
         java.lang.Object retObjectBeginScope = null;
         try {
             retObjectBeginScope = classType.Invoke("BeginScope", logger == null ? null : logger.getJCOInstance(), messageFormat, toObjectFromArray(args));
-            JCObject objBeginScope = (JCObject)retObjectBeginScope;
-            return new IDisposableImplementation(objBeginScope);
+            return new IDisposableImplementation(retObjectBeginScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginScope != null ? retObjectBeginScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginScope != null ? retObjectBeginScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

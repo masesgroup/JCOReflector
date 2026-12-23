@@ -198,10 +198,9 @@ public class LateBoundBitmapDecoder extends system.windows.media.imaging.BitmapD
         java.lang.Object retObjectDecoder = null;
         try {
             retObjectDecoder = classInstance.Get("Decoder");
-            JCObject val = (JCObject)retObjectDecoder;
-            return new BitmapDecoder(val);
+            return new BitmapDecoder(retObjectDecoder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDecoder != null ? retObjectDecoder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDecoder != null ? retObjectDecoder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -164,10 +164,9 @@ public class ISurrogateSelectorImplementation extends NetObject implements ISurr
         java.lang.Object retObjectGetSurrogate = null;
         try {
             retObjectGetSurrogate = classInstance.Invoke("GetSurrogate", type == null ? null : type.getJCOInstance(), context == null ? null : context.getJCOInstance(), selector.getJCRefOut());
-            JCObject objGetSurrogate = (JCObject)retObjectGetSurrogate;
-            return new ISerializationSurrogateImplementation(objGetSurrogate);
+            return new ISerializationSurrogateImplementation(retObjectGetSurrogate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSurrogate != null ? retObjectGetSurrogate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSurrogate != null ? retObjectGetSurrogate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -186,10 +185,9 @@ public class ISurrogateSelectorImplementation extends NetObject implements ISurr
         java.lang.Object retObjectGetNextSelector = null;
         try {
             retObjectGetNextSelector = classInstance.Invoke("GetNextSelector");
-            JCObject objGetNextSelector = (JCObject)retObjectGetNextSelector;
-            return new ISurrogateSelectorImplementation(objGetNextSelector);
+            return new ISurrogateSelectorImplementation(retObjectGetNextSelector);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNextSelector != null ? retObjectGetNextSelector.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNextSelector != null ? retObjectGetNextSelector.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

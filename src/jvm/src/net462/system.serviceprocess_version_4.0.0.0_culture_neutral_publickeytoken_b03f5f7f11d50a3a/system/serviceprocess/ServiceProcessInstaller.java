@@ -311,10 +311,9 @@ public class ServiceProcessInstaller extends system.configuration.install.Compon
         java.lang.Object retObjectAccount = null;
         try {
             retObjectAccount = classInstance.Get("Account");
-            JCObject val = (JCObject)retObjectAccount;
-            return new ServiceAccount(val);
+            return new ServiceAccount(retObjectAccount);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAccount != null ? retObjectAccount.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAccount != null ? retObjectAccount.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

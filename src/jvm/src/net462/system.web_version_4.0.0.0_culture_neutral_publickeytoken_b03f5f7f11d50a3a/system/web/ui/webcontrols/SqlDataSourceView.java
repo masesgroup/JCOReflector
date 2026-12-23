@@ -354,10 +354,9 @@ public class SqlDataSourceView extends system.web.ui.DataSourceView  {
         java.lang.Object retObjectSelect = null;
         try {
             retObjectSelect = classInstance.Invoke("Select", arguments == null ? null : arguments.getJCOInstance());
-            JCObject objSelect = (JCObject)retObjectSelect;
-            return new IEnumerableImplementation(objSelect);
+            return new IEnumerableImplementation(retObjectSelect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelect != null ? retObjectSelect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelect != null ? retObjectSelect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -722,10 +721,9 @@ public class SqlDataSourceView extends system.web.ui.DataSourceView  {
         java.lang.Object retObjectConflictDetection = null;
         try {
             retObjectConflictDetection = classInstance.Get("ConflictDetection");
-            JCObject val = (JCObject)retObjectConflictDetection;
-            return new ConflictOptions(val);
+            return new ConflictOptions(retObjectConflictDetection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConflictDetection != null ? retObjectConflictDetection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConflictDetection != null ? retObjectConflictDetection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -762,10 +760,9 @@ public class SqlDataSourceView extends system.web.ui.DataSourceView  {
         java.lang.Object retObjectDeleteParameters = null;
         try {
             retObjectDeleteParameters = classInstance.Get("DeleteParameters");
-            JCObject val = (JCObject)retObjectDeleteParameters;
-            return new ParameterCollection(val);
+            return new ParameterCollection(retObjectDeleteParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeleteParameters != null ? retObjectDeleteParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeleteParameters != null ? retObjectDeleteParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -785,10 +782,9 @@ public class SqlDataSourceView extends system.web.ui.DataSourceView  {
         java.lang.Object retObjectFilterParameters = null;
         try {
             retObjectFilterParameters = classInstance.Get("FilterParameters");
-            JCObject val = (JCObject)retObjectFilterParameters;
-            return new ParameterCollection(val);
+            return new ParameterCollection(retObjectFilterParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFilterParameters != null ? retObjectFilterParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFilterParameters != null ? retObjectFilterParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -807,10 +803,9 @@ public class SqlDataSourceView extends system.web.ui.DataSourceView  {
         java.lang.Object retObjectInsertParameters = null;
         try {
             retObjectInsertParameters = classInstance.Get("InsertParameters");
-            JCObject val = (JCObject)retObjectInsertParameters;
-            return new ParameterCollection(val);
+            return new ParameterCollection(retObjectInsertParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInsertParameters != null ? retObjectInsertParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInsertParameters != null ? retObjectInsertParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -830,10 +825,9 @@ public class SqlDataSourceView extends system.web.ui.DataSourceView  {
         java.lang.Object retObjectSelectParameters = null;
         try {
             retObjectSelectParameters = classInstance.Get("SelectParameters");
-            JCObject val = (JCObject)retObjectSelectParameters;
-            return new ParameterCollection(val);
+            return new ParameterCollection(retObjectSelectParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectParameters != null ? retObjectSelectParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectParameters != null ? retObjectSelectParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -852,10 +846,9 @@ public class SqlDataSourceView extends system.web.ui.DataSourceView  {
         java.lang.Object retObjectUpdateParameters = null;
         try {
             retObjectUpdateParameters = classInstance.Get("UpdateParameters");
-            JCObject val = (JCObject)retObjectUpdateParameters;
-            return new ParameterCollection(val);
+            return new ParameterCollection(retObjectUpdateParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUpdateParameters != null ? retObjectUpdateParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUpdateParameters != null ? retObjectUpdateParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -874,10 +867,9 @@ public class SqlDataSourceView extends system.web.ui.DataSourceView  {
         java.lang.Object retObjectDeleteCommandType = null;
         try {
             retObjectDeleteCommandType = classInstance.Get("DeleteCommandType");
-            JCObject val = (JCObject)retObjectDeleteCommandType;
-            return new SqlDataSourceCommandType(val);
+            return new SqlDataSourceCommandType(retObjectDeleteCommandType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeleteCommandType != null ? retObjectDeleteCommandType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeleteCommandType != null ? retObjectDeleteCommandType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -914,10 +906,9 @@ public class SqlDataSourceView extends system.web.ui.DataSourceView  {
         java.lang.Object retObjectInsertCommandType = null;
         try {
             retObjectInsertCommandType = classInstance.Get("InsertCommandType");
-            JCObject val = (JCObject)retObjectInsertCommandType;
-            return new SqlDataSourceCommandType(val);
+            return new SqlDataSourceCommandType(retObjectInsertCommandType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInsertCommandType != null ? retObjectInsertCommandType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInsertCommandType != null ? retObjectInsertCommandType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -954,10 +945,9 @@ public class SqlDataSourceView extends system.web.ui.DataSourceView  {
         java.lang.Object retObjectSelectCommandType = null;
         try {
             retObjectSelectCommandType = classInstance.Get("SelectCommandType");
-            JCObject val = (JCObject)retObjectSelectCommandType;
-            return new SqlDataSourceCommandType(val);
+            return new SqlDataSourceCommandType(retObjectSelectCommandType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectCommandType != null ? retObjectSelectCommandType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectCommandType != null ? retObjectSelectCommandType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -994,10 +984,9 @@ public class SqlDataSourceView extends system.web.ui.DataSourceView  {
         java.lang.Object retObjectUpdateCommandType = null;
         try {
             retObjectUpdateCommandType = classInstance.Get("UpdateCommandType");
-            JCObject val = (JCObject)retObjectUpdateCommandType;
-            return new SqlDataSourceCommandType(val);
+            return new SqlDataSourceCommandType(retObjectUpdateCommandType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUpdateCommandType != null ? retObjectUpdateCommandType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUpdateCommandType != null ? retObjectUpdateCommandType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

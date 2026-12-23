@@ -195,10 +195,9 @@ public class JsonUnionInfoValues_1<T extends IJCOBridgeReflected> extends NetObj
         java.lang.Object retObjectUnionCases = null;
         try {
             retObjectUnionCases = classInstance.Get("UnionCases");
-            JCObject val = (JCObject)retObjectUnionCases;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectUnionCases);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnionCases != null ? retObjectUnionCases.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnionCases != null ? retObjectUnionCases.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -310,10 +309,9 @@ public class JsonUnionInfoValues_1<T extends IJCOBridgeReflected> extends NetObj
         java.lang.Object retObjectTypeClassifierFactory = null;
         try {
             retObjectTypeClassifierFactory = classInstance.Get("TypeClassifierFactory");
-            JCObject val = (JCObject)retObjectTypeClassifierFactory;
-            return new JsonTypeClassifierFactory(val);
+            return new JsonTypeClassifierFactory(retObjectTypeClassifierFactory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTypeClassifierFactory != null ? retObjectTypeClassifierFactory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTypeClassifierFactory != null ? retObjectTypeClassifierFactory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

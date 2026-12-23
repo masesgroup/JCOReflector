@@ -213,10 +213,9 @@ public class DependencyObject extends system.windows.threading.DispatcherObject 
         java.lang.Object retObjectGetValue = null;
         try {
             retObjectGetValue = classInstance.Invoke("GetValue", dp == null ? null : dp.getJCOInstance());
-            JCObject objGetValue = (JCObject)retObjectGetValue;
-            return new NetObject(objGetValue);
+            return new NetObject(retObjectGetValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValue != null ? retObjectGetValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValue != null ? retObjectGetValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -241,10 +240,9 @@ public class DependencyObject extends system.windows.threading.DispatcherObject 
         java.lang.Object retObjectReadLocalValue = null;
         try {
             retObjectReadLocalValue = classInstance.Invoke("ReadLocalValue", dp == null ? null : dp.getJCOInstance());
-            JCObject objReadLocalValue = (JCObject)retObjectReadLocalValue;
-            return new NetObject(objReadLocalValue);
+            return new NetObject(retObjectReadLocalValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadLocalValue != null ? retObjectReadLocalValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadLocalValue != null ? retObjectReadLocalValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -268,10 +266,9 @@ public class DependencyObject extends system.windows.threading.DispatcherObject 
         java.lang.Object retObjectGetLocalValueEnumerator = null;
         try {
             retObjectGetLocalValueEnumerator = classInstance.Invoke("GetLocalValueEnumerator");
-            JCObject objGetLocalValueEnumerator = (JCObject)retObjectGetLocalValueEnumerator;
-            return new LocalValueEnumerator(objGetLocalValueEnumerator);
+            return new LocalValueEnumerator(retObjectGetLocalValueEnumerator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLocalValueEnumerator != null ? retObjectGetLocalValueEnumerator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLocalValueEnumerator != null ? retObjectGetLocalValueEnumerator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -512,10 +509,9 @@ public class DependencyObject extends system.windows.threading.DispatcherObject 
         java.lang.Object retObjectDependencyObjectType = null;
         try {
             retObjectDependencyObjectType = classInstance.Get("DependencyObjectType");
-            JCObject val = (JCObject)retObjectDependencyObjectType;
-            return new DependencyObjectType(val);
+            return new DependencyObjectType(retObjectDependencyObjectType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDependencyObjectType != null ? retObjectDependencyObjectType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDependencyObjectType != null ? retObjectDependencyObjectType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

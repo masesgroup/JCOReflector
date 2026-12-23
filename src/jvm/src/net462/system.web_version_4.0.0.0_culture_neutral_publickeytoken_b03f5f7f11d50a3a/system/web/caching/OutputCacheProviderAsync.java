@@ -173,10 +173,9 @@ public class OutputCacheProviderAsync extends system.web.caching.OutputCacheProv
         java.lang.Object retObjectRemoveAsync = null;
         try {
             retObjectRemoveAsync = classInstance.Invoke("RemoveAsync", key);
-            JCObject objRemoveAsync = (JCObject)retObjectRemoveAsync;
-            return new Task(objRemoveAsync);
+            return new Task(retObjectRemoveAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveAsync != null ? retObjectRemoveAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveAsync != null ? retObjectRemoveAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -198,10 +197,9 @@ public class OutputCacheProviderAsync extends system.web.caching.OutputCacheProv
         java.lang.Object retObjectSetAsync = null;
         try {
             retObjectSetAsync = classInstance.Invoke("SetAsync", key, entry == null ? null : entry.getJCOInstance(), utcExpiry == null ? null : utcExpiry.getJCOInstance());
-            JCObject objSetAsync = (JCObject)retObjectSetAsync;
-            return new Task(objSetAsync);
+            return new Task(retObjectSetAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSetAsync != null ? retObjectSetAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSetAsync != null ? retObjectSetAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -223,10 +221,9 @@ public class OutputCacheProviderAsync extends system.web.caching.OutputCacheProv
         java.lang.Object retObjectAddAsync = null;
         try {
             retObjectAddAsync = classInstance.Invoke("AddAsync", key, entry == null ? null : entry.getJCOInstance(), utcExpiry == null ? null : utcExpiry.getJCOInstance());
-            JCObject objAddAsync = (JCObject)retObjectAddAsync;
-            return new Task_1(objAddAsync);
+            return new Task_1(retObjectAddAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddAsync != null ? retObjectAddAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddAsync != null ? retObjectAddAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -246,10 +243,9 @@ public class OutputCacheProviderAsync extends system.web.caching.OutputCacheProv
         java.lang.Object retObjectGetAsync = null;
         try {
             retObjectGetAsync = classInstance.Invoke("GetAsync", key);
-            JCObject objGetAsync = (JCObject)retObjectGetAsync;
-            return new Task_1(objGetAsync);
+            return new Task_1(retObjectGetAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAsync != null ? retObjectGetAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAsync != null ? retObjectGetAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

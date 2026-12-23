@@ -232,10 +232,9 @@ public class DataGridAutoGeneratingColumnEventArgs extends system.EventArgs  {
         java.lang.Object retObjectPropertyDescriptor = null;
         try {
             retObjectPropertyDescriptor = classInstance.Get("PropertyDescriptor");
-            JCObject val = (JCObject)retObjectPropertyDescriptor;
-            return new NetObject(val);
+            return new NetObject(retObjectPropertyDescriptor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPropertyDescriptor != null ? retObjectPropertyDescriptor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPropertyDescriptor != null ? retObjectPropertyDescriptor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -292,10 +291,9 @@ public class DataGridAutoGeneratingColumnEventArgs extends system.EventArgs  {
         java.lang.Object retObjectPropertyType = null;
         try {
             retObjectPropertyType = classInstance.Get("PropertyType");
-            JCObject val = (JCObject)retObjectPropertyType;
-            return new NetType(val);
+            return new NetType(retObjectPropertyType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPropertyType != null ? retObjectPropertyType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPropertyType != null ? retObjectPropertyType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -314,10 +312,9 @@ public class DataGridAutoGeneratingColumnEventArgs extends system.EventArgs  {
         java.lang.Object retObjectColumn = null;
         try {
             retObjectColumn = classInstance.Get("Column");
-            JCObject val = (JCObject)retObjectColumn;
-            return new DataGridColumn(val);
+            return new DataGridColumn(retObjectColumn);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColumn != null ? retObjectColumn.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColumn != null ? retObjectColumn.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -208,10 +208,9 @@ public class HostTimeoutsElement extends system.configuration.ConfigurationEleme
         java.lang.Object retObjectCloseTimeout = null;
         try {
             retObjectCloseTimeout = classInstance.Get("CloseTimeout");
-            JCObject val = (JCObject)retObjectCloseTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectCloseTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloseTimeout != null ? retObjectCloseTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloseTimeout != null ? retObjectCloseTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -282,10 +281,9 @@ public class HostTimeoutsElement extends system.configuration.ConfigurationEleme
         java.lang.Object retObjectOpenTimeout = null;
         try {
             retObjectOpenTimeout = classInstance.Get("OpenTimeout");
-            JCObject val = (JCObject)retObjectOpenTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectOpenTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenTimeout != null ? retObjectOpenTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenTimeout != null ? retObjectOpenTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

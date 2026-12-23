@@ -174,10 +174,9 @@ public class TopLevelName extends NetObject  {
         java.lang.Object retObjectStatus = null;
         try {
             retObjectStatus = classInstance.Get("Status");
-            JCObject val = (JCObject)retObjectStatus;
-            return new TopLevelNameStatus(val);
+            return new TopLevelNameStatus(retObjectStatus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStatus != null ? retObjectStatus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStatus != null ? retObjectStatus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

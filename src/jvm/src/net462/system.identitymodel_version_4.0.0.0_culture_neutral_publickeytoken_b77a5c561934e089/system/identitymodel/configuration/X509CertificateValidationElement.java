@@ -211,10 +211,9 @@ public class X509CertificateValidationElement extends system.configuration.Confi
         java.lang.Object retObjectCertificateValidator = null;
         try {
             retObjectCertificateValidator = classInstance.Get("CertificateValidator");
-            JCObject val = (JCObject)retObjectCertificateValidator;
-            return new CustomTypeElement(val);
+            return new CustomTypeElement(retObjectCertificateValidator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCertificateValidator != null ? retObjectCertificateValidator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCertificateValidator != null ? retObjectCertificateValidator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -285,10 +284,9 @@ public class X509CertificateValidationElement extends system.configuration.Confi
         java.lang.Object retObjectTrustedStoreLocation = null;
         try {
             retObjectTrustedStoreLocation = classInstance.Get("TrustedStoreLocation");
-            JCObject val = (JCObject)retObjectTrustedStoreLocation;
-            return new StoreLocation(val);
+            return new StoreLocation(retObjectTrustedStoreLocation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrustedStoreLocation != null ? retObjectTrustedStoreLocation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrustedStoreLocation != null ? retObjectTrustedStoreLocation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -359,10 +357,9 @@ public class X509CertificateValidationElement extends system.configuration.Confi
         java.lang.Object retObjectRevocationMode = null;
         try {
             retObjectRevocationMode = classInstance.Get("RevocationMode");
-            JCObject val = (JCObject)retObjectRevocationMode;
-            return new X509RevocationMode(val);
+            return new X509RevocationMode(retObjectRevocationMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRevocationMode != null ? retObjectRevocationMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRevocationMode != null ? retObjectRevocationMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -433,10 +430,9 @@ public class X509CertificateValidationElement extends system.configuration.Confi
         java.lang.Object retObjectCertificateValidationMode = null;
         try {
             retObjectCertificateValidationMode = classInstance.Get("CertificateValidationMode");
-            JCObject val = (JCObject)retObjectCertificateValidationMode;
-            return new X509CertificateValidationMode(val);
+            return new X509CertificateValidationMode(retObjectCertificateValidationMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCertificateValidationMode != null ? retObjectCertificateValidationMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCertificateValidationMode != null ? retObjectCertificateValidationMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

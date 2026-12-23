@@ -246,10 +246,9 @@ public class XProcessingInstruction extends system.xml.linq.XNode  {
         java.lang.Object retObjectWriteToAsync = null;
         try {
             retObjectWriteToAsync = classInstance.Invoke("WriteToAsync", writer == null ? null : writer.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objWriteToAsync = (JCObject)retObjectWriteToAsync;
-            return new Task(objWriteToAsync);
+            return new Task(retObjectWriteToAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriteToAsync != null ? retObjectWriteToAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriteToAsync != null ? retObjectWriteToAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

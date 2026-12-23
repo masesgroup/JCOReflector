@@ -357,10 +357,9 @@ public class FormsAuthenticationTicket extends NetObject  {
         java.lang.Object retObjectExpiration = null;
         try {
             retObjectExpiration = classInstance.Get("Expiration");
-            JCObject val = (JCObject)retObjectExpiration;
-            return new DateTime(val);
+            return new DateTime(retObjectExpiration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpiration != null ? retObjectExpiration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpiration != null ? retObjectExpiration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -379,10 +378,9 @@ public class FormsAuthenticationTicket extends NetObject  {
         java.lang.Object retObjectIssueDate = null;
         try {
             retObjectIssueDate = classInstance.Get("IssueDate");
-            JCObject val = (JCObject)retObjectIssueDate;
-            return new DateTime(val);
+            return new DateTime(retObjectIssueDate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIssueDate != null ? retObjectIssueDate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIssueDate != null ? retObjectIssueDate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

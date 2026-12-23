@@ -182,10 +182,9 @@ public class TaskDialog extends NetObject  {
         java.lang.Object retObjectShowDialogAsync = null;
         try {
             retObjectShowDialogAsync = classType.Invoke("ShowDialogAsync", owner == null ? null : owner.getJCOInstance(), page == null ? null : page.getJCOInstance(), startupLocation == null ? null : startupLocation.getJCOInstance());
-            JCObject objShowDialogAsync = (JCObject)retObjectShowDialogAsync;
-            return new Task_1(objShowDialogAsync);
+            return new Task_1(retObjectShowDialogAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShowDialogAsync != null ? retObjectShowDialogAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShowDialogAsync != null ? retObjectShowDialogAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -212,10 +211,9 @@ public class TaskDialog extends NetObject  {
         java.lang.Object retObjectShowDialogAsync = null;
         try {
             retObjectShowDialogAsync = classType.Invoke("ShowDialogAsync", page == null ? null : page.getJCOInstance(), startupLocation == null ? null : startupLocation.getJCOInstance());
-            JCObject objShowDialogAsync = (JCObject)retObjectShowDialogAsync;
-            return new Task_1(objShowDialogAsync);
+            return new Task_1(retObjectShowDialogAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShowDialogAsync != null ? retObjectShowDialogAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShowDialogAsync != null ? retObjectShowDialogAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -248,10 +246,9 @@ public class TaskDialog extends NetObject  {
         java.lang.Object retObjectShowDialog = null;
         try {
             retObjectShowDialog = classType.Invoke("ShowDialog", owner == null ? null : owner.getJCOInstance(), page == null ? null : page.getJCOInstance(), startupLocation == null ? null : startupLocation.getJCOInstance());
-            JCObject objShowDialog = (JCObject)retObjectShowDialog;
-            return new TaskDialogButton(objShowDialog);
+            return new TaskDialogButton(retObjectShowDialog);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShowDialog != null ? retObjectShowDialog.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShowDialog != null ? retObjectShowDialog.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -283,10 +280,9 @@ public class TaskDialog extends NetObject  {
         java.lang.Object retObjectShowDialog = null;
         try {
             retObjectShowDialog = classType.Invoke("ShowDialog", page == null ? null : page.getJCOInstance(), startupLocation == null ? null : startupLocation.getJCOInstance());
-            JCObject objShowDialog = (JCObject)retObjectShowDialog;
-            return new TaskDialogButton(objShowDialog);
+            return new TaskDialogButton(retObjectShowDialog);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShowDialog != null ? retObjectShowDialog.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShowDialog != null ? retObjectShowDialog.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

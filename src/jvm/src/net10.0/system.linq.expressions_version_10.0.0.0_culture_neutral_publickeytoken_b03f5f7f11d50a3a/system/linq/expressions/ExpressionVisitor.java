@@ -180,10 +180,9 @@ public class ExpressionVisitor extends NetObject  {
         java.lang.Object retObjectVisit = null;
         try {
             retObjectVisit = classInstance.Invoke("Visit", nodes == null ? null : nodes.getJCOInstance());
-            JCObject objVisit = (JCObject)retObjectVisit;
-            return new ReadOnlyCollection_1(objVisit);
+            return new ReadOnlyCollection_1(retObjectVisit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVisit != null ? retObjectVisit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVisit != null ? retObjectVisit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -214,10 +213,9 @@ public class ExpressionVisitor extends NetObject  {
         java.lang.Object retObjectVisit = null;
         try {
             retObjectVisit = classType.Invoke("Visit", nodes == null ? null : nodes.getJCOInstance(), elementVisitor);
-            JCObject objVisit = (JCObject)retObjectVisit;
-            return new ReadOnlyCollection_1(objVisit);
+            return new ReadOnlyCollection_1(retObjectVisit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVisit != null ? retObjectVisit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVisit != null ? retObjectVisit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -250,10 +248,9 @@ public class ExpressionVisitor extends NetObject  {
         java.lang.Object retObjectVisitAndConvert = null;
         try {
             retObjectVisitAndConvert = classInstance.Invoke("VisitAndConvert", nodes == null ? null : nodes.getJCOInstance(), callerName);
-            JCObject objVisitAndConvert = (JCObject)retObjectVisitAndConvert;
-            return new ReadOnlyCollection_1(objVisitAndConvert);
+            return new ReadOnlyCollection_1(retObjectVisitAndConvert);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVisitAndConvert != null ? retObjectVisitAndConvert.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVisitAndConvert != null ? retObjectVisitAndConvert.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -277,10 +274,9 @@ public class ExpressionVisitor extends NetObject  {
         java.lang.Object retObjectVisit = null;
         try {
             retObjectVisit = classInstance.Invoke("Visit", node == null ? null : node.getJCOInstance());
-            JCObject objVisit = (JCObject)retObjectVisit;
-            return new Expression(objVisit);
+            return new Expression(retObjectVisit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVisit != null ? retObjectVisit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVisit != null ? retObjectVisit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

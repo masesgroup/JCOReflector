@@ -193,10 +193,9 @@ public class ObjectDataSourceMethodEventArgs extends system.componentmodel.Cance
         java.lang.Object retObjectInputParameters = null;
         try {
             retObjectInputParameters = classInstance.Get("InputParameters");
-            JCObject val = (JCObject)retObjectInputParameters;
-            return new IOrderedDictionaryImplementation(val);
+            return new IOrderedDictionaryImplementation(retObjectInputParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInputParameters != null ? retObjectInputParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInputParameters != null ? retObjectInputParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

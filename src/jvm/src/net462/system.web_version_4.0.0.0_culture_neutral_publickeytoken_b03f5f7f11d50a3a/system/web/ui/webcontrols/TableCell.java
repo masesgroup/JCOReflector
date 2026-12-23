@@ -530,10 +530,9 @@ public class TableCell extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectHorizontalAlign = null;
         try {
             retObjectHorizontalAlign = classInstance.Get("HorizontalAlign");
-            JCObject val = (JCObject)retObjectHorizontalAlign;
-            return new HorizontalAlign(val);
+            return new HorizontalAlign(retObjectHorizontalAlign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHorizontalAlign != null ? retObjectHorizontalAlign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHorizontalAlign != null ? retObjectHorizontalAlign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -583,10 +582,9 @@ public class TableCell extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectVerticalAlign = null;
         try {
             retObjectVerticalAlign = classInstance.Get("VerticalAlign");
-            JCObject val = (JCObject)retObjectVerticalAlign;
-            return new VerticalAlign(val);
+            return new VerticalAlign(retObjectVerticalAlign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerticalAlign != null ? retObjectVerticalAlign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerticalAlign != null ? retObjectVerticalAlign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

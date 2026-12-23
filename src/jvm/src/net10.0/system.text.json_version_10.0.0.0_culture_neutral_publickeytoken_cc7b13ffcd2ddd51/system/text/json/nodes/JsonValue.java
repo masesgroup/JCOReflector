@@ -43,7 +43,6 @@ import system.text.json.nodes.JsonValue;
 import system.Nullable_1;
 import system.text.json.nodes.JsonNodeOptions;
 import system.SByte;
-import system.Single;
 import system.DateTime;
 import system.DateTimeOffset;
 import system.Decimal;
@@ -212,10 +211,9 @@ public class JsonValue extends system.text.json.nodes.JsonNode  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", value, options == null ? null : options.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new JsonValue(objCreate);
+            return new JsonValue(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -241,10 +239,9 @@ public class JsonValue extends system.text.json.nodes.JsonNode  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", value, options == null ? null : options.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new JsonValue(objCreate);
+            return new JsonValue(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -270,10 +267,9 @@ public class JsonValue extends system.text.json.nodes.JsonNode  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", value, options == null ? null : options.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new JsonValue(objCreate);
+            return new JsonValue(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -299,10 +295,9 @@ public class JsonValue extends system.text.json.nodes.JsonNode  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", value, options == null ? null : options.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new JsonValue(objCreate);
+            return new JsonValue(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -328,10 +323,9 @@ public class JsonValue extends system.text.json.nodes.JsonNode  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", value, options == null ? null : options.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new JsonValue(objCreate);
+            return new JsonValue(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -357,10 +351,9 @@ public class JsonValue extends system.text.json.nodes.JsonNode  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", value, options == null ? null : options.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new JsonValue(objCreate);
+            return new JsonValue(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -386,10 +379,9 @@ public class JsonValue extends system.text.json.nodes.JsonNode  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", value, options == null ? null : options.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new JsonValue(objCreate);
+            return new JsonValue(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -415,10 +407,9 @@ public class JsonValue extends system.text.json.nodes.JsonNode  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", value == null ? null : value.getJCOInstance(), options == null ? null : options.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new JsonValue(objCreate);
+            return new JsonValue(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -427,7 +418,7 @@ public class JsonValue extends system.text.json.nodes.JsonNode  {
     /**
      * Invokes the .NET member Create.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @param options the argument of type {@code Nullable_1<JsonNodeOptions>}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
@@ -438,16 +429,15 @@ public class JsonValue extends system.text.json.nodes.JsonNode  {
      * @throws system.ArgumentOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.Nodes.JsonValue.Create" target="_top">.NET documentation</a>
      */
-    public static JsonValue Create(Single value, Nullable_1<JsonNodeOptions> options) throws Throwable, system.PlatformNotSupportedException, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException {
+    public static JsonValue Create(float value, Nullable_1<JsonNodeOptions> options) throws Throwable, system.PlatformNotSupportedException, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreate = null;
         try {
-            retObjectCreate = classType.Invoke("Create", value == null ? null : value.getJCOInstance(), options == null ? null : options.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new JsonValue(objCreate);
+            retObjectCreate = classType.Invoke("Create", value, options == null ? null : options.getJCOInstance());
+            return new JsonValue(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -473,10 +463,9 @@ public class JsonValue extends system.text.json.nodes.JsonNode  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", value == null ? null : value.getJCOInstance(), options == null ? null : options.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new JsonValue(objCreate);
+            return new JsonValue(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -502,10 +491,9 @@ public class JsonValue extends system.text.json.nodes.JsonNode  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", value == null ? null : value.getJCOInstance(), options == null ? null : options.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new JsonValue(objCreate);
+            return new JsonValue(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -531,10 +519,9 @@ public class JsonValue extends system.text.json.nodes.JsonNode  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", value == null ? null : value.getJCOInstance(), options == null ? null : options.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new JsonValue(objCreate);
+            return new JsonValue(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -560,10 +547,9 @@ public class JsonValue extends system.text.json.nodes.JsonNode  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", value == null ? null : value.getJCOInstance(), options == null ? null : options.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new JsonValue(objCreate);
+            return new JsonValue(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -594,10 +580,9 @@ public class JsonValue extends system.text.json.nodes.JsonNode  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", value == null ? null : value.getJCOInstance(), options == null ? null : options.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new JsonValue(objCreate);
+            return new JsonValue(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -623,10 +608,9 @@ public class JsonValue extends system.text.json.nodes.JsonNode  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", value, options == null ? null : options.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new JsonValue(objCreate);
+            return new JsonValue(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -655,10 +639,9 @@ public class JsonValue extends system.text.json.nodes.JsonNode  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", value == null ? null : value.getJCOInstance(), options == null ? null : options.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new JsonValue(objCreate);
+            return new JsonValue(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -684,10 +667,9 @@ public class JsonValue extends system.text.json.nodes.JsonNode  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", value == null ? null : value.getJCOInstance(), options == null ? null : options.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new JsonValue(objCreate);
+            return new JsonValue(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -713,10 +695,9 @@ public class JsonValue extends system.text.json.nodes.JsonNode  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", value == null ? null : value.getJCOInstance(), options == null ? null : options.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new JsonValue(objCreate);
+            return new JsonValue(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -742,10 +723,9 @@ public class JsonValue extends system.text.json.nodes.JsonNode  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", value == null ? null : value.getJCOInstance(), options == null ? null : options.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new JsonValue(objCreate);
+            return new JsonValue(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -779,10 +759,9 @@ public class JsonValue extends system.text.json.nodes.JsonNode  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new JsonValue(objCreate);
+            return new JsonValue(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -819,10 +798,9 @@ public class JsonValue extends system.text.json.nodes.JsonNode  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), options == null ? null : options.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new JsonValue(objCreate);
+            return new JsonValue(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

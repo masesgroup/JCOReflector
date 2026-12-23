@@ -248,10 +248,9 @@ public class ReferenceEqualityComparer extends NetObject  {
         java.lang.Object retObjectInstance = null;
         try {
             retObjectInstance = classType.Get("Instance");
-            JCObject val = (JCObject)retObjectInstance;
-            return new ReferenceEqualityComparer(val);
+            return new ReferenceEqualityComparer(retObjectInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInstance != null ? retObjectInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInstance != null ? retObjectInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

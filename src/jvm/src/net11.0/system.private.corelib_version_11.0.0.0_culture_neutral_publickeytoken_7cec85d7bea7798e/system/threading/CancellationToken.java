@@ -226,10 +226,9 @@ public class CancellationToken extends system.ValueType  {
         java.lang.Object retObjectRegister = null;
         try {
             retObjectRegister = classInstance.Invoke("Register", callback, useSynchronizationContext);
-            JCObject objRegister = (JCObject)retObjectRegister;
-            return new CancellationTokenRegistration(objRegister);
+            return new CancellationTokenRegistration(retObjectRegister);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegister != null ? retObjectRegister.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegister != null ? retObjectRegister.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -256,10 +255,9 @@ public class CancellationToken extends system.ValueType  {
         java.lang.Object retObjectRegister = null;
         try {
             retObjectRegister = classInstance.Invoke("Register", callback);
-            JCObject objRegister = (JCObject)retObjectRegister;
-            return new CancellationTokenRegistration(objRegister);
+            return new CancellationTokenRegistration(retObjectRegister);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegister != null ? retObjectRegister.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegister != null ? retObjectRegister.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -288,10 +286,9 @@ public class CancellationToken extends system.ValueType  {
         java.lang.Object retObjectRegister = null;
         try {
             retObjectRegister = classInstance.Invoke("Register", callback, state == null ? null : state.getJCOInstance(), useSynchronizationContext);
-            JCObject objRegister = (JCObject)retObjectRegister;
-            return new CancellationTokenRegistration(objRegister);
+            return new CancellationTokenRegistration(retObjectRegister);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegister != null ? retObjectRegister.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegister != null ? retObjectRegister.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -319,10 +316,9 @@ public class CancellationToken extends system.ValueType  {
         java.lang.Object retObjectRegister = null;
         try {
             retObjectRegister = classInstance.Invoke("Register", callback, state == null ? null : state.getJCOInstance());
-            JCObject objRegister = (JCObject)retObjectRegister;
-            return new CancellationTokenRegistration(objRegister);
+            return new CancellationTokenRegistration(retObjectRegister);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegister != null ? retObjectRegister.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegister != null ? retObjectRegister.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -350,10 +346,9 @@ public class CancellationToken extends system.ValueType  {
         java.lang.Object retObjectRegister = null;
         try {
             retObjectRegister = classInstance.Invoke("Register", callback, state == null ? null : state.getJCOInstance());
-            JCObject objRegister = (JCObject)retObjectRegister;
-            return new CancellationTokenRegistration(objRegister);
+            return new CancellationTokenRegistration(retObjectRegister);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegister != null ? retObjectRegister.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegister != null ? retObjectRegister.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -381,10 +376,9 @@ public class CancellationToken extends system.ValueType  {
         java.lang.Object retObjectUnsafeRegister = null;
         try {
             retObjectUnsafeRegister = classInstance.Invoke("UnsafeRegister", callback, state == null ? null : state.getJCOInstance());
-            JCObject objUnsafeRegister = (JCObject)retObjectUnsafeRegister;
-            return new CancellationTokenRegistration(objUnsafeRegister);
+            return new CancellationTokenRegistration(retObjectUnsafeRegister);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnsafeRegister != null ? retObjectUnsafeRegister.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnsafeRegister != null ? retObjectUnsafeRegister.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -412,10 +406,9 @@ public class CancellationToken extends system.ValueType  {
         java.lang.Object retObjectUnsafeRegister = null;
         try {
             retObjectUnsafeRegister = classInstance.Invoke("UnsafeRegister", callback, state == null ? null : state.getJCOInstance());
-            JCObject objUnsafeRegister = (JCObject)retObjectUnsafeRegister;
-            return new CancellationTokenRegistration(objUnsafeRegister);
+            return new CancellationTokenRegistration(retObjectUnsafeRegister);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnsafeRegister != null ? retObjectUnsafeRegister.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnsafeRegister != null ? retObjectUnsafeRegister.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -506,10 +499,9 @@ public class CancellationToken extends system.ValueType  {
         java.lang.Object retObjectNone = null;
         try {
             retObjectNone = classType.Get("None");
-            JCObject val = (JCObject)retObjectNone;
-            return new CancellationToken(val);
+            return new CancellationToken(retObjectNone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNone != null ? retObjectNone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNone != null ? retObjectNone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -538,10 +530,9 @@ public class CancellationToken extends system.ValueType  {
         java.lang.Object retObjectWaitHandle = null;
         try {
             retObjectWaitHandle = classInstance.Get("WaitHandle");
-            JCObject val = (JCObject)retObjectWaitHandle;
-            return new WaitHandle(val);
+            return new WaitHandle(retObjectWaitHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitHandle != null ? retObjectWaitHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitHandle != null ? retObjectWaitHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

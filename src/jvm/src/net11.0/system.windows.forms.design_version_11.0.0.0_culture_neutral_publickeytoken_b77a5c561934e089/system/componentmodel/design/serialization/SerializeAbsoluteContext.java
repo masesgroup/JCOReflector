@@ -225,10 +225,9 @@ public class SerializeAbsoluteContext extends NetObject  {
         java.lang.Object retObjectMember = null;
         try {
             retObjectMember = classInstance.Get("Member");
-            JCObject val = (JCObject)retObjectMember;
-            return new MemberDescriptor(val);
+            return new MemberDescriptor(retObjectMember);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMember != null ? retObjectMember.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMember != null ? retObjectMember.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -190,10 +190,9 @@ public class ValueTypePropertyReference_2<TOperand extends IJCOBridgeReflected, 
         java.lang.Object retObjectOperandLocation = null;
         try {
             retObjectOperandLocation = classInstance.Get("OperandLocation");
-            JCObject val = (JCObject)retObjectOperandLocation;
-            return new InOutArgument_1(val);
+            return new InOutArgument_1(retObjectOperandLocation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOperandLocation != null ? retObjectOperandLocation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOperandLocation != null ? retObjectOperandLocation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

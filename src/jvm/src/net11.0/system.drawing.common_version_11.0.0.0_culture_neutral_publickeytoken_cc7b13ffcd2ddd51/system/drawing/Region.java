@@ -45,7 +45,6 @@ import system.drawing.Rectangle;
 import system.drawing.RectangleF;
 import system.drawing.Region;
 import system.drawing.Graphics;
-import system.Single;
 import system.drawing.Point;
 import system.drawing.PointF;
 import system.drawing.drawing2d.Matrix;
@@ -473,10 +472,10 @@ public class Region extends system.MarshalByRefObject implements AutoCloseable {
     /**
      * Invokes the .NET member IsVisible.
      *
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
-     * @param width the argument of type {@code Single}
-     * @param height the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
+     * @param width the argument of type {@code float}
+     * @param height the argument of type {@code float}
      * @param g the argument of type {@code Graphics}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
@@ -487,12 +486,12 @@ public class Region extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Region.IsVisible" target="_top">.NET documentation</a>
      */
-    public boolean IsVisible(Single x, Single y, Single width, Single height, Graphics g) throws Throwable, system.ArgumentException, system.InvalidOperationException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.FormatException {
+    public boolean IsVisible(float x, float y, float width, float height, Graphics g) throws Throwable, system.ArgumentException, system.InvalidOperationException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectIsVisible = null;
         try {
-            retObjectIsVisible = classInstance.Invoke("IsVisible", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance(), width == null ? null : width.getJCOInstance(), height == null ? null : height.getJCOInstance(), g == null ? null : g.getJCOInstance());
+            retObjectIsVisible = classInstance.Invoke("IsVisible", x, y, width, height, g == null ? null : g.getJCOInstance());
             return (boolean)retObjectIsVisible;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectIsVisible != null ? retObjectIsVisible.getClass() : "null"), cce);
@@ -504,10 +503,10 @@ public class Region extends system.MarshalByRefObject implements AutoCloseable {
     /**
      * Invokes the .NET member IsVisible.
      *
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
-     * @param width the argument of type {@code Single}
-     * @param height the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
+     * @param width the argument of type {@code float}
+     * @param height the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentException if the .NET member raises it
@@ -517,12 +516,12 @@ public class Region extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Region.IsVisible" target="_top">.NET documentation</a>
      */
-    public boolean IsVisible(Single x, Single y, Single width, Single height) throws Throwable, system.ArgumentException, system.InvalidOperationException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.FormatException {
+    public boolean IsVisible(float x, float y, float width, float height) throws Throwable, system.ArgumentException, system.InvalidOperationException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectIsVisible = null;
         try {
-            retObjectIsVisible = classInstance.Invoke("IsVisible", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance(), width == null ? null : width.getJCOInstance(), height == null ? null : height.getJCOInstance());
+            retObjectIsVisible = classInstance.Invoke("IsVisible", x, y, width, height);
             return (boolean)retObjectIsVisible;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectIsVisible != null ? retObjectIsVisible.getClass() : "null"), cce);
@@ -534,8 +533,8 @@ public class Region extends system.MarshalByRefObject implements AutoCloseable {
     /**
      * Invokes the .NET member IsVisible.
      *
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
      * @param g the argument of type {@code Graphics}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
@@ -546,12 +545,12 @@ public class Region extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Region.IsVisible" target="_top">.NET documentation</a>
      */
-    public boolean IsVisible(Single x, Single y, Graphics g) throws Throwable, system.ArgumentException, system.InvalidOperationException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.FormatException {
+    public boolean IsVisible(float x, float y, Graphics g) throws Throwable, system.ArgumentException, system.InvalidOperationException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectIsVisible = null;
         try {
-            retObjectIsVisible = classInstance.Invoke("IsVisible", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance(), g == null ? null : g.getJCOInstance());
+            retObjectIsVisible = classInstance.Invoke("IsVisible", x, y, g == null ? null : g.getJCOInstance());
             return (boolean)retObjectIsVisible;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectIsVisible != null ? retObjectIsVisible.getClass() : "null"), cce);
@@ -563,8 +562,8 @@ public class Region extends system.MarshalByRefObject implements AutoCloseable {
     /**
      * Invokes the .NET member IsVisible.
      *
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentException if the .NET member raises it
@@ -574,12 +573,12 @@ public class Region extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Region.IsVisible" target="_top">.NET documentation</a>
      */
-    public boolean IsVisible(Single x, Single y) throws Throwable, system.ArgumentException, system.InvalidOperationException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.FormatException {
+    public boolean IsVisible(float x, float y) throws Throwable, system.ArgumentException, system.InvalidOperationException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectIsVisible = null;
         try {
-            retObjectIsVisible = classInstance.Invoke("IsVisible", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
+            retObjectIsVisible = classInstance.Invoke("IsVisible", x, y);
             return (boolean)retObjectIsVisible;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectIsVisible != null ? retObjectIsVisible.getClass() : "null"), cce);
@@ -830,10 +829,9 @@ public class Region extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectGetRegionData = null;
         try {
             retObjectGetRegionData = classInstance.Invoke("GetRegionData");
-            JCObject objGetRegionData = (JCObject)retObjectGetRegionData;
-            return new RegionData(objGetRegionData);
+            return new RegionData(retObjectGetRegionData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRegionData != null ? retObjectGetRegionData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRegionData != null ? retObjectGetRegionData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -862,10 +860,9 @@ public class Region extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectGetBounds = null;
         try {
             retObjectGetBounds = classInstance.Invoke("GetBounds", g == null ? null : g.getJCOInstance());
-            JCObject objGetBounds = (JCObject)retObjectGetBounds;
-            return new RectangleF(objGetBounds);
+            return new RectangleF(retObjectGetBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBounds != null ? retObjectGetBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBounds != null ? retObjectGetBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -930,10 +927,9 @@ public class Region extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new Region(objClone);
+            return new Region(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1352,8 +1348,8 @@ public class Region extends system.MarshalByRefObject implements AutoCloseable {
     /**
      * Invokes the .NET member Translate.
      *
-     * @param dx the argument of type {@code Single}
-     * @param dy the argument of type {@code Single}
+     * @param dx the argument of type {@code float}
+     * @param dy the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentException if the .NET member raises it
      * @throws system.ObjectDisposedException if the .NET member raises it
@@ -1364,11 +1360,11 @@ public class Region extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Region.Translate" target="_top">.NET documentation</a>
      */
-    public void Translate(Single dx, Single dy) throws Throwable, system.ArgumentException, system.ObjectDisposedException, system.InvalidOperationException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.IndexOutOfRangeException, system.FormatException {
+    public void Translate(float dx, float dy) throws Throwable, system.ArgumentException, system.ObjectDisposedException, system.InvalidOperationException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("Translate", dx == null ? null : dx.getJCOInstance(), dy == null ? null : dy.getJCOInstance());
+            classInstance.Invoke("Translate", dx, dy);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

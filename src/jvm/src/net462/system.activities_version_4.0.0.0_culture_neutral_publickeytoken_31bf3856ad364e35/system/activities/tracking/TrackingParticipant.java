@@ -172,10 +172,9 @@ public class TrackingParticipant extends NetObject  {
         java.lang.Object retObjectTrackingProfile = null;
         try {
             retObjectTrackingProfile = classInstance.Get("TrackingProfile");
-            JCObject val = (JCObject)retObjectTrackingProfile;
-            return new TrackingProfile(val);
+            return new TrackingProfile(retObjectTrackingProfile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrackingProfile != null ? retObjectTrackingProfile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrackingProfile != null ? retObjectTrackingProfile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

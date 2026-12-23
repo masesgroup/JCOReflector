@@ -244,10 +244,9 @@ public class FaultConverter extends NetObject  {
         java.lang.Object retObjectGetDefaultFaultConverter = null;
         try {
             retObjectGetDefaultFaultConverter = classType.Invoke("GetDefaultFaultConverter", version == null ? null : version.getJCOInstance());
-            JCObject objGetDefaultFaultConverter = (JCObject)retObjectGetDefaultFaultConverter;
-            return new FaultConverter(objGetDefaultFaultConverter);
+            return new FaultConverter(retObjectGetDefaultFaultConverter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDefaultFaultConverter != null ? retObjectGetDefaultFaultConverter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDefaultFaultConverter != null ? retObjectGetDefaultFaultConverter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

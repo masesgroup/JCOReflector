@@ -180,10 +180,9 @@ public class ConvertBinder extends system.dynamic.DynamicMetaObjectBinder  {
         java.lang.Object retObjectBind = null;
         try {
             retObjectBind = classInstance.Invoke("Bind", target == null ? null : target.getJCOInstance(), toObjectFromArray(args));
-            JCObject objBind = (JCObject)retObjectBind;
-            return new DynamicMetaObject(objBind);
+            return new DynamicMetaObject(retObjectBind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBind != null ? retObjectBind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBind != null ? retObjectBind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -204,10 +203,9 @@ public class ConvertBinder extends system.dynamic.DynamicMetaObjectBinder  {
         java.lang.Object retObjectFallbackConvert = null;
         try {
             retObjectFallbackConvert = classInstance.Invoke("FallbackConvert", target == null ? null : target.getJCOInstance(), errorSuggestion == null ? null : errorSuggestion.getJCOInstance());
-            JCObject objFallbackConvert = (JCObject)retObjectFallbackConvert;
-            return new DynamicMetaObject(objFallbackConvert);
+            return new DynamicMetaObject(retObjectFallbackConvert);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFallbackConvert != null ? retObjectFallbackConvert.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFallbackConvert != null ? retObjectFallbackConvert.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -227,10 +225,9 @@ public class ConvertBinder extends system.dynamic.DynamicMetaObjectBinder  {
         java.lang.Object retObjectFallbackConvert = null;
         try {
             retObjectFallbackConvert = classInstance.Invoke("FallbackConvert", target == null ? null : target.getJCOInstance());
-            JCObject objFallbackConvert = (JCObject)retObjectFallbackConvert;
-            return new DynamicMetaObject(objFallbackConvert);
+            return new DynamicMetaObject(retObjectFallbackConvert);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFallbackConvert != null ? retObjectFallbackConvert.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFallbackConvert != null ? retObjectFallbackConvert.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -274,10 +271,9 @@ public class ConvertBinder extends system.dynamic.DynamicMetaObjectBinder  {
         java.lang.Object retObjectType = null;
         try {
             retObjectType = classInstance.Get("Type");
-            JCObject val = (JCObject)retObjectType;
-            return new NetType(val);
+            return new NetType(retObjectType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectType != null ? retObjectType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectType != null ? retObjectType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

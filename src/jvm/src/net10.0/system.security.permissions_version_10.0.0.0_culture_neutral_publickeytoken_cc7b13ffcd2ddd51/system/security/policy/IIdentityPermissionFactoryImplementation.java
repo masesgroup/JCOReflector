@@ -160,10 +160,9 @@ public class IIdentityPermissionFactoryImplementation extends NetObject implemen
         java.lang.Object retObjectCreateIdentityPermission = null;
         try {
             retObjectCreateIdentityPermission = classInstance.Invoke("CreateIdentityPermission", evidence == null ? null : evidence.getJCOInstance());
-            JCObject objCreateIdentityPermission = (JCObject)retObjectCreateIdentityPermission;
-            return new IPermissionImplementation(objCreateIdentityPermission);
+            return new IPermissionImplementation(retObjectCreateIdentityPermission);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateIdentityPermission != null ? retObjectCreateIdentityPermission.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateIdentityPermission != null ? retObjectCreateIdentityPermission.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

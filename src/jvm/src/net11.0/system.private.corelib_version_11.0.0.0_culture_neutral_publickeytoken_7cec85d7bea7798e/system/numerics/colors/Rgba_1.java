@@ -216,10 +216,9 @@ public class Rgba_1<T extends IJCOBridgeReflected> extends system.ValueType  {
         java.lang.Object retObjectToArgb = null;
         try {
             retObjectToArgb = classInstance.Invoke("ToArgb");
-            JCObject objToArgb = (JCObject)retObjectToArgb;
-            return new Argb_1(objToArgb);
+            return new Argb_1(retObjectToArgb);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToArgb != null ? retObjectToArgb.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToArgb != null ? retObjectToArgb.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

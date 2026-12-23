@@ -216,10 +216,9 @@ public class TlsSocketSession extends system.net.security.TlsSession  {
         java.lang.Object retObjectHandshake = null;
         try {
             retObjectHandshake = classInstance.Invoke("Handshake");
-            JCObject objHandshake = (JCObject)retObjectHandshake;
-            return new TlsOperationStatus(objHandshake);
+            return new TlsOperationStatus(retObjectHandshake);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHandshake != null ? retObjectHandshake.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHandshake != null ? retObjectHandshake.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -249,10 +248,9 @@ public class TlsSocketSession extends system.net.security.TlsSession  {
         java.lang.Object retObjectRequestClientCertificate = null;
         try {
             retObjectRequestClientCertificate = classInstance.Invoke("RequestClientCertificate");
-            JCObject objRequestClientCertificate = (JCObject)retObjectRequestClientCertificate;
-            return new TlsOperationStatus(objRequestClientCertificate);
+            return new TlsOperationStatus(retObjectRequestClientCertificate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRequestClientCertificate != null ? retObjectRequestClientCertificate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRequestClientCertificate != null ? retObjectRequestClientCertificate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -284,10 +282,9 @@ public class TlsSocketSession extends system.net.security.TlsSession  {
         java.lang.Object retObjectShutdown = null;
         try {
             retObjectShutdown = classInstance.Invoke("Shutdown");
-            JCObject objShutdown = (JCObject)retObjectShutdown;
-            return new TlsOperationStatus(objShutdown);
+            return new TlsOperationStatus(retObjectShutdown);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShutdown != null ? retObjectShutdown.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShutdown != null ? retObjectShutdown.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -310,10 +307,9 @@ public class TlsSocketSession extends system.net.security.TlsSession  {
         java.lang.Object retObjectSocket = null;
         try {
             retObjectSocket = classInstance.Get("Socket");
-            JCObject val = (JCObject)retObjectSocket;
-            return new SafeSocketHandle(val);
+            return new SafeSocketHandle(retObjectSocket);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSocket != null ? retObjectSocket.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSocket != null ? retObjectSocket.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

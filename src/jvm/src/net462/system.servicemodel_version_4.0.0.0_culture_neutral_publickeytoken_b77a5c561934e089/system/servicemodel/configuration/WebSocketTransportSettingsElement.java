@@ -520,10 +520,9 @@ public class WebSocketTransportSettingsElement extends system.servicemodel.confi
         java.lang.Object retObjectTransportUsage = null;
         try {
             retObjectTransportUsage = classInstance.Get("TransportUsage");
-            JCObject val = (JCObject)retObjectTransportUsage;
-            return new WebSocketTransportUsage(val);
+            return new WebSocketTransportUsage(retObjectTransportUsage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransportUsage != null ? retObjectTransportUsage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransportUsage != null ? retObjectTransportUsage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -667,10 +666,9 @@ public class WebSocketTransportSettingsElement extends system.servicemodel.confi
         java.lang.Object retObjectKeepAliveInterval = null;
         try {
             retObjectKeepAliveInterval = classInstance.Get("KeepAliveInterval");
-            JCObject val = (JCObject)retObjectKeepAliveInterval;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectKeepAliveInterval);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeepAliveInterval != null ? retObjectKeepAliveInterval.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeepAliveInterval != null ? retObjectKeepAliveInterval.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

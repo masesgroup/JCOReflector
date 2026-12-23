@@ -292,10 +292,9 @@ public class RichTextBox extends system.windows.controls.primitives.TextBoxBase 
         java.lang.Object retObjectGetSpellingError = null;
         try {
             retObjectGetSpellingError = classInstance.Invoke("GetSpellingError", position == null ? null : position.getJCOInstance());
-            JCObject objGetSpellingError = (JCObject)retObjectGetSpellingError;
-            return new SpellingError(objGetSpellingError);
+            return new SpellingError(retObjectGetSpellingError);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSpellingError != null ? retObjectGetSpellingError.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSpellingError != null ? retObjectGetSpellingError.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -333,10 +332,9 @@ public class RichTextBox extends system.windows.controls.primitives.TextBoxBase 
         java.lang.Object retObjectGetNextSpellingErrorPosition = null;
         try {
             retObjectGetNextSpellingErrorPosition = classInstance.Invoke("GetNextSpellingErrorPosition", position == null ? null : position.getJCOInstance(), direction == null ? null : direction.getJCOInstance());
-            JCObject objGetNextSpellingErrorPosition = (JCObject)retObjectGetNextSpellingErrorPosition;
-            return new TextPointer(objGetNextSpellingErrorPosition);
+            return new TextPointer(retObjectGetNextSpellingErrorPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNextSpellingErrorPosition != null ? retObjectGetNextSpellingErrorPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNextSpellingErrorPosition != null ? retObjectGetNextSpellingErrorPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -363,10 +361,9 @@ public class RichTextBox extends system.windows.controls.primitives.TextBoxBase 
         java.lang.Object retObjectGetPositionFromPoint = null;
         try {
             retObjectGetPositionFromPoint = classInstance.Invoke("GetPositionFromPoint", point == null ? null : point.getJCOInstance(), snapToText);
-            JCObject objGetPositionFromPoint = (JCObject)retObjectGetPositionFromPoint;
-            return new TextPointer(objGetPositionFromPoint);
+            return new TextPointer(retObjectGetPositionFromPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPositionFromPoint != null ? retObjectGetPositionFromPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPositionFromPoint != null ? retObjectGetPositionFromPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -403,10 +400,9 @@ public class RichTextBox extends system.windows.controls.primitives.TextBoxBase 
         java.lang.Object retObjectGetSpellingErrorRange = null;
         try {
             retObjectGetSpellingErrorRange = classInstance.Invoke("GetSpellingErrorRange", position == null ? null : position.getJCOInstance());
-            JCObject objGetSpellingErrorRange = (JCObject)retObjectGetSpellingErrorRange;
-            return new TextRange(objGetSpellingErrorRange);
+            return new TextRange(retObjectGetSpellingErrorRange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSpellingErrorRange != null ? retObjectGetSpellingErrorRange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSpellingErrorRange != null ? retObjectGetSpellingErrorRange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -523,10 +519,9 @@ public class RichTextBox extends system.windows.controls.primitives.TextBoxBase 
         java.lang.Object retObjectDocument = null;
         try {
             retObjectDocument = classInstance.Get("Document");
-            JCObject val = (JCObject)retObjectDocument;
-            return new FlowDocument(val);
+            return new FlowDocument(retObjectDocument);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDocument != null ? retObjectDocument.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDocument != null ? retObjectDocument.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -581,10 +576,9 @@ public class RichTextBox extends system.windows.controls.primitives.TextBoxBase 
         java.lang.Object retObjectCaretPosition = null;
         try {
             retObjectCaretPosition = classInstance.Get("CaretPosition");
-            JCObject val = (JCObject)retObjectCaretPosition;
-            return new TextPointer(val);
+            return new TextPointer(retObjectCaretPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCaretPosition != null ? retObjectCaretPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCaretPosition != null ? retObjectCaretPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -629,10 +623,9 @@ public class RichTextBox extends system.windows.controls.primitives.TextBoxBase 
         java.lang.Object retObjectSelection = null;
         try {
             retObjectSelection = classInstance.Get("Selection");
-            JCObject val = (JCObject)retObjectSelection;
-            return new TextSelection(val);
+            return new TextSelection(retObjectSelection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelection != null ? retObjectSelection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelection != null ? retObjectSelection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

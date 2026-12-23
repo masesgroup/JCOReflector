@@ -511,10 +511,9 @@ public class LocalPrintServer extends system.printing.PrintServer  {
         java.lang.Object retObjectGetDefaultPrintQueue = null;
         try {
             retObjectGetDefaultPrintQueue = classType.Invoke("GetDefaultPrintQueue");
-            JCObject objGetDefaultPrintQueue = (JCObject)retObjectGetDefaultPrintQueue;
-            return new PrintQueue(objGetDefaultPrintQueue);
+            return new PrintQueue(retObjectGetDefaultPrintQueue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDefaultPrintQueue != null ? retObjectGetDefaultPrintQueue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDefaultPrintQueue != null ? retObjectGetDefaultPrintQueue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -610,10 +609,9 @@ public class LocalPrintServer extends system.printing.PrintServer  {
         java.lang.Object retObjectDefaultPrintQueue = null;
         try {
             retObjectDefaultPrintQueue = classInstance.Get("DefaultPrintQueue");
-            JCObject val = (JCObject)retObjectDefaultPrintQueue;
-            return new PrintQueue(val);
+            return new PrintQueue(retObjectDefaultPrintQueue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultPrintQueue != null ? retObjectDefaultPrintQueue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultPrintQueue != null ? retObjectDefaultPrintQueue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

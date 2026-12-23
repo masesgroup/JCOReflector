@@ -196,10 +196,9 @@ public class BitmapEncoder extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", containerFormat == null ? null : containerFormat.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new BitmapEncoder(objCreate);
+            return new BitmapEncoder(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -270,10 +269,9 @@ public class BitmapEncoder extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectFrames = null;
         try {
             retObjectFrames = classInstance.Get("Frames");
-            JCObject val = (JCObject)retObjectFrames;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectFrames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFrames != null ? retObjectFrames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFrames != null ? retObjectFrames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -323,10 +321,9 @@ public class BitmapEncoder extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectColorContexts = null;
         try {
             retObjectColorContexts = classInstance.Get("ColorContexts");
-            JCObject val = (JCObject)retObjectColorContexts;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectColorContexts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColorContexts != null ? retObjectColorContexts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColorContexts != null ? retObjectColorContexts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -376,10 +373,9 @@ public class BitmapEncoder extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectCodecInfo = null;
         try {
             retObjectCodecInfo = classInstance.Get("CodecInfo");
-            JCObject val = (JCObject)retObjectCodecInfo;
-            return new BitmapCodecInfo(val);
+            return new BitmapCodecInfo(retObjectCodecInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCodecInfo != null ? retObjectCodecInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCodecInfo != null ? retObjectCodecInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -405,10 +401,9 @@ public class BitmapEncoder extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectMetadata = null;
         try {
             retObjectMetadata = classInstance.Get("Metadata");
-            JCObject val = (JCObject)retObjectMetadata;
-            return new BitmapMetadata(val);
+            return new BitmapMetadata(retObjectMetadata);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMetadata != null ? retObjectMetadata.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMetadata != null ? retObjectMetadata.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -458,10 +453,9 @@ public class BitmapEncoder extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectPalette = null;
         try {
             retObjectPalette = classInstance.Get("Palette");
-            JCObject val = (JCObject)retObjectPalette;
-            return new BitmapPalette(val);
+            return new BitmapPalette(retObjectPalette);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPalette != null ? retObjectPalette.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPalette != null ? retObjectPalette.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -511,10 +505,9 @@ public class BitmapEncoder extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectPreview = null;
         try {
             retObjectPreview = classInstance.Get("Preview");
-            JCObject val = (JCObject)retObjectPreview;
-            return new BitmapSource(val);
+            return new BitmapSource(retObjectPreview);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreview != null ? retObjectPreview.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreview != null ? retObjectPreview.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -564,10 +557,9 @@ public class BitmapEncoder extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectThumbnail = null;
         try {
             retObjectThumbnail = classInstance.Get("Thumbnail");
-            JCObject val = (JCObject)retObjectThumbnail;
-            return new BitmapSource(val);
+            return new BitmapSource(retObjectThumbnail);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectThumbnail != null ? retObjectThumbnail.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThumbnail != null ? retObjectThumbnail.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -203,10 +203,9 @@ public class MsmqIntegrationMessageProperty extends NetObject  {
         java.lang.Object retObjectGet = null;
         try {
             retObjectGet = classType.Invoke("Get", message == null ? null : message.getJCOInstance());
-            JCObject objGet = (JCObject)retObjectGet;
-            return new MsmqIntegrationMessageProperty(objGet);
+            return new MsmqIntegrationMessageProperty(retObjectGet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -323,10 +322,9 @@ public class MsmqIntegrationMessageProperty extends NetObject  {
         java.lang.Object retObjectAuthenticated = null;
         try {
             retObjectAuthenticated = classInstance.Get("Authenticated");
-            JCObject val = (JCObject)retObjectAuthenticated;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectAuthenticated);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthenticated != null ? retObjectAuthenticated.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthenticated != null ? retObjectAuthenticated.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -362,10 +360,9 @@ public class MsmqIntegrationMessageProperty extends NetObject  {
         java.lang.Object retObjectArrivedTime = null;
         try {
             retObjectArrivedTime = classInstance.Get("ArrivedTime");
-            JCObject val = (JCObject)retObjectArrivedTime;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectArrivedTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectArrivedTime != null ? retObjectArrivedTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectArrivedTime != null ? retObjectArrivedTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -401,10 +398,9 @@ public class MsmqIntegrationMessageProperty extends NetObject  {
         java.lang.Object retObjectSentTime = null;
         try {
             retObjectSentTime = classInstance.Get("SentTime");
-            JCObject val = (JCObject)retObjectSentTime;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectSentTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSentTime != null ? retObjectSentTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSentTime != null ? retObjectSentTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -440,10 +436,9 @@ public class MsmqIntegrationMessageProperty extends NetObject  {
         java.lang.Object retObjectAppSpecific = null;
         try {
             retObjectAppSpecific = classInstance.Get("AppSpecific");
-            JCObject val = (JCObject)retObjectAppSpecific;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectAppSpecific);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAppSpecific != null ? retObjectAppSpecific.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAppSpecific != null ? retObjectAppSpecific.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -479,10 +474,9 @@ public class MsmqIntegrationMessageProperty extends NetObject  {
         java.lang.Object retObjectBodyType = null;
         try {
             retObjectBodyType = classInstance.Get("BodyType");
-            JCObject val = (JCObject)retObjectBodyType;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectBodyType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBodyType != null ? retObjectBodyType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBodyType != null ? retObjectBodyType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -518,10 +512,9 @@ public class MsmqIntegrationMessageProperty extends NetObject  {
         java.lang.Object retObjectAcknowledgeType = null;
         try {
             retObjectAcknowledgeType = classInstance.Get("AcknowledgeType");
-            JCObject val = (JCObject)retObjectAcknowledgeType;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectAcknowledgeType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcknowledgeType != null ? retObjectAcknowledgeType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAcknowledgeType != null ? retObjectAcknowledgeType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -557,10 +550,9 @@ public class MsmqIntegrationMessageProperty extends NetObject  {
         java.lang.Object retObjectAcknowledgment = null;
         try {
             retObjectAcknowledgment = classInstance.Get("Acknowledgment");
-            JCObject val = (JCObject)retObjectAcknowledgment;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectAcknowledgment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcknowledgment != null ? retObjectAcknowledgment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAcknowledgment != null ? retObjectAcknowledgment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -596,10 +588,9 @@ public class MsmqIntegrationMessageProperty extends NetObject  {
         java.lang.Object retObjectPriority = null;
         try {
             retObjectPriority = classInstance.Get("Priority");
-            JCObject val = (JCObject)retObjectPriority;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectPriority);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPriority != null ? retObjectPriority.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPriority != null ? retObjectPriority.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -652,10 +643,9 @@ public class MsmqIntegrationMessageProperty extends NetObject  {
         java.lang.Object retObjectMessageType = null;
         try {
             retObjectMessageType = classInstance.Get("MessageType");
-            JCObject val = (JCObject)retObjectMessageType;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectMessageType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMessageType != null ? retObjectMessageType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMessageType != null ? retObjectMessageType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -691,10 +681,9 @@ public class MsmqIntegrationMessageProperty extends NetObject  {
         java.lang.Object retObjectTimeToReachQueue = null;
         try {
             retObjectTimeToReachQueue = classInstance.Get("TimeToReachQueue");
-            JCObject val = (JCObject)retObjectTimeToReachQueue;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectTimeToReachQueue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTimeToReachQueue != null ? retObjectTimeToReachQueue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTimeToReachQueue != null ? retObjectTimeToReachQueue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -746,10 +735,9 @@ public class MsmqIntegrationMessageProperty extends NetObject  {
         java.lang.Object retObjectBody = null;
         try {
             retObjectBody = classInstance.Get("Body");
-            JCObject val = (JCObject)retObjectBody;
-            return new NetObject(val);
+            return new NetObject(retObjectBody);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBody != null ? retObjectBody.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBody != null ? retObjectBody.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -899,10 +887,9 @@ public class MsmqIntegrationMessageProperty extends NetObject  {
         java.lang.Object retObjectAdministrationQueue = null;
         try {
             retObjectAdministrationQueue = classInstance.Get("AdministrationQueue");
-            JCObject val = (JCObject)retObjectAdministrationQueue;
-            return new Uri(val);
+            return new Uri(retObjectAdministrationQueue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdministrationQueue != null ? retObjectAdministrationQueue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdministrationQueue != null ? retObjectAdministrationQueue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -938,10 +925,9 @@ public class MsmqIntegrationMessageProperty extends NetObject  {
         java.lang.Object retObjectDestinationQueue = null;
         try {
             retObjectDestinationQueue = classInstance.Get("DestinationQueue");
-            JCObject val = (JCObject)retObjectDestinationQueue;
-            return new Uri(val);
+            return new Uri(retObjectDestinationQueue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDestinationQueue != null ? retObjectDestinationQueue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDestinationQueue != null ? retObjectDestinationQueue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -977,10 +963,9 @@ public class MsmqIntegrationMessageProperty extends NetObject  {
         java.lang.Object retObjectResponseQueue = null;
         try {
             retObjectResponseQueue = classInstance.Get("ResponseQueue");
-            JCObject val = (JCObject)retObjectResponseQueue;
-            return new Uri(val);
+            return new Uri(retObjectResponseQueue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResponseQueue != null ? retObjectResponseQueue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResponseQueue != null ? retObjectResponseQueue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

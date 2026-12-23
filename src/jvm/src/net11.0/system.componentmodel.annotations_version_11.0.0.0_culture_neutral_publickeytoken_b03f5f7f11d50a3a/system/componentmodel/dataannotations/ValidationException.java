@@ -226,10 +226,9 @@ public class ValidationException extends NetException {
         java.lang.Object retObjectValidationAttribute = null;
         try {
             retObjectValidationAttribute = classInstance.Get("ValidationAttribute");
-            JCObject val = (JCObject)retObjectValidationAttribute;
-            return new ValidationAttribute(val);
+            return new ValidationAttribute(retObjectValidationAttribute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidationAttribute != null ? retObjectValidationAttribute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidationAttribute != null ? retObjectValidationAttribute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -257,10 +256,9 @@ public class ValidationException extends NetException {
         java.lang.Object retObjectValidationResult = null;
         try {
             retObjectValidationResult = classInstance.Get("ValidationResult");
-            JCObject val = (JCObject)retObjectValidationResult;
-            return new ValidationResult(val);
+            return new ValidationResult(retObjectValidationResult);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidationResult != null ? retObjectValidationResult.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidationResult != null ? retObjectValidationResult.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -279,10 +277,9 @@ public class ValidationException extends NetException {
         java.lang.Object retObjectValue = null;
         try {
             retObjectValue = classInstance.Get("Value");
-            JCObject val = (JCObject)retObjectValue;
-            return new NetObject(val);
+            return new NetObject(retObjectValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValue != null ? retObjectValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValue != null ? retObjectValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

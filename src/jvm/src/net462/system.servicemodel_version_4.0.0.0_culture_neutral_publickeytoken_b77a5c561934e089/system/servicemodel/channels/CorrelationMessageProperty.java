@@ -308,10 +308,9 @@ public class CorrelationMessageProperty extends NetObject  {
         java.lang.Object retObjectAdditionalKeys = null;
         try {
             retObjectAdditionalKeys = classInstance.Get("AdditionalKeys");
-            JCObject val = (JCObject)retObjectAdditionalKeys;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectAdditionalKeys);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdditionalKeys != null ? retObjectAdditionalKeys.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdditionalKeys != null ? retObjectAdditionalKeys.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -330,10 +329,9 @@ public class CorrelationMessageProperty extends NetObject  {
         java.lang.Object retObjectTransientCorrelations = null;
         try {
             retObjectTransientCorrelations = classInstance.Get("TransientCorrelations");
-            JCObject val = (JCObject)retObjectTransientCorrelations;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectTransientCorrelations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransientCorrelations != null ? retObjectTransientCorrelations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransientCorrelations != null ? retObjectTransientCorrelations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -352,10 +350,9 @@ public class CorrelationMessageProperty extends NetObject  {
         java.lang.Object retObjectCorrelationKey = null;
         try {
             retObjectCorrelationKey = classInstance.Get("CorrelationKey");
-            JCObject val = (JCObject)retObjectCorrelationKey;
-            return new InstanceKey(val);
+            return new InstanceKey(retObjectCorrelationKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCorrelationKey != null ? retObjectCorrelationKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCorrelationKey != null ? retObjectCorrelationKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

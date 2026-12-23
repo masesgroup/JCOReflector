@@ -174,10 +174,9 @@ public class AsyncTaskMethodBuilder extends system.ValueType  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create");
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new AsyncTaskMethodBuilder(objCreate);
+            return new AsyncTaskMethodBuilder(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -370,10 +369,9 @@ public class AsyncTaskMethodBuilder extends system.ValueType  {
         java.lang.Object retObjectTask = null;
         try {
             retObjectTask = classInstance.Get("Task");
-            JCObject val = (JCObject)retObjectTask;
-            return new Task(val);
+            return new Task(retObjectTask);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTask != null ? retObjectTask.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTask != null ? retObjectTask.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

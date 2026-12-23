@@ -283,10 +283,9 @@ public class ExternalDataEventArgs extends system.EventArgs  {
         java.lang.Object retObjectInstanceId = null;
         try {
             retObjectInstanceId = classInstance.Get("InstanceId");
-            JCObject val = (JCObject)retObjectInstanceId;
-            return new Guid(val);
+            return new Guid(retObjectInstanceId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInstanceId != null ? retObjectInstanceId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInstanceId != null ? retObjectInstanceId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -322,10 +321,9 @@ public class ExternalDataEventArgs extends system.EventArgs  {
         java.lang.Object retObjectWorkItem = null;
         try {
             retObjectWorkItem = classInstance.Get("WorkItem");
-            JCObject val = (JCObject)retObjectWorkItem;
-            return new NetObject(val);
+            return new NetObject(retObjectWorkItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWorkItem != null ? retObjectWorkItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWorkItem != null ? retObjectWorkItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -399,10 +397,9 @@ public class ExternalDataEventArgs extends system.EventArgs  {
         java.lang.Object retObjectWorkHandler = null;
         try {
             retObjectWorkHandler = classInstance.Get("WorkHandler");
-            JCObject val = (JCObject)retObjectWorkHandler;
-            return new IPendingWorkImplementation(val);
+            return new IPendingWorkImplementation(retObjectWorkHandler);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWorkHandler != null ? retObjectWorkHandler.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWorkHandler != null ? retObjectWorkHandler.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

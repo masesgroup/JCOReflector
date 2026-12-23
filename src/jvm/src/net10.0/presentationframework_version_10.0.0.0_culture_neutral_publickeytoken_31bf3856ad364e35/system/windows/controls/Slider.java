@@ -929,10 +929,9 @@ public class Slider extends system.windows.controls.primitives.RangeBase  {
         java.lang.Object retObjectOrientation = null;
         try {
             retObjectOrientation = classInstance.Get("Orientation");
-            JCObject val = (JCObject)retObjectOrientation;
-            return new Orientation(val);
+            return new Orientation(retObjectOrientation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOrientation != null ? retObjectOrientation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrientation != null ? retObjectOrientation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -985,10 +984,9 @@ public class Slider extends system.windows.controls.primitives.RangeBase  {
         java.lang.Object retObjectAutoToolTipPlacement = null;
         try {
             retObjectAutoToolTipPlacement = classInstance.Get("AutoToolTipPlacement");
-            JCObject val = (JCObject)retObjectAutoToolTipPlacement;
-            return new AutoToolTipPlacement(val);
+            return new AutoToolTipPlacement(retObjectAutoToolTipPlacement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoToolTipPlacement != null ? retObjectAutoToolTipPlacement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoToolTipPlacement != null ? retObjectAutoToolTipPlacement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1041,10 +1039,9 @@ public class Slider extends system.windows.controls.primitives.RangeBase  {
         java.lang.Object retObjectTickPlacement = null;
         try {
             retObjectTickPlacement = classInstance.Get("TickPlacement");
-            JCObject val = (JCObject)retObjectTickPlacement;
-            return new TickPlacement(val);
+            return new TickPlacement(retObjectTickPlacement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTickPlacement != null ? retObjectTickPlacement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTickPlacement != null ? retObjectTickPlacement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1089,10 +1086,9 @@ public class Slider extends system.windows.controls.primitives.RangeBase  {
         java.lang.Object retObjectDecreaseLarge = null;
         try {
             retObjectDecreaseLarge = classType.Get("DecreaseLarge");
-            JCObject val = (JCObject)retObjectDecreaseLarge;
-            return new RoutedCommand(val);
+            return new RoutedCommand(retObjectDecreaseLarge);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDecreaseLarge != null ? retObjectDecreaseLarge.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDecreaseLarge != null ? retObjectDecreaseLarge.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1111,10 +1107,9 @@ public class Slider extends system.windows.controls.primitives.RangeBase  {
         java.lang.Object retObjectDecreaseSmall = null;
         try {
             retObjectDecreaseSmall = classType.Get("DecreaseSmall");
-            JCObject val = (JCObject)retObjectDecreaseSmall;
-            return new RoutedCommand(val);
+            return new RoutedCommand(retObjectDecreaseSmall);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDecreaseSmall != null ? retObjectDecreaseSmall.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDecreaseSmall != null ? retObjectDecreaseSmall.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1133,10 +1128,9 @@ public class Slider extends system.windows.controls.primitives.RangeBase  {
         java.lang.Object retObjectIncreaseLarge = null;
         try {
             retObjectIncreaseLarge = classType.Get("IncreaseLarge");
-            JCObject val = (JCObject)retObjectIncreaseLarge;
-            return new RoutedCommand(val);
+            return new RoutedCommand(retObjectIncreaseLarge);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIncreaseLarge != null ? retObjectIncreaseLarge.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIncreaseLarge != null ? retObjectIncreaseLarge.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1155,10 +1149,9 @@ public class Slider extends system.windows.controls.primitives.RangeBase  {
         java.lang.Object retObjectIncreaseSmall = null;
         try {
             retObjectIncreaseSmall = classType.Get("IncreaseSmall");
-            JCObject val = (JCObject)retObjectIncreaseSmall;
-            return new RoutedCommand(val);
+            return new RoutedCommand(retObjectIncreaseSmall);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIncreaseSmall != null ? retObjectIncreaseSmall.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIncreaseSmall != null ? retObjectIncreaseSmall.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1177,10 +1170,9 @@ public class Slider extends system.windows.controls.primitives.RangeBase  {
         java.lang.Object retObjectMaximizeValue = null;
         try {
             retObjectMaximizeValue = classType.Get("MaximizeValue");
-            JCObject val = (JCObject)retObjectMaximizeValue;
-            return new RoutedCommand(val);
+            return new RoutedCommand(retObjectMaximizeValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaximizeValue != null ? retObjectMaximizeValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaximizeValue != null ? retObjectMaximizeValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1199,10 +1191,9 @@ public class Slider extends system.windows.controls.primitives.RangeBase  {
         java.lang.Object retObjectMinimizeValue = null;
         try {
             retObjectMinimizeValue = classType.Get("MinimizeValue");
-            JCObject val = (JCObject)retObjectMinimizeValue;
-            return new RoutedCommand(val);
+            return new RoutedCommand(retObjectMinimizeValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinimizeValue != null ? retObjectMinimizeValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinimizeValue != null ? retObjectMinimizeValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1229,10 +1220,9 @@ public class Slider extends system.windows.controls.primitives.RangeBase  {
         java.lang.Object retObjectTicks = null;
         try {
             retObjectTicks = classInstance.Get("Ticks");
-            JCObject val = (JCObject)retObjectTicks;
-            return new DoubleCollection(val);
+            return new DoubleCollection(retObjectTicks);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTicks != null ? retObjectTicks.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTicks != null ? retObjectTicks.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

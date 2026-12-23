@@ -265,10 +265,9 @@ public class PrintQueueCollection extends system.printing.PrintSystemObjects  {
         java.lang.Object retObjectGetNonGenericEnumerator = null;
         try {
             retObjectGetNonGenericEnumerator = classInstance.Invoke("GetNonGenericEnumerator");
-            JCObject objGetNonGenericEnumerator = (JCObject)retObjectGetNonGenericEnumerator;
-            return new IEnumeratorImplementation(objGetNonGenericEnumerator);
+            return new IEnumeratorImplementation(retObjectGetNonGenericEnumerator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNonGenericEnumerator != null ? retObjectGetNonGenericEnumerator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNonGenericEnumerator != null ? retObjectGetNonGenericEnumerator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -316,10 +315,9 @@ public class PrintQueueCollection extends system.printing.PrintSystemObjects  {
         java.lang.Object retObjectSyncRoot = null;
         try {
             retObjectSyncRoot = classType.Get("SyncRoot");
-            JCObject val = (JCObject)retObjectSyncRoot;
-            return new NetObject(val);
+            return new NetObject(retObjectSyncRoot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSyncRoot != null ? retObjectSyncRoot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSyncRoot != null ? retObjectSyncRoot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

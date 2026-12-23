@@ -173,10 +173,9 @@ public class XmlILIndex extends NetObject  {
         java.lang.Object retObjectLookup = null;
         try {
             retObjectLookup = classInstance.Invoke("Lookup", key);
-            JCObject objLookup = (JCObject)retObjectLookup;
-            return new XmlQueryNodeSequence(objLookup);
+            return new XmlQueryNodeSequence(retObjectLookup);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLookup != null ? retObjectLookup.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLookup != null ? retObjectLookup.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

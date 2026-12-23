@@ -222,10 +222,9 @@ public class FileInfo extends system.io.FileSystemInfo  {
         java.lang.Object retObjectCopyTo = null;
         try {
             retObjectCopyTo = classInstance.Invoke("CopyTo", destFileName);
-            JCObject objCopyTo = (JCObject)retObjectCopyTo;
-            return new FileInfo(objCopyTo);
+            return new FileInfo(retObjectCopyTo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCopyTo != null ? retObjectCopyTo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCopyTo != null ? retObjectCopyTo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -258,10 +257,9 @@ public class FileInfo extends system.io.FileSystemInfo  {
         java.lang.Object retObjectCopyTo = null;
         try {
             retObjectCopyTo = classInstance.Invoke("CopyTo", destFileName, overwrite);
-            JCObject objCopyTo = (JCObject)retObjectCopyTo;
-            return new FileInfo(objCopyTo);
+            return new FileInfo(retObjectCopyTo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCopyTo != null ? retObjectCopyTo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCopyTo != null ? retObjectCopyTo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -293,10 +291,9 @@ public class FileInfo extends system.io.FileSystemInfo  {
         java.lang.Object retObjectReplace = null;
         try {
             retObjectReplace = classInstance.Invoke("Replace", destinationFileName, destinationBackupFileName);
-            JCObject objReplace = (JCObject)retObjectReplace;
-            return new FileInfo(objReplace);
+            return new FileInfo(retObjectReplace);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReplace != null ? retObjectReplace.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReplace != null ? retObjectReplace.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -326,10 +323,9 @@ public class FileInfo extends system.io.FileSystemInfo  {
         java.lang.Object retObjectReplace = null;
         try {
             retObjectReplace = classInstance.Invoke("Replace", destinationFileName, destinationBackupFileName, ignoreMetadataErrors);
-            JCObject objReplace = (JCObject)retObjectReplace;
-            return new FileInfo(objReplace);
+            return new FileInfo(retObjectReplace);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReplace != null ? retObjectReplace.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReplace != null ? retObjectReplace.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -363,10 +359,9 @@ public class FileInfo extends system.io.FileSystemInfo  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classInstance.Invoke("Create");
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new FileStream(objCreate);
+            return new FileStream(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -397,10 +392,9 @@ public class FileInfo extends system.io.FileSystemInfo  {
         java.lang.Object retObjectOpen = null;
         try {
             retObjectOpen = classInstance.Invoke("Open", mode == null ? null : mode.getJCOInstance());
-            JCObject objOpen = (JCObject)retObjectOpen;
-            return new FileStream(objOpen);
+            return new FileStream(retObjectOpen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -432,10 +426,9 @@ public class FileInfo extends system.io.FileSystemInfo  {
         java.lang.Object retObjectOpen = null;
         try {
             retObjectOpen = classInstance.Invoke("Open", mode == null ? null : mode.getJCOInstance(), access == null ? null : access.getJCOInstance());
-            JCObject objOpen = (JCObject)retObjectOpen;
-            return new FileStream(objOpen);
+            return new FileStream(retObjectOpen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -472,10 +465,9 @@ public class FileInfo extends system.io.FileSystemInfo  {
         java.lang.Object retObjectOpen = null;
         try {
             retObjectOpen = classInstance.Invoke("Open", mode == null ? null : mode.getJCOInstance(), access == null ? null : access.getJCOInstance(), share == null ? null : share.getJCOInstance());
-            JCObject objOpen = (JCObject)retObjectOpen;
-            return new FileStream(objOpen);
+            return new FileStream(retObjectOpen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -509,10 +501,9 @@ public class FileInfo extends system.io.FileSystemInfo  {
         java.lang.Object retObjectOpenRead = null;
         try {
             retObjectOpenRead = classInstance.Invoke("OpenRead");
-            JCObject objOpenRead = (JCObject)retObjectOpenRead;
-            return new FileStream(objOpenRead);
+            return new FileStream(retObjectOpenRead);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenRead != null ? retObjectOpenRead.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenRead != null ? retObjectOpenRead.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -546,10 +537,9 @@ public class FileInfo extends system.io.FileSystemInfo  {
         java.lang.Object retObjectOpenWrite = null;
         try {
             retObjectOpenWrite = classInstance.Invoke("OpenWrite");
-            JCObject objOpenWrite = (JCObject)retObjectOpenWrite;
-            return new FileStream(objOpenWrite);
+            return new FileStream(retObjectOpenWrite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenWrite != null ? retObjectOpenWrite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenWrite != null ? retObjectOpenWrite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -583,10 +573,9 @@ public class FileInfo extends system.io.FileSystemInfo  {
         java.lang.Object retObjectOpenText = null;
         try {
             retObjectOpenText = classInstance.Invoke("OpenText");
-            JCObject objOpenText = (JCObject)retObjectOpenText;
-            return new StreamReader(objOpenText);
+            return new StreamReader(retObjectOpenText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenText != null ? retObjectOpenText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenText != null ? retObjectOpenText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -616,10 +605,9 @@ public class FileInfo extends system.io.FileSystemInfo  {
         java.lang.Object retObjectAppendText = null;
         try {
             retObjectAppendText = classInstance.Invoke("AppendText");
-            JCObject objAppendText = (JCObject)retObjectAppendText;
-            return new StreamWriter(objAppendText);
+            return new StreamWriter(retObjectAppendText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAppendText != null ? retObjectAppendText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAppendText != null ? retObjectAppendText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -649,10 +637,9 @@ public class FileInfo extends system.io.FileSystemInfo  {
         java.lang.Object retObjectCreateText = null;
         try {
             retObjectCreateText = classInstance.Invoke("CreateText");
-            JCObject objCreateText = (JCObject)retObjectCreateText;
-            return new StreamWriter(objCreateText);
+            return new StreamWriter(retObjectCreateText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateText != null ? retObjectCreateText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateText != null ? retObjectCreateText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -683,10 +670,9 @@ public class FileInfo extends system.io.FileSystemInfo  {
         java.lang.Object retObjectGetAccessControl = null;
         try {
             retObjectGetAccessControl = classInstance.Invoke("GetAccessControl");
-            JCObject objGetAccessControl = (JCObject)retObjectGetAccessControl;
-            return new FileSecurity(objGetAccessControl);
+            return new FileSecurity(retObjectGetAccessControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAccessControl != null ? retObjectGetAccessControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAccessControl != null ? retObjectGetAccessControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -718,10 +704,9 @@ public class FileInfo extends system.io.FileSystemInfo  {
         java.lang.Object retObjectGetAccessControl = null;
         try {
             retObjectGetAccessControl = classInstance.Invoke("GetAccessControl", includeSections == null ? null : includeSections.getJCOInstance());
-            JCObject objGetAccessControl = (JCObject)retObjectGetAccessControl;
-            return new FileSecurity(objGetAccessControl);
+            return new FileSecurity(retObjectGetAccessControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAccessControl != null ? retObjectGetAccessControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAccessControl != null ? retObjectGetAccessControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1026,10 +1011,9 @@ public class FileInfo extends system.io.FileSystemInfo  {
         java.lang.Object retObjectDirectory = null;
         try {
             retObjectDirectory = classInstance.Get("Directory");
-            JCObject val = (JCObject)retObjectDirectory;
-            return new DirectoryInfo(val);
+            return new DirectoryInfo(retObjectDirectory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDirectory != null ? retObjectDirectory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDirectory != null ? retObjectDirectory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

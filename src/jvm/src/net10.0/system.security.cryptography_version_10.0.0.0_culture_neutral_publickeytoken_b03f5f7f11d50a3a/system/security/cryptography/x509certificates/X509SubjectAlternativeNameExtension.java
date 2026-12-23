@@ -240,10 +240,9 @@ public class X509SubjectAlternativeNameExtension extends system.security.cryptog
         java.lang.Object retObjectEnumerateIPAddresses = null;
         try {
             retObjectEnumerateIPAddresses = classInstance.Invoke("EnumerateIPAddresses");
-            JCObject objEnumerateIPAddresses = (JCObject)retObjectEnumerateIPAddresses;
-            return new IEnumerable_1Implementation(objEnumerateIPAddresses);
+            return new IEnumerable_1Implementation(retObjectEnumerateIPAddresses);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnumerateIPAddresses != null ? retObjectEnumerateIPAddresses.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnumerateIPAddresses != null ? retObjectEnumerateIPAddresses.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -275,10 +274,9 @@ public class X509SubjectAlternativeNameExtension extends system.security.cryptog
         java.lang.Object retObjectEnumerateDnsNames = null;
         try {
             retObjectEnumerateDnsNames = classInstance.Invoke("EnumerateDnsNames");
-            JCObject objEnumerateDnsNames = (JCObject)retObjectEnumerateDnsNames;
-            return new IEnumerable_1Implementation(objEnumerateDnsNames);
+            return new IEnumerable_1Implementation(retObjectEnumerateDnsNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnumerateDnsNames != null ? retObjectEnumerateDnsNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnumerateDnsNames != null ? retObjectEnumerateDnsNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -205,10 +205,9 @@ public class ActivityStateRecord extends system.activities.tracking.TrackingReco
         java.lang.Object retObjectActivity = null;
         try {
             retObjectActivity = classInstance.Get("Activity");
-            JCObject val = (JCObject)retObjectActivity;
-            return new ActivityInfo(val);
+            return new ActivityInfo(retObjectActivity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivity != null ? retObjectActivity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivity != null ? retObjectActivity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -261,10 +260,9 @@ public class ActivityStateRecord extends system.activities.tracking.TrackingReco
         java.lang.Object retObjectArguments = null;
         try {
             retObjectArguments = classInstance.Get("Arguments");
-            JCObject val = (JCObject)retObjectArguments;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectArguments);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectArguments != null ? retObjectArguments.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectArguments != null ? retObjectArguments.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -314,10 +312,9 @@ public class ActivityStateRecord extends system.activities.tracking.TrackingReco
         java.lang.Object retObjectVariables = null;
         try {
             retObjectVariables = classInstance.Get("Variables");
-            JCObject val = (JCObject)retObjectVariables;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectVariables);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVariables != null ? retObjectVariables.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVariables != null ? retObjectVariables.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

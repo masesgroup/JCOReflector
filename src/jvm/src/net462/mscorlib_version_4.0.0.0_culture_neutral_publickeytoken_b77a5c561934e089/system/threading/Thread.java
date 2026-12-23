@@ -47,7 +47,6 @@ import system.AppDomain;
 import system.LocalDataStoreSlot;
 import system.threading.CompressedStack;
 import system.SByte;
-import system.Single;
 import system.UInt16;
 import system.UInt32;
 import system.UInt64;
@@ -410,10 +409,9 @@ public class Thread extends system.runtime.constrainedexecution.CriticalFinalize
         java.lang.Object retObjectGetDomain = null;
         try {
             retObjectGetDomain = classType.Invoke("GetDomain");
-            JCObject objGetDomain = (JCObject)retObjectGetDomain;
-            return new AppDomain(objGetDomain);
+            return new AppDomain(retObjectGetDomain);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDomain != null ? retObjectGetDomain.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDomain != null ? retObjectGetDomain.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -435,10 +433,9 @@ public class Thread extends system.runtime.constrainedexecution.CriticalFinalize
         java.lang.Object retObjectAllocateDataSlot = null;
         try {
             retObjectAllocateDataSlot = classType.Invoke("AllocateDataSlot");
-            JCObject objAllocateDataSlot = (JCObject)retObjectAllocateDataSlot;
-            return new LocalDataStoreSlot(objAllocateDataSlot);
+            return new LocalDataStoreSlot(retObjectAllocateDataSlot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAllocateDataSlot != null ? retObjectAllocateDataSlot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAllocateDataSlot != null ? retObjectAllocateDataSlot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -461,10 +458,9 @@ public class Thread extends system.runtime.constrainedexecution.CriticalFinalize
         java.lang.Object retObjectAllocateNamedDataSlot = null;
         try {
             retObjectAllocateNamedDataSlot = classType.Invoke("AllocateNamedDataSlot", name);
-            JCObject objAllocateNamedDataSlot = (JCObject)retObjectAllocateNamedDataSlot;
-            return new LocalDataStoreSlot(objAllocateNamedDataSlot);
+            return new LocalDataStoreSlot(retObjectAllocateNamedDataSlot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAllocateNamedDataSlot != null ? retObjectAllocateNamedDataSlot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAllocateNamedDataSlot != null ? retObjectAllocateNamedDataSlot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -487,10 +483,9 @@ public class Thread extends system.runtime.constrainedexecution.CriticalFinalize
         java.lang.Object retObjectGetNamedDataSlot = null;
         try {
             retObjectGetNamedDataSlot = classType.Invoke("GetNamedDataSlot", name);
-            JCObject objGetNamedDataSlot = (JCObject)retObjectGetNamedDataSlot;
-            return new LocalDataStoreSlot(objGetNamedDataSlot);
+            return new LocalDataStoreSlot(retObjectGetNamedDataSlot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNamedDataSlot != null ? retObjectGetNamedDataSlot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNamedDataSlot != null ? retObjectGetNamedDataSlot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -513,10 +508,9 @@ public class Thread extends system.runtime.constrainedexecution.CriticalFinalize
         java.lang.Object retObjectGetData = null;
         try {
             retObjectGetData = classType.Invoke("GetData", slot == null ? null : slot.getJCOInstance());
-            JCObject objGetData = (JCObject)retObjectGetData;
-            return new NetObject(objGetData);
+            return new NetObject(retObjectGetData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetData != null ? retObjectGetData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetData != null ? retObjectGetData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -535,10 +529,9 @@ public class Thread extends system.runtime.constrainedexecution.CriticalFinalize
         java.lang.Object retObjectGetApartmentState = null;
         try {
             retObjectGetApartmentState = classInstance.Invoke("GetApartmentState");
-            JCObject objGetApartmentState = (JCObject)retObjectGetApartmentState;
-            return new ApartmentState(objGetApartmentState);
+            return new ApartmentState(retObjectGetApartmentState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetApartmentState != null ? retObjectGetApartmentState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetApartmentState != null ? retObjectGetApartmentState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -558,10 +551,9 @@ public class Thread extends system.runtime.constrainedexecution.CriticalFinalize
         java.lang.Object retObjectGetCompressedStack = null;
         try {
             retObjectGetCompressedStack = classInstance.Invoke("GetCompressedStack");
-            JCObject objGetCompressedStack = (JCObject)retObjectGetCompressedStack;
-            return new CompressedStack(objGetCompressedStack);
+            return new CompressedStack(retObjectGetCompressedStack);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCompressedStack != null ? retObjectGetCompressedStack.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCompressedStack != null ? retObjectGetCompressedStack.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1067,16 +1059,16 @@ public class Thread extends system.runtime.constrainedexecution.CriticalFinalize
     /**
      * Invokes the .NET member VolatileWrite.
      *
-     * @param address the argument of type {@code JCORefOut<Single>}
-     * @param value the argument of type {@code Single}
+     * @param address the argument of type {@code JCORefOut<java.util.concurrent.atomic.AtomicReference<java.lang.Float>>}
+     * @param value the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Threading.Thread.VolatileWrite" target="_top">.NET documentation</a>
      */
-    public static void VolatileWrite(JCORefOut<Single> address, Single value) throws Throwable {
+    public static void VolatileWrite(JCORefOut<java.util.concurrent.atomic.AtomicReference<java.lang.Float>> address, float value) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("VolatileWrite", address.getJCRefOut(), value == null ? null : value.getJCOInstance());
+            classType.Invoke("VolatileWrite", address.getJCRefOut(), value);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1323,10 +1315,9 @@ public class Thread extends system.runtime.constrainedexecution.CriticalFinalize
         java.lang.Object retObjectCurrentCulture = null;
         try {
             retObjectCurrentCulture = classInstance.Get("CurrentCulture");
-            JCObject val = (JCObject)retObjectCurrentCulture;
-            return new CultureInfo(val);
+            return new CultureInfo(retObjectCurrentCulture);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentCulture != null ? retObjectCurrentCulture.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentCulture != null ? retObjectCurrentCulture.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1378,10 +1369,9 @@ public class Thread extends system.runtime.constrainedexecution.CriticalFinalize
         java.lang.Object retObjectCurrentUICulture = null;
         try {
             retObjectCurrentUICulture = classInstance.Get("CurrentUICulture");
-            JCObject val = (JCObject)retObjectCurrentUICulture;
-            return new CultureInfo(val);
+            return new CultureInfo(retObjectCurrentUICulture);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentUICulture != null ? retObjectCurrentUICulture.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentUICulture != null ? retObjectCurrentUICulture.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1430,10 +1420,9 @@ public class Thread extends system.runtime.constrainedexecution.CriticalFinalize
         java.lang.Object retObjectCurrentContext = null;
         try {
             retObjectCurrentContext = classType.Get("CurrentContext");
-            JCObject val = (JCObject)retObjectCurrentContext;
-            return new Context(val);
+            return new Context(retObjectCurrentContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentContext != null ? retObjectCurrentContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentContext != null ? retObjectCurrentContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1460,10 +1449,9 @@ public class Thread extends system.runtime.constrainedexecution.CriticalFinalize
         java.lang.Object retObjectCurrentPrincipal = null;
         try {
             retObjectCurrentPrincipal = classType.Get("CurrentPrincipal");
-            JCObject val = (JCObject)retObjectCurrentPrincipal;
-            return new IPrincipalImplementation(val);
+            return new IPrincipalImplementation(retObjectCurrentPrincipal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentPrincipal != null ? retObjectCurrentPrincipal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentPrincipal != null ? retObjectCurrentPrincipal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1545,10 +1533,9 @@ public class Thread extends system.runtime.constrainedexecution.CriticalFinalize
         java.lang.Object retObjectApartmentState = null;
         try {
             retObjectApartmentState = classInstance.Get("ApartmentState");
-            JCObject val = (JCObject)retObjectApartmentState;
-            return new ApartmentState(val);
+            return new ApartmentState(retObjectApartmentState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectApartmentState != null ? retObjectApartmentState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectApartmentState != null ? retObjectApartmentState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1590,10 +1577,9 @@ public class Thread extends system.runtime.constrainedexecution.CriticalFinalize
         java.lang.Object retObjectExecutionContext = null;
         try {
             retObjectExecutionContext = classInstance.Get("ExecutionContext");
-            JCObject val = (JCObject)retObjectExecutionContext;
-            return new ExecutionContext(val);
+            return new ExecutionContext(retObjectExecutionContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExecutionContext != null ? retObjectExecutionContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExecutionContext != null ? retObjectExecutionContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1612,10 +1598,9 @@ public class Thread extends system.runtime.constrainedexecution.CriticalFinalize
         java.lang.Object retObjectCurrentThread = null;
         try {
             retObjectCurrentThread = classType.Get("CurrentThread");
-            JCObject val = (JCObject)retObjectCurrentThread;
-            return new Thread(val);
+            return new Thread(retObjectCurrentThread);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentThread != null ? retObjectCurrentThread.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentThread != null ? retObjectCurrentThread.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1634,10 +1619,9 @@ public class Thread extends system.runtime.constrainedexecution.CriticalFinalize
         java.lang.Object retObjectPriority = null;
         try {
             retObjectPriority = classInstance.Get("Priority");
-            JCObject val = (JCObject)retObjectPriority;
-            return new ThreadPriority(val);
+            return new ThreadPriority(retObjectPriority);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPriority != null ? retObjectPriority.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPriority != null ? retObjectPriority.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1673,10 +1657,9 @@ public class Thread extends system.runtime.constrainedexecution.CriticalFinalize
         java.lang.Object retObjectThreadState = null;
         try {
             retObjectThreadState = classInstance.Get("ThreadState");
-            JCObject val = (JCObject)retObjectThreadState;
-            return new ThreadState(val);
+            return new ThreadState(retObjectThreadState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectThreadState != null ? retObjectThreadState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThreadState != null ? retObjectThreadState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

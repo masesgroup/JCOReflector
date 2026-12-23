@@ -308,10 +308,9 @@ public class CultureInfo extends NetObject  {
         java.lang.Object retObjectCreateSpecificCulture = null;
         try {
             retObjectCreateSpecificCulture = classType.Invoke("CreateSpecificCulture", name);
-            JCObject objCreateSpecificCulture = (JCObject)retObjectCreateSpecificCulture;
-            return new CultureInfo(objCreateSpecificCulture);
+            return new CultureInfo(retObjectCreateSpecificCulture);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSpecificCulture != null ? retObjectCreateSpecificCulture.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSpecificCulture != null ? retObjectCreateSpecificCulture.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -338,10 +337,9 @@ public class CultureInfo extends NetObject  {
         java.lang.Object retObjectGetConsoleFallbackUICulture = null;
         try {
             retObjectGetConsoleFallbackUICulture = classInstance.Invoke("GetConsoleFallbackUICulture");
-            JCObject objGetConsoleFallbackUICulture = (JCObject)retObjectGetConsoleFallbackUICulture;
-            return new CultureInfo(objGetConsoleFallbackUICulture);
+            return new CultureInfo(retObjectGetConsoleFallbackUICulture);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetConsoleFallbackUICulture != null ? retObjectGetConsoleFallbackUICulture.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetConsoleFallbackUICulture != null ? retObjectGetConsoleFallbackUICulture.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -375,10 +373,9 @@ public class CultureInfo extends NetObject  {
         java.lang.Object retObjectGetCultureInfo = null;
         try {
             retObjectGetCultureInfo = classType.Invoke("GetCultureInfo", culture);
-            JCObject objGetCultureInfo = (JCObject)retObjectGetCultureInfo;
-            return new CultureInfo(objGetCultureInfo);
+            return new CultureInfo(retObjectGetCultureInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCultureInfo != null ? retObjectGetCultureInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCultureInfo != null ? retObjectGetCultureInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -411,10 +408,9 @@ public class CultureInfo extends NetObject  {
         java.lang.Object retObjectGetCultureInfo = null;
         try {
             retObjectGetCultureInfo = classType.Invoke("GetCultureInfo", name, predefinedOnly);
-            JCObject objGetCultureInfo = (JCObject)retObjectGetCultureInfo;
-            return new CultureInfo(objGetCultureInfo);
+            return new CultureInfo(retObjectGetCultureInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCultureInfo != null ? retObjectGetCultureInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCultureInfo != null ? retObjectGetCultureInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -447,10 +443,9 @@ public class CultureInfo extends NetObject  {
         java.lang.Object retObjectGetCultureInfo = null;
         try {
             retObjectGetCultureInfo = classType.Invoke("GetCultureInfo", name, altName);
-            JCObject objGetCultureInfo = (JCObject)retObjectGetCultureInfo;
-            return new CultureInfo(objGetCultureInfo);
+            return new CultureInfo(retObjectGetCultureInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCultureInfo != null ? retObjectGetCultureInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCultureInfo != null ? retObjectGetCultureInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -482,10 +477,9 @@ public class CultureInfo extends NetObject  {
         java.lang.Object retObjectGetCultureInfo = null;
         try {
             retObjectGetCultureInfo = classType.Invoke("GetCultureInfo", name);
-            JCObject objGetCultureInfo = (JCObject)retObjectGetCultureInfo;
-            return new CultureInfo(objGetCultureInfo);
+            return new CultureInfo(retObjectGetCultureInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCultureInfo != null ? retObjectGetCultureInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCultureInfo != null ? retObjectGetCultureInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -519,10 +513,9 @@ public class CultureInfo extends NetObject  {
         java.lang.Object retObjectGetCultureInfoByIetfLanguageTag = null;
         try {
             retObjectGetCultureInfoByIetfLanguageTag = classType.Invoke("GetCultureInfoByIetfLanguageTag", name);
-            JCObject objGetCultureInfoByIetfLanguageTag = (JCObject)retObjectGetCultureInfoByIetfLanguageTag;
-            return new CultureInfo(objGetCultureInfoByIetfLanguageTag);
+            return new CultureInfo(retObjectGetCultureInfoByIetfLanguageTag);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCultureInfoByIetfLanguageTag != null ? retObjectGetCultureInfoByIetfLanguageTag.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCultureInfoByIetfLanguageTag != null ? retObjectGetCultureInfoByIetfLanguageTag.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -553,10 +546,9 @@ public class CultureInfo extends NetObject  {
         java.lang.Object retObjectReadOnly = null;
         try {
             retObjectReadOnly = classType.Invoke("ReadOnly", ci == null ? null : ci.getJCOInstance());
-            JCObject objReadOnly = (JCObject)retObjectReadOnly;
-            return new CultureInfo(objReadOnly);
+            return new CultureInfo(retObjectReadOnly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadOnly != null ? retObjectReadOnly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadOnly != null ? retObjectReadOnly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -627,10 +619,9 @@ public class CultureInfo extends NetObject  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -663,10 +654,9 @@ public class CultureInfo extends NetObject  {
         java.lang.Object retObjectGetFormat = null;
         try {
             retObjectGetFormat = classInstance.Invoke("GetFormat", formatType == null ? null : formatType.getJCOInstance());
-            JCObject objGetFormat = (JCObject)retObjectGetFormat;
-            return new NetObject(objGetFormat);
+            return new NetObject(retObjectGetFormat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFormat != null ? retObjectGetFormat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFormat != null ? retObjectGetFormat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -895,10 +885,9 @@ public class CultureInfo extends NetObject  {
         java.lang.Object retObjectCalendar = null;
         try {
             retObjectCalendar = classInstance.Get("Calendar");
-            JCObject val = (JCObject)retObjectCalendar;
-            return new Calendar(val);
+            return new Calendar(retObjectCalendar);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCalendar != null ? retObjectCalendar.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCalendar != null ? retObjectCalendar.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -974,10 +963,9 @@ public class CultureInfo extends NetObject  {
         java.lang.Object retObjectCompareInfo = null;
         try {
             retObjectCompareInfo = classInstance.Get("CompareInfo");
-            JCObject val = (JCObject)retObjectCompareInfo;
-            return new CompareInfo(val);
+            return new CompareInfo(retObjectCompareInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompareInfo != null ? retObjectCompareInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompareInfo != null ? retObjectCompareInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1005,10 +993,9 @@ public class CultureInfo extends NetObject  {
         java.lang.Object retObjectCurrentCulture = null;
         try {
             retObjectCurrentCulture = classType.Get("CurrentCulture");
-            JCObject val = (JCObject)retObjectCurrentCulture;
-            return new CultureInfo(val);
+            return new CultureInfo(retObjectCurrentCulture);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentCulture != null ? retObjectCurrentCulture.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentCulture != null ? retObjectCurrentCulture.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1058,10 +1045,9 @@ public class CultureInfo extends NetObject  {
         java.lang.Object retObjectCurrentUICulture = null;
         try {
             retObjectCurrentUICulture = classType.Get("CurrentUICulture");
-            JCObject val = (JCObject)retObjectCurrentUICulture;
-            return new CultureInfo(val);
+            return new CultureInfo(retObjectCurrentUICulture);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentUICulture != null ? retObjectCurrentUICulture.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentUICulture != null ? retObjectCurrentUICulture.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1106,10 +1092,9 @@ public class CultureInfo extends NetObject  {
         java.lang.Object retObjectDefaultThreadCurrentCulture = null;
         try {
             retObjectDefaultThreadCurrentCulture = classType.Get("DefaultThreadCurrentCulture");
-            JCObject val = (JCObject)retObjectDefaultThreadCurrentCulture;
-            return new CultureInfo(val);
+            return new CultureInfo(retObjectDefaultThreadCurrentCulture);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultThreadCurrentCulture != null ? retObjectDefaultThreadCurrentCulture.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultThreadCurrentCulture != null ? retObjectDefaultThreadCurrentCulture.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1145,10 +1130,9 @@ public class CultureInfo extends NetObject  {
         java.lang.Object retObjectDefaultThreadCurrentUICulture = null;
         try {
             retObjectDefaultThreadCurrentUICulture = classType.Get("DefaultThreadCurrentUICulture");
-            JCObject val = (JCObject)retObjectDefaultThreadCurrentUICulture;
-            return new CultureInfo(val);
+            return new CultureInfo(retObjectDefaultThreadCurrentUICulture);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultThreadCurrentUICulture != null ? retObjectDefaultThreadCurrentUICulture.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultThreadCurrentUICulture != null ? retObjectDefaultThreadCurrentUICulture.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1198,10 +1182,9 @@ public class CultureInfo extends NetObject  {
         java.lang.Object retObjectInstalledUICulture = null;
         try {
             retObjectInstalledUICulture = classType.Get("InstalledUICulture");
-            JCObject val = (JCObject)retObjectInstalledUICulture;
-            return new CultureInfo(val);
+            return new CultureInfo(retObjectInstalledUICulture);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInstalledUICulture != null ? retObjectInstalledUICulture.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInstalledUICulture != null ? retObjectInstalledUICulture.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1220,10 +1203,9 @@ public class CultureInfo extends NetObject  {
         java.lang.Object retObjectInvariantCulture = null;
         try {
             retObjectInvariantCulture = classType.Get("InvariantCulture");
-            JCObject val = (JCObject)retObjectInvariantCulture;
-            return new CultureInfo(val);
+            return new CultureInfo(retObjectInvariantCulture);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvariantCulture != null ? retObjectInvariantCulture.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvariantCulture != null ? retObjectInvariantCulture.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1253,10 +1235,9 @@ public class CultureInfo extends NetObject  {
         java.lang.Object retObjectParent = null;
         try {
             retObjectParent = classInstance.Get("Parent");
-            JCObject val = (JCObject)retObjectParent;
-            return new CultureInfo(val);
+            return new CultureInfo(retObjectParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1288,10 +1269,9 @@ public class CultureInfo extends NetObject  {
         java.lang.Object retObjectCultureTypes = null;
         try {
             retObjectCultureTypes = classInstance.Get("CultureTypes");
-            JCObject val = (JCObject)retObjectCultureTypes;
-            return new CultureTypes(val);
+            return new CultureTypes(retObjectCultureTypes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCultureTypes != null ? retObjectCultureTypes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCultureTypes != null ? retObjectCultureTypes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1325,10 +1305,9 @@ public class CultureInfo extends NetObject  {
         java.lang.Object retObjectDateTimeFormat = null;
         try {
             retObjectDateTimeFormat = classInstance.Get("DateTimeFormat");
-            JCObject val = (JCObject)retObjectDateTimeFormat;
-            return new DateTimeFormatInfo(val);
+            return new DateTimeFormatInfo(retObjectDateTimeFormat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDateTimeFormat != null ? retObjectDateTimeFormat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDateTimeFormat != null ? retObjectDateTimeFormat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1382,10 +1361,9 @@ public class CultureInfo extends NetObject  {
         java.lang.Object retObjectNumberFormat = null;
         try {
             retObjectNumberFormat = classInstance.Get("NumberFormat");
-            JCObject val = (JCObject)retObjectNumberFormat;
-            return new NumberFormatInfo(val);
+            return new NumberFormatInfo(retObjectNumberFormat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNumberFormat != null ? retObjectNumberFormat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNumberFormat != null ? retObjectNumberFormat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1430,10 +1408,9 @@ public class CultureInfo extends NetObject  {
         java.lang.Object retObjectTextInfo = null;
         try {
             retObjectTextInfo = classInstance.Get("TextInfo");
-            JCObject val = (JCObject)retObjectTextInfo;
-            return new TextInfo(val);
+            return new TextInfo(retObjectTextInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextInfo != null ? retObjectTextInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextInfo != null ? retObjectTextInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

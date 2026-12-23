@@ -183,10 +183,9 @@ public class Channel extends NetObject  {
         java.lang.Object retObjectCreateBounded = null;
         try {
             retObjectCreateBounded = classType.Invoke("CreateBounded", capacity);
-            JCObject objCreateBounded = (JCObject)retObjectCreateBounded;
-            return new Channel_1(objCreateBounded);
+            return new Channel_1(retObjectCreateBounded);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBounded != null ? retObjectCreateBounded.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBounded != null ? retObjectCreateBounded.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -217,10 +216,9 @@ public class Channel extends NetObject  {
         java.lang.Object retObjectCreateBounded = null;
         try {
             retObjectCreateBounded = classType.Invoke("CreateBounded", options == null ? null : options.getJCOInstance(), itemDropped);
-            JCObject objCreateBounded = (JCObject)retObjectCreateBounded;
-            return new Channel_1(objCreateBounded);
+            return new Channel_1(retObjectCreateBounded);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBounded != null ? retObjectCreateBounded.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBounded != null ? retObjectCreateBounded.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -246,10 +244,9 @@ public class Channel extends NetObject  {
         java.lang.Object retObjectCreateBounded = null;
         try {
             retObjectCreateBounded = classType.Invoke("CreateBounded", options == null ? null : options.getJCOInstance());
-            JCObject objCreateBounded = (JCObject)retObjectCreateBounded;
-            return new Channel_1(objCreateBounded);
+            return new Channel_1(retObjectCreateBounded);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBounded != null ? retObjectCreateBounded.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBounded != null ? retObjectCreateBounded.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -272,10 +269,9 @@ public class Channel extends NetObject  {
         java.lang.Object retObjectCreateUnbounded = null;
         try {
             retObjectCreateUnbounded = classType.Invoke("CreateUnbounded");
-            JCObject objCreateUnbounded = (JCObject)retObjectCreateUnbounded;
-            return new Channel_1(objCreateUnbounded);
+            return new Channel_1(retObjectCreateUnbounded);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateUnbounded != null ? retObjectCreateUnbounded.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateUnbounded != null ? retObjectCreateUnbounded.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -305,10 +301,9 @@ public class Channel extends NetObject  {
         java.lang.Object retObjectCreateUnbounded = null;
         try {
             retObjectCreateUnbounded = classType.Invoke("CreateUnbounded", options == null ? null : options.getJCOInstance());
-            JCObject objCreateUnbounded = (JCObject)retObjectCreateUnbounded;
-            return new Channel_1(objCreateUnbounded);
+            return new Channel_1(retObjectCreateUnbounded);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateUnbounded != null ? retObjectCreateUnbounded.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateUnbounded != null ? retObjectCreateUnbounded.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -331,10 +326,9 @@ public class Channel extends NetObject  {
         java.lang.Object retObjectCreateUnboundedPrioritized = null;
         try {
             retObjectCreateUnboundedPrioritized = classType.Invoke("CreateUnboundedPrioritized");
-            JCObject objCreateUnboundedPrioritized = (JCObject)retObjectCreateUnboundedPrioritized;
-            return new Channel_1(objCreateUnboundedPrioritized);
+            return new Channel_1(retObjectCreateUnboundedPrioritized);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateUnboundedPrioritized != null ? retObjectCreateUnboundedPrioritized.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateUnboundedPrioritized != null ? retObjectCreateUnboundedPrioritized.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -364,10 +358,9 @@ public class Channel extends NetObject  {
         java.lang.Object retObjectCreateUnboundedPrioritized = null;
         try {
             retObjectCreateUnboundedPrioritized = classType.Invoke("CreateUnboundedPrioritized", options == null ? null : options.getJCOInstance());
-            JCObject objCreateUnboundedPrioritized = (JCObject)retObjectCreateUnboundedPrioritized;
-            return new Channel_1(objCreateUnboundedPrioritized);
+            return new Channel_1(retObjectCreateUnboundedPrioritized);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateUnboundedPrioritized != null ? retObjectCreateUnboundedPrioritized.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateUnboundedPrioritized != null ? retObjectCreateUnboundedPrioritized.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -178,10 +178,9 @@ public class ReferentialConstraint extends system.data.metadata.edm.MetadataItem
         java.lang.Object retObjectFromProperties = null;
         try {
             retObjectFromProperties = classInstance.Get("FromProperties");
-            JCObject val = (JCObject)retObjectFromProperties;
-            return new ReadOnlyMetadataCollection_1(val);
+            return new ReadOnlyMetadataCollection_1(retObjectFromProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromProperties != null ? retObjectFromProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromProperties != null ? retObjectFromProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -200,10 +199,9 @@ public class ReferentialConstraint extends system.data.metadata.edm.MetadataItem
         java.lang.Object retObjectToProperties = null;
         try {
             retObjectToProperties = classInstance.Get("ToProperties");
-            JCObject val = (JCObject)retObjectToProperties;
-            return new ReadOnlyMetadataCollection_1(val);
+            return new ReadOnlyMetadataCollection_1(retObjectToProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToProperties != null ? retObjectToProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToProperties != null ? retObjectToProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -222,10 +220,9 @@ public class ReferentialConstraint extends system.data.metadata.edm.MetadataItem
         java.lang.Object retObjectFromRole = null;
         try {
             retObjectFromRole = classInstance.Get("FromRole");
-            JCObject val = (JCObject)retObjectFromRole;
-            return new RelationshipEndMember(val);
+            return new RelationshipEndMember(retObjectFromRole);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromRole != null ? retObjectFromRole.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromRole != null ? retObjectFromRole.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -244,10 +241,9 @@ public class ReferentialConstraint extends system.data.metadata.edm.MetadataItem
         java.lang.Object retObjectToRole = null;
         try {
             retObjectToRole = classInstance.Get("ToRole");
-            JCObject val = (JCObject)retObjectToRole;
-            return new RelationshipEndMember(val);
+            return new RelationshipEndMember(retObjectToRole);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToRole != null ? retObjectToRole.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToRole != null ? retObjectToRole.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

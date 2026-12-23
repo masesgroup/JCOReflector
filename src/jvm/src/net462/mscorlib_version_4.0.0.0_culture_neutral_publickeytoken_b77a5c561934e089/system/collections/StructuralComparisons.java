@@ -175,10 +175,9 @@ public class StructuralComparisons extends NetObject  {
         java.lang.Object retObjectStructuralComparer = null;
         try {
             retObjectStructuralComparer = classType.Get("StructuralComparer");
-            JCObject val = (JCObject)retObjectStructuralComparer;
-            return new IComparerImplementation(val);
+            return new IComparerImplementation(retObjectStructuralComparer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStructuralComparer != null ? retObjectStructuralComparer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStructuralComparer != null ? retObjectStructuralComparer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -197,10 +196,9 @@ public class StructuralComparisons extends NetObject  {
         java.lang.Object retObjectStructuralEqualityComparer = null;
         try {
             retObjectStructuralEqualityComparer = classType.Get("StructuralEqualityComparer");
-            JCObject val = (JCObject)retObjectStructuralEqualityComparer;
-            return new IEqualityComparerImplementation(val);
+            return new IEqualityComparerImplementation(retObjectStructuralEqualityComparer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStructuralEqualityComparer != null ? retObjectStructuralEqualityComparer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStructuralEqualityComparer != null ? retObjectStructuralEqualityComparer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

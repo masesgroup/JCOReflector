@@ -195,10 +195,9 @@ public class _AssemblyImplementation extends NetObject implements _Assembly {
         java.lang.Object retObjectGetFile = null;
         try {
             retObjectGetFile = classInstance.Invoke("GetFile", name);
-            JCObject objGetFile = (JCObject)retObjectGetFile;
-            return new FileStream(objGetFile);
+            return new FileStream(retObjectGetFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFile != null ? retObjectGetFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFile != null ? retObjectGetFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -275,10 +274,9 @@ public class _AssemblyImplementation extends NetObject implements _Assembly {
         java.lang.Object retObjectGetManifestResourceStream = null;
         try {
             retObjectGetManifestResourceStream = classInstance.Invoke("GetManifestResourceStream", name);
-            JCObject objGetManifestResourceStream = (JCObject)retObjectGetManifestResourceStream;
-            return new Stream(objGetManifestResourceStream);
+            return new Stream(retObjectGetManifestResourceStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetManifestResourceStream != null ? retObjectGetManifestResourceStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetManifestResourceStream != null ? retObjectGetManifestResourceStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -299,10 +297,9 @@ public class _AssemblyImplementation extends NetObject implements _Assembly {
         java.lang.Object retObjectGetManifestResourceStream = null;
         try {
             retObjectGetManifestResourceStream = classInstance.Invoke("GetManifestResourceStream", type == null ? null : type.getJCOInstance(), name);
-            JCObject objGetManifestResourceStream = (JCObject)retObjectGetManifestResourceStream;
-            return new Stream(objGetManifestResourceStream);
+            return new Stream(retObjectGetManifestResourceStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetManifestResourceStream != null ? retObjectGetManifestResourceStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetManifestResourceStream != null ? retObjectGetManifestResourceStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -322,10 +319,9 @@ public class _AssemblyImplementation extends NetObject implements _Assembly {
         java.lang.Object retObjectCreateInstance = null;
         try {
             retObjectCreateInstance = classInstance.Invoke("CreateInstance", typeName);
-            JCObject objCreateInstance = (JCObject)retObjectCreateInstance;
-            return new NetObject(objCreateInstance);
+            return new NetObject(retObjectCreateInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateInstance != null ? retObjectCreateInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateInstance != null ? retObjectCreateInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -346,10 +342,9 @@ public class _AssemblyImplementation extends NetObject implements _Assembly {
         java.lang.Object retObjectCreateInstance = null;
         try {
             retObjectCreateInstance = classInstance.Invoke("CreateInstance", typeName, ignoreCase);
-            JCObject objCreateInstance = (JCObject)retObjectCreateInstance;
-            return new NetObject(objCreateInstance);
+            return new NetObject(retObjectCreateInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateInstance != null ? retObjectCreateInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateInstance != null ? retObjectCreateInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -375,10 +370,9 @@ public class _AssemblyImplementation extends NetObject implements _Assembly {
         java.lang.Object retObjectCreateInstance = null;
         try {
             retObjectCreateInstance = classInstance.Invoke("CreateInstance", typeName, ignoreCase, bindingAttr == null ? null : bindingAttr.getJCOInstance(), binder == null ? null : binder.getJCOInstance(), toObjectFromArray(args), culture == null ? null : culture.getJCOInstance(), toObjectFromArray(activationAttributes));
-            JCObject objCreateInstance = (JCObject)retObjectCreateInstance;
-            return new NetObject(objCreateInstance);
+            return new NetObject(retObjectCreateInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateInstance != null ? retObjectCreateInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateInstance != null ? retObjectCreateInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -457,10 +451,9 @@ public class _AssemblyImplementation extends NetObject implements _Assembly {
         java.lang.Object retObjectGetSatelliteAssembly = null;
         try {
             retObjectGetSatelliteAssembly = classInstance.Invoke("GetSatelliteAssembly", culture == null ? null : culture.getJCOInstance());
-            JCObject objGetSatelliteAssembly = (JCObject)retObjectGetSatelliteAssembly;
-            return new Assembly(objGetSatelliteAssembly);
+            return new Assembly(retObjectGetSatelliteAssembly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSatelliteAssembly != null ? retObjectGetSatelliteAssembly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSatelliteAssembly != null ? retObjectGetSatelliteAssembly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -481,10 +474,9 @@ public class _AssemblyImplementation extends NetObject implements _Assembly {
         java.lang.Object retObjectGetSatelliteAssembly = null;
         try {
             retObjectGetSatelliteAssembly = classInstance.Invoke("GetSatelliteAssembly", culture == null ? null : culture.getJCOInstance(), version == null ? null : version.getJCOInstance());
-            JCObject objGetSatelliteAssembly = (JCObject)retObjectGetSatelliteAssembly;
-            return new Assembly(objGetSatelliteAssembly);
+            return new Assembly(retObjectGetSatelliteAssembly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSatelliteAssembly != null ? retObjectGetSatelliteAssembly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSatelliteAssembly != null ? retObjectGetSatelliteAssembly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -503,10 +495,9 @@ public class _AssemblyImplementation extends NetObject implements _Assembly {
         java.lang.Object retObjectGetName = null;
         try {
             retObjectGetName = classInstance.Invoke("GetName");
-            JCObject objGetName = (JCObject)retObjectGetName;
-            return new AssemblyName(objGetName);
+            return new AssemblyName(retObjectGetName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetName != null ? retObjectGetName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetName != null ? retObjectGetName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -526,10 +517,9 @@ public class _AssemblyImplementation extends NetObject implements _Assembly {
         java.lang.Object retObjectGetName = null;
         try {
             retObjectGetName = classInstance.Invoke("GetName", copiedName);
-            JCObject objGetName = (JCObject)retObjectGetName;
-            return new AssemblyName(objGetName);
+            return new AssemblyName(retObjectGetName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetName != null ? retObjectGetName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetName != null ? retObjectGetName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -577,10 +567,9 @@ public class _AssemblyImplementation extends NetObject implements _Assembly {
         java.lang.Object retObjectGetManifestResourceInfo = null;
         try {
             retObjectGetManifestResourceInfo = classInstance.Invoke("GetManifestResourceInfo", resourceName);
-            JCObject objGetManifestResourceInfo = (JCObject)retObjectGetManifestResourceInfo;
-            return new ManifestResourceInfo(objGetManifestResourceInfo);
+            return new ManifestResourceInfo(retObjectGetManifestResourceInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetManifestResourceInfo != null ? retObjectGetManifestResourceInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetManifestResourceInfo != null ? retObjectGetManifestResourceInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -600,10 +589,9 @@ public class _AssemblyImplementation extends NetObject implements _Assembly {
         java.lang.Object retObjectGetModule = null;
         try {
             retObjectGetModule = classInstance.Invoke("GetModule", name);
-            JCObject objGetModule = (JCObject)retObjectGetModule;
-            return new Module(objGetModule);
+            return new Module(retObjectGetModule);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetModule != null ? retObjectGetModule.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetModule != null ? retObjectGetModule.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -624,10 +612,9 @@ public class _AssemblyImplementation extends NetObject implements _Assembly {
         java.lang.Object retObjectLoadModule = null;
         try {
             retObjectLoadModule = classInstance.Invoke("LoadModule", moduleName, rawModule);
-            JCObject objLoadModule = (JCObject)retObjectLoadModule;
-            return new Module(objLoadModule);
+            return new Module(retObjectLoadModule);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadModule != null ? retObjectLoadModule.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadModule != null ? retObjectLoadModule.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -648,10 +635,9 @@ public class _AssemblyImplementation extends NetObject implements _Assembly {
         java.lang.Object retObjectLoadModule = null;
         try {
             retObjectLoadModule = classInstance.Invoke("LoadModule", dupParam0, dupParam1.getJCRefOut());
-            JCObject objLoadModule = (JCObject)retObjectLoadModule;
-            return new Module(objLoadModule);
+            return new Module(retObjectLoadModule);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadModule != null ? retObjectLoadModule.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadModule != null ? retObjectLoadModule.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -673,10 +659,9 @@ public class _AssemblyImplementation extends NetObject implements _Assembly {
         java.lang.Object retObjectLoadModule = null;
         try {
             retObjectLoadModule = classInstance.Invoke("LoadModule", moduleName, rawModule, rawSymbolStore);
-            JCObject objLoadModule = (JCObject)retObjectLoadModule;
-            return new Module(objLoadModule);
+            return new Module(retObjectLoadModule);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadModule != null ? retObjectLoadModule.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadModule != null ? retObjectLoadModule.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -698,10 +683,9 @@ public class _AssemblyImplementation extends NetObject implements _Assembly {
         java.lang.Object retObjectLoadModule = null;
         try {
             retObjectLoadModule = classInstance.Invoke("LoadModule", dupParam0, dupParam1.getJCRefOut(), dupParam2.getJCRefOut());
-            JCObject objLoadModule = (JCObject)retObjectLoadModule;
-            return new Module(objLoadModule);
+            return new Module(retObjectLoadModule);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadModule != null ? retObjectLoadModule.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadModule != null ? retObjectLoadModule.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -865,10 +849,9 @@ public class _AssemblyImplementation extends NetObject implements _Assembly {
         java.lang.Object retObjectGetType = null;
         try {
             retObjectGetType = classInstance.Invoke("GetType", name);
-            JCObject objGetType = (JCObject)retObjectGetType;
-            return new NetType(objGetType);
+            return new NetType(retObjectGetType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetType != null ? retObjectGetType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetType != null ? retObjectGetType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -889,10 +872,9 @@ public class _AssemblyImplementation extends NetObject implements _Assembly {
         java.lang.Object retObjectGetType = null;
         try {
             retObjectGetType = classInstance.Invoke("GetType", name, throwOnError);
-            JCObject objGetType = (JCObject)retObjectGetType;
-            return new NetType(objGetType);
+            return new NetType(retObjectGetType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetType != null ? retObjectGetType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetType != null ? retObjectGetType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -914,10 +896,9 @@ public class _AssemblyImplementation extends NetObject implements _Assembly {
         java.lang.Object retObjectGetType = null;
         try {
             retObjectGetType = classInstance.Invoke("GetType", name, throwOnError, ignoreCase);
-            JCObject objGetType = (JCObject)retObjectGetType;
-            return new NetType(objGetType);
+            return new NetType(retObjectGetType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetType != null ? retObjectGetType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetType != null ? retObjectGetType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1035,10 +1016,9 @@ public class _AssemblyImplementation extends NetObject implements _Assembly {
         java.lang.Object retObjectEntryPoint = null;
         try {
             retObjectEntryPoint = classInstance.Get("EntryPoint");
-            JCObject val = (JCObject)retObjectEntryPoint;
-            return new MethodInfo(val);
+            return new MethodInfo(retObjectEntryPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEntryPoint != null ? retObjectEntryPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEntryPoint != null ? retObjectEntryPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1057,10 +1037,9 @@ public class _AssemblyImplementation extends NetObject implements _Assembly {
         java.lang.Object retObjectEvidence = null;
         try {
             retObjectEvidence = classInstance.Get("Evidence");
-            JCObject val = (JCObject)retObjectEvidence;
-            return new Evidence(val);
+            return new Evidence(retObjectEvidence);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEvidence != null ? retObjectEvidence.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEvidence != null ? retObjectEvidence.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

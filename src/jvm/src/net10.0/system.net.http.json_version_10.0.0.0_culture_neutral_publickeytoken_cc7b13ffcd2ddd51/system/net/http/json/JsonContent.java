@@ -193,10 +193,9 @@ public class JsonContent extends system.net.http.HttpContent  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", inputValue == null ? null : inputValue.getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), mediaType == null ? null : mediaType.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new JsonContent(objCreate);
+            return new JsonContent(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -233,10 +232,9 @@ public class JsonContent extends system.net.http.HttpContent  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", inputValue == null ? null : inputValue.getJCOInstance(), inputType == null ? null : inputType.getJCOInstance(), mediaType == null ? null : mediaType.getJCOInstance(), options == null ? null : options.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new JsonContent(objCreate);
+            return new JsonContent(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -271,10 +269,9 @@ public class JsonContent extends system.net.http.HttpContent  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", inputValue == null ? null : ((IJCOBridgeReflected)inputValue).getJCOInstance(), mediaType == null ? null : mediaType.getJCOInstance(), options == null ? null : options.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new JsonContent(objCreate);
+            return new JsonContent(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -311,10 +308,9 @@ public class JsonContent extends system.net.http.HttpContent  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", inputValue == null ? null : ((IJCOBridgeReflected)inputValue).getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), mediaType == null ? null : mediaType.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new JsonContent(objCreate);
+            return new JsonContent(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -337,10 +333,9 @@ public class JsonContent extends system.net.http.HttpContent  {
         java.lang.Object retObjectValue = null;
         try {
             retObjectValue = classInstance.Get("Value");
-            JCObject val = (JCObject)retObjectValue;
-            return new NetObject(val);
+            return new NetObject(retObjectValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValue != null ? retObjectValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValue != null ? retObjectValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -359,10 +354,9 @@ public class JsonContent extends system.net.http.HttpContent  {
         java.lang.Object retObjectObjectType = null;
         try {
             retObjectObjectType = classInstance.Get("ObjectType");
-            JCObject val = (JCObject)retObjectObjectType;
-            return new NetType(val);
+            return new NetType(retObjectObjectType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectObjectType != null ? retObjectObjectType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectObjectType != null ? retObjectObjectType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

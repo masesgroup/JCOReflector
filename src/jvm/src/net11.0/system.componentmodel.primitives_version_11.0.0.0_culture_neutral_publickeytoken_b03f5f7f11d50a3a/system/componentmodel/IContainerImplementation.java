@@ -233,10 +233,9 @@ public class IContainerImplementation extends NetObject implements IContainer {
         java.lang.Object retObjectComponents = null;
         try {
             retObjectComponents = classInstance.Get("Components");
-            JCObject val = (JCObject)retObjectComponents;
-            return new ComponentCollection(val);
+            return new ComponentCollection(retObjectComponents);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectComponents != null ? retObjectComponents.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectComponents != null ? retObjectComponents.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

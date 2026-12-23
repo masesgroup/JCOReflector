@@ -280,10 +280,9 @@ public class ActivityToolboxItem extends system.drawing.design.ToolboxItem  {
         java.lang.Object retObjectGetToolboxImage = null;
         try {
             retObjectGetToolboxImage = classType.Invoke("GetToolboxImage", activityType == null ? null : activityType.getJCOInstance());
-            JCObject objGetToolboxImage = (JCObject)retObjectGetToolboxImage;
-            return new Image(objGetToolboxImage);
+            return new Image(retObjectGetToolboxImage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetToolboxImage != null ? retObjectGetToolboxImage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetToolboxImage != null ? retObjectGetToolboxImage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

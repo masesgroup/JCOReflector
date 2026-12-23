@@ -252,10 +252,9 @@ public class ParallelOptions extends NetObject  {
         java.lang.Object retObjectCancellationToken = null;
         try {
             retObjectCancellationToken = classInstance.Get("CancellationToken");
-            JCObject val = (JCObject)retObjectCancellationToken;
-            return new CancellationToken(val);
+            return new CancellationToken(retObjectCancellationToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCancellationToken != null ? retObjectCancellationToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCancellationToken != null ? retObjectCancellationToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -291,10 +290,9 @@ public class ParallelOptions extends NetObject  {
         java.lang.Object retObjectTaskScheduler = null;
         try {
             retObjectTaskScheduler = classInstance.Get("TaskScheduler");
-            JCObject val = (JCObject)retObjectTaskScheduler;
-            return new TaskScheduler(val);
+            return new TaskScheduler(retObjectTaskScheduler);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTaskScheduler != null ? retObjectTaskScheduler.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTaskScheduler != null ? retObjectTaskScheduler.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

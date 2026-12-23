@@ -253,10 +253,9 @@ public class ActivityPreviewDesignerTheme extends system.workflow.componentmodel
         java.lang.Object retObjectPreviewBackColor = null;
         try {
             retObjectPreviewBackColor = classInstance.Get("PreviewBackColor");
-            JCObject val = (JCObject)retObjectPreviewBackColor;
-            return new Color(val);
+            return new Color(retObjectPreviewBackColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreviewBackColor != null ? retObjectPreviewBackColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreviewBackColor != null ? retObjectPreviewBackColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -306,10 +305,9 @@ public class ActivityPreviewDesignerTheme extends system.workflow.componentmodel
         java.lang.Object retObjectPreviewBorderColor = null;
         try {
             retObjectPreviewBorderColor = classInstance.Get("PreviewBorderColor");
-            JCObject val = (JCObject)retObjectPreviewBorderColor;
-            return new Color(val);
+            return new Color(retObjectPreviewBorderColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreviewBorderColor != null ? retObjectPreviewBorderColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreviewBorderColor != null ? retObjectPreviewBorderColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -360,10 +358,9 @@ public class ActivityPreviewDesignerTheme extends system.workflow.componentmodel
         java.lang.Object retObjectPreviewForeColor = null;
         try {
             retObjectPreviewForeColor = classInstance.Get("PreviewForeColor");
-            JCObject val = (JCObject)retObjectPreviewForeColor;
-            return new Color(val);
+            return new Color(retObjectPreviewForeColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreviewForeColor != null ? retObjectPreviewForeColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreviewForeColor != null ? retObjectPreviewForeColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

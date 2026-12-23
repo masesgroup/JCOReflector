@@ -211,10 +211,9 @@ public class DataGridViewLinkCell extends system.windows.forms.DataGridViewCell 
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -417,10 +416,9 @@ public class DataGridViewLinkCell extends system.windows.forms.DataGridViewCell 
         java.lang.Object retObjectActiveLinkColor = null;
         try {
             retObjectActiveLinkColor = classInstance.Get("ActiveLinkColor");
-            JCObject val = (JCObject)retObjectActiveLinkColor;
-            return new Color(val);
+            return new Color(retObjectActiveLinkColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActiveLinkColor != null ? retObjectActiveLinkColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActiveLinkColor != null ? retObjectActiveLinkColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -495,10 +493,9 @@ public class DataGridViewLinkCell extends system.windows.forms.DataGridViewCell 
         java.lang.Object retObjectLinkColor = null;
         try {
             retObjectLinkColor = classInstance.Get("LinkColor");
-            JCObject val = (JCObject)retObjectLinkColor;
-            return new Color(val);
+            return new Color(retObjectLinkColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLinkColor != null ? retObjectLinkColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLinkColor != null ? retObjectLinkColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -573,10 +570,9 @@ public class DataGridViewLinkCell extends system.windows.forms.DataGridViewCell 
         java.lang.Object retObjectVisitedLinkColor = null;
         try {
             retObjectVisitedLinkColor = classInstance.Get("VisitedLinkColor");
-            JCObject val = (JCObject)retObjectVisitedLinkColor;
-            return new Color(val);
+            return new Color(retObjectVisitedLinkColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVisitedLinkColor != null ? retObjectVisitedLinkColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVisitedLinkColor != null ? retObjectVisitedLinkColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -639,10 +635,9 @@ public class DataGridViewLinkCell extends system.windows.forms.DataGridViewCell 
         java.lang.Object retObjectLinkBehavior = null;
         try {
             retObjectLinkBehavior = classInstance.Get("LinkBehavior");
-            JCObject val = (JCObject)retObjectLinkBehavior;
-            return new LinkBehavior(val);
+            return new LinkBehavior(retObjectLinkBehavior);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLinkBehavior != null ? retObjectLinkBehavior.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLinkBehavior != null ? retObjectLinkBehavior.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

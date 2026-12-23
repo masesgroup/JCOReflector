@@ -234,10 +234,9 @@ public class ExceptionRegionEncoder extends system.ValueType  {
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", kind == null ? null : kind.getJCOInstance(), tryOffset, tryLength, handlerOffset, handlerLength, catchType == null ? null : catchType.getJCOInstance(), filterOffset);
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new ExceptionRegionEncoder(objAdd);
+            return new ExceptionRegionEncoder(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -269,10 +268,9 @@ public class ExceptionRegionEncoder extends system.ValueType  {
         java.lang.Object retObjectAddCatch = null;
         try {
             retObjectAddCatch = classInstance.Invoke("AddCatch", tryOffset, tryLength, handlerOffset, handlerLength, catchType == null ? null : catchType.getJCOInstance());
-            JCObject objAddCatch = (JCObject)retObjectAddCatch;
-            return new ExceptionRegionEncoder(objAddCatch);
+            return new ExceptionRegionEncoder(retObjectAddCatch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddCatch != null ? retObjectAddCatch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddCatch != null ? retObjectAddCatch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -303,10 +301,9 @@ public class ExceptionRegionEncoder extends system.ValueType  {
         java.lang.Object retObjectAddFault = null;
         try {
             retObjectAddFault = classInstance.Invoke("AddFault", tryOffset, tryLength, handlerOffset, handlerLength);
-            JCObject objAddFault = (JCObject)retObjectAddFault;
-            return new ExceptionRegionEncoder(objAddFault);
+            return new ExceptionRegionEncoder(retObjectAddFault);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddFault != null ? retObjectAddFault.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddFault != null ? retObjectAddFault.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -338,10 +335,9 @@ public class ExceptionRegionEncoder extends system.ValueType  {
         java.lang.Object retObjectAddFilter = null;
         try {
             retObjectAddFilter = classInstance.Invoke("AddFilter", tryOffset, tryLength, handlerOffset, handlerLength, filterOffset);
-            JCObject objAddFilter = (JCObject)retObjectAddFilter;
-            return new ExceptionRegionEncoder(objAddFilter);
+            return new ExceptionRegionEncoder(retObjectAddFilter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddFilter != null ? retObjectAddFilter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddFilter != null ? retObjectAddFilter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -372,10 +368,9 @@ public class ExceptionRegionEncoder extends system.ValueType  {
         java.lang.Object retObjectAddFinally = null;
         try {
             retObjectAddFinally = classInstance.Invoke("AddFinally", tryOffset, tryLength, handlerOffset, handlerLength);
-            JCObject objAddFinally = (JCObject)retObjectAddFinally;
-            return new ExceptionRegionEncoder(objAddFinally);
+            return new ExceptionRegionEncoder(retObjectAddFinally);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddFinally != null ? retObjectAddFinally.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddFinally != null ? retObjectAddFinally.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -419,10 +414,9 @@ public class ExceptionRegionEncoder extends system.ValueType  {
         java.lang.Object retObjectBuilder = null;
         try {
             retObjectBuilder = classInstance.Get("Builder");
-            JCObject val = (JCObject)retObjectBuilder;
-            return new BlobBuilder(val);
+            return new BlobBuilder(retObjectBuilder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuilder != null ? retObjectBuilder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuilder != null ? retObjectBuilder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

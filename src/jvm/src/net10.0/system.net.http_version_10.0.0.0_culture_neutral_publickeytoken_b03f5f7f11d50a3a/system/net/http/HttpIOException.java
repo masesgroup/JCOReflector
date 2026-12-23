@@ -207,10 +207,9 @@ public class HttpIOException extends system.io.IOException {
         java.lang.Object retObjectHttpRequestError = null;
         try {
             retObjectHttpRequestError = classInstance.Get("HttpRequestError");
-            JCObject val = (JCObject)retObjectHttpRequestError;
-            return new HttpRequestError(val);
+            return new HttpRequestError(retObjectHttpRequestError);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHttpRequestError != null ? retObjectHttpRequestError.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHttpRequestError != null ? retObjectHttpRequestError.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

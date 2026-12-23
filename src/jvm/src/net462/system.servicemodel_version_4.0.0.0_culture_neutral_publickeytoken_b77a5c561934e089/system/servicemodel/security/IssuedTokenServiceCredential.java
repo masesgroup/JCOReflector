@@ -237,10 +237,9 @@ public class IssuedTokenServiceCredential extends NetObject  {
         java.lang.Object retObjectKnownCertificates = null;
         try {
             retObjectKnownCertificates = classInstance.Get("KnownCertificates");
-            JCObject val = (JCObject)retObjectKnownCertificates;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectKnownCertificates);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKnownCertificates != null ? retObjectKnownCertificates.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKnownCertificates != null ? retObjectKnownCertificates.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -260,10 +259,9 @@ public class IssuedTokenServiceCredential extends NetObject  {
         java.lang.Object retObjectAllowedAudienceUris = null;
         try {
             retObjectAllowedAudienceUris = classInstance.Get("AllowedAudienceUris");
-            JCObject val = (JCObject)retObjectAllowedAudienceUris;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectAllowedAudienceUris);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAllowedAudienceUris != null ? retObjectAllowedAudienceUris.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAllowedAudienceUris != null ? retObjectAllowedAudienceUris.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -282,10 +280,9 @@ public class IssuedTokenServiceCredential extends NetObject  {
         java.lang.Object retObjectAudienceUriMode = null;
         try {
             retObjectAudienceUriMode = classInstance.Get("AudienceUriMode");
-            JCObject val = (JCObject)retObjectAudienceUriMode;
-            return new AudienceUriMode(val);
+            return new AudienceUriMode(retObjectAudienceUriMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAudienceUriMode != null ? retObjectAudienceUriMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAudienceUriMode != null ? retObjectAudienceUriMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -337,10 +334,9 @@ public class IssuedTokenServiceCredential extends NetObject  {
         java.lang.Object retObjectCustomCertificateValidator = null;
         try {
             retObjectCustomCertificateValidator = classInstance.Get("CustomCertificateValidator");
-            JCObject val = (JCObject)retObjectCustomCertificateValidator;
-            return new X509CertificateValidator(val);
+            return new X509CertificateValidator(retObjectCustomCertificateValidator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCustomCertificateValidator != null ? retObjectCustomCertificateValidator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCustomCertificateValidator != null ? retObjectCustomCertificateValidator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -392,10 +388,9 @@ public class IssuedTokenServiceCredential extends NetObject  {
         java.lang.Object retObjectSamlSerializer = null;
         try {
             retObjectSamlSerializer = classInstance.Get("SamlSerializer");
-            JCObject val = (JCObject)retObjectSamlSerializer;
-            return new SamlSerializer(val);
+            return new SamlSerializer(retObjectSamlSerializer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSamlSerializer != null ? retObjectSamlSerializer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSamlSerializer != null ? retObjectSamlSerializer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -447,10 +442,9 @@ public class IssuedTokenServiceCredential extends NetObject  {
         java.lang.Object retObjectTrustedStoreLocation = null;
         try {
             retObjectTrustedStoreLocation = classInstance.Get("TrustedStoreLocation");
-            JCObject val = (JCObject)retObjectTrustedStoreLocation;
-            return new StoreLocation(val);
+            return new StoreLocation(retObjectTrustedStoreLocation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrustedStoreLocation != null ? retObjectTrustedStoreLocation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrustedStoreLocation != null ? retObjectTrustedStoreLocation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -502,10 +496,9 @@ public class IssuedTokenServiceCredential extends NetObject  {
         java.lang.Object retObjectRevocationMode = null;
         try {
             retObjectRevocationMode = classInstance.Get("RevocationMode");
-            JCObject val = (JCObject)retObjectRevocationMode;
-            return new X509RevocationMode(val);
+            return new X509RevocationMode(retObjectRevocationMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRevocationMode != null ? retObjectRevocationMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRevocationMode != null ? retObjectRevocationMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -557,10 +550,9 @@ public class IssuedTokenServiceCredential extends NetObject  {
         java.lang.Object retObjectCertificateValidationMode = null;
         try {
             retObjectCertificateValidationMode = classInstance.Get("CertificateValidationMode");
-            JCObject val = (JCObject)retObjectCertificateValidationMode;
-            return new X509CertificateValidationMode(val);
+            return new X509CertificateValidationMode(retObjectCertificateValidationMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCertificateValidationMode != null ? retObjectCertificateValidationMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCertificateValidationMode != null ? retObjectCertificateValidationMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

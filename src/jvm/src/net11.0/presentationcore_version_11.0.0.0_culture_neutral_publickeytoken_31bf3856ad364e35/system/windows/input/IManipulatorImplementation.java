@@ -161,10 +161,9 @@ public class IManipulatorImplementation extends NetObject implements IManipulato
         java.lang.Object retObjectGetPosition = null;
         try {
             retObjectGetPosition = classInstance.Invoke("GetPosition", relativeTo == null ? null : relativeTo.getJCOInstance());
-            JCObject objGetPosition = (JCObject)retObjectGetPosition;
-            return new Point(objGetPosition);
+            return new Point(retObjectGetPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPosition != null ? retObjectGetPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPosition != null ? retObjectGetPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

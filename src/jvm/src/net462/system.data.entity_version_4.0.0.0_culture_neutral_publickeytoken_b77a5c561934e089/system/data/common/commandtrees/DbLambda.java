@@ -202,10 +202,9 @@ public class DbLambda extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", body == null ? null : body.getJCOInstance(), variables == null ? null : variables.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new DbLambda(objCreate);
+            return new DbLambda(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -233,10 +232,9 @@ public class DbLambda extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", body == null ? null : body.getJCOInstance(), toObjectFromArray(variables));
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new DbLambda(objCreate);
+            return new DbLambda(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -281,10 +279,9 @@ public class DbLambda extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", argument1Type == null ? null : argument1Type.getJCOInstance(), argument2Type == null ? null : argument2Type.getJCOInstance(), argument3Type == null ? null : argument3Type.getJCOInstance(), argument4Type == null ? null : argument4Type.getJCOInstance(), argument5Type == null ? null : argument5Type.getJCOInstance(), argument6Type == null ? null : argument6Type.getJCOInstance(), argument7Type == null ? null : argument7Type.getJCOInstance(), argument8Type == null ? null : argument8Type.getJCOInstance(), argument9Type == null ? null : argument9Type.getJCOInstance(), argument10Type == null ? null : argument10Type.getJCOInstance(), argument11Type == null ? null : argument11Type.getJCOInstance(), argument12Type == null ? null : argument12Type.getJCOInstance(), argument13Type == null ? null : argument13Type.getJCOInstance(), argument14Type == null ? null : argument14Type.getJCOInstance(), argument15Type == null ? null : argument15Type.getJCOInstance(), argument16Type == null ? null : argument16Type.getJCOInstance(), lambdaFunction);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new DbLambda(objCreate);
+            return new DbLambda(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -328,10 +325,9 @@ public class DbLambda extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", argument1Type == null ? null : argument1Type.getJCOInstance(), argument2Type == null ? null : argument2Type.getJCOInstance(), argument3Type == null ? null : argument3Type.getJCOInstance(), argument4Type == null ? null : argument4Type.getJCOInstance(), argument5Type == null ? null : argument5Type.getJCOInstance(), argument6Type == null ? null : argument6Type.getJCOInstance(), argument7Type == null ? null : argument7Type.getJCOInstance(), argument8Type == null ? null : argument8Type.getJCOInstance(), argument9Type == null ? null : argument9Type.getJCOInstance(), argument10Type == null ? null : argument10Type.getJCOInstance(), argument11Type == null ? null : argument11Type.getJCOInstance(), argument12Type == null ? null : argument12Type.getJCOInstance(), argument13Type == null ? null : argument13Type.getJCOInstance(), argument14Type == null ? null : argument14Type.getJCOInstance(), argument15Type == null ? null : argument15Type.getJCOInstance(), lambdaFunction);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new DbLambda(objCreate);
+            return new DbLambda(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -374,10 +370,9 @@ public class DbLambda extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", argument1Type == null ? null : argument1Type.getJCOInstance(), argument2Type == null ? null : argument2Type.getJCOInstance(), argument3Type == null ? null : argument3Type.getJCOInstance(), argument4Type == null ? null : argument4Type.getJCOInstance(), argument5Type == null ? null : argument5Type.getJCOInstance(), argument6Type == null ? null : argument6Type.getJCOInstance(), argument7Type == null ? null : argument7Type.getJCOInstance(), argument8Type == null ? null : argument8Type.getJCOInstance(), argument9Type == null ? null : argument9Type.getJCOInstance(), argument10Type == null ? null : argument10Type.getJCOInstance(), argument11Type == null ? null : argument11Type.getJCOInstance(), argument12Type == null ? null : argument12Type.getJCOInstance(), argument13Type == null ? null : argument13Type.getJCOInstance(), argument14Type == null ? null : argument14Type.getJCOInstance(), lambdaFunction);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new DbLambda(objCreate);
+            return new DbLambda(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -419,10 +414,9 @@ public class DbLambda extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", argument1Type == null ? null : argument1Type.getJCOInstance(), argument2Type == null ? null : argument2Type.getJCOInstance(), argument3Type == null ? null : argument3Type.getJCOInstance(), argument4Type == null ? null : argument4Type.getJCOInstance(), argument5Type == null ? null : argument5Type.getJCOInstance(), argument6Type == null ? null : argument6Type.getJCOInstance(), argument7Type == null ? null : argument7Type.getJCOInstance(), argument8Type == null ? null : argument8Type.getJCOInstance(), argument9Type == null ? null : argument9Type.getJCOInstance(), argument10Type == null ? null : argument10Type.getJCOInstance(), argument11Type == null ? null : argument11Type.getJCOInstance(), argument12Type == null ? null : argument12Type.getJCOInstance(), argument13Type == null ? null : argument13Type.getJCOInstance(), lambdaFunction);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new DbLambda(objCreate);
+            return new DbLambda(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -463,10 +457,9 @@ public class DbLambda extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", argument1Type == null ? null : argument1Type.getJCOInstance(), argument2Type == null ? null : argument2Type.getJCOInstance(), argument3Type == null ? null : argument3Type.getJCOInstance(), argument4Type == null ? null : argument4Type.getJCOInstance(), argument5Type == null ? null : argument5Type.getJCOInstance(), argument6Type == null ? null : argument6Type.getJCOInstance(), argument7Type == null ? null : argument7Type.getJCOInstance(), argument8Type == null ? null : argument8Type.getJCOInstance(), argument9Type == null ? null : argument9Type.getJCOInstance(), argument10Type == null ? null : argument10Type.getJCOInstance(), argument11Type == null ? null : argument11Type.getJCOInstance(), argument12Type == null ? null : argument12Type.getJCOInstance(), lambdaFunction);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new DbLambda(objCreate);
+            return new DbLambda(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -506,10 +499,9 @@ public class DbLambda extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", argument1Type == null ? null : argument1Type.getJCOInstance(), argument2Type == null ? null : argument2Type.getJCOInstance(), argument3Type == null ? null : argument3Type.getJCOInstance(), argument4Type == null ? null : argument4Type.getJCOInstance(), argument5Type == null ? null : argument5Type.getJCOInstance(), argument6Type == null ? null : argument6Type.getJCOInstance(), argument7Type == null ? null : argument7Type.getJCOInstance(), argument8Type == null ? null : argument8Type.getJCOInstance(), argument9Type == null ? null : argument9Type.getJCOInstance(), argument10Type == null ? null : argument10Type.getJCOInstance(), argument11Type == null ? null : argument11Type.getJCOInstance(), lambdaFunction);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new DbLambda(objCreate);
+            return new DbLambda(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -548,10 +540,9 @@ public class DbLambda extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", argument1Type == null ? null : argument1Type.getJCOInstance(), argument2Type == null ? null : argument2Type.getJCOInstance(), argument3Type == null ? null : argument3Type.getJCOInstance(), argument4Type == null ? null : argument4Type.getJCOInstance(), argument5Type == null ? null : argument5Type.getJCOInstance(), argument6Type == null ? null : argument6Type.getJCOInstance(), argument7Type == null ? null : argument7Type.getJCOInstance(), argument8Type == null ? null : argument8Type.getJCOInstance(), argument9Type == null ? null : argument9Type.getJCOInstance(), argument10Type == null ? null : argument10Type.getJCOInstance(), lambdaFunction);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new DbLambda(objCreate);
+            return new DbLambda(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -589,10 +580,9 @@ public class DbLambda extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", argument1Type == null ? null : argument1Type.getJCOInstance(), argument2Type == null ? null : argument2Type.getJCOInstance(), argument3Type == null ? null : argument3Type.getJCOInstance(), argument4Type == null ? null : argument4Type.getJCOInstance(), argument5Type == null ? null : argument5Type.getJCOInstance(), argument6Type == null ? null : argument6Type.getJCOInstance(), argument7Type == null ? null : argument7Type.getJCOInstance(), argument8Type == null ? null : argument8Type.getJCOInstance(), argument9Type == null ? null : argument9Type.getJCOInstance(), lambdaFunction);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new DbLambda(objCreate);
+            return new DbLambda(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -629,10 +619,9 @@ public class DbLambda extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", argument1Type == null ? null : argument1Type.getJCOInstance(), argument2Type == null ? null : argument2Type.getJCOInstance(), argument3Type == null ? null : argument3Type.getJCOInstance(), argument4Type == null ? null : argument4Type.getJCOInstance(), argument5Type == null ? null : argument5Type.getJCOInstance(), argument6Type == null ? null : argument6Type.getJCOInstance(), argument7Type == null ? null : argument7Type.getJCOInstance(), argument8Type == null ? null : argument8Type.getJCOInstance(), lambdaFunction);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new DbLambda(objCreate);
+            return new DbLambda(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -668,10 +657,9 @@ public class DbLambda extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", argument1Type == null ? null : argument1Type.getJCOInstance(), argument2Type == null ? null : argument2Type.getJCOInstance(), argument3Type == null ? null : argument3Type.getJCOInstance(), argument4Type == null ? null : argument4Type.getJCOInstance(), argument5Type == null ? null : argument5Type.getJCOInstance(), argument6Type == null ? null : argument6Type.getJCOInstance(), argument7Type == null ? null : argument7Type.getJCOInstance(), lambdaFunction);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new DbLambda(objCreate);
+            return new DbLambda(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -706,10 +694,9 @@ public class DbLambda extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", argument1Type == null ? null : argument1Type.getJCOInstance(), argument2Type == null ? null : argument2Type.getJCOInstance(), argument3Type == null ? null : argument3Type.getJCOInstance(), argument4Type == null ? null : argument4Type.getJCOInstance(), argument5Type == null ? null : argument5Type.getJCOInstance(), argument6Type == null ? null : argument6Type.getJCOInstance(), lambdaFunction);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new DbLambda(objCreate);
+            return new DbLambda(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -743,10 +730,9 @@ public class DbLambda extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", argument1Type == null ? null : argument1Type.getJCOInstance(), argument2Type == null ? null : argument2Type.getJCOInstance(), argument3Type == null ? null : argument3Type.getJCOInstance(), argument4Type == null ? null : argument4Type.getJCOInstance(), argument5Type == null ? null : argument5Type.getJCOInstance(), lambdaFunction);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new DbLambda(objCreate);
+            return new DbLambda(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -779,10 +765,9 @@ public class DbLambda extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", argument1Type == null ? null : argument1Type.getJCOInstance(), argument2Type == null ? null : argument2Type.getJCOInstance(), argument3Type == null ? null : argument3Type.getJCOInstance(), argument4Type == null ? null : argument4Type.getJCOInstance(), lambdaFunction);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new DbLambda(objCreate);
+            return new DbLambda(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -814,10 +799,9 @@ public class DbLambda extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", argument1Type == null ? null : argument1Type.getJCOInstance(), argument2Type == null ? null : argument2Type.getJCOInstance(), argument3Type == null ? null : argument3Type.getJCOInstance(), lambdaFunction);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new DbLambda(objCreate);
+            return new DbLambda(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -848,10 +832,9 @@ public class DbLambda extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", argument1Type == null ? null : argument1Type.getJCOInstance(), argument2Type == null ? null : argument2Type.getJCOInstance(), lambdaFunction);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new DbLambda(objCreate);
+            return new DbLambda(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -881,10 +864,9 @@ public class DbLambda extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", argument1Type == null ? null : argument1Type.getJCOInstance(), lambdaFunction);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new DbLambda(objCreate);
+            return new DbLambda(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -907,10 +889,9 @@ public class DbLambda extends NetObject  {
         java.lang.Object retObjectVariables = null;
         try {
             retObjectVariables = classInstance.Get("Variables");
-            JCObject val = (JCObject)retObjectVariables;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectVariables);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVariables != null ? retObjectVariables.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVariables != null ? retObjectVariables.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -929,10 +910,9 @@ public class DbLambda extends NetObject  {
         java.lang.Object retObjectBody = null;
         try {
             retObjectBody = classInstance.Get("Body");
-            JCObject val = (JCObject)retObjectBody;
-            return new DbExpression(val);
+            return new DbExpression(retObjectBody);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBody != null ? retObjectBody.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBody != null ? retObjectBody.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

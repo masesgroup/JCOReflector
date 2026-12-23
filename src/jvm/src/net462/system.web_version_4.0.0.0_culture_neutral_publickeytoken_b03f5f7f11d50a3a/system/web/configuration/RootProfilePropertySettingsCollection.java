@@ -199,10 +199,9 @@ public class RootProfilePropertySettingsCollection extends system.web.configurat
         java.lang.Object retObjectGroupSettings = null;
         try {
             retObjectGroupSettings = classInstance.Get("GroupSettings");
-            JCObject val = (JCObject)retObjectGroupSettings;
-            return new ProfileGroupSettingsCollection(val);
+            return new ProfileGroupSettingsCollection(retObjectGroupSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGroupSettings != null ? retObjectGroupSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupSettings != null ? retObjectGroupSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

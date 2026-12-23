@@ -354,10 +354,9 @@ public class NotifyIcon extends system.componentmodel.Component  {
         java.lang.Object retObjectIcon = null;
         try {
             retObjectIcon = classInstance.Get("Icon");
-            JCObject val = (JCObject)retObjectIcon;
-            return new Icon(val);
+            return new Icon(retObjectIcon);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIcon != null ? retObjectIcon.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIcon != null ? retObjectIcon.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -406,10 +405,9 @@ public class NotifyIcon extends system.componentmodel.Component  {
         java.lang.Object retObjectTag = null;
         try {
             retObjectTag = classInstance.Get("Tag");
-            JCObject val = (JCObject)retObjectTag;
-            return new NetObject(val);
+            return new NetObject(retObjectTag);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTag != null ? retObjectTag.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTag != null ? retObjectTag.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -576,10 +574,9 @@ public class NotifyIcon extends system.componentmodel.Component  {
         java.lang.Object retObjectContextMenuStrip = null;
         try {
             retObjectContextMenuStrip = classInstance.Get("ContextMenuStrip");
-            JCObject val = (JCObject)retObjectContextMenuStrip;
-            return new ContextMenuStrip(val);
+            return new ContextMenuStrip(retObjectContextMenuStrip);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextMenuStrip != null ? retObjectContextMenuStrip.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextMenuStrip != null ? retObjectContextMenuStrip.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -615,10 +612,9 @@ public class NotifyIcon extends system.componentmodel.Component  {
         java.lang.Object retObjectBalloonTipIcon = null;
         try {
             retObjectBalloonTipIcon = classInstance.Get("BalloonTipIcon");
-            JCObject val = (JCObject)retObjectBalloonTipIcon;
-            return new ToolTipIcon(val);
+            return new ToolTipIcon(retObjectBalloonTipIcon);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBalloonTipIcon != null ? retObjectBalloonTipIcon.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBalloonTipIcon != null ? retObjectBalloonTipIcon.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

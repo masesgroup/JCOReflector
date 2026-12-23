@@ -618,10 +618,9 @@ public class GC extends NetObject  {
         java.lang.Object retObjectGetConfigurationVariables = null;
         try {
             retObjectGetConfigurationVariables = classType.Invoke("GetConfigurationVariables");
-            JCObject objGetConfigurationVariables = (JCObject)retObjectGetConfigurationVariables;
-            return new IReadOnlyDictionary_2Implementation(objGetConfigurationVariables);
+            return new IReadOnlyDictionary_2Implementation(retObjectGetConfigurationVariables);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetConfigurationVariables != null ? retObjectGetConfigurationVariables.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetConfigurationVariables != null ? retObjectGetConfigurationVariables.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -649,10 +648,9 @@ public class GC extends NetObject  {
         java.lang.Object retObjectGetGCMemoryInfo = null;
         try {
             retObjectGetGCMemoryInfo = classType.Invoke("GetGCMemoryInfo");
-            JCObject objGetGCMemoryInfo = (JCObject)retObjectGetGCMemoryInfo;
-            return new GCMemoryInfo(objGetGCMemoryInfo);
+            return new GCMemoryInfo(retObjectGetGCMemoryInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetGCMemoryInfo != null ? retObjectGetGCMemoryInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetGCMemoryInfo != null ? retObjectGetGCMemoryInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -684,10 +682,9 @@ public class GC extends NetObject  {
         java.lang.Object retObjectGetGCMemoryInfo = null;
         try {
             retObjectGetGCMemoryInfo = classType.Invoke("GetGCMemoryInfo", kind == null ? null : kind.getJCOInstance());
-            JCObject objGetGCMemoryInfo = (JCObject)retObjectGetGCMemoryInfo;
-            return new GCMemoryInfo(objGetGCMemoryInfo);
+            return new GCMemoryInfo(retObjectGetGCMemoryInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetGCMemoryInfo != null ? retObjectGetGCMemoryInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetGCMemoryInfo != null ? retObjectGetGCMemoryInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -706,10 +703,9 @@ public class GC extends NetObject  {
         java.lang.Object retObjectWaitForFullGCApproach = null;
         try {
             retObjectWaitForFullGCApproach = classType.Invoke("WaitForFullGCApproach");
-            JCObject objWaitForFullGCApproach = (JCObject)retObjectWaitForFullGCApproach;
-            return new GCNotificationStatus(objWaitForFullGCApproach);
+            return new GCNotificationStatus(retObjectWaitForFullGCApproach);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitForFullGCApproach != null ? retObjectWaitForFullGCApproach.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitForFullGCApproach != null ? retObjectWaitForFullGCApproach.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -740,10 +736,9 @@ public class GC extends NetObject  {
         java.lang.Object retObjectWaitForFullGCApproach = null;
         try {
             retObjectWaitForFullGCApproach = classType.Invoke("WaitForFullGCApproach", millisecondsTimeout);
-            JCObject objWaitForFullGCApproach = (JCObject)retObjectWaitForFullGCApproach;
-            return new GCNotificationStatus(objWaitForFullGCApproach);
+            return new GCNotificationStatus(retObjectWaitForFullGCApproach);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitForFullGCApproach != null ? retObjectWaitForFullGCApproach.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitForFullGCApproach != null ? retObjectWaitForFullGCApproach.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -771,10 +766,9 @@ public class GC extends NetObject  {
         java.lang.Object retObjectWaitForFullGCApproach = null;
         try {
             retObjectWaitForFullGCApproach = classType.Invoke("WaitForFullGCApproach", timeout == null ? null : timeout.getJCOInstance());
-            JCObject objWaitForFullGCApproach = (JCObject)retObjectWaitForFullGCApproach;
-            return new GCNotificationStatus(objWaitForFullGCApproach);
+            return new GCNotificationStatus(retObjectWaitForFullGCApproach);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitForFullGCApproach != null ? retObjectWaitForFullGCApproach.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitForFullGCApproach != null ? retObjectWaitForFullGCApproach.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -793,10 +787,9 @@ public class GC extends NetObject  {
         java.lang.Object retObjectWaitForFullGCComplete = null;
         try {
             retObjectWaitForFullGCComplete = classType.Invoke("WaitForFullGCComplete");
-            JCObject objWaitForFullGCComplete = (JCObject)retObjectWaitForFullGCComplete;
-            return new GCNotificationStatus(objWaitForFullGCComplete);
+            return new GCNotificationStatus(retObjectWaitForFullGCComplete);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitForFullGCComplete != null ? retObjectWaitForFullGCComplete.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitForFullGCComplete != null ? retObjectWaitForFullGCComplete.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -827,10 +820,9 @@ public class GC extends NetObject  {
         java.lang.Object retObjectWaitForFullGCComplete = null;
         try {
             retObjectWaitForFullGCComplete = classType.Invoke("WaitForFullGCComplete", millisecondsTimeout);
-            JCObject objWaitForFullGCComplete = (JCObject)retObjectWaitForFullGCComplete;
-            return new GCNotificationStatus(objWaitForFullGCComplete);
+            return new GCNotificationStatus(retObjectWaitForFullGCComplete);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitForFullGCComplete != null ? retObjectWaitForFullGCComplete.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitForFullGCComplete != null ? retObjectWaitForFullGCComplete.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -858,10 +850,9 @@ public class GC extends NetObject  {
         java.lang.Object retObjectWaitForFullGCComplete = null;
         try {
             retObjectWaitForFullGCComplete = classType.Invoke("WaitForFullGCComplete", timeout == null ? null : timeout.getJCOInstance());
-            JCObject objWaitForFullGCComplete = (JCObject)retObjectWaitForFullGCComplete;
-            return new GCNotificationStatus(objWaitForFullGCComplete);
+            return new GCNotificationStatus(retObjectWaitForFullGCComplete);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitForFullGCComplete != null ? retObjectWaitForFullGCComplete.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitForFullGCComplete != null ? retObjectWaitForFullGCComplete.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -880,10 +871,9 @@ public class GC extends NetObject  {
         java.lang.Object retObjectGetTotalPauseDuration = null;
         try {
             retObjectGetTotalPauseDuration = classType.Invoke("GetTotalPauseDuration");
-            JCObject objGetTotalPauseDuration = (JCObject)retObjectGetTotalPauseDuration;
-            return new TimeSpan(objGetTotalPauseDuration);
+            return new TimeSpan(retObjectGetTotalPauseDuration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTotalPauseDuration != null ? retObjectGetTotalPauseDuration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTotalPauseDuration != null ? retObjectGetTotalPauseDuration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

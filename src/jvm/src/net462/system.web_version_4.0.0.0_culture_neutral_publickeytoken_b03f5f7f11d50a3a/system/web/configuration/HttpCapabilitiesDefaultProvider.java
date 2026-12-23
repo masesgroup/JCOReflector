@@ -247,10 +247,9 @@ public class HttpCapabilitiesDefaultProvider extends system.web.configuration.Ht
         java.lang.Object retObjectGetBrowserCapabilities = null;
         try {
             retObjectGetBrowserCapabilities = classInstance.Invoke("GetBrowserCapabilities", request == null ? null : request.getJCOInstance());
-            JCObject objGetBrowserCapabilities = (JCObject)retObjectGetBrowserCapabilities;
-            return new HttpBrowserCapabilities(objGetBrowserCapabilities);
+            return new HttpBrowserCapabilities(retObjectGetBrowserCapabilities);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBrowserCapabilities != null ? retObjectGetBrowserCapabilities.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBrowserCapabilities != null ? retObjectGetBrowserCapabilities.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -383,10 +382,9 @@ public class HttpCapabilitiesDefaultProvider extends system.web.configuration.Ht
         java.lang.Object retObjectCacheTime = null;
         try {
             retObjectCacheTime = classInstance.Get("CacheTime");
-            JCObject val = (JCObject)retObjectCacheTime;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectCacheTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCacheTime != null ? retObjectCacheTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCacheTime != null ? retObjectCacheTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -422,10 +420,9 @@ public class HttpCapabilitiesDefaultProvider extends system.web.configuration.Ht
         java.lang.Object retObjectResultType = null;
         try {
             retObjectResultType = classInstance.Get("ResultType");
-            JCObject val = (JCObject)retObjectResultType;
-            return new NetType(val);
+            return new NetType(retObjectResultType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResultType != null ? retObjectResultType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResultType != null ? retObjectResultType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

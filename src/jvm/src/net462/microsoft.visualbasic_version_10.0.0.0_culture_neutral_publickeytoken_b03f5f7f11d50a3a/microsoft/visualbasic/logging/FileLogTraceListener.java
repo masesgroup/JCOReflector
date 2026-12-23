@@ -1007,10 +1007,9 @@ public class FileLogTraceListener extends system.diagnostics.TraceListener  {
         java.lang.Object retObjectDiskSpaceExhaustedBehavior = null;
         try {
             retObjectDiskSpaceExhaustedBehavior = classInstance.Get("DiskSpaceExhaustedBehavior");
-            JCObject val = (JCObject)retObjectDiskSpaceExhaustedBehavior;
-            return new DiskSpaceExhaustedOption(val);
+            return new DiskSpaceExhaustedOption(retObjectDiskSpaceExhaustedBehavior);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDiskSpaceExhaustedBehavior != null ? retObjectDiskSpaceExhaustedBehavior.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDiskSpaceExhaustedBehavior != null ? retObjectDiskSpaceExhaustedBehavior.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1077,10 +1076,9 @@ public class FileLogTraceListener extends system.diagnostics.TraceListener  {
         java.lang.Object retObjectLogFileCreationSchedule = null;
         try {
             retObjectLogFileCreationSchedule = classInstance.Get("LogFileCreationSchedule");
-            JCObject val = (JCObject)retObjectLogFileCreationSchedule;
-            return new LogFileCreationScheduleOption(val);
+            return new LogFileCreationScheduleOption(retObjectLogFileCreationSchedule);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLogFileCreationSchedule != null ? retObjectLogFileCreationSchedule.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLogFileCreationSchedule != null ? retObjectLogFileCreationSchedule.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1144,10 +1142,9 @@ public class FileLogTraceListener extends system.diagnostics.TraceListener  {
         java.lang.Object retObjectLocation = null;
         try {
             retObjectLocation = classInstance.Get("Location");
-            JCObject val = (JCObject)retObjectLocation;
-            return new LogFileLocation(val);
+            return new LogFileLocation(retObjectLocation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocation != null ? retObjectLocation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocation != null ? retObjectLocation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1442,10 +1439,9 @@ public class FileLogTraceListener extends system.diagnostics.TraceListener  {
         java.lang.Object retObjectEncoding = null;
         try {
             retObjectEncoding = classInstance.Get("Encoding");
-            JCObject val = (JCObject)retObjectEncoding;
-            return new Encoding(val);
+            return new Encoding(retObjectEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEncoding != null ? retObjectEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncoding != null ? retObjectEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

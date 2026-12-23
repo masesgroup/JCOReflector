@@ -452,10 +452,9 @@ public class DesignerOptions extends NetObject  {
         java.lang.Object retObjectGridSize = null;
         try {
             retObjectGridSize = classInstance.Get("GridSize");
-            JCObject val = (JCObject)retObjectGridSize;
-            return new Size(val);
+            return new Size(retObjectGridSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGridSize != null ? retObjectGridSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGridSize != null ? retObjectGridSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -183,10 +183,9 @@ public class RedirectionDuration extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", duration, ns);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new RedirectionDuration(objCreate);
+            return new RedirectionDuration(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -209,10 +208,9 @@ public class RedirectionDuration extends NetObject  {
         java.lang.Object retObjectPermanent = null;
         try {
             retObjectPermanent = classType.Get("Permanent");
-            JCObject val = (JCObject)retObjectPermanent;
-            return new RedirectionDuration(val);
+            return new RedirectionDuration(retObjectPermanent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPermanent != null ? retObjectPermanent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPermanent != null ? retObjectPermanent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -231,10 +229,9 @@ public class RedirectionDuration extends NetObject  {
         java.lang.Object retObjectTemporary = null;
         try {
             retObjectTemporary = classType.Get("Temporary");
-            JCObject val = (JCObject)retObjectTemporary;
-            return new RedirectionDuration(val);
+            return new RedirectionDuration(retObjectTemporary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTemporary != null ? retObjectTemporary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTemporary != null ? retObjectTemporary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -391,10 +391,9 @@ public class ManagementObjectSearcher extends system.componentmodel.Component  {
         java.lang.Object retObjectGet = null;
         try {
             retObjectGet = classInstance.Invoke("Get");
-            JCObject objGet = (JCObject)retObjectGet;
-            return new ManagementObjectCollection(objGet);
+            return new ManagementObjectCollection(retObjectGet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -447,10 +446,9 @@ public class ManagementObjectSearcher extends system.componentmodel.Component  {
         java.lang.Object retObjectOptions = null;
         try {
             retObjectOptions = classInstance.Get("Options");
-            JCObject val = (JCObject)retObjectOptions;
-            return new EnumerationOptions(val);
+            return new EnumerationOptions(retObjectOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOptions != null ? retObjectOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOptions != null ? retObjectOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -487,10 +485,9 @@ public class ManagementObjectSearcher extends system.componentmodel.Component  {
         java.lang.Object retObjectScope = null;
         try {
             retObjectScope = classInstance.Get("Scope");
-            JCObject val = (JCObject)retObjectScope;
-            return new ManagementScope(val);
+            return new ManagementScope(retObjectScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScope != null ? retObjectScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScope != null ? retObjectScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -533,10 +530,9 @@ public class ManagementObjectSearcher extends system.componentmodel.Component  {
         java.lang.Object retObjectQuery = null;
         try {
             retObjectQuery = classInstance.Get("Query");
-            JCObject val = (JCObject)retObjectQuery;
-            return new ObjectQuery(val);
+            return new ObjectQuery(retObjectQuery);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectQuery != null ? retObjectQuery.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectQuery != null ? retObjectQuery.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

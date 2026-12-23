@@ -433,10 +433,9 @@ public class DataContractSerializer extends system.runtime.serialization.XmlObje
         java.lang.Object retObjectReadObject = null;
         try {
             retObjectReadObject = classInstance.Invoke("ReadObject", reader == null ? null : reader.getJCOInstance(), verifyObjectName, dataContractResolver == null ? null : dataContractResolver.getJCOInstance());
-            JCObject objReadObject = (JCObject)retObjectReadObject;
-            return new NetObject(objReadObject);
+            return new NetObject(retObjectReadObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadObject != null ? retObjectReadObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadObject != null ? retObjectReadObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -467,10 +466,9 @@ public class DataContractSerializer extends system.runtime.serialization.XmlObje
         java.lang.Object retObjectReadObject = null;
         try {
             retObjectReadObject = classInstance.Invoke("ReadObject", reader == null ? null : reader.getJCOInstance(), verifyObjectName);
-            JCObject objReadObject = (JCObject)retObjectReadObject;
-            return new NetObject(objReadObject);
+            return new NetObject(retObjectReadObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadObject != null ? retObjectReadObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadObject != null ? retObjectReadObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -501,10 +499,9 @@ public class DataContractSerializer extends system.runtime.serialization.XmlObje
         java.lang.Object retObjectReadObject = null;
         try {
             retObjectReadObject = classInstance.Invoke("ReadObject", reader == null ? null : reader.getJCOInstance(), verifyObjectName);
-            JCObject objReadObject = (JCObject)retObjectReadObject;
-            return new NetObject(objReadObject);
+            return new NetObject(retObjectReadObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadObject != null ? retObjectReadObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadObject != null ? retObjectReadObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -534,10 +531,9 @@ public class DataContractSerializer extends system.runtime.serialization.XmlObje
         java.lang.Object retObjectReadObject = null;
         try {
             retObjectReadObject = classInstance.Invoke("ReadObject", reader == null ? null : reader.getJCOInstance());
-            JCObject objReadObject = (JCObject)retObjectReadObject;
-            return new NetObject(objReadObject);
+            return new NetObject(retObjectReadObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadObject != null ? retObjectReadObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadObject != null ? retObjectReadObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -902,10 +898,9 @@ public class DataContractSerializer extends system.runtime.serialization.XmlObje
         java.lang.Object retObjectKnownTypes = null;
         try {
             retObjectKnownTypes = classInstance.Get("KnownTypes");
-            JCObject val = (JCObject)retObjectKnownTypes;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectKnownTypes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKnownTypes != null ? retObjectKnownTypes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKnownTypes != null ? retObjectKnownTypes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -924,10 +919,9 @@ public class DataContractSerializer extends system.runtime.serialization.XmlObje
         java.lang.Object retObjectDataContractResolver = null;
         try {
             retObjectDataContractResolver = classInstance.Get("DataContractResolver");
-            JCObject val = (JCObject)retObjectDataContractResolver;
-            return new DataContractResolver(val);
+            return new DataContractResolver(retObjectDataContractResolver);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataContractResolver != null ? retObjectDataContractResolver.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataContractResolver != null ? retObjectDataContractResolver.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

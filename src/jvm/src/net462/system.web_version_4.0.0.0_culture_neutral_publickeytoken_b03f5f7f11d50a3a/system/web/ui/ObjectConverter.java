@@ -199,10 +199,9 @@ public class ObjectConverter extends NetObject  {
         java.lang.Object retObjectConvertValue = null;
         try {
             retObjectConvertValue = classType.Invoke("ConvertValue", value == null ? null : value.getJCOInstance(), toType == null ? null : toType.getJCOInstance(), formatString);
-            JCObject objConvertValue = (JCObject)retObjectConvertValue;
-            return new NetObject(objConvertValue);
+            return new NetObject(retObjectConvertValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConvertValue != null ? retObjectConvertValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConvertValue != null ? retObjectConvertValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

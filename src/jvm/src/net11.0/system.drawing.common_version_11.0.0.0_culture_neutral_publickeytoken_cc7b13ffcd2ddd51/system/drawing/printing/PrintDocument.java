@@ -263,10 +263,9 @@ public class PrintDocument extends system.componentmodel.Component  {
         java.lang.Object retObjectDefaultPageSettings = null;
         try {
             retObjectDefaultPageSettings = classInstance.Get("DefaultPageSettings");
-            JCObject val = (JCObject)retObjectDefaultPageSettings;
-            return new PageSettings(val);
+            return new PageSettings(retObjectDefaultPageSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultPageSettings != null ? retObjectDefaultPageSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultPageSettings != null ? retObjectDefaultPageSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -304,10 +303,9 @@ public class PrintDocument extends system.componentmodel.Component  {
         java.lang.Object retObjectPrintController = null;
         try {
             retObjectPrintController = classInstance.Get("PrintController");
-            JCObject val = (JCObject)retObjectPrintController;
-            return new PrintController(val);
+            return new PrintController(retObjectPrintController);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrintController != null ? retObjectPrintController.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrintController != null ? retObjectPrintController.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -343,10 +341,9 @@ public class PrintDocument extends system.componentmodel.Component  {
         java.lang.Object retObjectPrinterSettings = null;
         try {
             retObjectPrinterSettings = classInstance.Get("PrinterSettings");
-            JCObject val = (JCObject)retObjectPrinterSettings;
-            return new PrinterSettings(val);
+            return new PrinterSettings(retObjectPrinterSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrinterSettings != null ? retObjectPrinterSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrinterSettings != null ? retObjectPrinterSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

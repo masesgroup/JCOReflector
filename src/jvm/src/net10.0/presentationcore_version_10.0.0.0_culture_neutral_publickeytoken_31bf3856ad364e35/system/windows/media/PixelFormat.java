@@ -289,10 +289,9 @@ public class PixelFormat extends system.ValueType  {
         java.lang.Object retObjectMasks = null;
         try {
             retObjectMasks = classInstance.Get("Masks");
-            JCObject val = (JCObject)retObjectMasks;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectMasks);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMasks != null ? retObjectMasks.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMasks != null ? retObjectMasks.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

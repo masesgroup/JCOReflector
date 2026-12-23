@@ -1415,10 +1415,9 @@ public class DSA extends system.security.cryptography.AsymmetricAlgorithm  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create");
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new DSA(objCreate);
+            return new DSA(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1442,10 +1441,9 @@ public class DSA extends system.security.cryptography.AsymmetricAlgorithm  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", keySizeInBits);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new DSA(objCreate);
+            return new DSA(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1469,10 +1467,9 @@ public class DSA extends system.security.cryptography.AsymmetricAlgorithm  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", parameters == null ? null : parameters.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new DSA(objCreate);
+            return new DSA(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1506,10 +1503,9 @@ public class DSA extends system.security.cryptography.AsymmetricAlgorithm  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", algName);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new DSA(objCreate);
+            return new DSA(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1529,10 +1525,9 @@ public class DSA extends system.security.cryptography.AsymmetricAlgorithm  {
         java.lang.Object retObjectExportParameters = null;
         try {
             retObjectExportParameters = classInstance.Invoke("ExportParameters", includePrivateParameters);
-            JCObject objExportParameters = (JCObject)retObjectExportParameters;
-            return new DSAParameters(objExportParameters);
+            return new DSAParameters(retObjectExportParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExportParameters != null ? retObjectExportParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExportParameters != null ? retObjectExportParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

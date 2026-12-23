@@ -173,10 +173,9 @@ public class EnumBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectDefineLiteral = null;
         try {
             retObjectDefineLiteral = classInstance.Invoke("DefineLiteral", literalName, literalValue == null ? null : literalValue.getJCOInstance());
-            JCObject objDefineLiteral = (JCObject)retObjectDefineLiteral;
-            return new FieldBuilder(objDefineLiteral);
+            return new FieldBuilder(retObjectDefineLiteral);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineLiteral != null ? retObjectDefineLiteral.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineLiteral != null ? retObjectDefineLiteral.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -195,10 +194,9 @@ public class EnumBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectCreateTypeInfo = null;
         try {
             retObjectCreateTypeInfo = classInstance.Invoke("CreateTypeInfo");
-            JCObject objCreateTypeInfo = (JCObject)retObjectCreateTypeInfo;
-            return new TypeInfo(objCreateTypeInfo);
+            return new TypeInfo(retObjectCreateTypeInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateTypeInfo != null ? retObjectCreateTypeInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateTypeInfo != null ? retObjectCreateTypeInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -217,10 +215,9 @@ public class EnumBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectCreateType = null;
         try {
             retObjectCreateType = classInstance.Invoke("CreateType");
-            JCObject objCreateType = (JCObject)retObjectCreateType;
-            return new NetType(objCreateType);
+            return new NetType(retObjectCreateType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateType != null ? retObjectCreateType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateType != null ? retObjectCreateType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -239,10 +236,9 @@ public class EnumBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectGetNullableUnderlyingType = null;
         try {
             retObjectGetNullableUnderlyingType = classInstance.Invoke("GetNullableUnderlyingType");
-            JCObject objGetNullableUnderlyingType = (JCObject)retObjectGetNullableUnderlyingType;
-            return new NetType(objGetNullableUnderlyingType);
+            return new NetType(retObjectGetNullableUnderlyingType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNullableUnderlyingType != null ? retObjectGetNullableUnderlyingType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNullableUnderlyingType != null ? retObjectGetNullableUnderlyingType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -270,10 +266,9 @@ public class EnumBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectMakeArrayType = null;
         try {
             retObjectMakeArrayType = classInstance.Invoke("MakeArrayType");
-            JCObject objMakeArrayType = (JCObject)retObjectMakeArrayType;
-            return new NetType(objMakeArrayType);
+            return new NetType(retObjectMakeArrayType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMakeArrayType != null ? retObjectMakeArrayType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMakeArrayType != null ? retObjectMakeArrayType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -304,10 +299,9 @@ public class EnumBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectMakeArrayType = null;
         try {
             retObjectMakeArrayType = classInstance.Invoke("MakeArrayType", rank);
-            JCObject objMakeArrayType = (JCObject)retObjectMakeArrayType;
-            return new NetType(objMakeArrayType);
+            return new NetType(retObjectMakeArrayType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMakeArrayType != null ? retObjectMakeArrayType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMakeArrayType != null ? retObjectMakeArrayType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -335,10 +329,9 @@ public class EnumBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectMakeByRefType = null;
         try {
             retObjectMakeByRefType = classInstance.Invoke("MakeByRefType");
-            JCObject objMakeByRefType = (JCObject)retObjectMakeByRefType;
-            return new NetType(objMakeByRefType);
+            return new NetType(retObjectMakeByRefType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMakeByRefType != null ? retObjectMakeByRefType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMakeByRefType != null ? retObjectMakeByRefType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -371,10 +364,9 @@ public class EnumBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectMakeFunctionPointerType = null;
         try {
             retObjectMakeFunctionPointerType = classInstance.Invoke("MakeFunctionPointerType", toObjectFromArray(parameterTypes), isUnmanaged);
-            JCObject objMakeFunctionPointerType = (JCObject)retObjectMakeFunctionPointerType;
-            return new NetType(objMakeFunctionPointerType);
+            return new NetType(retObjectMakeFunctionPointerType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMakeFunctionPointerType != null ? retObjectMakeFunctionPointerType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMakeFunctionPointerType != null ? retObjectMakeFunctionPointerType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -402,10 +394,9 @@ public class EnumBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectMakePointerType = null;
         try {
             retObjectMakePointerType = classInstance.Invoke("MakePointerType");
-            JCObject objMakePointerType = (JCObject)retObjectMakePointerType;
-            return new NetType(objMakePointerType);
+            return new NetType(retObjectMakePointerType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMakePointerType != null ? retObjectMakePointerType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMakePointerType != null ? retObjectMakePointerType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -481,10 +472,9 @@ public class EnumBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectUnderlyingField = null;
         try {
             retObjectUnderlyingField = classInstance.Get("UnderlyingField");
-            JCObject val = (JCObject)retObjectUnderlyingField;
-            return new FieldBuilder(val);
+            return new FieldBuilder(retObjectUnderlyingField);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnderlyingField != null ? retObjectUnderlyingField.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnderlyingField != null ? retObjectUnderlyingField.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

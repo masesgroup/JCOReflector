@@ -185,10 +185,9 @@ public class IBindableComponentImplementation extends NetObject implements IBind
         java.lang.Object retObjectSite = null;
         try {
             retObjectSite = classInstance.Get("Site");
-            JCObject val = (JCObject)retObjectSite;
-            return new ISiteImplementation(val);
+            return new ISiteImplementation(retObjectSite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSite != null ? retObjectSite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSite != null ? retObjectSite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -224,10 +223,9 @@ public class IBindableComponentImplementation extends NetObject implements IBind
         java.lang.Object retObjectBindingContext = null;
         try {
             retObjectBindingContext = classInstance.Get("BindingContext");
-            JCObject val = (JCObject)retObjectBindingContext;
-            return new BindingContext(val);
+            return new BindingContext(retObjectBindingContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBindingContext != null ? retObjectBindingContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBindingContext != null ? retObjectBindingContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -263,10 +261,9 @@ public class IBindableComponentImplementation extends NetObject implements IBind
         java.lang.Object retObjectDataBindings = null;
         try {
             retObjectDataBindings = classInstance.Get("DataBindings");
-            JCObject val = (JCObject)retObjectDataBindings;
-            return new ControlBindingsCollection(val);
+            return new ControlBindingsCollection(retObjectDataBindings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataBindings != null ? retObjectDataBindings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataBindings != null ? retObjectDataBindings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

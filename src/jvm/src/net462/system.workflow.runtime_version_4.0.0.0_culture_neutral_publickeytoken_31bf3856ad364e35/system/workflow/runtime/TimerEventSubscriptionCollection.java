@@ -174,10 +174,9 @@ public class TimerEventSubscriptionCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectPeek = null;
         try {
             retObjectPeek = classInstance.Invoke("Peek");
-            JCObject objPeek = (JCObject)retObjectPeek;
-            return new TimerEventSubscription(objPeek);
+            return new TimerEventSubscription(retObjectPeek);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPeek != null ? retObjectPeek.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPeek != null ? retObjectPeek.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -393,10 +392,9 @@ public class TimerEventSubscriptionCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectSyncRoot = null;
         try {
             retObjectSyncRoot = classInstance.Get("SyncRoot");
-            JCObject val = (JCObject)retObjectSyncRoot;
-            return new NetObject(val);
+            return new NetObject(retObjectSyncRoot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSyncRoot != null ? retObjectSyncRoot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSyncRoot != null ? retObjectSyncRoot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -343,10 +343,9 @@ public class WebBrowserBase extends system.windows.forms.Control  {
         java.lang.Object retObjectActiveXInstance = null;
         try {
             retObjectActiveXInstance = classInstance.Get("ActiveXInstance");
-            JCObject val = (JCObject)retObjectActiveXInstance;
-            return new NetObject(val);
+            return new NetObject(retObjectActiveXInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActiveXInstance != null ? retObjectActiveXInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActiveXInstance != null ? retObjectActiveXInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -373,10 +372,9 @@ public class WebBrowserBase extends system.windows.forms.Control  {
         java.lang.Object retObjectImeMode = null;
         try {
             retObjectImeMode = classInstance.Get("ImeMode");
-            JCObject val = (JCObject)retObjectImeMode;
-            return new ImeMode(val);
+            return new ImeMode(retObjectImeMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImeMode != null ? retObjectImeMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImeMode != null ? retObjectImeMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

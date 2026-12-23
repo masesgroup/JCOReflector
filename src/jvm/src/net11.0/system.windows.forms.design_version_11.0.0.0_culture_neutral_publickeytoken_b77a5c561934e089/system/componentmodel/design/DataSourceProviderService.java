@@ -201,10 +201,9 @@ public class DataSourceProviderService extends NetObject  {
         java.lang.Object retObjectInvokeAddNewDataSource = null;
         try {
             retObjectInvokeAddNewDataSource = classInstance.Invoke("InvokeAddNewDataSource", parentWindow == null ? null : parentWindow.getJCOInstance(), startPosition == null ? null : startPosition.getJCOInstance());
-            JCObject objInvokeAddNewDataSource = (JCObject)retObjectInvokeAddNewDataSource;
-            return new DataSourceGroup(objInvokeAddNewDataSource);
+            return new DataSourceGroup(retObjectInvokeAddNewDataSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvokeAddNewDataSource != null ? retObjectInvokeAddNewDataSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvokeAddNewDataSource != null ? retObjectInvokeAddNewDataSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -223,10 +222,9 @@ public class DataSourceProviderService extends NetObject  {
         java.lang.Object retObjectGetDataSources = null;
         try {
             retObjectGetDataSources = classInstance.Invoke("GetDataSources");
-            JCObject objGetDataSources = (JCObject)retObjectGetDataSources;
-            return new DataSourceGroupCollection(objGetDataSources);
+            return new DataSourceGroupCollection(retObjectGetDataSources);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDataSources != null ? retObjectGetDataSources.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDataSources != null ? retObjectGetDataSources.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -247,10 +245,9 @@ public class DataSourceProviderService extends NetObject  {
         java.lang.Object retObjectAddDataSourceInstance = null;
         try {
             retObjectAddDataSourceInstance = classInstance.Invoke("AddDataSourceInstance", host == null ? null : host.getJCOInstance(), dataSourceDescriptor == null ? null : dataSourceDescriptor.getJCOInstance());
-            JCObject objAddDataSourceInstance = (JCObject)retObjectAddDataSourceInstance;
-            return new NetObject(objAddDataSourceInstance);
+            return new NetObject(retObjectAddDataSourceInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddDataSourceInstance != null ? retObjectAddDataSourceInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddDataSourceInstance != null ? retObjectAddDataSourceInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

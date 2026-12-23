@@ -190,10 +190,9 @@ public class CacheInsertOptions extends NetObject  {
         java.lang.Object retObjectAbsoluteExpiration = null;
         try {
             retObjectAbsoluteExpiration = classInstance.Get("AbsoluteExpiration");
-            JCObject val = (JCObject)retObjectAbsoluteExpiration;
-            return new DateTime(val);
+            return new DateTime(retObjectAbsoluteExpiration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAbsoluteExpiration != null ? retObjectAbsoluteExpiration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAbsoluteExpiration != null ? retObjectAbsoluteExpiration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -229,10 +228,9 @@ public class CacheInsertOptions extends NetObject  {
         java.lang.Object retObjectSlidingExpiration = null;
         try {
             retObjectSlidingExpiration = classInstance.Get("SlidingExpiration");
-            JCObject val = (JCObject)retObjectSlidingExpiration;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectSlidingExpiration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSlidingExpiration != null ? retObjectSlidingExpiration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSlidingExpiration != null ? retObjectSlidingExpiration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -268,10 +266,9 @@ public class CacheInsertOptions extends NetObject  {
         java.lang.Object retObjectDependencies = null;
         try {
             retObjectDependencies = classInstance.Get("Dependencies");
-            JCObject val = (JCObject)retObjectDependencies;
-            return new CacheDependency(val);
+            return new CacheDependency(retObjectDependencies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDependencies != null ? retObjectDependencies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDependencies != null ? retObjectDependencies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -307,10 +304,9 @@ public class CacheInsertOptions extends NetObject  {
         java.lang.Object retObjectPriority = null;
         try {
             retObjectPriority = classInstance.Get("Priority");
-            JCObject val = (JCObject)retObjectPriority;
-            return new CacheItemPriority(val);
+            return new CacheItemPriority(retObjectPriority);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPriority != null ? retObjectPriority.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPriority != null ? retObjectPriority.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

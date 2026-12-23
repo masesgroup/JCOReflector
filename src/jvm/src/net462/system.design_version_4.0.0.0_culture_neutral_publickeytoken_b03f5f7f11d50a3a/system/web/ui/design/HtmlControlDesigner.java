@@ -279,10 +279,9 @@ public class HtmlControlDesigner extends system.componentmodel.design.ComponentD
         java.lang.Object retObjectDataBindings = null;
         try {
             retObjectDataBindings = classInstance.Get("DataBindings");
-            JCObject val = (JCObject)retObjectDataBindings;
-            return new DataBindingCollection(val);
+            return new DataBindingCollection(retObjectDataBindings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataBindings != null ? retObjectDataBindings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataBindings != null ? retObjectDataBindings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -301,10 +300,9 @@ public class HtmlControlDesigner extends system.componentmodel.design.ComponentD
         java.lang.Object retObjectBehavior = null;
         try {
             retObjectBehavior = classInstance.Get("Behavior");
-            JCObject val = (JCObject)retObjectBehavior;
-            return new IHtmlControlDesignerBehaviorImplementation(val);
+            return new IHtmlControlDesignerBehaviorImplementation(retObjectBehavior);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBehavior != null ? retObjectBehavior.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBehavior != null ? retObjectBehavior.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -340,10 +338,9 @@ public class HtmlControlDesigner extends system.componentmodel.design.ComponentD
         java.lang.Object retObjectExpressions = null;
         try {
             retObjectExpressions = classInstance.Get("Expressions");
-            JCObject val = (JCObject)retObjectExpressions;
-            return new ExpressionBindingCollection(val);
+            return new ExpressionBindingCollection(retObjectExpressions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpressions != null ? retObjectExpressions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpressions != null ? retObjectExpressions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

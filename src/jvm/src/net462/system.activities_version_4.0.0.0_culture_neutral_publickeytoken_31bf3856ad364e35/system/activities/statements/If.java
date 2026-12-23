@@ -262,10 +262,9 @@ public class If extends system.activities.NativeActivity  {
         java.lang.Object retObjectElse = null;
         try {
             retObjectElse = classInstance.Get("Else");
-            JCObject val = (JCObject)retObjectElse;
-            return new Activity(val);
+            return new Activity(retObjectElse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectElse != null ? retObjectElse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectElse != null ? retObjectElse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -301,10 +300,9 @@ public class If extends system.activities.NativeActivity  {
         java.lang.Object retObjectThen = null;
         try {
             retObjectThen = classInstance.Get("Then");
-            JCObject val = (JCObject)retObjectThen;
-            return new Activity(val);
+            return new Activity(retObjectThen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectThen != null ? retObjectThen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThen != null ? retObjectThen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -340,10 +338,9 @@ public class If extends system.activities.NativeActivity  {
         java.lang.Object retObjectCondition = null;
         try {
             retObjectCondition = classInstance.Get("Condition");
-            JCObject val = (JCObject)retObjectCondition;
-            return new InArgument_1(val);
+            return new InArgument_1(retObjectCondition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCondition != null ? retObjectCondition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCondition != null ? retObjectCondition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

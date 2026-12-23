@@ -253,10 +253,9 @@ public class TabItem extends system.windows.controls.HeaderedContentControl  {
         java.lang.Object retObjectTabStripPlacement = null;
         try {
             retObjectTabStripPlacement = classInstance.Get("TabStripPlacement");
-            JCObject val = (JCObject)retObjectTabStripPlacement;
-            return new Dock(val);
+            return new Dock(retObjectTabStripPlacement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTabStripPlacement != null ? retObjectTabStripPlacement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTabStripPlacement != null ? retObjectTabStripPlacement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

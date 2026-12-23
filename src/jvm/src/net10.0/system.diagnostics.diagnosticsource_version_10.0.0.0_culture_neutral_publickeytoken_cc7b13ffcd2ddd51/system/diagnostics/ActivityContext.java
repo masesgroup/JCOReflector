@@ -288,10 +288,9 @@ public class ActivityContext extends system.ValueType  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", traceParent, traceState);
-            JCObject objParse = (JCObject)retObjectParse;
-            return new ActivityContext(objParse);
+            return new ActivityContext(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -335,10 +334,9 @@ public class ActivityContext extends system.ValueType  {
         java.lang.Object retObjectSpanId = null;
         try {
             retObjectSpanId = classInstance.Get("SpanId");
-            JCObject val = (JCObject)retObjectSpanId;
-            return new ActivitySpanId(val);
+            return new ActivitySpanId(retObjectSpanId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSpanId != null ? retObjectSpanId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSpanId != null ? retObjectSpanId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -357,10 +355,9 @@ public class ActivityContext extends system.ValueType  {
         java.lang.Object retObjectTraceFlags = null;
         try {
             retObjectTraceFlags = classInstance.Get("TraceFlags");
-            JCObject val = (JCObject)retObjectTraceFlags;
-            return new ActivityTraceFlags(val);
+            return new ActivityTraceFlags(retObjectTraceFlags);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTraceFlags != null ? retObjectTraceFlags.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTraceFlags != null ? retObjectTraceFlags.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -379,10 +376,9 @@ public class ActivityContext extends system.ValueType  {
         java.lang.Object retObjectTraceId = null;
         try {
             retObjectTraceId = classInstance.Get("TraceId");
-            JCObject val = (JCObject)retObjectTraceId;
-            return new ActivityTraceId(val);
+            return new ActivityTraceId(retObjectTraceId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTraceId != null ? retObjectTraceId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTraceId != null ? retObjectTraceId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

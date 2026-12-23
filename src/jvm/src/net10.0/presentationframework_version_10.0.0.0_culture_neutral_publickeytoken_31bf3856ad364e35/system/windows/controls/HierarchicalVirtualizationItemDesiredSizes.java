@@ -222,10 +222,9 @@ public class HierarchicalVirtualizationItemDesiredSizes extends system.ValueType
         java.lang.Object retObjectLogicalSize = null;
         try {
             retObjectLogicalSize = classInstance.Get("LogicalSize");
-            JCObject val = (JCObject)retObjectLogicalSize;
-            return new Size(val);
+            return new Size(retObjectLogicalSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLogicalSize != null ? retObjectLogicalSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLogicalSize != null ? retObjectLogicalSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -244,10 +243,9 @@ public class HierarchicalVirtualizationItemDesiredSizes extends system.ValueType
         java.lang.Object retObjectLogicalSizeAfterViewport = null;
         try {
             retObjectLogicalSizeAfterViewport = classInstance.Get("LogicalSizeAfterViewport");
-            JCObject val = (JCObject)retObjectLogicalSizeAfterViewport;
-            return new Size(val);
+            return new Size(retObjectLogicalSizeAfterViewport);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLogicalSizeAfterViewport != null ? retObjectLogicalSizeAfterViewport.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLogicalSizeAfterViewport != null ? retObjectLogicalSizeAfterViewport.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -266,10 +264,9 @@ public class HierarchicalVirtualizationItemDesiredSizes extends system.ValueType
         java.lang.Object retObjectLogicalSizeBeforeViewport = null;
         try {
             retObjectLogicalSizeBeforeViewport = classInstance.Get("LogicalSizeBeforeViewport");
-            JCObject val = (JCObject)retObjectLogicalSizeBeforeViewport;
-            return new Size(val);
+            return new Size(retObjectLogicalSizeBeforeViewport);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLogicalSizeBeforeViewport != null ? retObjectLogicalSizeBeforeViewport.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLogicalSizeBeforeViewport != null ? retObjectLogicalSizeBeforeViewport.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -288,10 +285,9 @@ public class HierarchicalVirtualizationItemDesiredSizes extends system.ValueType
         java.lang.Object retObjectLogicalSizeInViewport = null;
         try {
             retObjectLogicalSizeInViewport = classInstance.Get("LogicalSizeInViewport");
-            JCObject val = (JCObject)retObjectLogicalSizeInViewport;
-            return new Size(val);
+            return new Size(retObjectLogicalSizeInViewport);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLogicalSizeInViewport != null ? retObjectLogicalSizeInViewport.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLogicalSizeInViewport != null ? retObjectLogicalSizeInViewport.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -310,10 +306,9 @@ public class HierarchicalVirtualizationItemDesiredSizes extends system.ValueType
         java.lang.Object retObjectPixelSize = null;
         try {
             retObjectPixelSize = classInstance.Get("PixelSize");
-            JCObject val = (JCObject)retObjectPixelSize;
-            return new Size(val);
+            return new Size(retObjectPixelSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPixelSize != null ? retObjectPixelSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPixelSize != null ? retObjectPixelSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -332,10 +327,9 @@ public class HierarchicalVirtualizationItemDesiredSizes extends system.ValueType
         java.lang.Object retObjectPixelSizeAfterViewport = null;
         try {
             retObjectPixelSizeAfterViewport = classInstance.Get("PixelSizeAfterViewport");
-            JCObject val = (JCObject)retObjectPixelSizeAfterViewport;
-            return new Size(val);
+            return new Size(retObjectPixelSizeAfterViewport);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPixelSizeAfterViewport != null ? retObjectPixelSizeAfterViewport.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPixelSizeAfterViewport != null ? retObjectPixelSizeAfterViewport.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -354,10 +348,9 @@ public class HierarchicalVirtualizationItemDesiredSizes extends system.ValueType
         java.lang.Object retObjectPixelSizeBeforeViewport = null;
         try {
             retObjectPixelSizeBeforeViewport = classInstance.Get("PixelSizeBeforeViewport");
-            JCObject val = (JCObject)retObjectPixelSizeBeforeViewport;
-            return new Size(val);
+            return new Size(retObjectPixelSizeBeforeViewport);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPixelSizeBeforeViewport != null ? retObjectPixelSizeBeforeViewport.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPixelSizeBeforeViewport != null ? retObjectPixelSizeBeforeViewport.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -376,10 +369,9 @@ public class HierarchicalVirtualizationItemDesiredSizes extends system.ValueType
         java.lang.Object retObjectPixelSizeInViewport = null;
         try {
             retObjectPixelSizeInViewport = classInstance.Get("PixelSizeInViewport");
-            JCObject val = (JCObject)retObjectPixelSizeInViewport;
-            return new Size(val);
+            return new Size(retObjectPixelSizeInViewport);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPixelSizeInViewport != null ? retObjectPixelSizeInViewport.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPixelSizeInViewport != null ? retObjectPixelSizeInViewport.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -223,10 +223,9 @@ public class Pkcs12Info extends NetObject  {
         java.lang.Object retObjectDecode = null;
         try {
             retObjectDecode = classType.Invoke("Decode", encodedBytes == null ? null : encodedBytes.getJCOInstance(), bytesConsumed.getJCRefOut(), skipCopy);
-            JCObject objDecode = (JCObject)retObjectDecode;
-            return new Pkcs12Info(objDecode);
+            return new Pkcs12Info(retObjectDecode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDecode != null ? retObjectDecode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDecode != null ? retObjectDecode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -249,10 +248,9 @@ public class Pkcs12Info extends NetObject  {
         java.lang.Object retObjectAuthenticatedSafe = null;
         try {
             retObjectAuthenticatedSafe = classInstance.Get("AuthenticatedSafe");
-            JCObject val = (JCObject)retObjectAuthenticatedSafe;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectAuthenticatedSafe);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthenticatedSafe != null ? retObjectAuthenticatedSafe.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthenticatedSafe != null ? retObjectAuthenticatedSafe.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -288,10 +286,9 @@ public class Pkcs12Info extends NetObject  {
         java.lang.Object retObjectIntegrityMode = null;
         try {
             retObjectIntegrityMode = classInstance.Get("IntegrityMode");
-            JCObject val = (JCObject)retObjectIntegrityMode;
-            return new Pkcs12IntegrityMode(val);
+            return new Pkcs12IntegrityMode(retObjectIntegrityMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIntegrityMode != null ? retObjectIntegrityMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIntegrityMode != null ? retObjectIntegrityMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

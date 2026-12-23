@@ -230,10 +230,9 @@ public class Stopwatch extends NetObject  {
         java.lang.Object retObjectStartNew = null;
         try {
             retObjectStartNew = classType.Invoke("StartNew");
-            JCObject objStartNew = (JCObject)retObjectStartNew;
-            return new Stopwatch(objStartNew);
+            return new Stopwatch(retObjectStartNew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartNew != null ? retObjectStartNew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -254,10 +253,9 @@ public class Stopwatch extends NetObject  {
         java.lang.Object retObjectGetElapsedTime = null;
         try {
             retObjectGetElapsedTime = classType.Invoke("GetElapsedTime", startingTimestamp, endingTimestamp);
-            JCObject objGetElapsedTime = (JCObject)retObjectGetElapsedTime;
-            return new TimeSpan(objGetElapsedTime);
+            return new TimeSpan(retObjectGetElapsedTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetElapsedTime != null ? retObjectGetElapsedTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetElapsedTime != null ? retObjectGetElapsedTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -277,10 +275,9 @@ public class Stopwatch extends NetObject  {
         java.lang.Object retObjectGetElapsedTime = null;
         try {
             retObjectGetElapsedTime = classType.Invoke("GetElapsedTime", startingTimestamp);
-            JCObject objGetElapsedTime = (JCObject)retObjectGetElapsedTime;
-            return new TimeSpan(objGetElapsedTime);
+            return new TimeSpan(retObjectGetElapsedTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetElapsedTime != null ? retObjectGetElapsedTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetElapsedTime != null ? retObjectGetElapsedTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -482,10 +479,9 @@ public class Stopwatch extends NetObject  {
         java.lang.Object retObjectElapsed = null;
         try {
             retObjectElapsed = classInstance.Get("Elapsed");
-            JCObject val = (JCObject)retObjectElapsed;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectElapsed);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectElapsed != null ? retObjectElapsed.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectElapsed != null ? retObjectElapsed.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

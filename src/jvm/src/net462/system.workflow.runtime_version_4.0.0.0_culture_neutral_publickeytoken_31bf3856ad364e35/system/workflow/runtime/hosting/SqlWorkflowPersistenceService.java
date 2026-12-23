@@ -302,10 +302,9 @@ public class SqlWorkflowPersistenceService extends system.workflow.runtime.hosti
         java.lang.Object retObjectGetAllWorkflows = null;
         try {
             retObjectGetAllWorkflows = classInstance.Invoke("GetAllWorkflows");
-            JCObject objGetAllWorkflows = (JCObject)retObjectGetAllWorkflows;
-            return new IEnumerable_1Implementation(objGetAllWorkflows);
+            return new IEnumerable_1Implementation(retObjectGetAllWorkflows);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAllWorkflows != null ? retObjectGetAllWorkflows.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAllWorkflows != null ? retObjectGetAllWorkflows.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -337,10 +336,9 @@ public class SqlWorkflowPersistenceService extends system.workflow.runtime.hosti
         java.lang.Object retObjectLoadExpiredTimerWorkflowIds = null;
         try {
             retObjectLoadExpiredTimerWorkflowIds = classInstance.Invoke("LoadExpiredTimerWorkflowIds");
-            JCObject objLoadExpiredTimerWorkflowIds = (JCObject)retObjectLoadExpiredTimerWorkflowIds;
-            return new IList_1Implementation(objLoadExpiredTimerWorkflowIds);
+            return new IList_1Implementation(retObjectLoadExpiredTimerWorkflowIds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadExpiredTimerWorkflowIds != null ? retObjectLoadExpiredTimerWorkflowIds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadExpiredTimerWorkflowIds != null ? retObjectLoadExpiredTimerWorkflowIds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -443,10 +441,9 @@ public class SqlWorkflowPersistenceService extends system.workflow.runtime.hosti
         java.lang.Object retObjectServiceInstanceId = null;
         try {
             retObjectServiceInstanceId = classInstance.Get("ServiceInstanceId");
-            JCObject val = (JCObject)retObjectServiceInstanceId;
-            return new Guid(val);
+            return new Guid(retObjectServiceInstanceId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServiceInstanceId != null ? retObjectServiceInstanceId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServiceInstanceId != null ? retObjectServiceInstanceId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -465,10 +462,9 @@ public class SqlWorkflowPersistenceService extends system.workflow.runtime.hosti
         java.lang.Object retObjectLoadingInterval = null;
         try {
             retObjectLoadingInterval = classInstance.Get("LoadingInterval");
-            JCObject val = (JCObject)retObjectLoadingInterval;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectLoadingInterval);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadingInterval != null ? retObjectLoadingInterval.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadingInterval != null ? retObjectLoadingInterval.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

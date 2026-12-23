@@ -418,10 +418,9 @@ public class HyperLink extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectImageHeight = null;
         try {
             retObjectImageHeight = classInstance.Get("ImageHeight");
-            JCObject val = (JCObject)retObjectImageHeight;
-            return new Unit(val);
+            return new Unit(retObjectImageHeight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImageHeight != null ? retObjectImageHeight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImageHeight != null ? retObjectImageHeight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -474,10 +473,9 @@ public class HyperLink extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectImageWidth = null;
         try {
             retObjectImageWidth = classInstance.Get("ImageWidth");
-            JCObject val = (JCObject)retObjectImageWidth;
-            return new Unit(val);
+            return new Unit(retObjectImageWidth);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImageWidth != null ? retObjectImageWidth.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImageWidth != null ? retObjectImageWidth.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

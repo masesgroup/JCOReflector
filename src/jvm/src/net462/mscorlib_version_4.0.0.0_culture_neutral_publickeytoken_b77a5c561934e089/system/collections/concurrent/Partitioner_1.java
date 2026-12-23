@@ -174,10 +174,9 @@ public class Partitioner_1<TSource extends IJCOBridgeReflected> extends NetObjec
         java.lang.Object retObjectGetDynamicPartitions = null;
         try {
             retObjectGetDynamicPartitions = classInstance.Invoke("GetDynamicPartitions");
-            JCObject objGetDynamicPartitions = (JCObject)retObjectGetDynamicPartitions;
-            return new IEnumerable_1Implementation(objGetDynamicPartitions);
+            return new IEnumerable_1Implementation(retObjectGetDynamicPartitions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDynamicPartitions != null ? retObjectGetDynamicPartitions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDynamicPartitions != null ? retObjectGetDynamicPartitions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -197,10 +196,9 @@ public class Partitioner_1<TSource extends IJCOBridgeReflected> extends NetObjec
         java.lang.Object retObjectGetPartitions = null;
         try {
             retObjectGetPartitions = classInstance.Invoke("GetPartitions", partitionCount);
-            JCObject objGetPartitions = (JCObject)retObjectGetPartitions;
-            return new IList_1Implementation(objGetPartitions);
+            return new IList_1Implementation(retObjectGetPartitions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPartitions != null ? retObjectGetPartitions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPartitions != null ? retObjectGetPartitions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

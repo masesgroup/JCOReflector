@@ -49,7 +49,6 @@ import system.reflection.metadata.MemberReferenceHandle;
 import system.reflection.metadata.MethodDefinitionHandle;
 import system.reflection.metadata.MethodSpecificationHandle;
 import system.reflection.metadata.StandaloneSignatureHandle;
-import system.Single;
 import system.reflection.metadata.UserStringHandle;
 
 
@@ -217,10 +216,9 @@ public class InstructionEncoder extends system.ValueType  {
         java.lang.Object retObjectDefineLabel = null;
         try {
             retObjectDefineLabel = classInstance.Invoke("DefineLabel");
-            JCObject objDefineLabel = (JCObject)retObjectDefineLabel;
-            return new LabelHandle(objDefineLabel);
+            return new LabelHandle(retObjectDefineLabel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineLabel != null ? retObjectDefineLabel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineLabel != null ? retObjectDefineLabel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -249,10 +247,9 @@ public class InstructionEncoder extends system.ValueType  {
         java.lang.Object retObjectSwitch = null;
         try {
             retObjectSwitch = classInstance.Invoke("Switch", branchCount);
-            JCObject objSwitch = (JCObject)retObjectSwitch;
-            return new SwitchInstructionEncoder(objSwitch);
+            return new SwitchInstructionEncoder(retObjectSwitch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSwitch != null ? retObjectSwitch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSwitch != null ? retObjectSwitch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -508,7 +505,7 @@ public class InstructionEncoder extends system.ValueType  {
     /**
      * Invokes the .NET member LoadConstantR4.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -520,11 +517,11 @@ public class InstructionEncoder extends system.ValueType  {
      * @throws system.NotSupportedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Reflection.Metadata.Ecma335.InstructionEncoder.LoadConstantR4" target="_top">.NET documentation</a>
      */
-    public void LoadConstantR4(Single value) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.InvalidOperationException, system.ArrayTypeMismatchException, system.NotSupportedException {
+    public void LoadConstantR4(float value) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.InvalidOperationException, system.ArrayTypeMismatchException, system.NotSupportedException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("LoadConstantR4", value == null ? null : value.getJCOInstance());
+            classInstance.Invoke("LoadConstantR4", value);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -838,10 +835,9 @@ public class InstructionEncoder extends system.ValueType  {
         java.lang.Object retObjectCodeBuilder = null;
         try {
             retObjectCodeBuilder = classInstance.Get("CodeBuilder");
-            JCObject val = (JCObject)retObjectCodeBuilder;
-            return new BlobBuilder(val);
+            return new BlobBuilder(retObjectCodeBuilder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCodeBuilder != null ? retObjectCodeBuilder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCodeBuilder != null ? retObjectCodeBuilder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -860,10 +856,9 @@ public class InstructionEncoder extends system.ValueType  {
         java.lang.Object retObjectControlFlowBuilder = null;
         try {
             retObjectControlFlowBuilder = classInstance.Get("ControlFlowBuilder");
-            JCObject val = (JCObject)retObjectControlFlowBuilder;
-            return new ControlFlowBuilder(val);
+            return new ControlFlowBuilder(retObjectControlFlowBuilder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectControlFlowBuilder != null ? retObjectControlFlowBuilder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectControlFlowBuilder != null ? retObjectControlFlowBuilder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

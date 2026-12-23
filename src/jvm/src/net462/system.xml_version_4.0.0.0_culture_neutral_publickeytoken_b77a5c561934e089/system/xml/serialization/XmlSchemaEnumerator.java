@@ -108,8 +108,8 @@ public class XmlSchemaEnumerator extends NetObject implements Iterator<XmlSchema
      *
      * @param instance the underlying bridge object: it must be a {@code JCObject}
      */
-    public XmlSchemaEnumerator(JCObject instance) {
-        classInstance = instance.iterator();
+    public XmlSchemaEnumerator(java.lang.Object instance) {
+        classInstance = ((JCObject) instance).iterator();
     }
 
     public String getJCOAssemblyName() {

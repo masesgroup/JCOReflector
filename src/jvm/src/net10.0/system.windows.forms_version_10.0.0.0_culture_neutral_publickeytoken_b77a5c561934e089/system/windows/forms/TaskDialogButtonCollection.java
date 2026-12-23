@@ -190,10 +190,9 @@ public class TaskDialogButtonCollection extends system.collections.objectmodel.C
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", text, enabled, allowCloseDialog);
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new TaskDialogButton(objAdd);
+            return new TaskDialogButton(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

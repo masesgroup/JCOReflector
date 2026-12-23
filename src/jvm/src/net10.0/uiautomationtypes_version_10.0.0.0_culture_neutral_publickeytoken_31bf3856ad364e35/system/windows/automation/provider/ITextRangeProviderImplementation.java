@@ -364,10 +364,9 @@ public class ITextRangeProviderImplementation extends NetObject implements IText
         java.lang.Object retObjectGetAttributeValue = null;
         try {
             retObjectGetAttributeValue = classInstance.Invoke("GetAttributeValue", attribute);
-            JCObject objGetAttributeValue = (JCObject)retObjectGetAttributeValue;
-            return new NetObject(objGetAttributeValue);
+            return new NetObject(retObjectGetAttributeValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAttributeValue != null ? retObjectGetAttributeValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAttributeValue != null ? retObjectGetAttributeValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -408,10 +407,9 @@ public class ITextRangeProviderImplementation extends NetObject implements IText
         java.lang.Object retObjectGetEnclosingElement = null;
         try {
             retObjectGetEnclosingElement = classInstance.Invoke("GetEnclosingElement");
-            JCObject objGetEnclosingElement = (JCObject)retObjectGetEnclosingElement;
-            return new IRawElementProviderSimpleImplementation(objGetEnclosingElement);
+            return new IRawElementProviderSimpleImplementation(retObjectGetEnclosingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEnclosingElement != null ? retObjectGetEnclosingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEnclosingElement != null ? retObjectGetEnclosingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -458,10 +456,9 @@ public class ITextRangeProviderImplementation extends NetObject implements IText
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new ITextRangeProviderImplementation(objClone);
+            return new ITextRangeProviderImplementation(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -483,10 +480,9 @@ public class ITextRangeProviderImplementation extends NetObject implements IText
         java.lang.Object retObjectFindAttribute = null;
         try {
             retObjectFindAttribute = classInstance.Invoke("FindAttribute", attribute, value == null ? null : value.getJCOInstance(), backward);
-            JCObject objFindAttribute = (JCObject)retObjectFindAttribute;
-            return new ITextRangeProviderImplementation(objFindAttribute);
+            return new ITextRangeProviderImplementation(retObjectFindAttribute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindAttribute != null ? retObjectFindAttribute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindAttribute != null ? retObjectFindAttribute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -508,10 +504,9 @@ public class ITextRangeProviderImplementation extends NetObject implements IText
         java.lang.Object retObjectFindText = null;
         try {
             retObjectFindText = classInstance.Invoke("FindText", text, backward, ignoreCase);
-            JCObject objFindText = (JCObject)retObjectFindText;
-            return new ITextRangeProviderImplementation(objFindText);
+            return new ITextRangeProviderImplementation(retObjectFindText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindText != null ? retObjectFindText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindText != null ? retObjectFindText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

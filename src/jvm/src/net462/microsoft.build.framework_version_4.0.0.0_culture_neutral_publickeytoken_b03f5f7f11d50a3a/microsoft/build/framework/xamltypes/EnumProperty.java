@@ -204,10 +204,9 @@ public class EnumProperty extends microsoft.build.framework.xamltypes.BaseProper
         java.lang.Object retObjectAdmissibleValues = null;
         try {
             retObjectAdmissibleValues = classInstance.Get("AdmissibleValues");
-            JCObject val = (JCObject)retObjectAdmissibleValues;
-            return new List_1(val);
+            return new List_1(retObjectAdmissibleValues);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdmissibleValues != null ? retObjectAdmissibleValues.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdmissibleValues != null ? retObjectAdmissibleValues.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

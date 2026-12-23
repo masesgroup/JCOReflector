@@ -262,10 +262,9 @@ public class AsyncOperation extends NetObject  {
         java.lang.Object retObjectUserSuppliedState = null;
         try {
             retObjectUserSuppliedState = classInstance.Get("UserSuppliedState");
-            JCObject val = (JCObject)retObjectUserSuppliedState;
-            return new NetObject(val);
+            return new NetObject(retObjectUserSuppliedState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUserSuppliedState != null ? retObjectUserSuppliedState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUserSuppliedState != null ? retObjectUserSuppliedState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -284,10 +283,9 @@ public class AsyncOperation extends NetObject  {
         java.lang.Object retObjectSynchronizationContext = null;
         try {
             retObjectSynchronizationContext = classInstance.Get("SynchronizationContext");
-            JCObject val = (JCObject)retObjectSynchronizationContext;
-            return new SynchronizationContext(val);
+            return new SynchronizationContext(retObjectSynchronizationContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSynchronizationContext != null ? retObjectSynchronizationContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSynchronizationContext != null ? retObjectSynchronizationContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

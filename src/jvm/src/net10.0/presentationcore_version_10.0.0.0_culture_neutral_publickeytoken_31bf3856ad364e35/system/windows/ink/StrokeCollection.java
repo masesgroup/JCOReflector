@@ -370,10 +370,9 @@ public class StrokeCollection extends system.collections.objectmodel.Collection_
         java.lang.Object retObjectGetPropertyData = null;
         try {
             retObjectGetPropertyData = classInstance.Invoke("GetPropertyData", propertyDataId == null ? null : propertyDataId.getJCOInstance());
-            JCObject objGetPropertyData = (JCObject)retObjectGetPropertyData;
-            return new NetObject(objGetPropertyData);
+            return new NetObject(retObjectGetPropertyData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPropertyData != null ? retObjectGetPropertyData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPropertyData != null ? retObjectGetPropertyData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -404,10 +403,9 @@ public class StrokeCollection extends system.collections.objectmodel.Collection_
         java.lang.Object retObjectGetIncrementalLassoHitTester = null;
         try {
             retObjectGetIncrementalLassoHitTester = classInstance.Invoke("GetIncrementalLassoHitTester", percentageWithinLasso);
-            JCObject objGetIncrementalLassoHitTester = (JCObject)retObjectGetIncrementalLassoHitTester;
-            return new IncrementalLassoHitTester(objGetIncrementalLassoHitTester);
+            return new IncrementalLassoHitTester(retObjectGetIncrementalLassoHitTester);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetIncrementalLassoHitTester != null ? retObjectGetIncrementalLassoHitTester.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetIncrementalLassoHitTester != null ? retObjectGetIncrementalLassoHitTester.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -439,10 +437,9 @@ public class StrokeCollection extends system.collections.objectmodel.Collection_
         java.lang.Object retObjectGetIncrementalStrokeHitTester = null;
         try {
             retObjectGetIncrementalStrokeHitTester = classInstance.Invoke("GetIncrementalStrokeHitTester", eraserShape == null ? null : eraserShape.getJCOInstance());
-            JCObject objGetIncrementalStrokeHitTester = (JCObject)retObjectGetIncrementalStrokeHitTester;
-            return new IncrementalStrokeHitTester(objGetIncrementalStrokeHitTester);
+            return new IncrementalStrokeHitTester(retObjectGetIncrementalStrokeHitTester);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetIncrementalStrokeHitTester != null ? retObjectGetIncrementalStrokeHitTester.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetIncrementalStrokeHitTester != null ? retObjectGetIncrementalStrokeHitTester.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -474,10 +471,9 @@ public class StrokeCollection extends system.collections.objectmodel.Collection_
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new StrokeCollection(objClone);
+            return new StrokeCollection(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -510,10 +506,9 @@ public class StrokeCollection extends system.collections.objectmodel.Collection_
         java.lang.Object retObjectHitTest = null;
         try {
             retObjectHitTest = classInstance.Invoke("HitTest", lassoPoints == null ? null : lassoPoints.getJCOInstance(), percentageWithinLasso);
-            JCObject objHitTest = (JCObject)retObjectHitTest;
-            return new StrokeCollection(objHitTest);
+            return new StrokeCollection(retObjectHitTest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHitTest != null ? retObjectHitTest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHitTest != null ? retObjectHitTest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -545,10 +540,9 @@ public class StrokeCollection extends system.collections.objectmodel.Collection_
         java.lang.Object retObjectHitTest = null;
         try {
             retObjectHitTest = classInstance.Invoke("HitTest", path == null ? null : path.getJCOInstance(), stylusShape == null ? null : stylusShape.getJCOInstance());
-            JCObject objHitTest = (JCObject)retObjectHitTest;
-            return new StrokeCollection(objHitTest);
+            return new StrokeCollection(retObjectHitTest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHitTest != null ? retObjectHitTest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHitTest != null ? retObjectHitTest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -579,10 +573,9 @@ public class StrokeCollection extends system.collections.objectmodel.Collection_
         java.lang.Object retObjectHitTest = null;
         try {
             retObjectHitTest = classInstance.Invoke("HitTest", point == null ? null : point.getJCOInstance(), diameter);
-            JCObject objHitTest = (JCObject)retObjectHitTest;
-            return new StrokeCollection(objHitTest);
+            return new StrokeCollection(retObjectHitTest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHitTest != null ? retObjectHitTest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHitTest != null ? retObjectHitTest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -610,10 +603,9 @@ public class StrokeCollection extends system.collections.objectmodel.Collection_
         java.lang.Object retObjectHitTest = null;
         try {
             retObjectHitTest = classInstance.Invoke("HitTest", point == null ? null : point.getJCOInstance());
-            JCObject objHitTest = (JCObject)retObjectHitTest;
-            return new StrokeCollection(objHitTest);
+            return new StrokeCollection(retObjectHitTest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHitTest != null ? retObjectHitTest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHitTest != null ? retObjectHitTest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -645,10 +637,9 @@ public class StrokeCollection extends system.collections.objectmodel.Collection_
         java.lang.Object retObjectHitTest = null;
         try {
             retObjectHitTest = classInstance.Invoke("HitTest", bounds == null ? null : bounds.getJCOInstance(), percentageWithinBounds);
-            JCObject objHitTest = (JCObject)retObjectHitTest;
-            return new StrokeCollection(objHitTest);
+            return new StrokeCollection(retObjectHitTest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHitTest != null ? retObjectHitTest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHitTest != null ? retObjectHitTest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -674,10 +665,9 @@ public class StrokeCollection extends system.collections.objectmodel.Collection_
         java.lang.Object retObjectGetBounds = null;
         try {
             retObjectGetBounds = classInstance.Invoke("GetBounds");
-            JCObject objGetBounds = (JCObject)retObjectGetBounds;
-            return new Rect(objGetBounds);
+            return new Rect(retObjectGetBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBounds != null ? retObjectGetBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBounds != null ? retObjectGetBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

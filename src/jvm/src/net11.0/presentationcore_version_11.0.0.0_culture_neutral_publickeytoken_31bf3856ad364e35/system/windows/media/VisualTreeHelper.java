@@ -310,10 +310,9 @@ public class VisualTreeHelper extends NetObject  {
         java.lang.Object retObjectGetChild = null;
         try {
             retObjectGetChild = classType.Invoke("GetChild", reference == null ? null : reference.getJCOInstance(), childIndex);
-            JCObject objGetChild = (JCObject)retObjectGetChild;
-            return new DependencyObject(objGetChild);
+            return new DependencyObject(retObjectGetChild);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetChild != null ? retObjectGetChild.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetChild != null ? retObjectGetChild.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -341,10 +340,9 @@ public class VisualTreeHelper extends NetObject  {
         java.lang.Object retObjectGetParent = null;
         try {
             retObjectGetParent = classType.Invoke("GetParent", reference == null ? null : reference.getJCOInstance());
-            JCObject objGetParent = (JCObject)retObjectGetParent;
-            return new DependencyObject(objGetParent);
+            return new DependencyObject(retObjectGetParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetParent != null ? retObjectGetParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetParent != null ? retObjectGetParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -375,10 +373,9 @@ public class VisualTreeHelper extends NetObject  {
         java.lang.Object retObjectGetDpi = null;
         try {
             retObjectGetDpi = classType.Invoke("GetDpi", visual == null ? null : visual.getJCOInstance());
-            JCObject objGetDpi = (JCObject)retObjectGetDpi;
-            return new DpiScale(objGetDpi);
+            return new DpiScale(retObjectGetDpi);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDpi != null ? retObjectGetDpi.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDpi != null ? retObjectGetDpi.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -404,10 +401,9 @@ public class VisualTreeHelper extends NetObject  {
         java.lang.Object retObjectGetOpacityMask = null;
         try {
             retObjectGetOpacityMask = classType.Invoke("GetOpacityMask", reference == null ? null : reference.getJCOInstance());
-            JCObject objGetOpacityMask = (JCObject)retObjectGetOpacityMask;
-            return new Brush(objGetOpacityMask);
+            return new Brush(retObjectGetOpacityMask);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetOpacityMask != null ? retObjectGetOpacityMask.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetOpacityMask != null ? retObjectGetOpacityMask.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -433,10 +429,9 @@ public class VisualTreeHelper extends NetObject  {
         java.lang.Object retObjectGetCacheMode = null;
         try {
             retObjectGetCacheMode = classType.Invoke("GetCacheMode", reference == null ? null : reference.getJCOInstance());
-            JCObject objGetCacheMode = (JCObject)retObjectGetCacheMode;
-            return new CacheMode(objGetCacheMode);
+            return new CacheMode(retObjectGetCacheMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCacheMode != null ? retObjectGetCacheMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCacheMode != null ? retObjectGetCacheMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -462,10 +457,9 @@ public class VisualTreeHelper extends NetObject  {
         java.lang.Object retObjectGetXSnappingGuidelines = null;
         try {
             retObjectGetXSnappingGuidelines = classType.Invoke("GetXSnappingGuidelines", reference == null ? null : reference.getJCOInstance());
-            JCObject objGetXSnappingGuidelines = (JCObject)retObjectGetXSnappingGuidelines;
-            return new DoubleCollection(objGetXSnappingGuidelines);
+            return new DoubleCollection(retObjectGetXSnappingGuidelines);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetXSnappingGuidelines != null ? retObjectGetXSnappingGuidelines.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetXSnappingGuidelines != null ? retObjectGetXSnappingGuidelines.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -491,10 +485,9 @@ public class VisualTreeHelper extends NetObject  {
         java.lang.Object retObjectGetYSnappingGuidelines = null;
         try {
             retObjectGetYSnappingGuidelines = classType.Invoke("GetYSnappingGuidelines", reference == null ? null : reference.getJCOInstance());
-            JCObject objGetYSnappingGuidelines = (JCObject)retObjectGetYSnappingGuidelines;
-            return new DoubleCollection(objGetYSnappingGuidelines);
+            return new DoubleCollection(retObjectGetYSnappingGuidelines);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetYSnappingGuidelines != null ? retObjectGetYSnappingGuidelines.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetYSnappingGuidelines != null ? retObjectGetYSnappingGuidelines.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -520,10 +513,9 @@ public class VisualTreeHelper extends NetObject  {
         java.lang.Object retObjectGetDrawing = null;
         try {
             retObjectGetDrawing = classType.Invoke("GetDrawing", reference == null ? null : reference.getJCOInstance());
-            JCObject objGetDrawing = (JCObject)retObjectGetDrawing;
-            return new DrawingGroup(objGetDrawing);
+            return new DrawingGroup(retObjectGetDrawing);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDrawing != null ? retObjectGetDrawing.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDrawing != null ? retObjectGetDrawing.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -549,10 +541,9 @@ public class VisualTreeHelper extends NetObject  {
         java.lang.Object retObjectGetEdgeMode = null;
         try {
             retObjectGetEdgeMode = classType.Invoke("GetEdgeMode", reference == null ? null : reference.getJCOInstance());
-            JCObject objGetEdgeMode = (JCObject)retObjectGetEdgeMode;
-            return new EdgeMode(objGetEdgeMode);
+            return new EdgeMode(retObjectGetEdgeMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEdgeMode != null ? retObjectGetEdgeMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEdgeMode != null ? retObjectGetEdgeMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -578,10 +569,9 @@ public class VisualTreeHelper extends NetObject  {
         java.lang.Object retObjectGetBitmapEffect = null;
         try {
             retObjectGetBitmapEffect = classType.Invoke("GetBitmapEffect", reference == null ? null : reference.getJCOInstance());
-            JCObject objGetBitmapEffect = (JCObject)retObjectGetBitmapEffect;
-            return new BitmapEffect(objGetBitmapEffect);
+            return new BitmapEffect(retObjectGetBitmapEffect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBitmapEffect != null ? retObjectGetBitmapEffect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBitmapEffect != null ? retObjectGetBitmapEffect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -607,10 +597,9 @@ public class VisualTreeHelper extends NetObject  {
         java.lang.Object retObjectGetBitmapEffectInput = null;
         try {
             retObjectGetBitmapEffectInput = classType.Invoke("GetBitmapEffectInput", reference == null ? null : reference.getJCOInstance());
-            JCObject objGetBitmapEffectInput = (JCObject)retObjectGetBitmapEffectInput;
-            return new BitmapEffectInput(objGetBitmapEffectInput);
+            return new BitmapEffectInput(retObjectGetBitmapEffectInput);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBitmapEffectInput != null ? retObjectGetBitmapEffectInput.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBitmapEffectInput != null ? retObjectGetBitmapEffectInput.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -636,10 +625,9 @@ public class VisualTreeHelper extends NetObject  {
         java.lang.Object retObjectGetEffect = null;
         try {
             retObjectGetEffect = classType.Invoke("GetEffect", reference == null ? null : reference.getJCOInstance());
-            JCObject objGetEffect = (JCObject)retObjectGetEffect;
-            return new Effect(objGetEffect);
+            return new Effect(retObjectGetEffect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEffect != null ? retObjectGetEffect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEffect != null ? retObjectGetEffect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -665,10 +653,9 @@ public class VisualTreeHelper extends NetObject  {
         java.lang.Object retObjectGetClip = null;
         try {
             retObjectGetClip = classType.Invoke("GetClip", reference == null ? null : reference.getJCOInstance());
-            JCObject objGetClip = (JCObject)retObjectGetClip;
-            return new Geometry(objGetClip);
+            return new Geometry(retObjectGetClip);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetClip != null ? retObjectGetClip.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetClip != null ? retObjectGetClip.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -700,10 +687,9 @@ public class VisualTreeHelper extends NetObject  {
         java.lang.Object retObjectHitTest = null;
         try {
             retObjectHitTest = classType.Invoke("HitTest", reference == null ? null : reference.getJCOInstance(), point == null ? null : point.getJCOInstance());
-            JCObject objHitTest = (JCObject)retObjectHitTest;
-            return new HitTestResult(objHitTest);
+            return new HitTestResult(retObjectHitTest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHitTest != null ? retObjectHitTest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHitTest != null ? retObjectHitTest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -735,10 +721,9 @@ public class VisualTreeHelper extends NetObject  {
         java.lang.Object retObjectGetContentBounds = null;
         try {
             retObjectGetContentBounds = classType.Invoke("GetContentBounds", reference == null ? null : reference.getJCOInstance());
-            JCObject objGetContentBounds = (JCObject)retObjectGetContentBounds;
-            return new Rect3D(objGetContentBounds);
+            return new Rect3D(retObjectGetContentBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetContentBounds != null ? retObjectGetContentBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetContentBounds != null ? retObjectGetContentBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -770,10 +755,9 @@ public class VisualTreeHelper extends NetObject  {
         java.lang.Object retObjectGetDescendantBounds = null;
         try {
             retObjectGetDescendantBounds = classType.Invoke("GetDescendantBounds", reference == null ? null : reference.getJCOInstance());
-            JCObject objGetDescendantBounds = (JCObject)retObjectGetDescendantBounds;
-            return new Rect3D(objGetDescendantBounds);
+            return new Rect3D(retObjectGetDescendantBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDescendantBounds != null ? retObjectGetDescendantBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDescendantBounds != null ? retObjectGetDescendantBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -799,10 +783,9 @@ public class VisualTreeHelper extends NetObject  {
         java.lang.Object retObjectGetTransform = null;
         try {
             retObjectGetTransform = classType.Invoke("GetTransform", reference == null ? null : reference.getJCOInstance());
-            JCObject objGetTransform = (JCObject)retObjectGetTransform;
-            return new Transform(objGetTransform);
+            return new Transform(retObjectGetTransform);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTransform != null ? retObjectGetTransform.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTransform != null ? retObjectGetTransform.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -834,10 +817,9 @@ public class VisualTreeHelper extends NetObject  {
         java.lang.Object retObjectGetContentBounds = null;
         try {
             retObjectGetContentBounds = classType.Invoke("GetContentBounds", reference == null ? null : reference.getJCOInstance());
-            JCObject objGetContentBounds = (JCObject)retObjectGetContentBounds;
-            return new Rect(objGetContentBounds);
+            return new Rect(retObjectGetContentBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetContentBounds != null ? retObjectGetContentBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetContentBounds != null ? retObjectGetContentBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -869,10 +851,9 @@ public class VisualTreeHelper extends NetObject  {
         java.lang.Object retObjectGetDescendantBounds = null;
         try {
             retObjectGetDescendantBounds = classType.Invoke("GetDescendantBounds", reference == null ? null : reference.getJCOInstance());
-            JCObject objGetDescendantBounds = (JCObject)retObjectGetDescendantBounds;
-            return new Rect(objGetDescendantBounds);
+            return new Rect(retObjectGetDescendantBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDescendantBounds != null ? retObjectGetDescendantBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDescendantBounds != null ? retObjectGetDescendantBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -897,10 +878,9 @@ public class VisualTreeHelper extends NetObject  {
         java.lang.Object retObjectGetOffset = null;
         try {
             retObjectGetOffset = classType.Invoke("GetOffset", reference == null ? null : reference.getJCOInstance());
-            JCObject objGetOffset = (JCObject)retObjectGetOffset;
-            return new Vector(objGetOffset);
+            return new Vector(retObjectGetOffset);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetOffset != null ? retObjectGetOffset.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetOffset != null ? retObjectGetOffset.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -205,10 +205,9 @@ public class ToolStripArrowRenderEventArgs extends system.EventArgs  {
         java.lang.Object retObjectArrowColor = null;
         try {
             retObjectArrowColor = classInstance.Get("ArrowColor");
-            JCObject val = (JCObject)retObjectArrowColor;
-            return new Color(val);
+            return new Color(retObjectArrowColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectArrowColor != null ? retObjectArrowColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectArrowColor != null ? retObjectArrowColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -244,10 +243,9 @@ public class ToolStripArrowRenderEventArgs extends system.EventArgs  {
         java.lang.Object retObjectGraphics = null;
         try {
             retObjectGraphics = classInstance.Get("Graphics");
-            JCObject val = (JCObject)retObjectGraphics;
-            return new Graphics(val);
+            return new Graphics(retObjectGraphics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGraphics != null ? retObjectGraphics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGraphics != null ? retObjectGraphics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -266,10 +264,9 @@ public class ToolStripArrowRenderEventArgs extends system.EventArgs  {
         java.lang.Object retObjectArrowRectangle = null;
         try {
             retObjectArrowRectangle = classInstance.Get("ArrowRectangle");
-            JCObject val = (JCObject)retObjectArrowRectangle;
-            return new Rectangle(val);
+            return new Rectangle(retObjectArrowRectangle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectArrowRectangle != null ? retObjectArrowRectangle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectArrowRectangle != null ? retObjectArrowRectangle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -305,10 +302,9 @@ public class ToolStripArrowRenderEventArgs extends system.EventArgs  {
         java.lang.Object retObjectDirection = null;
         try {
             retObjectDirection = classInstance.Get("Direction");
-            JCObject val = (JCObject)retObjectDirection;
-            return new ArrowDirection(val);
+            return new ArrowDirection(retObjectDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDirection != null ? retObjectDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDirection != null ? retObjectDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -344,10 +340,9 @@ public class ToolStripArrowRenderEventArgs extends system.EventArgs  {
         java.lang.Object retObjectItem = null;
         try {
             retObjectItem = classInstance.Get("Item");
-            JCObject val = (JCObject)retObjectItem;
-            return new ToolStripItem(val);
+            return new ToolStripItem(retObjectItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItem != null ? retObjectItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItem != null ? retObjectItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

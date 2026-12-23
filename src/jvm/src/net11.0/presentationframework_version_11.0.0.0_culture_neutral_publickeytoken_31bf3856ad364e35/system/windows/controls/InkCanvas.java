@@ -489,10 +489,9 @@ public class InkCanvas extends system.windows.FrameworkElement  {
         java.lang.Object retObjectGetEnabledGestures = null;
         try {
             retObjectGetEnabledGestures = classInstance.Invoke("GetEnabledGestures");
-            JCObject objGetEnabledGestures = (JCObject)retObjectGetEnabledGestures;
-            return new ReadOnlyCollection_1(objGetEnabledGestures);
+            return new ReadOnlyCollection_1(retObjectGetEnabledGestures);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEnabledGestures != null ? retObjectGetEnabledGestures.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEnabledGestures != null ? retObjectGetEnabledGestures.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -518,10 +517,9 @@ public class InkCanvas extends system.windows.FrameworkElement  {
         java.lang.Object retObjectGetSelectedElements = null;
         try {
             retObjectGetSelectedElements = classInstance.Invoke("GetSelectedElements");
-            JCObject objGetSelectedElements = (JCObject)retObjectGetSelectedElements;
-            return new ReadOnlyCollection_1(objGetSelectedElements);
+            return new ReadOnlyCollection_1(retObjectGetSelectedElements);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSelectedElements != null ? retObjectGetSelectedElements.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSelectedElements != null ? retObjectGetSelectedElements.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -559,10 +557,9 @@ public class InkCanvas extends system.windows.FrameworkElement  {
         java.lang.Object retObjectHitTestSelection = null;
         try {
             retObjectHitTestSelection = classInstance.Invoke("HitTestSelection", point == null ? null : point.getJCOInstance());
-            JCObject objHitTestSelection = (JCObject)retObjectHitTestSelection;
-            return new InkCanvasSelectionHitResult(objHitTestSelection);
+            return new InkCanvasSelectionHitResult(retObjectHitTestSelection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHitTestSelection != null ? retObjectHitTestSelection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHitTestSelection != null ? retObjectHitTestSelection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -593,10 +590,9 @@ public class InkCanvas extends system.windows.FrameworkElement  {
         java.lang.Object retObjectGetSelectedStrokes = null;
         try {
             retObjectGetSelectedStrokes = classInstance.Invoke("GetSelectedStrokes");
-            JCObject objGetSelectedStrokes = (JCObject)retObjectGetSelectedStrokes;
-            return new StrokeCollection(objGetSelectedStrokes);
+            return new StrokeCollection(retObjectGetSelectedStrokes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSelectedStrokes != null ? retObjectGetSelectedStrokes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSelectedStrokes != null ? retObjectGetSelectedStrokes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -624,10 +620,9 @@ public class InkCanvas extends system.windows.FrameworkElement  {
         java.lang.Object retObjectGetSelectionBounds = null;
         try {
             retObjectGetSelectionBounds = classInstance.Invoke("GetSelectionBounds");
-            JCObject objGetSelectionBounds = (JCObject)retObjectGetSelectionBounds;
-            return new Rect(objGetSelectionBounds);
+            return new Rect(retObjectGetSelectionBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSelectionBounds != null ? retObjectGetSelectionBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSelectionBounds != null ? retObjectGetSelectionBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1180,10 +1175,9 @@ public class InkCanvas extends system.windows.FrameworkElement  {
         java.lang.Object retObjectPreferredPasteFormats = null;
         try {
             retObjectPreferredPasteFormats = classInstance.Get("PreferredPasteFormats");
-            JCObject val = (JCObject)retObjectPreferredPasteFormats;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectPreferredPasteFormats);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreferredPasteFormats != null ? retObjectPreferredPasteFormats.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreferredPasteFormats != null ? retObjectPreferredPasteFormats.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1237,10 +1231,9 @@ public class InkCanvas extends system.windows.FrameworkElement  {
         java.lang.Object retObjectActiveEditingMode = null;
         try {
             retObjectActiveEditingMode = classInstance.Get("ActiveEditingMode");
-            JCObject val = (JCObject)retObjectActiveEditingMode;
-            return new InkCanvasEditingMode(val);
+            return new InkCanvasEditingMode(retObjectActiveEditingMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActiveEditingMode != null ? retObjectActiveEditingMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActiveEditingMode != null ? retObjectActiveEditingMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1267,10 +1260,9 @@ public class InkCanvas extends system.windows.FrameworkElement  {
         java.lang.Object retObjectEditingMode = null;
         try {
             retObjectEditingMode = classInstance.Get("EditingMode");
-            JCObject val = (JCObject)retObjectEditingMode;
-            return new InkCanvasEditingMode(val);
+            return new InkCanvasEditingMode(retObjectEditingMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEditingMode != null ? retObjectEditingMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEditingMode != null ? retObjectEditingMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1323,10 +1315,9 @@ public class InkCanvas extends system.windows.FrameworkElement  {
         java.lang.Object retObjectEditingModeInverted = null;
         try {
             retObjectEditingModeInverted = classInstance.Get("EditingModeInverted");
-            JCObject val = (JCObject)retObjectEditingModeInverted;
-            return new InkCanvasEditingMode(val);
+            return new InkCanvasEditingMode(retObjectEditingModeInverted);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEditingModeInverted != null ? retObjectEditingModeInverted.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEditingModeInverted != null ? retObjectEditingModeInverted.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1383,10 +1374,9 @@ public class InkCanvas extends system.windows.FrameworkElement  {
         java.lang.Object retObjectChildren = null;
         try {
             retObjectChildren = classInstance.Get("Children");
-            JCObject val = (JCObject)retObjectChildren;
-            return new UIElementCollection(val);
+            return new UIElementCollection(retObjectChildren);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChildren != null ? retObjectChildren.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChildren != null ? retObjectChildren.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1413,10 +1403,9 @@ public class InkCanvas extends system.windows.FrameworkElement  {
         java.lang.Object retObjectDefaultDrawingAttributes = null;
         try {
             retObjectDefaultDrawingAttributes = classInstance.Get("DefaultDrawingAttributes");
-            JCObject val = (JCObject)retObjectDefaultDrawingAttributes;
-            return new DrawingAttributes(val);
+            return new DrawingAttributes(retObjectDefaultDrawingAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultDrawingAttributes != null ? retObjectDefaultDrawingAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultDrawingAttributes != null ? retObjectDefaultDrawingAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1469,10 +1458,9 @@ public class InkCanvas extends system.windows.FrameworkElement  {
         java.lang.Object retObjectStrokes = null;
         try {
             retObjectStrokes = classInstance.Get("Strokes");
-            JCObject val = (JCObject)retObjectStrokes;
-            return new StrokeCollection(val);
+            return new StrokeCollection(retObjectStrokes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStrokes != null ? retObjectStrokes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStrokes != null ? retObjectStrokes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1524,10 +1512,9 @@ public class InkCanvas extends system.windows.FrameworkElement  {
         java.lang.Object retObjectEraserShape = null;
         try {
             retObjectEraserShape = classInstance.Get("EraserShape");
-            JCObject val = (JCObject)retObjectEraserShape;
-            return new StylusShape(val);
+            return new StylusShape(retObjectEraserShape);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEraserShape != null ? retObjectEraserShape.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEraserShape != null ? retObjectEraserShape.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1575,10 +1562,9 @@ public class InkCanvas extends system.windows.FrameworkElement  {
         java.lang.Object retObjectDefaultStylusPointDescription = null;
         try {
             retObjectDefaultStylusPointDescription = classInstance.Get("DefaultStylusPointDescription");
-            JCObject val = (JCObject)retObjectDefaultStylusPointDescription;
-            return new StylusPointDescription(val);
+            return new StylusPointDescription(retObjectDefaultStylusPointDescription);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultStylusPointDescription != null ? retObjectDefaultStylusPointDescription.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultStylusPointDescription != null ? retObjectDefaultStylusPointDescription.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1627,10 +1613,9 @@ public class InkCanvas extends system.windows.FrameworkElement  {
         java.lang.Object retObjectBackground = null;
         try {
             retObjectBackground = classInstance.Get("Background");
-            JCObject val = (JCObject)retObjectBackground;
-            return new Brush(val);
+            return new Brush(retObjectBackground);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBackground != null ? retObjectBackground.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBackground != null ? retObjectBackground.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

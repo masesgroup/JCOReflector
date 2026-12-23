@@ -164,10 +164,9 @@ public class IActivatorImplementation extends NetObject implements IActivator {
         java.lang.Object retObjectActivate = null;
         try {
             retObjectActivate = classInstance.Invoke("Activate", msg == null ? null : msg.getJCOInstance());
-            JCObject objActivate = (JCObject)retObjectActivate;
-            return new IConstructionReturnMessageImplementation(objActivate);
+            return new IConstructionReturnMessageImplementation(retObjectActivate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivate != null ? retObjectActivate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivate != null ? retObjectActivate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -190,10 +189,9 @@ public class IActivatorImplementation extends NetObject implements IActivator {
         java.lang.Object retObjectLevel = null;
         try {
             retObjectLevel = classInstance.Get("Level");
-            JCObject val = (JCObject)retObjectLevel;
-            return new ActivatorLevel(val);
+            return new ActivatorLevel(retObjectLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLevel != null ? retObjectLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLevel != null ? retObjectLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -212,10 +210,9 @@ public class IActivatorImplementation extends NetObject implements IActivator {
         java.lang.Object retObjectNextActivator = null;
         try {
             retObjectNextActivator = classInstance.Get("NextActivator");
-            JCObject val = (JCObject)retObjectNextActivator;
-            return new IActivatorImplementation(val);
+            return new IActivatorImplementation(retObjectNextActivator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNextActivator != null ? retObjectNextActivator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNextActivator != null ? retObjectNextActivator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

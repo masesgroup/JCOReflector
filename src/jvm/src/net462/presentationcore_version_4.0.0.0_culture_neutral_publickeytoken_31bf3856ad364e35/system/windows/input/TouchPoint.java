@@ -214,10 +214,9 @@ public class TouchPoint extends NetObject  {
         java.lang.Object retObjectAction = null;
         try {
             retObjectAction = classInstance.Get("Action");
-            JCObject val = (JCObject)retObjectAction;
-            return new TouchAction(val);
+            return new TouchAction(retObjectAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAction != null ? retObjectAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAction != null ? retObjectAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -253,10 +252,9 @@ public class TouchPoint extends NetObject  {
         java.lang.Object retObjectTouchDevice = null;
         try {
             retObjectTouchDevice = classInstance.Get("TouchDevice");
-            JCObject val = (JCObject)retObjectTouchDevice;
-            return new TouchDevice(val);
+            return new TouchDevice(retObjectTouchDevice);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTouchDevice != null ? retObjectTouchDevice.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTouchDevice != null ? retObjectTouchDevice.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -292,10 +290,9 @@ public class TouchPoint extends NetObject  {
         java.lang.Object retObjectPosition = null;
         try {
             retObjectPosition = classInstance.Get("Position");
-            JCObject val = (JCObject)retObjectPosition;
-            return new Point(val);
+            return new Point(retObjectPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPosition != null ? retObjectPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPosition != null ? retObjectPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -331,10 +328,9 @@ public class TouchPoint extends NetObject  {
         java.lang.Object retObjectBounds = null;
         try {
             retObjectBounds = classInstance.Get("Bounds");
-            JCObject val = (JCObject)retObjectBounds;
-            return new Rect(val);
+            return new Rect(retObjectBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBounds != null ? retObjectBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBounds != null ? retObjectBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -377,10 +373,9 @@ public class TouchPoint extends NetObject  {
         java.lang.Object retObjectSize = null;
         try {
             retObjectSize = classInstance.Get("Size");
-            JCObject val = (JCObject)retObjectSize;
-            return new Size(val);
+            return new Size(retObjectSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSize != null ? retObjectSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSize != null ? retObjectSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -204,10 +204,9 @@ public class ModuleResolveEventHandler extends JCDelegate implements IJCEventEmi
         java.lang.Object retObjectDynamicInvoke = null;
         try {
             retObjectDynamicInvoke = classInstance.Invoke("DynamicInvoke", sender == null ? null : sender.getJCOInstance(), e == null ? null : e.getJCOInstance());
-            JCObject objDynamicInvoke = (JCObject)retObjectDynamicInvoke;
-            return new Module(objDynamicInvoke);
+            return new Module(retObjectDynamicInvoke);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDynamicInvoke != null ? retObjectDynamicInvoke.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDynamicInvoke != null ? retObjectDynamicInvoke.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

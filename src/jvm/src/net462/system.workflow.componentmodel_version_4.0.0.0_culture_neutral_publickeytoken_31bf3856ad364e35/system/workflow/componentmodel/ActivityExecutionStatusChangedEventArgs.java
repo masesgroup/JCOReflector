@@ -185,10 +185,9 @@ public class ActivityExecutionStatusChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectActivity = null;
         try {
             retObjectActivity = classInstance.Get("Activity");
-            JCObject val = (JCObject)retObjectActivity;
-            return new Activity(val);
+            return new Activity(retObjectActivity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivity != null ? retObjectActivity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivity != null ? retObjectActivity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -207,10 +206,9 @@ public class ActivityExecutionStatusChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectExecutionResult = null;
         try {
             retObjectExecutionResult = classInstance.Get("ExecutionResult");
-            JCObject val = (JCObject)retObjectExecutionResult;
-            return new ActivityExecutionResult(val);
+            return new ActivityExecutionResult(retObjectExecutionResult);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExecutionResult != null ? retObjectExecutionResult.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExecutionResult != null ? retObjectExecutionResult.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -229,10 +227,9 @@ public class ActivityExecutionStatusChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectExecutionStatus = null;
         try {
             retObjectExecutionStatus = classInstance.Get("ExecutionStatus");
-            JCObject val = (JCObject)retObjectExecutionStatus;
-            return new ActivityExecutionStatus(val);
+            return new ActivityExecutionStatus(retObjectExecutionStatus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExecutionStatus != null ? retObjectExecutionStatus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExecutionStatus != null ? retObjectExecutionStatus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

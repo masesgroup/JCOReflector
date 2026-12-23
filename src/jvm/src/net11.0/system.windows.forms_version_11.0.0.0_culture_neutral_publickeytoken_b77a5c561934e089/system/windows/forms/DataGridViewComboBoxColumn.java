@@ -214,10 +214,9 @@ public class DataGridViewComboBoxColumn extends system.windows.forms.DataGridVie
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -598,10 +597,9 @@ public class DataGridViewComboBoxColumn extends system.windows.forms.DataGridVie
         java.lang.Object retObjectDataSource = null;
         try {
             retObjectDataSource = classInstance.Get("DataSource");
-            JCObject val = (JCObject)retObjectDataSource;
-            return new NetObject(val);
+            return new NetObject(retObjectDataSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataSource != null ? retObjectDataSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataSource != null ? retObjectDataSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -793,10 +791,9 @@ public class DataGridViewComboBoxColumn extends system.windows.forms.DataGridVie
         java.lang.Object retObjectDisplayStyle = null;
         try {
             retObjectDisplayStyle = classInstance.Get("DisplayStyle");
-            JCObject val = (JCObject)retObjectDisplayStyle;
-            return new DataGridViewComboBoxDisplayStyle(val);
+            return new DataGridViewComboBoxDisplayStyle(retObjectDisplayStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisplayStyle != null ? retObjectDisplayStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisplayStyle != null ? retObjectDisplayStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -853,10 +850,9 @@ public class DataGridViewComboBoxColumn extends system.windows.forms.DataGridVie
         java.lang.Object retObjectFlatStyle = null;
         try {
             retObjectFlatStyle = classInstance.Get("FlatStyle");
-            JCObject val = (JCObject)retObjectFlatStyle;
-            return new FlatStyle(val);
+            return new FlatStyle(retObjectFlatStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlatStyle != null ? retObjectFlatStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlatStyle != null ? retObjectFlatStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

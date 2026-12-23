@@ -386,10 +386,9 @@ public class RSAPKCS1KeyExchangeFormatter extends system.security.cryptography.A
         java.lang.Object retObjectRng = null;
         try {
             retObjectRng = classInstance.Get("Rng");
-            JCObject val = (JCObject)retObjectRng;
-            return new RandomNumberGenerator(val);
+            return new RandomNumberGenerator(retObjectRng);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRng != null ? retObjectRng.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRng != null ? retObjectRng.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -318,10 +318,9 @@ public class HttpTransportBindingElement extends system.servicemodel.channels.Tr
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new BindingElement(objClone);
+            return new BindingElement(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -356,10 +355,9 @@ public class HttpTransportBindingElement extends system.servicemodel.channels.Tr
         java.lang.Object retObjectBuildChannelFactory = null;
         try {
             retObjectBuildChannelFactory = classInstance.Invoke("BuildChannelFactory", context == null ? null : context.getJCOInstance());
-            JCObject objBuildChannelFactory = (JCObject)retObjectBuildChannelFactory;
-            return new IChannelFactory_1Implementation(objBuildChannelFactory);
+            return new IChannelFactory_1Implementation(retObjectBuildChannelFactory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildChannelFactory != null ? retObjectBuildChannelFactory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildChannelFactory != null ? retObjectBuildChannelFactory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -403,10 +401,9 @@ public class HttpTransportBindingElement extends system.servicemodel.channels.Tr
         java.lang.Object retObjectBuildChannelListener = null;
         try {
             retObjectBuildChannelListener = classInstance.Invoke("BuildChannelListener", context == null ? null : context.getJCOInstance());
-            JCObject objBuildChannelListener = (JCObject)retObjectBuildChannelListener;
-            return new IChannelListener_1Implementation(objBuildChannelListener);
+            return new IChannelListener_1Implementation(retObjectBuildChannelListener);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildChannelListener != null ? retObjectBuildChannelListener.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildChannelListener != null ? retObjectBuildChannelListener.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -857,10 +854,9 @@ public class HttpTransportBindingElement extends system.servicemodel.channels.Tr
         java.lang.Object retObjectAuthenticationScheme = null;
         try {
             retObjectAuthenticationScheme = classInstance.Get("AuthenticationScheme");
-            JCObject val = (JCObject)retObjectAuthenticationScheme;
-            return new AuthenticationSchemes(val);
+            return new AuthenticationSchemes(retObjectAuthenticationScheme);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthenticationScheme != null ? retObjectAuthenticationScheme.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthenticationScheme != null ? retObjectAuthenticationScheme.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -896,10 +892,9 @@ public class HttpTransportBindingElement extends system.servicemodel.channels.Tr
         java.lang.Object retObjectProxyAuthenticationScheme = null;
         try {
             retObjectProxyAuthenticationScheme = classInstance.Get("ProxyAuthenticationScheme");
-            JCObject val = (JCObject)retObjectProxyAuthenticationScheme;
-            return new AuthenticationSchemes(val);
+            return new AuthenticationSchemes(retObjectProxyAuthenticationScheme);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProxyAuthenticationScheme != null ? retObjectProxyAuthenticationScheme.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProxyAuthenticationScheme != null ? retObjectProxyAuthenticationScheme.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -950,10 +945,9 @@ public class HttpTransportBindingElement extends system.servicemodel.channels.Tr
         java.lang.Object retObjectExtendedProtectionPolicy = null;
         try {
             retObjectExtendedProtectionPolicy = classInstance.Get("ExtendedProtectionPolicy");
-            JCObject val = (JCObject)retObjectExtendedProtectionPolicy;
-            return new ExtendedProtectionPolicy(val);
+            return new ExtendedProtectionPolicy(retObjectExtendedProtectionPolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtendedProtectionPolicy != null ? retObjectExtendedProtectionPolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtendedProtectionPolicy != null ? retObjectExtendedProtectionPolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1009,10 +1003,9 @@ public class HttpTransportBindingElement extends system.servicemodel.channels.Tr
         java.lang.Object retObjectMessageHandlerFactory = null;
         try {
             retObjectMessageHandlerFactory = classInstance.Get("MessageHandlerFactory");
-            JCObject val = (JCObject)retObjectMessageHandlerFactory;
-            return new HttpMessageHandlerFactory(val);
+            return new HttpMessageHandlerFactory(retObjectMessageHandlerFactory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMessageHandlerFactory != null ? retObjectMessageHandlerFactory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMessageHandlerFactory != null ? retObjectMessageHandlerFactory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1048,10 +1041,9 @@ public class HttpTransportBindingElement extends system.servicemodel.channels.Tr
         java.lang.Object retObjectWebSocketSettings = null;
         try {
             retObjectWebSocketSettings = classInstance.Get("WebSocketSettings");
-            JCObject val = (JCObject)retObjectWebSocketSettings;
-            return new WebSocketTransportSettings(val);
+            return new WebSocketTransportSettings(retObjectWebSocketSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWebSocketSettings != null ? retObjectWebSocketSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWebSocketSettings != null ? retObjectWebSocketSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1098,10 +1090,9 @@ public class HttpTransportBindingElement extends system.servicemodel.channels.Tr
         java.lang.Object retObjectHostNameComparisonMode = null;
         try {
             retObjectHostNameComparisonMode = classInstance.Get("HostNameComparisonMode");
-            JCObject val = (JCObject)retObjectHostNameComparisonMode;
-            return new HostNameComparisonMode(val);
+            return new HostNameComparisonMode(retObjectHostNameComparisonMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHostNameComparisonMode != null ? retObjectHostNameComparisonMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHostNameComparisonMode != null ? retObjectHostNameComparisonMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1154,10 +1145,9 @@ public class HttpTransportBindingElement extends system.servicemodel.channels.Tr
         java.lang.Object retObjectTransferMode = null;
         try {
             retObjectTransferMode = classInstance.Get("TransferMode");
-            JCObject val = (JCObject)retObjectTransferMode;
-            return new TransferMode(val);
+            return new TransferMode(retObjectTransferMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransferMode != null ? retObjectTransferMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransferMode != null ? retObjectTransferMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1259,10 +1249,9 @@ public class HttpTransportBindingElement extends system.servicemodel.channels.Tr
         java.lang.Object retObjectRequestInitializationTimeout = null;
         try {
             retObjectRequestInitializationTimeout = classInstance.Get("RequestInitializationTimeout");
-            JCObject val = (JCObject)retObjectRequestInitializationTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectRequestInitializationTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRequestInitializationTimeout != null ? retObjectRequestInitializationTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRequestInitializationTimeout != null ? retObjectRequestInitializationTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1313,10 +1302,9 @@ public class HttpTransportBindingElement extends system.servicemodel.channels.Tr
         java.lang.Object retObjectProxyAddress = null;
         try {
             retObjectProxyAddress = classInstance.Get("ProxyAddress");
-            JCObject val = (JCObject)retObjectProxyAddress;
-            return new Uri(val);
+            return new Uri(retObjectProxyAddress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProxyAddress != null ? retObjectProxyAddress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProxyAddress != null ? retObjectProxyAddress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

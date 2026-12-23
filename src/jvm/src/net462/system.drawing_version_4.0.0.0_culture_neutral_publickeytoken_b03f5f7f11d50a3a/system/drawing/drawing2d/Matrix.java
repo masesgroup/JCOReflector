@@ -39,7 +39,6 @@ import java.util.ArrayList;
 
 // Import section
 import system.MarshalByRefObject;
-import system.Single;
 import system.drawing.Rectangle;
 import system.drawing.Point;
 import system.drawing.RectangleF;
@@ -186,12 +185,12 @@ public class Matrix extends system.MarshalByRefObject implements AutoCloseable {
     /**
      * Initializes a new instance by invoking the .NET constructor.
      *
-     * @param m11 the argument of type {@code Single}
-     * @param m12 the argument of type {@code Single}
-     * @param m21 the argument of type {@code Single}
-     * @param m22 the argument of type {@code Single}
-     * @param dx the argument of type {@code Single}
-     * @param dy the argument of type {@code Single}
+     * @param m11 the argument of type {@code float}
+     * @param m12 the argument of type {@code float}
+     * @param m21 the argument of type {@code float}
+     * @param m22 the argument of type {@code float}
+     * @param dx the argument of type {@code float}
+     * @param dy the argument of type {@code float}
      * @throws Throwable if the .NET constructor fails
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -206,11 +205,11 @@ public class Matrix extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.Matrix.-ctor" target="_top">.NET documentation</a>
      */
-    public Matrix(Single m11, Single m12, Single m21, Single m22, Single dx, Single dy) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public Matrix(float m11, float m12, float m21, float m22, float dx, float dy) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(m11 == null ? null : m11.getJCOInstance(), m12 == null ? null : m12.getJCOInstance(), m21 == null ? null : m21.getJCOInstance(), m22 == null ? null : m22.getJCOInstance(), dx == null ? null : dx.getJCOInstance(), dy == null ? null : dy.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(m11, m12, m21, m22, dx, dy));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -304,10 +303,9 @@ public class Matrix extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new Matrix(objClone);
+            return new Matrix(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -442,7 +440,7 @@ public class Matrix extends system.MarshalByRefObject implements AutoCloseable {
     /**
      * Invokes the .NET member Rotate.
      *
-     * @param angle the argument of type {@code Single}
+     * @param angle the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -455,11 +453,11 @@ public class Matrix extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.Matrix.Rotate" target="_top">.NET documentation</a>
      */
-    public void Rotate(Single angle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
+    public void Rotate(float angle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("Rotate", angle == null ? null : angle.getJCOInstance());
+            classInstance.Invoke("Rotate", angle);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -468,7 +466,7 @@ public class Matrix extends system.MarshalByRefObject implements AutoCloseable {
     /**
      * Invokes the .NET member Rotate.
      *
-     * @param angle the argument of type {@code Single}
+     * @param angle the argument of type {@code float}
      * @param order the argument of type {@code MatrixOrder}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -484,11 +482,11 @@ public class Matrix extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.Matrix.Rotate" target="_top">.NET documentation</a>
      */
-    public void Rotate(Single angle, MatrixOrder order) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void Rotate(float angle, MatrixOrder order) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("Rotate", angle == null ? null : angle.getJCOInstance(), order == null ? null : order.getJCOInstance());
+            classInstance.Invoke("Rotate", angle, order == null ? null : order.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -497,7 +495,7 @@ public class Matrix extends system.MarshalByRefObject implements AutoCloseable {
     /**
      * Invokes the .NET member RotateAt.
      *
-     * @param angle the argument of type {@code Single}
+     * @param angle the argument of type {@code float}
      * @param point the argument of type {@code PointF}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -511,11 +509,11 @@ public class Matrix extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.Matrix.RotateAt" target="_top">.NET documentation</a>
      */
-    public void RotateAt(Single angle, PointF point) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
+    public void RotateAt(float angle, PointF point) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("RotateAt", angle == null ? null : angle.getJCOInstance(), point == null ? null : point.getJCOInstance());
+            classInstance.Invoke("RotateAt", angle, point == null ? null : point.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -524,7 +522,7 @@ public class Matrix extends system.MarshalByRefObject implements AutoCloseable {
     /**
      * Invokes the .NET member RotateAt.
      *
-     * @param angle the argument of type {@code Single}
+     * @param angle the argument of type {@code float}
      * @param point the argument of type {@code PointF}
      * @param order the argument of type {@code MatrixOrder}
      * @throws Throwable if the call fails in the bridge or in the CLR
@@ -541,11 +539,11 @@ public class Matrix extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.Matrix.RotateAt" target="_top">.NET documentation</a>
      */
-    public void RotateAt(Single angle, PointF point, MatrixOrder order) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void RotateAt(float angle, PointF point, MatrixOrder order) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("RotateAt", angle == null ? null : angle.getJCOInstance(), point == null ? null : point.getJCOInstance(), order == null ? null : order.getJCOInstance());
+            classInstance.Invoke("RotateAt", angle, point == null ? null : point.getJCOInstance(), order == null ? null : order.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -554,8 +552,8 @@ public class Matrix extends system.MarshalByRefObject implements AutoCloseable {
     /**
      * Invokes the .NET member Scale.
      *
-     * @param scaleX the argument of type {@code Single}
-     * @param scaleY the argument of type {@code Single}
+     * @param scaleX the argument of type {@code float}
+     * @param scaleY the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -568,11 +566,11 @@ public class Matrix extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.Matrix.Scale" target="_top">.NET documentation</a>
      */
-    public void Scale(Single scaleX, Single scaleY) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
+    public void Scale(float scaleX, float scaleY) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("Scale", scaleX == null ? null : scaleX.getJCOInstance(), scaleY == null ? null : scaleY.getJCOInstance());
+            classInstance.Invoke("Scale", scaleX, scaleY);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -581,8 +579,8 @@ public class Matrix extends system.MarshalByRefObject implements AutoCloseable {
     /**
      * Invokes the .NET member Scale.
      *
-     * @param scaleX the argument of type {@code Single}
-     * @param scaleY the argument of type {@code Single}
+     * @param scaleX the argument of type {@code float}
+     * @param scaleY the argument of type {@code float}
      * @param order the argument of type {@code MatrixOrder}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -598,11 +596,11 @@ public class Matrix extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.Matrix.Scale" target="_top">.NET documentation</a>
      */
-    public void Scale(Single scaleX, Single scaleY, MatrixOrder order) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void Scale(float scaleX, float scaleY, MatrixOrder order) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("Scale", scaleX == null ? null : scaleX.getJCOInstance(), scaleY == null ? null : scaleY.getJCOInstance(), order == null ? null : order.getJCOInstance());
+            classInstance.Invoke("Scale", scaleX, scaleY, order == null ? null : order.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -611,8 +609,8 @@ public class Matrix extends system.MarshalByRefObject implements AutoCloseable {
     /**
      * Invokes the .NET member Shear.
      *
-     * @param shearX the argument of type {@code Single}
-     * @param shearY the argument of type {@code Single}
+     * @param shearX the argument of type {@code float}
+     * @param shearY the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -627,11 +625,11 @@ public class Matrix extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.Matrix.Shear" target="_top">.NET documentation</a>
      */
-    public void Shear(Single shearX, Single shearY) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void Shear(float shearX, float shearY) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("Shear", shearX == null ? null : shearX.getJCOInstance(), shearY == null ? null : shearY.getJCOInstance());
+            classInstance.Invoke("Shear", shearX, shearY);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -640,8 +638,8 @@ public class Matrix extends system.MarshalByRefObject implements AutoCloseable {
     /**
      * Invokes the .NET member Shear.
      *
-     * @param shearX the argument of type {@code Single}
-     * @param shearY the argument of type {@code Single}
+     * @param shearX the argument of type {@code float}
+     * @param shearY the argument of type {@code float}
      * @param order the argument of type {@code MatrixOrder}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -657,11 +655,11 @@ public class Matrix extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.Matrix.Shear" target="_top">.NET documentation</a>
      */
-    public void Shear(Single shearX, Single shearY, MatrixOrder order) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void Shear(float shearX, float shearY, MatrixOrder order) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("Shear", shearX == null ? null : shearX.getJCOInstance(), shearY == null ? null : shearY.getJCOInstance(), order == null ? null : order.getJCOInstance());
+            classInstance.Invoke("Shear", shearX, shearY, order == null ? null : order.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -786,8 +784,8 @@ public class Matrix extends system.MarshalByRefObject implements AutoCloseable {
     /**
      * Invokes the .NET member Translate.
      *
-     * @param offsetX the argument of type {@code Single}
-     * @param offsetY the argument of type {@code Single}
+     * @param offsetX the argument of type {@code float}
+     * @param offsetY the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -800,11 +798,11 @@ public class Matrix extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.Matrix.Translate" target="_top">.NET documentation</a>
      */
-    public void Translate(Single offsetX, Single offsetY) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
+    public void Translate(float offsetX, float offsetY) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("Translate", offsetX == null ? null : offsetX.getJCOInstance(), offsetY == null ? null : offsetY.getJCOInstance());
+            classInstance.Invoke("Translate", offsetX, offsetY);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -813,8 +811,8 @@ public class Matrix extends system.MarshalByRefObject implements AutoCloseable {
     /**
      * Invokes the .NET member Translate.
      *
-     * @param offsetX the argument of type {@code Single}
-     * @param offsetY the argument of type {@code Single}
+     * @param offsetX the argument of type {@code float}
+     * @param offsetY the argument of type {@code float}
      * @param order the argument of type {@code MatrixOrder}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -830,11 +828,11 @@ public class Matrix extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.Matrix.Translate" target="_top">.NET documentation</a>
      */
-    public void Translate(Single offsetX, Single offsetY, MatrixOrder order) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void Translate(float offsetX, float offsetY, MatrixOrder order) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("Translate", offsetX == null ? null : offsetX.getJCOInstance(), offsetY == null ? null : offsetY.getJCOInstance(), order == null ? null : order.getJCOInstance());
+            classInstance.Invoke("Translate", offsetX, offsetY, order == null ? null : order.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -965,16 +963,41 @@ public class Matrix extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.ObjectDisposedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.Matrix.OffsetX" target="_top">.NET documentation</a>
      */
-    public Single getOffsetX() throws Throwable, system.InvalidOperationException, system.OutOfMemoryException, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException {
+    public float getOffsetX() throws Throwable, system.InvalidOperationException, system.OutOfMemoryException, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectOffsetX = null;
         try {
             retObjectOffsetX = classInstance.Get("OffsetX");
-            JCObject val = (JCObject)retObjectOffsetX;
-            return new Single(val);
+            return (float)retObjectOffsetX;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOffsetX != null ? retObjectOffsetX.getClass() : "null"), cce);
+            boolean reportOffsetXError = true;
+            java.lang.String retObjectOffsetX_ToString = retObjectOffsetX == null ? "null" : retObjectOffsetX.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectOffsetX != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectOffsetXClass = retObjectOffsetX.getClass();
+                    // java.lang.reflect.Method retObjectOffsetXMethod = retObjectOffsetXClass.getMethod("floatValue");
+                    // return (float)retObjectOffsetXMethod.invoke(retObjectOffsetX);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectOffsetXNumber = java.text.NumberFormat.getInstance().parse(retObjectOffsetX_ToString);
+                    return retObjectOffsetXNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportOffsetXError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectOffsetX != null ? retObjectOffsetX.getClass() : "null", retObjectOffsetX_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportOffsetXError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -997,16 +1020,41 @@ public class Matrix extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.ObjectDisposedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.Matrix.OffsetY" target="_top">.NET documentation</a>
      */
-    public Single getOffsetY() throws Throwable, system.InvalidOperationException, system.OutOfMemoryException, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException {
+    public float getOffsetY() throws Throwable, system.InvalidOperationException, system.OutOfMemoryException, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectOffsetY = null;
         try {
             retObjectOffsetY = classInstance.Get("OffsetY");
-            JCObject val = (JCObject)retObjectOffsetY;
-            return new Single(val);
+            return (float)retObjectOffsetY;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOffsetY != null ? retObjectOffsetY.getClass() : "null"), cce);
+            boolean reportOffsetYError = true;
+            java.lang.String retObjectOffsetY_ToString = retObjectOffsetY == null ? "null" : retObjectOffsetY.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectOffsetY != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectOffsetYClass = retObjectOffsetY.getClass();
+                    // java.lang.reflect.Method retObjectOffsetYMethod = retObjectOffsetYClass.getMethod("floatValue");
+                    // return (float)retObjectOffsetYMethod.invoke(retObjectOffsetY);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectOffsetYNumber = java.text.NumberFormat.getInstance().parse(retObjectOffsetY_ToString);
+                    return retObjectOffsetYNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportOffsetYError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectOffsetY != null ? retObjectOffsetY.getClass() : "null", retObjectOffsetY_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportOffsetYError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1031,22 +1079,24 @@ public class Matrix extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.Matrix.Elements" target="_top">.NET documentation</a>
      */
-    public final Single[] getElements() throws Throwable, system.InvalidOperationException, system.OutOfMemoryException, system.ArgumentNullException, system.ArgumentException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public float[] getElements() throws Throwable, system.InvalidOperationException, system.OutOfMemoryException, system.ArgumentNullException, system.ArgumentException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectElements = null;
         try {
-            ArrayList<Single> resultingArrayList = new ArrayList<Single>();
+            ArrayList<java.lang.Object> resultingArrayList = new ArrayList<java.lang.Object>();
             retObjectElements = classInstance.Get("Elements");
             JCObject resultingObjects = (JCObject)retObjectElements;
             for (java.lang.Object resultingObject : resultingObjects) {
-			    resultingArrayList.add(new Single(resultingObject));
+			    resultingArrayList.add(resultingObject);
             }
-            Single[] resultingArray = new Single[resultingArrayList.size()];
-            resultingArray = resultingArrayList.toArray(resultingArray);
+            float[] resultingArray = new float[resultingArrayList.size()];
+			for(int indexElements = 0; indexElements < resultingArrayList.size(); indexElements++ ) {
+				resultingArray[indexElements] = (float)resultingArrayList.get(indexElements);
+			}
             return resultingArray;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectElements != null ? retObjectElements.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into JCObject", retObjectElements != null ? retObjectElements.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

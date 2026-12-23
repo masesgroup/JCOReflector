@@ -190,10 +190,9 @@ public class MessageBox extends NetObject  {
         java.lang.Object retObjectShow = null;
         try {
             retObjectShow = classType.Invoke("Show", messageBoxText, caption, button == null ? null : button.getJCOInstance(), icon == null ? null : icon.getJCOInstance(), defaultResult == null ? null : defaultResult.getJCOInstance(), options == null ? null : options.getJCOInstance());
-            JCObject objShow = (JCObject)retObjectShow;
-            return new MessageBoxResult(objShow);
+            return new MessageBoxResult(retObjectShow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShow != null ? retObjectShow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShow != null ? retObjectShow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -227,10 +226,9 @@ public class MessageBox extends NetObject  {
         java.lang.Object retObjectShow = null;
         try {
             retObjectShow = classType.Invoke("Show", messageBoxText, caption, button == null ? null : button.getJCOInstance(), icon == null ? null : icon.getJCOInstance(), defaultResult == null ? null : defaultResult.getJCOInstance());
-            JCObject objShow = (JCObject)retObjectShow;
-            return new MessageBoxResult(objShow);
+            return new MessageBoxResult(retObjectShow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShow != null ? retObjectShow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShow != null ? retObjectShow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -263,10 +261,9 @@ public class MessageBox extends NetObject  {
         java.lang.Object retObjectShow = null;
         try {
             retObjectShow = classType.Invoke("Show", messageBoxText, caption, button == null ? null : button.getJCOInstance(), icon == null ? null : icon.getJCOInstance());
-            JCObject objShow = (JCObject)retObjectShow;
-            return new MessageBoxResult(objShow);
+            return new MessageBoxResult(retObjectShow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShow != null ? retObjectShow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShow != null ? retObjectShow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -298,10 +295,9 @@ public class MessageBox extends NetObject  {
         java.lang.Object retObjectShow = null;
         try {
             retObjectShow = classType.Invoke("Show", messageBoxText, caption, button == null ? null : button.getJCOInstance());
-            JCObject objShow = (JCObject)retObjectShow;
-            return new MessageBoxResult(objShow);
+            return new MessageBoxResult(retObjectShow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShow != null ? retObjectShow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShow != null ? retObjectShow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -332,10 +328,9 @@ public class MessageBox extends NetObject  {
         java.lang.Object retObjectShow = null;
         try {
             retObjectShow = classType.Invoke("Show", messageBoxText, caption);
-            JCObject objShow = (JCObject)retObjectShow;
-            return new MessageBoxResult(objShow);
+            return new MessageBoxResult(retObjectShow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShow != null ? retObjectShow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShow != null ? retObjectShow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -365,10 +360,9 @@ public class MessageBox extends NetObject  {
         java.lang.Object retObjectShow = null;
         try {
             retObjectShow = classType.Invoke("Show", messageBoxText);
-            JCObject objShow = (JCObject)retObjectShow;
-            return new MessageBoxResult(objShow);
+            return new MessageBoxResult(retObjectShow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShow != null ? retObjectShow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShow != null ? retObjectShow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -407,10 +401,9 @@ public class MessageBox extends NetObject  {
         java.lang.Object retObjectShow = null;
         try {
             retObjectShow = classType.Invoke("Show", owner == null ? null : owner.getJCOInstance(), messageBoxText, caption, button == null ? null : button.getJCOInstance(), icon == null ? null : icon.getJCOInstance(), defaultResult == null ? null : defaultResult.getJCOInstance(), options == null ? null : options.getJCOInstance());
-            JCObject objShow = (JCObject)retObjectShow;
-            return new MessageBoxResult(objShow);
+            return new MessageBoxResult(retObjectShow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShow != null ? retObjectShow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShow != null ? retObjectShow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -448,10 +441,9 @@ public class MessageBox extends NetObject  {
         java.lang.Object retObjectShow = null;
         try {
             retObjectShow = classType.Invoke("Show", owner == null ? null : owner.getJCOInstance(), messageBoxText, caption, button == null ? null : button.getJCOInstance(), icon == null ? null : icon.getJCOInstance(), defaultResult == null ? null : defaultResult.getJCOInstance());
-            JCObject objShow = (JCObject)retObjectShow;
-            return new MessageBoxResult(objShow);
+            return new MessageBoxResult(retObjectShow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShow != null ? retObjectShow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShow != null ? retObjectShow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -488,10 +480,9 @@ public class MessageBox extends NetObject  {
         java.lang.Object retObjectShow = null;
         try {
             retObjectShow = classType.Invoke("Show", owner == null ? null : owner.getJCOInstance(), messageBoxText, caption, button == null ? null : button.getJCOInstance(), icon == null ? null : icon.getJCOInstance());
-            JCObject objShow = (JCObject)retObjectShow;
-            return new MessageBoxResult(objShow);
+            return new MessageBoxResult(retObjectShow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShow != null ? retObjectShow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShow != null ? retObjectShow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -527,10 +518,9 @@ public class MessageBox extends NetObject  {
         java.lang.Object retObjectShow = null;
         try {
             retObjectShow = classType.Invoke("Show", owner == null ? null : owner.getJCOInstance(), messageBoxText, caption, button == null ? null : button.getJCOInstance());
-            JCObject objShow = (JCObject)retObjectShow;
-            return new MessageBoxResult(objShow);
+            return new MessageBoxResult(retObjectShow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShow != null ? retObjectShow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShow != null ? retObjectShow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -565,10 +555,9 @@ public class MessageBox extends NetObject  {
         java.lang.Object retObjectShow = null;
         try {
             retObjectShow = classType.Invoke("Show", owner == null ? null : owner.getJCOInstance(), messageBoxText, caption);
-            JCObject objShow = (JCObject)retObjectShow;
-            return new MessageBoxResult(objShow);
+            return new MessageBoxResult(retObjectShow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShow != null ? retObjectShow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShow != null ? retObjectShow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -602,10 +591,9 @@ public class MessageBox extends NetObject  {
         java.lang.Object retObjectShow = null;
         try {
             retObjectShow = classType.Invoke("Show", owner == null ? null : owner.getJCOInstance(), messageBoxText);
-            JCObject objShow = (JCObject)retObjectShow;
-            return new MessageBoxResult(objShow);
+            return new MessageBoxResult(retObjectShow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShow != null ? retObjectShow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShow != null ? retObjectShow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

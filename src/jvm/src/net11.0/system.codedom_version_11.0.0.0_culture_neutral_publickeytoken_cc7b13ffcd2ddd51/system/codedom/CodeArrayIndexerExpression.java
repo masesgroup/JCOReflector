@@ -210,10 +210,9 @@ public class CodeArrayIndexerExpression extends system.codedom.CodeExpression  {
         java.lang.Object retObjectTargetObject = null;
         try {
             retObjectTargetObject = classInstance.Get("TargetObject");
-            JCObject val = (JCObject)retObjectTargetObject;
-            return new CodeExpression(val);
+            return new CodeExpression(retObjectTargetObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTargetObject != null ? retObjectTargetObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTargetObject != null ? retObjectTargetObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -249,10 +248,9 @@ public class CodeArrayIndexerExpression extends system.codedom.CodeExpression  {
         java.lang.Object retObjectIndices = null;
         try {
             retObjectIndices = classInstance.Get("Indices");
-            JCObject val = (JCObject)retObjectIndices;
-            return new CodeExpressionCollection(val);
+            return new CodeExpressionCollection(retObjectIndices);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIndices != null ? retObjectIndices.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIndices != null ? retObjectIndices.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

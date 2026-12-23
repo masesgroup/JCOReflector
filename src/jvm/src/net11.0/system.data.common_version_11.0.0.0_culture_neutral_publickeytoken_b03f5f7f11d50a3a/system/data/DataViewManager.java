@@ -240,10 +240,9 @@ public class DataViewManager extends system.componentmodel.MarshalByValueCompone
         java.lang.Object retObjectCreateDataView = null;
         try {
             retObjectCreateDataView = classInstance.Invoke("CreateDataView", table == null ? null : table.getJCOInstance());
-            JCObject objCreateDataView = (JCObject)retObjectCreateDataView;
-            return new DataView(objCreateDataView);
+            return new DataView(retObjectCreateDataView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDataView != null ? retObjectCreateDataView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDataView != null ? retObjectCreateDataView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -482,10 +481,9 @@ public class DataViewManager extends system.componentmodel.MarshalByValueCompone
         java.lang.Object retObjectDataSet = null;
         try {
             retObjectDataSet = classInstance.Get("DataSet");
-            JCObject val = (JCObject)retObjectDataSet;
-            return new DataSet(val);
+            return new DataSet(retObjectDataSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataSet != null ? retObjectDataSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataSet != null ? retObjectDataSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -531,10 +529,9 @@ public class DataViewManager extends system.componentmodel.MarshalByValueCompone
         java.lang.Object retObjectDataViewSettings = null;
         try {
             retObjectDataViewSettings = classInstance.Get("DataViewSettings");
-            JCObject val = (JCObject)retObjectDataViewSettings;
-            return new DataViewSettingCollection(val);
+            return new DataViewSettingCollection(retObjectDataViewSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataViewSettings != null ? retObjectDataViewSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataViewSettings != null ? retObjectDataViewSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

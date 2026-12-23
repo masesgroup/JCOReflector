@@ -40,7 +40,6 @@ import java.util.ArrayList;
 // Import section
 import system.Attribute;
 import system.SByte;
-import system.Single;
 import system.UInt16;
 import system.UInt32;
 import system.UInt64;
@@ -296,15 +295,15 @@ public class DefaultValueAttribute extends system.Attribute  {
     /**
      * Initializes a new instance by invoking the .NET constructor.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @throws Throwable if the .NET constructor fails
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.ComponentModel.DefaultValueAttribute.-ctor" target="_top">.NET documentation</a>
      */
-    public DefaultValueAttribute(Single value) throws Throwable {
+    public DefaultValueAttribute(float value) throws Throwable {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(value == null ? null : value.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(value));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -465,10 +464,9 @@ public class DefaultValueAttribute extends system.Attribute  {
         java.lang.Object retObjectValue = null;
         try {
             retObjectValue = classInstance.Get("Value");
-            JCObject val = (JCObject)retObjectValue;
-            return new NetObject(val);
+            return new NetObject(retObjectValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValue != null ? retObjectValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValue != null ? retObjectValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

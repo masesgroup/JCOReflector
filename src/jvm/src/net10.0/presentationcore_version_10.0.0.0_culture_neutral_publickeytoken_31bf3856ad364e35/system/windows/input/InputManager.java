@@ -295,10 +295,9 @@ public class InputManager extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectInputProviders = null;
         try {
             retObjectInputProviders = classInstance.Get("InputProviders");
-            JCObject val = (JCObject)retObjectInputProviders;
-            return new ICollectionImplementation(val);
+            return new ICollectionImplementation(retObjectInputProviders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInputProviders != null ? retObjectInputProviders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInputProviders != null ? retObjectInputProviders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -317,10 +316,9 @@ public class InputManager extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectMostRecentInputDevice = null;
         try {
             retObjectMostRecentInputDevice = classInstance.Get("MostRecentInputDevice");
-            JCObject val = (JCObject)retObjectMostRecentInputDevice;
-            return new InputDevice(val);
+            return new InputDevice(retObjectMostRecentInputDevice);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMostRecentInputDevice != null ? retObjectMostRecentInputDevice.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMostRecentInputDevice != null ? retObjectMostRecentInputDevice.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -375,10 +373,9 @@ public class InputManager extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectCurrent = null;
         try {
             retObjectCurrent = classType.Get("Current");
-            JCObject val = (JCObject)retObjectCurrent;
-            return new InputManager(val);
+            return new InputManager(retObjectCurrent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrent != null ? retObjectCurrent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrent != null ? retObjectCurrent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -397,10 +394,9 @@ public class InputManager extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectPrimaryKeyboardDevice = null;
         try {
             retObjectPrimaryKeyboardDevice = classInstance.Get("PrimaryKeyboardDevice");
-            JCObject val = (JCObject)retObjectPrimaryKeyboardDevice;
-            return new KeyboardDevice(val);
+            return new KeyboardDevice(retObjectPrimaryKeyboardDevice);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrimaryKeyboardDevice != null ? retObjectPrimaryKeyboardDevice.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrimaryKeyboardDevice != null ? retObjectPrimaryKeyboardDevice.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -419,10 +415,9 @@ public class InputManager extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectPrimaryMouseDevice = null;
         try {
             retObjectPrimaryMouseDevice = classInstance.Get("PrimaryMouseDevice");
-            JCObject val = (JCObject)retObjectPrimaryMouseDevice;
-            return new MouseDevice(val);
+            return new MouseDevice(retObjectPrimaryMouseDevice);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrimaryMouseDevice != null ? retObjectPrimaryMouseDevice.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrimaryMouseDevice != null ? retObjectPrimaryMouseDevice.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

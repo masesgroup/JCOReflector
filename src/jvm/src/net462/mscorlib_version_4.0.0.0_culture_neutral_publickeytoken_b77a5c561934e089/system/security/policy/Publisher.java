@@ -204,10 +204,9 @@ public class Publisher extends system.security.policy.EvidenceBase  {
         java.lang.Object retObjectCopy = null;
         try {
             retObjectCopy = classInstance.Invoke("Copy");
-            JCObject objCopy = (JCObject)retObjectCopy;
-            return new NetObject(objCopy);
+            return new NetObject(retObjectCopy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCopy != null ? retObjectCopy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCopy != null ? retObjectCopy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -231,10 +230,9 @@ public class Publisher extends system.security.policy.EvidenceBase  {
         java.lang.Object retObjectCreateIdentityPermission = null;
         try {
             retObjectCreateIdentityPermission = classInstance.Invoke("CreateIdentityPermission", evidence == null ? null : evidence.getJCOInstance());
-            JCObject objCreateIdentityPermission = (JCObject)retObjectCreateIdentityPermission;
-            return new IPermissionImplementation(objCreateIdentityPermission);
+            return new IPermissionImplementation(retObjectCreateIdentityPermission);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateIdentityPermission != null ? retObjectCreateIdentityPermission.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateIdentityPermission != null ? retObjectCreateIdentityPermission.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -256,10 +254,9 @@ public class Publisher extends system.security.policy.EvidenceBase  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new EvidenceBase(objClone);
+            return new EvidenceBase(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -284,10 +281,9 @@ public class Publisher extends system.security.policy.EvidenceBase  {
         java.lang.Object retObjectCertificate = null;
         try {
             retObjectCertificate = classInstance.Get("Certificate");
-            JCObject val = (JCObject)retObjectCertificate;
-            return new X509Certificate(val);
+            return new X509Certificate(retObjectCertificate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCertificate != null ? retObjectCertificate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCertificate != null ? retObjectCertificate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

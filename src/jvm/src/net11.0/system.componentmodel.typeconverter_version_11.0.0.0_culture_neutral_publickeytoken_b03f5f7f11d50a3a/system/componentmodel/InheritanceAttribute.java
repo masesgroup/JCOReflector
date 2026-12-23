@@ -225,10 +225,9 @@ public class InheritanceAttribute extends system.Attribute  {
         java.lang.Object retObjectInheritanceLevel = null;
         try {
             retObjectInheritanceLevel = classInstance.Get("InheritanceLevel");
-            JCObject val = (JCObject)retObjectInheritanceLevel;
-            return new InheritanceLevel(val);
+            return new InheritanceLevel(retObjectInheritanceLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInheritanceLevel != null ? retObjectInheritanceLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInheritanceLevel != null ? retObjectInheritanceLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

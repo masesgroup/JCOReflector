@@ -513,10 +513,9 @@ public class MembershipUser extends NetObject  {
         java.lang.Object retObjectCreationDate = null;
         try {
             retObjectCreationDate = classInstance.Get("CreationDate");
-            JCObject val = (JCObject)retObjectCreationDate;
-            return new DateTime(val);
+            return new DateTime(retObjectCreationDate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreationDate != null ? retObjectCreationDate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreationDate != null ? retObjectCreationDate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -540,10 +539,9 @@ public class MembershipUser extends NetObject  {
         java.lang.Object retObjectLastActivityDate = null;
         try {
             retObjectLastActivityDate = classInstance.Get("LastActivityDate");
-            JCObject val = (JCObject)retObjectLastActivityDate;
-            return new DateTime(val);
+            return new DateTime(retObjectLastActivityDate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLastActivityDate != null ? retObjectLastActivityDate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLastActivityDate != null ? retObjectLastActivityDate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -593,10 +591,9 @@ public class MembershipUser extends NetObject  {
         java.lang.Object retObjectLastLockoutDate = null;
         try {
             retObjectLastLockoutDate = classInstance.Get("LastLockoutDate");
-            JCObject val = (JCObject)retObjectLastLockoutDate;
-            return new DateTime(val);
+            return new DateTime(retObjectLastLockoutDate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLastLockoutDate != null ? retObjectLastLockoutDate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLastLockoutDate != null ? retObjectLastLockoutDate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -620,10 +617,9 @@ public class MembershipUser extends NetObject  {
         java.lang.Object retObjectLastLoginDate = null;
         try {
             retObjectLastLoginDate = classInstance.Get("LastLoginDate");
-            JCObject val = (JCObject)retObjectLastLoginDate;
-            return new DateTime(val);
+            return new DateTime(retObjectLastLoginDate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLastLoginDate != null ? retObjectLastLoginDate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLastLoginDate != null ? retObjectLastLoginDate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -673,10 +669,9 @@ public class MembershipUser extends NetObject  {
         java.lang.Object retObjectLastPasswordChangedDate = null;
         try {
             retObjectLastPasswordChangedDate = classInstance.Get("LastPasswordChangedDate");
-            JCObject val = (JCObject)retObjectLastPasswordChangedDate;
-            return new DateTime(val);
+            return new DateTime(retObjectLastPasswordChangedDate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLastPasswordChangedDate != null ? retObjectLastPasswordChangedDate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLastPasswordChangedDate != null ? retObjectLastPasswordChangedDate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -695,10 +690,9 @@ public class MembershipUser extends NetObject  {
         java.lang.Object retObjectProviderUserKey = null;
         try {
             retObjectProviderUserKey = classInstance.Get("ProviderUserKey");
-            JCObject val = (JCObject)retObjectProviderUserKey;
-            return new NetObject(val);
+            return new NetObject(retObjectProviderUserKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProviderUserKey != null ? retObjectProviderUserKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProviderUserKey != null ? retObjectProviderUserKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

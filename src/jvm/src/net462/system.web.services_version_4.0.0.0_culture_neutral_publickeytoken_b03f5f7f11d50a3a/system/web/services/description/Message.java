@@ -199,10 +199,9 @@ public class Message extends system.web.services.description.NamedItem  {
         java.lang.Object retObjectFindPartByName = null;
         try {
             retObjectFindPartByName = classInstance.Invoke("FindPartByName", partName);
-            JCObject objFindPartByName = (JCObject)retObjectFindPartByName;
-            return new MessagePart(objFindPartByName);
+            return new MessagePart(retObjectFindPartByName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindPartByName != null ? retObjectFindPartByName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindPartByName != null ? retObjectFindPartByName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -305,10 +304,9 @@ public class Message extends system.web.services.description.NamedItem  {
         java.lang.Object retObjectParts = null;
         try {
             retObjectParts = classInstance.Get("Parts");
-            JCObject val = (JCObject)retObjectParts;
-            return new MessagePartCollection(val);
+            return new MessagePartCollection(retObjectParts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParts != null ? retObjectParts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParts != null ? retObjectParts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -327,10 +325,9 @@ public class Message extends system.web.services.description.NamedItem  {
         java.lang.Object retObjectServiceDescription = null;
         try {
             retObjectServiceDescription = classInstance.Get("ServiceDescription");
-            JCObject val = (JCObject)retObjectServiceDescription;
-            return new ServiceDescription(val);
+            return new ServiceDescription(retObjectServiceDescription);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServiceDescription != null ? retObjectServiceDescription.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServiceDescription != null ? retObjectServiceDescription.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -270,10 +270,9 @@ public class BuildStartedEventArgs extends microsoft.build.framework.BuildStatus
         java.lang.Object retObjectBuildEnvironment = null;
         try {
             retObjectBuildEnvironment = classInstance.Get("BuildEnvironment");
-            JCObject val = (JCObject)retObjectBuildEnvironment;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectBuildEnvironment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildEnvironment != null ? retObjectBuildEnvironment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildEnvironment != null ? retObjectBuildEnvironment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

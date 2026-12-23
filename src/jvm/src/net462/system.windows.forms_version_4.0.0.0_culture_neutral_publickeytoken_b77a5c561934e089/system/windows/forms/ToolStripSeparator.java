@@ -207,10 +207,9 @@ public class ToolStripSeparator extends system.windows.forms.ToolStripItem  {
         java.lang.Object retObjectGetPreferredSize = null;
         try {
             retObjectGetPreferredSize = classInstance.Invoke("GetPreferredSize", constrainingSize == null ? null : constrainingSize.getJCOInstance());
-            JCObject objGetPreferredSize = (JCObject)retObjectGetPreferredSize;
-            return new Size(objGetPreferredSize);
+            return new Size(retObjectGetPreferredSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPreferredSize != null ? retObjectGetPreferredSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPreferredSize != null ? retObjectGetPreferredSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -447,10 +446,9 @@ public class ToolStripSeparator extends system.windows.forms.ToolStripItem  {
         java.lang.Object retObjectImageTransparentColor = null;
         try {
             retObjectImageTransparentColor = classInstance.Get("ImageTransparentColor");
-            JCObject val = (JCObject)retObjectImageTransparentColor;
-            return new Color(val);
+            return new Color(retObjectImageTransparentColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImageTransparentColor != null ? retObjectImageTransparentColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImageTransparentColor != null ? retObjectImageTransparentColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -502,10 +500,9 @@ public class ToolStripSeparator extends system.windows.forms.ToolStripItem  {
         java.lang.Object retObjectImageAlign = null;
         try {
             retObjectImageAlign = classInstance.Get("ImageAlign");
-            JCObject val = (JCObject)retObjectImageAlign;
-            return new ContentAlignment(val);
+            return new ContentAlignment(retObjectImageAlign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImageAlign != null ? retObjectImageAlign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImageAlign != null ? retObjectImageAlign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -556,10 +553,9 @@ public class ToolStripSeparator extends system.windows.forms.ToolStripItem  {
         java.lang.Object retObjectTextAlign = null;
         try {
             retObjectTextAlign = classInstance.Get("TextAlign");
-            JCObject val = (JCObject)retObjectTextAlign;
-            return new ContentAlignment(val);
+            return new ContentAlignment(retObjectTextAlign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextAlign != null ? retObjectTextAlign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextAlign != null ? retObjectTextAlign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -701,10 +697,9 @@ public class ToolStripSeparator extends system.windows.forms.ToolStripItem  {
         java.lang.Object retObjectTextImageRelation = null;
         try {
             retObjectTextImageRelation = classInstance.Get("TextImageRelation");
-            JCObject val = (JCObject)retObjectTextImageRelation;
-            return new TextImageRelation(val);
+            return new TextImageRelation(retObjectTextImageRelation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextImageRelation != null ? retObjectTextImageRelation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextImageRelation != null ? retObjectTextImageRelation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -755,10 +750,9 @@ public class ToolStripSeparator extends system.windows.forms.ToolStripItem  {
         java.lang.Object retObjectDisplayStyle = null;
         try {
             retObjectDisplayStyle = classInstance.Get("DisplayStyle");
-            JCObject val = (JCObject)retObjectDisplayStyle;
-            return new ToolStripItemDisplayStyle(val);
+            return new ToolStripItemDisplayStyle(retObjectDisplayStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisplayStyle != null ? retObjectDisplayStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisplayStyle != null ? retObjectDisplayStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -809,10 +803,9 @@ public class ToolStripSeparator extends system.windows.forms.ToolStripItem  {
         java.lang.Object retObjectImageScaling = null;
         try {
             retObjectImageScaling = classInstance.Get("ImageScaling");
-            JCObject val = (JCObject)retObjectImageScaling;
-            return new ToolStripItemImageScaling(val);
+            return new ToolStripItemImageScaling(retObjectImageScaling);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImageScaling != null ? retObjectImageScaling.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImageScaling != null ? retObjectImageScaling.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

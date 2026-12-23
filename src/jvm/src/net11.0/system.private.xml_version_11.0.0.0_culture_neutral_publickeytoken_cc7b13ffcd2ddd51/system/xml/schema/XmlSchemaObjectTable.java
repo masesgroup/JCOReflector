@@ -203,10 +203,9 @@ public class XmlSchemaObjectTable extends NetObject  {
         java.lang.Object retObjectGetEnumerator = null;
         try {
             retObjectGetEnumerator = classInstance.Invoke("GetEnumerator");
-            JCObject objGetEnumerator = (JCObject)retObjectGetEnumerator;
-            return new IDictionaryEnumeratorImplementation(objGetEnumerator);
+            return new IDictionaryEnumeratorImplementation(retObjectGetEnumerator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEnumerator != null ? retObjectGetEnumerator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEnumerator != null ? retObjectGetEnumerator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -276,10 +275,9 @@ public class XmlSchemaObjectTable extends NetObject  {
         java.lang.Object retObjectNames = null;
         try {
             retObjectNames = classInstance.Get("Names");
-            JCObject val = (JCObject)retObjectNames;
-            return new ICollectionImplementation(val);
+            return new ICollectionImplementation(retObjectNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNames != null ? retObjectNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNames != null ? retObjectNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -298,10 +296,9 @@ public class XmlSchemaObjectTable extends NetObject  {
         java.lang.Object retObjectValues = null;
         try {
             retObjectValues = classInstance.Get("Values");
-            JCObject val = (JCObject)retObjectValues;
-            return new ICollectionImplementation(val);
+            return new ICollectionImplementation(retObjectValues);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValues != null ? retObjectValues.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValues != null ? retObjectValues.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

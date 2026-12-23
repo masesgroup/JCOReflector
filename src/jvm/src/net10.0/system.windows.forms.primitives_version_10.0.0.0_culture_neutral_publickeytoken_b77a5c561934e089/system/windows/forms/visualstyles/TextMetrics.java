@@ -1146,10 +1146,9 @@ public class TextMetrics extends system.ValueType  {
         java.lang.Object retObjectCharSet = null;
         try {
             retObjectCharSet = classInstance.Get("CharSet");
-            JCObject val = (JCObject)retObjectCharSet;
-            return new TextMetricsCharacterSet(val);
+            return new TextMetricsCharacterSet(retObjectCharSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCharSet != null ? retObjectCharSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCharSet != null ? retObjectCharSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1185,10 +1184,9 @@ public class TextMetrics extends system.ValueType  {
         java.lang.Object retObjectPitchAndFamily = null;
         try {
             retObjectPitchAndFamily = classInstance.Get("PitchAndFamily");
-            JCObject val = (JCObject)retObjectPitchAndFamily;
-            return new TextMetricsPitchAndFamilyValues(val);
+            return new TextMetricsPitchAndFamilyValues(retObjectPitchAndFamily);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPitchAndFamily != null ? retObjectPitchAndFamily.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPitchAndFamily != null ? retObjectPitchAndFamily.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

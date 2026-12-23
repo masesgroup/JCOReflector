@@ -158,10 +158,9 @@ public class ICollectionViewFactoryImplementation extends NetObject implements I
         java.lang.Object retObjectCreateView = null;
         try {
             retObjectCreateView = classInstance.Invoke("CreateView");
-            JCObject objCreateView = (JCObject)retObjectCreateView;
-            return new ICollectionViewImplementation(objCreateView);
+            return new ICollectionViewImplementation(retObjectCreateView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateView != null ? retObjectCreateView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateView != null ? retObjectCreateView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

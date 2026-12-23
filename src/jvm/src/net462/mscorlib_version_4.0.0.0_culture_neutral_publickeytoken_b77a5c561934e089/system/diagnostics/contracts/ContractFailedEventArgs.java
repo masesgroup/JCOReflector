@@ -269,10 +269,9 @@ public class ContractFailedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectFailureKind = null;
         try {
             retObjectFailureKind = classInstance.Get("FailureKind");
-            JCObject val = (JCObject)retObjectFailureKind;
-            return new ContractFailureKind(val);
+            return new ContractFailureKind(retObjectFailureKind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFailureKind != null ? retObjectFailureKind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFailureKind != null ? retObjectFailureKind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -291,10 +290,9 @@ public class ContractFailedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectOriginalException = null;
         try {
             retObjectOriginalException = classInstance.Get("OriginalException");
-            JCObject val = (JCObject)retObjectOriginalException;
-            return new NetException(val);
+            return new NetException(retObjectOriginalException);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOriginalException != null ? retObjectOriginalException.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOriginalException != null ? retObjectOriginalException.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -191,10 +191,9 @@ public class WebPartZoneBase extends system.web.ui.webcontrols.webparts.WebZone 
         java.lang.Object retObjectGetEffectiveChromeType = null;
         try {
             retObjectGetEffectiveChromeType = classInstance.Invoke("GetEffectiveChromeType", part == null ? null : part.getJCOInstance());
-            JCObject objGetEffectiveChromeType = (JCObject)retObjectGetEffectiveChromeType;
-            return new PartChromeType(objGetEffectiveChromeType);
+            return new PartChromeType(retObjectGetEffectiveChromeType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEffectiveChromeType != null ? retObjectGetEffectiveChromeType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEffectiveChromeType != null ? retObjectGetEffectiveChromeType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -349,10 +348,9 @@ public class WebPartZoneBase extends system.web.ui.webcontrols.webparts.WebZone 
         java.lang.Object retObjectDragHighlightColor = null;
         try {
             retObjectDragHighlightColor = classInstance.Get("DragHighlightColor");
-            JCObject val = (JCObject)retObjectDragHighlightColor;
-            return new Color(val);
+            return new Color(retObjectDragHighlightColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDragHighlightColor != null ? retObjectDragHighlightColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDragHighlightColor != null ? retObjectDragHighlightColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -600,10 +598,9 @@ public class WebPartZoneBase extends system.web.ui.webcontrols.webparts.WebZone 
         java.lang.Object retObjectTitleBarVerbButtonType = null;
         try {
             retObjectTitleBarVerbButtonType = classInstance.Get("TitleBarVerbButtonType");
-            JCObject val = (JCObject)retObjectTitleBarVerbButtonType;
-            return new ButtonType(val);
+            return new ButtonType(retObjectTitleBarVerbButtonType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTitleBarVerbButtonType != null ? retObjectTitleBarVerbButtonType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTitleBarVerbButtonType != null ? retObjectTitleBarVerbButtonType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -656,10 +653,9 @@ public class WebPartZoneBase extends system.web.ui.webcontrols.webparts.WebZone 
         java.lang.Object retObjectLayoutOrientation = null;
         try {
             retObjectLayoutOrientation = classInstance.Get("LayoutOrientation");
-            JCObject val = (JCObject)retObjectLayoutOrientation;
-            return new Orientation(val);
+            return new Orientation(retObjectLayoutOrientation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLayoutOrientation != null ? retObjectLayoutOrientation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLayoutOrientation != null ? retObjectLayoutOrientation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -704,10 +700,9 @@ public class WebPartZoneBase extends system.web.ui.webcontrols.webparts.WebZone 
         java.lang.Object retObjectMenuCheckImageStyle = null;
         try {
             retObjectMenuCheckImageStyle = classInstance.Get("MenuCheckImageStyle");
-            JCObject val = (JCObject)retObjectMenuCheckImageStyle;
-            return new Style(val);
+            return new Style(retObjectMenuCheckImageStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMenuCheckImageStyle != null ? retObjectMenuCheckImageStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMenuCheckImageStyle != null ? retObjectMenuCheckImageStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -727,10 +722,9 @@ public class WebPartZoneBase extends system.web.ui.webcontrols.webparts.WebZone 
         java.lang.Object retObjectMenuLabelHoverStyle = null;
         try {
             retObjectMenuLabelHoverStyle = classInstance.Get("MenuLabelHoverStyle");
-            JCObject val = (JCObject)retObjectMenuLabelHoverStyle;
-            return new Style(val);
+            return new Style(retObjectMenuLabelHoverStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMenuLabelHoverStyle != null ? retObjectMenuLabelHoverStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMenuLabelHoverStyle != null ? retObjectMenuLabelHoverStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -750,10 +744,9 @@ public class WebPartZoneBase extends system.web.ui.webcontrols.webparts.WebZone 
         java.lang.Object retObjectMenuLabelStyle = null;
         try {
             retObjectMenuLabelStyle = classInstance.Get("MenuLabelStyle");
-            JCObject val = (JCObject)retObjectMenuLabelStyle;
-            return new Style(val);
+            return new Style(retObjectMenuLabelStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMenuLabelStyle != null ? retObjectMenuLabelStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMenuLabelStyle != null ? retObjectMenuLabelStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -773,10 +766,9 @@ public class WebPartZoneBase extends system.web.ui.webcontrols.webparts.WebZone 
         java.lang.Object retObjectMenuVerbHoverStyle = null;
         try {
             retObjectMenuVerbHoverStyle = classInstance.Get("MenuVerbHoverStyle");
-            JCObject val = (JCObject)retObjectMenuVerbHoverStyle;
-            return new Style(val);
+            return new Style(retObjectMenuVerbHoverStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMenuVerbHoverStyle != null ? retObjectMenuVerbHoverStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMenuVerbHoverStyle != null ? retObjectMenuVerbHoverStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -796,10 +788,9 @@ public class WebPartZoneBase extends system.web.ui.webcontrols.webparts.WebZone 
         java.lang.Object retObjectMenuVerbStyle = null;
         try {
             retObjectMenuVerbStyle = classInstance.Get("MenuVerbStyle");
-            JCObject val = (JCObject)retObjectMenuVerbStyle;
-            return new Style(val);
+            return new Style(retObjectMenuVerbStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMenuVerbStyle != null ? retObjectMenuVerbStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMenuVerbStyle != null ? retObjectMenuVerbStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -819,10 +810,9 @@ public class WebPartZoneBase extends system.web.ui.webcontrols.webparts.WebZone 
         java.lang.Object retObjectSelectedPartChromeStyle = null;
         try {
             retObjectSelectedPartChromeStyle = classInstance.Get("SelectedPartChromeStyle");
-            JCObject val = (JCObject)retObjectSelectedPartChromeStyle;
-            return new Style(val);
+            return new Style(retObjectSelectedPartChromeStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectedPartChromeStyle != null ? retObjectSelectedPartChromeStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectedPartChromeStyle != null ? retObjectSelectedPartChromeStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -842,10 +832,9 @@ public class WebPartZoneBase extends system.web.ui.webcontrols.webparts.WebZone 
         java.lang.Object retObjectTitleBarVerbStyle = null;
         try {
             retObjectTitleBarVerbStyle = classInstance.Get("TitleBarVerbStyle");
-            JCObject val = (JCObject)retObjectTitleBarVerbStyle;
-            return new Style(val);
+            return new Style(retObjectTitleBarVerbStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTitleBarVerbStyle != null ? retObjectTitleBarVerbStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTitleBarVerbStyle != null ? retObjectTitleBarVerbStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -865,10 +854,9 @@ public class WebPartZoneBase extends system.web.ui.webcontrols.webparts.WebZone 
         java.lang.Object retObjectWebPartChrome = null;
         try {
             retObjectWebPartChrome = classInstance.Get("WebPartChrome");
-            JCObject val = (JCObject)retObjectWebPartChrome;
-            return new WebPartChrome(val);
+            return new WebPartChrome(retObjectWebPartChrome);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWebPartChrome != null ? retObjectWebPartChrome.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWebPartChrome != null ? retObjectWebPartChrome.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -900,10 +888,9 @@ public class WebPartZoneBase extends system.web.ui.webcontrols.webparts.WebZone 
         java.lang.Object retObjectWebParts = null;
         try {
             retObjectWebParts = classInstance.Get("WebParts");
-            JCObject val = (JCObject)retObjectWebParts;
-            return new WebPartCollection(val);
+            return new WebPartCollection(retObjectWebParts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWebParts != null ? retObjectWebParts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWebParts != null ? retObjectWebParts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -929,10 +916,9 @@ public class WebPartZoneBase extends system.web.ui.webcontrols.webparts.WebZone 
         java.lang.Object retObjectMenuPopupStyle = null;
         try {
             retObjectMenuPopupStyle = classInstance.Get("MenuPopupStyle");
-            JCObject val = (JCObject)retObjectMenuPopupStyle;
-            return new WebPartMenuStyle(val);
+            return new WebPartMenuStyle(retObjectMenuPopupStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMenuPopupStyle != null ? retObjectMenuPopupStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMenuPopupStyle != null ? retObjectMenuPopupStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -951,10 +937,9 @@ public class WebPartZoneBase extends system.web.ui.webcontrols.webparts.WebZone 
         java.lang.Object retObjectCloseVerb = null;
         try {
             retObjectCloseVerb = classInstance.Get("CloseVerb");
-            JCObject val = (JCObject)retObjectCloseVerb;
-            return new WebPartVerb(val);
+            return new WebPartVerb(retObjectCloseVerb);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloseVerb != null ? retObjectCloseVerb.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloseVerb != null ? retObjectCloseVerb.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -973,10 +958,9 @@ public class WebPartZoneBase extends system.web.ui.webcontrols.webparts.WebZone 
         java.lang.Object retObjectConnectVerb = null;
         try {
             retObjectConnectVerb = classInstance.Get("ConnectVerb");
-            JCObject val = (JCObject)retObjectConnectVerb;
-            return new WebPartVerb(val);
+            return new WebPartVerb(retObjectConnectVerb);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnectVerb != null ? retObjectConnectVerb.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnectVerb != null ? retObjectConnectVerb.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -995,10 +979,9 @@ public class WebPartZoneBase extends system.web.ui.webcontrols.webparts.WebZone 
         java.lang.Object retObjectDeleteVerb = null;
         try {
             retObjectDeleteVerb = classInstance.Get("DeleteVerb");
-            JCObject val = (JCObject)retObjectDeleteVerb;
-            return new WebPartVerb(val);
+            return new WebPartVerb(retObjectDeleteVerb);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeleteVerb != null ? retObjectDeleteVerb.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeleteVerb != null ? retObjectDeleteVerb.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1017,10 +1000,9 @@ public class WebPartZoneBase extends system.web.ui.webcontrols.webparts.WebZone 
         java.lang.Object retObjectEditVerb = null;
         try {
             retObjectEditVerb = classInstance.Get("EditVerb");
-            JCObject val = (JCObject)retObjectEditVerb;
-            return new WebPartVerb(val);
+            return new WebPartVerb(retObjectEditVerb);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEditVerb != null ? retObjectEditVerb.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEditVerb != null ? retObjectEditVerb.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1039,10 +1021,9 @@ public class WebPartZoneBase extends system.web.ui.webcontrols.webparts.WebZone 
         java.lang.Object retObjectExportVerb = null;
         try {
             retObjectExportVerb = classInstance.Get("ExportVerb");
-            JCObject val = (JCObject)retObjectExportVerb;
-            return new WebPartVerb(val);
+            return new WebPartVerb(retObjectExportVerb);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExportVerb != null ? retObjectExportVerb.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExportVerb != null ? retObjectExportVerb.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1061,10 +1042,9 @@ public class WebPartZoneBase extends system.web.ui.webcontrols.webparts.WebZone 
         java.lang.Object retObjectHelpVerb = null;
         try {
             retObjectHelpVerb = classInstance.Get("HelpVerb");
-            JCObject val = (JCObject)retObjectHelpVerb;
-            return new WebPartVerb(val);
+            return new WebPartVerb(retObjectHelpVerb);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHelpVerb != null ? retObjectHelpVerb.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHelpVerb != null ? retObjectHelpVerb.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1083,10 +1063,9 @@ public class WebPartZoneBase extends system.web.ui.webcontrols.webparts.WebZone 
         java.lang.Object retObjectMinimizeVerb = null;
         try {
             retObjectMinimizeVerb = classInstance.Get("MinimizeVerb");
-            JCObject val = (JCObject)retObjectMinimizeVerb;
-            return new WebPartVerb(val);
+            return new WebPartVerb(retObjectMinimizeVerb);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinimizeVerb != null ? retObjectMinimizeVerb.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinimizeVerb != null ? retObjectMinimizeVerb.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1105,10 +1084,9 @@ public class WebPartZoneBase extends system.web.ui.webcontrols.webparts.WebZone 
         java.lang.Object retObjectRestoreVerb = null;
         try {
             retObjectRestoreVerb = classInstance.Get("RestoreVerb");
-            JCObject val = (JCObject)retObjectRestoreVerb;
-            return new WebPartVerb(val);
+            return new WebPartVerb(retObjectRestoreVerb);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRestoreVerb != null ? retObjectRestoreVerb.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRestoreVerb != null ? retObjectRestoreVerb.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1136,10 +1114,9 @@ public class WebPartZoneBase extends system.web.ui.webcontrols.webparts.WebZone 
         java.lang.Object retObjectWebPartVerbRenderMode = null;
         try {
             retObjectWebPartVerbRenderMode = classInstance.Get("WebPartVerbRenderMode");
-            JCObject val = (JCObject)retObjectWebPartVerbRenderMode;
-            return new WebPartVerbRenderMode(val);
+            return new WebPartVerbRenderMode(retObjectWebPartVerbRenderMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWebPartVerbRenderMode != null ? retObjectWebPartVerbRenderMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWebPartVerbRenderMode != null ? retObjectWebPartVerbRenderMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -162,10 +162,9 @@ public class IFieldControlImplementation extends NetObject implements IFieldCont
         java.lang.Object retObjectFieldsGenerator = null;
         try {
             retObjectFieldsGenerator = classInstance.Get("FieldsGenerator");
-            JCObject val = (JCObject)retObjectFieldsGenerator;
-            return new IAutoFieldGeneratorImplementation(val);
+            return new IAutoFieldGeneratorImplementation(retObjectFieldsGenerator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFieldsGenerator != null ? retObjectFieldsGenerator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFieldsGenerator != null ? retObjectFieldsGenerator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

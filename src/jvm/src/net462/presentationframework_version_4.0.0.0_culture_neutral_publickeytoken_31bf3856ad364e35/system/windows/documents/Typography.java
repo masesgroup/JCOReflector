@@ -1370,10 +1370,9 @@ public class Typography extends NetObject  {
         java.lang.Object retObjectGetCapitals = null;
         try {
             retObjectGetCapitals = classType.Invoke("GetCapitals", element == null ? null : element.getJCOInstance());
-            JCObject objGetCapitals = (JCObject)retObjectGetCapitals;
-            return new FontCapitals(objGetCapitals);
+            return new FontCapitals(retObjectGetCapitals);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCapitals != null ? retObjectGetCapitals.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCapitals != null ? retObjectGetCapitals.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1401,10 +1400,9 @@ public class Typography extends NetObject  {
         java.lang.Object retObjectGetEastAsianLanguage = null;
         try {
             retObjectGetEastAsianLanguage = classType.Invoke("GetEastAsianLanguage", element == null ? null : element.getJCOInstance());
-            JCObject objGetEastAsianLanguage = (JCObject)retObjectGetEastAsianLanguage;
-            return new FontEastAsianLanguage(objGetEastAsianLanguage);
+            return new FontEastAsianLanguage(retObjectGetEastAsianLanguage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEastAsianLanguage != null ? retObjectGetEastAsianLanguage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEastAsianLanguage != null ? retObjectGetEastAsianLanguage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1432,10 +1430,9 @@ public class Typography extends NetObject  {
         java.lang.Object retObjectGetEastAsianWidths = null;
         try {
             retObjectGetEastAsianWidths = classType.Invoke("GetEastAsianWidths", element == null ? null : element.getJCOInstance());
-            JCObject objGetEastAsianWidths = (JCObject)retObjectGetEastAsianWidths;
-            return new FontEastAsianWidths(objGetEastAsianWidths);
+            return new FontEastAsianWidths(retObjectGetEastAsianWidths);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEastAsianWidths != null ? retObjectGetEastAsianWidths.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEastAsianWidths != null ? retObjectGetEastAsianWidths.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1463,10 +1460,9 @@ public class Typography extends NetObject  {
         java.lang.Object retObjectGetFraction = null;
         try {
             retObjectGetFraction = classType.Invoke("GetFraction", element == null ? null : element.getJCOInstance());
-            JCObject objGetFraction = (JCObject)retObjectGetFraction;
-            return new FontFraction(objGetFraction);
+            return new FontFraction(retObjectGetFraction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFraction != null ? retObjectGetFraction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFraction != null ? retObjectGetFraction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1494,10 +1490,9 @@ public class Typography extends NetObject  {
         java.lang.Object retObjectGetNumeralAlignment = null;
         try {
             retObjectGetNumeralAlignment = classType.Invoke("GetNumeralAlignment", element == null ? null : element.getJCOInstance());
-            JCObject objGetNumeralAlignment = (JCObject)retObjectGetNumeralAlignment;
-            return new FontNumeralAlignment(objGetNumeralAlignment);
+            return new FontNumeralAlignment(retObjectGetNumeralAlignment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNumeralAlignment != null ? retObjectGetNumeralAlignment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNumeralAlignment != null ? retObjectGetNumeralAlignment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1525,10 +1520,9 @@ public class Typography extends NetObject  {
         java.lang.Object retObjectGetNumeralStyle = null;
         try {
             retObjectGetNumeralStyle = classType.Invoke("GetNumeralStyle", element == null ? null : element.getJCOInstance());
-            JCObject objGetNumeralStyle = (JCObject)retObjectGetNumeralStyle;
-            return new FontNumeralStyle(objGetNumeralStyle);
+            return new FontNumeralStyle(retObjectGetNumeralStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNumeralStyle != null ? retObjectGetNumeralStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNumeralStyle != null ? retObjectGetNumeralStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1556,10 +1550,9 @@ public class Typography extends NetObject  {
         java.lang.Object retObjectGetVariants = null;
         try {
             retObjectGetVariants = classType.Invoke("GetVariants", element == null ? null : element.getJCOInstance());
-            JCObject objGetVariants = (JCObject)retObjectGetVariants;
-            return new FontVariants(objGetVariants);
+            return new FontVariants(retObjectGetVariants);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetVariants != null ? retObjectGetVariants.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetVariants != null ? retObjectGetVariants.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4692,10 +4685,9 @@ public class Typography extends NetObject  {
         java.lang.Object retObjectCapitals = null;
         try {
             retObjectCapitals = classInstance.Get("Capitals");
-            JCObject val = (JCObject)retObjectCapitals;
-            return new FontCapitals(val);
+            return new FontCapitals(retObjectCapitals);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCapitals != null ? retObjectCapitals.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCapitals != null ? retObjectCapitals.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4747,10 +4739,9 @@ public class Typography extends NetObject  {
         java.lang.Object retObjectEastAsianLanguage = null;
         try {
             retObjectEastAsianLanguage = classInstance.Get("EastAsianLanguage");
-            JCObject val = (JCObject)retObjectEastAsianLanguage;
-            return new FontEastAsianLanguage(val);
+            return new FontEastAsianLanguage(retObjectEastAsianLanguage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEastAsianLanguage != null ? retObjectEastAsianLanguage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEastAsianLanguage != null ? retObjectEastAsianLanguage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4802,10 +4793,9 @@ public class Typography extends NetObject  {
         java.lang.Object retObjectEastAsianWidths = null;
         try {
             retObjectEastAsianWidths = classInstance.Get("EastAsianWidths");
-            JCObject val = (JCObject)retObjectEastAsianWidths;
-            return new FontEastAsianWidths(val);
+            return new FontEastAsianWidths(retObjectEastAsianWidths);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEastAsianWidths != null ? retObjectEastAsianWidths.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEastAsianWidths != null ? retObjectEastAsianWidths.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4857,10 +4847,9 @@ public class Typography extends NetObject  {
         java.lang.Object retObjectFraction = null;
         try {
             retObjectFraction = classInstance.Get("Fraction");
-            JCObject val = (JCObject)retObjectFraction;
-            return new FontFraction(val);
+            return new FontFraction(retObjectFraction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFraction != null ? retObjectFraction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFraction != null ? retObjectFraction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4912,10 +4901,9 @@ public class Typography extends NetObject  {
         java.lang.Object retObjectNumeralAlignment = null;
         try {
             retObjectNumeralAlignment = classInstance.Get("NumeralAlignment");
-            JCObject val = (JCObject)retObjectNumeralAlignment;
-            return new FontNumeralAlignment(val);
+            return new FontNumeralAlignment(retObjectNumeralAlignment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNumeralAlignment != null ? retObjectNumeralAlignment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNumeralAlignment != null ? retObjectNumeralAlignment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4967,10 +4955,9 @@ public class Typography extends NetObject  {
         java.lang.Object retObjectNumeralStyle = null;
         try {
             retObjectNumeralStyle = classInstance.Get("NumeralStyle");
-            JCObject val = (JCObject)retObjectNumeralStyle;
-            return new FontNumeralStyle(val);
+            return new FontNumeralStyle(retObjectNumeralStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNumeralStyle != null ? retObjectNumeralStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNumeralStyle != null ? retObjectNumeralStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5022,10 +5009,9 @@ public class Typography extends NetObject  {
         java.lang.Object retObjectVariants = null;
         try {
             retObjectVariants = classInstance.Get("Variants");
-            JCObject val = (JCObject)retObjectVariants;
-            return new FontVariants(val);
+            return new FontVariants(retObjectVariants);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVariants != null ? retObjectVariants.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVariants != null ? retObjectVariants.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

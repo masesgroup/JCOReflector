@@ -38,6 +38,7 @@ import org.mases.jcobridge.netreflection.*;
 import java.util.ArrayList;
 
 // Import section
+import system.Comparison_1;
 
 
 /**
@@ -201,6 +202,15 @@ public class Comparer_1<T extends IJCOBridgeReflected> extends NetObject  {
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
+    }
+
+    @SuppressWarnings("unchecked")
+    public static <T extends IJCOBridgeReflected> Comparer_1<T> Create(java.lang.Class<T> typeArgumentT, Comparison_1<T> comparison) throws Throwable {
+        java.lang.Class<?>[] typeArguments = new java.lang.Class<?>[] { typeArgumentT };
+        java.lang.Object handle = invokeOnClosedType(className, assemblyFullName, assemblyShortName, typeArguments, "Create", comparison == null ? null : comparison.getJCOInstance());
+        Comparer_1<T> result = new Comparer_1<T>(handle);
+        result.setGenericArgumentClasses(typeArguments);
+        return result;
     }
 
     /**

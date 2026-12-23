@@ -203,10 +203,9 @@ public class AddingNewEventArgs extends system.EventArgs  {
         java.lang.Object retObjectNewObject = null;
         try {
             retObjectNewObject = classInstance.Get("NewObject");
-            JCObject val = (JCObject)retObjectNewObject;
-            return new NetObject(val);
+            return new NetObject(retObjectNewObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewObject != null ? retObjectNewObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewObject != null ? retObjectNewObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

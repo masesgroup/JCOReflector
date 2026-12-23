@@ -951,10 +951,9 @@ public class FormView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectDataItem = null;
         try {
             retObjectDataItem = classInstance.Get("DataItem");
-            JCObject val = (JCObject)retObjectDataItem;
-            return new NetObject(val);
+            return new NetObject(retObjectDataItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataItem != null ? retObjectDataItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataItem != null ? retObjectDataItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -973,10 +972,9 @@ public class FormView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectSelectedValue = null;
         try {
             retObjectSelectedValue = classInstance.Get("SelectedValue");
-            JCObject val = (JCObject)retObjectSelectedValue;
-            return new NetObject(val);
+            return new NetObject(retObjectSelectedValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectedValue != null ? retObjectSelectedValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectedValue != null ? retObjectSelectedValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1480,10 +1478,9 @@ public class FormView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectEditItemTemplate = null;
         try {
             retObjectEditItemTemplate = classInstance.Get("EditItemTemplate");
-            JCObject val = (JCObject)retObjectEditItemTemplate;
-            return new ITemplateImplementation(val);
+            return new ITemplateImplementation(retObjectEditItemTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEditItemTemplate != null ? retObjectEditItemTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEditItemTemplate != null ? retObjectEditItemTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1519,10 +1516,9 @@ public class FormView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectEmptyDataTemplate = null;
         try {
             retObjectEmptyDataTemplate = classInstance.Get("EmptyDataTemplate");
-            JCObject val = (JCObject)retObjectEmptyDataTemplate;
-            return new ITemplateImplementation(val);
+            return new ITemplateImplementation(retObjectEmptyDataTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEmptyDataTemplate != null ? retObjectEmptyDataTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEmptyDataTemplate != null ? retObjectEmptyDataTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1558,10 +1554,9 @@ public class FormView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectFooterTemplate = null;
         try {
             retObjectFooterTemplate = classInstance.Get("FooterTemplate");
-            JCObject val = (JCObject)retObjectFooterTemplate;
-            return new ITemplateImplementation(val);
+            return new ITemplateImplementation(retObjectFooterTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFooterTemplate != null ? retObjectFooterTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFooterTemplate != null ? retObjectFooterTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1597,10 +1592,9 @@ public class FormView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectHeaderTemplate = null;
         try {
             retObjectHeaderTemplate = classInstance.Get("HeaderTemplate");
-            JCObject val = (JCObject)retObjectHeaderTemplate;
-            return new ITemplateImplementation(val);
+            return new ITemplateImplementation(retObjectHeaderTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaderTemplate != null ? retObjectHeaderTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaderTemplate != null ? retObjectHeaderTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1636,10 +1630,9 @@ public class FormView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectInsertItemTemplate = null;
         try {
             retObjectInsertItemTemplate = classInstance.Get("InsertItemTemplate");
-            JCObject val = (JCObject)retObjectInsertItemTemplate;
-            return new ITemplateImplementation(val);
+            return new ITemplateImplementation(retObjectInsertItemTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInsertItemTemplate != null ? retObjectInsertItemTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInsertItemTemplate != null ? retObjectInsertItemTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1675,10 +1668,9 @@ public class FormView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectItemTemplate = null;
         try {
             retObjectItemTemplate = classInstance.Get("ItemTemplate");
-            JCObject val = (JCObject)retObjectItemTemplate;
-            return new ITemplateImplementation(val);
+            return new ITemplateImplementation(retObjectItemTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItemTemplate != null ? retObjectItemTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItemTemplate != null ? retObjectItemTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1714,10 +1706,9 @@ public class FormView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectPagerTemplate = null;
         try {
             retObjectPagerTemplate = classInstance.Get("PagerTemplate");
-            JCObject val = (JCObject)retObjectPagerTemplate;
-            return new ITemplateImplementation(val);
+            return new ITemplateImplementation(retObjectPagerTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPagerTemplate != null ? retObjectPagerTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPagerTemplate != null ? retObjectPagerTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1753,10 +1744,9 @@ public class FormView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectDataKey = null;
         try {
             retObjectDataKey = classInstance.Get("DataKey");
-            JCObject val = (JCObject)retObjectDataKey;
-            return new DataKey(val);
+            return new DataKey(retObjectDataKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataKey != null ? retObjectDataKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataKey != null ? retObjectDataKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1775,10 +1765,9 @@ public class FormView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectCurrentMode = null;
         try {
             retObjectCurrentMode = classInstance.Get("CurrentMode");
-            JCObject val = (JCObject)retObjectCurrentMode;
-            return new FormViewMode(val);
+            return new FormViewMode(retObjectCurrentMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentMode != null ? retObjectCurrentMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentMode != null ? retObjectCurrentMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1797,10 +1786,9 @@ public class FormView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectDefaultMode = null;
         try {
             retObjectDefaultMode = classInstance.Get("DefaultMode");
-            JCObject val = (JCObject)retObjectDefaultMode;
-            return new FormViewMode(val);
+            return new FormViewMode(retObjectDefaultMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultMode != null ? retObjectDefaultMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultMode != null ? retObjectDefaultMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1849,10 +1837,9 @@ public class FormView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectBottomPagerRow = null;
         try {
             retObjectBottomPagerRow = classInstance.Get("BottomPagerRow");
-            JCObject val = (JCObject)retObjectBottomPagerRow;
-            return new FormViewRow(val);
+            return new FormViewRow(retObjectBottomPagerRow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBottomPagerRow != null ? retObjectBottomPagerRow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBottomPagerRow != null ? retObjectBottomPagerRow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1883,10 +1870,9 @@ public class FormView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectFooterRow = null;
         try {
             retObjectFooterRow = classInstance.Get("FooterRow");
-            JCObject val = (JCObject)retObjectFooterRow;
-            return new FormViewRow(val);
+            return new FormViewRow(retObjectFooterRow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFooterRow != null ? retObjectFooterRow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFooterRow != null ? retObjectFooterRow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1917,10 +1903,9 @@ public class FormView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectHeaderRow = null;
         try {
             retObjectHeaderRow = classInstance.Get("HeaderRow");
-            JCObject val = (JCObject)retObjectHeaderRow;
-            return new FormViewRow(val);
+            return new FormViewRow(retObjectHeaderRow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaderRow != null ? retObjectHeaderRow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaderRow != null ? retObjectHeaderRow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1951,10 +1936,9 @@ public class FormView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectRow = null;
         try {
             retObjectRow = classInstance.Get("Row");
-            JCObject val = (JCObject)retObjectRow;
-            return new FormViewRow(val);
+            return new FormViewRow(retObjectRow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRow != null ? retObjectRow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRow != null ? retObjectRow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1985,10 +1969,9 @@ public class FormView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectTopPagerRow = null;
         try {
             retObjectTopPagerRow = classInstance.Get("TopPagerRow");
-            JCObject val = (JCObject)retObjectTopPagerRow;
-            return new FormViewRow(val);
+            return new FormViewRow(retObjectTopPagerRow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTopPagerRow != null ? retObjectTopPagerRow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTopPagerRow != null ? retObjectTopPagerRow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2014,10 +1997,9 @@ public class FormView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectGridLines = null;
         try {
             retObjectGridLines = classInstance.Get("GridLines");
-            JCObject val = (JCObject)retObjectGridLines;
-            return new GridLines(val);
+            return new GridLines(retObjectGridLines);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGridLines != null ? retObjectGridLines.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGridLines != null ? retObjectGridLines.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2067,10 +2049,9 @@ public class FormView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectHorizontalAlign = null;
         try {
             retObjectHorizontalAlign = classInstance.Get("HorizontalAlign");
-            JCObject val = (JCObject)retObjectHorizontalAlign;
-            return new HorizontalAlign(val);
+            return new HorizontalAlign(retObjectHorizontalAlign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHorizontalAlign != null ? retObjectHorizontalAlign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHorizontalAlign != null ? retObjectHorizontalAlign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2119,10 +2100,9 @@ public class FormView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectPagerSettings = null;
         try {
             retObjectPagerSettings = classInstance.Get("PagerSettings");
-            JCObject val = (JCObject)retObjectPagerSettings;
-            return new PagerSettings(val);
+            return new PagerSettings(retObjectPagerSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPagerSettings != null ? retObjectPagerSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPagerSettings != null ? retObjectPagerSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2150,10 +2130,9 @@ public class FormView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectCaptionAlign = null;
         try {
             retObjectCaptionAlign = classInstance.Get("CaptionAlign");
-            JCObject val = (JCObject)retObjectCaptionAlign;
-            return new TableCaptionAlign(val);
+            return new TableCaptionAlign(retObjectCaptionAlign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCaptionAlign != null ? retObjectCaptionAlign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCaptionAlign != null ? retObjectCaptionAlign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2198,10 +2177,9 @@ public class FormView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectEditRowStyle = null;
         try {
             retObjectEditRowStyle = classInstance.Get("EditRowStyle");
-            JCObject val = (JCObject)retObjectEditRowStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectEditRowStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEditRowStyle != null ? retObjectEditRowStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEditRowStyle != null ? retObjectEditRowStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2221,10 +2199,9 @@ public class FormView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectEmptyDataRowStyle = null;
         try {
             retObjectEmptyDataRowStyle = classInstance.Get("EmptyDataRowStyle");
-            JCObject val = (JCObject)retObjectEmptyDataRowStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectEmptyDataRowStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEmptyDataRowStyle != null ? retObjectEmptyDataRowStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEmptyDataRowStyle != null ? retObjectEmptyDataRowStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2244,10 +2221,9 @@ public class FormView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectFooterStyle = null;
         try {
             retObjectFooterStyle = classInstance.Get("FooterStyle");
-            JCObject val = (JCObject)retObjectFooterStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectFooterStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFooterStyle != null ? retObjectFooterStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFooterStyle != null ? retObjectFooterStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2267,10 +2243,9 @@ public class FormView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectHeaderStyle = null;
         try {
             retObjectHeaderStyle = classInstance.Get("HeaderStyle");
-            JCObject val = (JCObject)retObjectHeaderStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectHeaderStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaderStyle != null ? retObjectHeaderStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaderStyle != null ? retObjectHeaderStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2290,10 +2265,9 @@ public class FormView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectInsertRowStyle = null;
         try {
             retObjectInsertRowStyle = classInstance.Get("InsertRowStyle");
-            JCObject val = (JCObject)retObjectInsertRowStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectInsertRowStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInsertRowStyle != null ? retObjectInsertRowStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInsertRowStyle != null ? retObjectInsertRowStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2313,10 +2287,9 @@ public class FormView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectPagerStyle = null;
         try {
             retObjectPagerStyle = classInstance.Get("PagerStyle");
-            JCObject val = (JCObject)retObjectPagerStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectPagerStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPagerStyle != null ? retObjectPagerStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPagerStyle != null ? retObjectPagerStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2336,10 +2309,9 @@ public class FormView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectRowStyle = null;
         try {
             retObjectRowStyle = classInstance.Get("RowStyle");
-            JCObject val = (JCObject)retObjectRowStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectRowStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRowStyle != null ? retObjectRowStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRowStyle != null ? retObjectRowStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

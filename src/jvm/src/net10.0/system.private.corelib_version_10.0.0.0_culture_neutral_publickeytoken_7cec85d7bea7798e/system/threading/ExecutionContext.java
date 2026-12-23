@@ -201,10 +201,9 @@ public class ExecutionContext extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSuppressFlow = null;
         try {
             retObjectSuppressFlow = classType.Invoke("SuppressFlow");
-            JCObject objSuppressFlow = (JCObject)retObjectSuppressFlow;
-            return new AsyncFlowControl(objSuppressFlow);
+            return new AsyncFlowControl(retObjectSuppressFlow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSuppressFlow != null ? retObjectSuppressFlow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSuppressFlow != null ? retObjectSuppressFlow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -226,10 +225,9 @@ public class ExecutionContext extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCapture = null;
         try {
             retObjectCapture = classType.Invoke("Capture");
-            JCObject objCapture = (JCObject)retObjectCapture;
-            return new ExecutionContext(objCapture);
+            return new ExecutionContext(retObjectCapture);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCapture != null ? retObjectCapture.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCapture != null ? retObjectCapture.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -248,10 +246,9 @@ public class ExecutionContext extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateCopy = null;
         try {
             retObjectCreateCopy = classInstance.Invoke("CreateCopy");
-            JCObject objCreateCopy = (JCObject)retObjectCreateCopy;
-            return new ExecutionContext(objCreateCopy);
+            return new ExecutionContext(retObjectCreateCopy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateCopy != null ? retObjectCreateCopy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateCopy != null ? retObjectCreateCopy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

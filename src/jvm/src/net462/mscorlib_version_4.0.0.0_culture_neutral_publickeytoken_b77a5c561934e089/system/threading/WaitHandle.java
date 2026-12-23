@@ -861,10 +861,9 @@ public class WaitHandle extends system.MarshalByRefObject implements AutoCloseab
         java.lang.Object retObjectSafeWaitHandle = null;
         try {
             retObjectSafeWaitHandle = classInstance.Get("SafeWaitHandle");
-            JCObject val = (JCObject)retObjectSafeWaitHandle;
-            return new SafeWaitHandle(val);
+            return new SafeWaitHandle(retObjectSafeWaitHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSafeWaitHandle != null ? retObjectSafeWaitHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSafeWaitHandle != null ? retObjectSafeWaitHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

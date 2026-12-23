@@ -237,10 +237,9 @@ public class EasingFunctionBase extends system.windows.Freezable  {
         java.lang.Object retObjectEasingMode = null;
         try {
             retObjectEasingMode = classInstance.Get("EasingMode");
-            JCObject val = (JCObject)retObjectEasingMode;
-            return new EasingMode(val);
+            return new EasingMode(retObjectEasingMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEasingMode != null ? retObjectEasingMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEasingMode != null ? retObjectEasingMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

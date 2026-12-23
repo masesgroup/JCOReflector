@@ -39,7 +39,6 @@ import java.util.ArrayList;
 
 // Import section
 import system.ValueType;
-import system.Single;
 import system.numerics.Vector2;
 import system.numerics.Vector3;
 import system.numerics.Matrix4x4;
@@ -162,15 +161,15 @@ public class Vector3 extends system.ValueType  {
     /**
      * Initializes a new instance by invoking the .NET constructor.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @throws Throwable if the .NET constructor fails
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Vector3.-ctor" target="_top">.NET documentation</a>
      */
-    public Vector3(Single value) throws Throwable {
+    public Vector3(float value) throws Throwable {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(value == null ? null : value.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(value));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -179,17 +178,17 @@ public class Vector3 extends system.ValueType  {
     /**
      * Initializes a new instance by invoking the .NET constructor.
      *
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
-     * @param z the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
+     * @param z the argument of type {@code float}
      * @throws Throwable if the .NET constructor fails
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Vector3.-ctor" target="_top">.NET documentation</a>
      */
-    public Vector3(Single x, Single y, Single z) throws Throwable {
+    public Vector3(float x, float y, float z) throws Throwable {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance(), z == null ? null : z.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(x, y, z));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -199,15 +198,15 @@ public class Vector3 extends system.ValueType  {
      * Initializes a new instance by invoking the .NET constructor.
      *
      * @param value the argument of type {@code Vector2}
-     * @param z the argument of type {@code Single}
+     * @param z the argument of type {@code float}
      * @throws Throwable if the .NET constructor fails
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Vector3.-ctor" target="_top">.NET documentation</a>
      */
-    public Vector3(Vector2 value, Single z) throws Throwable {
+    public Vector3(Vector2 value, float z) throws Throwable {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(value == null ? null : value.getJCOInstance(), z == null ? null : z.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(value == null ? null : value.getJCOInstance(), z));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -249,16 +248,41 @@ public class Vector3 extends system.ValueType  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Vector3.Distance" target="_top">.NET documentation</a>
      */
-    public static Single Distance(Vector3 value1, Vector3 value2) throws Throwable {
+    public static float Distance(Vector3 value1, Vector3 value2) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDistance = null;
         try {
             retObjectDistance = classType.Invoke("Distance", value1 == null ? null : value1.getJCOInstance(), value2 == null ? null : value2.getJCOInstance());
-            JCObject objDistance = (JCObject)retObjectDistance;
-            return new Single(objDistance);
+            return (float)retObjectDistance;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDistance != null ? retObjectDistance.getClass() : "null"), cce);
+            boolean reportDistanceError = true;
+            java.lang.String retObjectDistance_ToString = retObjectDistance == null ? "null" : retObjectDistance.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectDistance != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectDistanceClass = retObjectDistance.getClass();
+                    // java.lang.reflect.Method retObjectDistanceMethod = retObjectDistanceClass.getMethod("floatValue");
+                    // return (float)retObjectDistanceMethod.invoke(retObjectDistance);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectDistanceNumber = java.text.NumberFormat.getInstance().parse(retObjectDistance_ToString);
+                    return retObjectDistanceNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportDistanceError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectDistance != null ? retObjectDistance.getClass() : "null", retObjectDistance_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportDistanceError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -273,16 +297,41 @@ public class Vector3 extends system.ValueType  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Vector3.DistanceSquared" target="_top">.NET documentation</a>
      */
-    public static Single DistanceSquared(Vector3 value1, Vector3 value2) throws Throwable {
+    public static float DistanceSquared(Vector3 value1, Vector3 value2) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDistanceSquared = null;
         try {
             retObjectDistanceSquared = classType.Invoke("DistanceSquared", value1 == null ? null : value1.getJCOInstance(), value2 == null ? null : value2.getJCOInstance());
-            JCObject objDistanceSquared = (JCObject)retObjectDistanceSquared;
-            return new Single(objDistanceSquared);
+            return (float)retObjectDistanceSquared;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDistanceSquared != null ? retObjectDistanceSquared.getClass() : "null"), cce);
+            boolean reportDistanceSquaredError = true;
+            java.lang.String retObjectDistanceSquared_ToString = retObjectDistanceSquared == null ? "null" : retObjectDistanceSquared.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectDistanceSquared != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectDistanceSquaredClass = retObjectDistanceSquared.getClass();
+                    // java.lang.reflect.Method retObjectDistanceSquaredMethod = retObjectDistanceSquaredClass.getMethod("floatValue");
+                    // return (float)retObjectDistanceSquaredMethod.invoke(retObjectDistanceSquared);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectDistanceSquaredNumber = java.text.NumberFormat.getInstance().parse(retObjectDistanceSquared_ToString);
+                    return retObjectDistanceSquaredNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportDistanceSquaredError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectDistanceSquared != null ? retObjectDistanceSquared.getClass() : "null", retObjectDistanceSquared_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportDistanceSquaredError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -297,16 +346,41 @@ public class Vector3 extends system.ValueType  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Vector3.Dot" target="_top">.NET documentation</a>
      */
-    public static Single Dot(Vector3 vector1, Vector3 vector2) throws Throwable {
+    public static float Dot(Vector3 vector1, Vector3 vector2) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDot = null;
         try {
             retObjectDot = classType.Invoke("Dot", vector1 == null ? null : vector1.getJCOInstance(), vector2 == null ? null : vector2.getJCOInstance());
-            JCObject objDot = (JCObject)retObjectDot;
-            return new Single(objDot);
+            return (float)retObjectDot;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDot != null ? retObjectDot.getClass() : "null"), cce);
+            boolean reportDotError = true;
+            java.lang.String retObjectDot_ToString = retObjectDot == null ? "null" : retObjectDot.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectDot != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectDotClass = retObjectDot.getClass();
+                    // java.lang.reflect.Method retObjectDotMethod = retObjectDotClass.getMethod("floatValue");
+                    // return (float)retObjectDotMethod.invoke(retObjectDot);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectDotNumber = java.text.NumberFormat.getInstance().parse(retObjectDot_ToString);
+                    return retObjectDotNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportDotError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectDot != null ? retObjectDot.getClass() : "null", retObjectDot_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportDotError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -319,16 +393,41 @@ public class Vector3 extends system.ValueType  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Vector3.Length" target="_top">.NET documentation</a>
      */
-    public Single Length() throws Throwable {
+    public float Length() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectLength = null;
         try {
             retObjectLength = classInstance.Invoke("Length");
-            JCObject objLength = (JCObject)retObjectLength;
-            return new Single(objLength);
+            return (float)retObjectLength;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLength != null ? retObjectLength.getClass() : "null"), cce);
+            boolean reportLengthError = true;
+            java.lang.String retObjectLength_ToString = retObjectLength == null ? "null" : retObjectLength.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectLength != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectLengthClass = retObjectLength.getClass();
+                    // java.lang.reflect.Method retObjectLengthMethod = retObjectLengthClass.getMethod("floatValue");
+                    // return (float)retObjectLengthMethod.invoke(retObjectLength);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectLengthNumber = java.text.NumberFormat.getInstance().parse(retObjectLength_ToString);
+                    return retObjectLengthNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportLengthError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectLength != null ? retObjectLength.getClass() : "null", retObjectLength_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportLengthError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -341,16 +440,41 @@ public class Vector3 extends system.ValueType  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Vector3.LengthSquared" target="_top">.NET documentation</a>
      */
-    public Single LengthSquared() throws Throwable {
+    public float LengthSquared() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectLengthSquared = null;
         try {
             retObjectLengthSquared = classInstance.Invoke("LengthSquared");
-            JCObject objLengthSquared = (JCObject)retObjectLengthSquared;
-            return new Single(objLengthSquared);
+            return (float)retObjectLengthSquared;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLengthSquared != null ? retObjectLengthSquared.getClass() : "null"), cce);
+            boolean reportLengthSquaredError = true;
+            java.lang.String retObjectLengthSquared_ToString = retObjectLengthSquared == null ? "null" : retObjectLengthSquared.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectLengthSquared != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectLengthSquaredClass = retObjectLengthSquared.getClass();
+                    // java.lang.reflect.Method retObjectLengthSquaredMethod = retObjectLengthSquaredClass.getMethod("floatValue");
+                    // return (float)retObjectLengthSquaredMethod.invoke(retObjectLengthSquared);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectLengthSquaredNumber = java.text.NumberFormat.getInstance().parse(retObjectLengthSquared_ToString);
+                    return retObjectLengthSquaredNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportLengthSquaredError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectLengthSquared != null ? retObjectLengthSquared.getClass() : "null", retObjectLengthSquared_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportLengthSquaredError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -370,10 +494,9 @@ public class Vector3 extends system.ValueType  {
         java.lang.Object retObjectAbs = null;
         try {
             retObjectAbs = classType.Invoke("Abs", value == null ? null : value.getJCOInstance());
-            JCObject objAbs = (JCObject)retObjectAbs;
-            return new Vector3(objAbs);
+            return new Vector3(retObjectAbs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAbs != null ? retObjectAbs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAbs != null ? retObjectAbs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -394,10 +517,9 @@ public class Vector3 extends system.ValueType  {
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classType.Invoke("Add", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new Vector3(objAdd);
+            return new Vector3(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -419,10 +541,9 @@ public class Vector3 extends system.ValueType  {
         java.lang.Object retObjectClamp = null;
         try {
             retObjectClamp = classType.Invoke("Clamp", value1 == null ? null : value1.getJCOInstance(), min == null ? null : min.getJCOInstance(), max == null ? null : max.getJCOInstance());
-            JCObject objClamp = (JCObject)retObjectClamp;
-            return new Vector3(objClamp);
+            return new Vector3(retObjectClamp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClamp != null ? retObjectClamp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClamp != null ? retObjectClamp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -443,10 +564,9 @@ public class Vector3 extends system.ValueType  {
         java.lang.Object retObjectCross = null;
         try {
             retObjectCross = classType.Invoke("Cross", vector1 == null ? null : vector1.getJCOInstance(), vector2 == null ? null : vector2.getJCOInstance());
-            JCObject objCross = (JCObject)retObjectCross;
-            return new Vector3(objCross);
+            return new Vector3(retObjectCross);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCross != null ? retObjectCross.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCross != null ? retObjectCross.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -456,21 +576,20 @@ public class Vector3 extends system.ValueType  {
      * Invokes the .NET member Divide.
      *
      * @param left the argument of type {@code Vector3}
-     * @param divisor the argument of type {@code Single}
+     * @param divisor the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Vector3.Divide" target="_top">.NET documentation</a>
      */
-    public static Vector3 Divide(Vector3 left, Single divisor) throws Throwable {
+    public static Vector3 Divide(Vector3 left, float divisor) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectDivide = null;
         try {
-            retObjectDivide = classType.Invoke("Divide", left == null ? null : left.getJCOInstance(), divisor == null ? null : divisor.getJCOInstance());
-            JCObject objDivide = (JCObject)retObjectDivide;
-            return new Vector3(objDivide);
+            retObjectDivide = classType.Invoke("Divide", left == null ? null : left.getJCOInstance(), divisor);
+            return new Vector3(retObjectDivide);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDivide != null ? retObjectDivide.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDivide != null ? retObjectDivide.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -491,10 +610,9 @@ public class Vector3 extends system.ValueType  {
         java.lang.Object retObjectDivide = null;
         try {
             retObjectDivide = classType.Invoke("Divide", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objDivide = (JCObject)retObjectDivide;
-            return new Vector3(objDivide);
+            return new Vector3(retObjectDivide);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDivide != null ? retObjectDivide.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDivide != null ? retObjectDivide.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -505,21 +623,20 @@ public class Vector3 extends system.ValueType  {
      *
      * @param value1 the argument of type {@code Vector3}
      * @param value2 the argument of type {@code Vector3}
-     * @param amount the argument of type {@code Single}
+     * @param amount the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Vector3.Lerp" target="_top">.NET documentation</a>
      */
-    public static Vector3 Lerp(Vector3 value1, Vector3 value2, Single amount) throws Throwable {
+    public static Vector3 Lerp(Vector3 value1, Vector3 value2, float amount) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLerp = null;
         try {
-            retObjectLerp = classType.Invoke("Lerp", value1 == null ? null : value1.getJCOInstance(), value2 == null ? null : value2.getJCOInstance(), amount == null ? null : amount.getJCOInstance());
-            JCObject objLerp = (JCObject)retObjectLerp;
-            return new Vector3(objLerp);
+            retObjectLerp = classType.Invoke("Lerp", value1 == null ? null : value1.getJCOInstance(), value2 == null ? null : value2.getJCOInstance(), amount);
+            return new Vector3(retObjectLerp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLerp != null ? retObjectLerp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLerp != null ? retObjectLerp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -540,10 +657,9 @@ public class Vector3 extends system.ValueType  {
         java.lang.Object retObjectMax = null;
         try {
             retObjectMax = classType.Invoke("Max", value1 == null ? null : value1.getJCOInstance(), value2 == null ? null : value2.getJCOInstance());
-            JCObject objMax = (JCObject)retObjectMax;
-            return new Vector3(objMax);
+            return new Vector3(retObjectMax);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMax != null ? retObjectMax.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMax != null ? retObjectMax.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -564,10 +680,9 @@ public class Vector3 extends system.ValueType  {
         java.lang.Object retObjectMin = null;
         try {
             retObjectMin = classType.Invoke("Min", value1 == null ? null : value1.getJCOInstance(), value2 == null ? null : value2.getJCOInstance());
-            JCObject objMin = (JCObject)retObjectMin;
-            return new Vector3(objMin);
+            return new Vector3(retObjectMin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMin != null ? retObjectMin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMin != null ? retObjectMin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -576,22 +691,21 @@ public class Vector3 extends system.ValueType  {
     /**
      * Invokes the .NET member Multiply.
      *
-     * @param left the argument of type {@code Single}
+     * @param left the argument of type {@code float}
      * @param right the argument of type {@code Vector3}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Vector3.Multiply" target="_top">.NET documentation</a>
      */
-    public static Vector3 Multiply(Single left, Vector3 right) throws Throwable {
+    public static Vector3 Multiply(float left, Vector3 right) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectMultiply = null;
         try {
-            retObjectMultiply = classType.Invoke("Multiply", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objMultiply = (JCObject)retObjectMultiply;
-            return new Vector3(objMultiply);
+            retObjectMultiply = classType.Invoke("Multiply", left, right == null ? null : right.getJCOInstance());
+            return new Vector3(retObjectMultiply);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMultiply != null ? retObjectMultiply.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMultiply != null ? retObjectMultiply.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -601,21 +715,20 @@ public class Vector3 extends system.ValueType  {
      * Invokes the .NET member Multiply.
      *
      * @param left the argument of type {@code Vector3}
-     * @param right the argument of type {@code Single}
+     * @param right the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Vector3.Multiply" target="_top">.NET documentation</a>
      */
-    public static Vector3 Multiply(Vector3 left, Single right) throws Throwable {
+    public static Vector3 Multiply(Vector3 left, float right) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectMultiply = null;
         try {
-            retObjectMultiply = classType.Invoke("Multiply", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objMultiply = (JCObject)retObjectMultiply;
-            return new Vector3(objMultiply);
+            retObjectMultiply = classType.Invoke("Multiply", left == null ? null : left.getJCOInstance(), right);
+            return new Vector3(retObjectMultiply);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMultiply != null ? retObjectMultiply.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMultiply != null ? retObjectMultiply.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -636,10 +749,9 @@ public class Vector3 extends system.ValueType  {
         java.lang.Object retObjectMultiply = null;
         try {
             retObjectMultiply = classType.Invoke("Multiply", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objMultiply = (JCObject)retObjectMultiply;
-            return new Vector3(objMultiply);
+            return new Vector3(retObjectMultiply);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMultiply != null ? retObjectMultiply.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMultiply != null ? retObjectMultiply.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -659,10 +771,9 @@ public class Vector3 extends system.ValueType  {
         java.lang.Object retObjectNegate = null;
         try {
             retObjectNegate = classType.Invoke("Negate", value == null ? null : value.getJCOInstance());
-            JCObject objNegate = (JCObject)retObjectNegate;
-            return new Vector3(objNegate);
+            return new Vector3(retObjectNegate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNegate != null ? retObjectNegate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNegate != null ? retObjectNegate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -682,10 +793,9 @@ public class Vector3 extends system.ValueType  {
         java.lang.Object retObjectNormalize = null;
         try {
             retObjectNormalize = classType.Invoke("Normalize", value == null ? null : value.getJCOInstance());
-            JCObject objNormalize = (JCObject)retObjectNormalize;
-            return new Vector3(objNormalize);
+            return new Vector3(retObjectNormalize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNormalize != null ? retObjectNormalize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNormalize != null ? retObjectNormalize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -706,10 +816,9 @@ public class Vector3 extends system.ValueType  {
         java.lang.Object retObjectReflect = null;
         try {
             retObjectReflect = classType.Invoke("Reflect", vector == null ? null : vector.getJCOInstance(), normal == null ? null : normal.getJCOInstance());
-            JCObject objReflect = (JCObject)retObjectReflect;
-            return new Vector3(objReflect);
+            return new Vector3(retObjectReflect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReflect != null ? retObjectReflect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReflect != null ? retObjectReflect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -729,10 +838,9 @@ public class Vector3 extends system.ValueType  {
         java.lang.Object retObjectSquareRoot = null;
         try {
             retObjectSquareRoot = classType.Invoke("SquareRoot", value == null ? null : value.getJCOInstance());
-            JCObject objSquareRoot = (JCObject)retObjectSquareRoot;
-            return new Vector3(objSquareRoot);
+            return new Vector3(retObjectSquareRoot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSquareRoot != null ? retObjectSquareRoot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSquareRoot != null ? retObjectSquareRoot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -753,10 +861,9 @@ public class Vector3 extends system.ValueType  {
         java.lang.Object retObjectSubtract = null;
         try {
             retObjectSubtract = classType.Invoke("Subtract", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objSubtract = (JCObject)retObjectSubtract;
-            return new Vector3(objSubtract);
+            return new Vector3(retObjectSubtract);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubtract != null ? retObjectSubtract.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubtract != null ? retObjectSubtract.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -777,10 +884,9 @@ public class Vector3 extends system.ValueType  {
         java.lang.Object retObjectTransform = null;
         try {
             retObjectTransform = classType.Invoke("Transform", position == null ? null : position.getJCOInstance(), matrix == null ? null : matrix.getJCOInstance());
-            JCObject objTransform = (JCObject)retObjectTransform;
-            return new Vector3(objTransform);
+            return new Vector3(retObjectTransform);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -801,10 +907,9 @@ public class Vector3 extends system.ValueType  {
         java.lang.Object retObjectTransform = null;
         try {
             retObjectTransform = classType.Invoke("Transform", value == null ? null : value.getJCOInstance(), rotation == null ? null : rotation.getJCOInstance());
-            JCObject objTransform = (JCObject)retObjectTransform;
-            return new Vector3(objTransform);
+            return new Vector3(retObjectTransform);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -825,10 +930,9 @@ public class Vector3 extends system.ValueType  {
         java.lang.Object retObjectTransformNormal = null;
         try {
             retObjectTransformNormal = classType.Invoke("TransformNormal", normal == null ? null : normal.getJCOInstance(), matrix == null ? null : matrix.getJCOInstance());
-            JCObject objTransformNormal = (JCObject)retObjectTransformNormal;
-            return new Vector3(objTransformNormal);
+            return new Vector3(retObjectTransformNormal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransformNormal != null ? retObjectTransformNormal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransformNormal != null ? retObjectTransformNormal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -897,7 +1001,7 @@ public class Vector3 extends system.ValueType  {
     /**
      * Invokes the .NET member CopyTo.
      *
-     * @param array the argument of type {@code Single[]}
+     * @param array the argument of type {@code float[]}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -913,11 +1017,11 @@ public class Vector3 extends system.ValueType  {
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Vector3.CopyTo" target="_top">.NET documentation</a>
      */
-    public void CopyTo(Single[] array) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.NullReferenceException, system.IndexOutOfRangeException {
+    public void CopyTo(float[] array) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.NullReferenceException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("CopyTo", (java.lang.Object)toObjectFromArray(array));
+            classInstance.Invoke("CopyTo", (java.lang.Object)array);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -926,7 +1030,36 @@ public class Vector3 extends system.ValueType  {
     /**
      * Invokes the .NET member CopyTo.
      *
-     * @param array the argument of type {@code Single[]}
+     * @param dupParam0 the argument of type {@code JCORefOut}
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.MissingMethodException if the .NET member raises it
+     * @throws system.reflection.TargetInvocationException if the .NET member raises it
+     * @throws system.NotImplementedException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.globalization.CultureNotFoundException if the .NET member raises it
+     * @throws system.resources.MissingManifestResourceException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.NullReferenceException if the .NET member raises it
+     * @throws system.IndexOutOfRangeException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Vector3.CopyTo" target="_top">.NET documentation</a>
+     */
+    public void CopyTo(JCORefOut dupParam0) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.NullReferenceException, system.IndexOutOfRangeException {
+        if (classInstance == null)
+            throw new java.lang.UnsupportedOperationException("classInstance is null.");
+        try {
+            classInstance.Invoke("CopyTo", (java.lang.Object)dupParam0.getJCRefOut());
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member CopyTo.
+     *
+     * @param array the argument of type {@code float[]}
      * @param index the argument of type {@code int}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -944,11 +1077,42 @@ public class Vector3 extends system.ValueType  {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Vector3.CopyTo" target="_top">.NET documentation</a>
      */
-    public void CopyTo(Single[] array, int index) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.NotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.NullReferenceException, system.FormatException {
+    public void CopyTo(float[] array, int index) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.NotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.NullReferenceException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("CopyTo", toObjectFromArray(array), index);
+            classInstance.Invoke("CopyTo", array, index);
+        } catch (JCNativeException jcne) {
+            throw translateException(jcne);
+        }
+    }
+
+    /**
+     * Invokes the .NET member CopyTo.
+     *
+     * @param dupParam0 the argument of type {@code JCORefOut}
+     * @param dupParam1 the argument of type {@code int}
+     * @throws Throwable if the call fails in the bridge or in the CLR
+     * @throws system.ArgumentNullException if the .NET member raises it
+     * @throws system.ArgumentException if the .NET member raises it
+     * @throws system.InvalidOperationException if the .NET member raises it
+     * @throws system.MissingMethodException if the .NET member raises it
+     * @throws system.reflection.TargetInvocationException if the .NET member raises it
+     * @throws system.NotImplementedException if the .NET member raises it
+     * @throws system.NotSupportedException if the .NET member raises it
+     * @throws system.ArgumentOutOfRangeException if the .NET member raises it
+     * @throws system.globalization.CultureNotFoundException if the .NET member raises it
+     * @throws system.resources.MissingManifestResourceException if the .NET member raises it
+     * @throws system.ObjectDisposedException if the .NET member raises it
+     * @throws system.NullReferenceException if the .NET member raises it
+     * @throws system.FormatException if the .NET member raises it
+     * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Vector3.CopyTo" target="_top">.NET documentation</a>
+     */
+    public void CopyTo(JCORefOut dupParam0, int dupParam1) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.NotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.NullReferenceException, system.FormatException {
+        if (classInstance == null)
+            throw new java.lang.UnsupportedOperationException("classInstance is null.");
+        try {
+            classInstance.Invoke("CopyTo", dupParam0.getJCRefOut(), dupParam1);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -971,10 +1135,9 @@ public class Vector3 extends system.ValueType  {
         java.lang.Object retObjectOne = null;
         try {
             retObjectOne = classType.Get("One");
-            JCObject val = (JCObject)retObjectOne;
-            return new Vector3(val);
+            return new Vector3(retObjectOne);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOne != null ? retObjectOne.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOne != null ? retObjectOne.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -993,10 +1156,9 @@ public class Vector3 extends system.ValueType  {
         java.lang.Object retObjectUnitX = null;
         try {
             retObjectUnitX = classType.Get("UnitX");
-            JCObject val = (JCObject)retObjectUnitX;
-            return new Vector3(val);
+            return new Vector3(retObjectUnitX);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnitX != null ? retObjectUnitX.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnitX != null ? retObjectUnitX.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1015,10 +1177,9 @@ public class Vector3 extends system.ValueType  {
         java.lang.Object retObjectUnitY = null;
         try {
             retObjectUnitY = classType.Get("UnitY");
-            JCObject val = (JCObject)retObjectUnitY;
-            return new Vector3(val);
+            return new Vector3(retObjectUnitY);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnitY != null ? retObjectUnitY.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnitY != null ? retObjectUnitY.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1037,10 +1198,9 @@ public class Vector3 extends system.ValueType  {
         java.lang.Object retObjectUnitZ = null;
         try {
             retObjectUnitZ = classType.Get("UnitZ");
-            JCObject val = (JCObject)retObjectUnitZ;
-            return new Vector3(val);
+            return new Vector3(retObjectUnitZ);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnitZ != null ? retObjectUnitZ.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnitZ != null ? retObjectUnitZ.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1059,10 +1219,9 @@ public class Vector3 extends system.ValueType  {
         java.lang.Object retObjectZero = null;
         try {
             retObjectZero = classType.Get("Zero");
-            JCObject val = (JCObject)retObjectZero;
-            return new Vector3(val);
+            return new Vector3(retObjectZero);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectZero != null ? retObjectZero.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectZero != null ? retObjectZero.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -577,10 +577,9 @@ public class BinaryMessageEncodingElement extends system.servicemodel.configurat
         java.lang.Object retObjectCompressionFormat = null;
         try {
             retObjectCompressionFormat = classInstance.Get("CompressionFormat");
-            JCObject val = (JCObject)retObjectCompressionFormat;
-            return new CompressionFormat(val);
+            return new CompressionFormat(retObjectCompressionFormat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompressionFormat != null ? retObjectCompressionFormat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompressionFormat != null ? retObjectCompressionFormat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -651,10 +650,9 @@ public class BinaryMessageEncodingElement extends system.servicemodel.configurat
         java.lang.Object retObjectReaderQuotas = null;
         try {
             retObjectReaderQuotas = classInstance.Get("ReaderQuotas");
-            JCObject val = (JCObject)retObjectReaderQuotas;
-            return new XmlDictionaryReaderQuotasElement(val);
+            return new XmlDictionaryReaderQuotasElement(retObjectReaderQuotas);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReaderQuotas != null ? retObjectReaderQuotas.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReaderQuotas != null ? retObjectReaderQuotas.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

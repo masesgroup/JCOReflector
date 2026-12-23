@@ -173,10 +173,9 @@ public class AccessRule extends system.security.accesscontrol.AuthorizationRule 
         java.lang.Object retObjectAccessControlType = null;
         try {
             retObjectAccessControlType = classInstance.Get("AccessControlType");
-            JCObject val = (JCObject)retObjectAccessControlType;
-            return new AccessControlType(val);
+            return new AccessControlType(retObjectAccessControlType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAccessControlType != null ? retObjectAccessControlType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAccessControlType != null ? retObjectAccessControlType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

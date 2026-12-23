@@ -299,10 +299,9 @@ public class WorkflowInstanceUnhandledExceptionRecord extends system.activities.
         java.lang.Object retObjectFaultSource = null;
         try {
             retObjectFaultSource = classInstance.Get("FaultSource");
-            JCObject val = (JCObject)retObjectFaultSource;
-            return new ActivityInfo(val);
+            return new ActivityInfo(retObjectFaultSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFaultSource != null ? retObjectFaultSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFaultSource != null ? retObjectFaultSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -338,10 +337,9 @@ public class WorkflowInstanceUnhandledExceptionRecord extends system.activities.
         java.lang.Object retObjectUnhandledException = null;
         try {
             retObjectUnhandledException = classInstance.Get("UnhandledException");
-            JCObject val = (JCObject)retObjectUnhandledException;
-            return new NetException(val);
+            return new NetException(retObjectUnhandledException);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnhandledException != null ? retObjectUnhandledException.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnhandledException != null ? retObjectUnhandledException.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

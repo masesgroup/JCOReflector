@@ -186,10 +186,9 @@ public class RowToParametersTransformer extends system.web.ui.webcontrols.webpar
         java.lang.Object retObjectTransform = null;
         try {
             retObjectTransform = classInstance.Invoke("Transform", providerData == null ? null : providerData.getJCOInstance());
-            JCObject objTransform = (JCObject)retObjectTransform;
-            return new NetObject(objTransform);
+            return new NetObject(retObjectTransform);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -208,10 +207,9 @@ public class RowToParametersTransformer extends system.web.ui.webcontrols.webpar
         java.lang.Object retObjectCreateConfigurationControl = null;
         try {
             retObjectCreateConfigurationControl = classInstance.Invoke("CreateConfigurationControl");
-            JCObject objCreateConfigurationControl = (JCObject)retObjectCreateConfigurationControl;
-            return new Control(objCreateConfigurationControl);
+            return new Control(retObjectCreateConfigurationControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateConfigurationControl != null ? retObjectCreateConfigurationControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateConfigurationControl != null ? retObjectCreateConfigurationControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

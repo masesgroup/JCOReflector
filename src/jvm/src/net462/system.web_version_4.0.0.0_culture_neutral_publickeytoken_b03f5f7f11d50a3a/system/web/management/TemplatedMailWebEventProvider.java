@@ -214,10 +214,9 @@ public class TemplatedMailWebEventProvider extends system.web.management.MailWeb
         java.lang.Object retObjectCurrentNotification = null;
         try {
             retObjectCurrentNotification = classType.Get("CurrentNotification");
-            JCObject val = (JCObject)retObjectCurrentNotification;
-            return new MailEventNotificationInfo(val);
+            return new MailEventNotificationInfo(retObjectCurrentNotification);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentNotification != null ? retObjectCurrentNotification.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentNotification != null ? retObjectCurrentNotification.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

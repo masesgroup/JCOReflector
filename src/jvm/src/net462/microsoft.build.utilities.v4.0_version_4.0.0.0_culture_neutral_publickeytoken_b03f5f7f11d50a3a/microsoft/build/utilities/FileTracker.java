@@ -316,10 +316,9 @@ public class FileTracker extends NetObject  {
         java.lang.Object retObjectStartProcess = null;
         try {
             retObjectStartProcess = classType.Invoke("StartProcess", command, arguments, toolType == null ? null : toolType.getJCOInstance());
-            JCObject objStartProcess = (JCObject)retObjectStartProcess;
-            return new Process(objStartProcess);
+            return new Process(retObjectStartProcess);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartProcess != null ? retObjectStartProcess.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartProcess != null ? retObjectStartProcess.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -359,10 +358,9 @@ public class FileTracker extends NetObject  {
         java.lang.Object retObjectStartProcess = null;
         try {
             retObjectStartProcess = classType.Invoke("StartProcess", command, arguments, toolType == null ? null : toolType.getJCOInstance(), rootFiles);
-            JCObject objStartProcess = (JCObject)retObjectStartProcess;
-            return new Process(objStartProcess);
+            return new Process(retObjectStartProcess);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartProcess != null ? retObjectStartProcess.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartProcess != null ? retObjectStartProcess.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -403,10 +401,9 @@ public class FileTracker extends NetObject  {
         java.lang.Object retObjectStartProcess = null;
         try {
             retObjectStartProcess = classType.Invoke("StartProcess", command, arguments, toolType == null ? null : toolType.getJCOInstance(), intermediateDirectory, rootFiles);
-            JCObject objStartProcess = (JCObject)retObjectStartProcess;
-            return new Process(objStartProcess);
+            return new Process(retObjectStartProcess);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartProcess != null ? retObjectStartProcess.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartProcess != null ? retObjectStartProcess.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -448,10 +445,9 @@ public class FileTracker extends NetObject  {
         java.lang.Object retObjectStartProcess = null;
         try {
             retObjectStartProcess = classType.Invoke("StartProcess", command, arguments, toolType == null ? null : toolType.getJCOInstance(), dllName, intermediateDirectory, rootFiles);
-            JCObject objStartProcess = (JCObject)retObjectStartProcess;
-            return new Process(objStartProcess);
+            return new Process(retObjectStartProcess);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartProcess != null ? retObjectStartProcess.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartProcess != null ? retObjectStartProcess.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -499,10 +495,9 @@ public class FileTracker extends NetObject  {
         java.lang.Object retObjectStartProcess = null;
         try {
             retObjectStartProcess = classType.Invoke("StartProcess", command, arguments, toolType == null ? null : toolType.getJCOInstance(), dllName, intermediateDirectory, rootFiles, cancelEventName);
-            JCObject objStartProcess = (JCObject)retObjectStartProcess;
-            return new Process(objStartProcess);
+            return new Process(retObjectStartProcess);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartProcess != null ? retObjectStartProcess.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartProcess != null ? retObjectStartProcess.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

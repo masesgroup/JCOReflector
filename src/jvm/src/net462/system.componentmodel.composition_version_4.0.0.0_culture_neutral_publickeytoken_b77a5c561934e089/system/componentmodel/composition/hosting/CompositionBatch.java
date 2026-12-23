@@ -222,10 +222,9 @@ public class CompositionBatch extends NetObject  {
         java.lang.Object retObjectAddExport = null;
         try {
             retObjectAddExport = classInstance.Invoke("AddExport", export == null ? null : export.getJCOInstance());
-            JCObject objAddExport = (JCObject)retObjectAddExport;
-            return new ComposablePart(objAddExport);
+            return new ComposablePart(retObjectAddExport);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddExport != null ? retObjectAddExport.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddExport != null ? retObjectAddExport.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -289,10 +288,9 @@ public class CompositionBatch extends NetObject  {
         java.lang.Object retObjectPartsToAdd = null;
         try {
             retObjectPartsToAdd = classInstance.Get("PartsToAdd");
-            JCObject val = (JCObject)retObjectPartsToAdd;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectPartsToAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPartsToAdd != null ? retObjectPartsToAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPartsToAdd != null ? retObjectPartsToAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -312,10 +310,9 @@ public class CompositionBatch extends NetObject  {
         java.lang.Object retObjectPartsToRemove = null;
         try {
             retObjectPartsToRemove = classInstance.Get("PartsToRemove");
-            JCObject val = (JCObject)retObjectPartsToRemove;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectPartsToRemove);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPartsToRemove != null ? retObjectPartsToRemove.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPartsToRemove != null ? retObjectPartsToRemove.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

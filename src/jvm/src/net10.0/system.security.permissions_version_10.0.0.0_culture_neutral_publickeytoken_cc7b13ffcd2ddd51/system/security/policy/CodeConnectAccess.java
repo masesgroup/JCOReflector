@@ -189,10 +189,9 @@ public class CodeConnectAccess extends NetObject  {
         java.lang.Object retObjectCreateAnySchemeAccess = null;
         try {
             retObjectCreateAnySchemeAccess = classType.Invoke("CreateAnySchemeAccess", allowPort);
-            JCObject objCreateAnySchemeAccess = (JCObject)retObjectCreateAnySchemeAccess;
-            return new CodeConnectAccess(objCreateAnySchemeAccess);
+            return new CodeConnectAccess(retObjectCreateAnySchemeAccess);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateAnySchemeAccess != null ? retObjectCreateAnySchemeAccess.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateAnySchemeAccess != null ? retObjectCreateAnySchemeAccess.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -212,10 +211,9 @@ public class CodeConnectAccess extends NetObject  {
         java.lang.Object retObjectCreateOriginSchemeAccess = null;
         try {
             retObjectCreateOriginSchemeAccess = classType.Invoke("CreateOriginSchemeAccess", allowPort);
-            JCObject objCreateOriginSchemeAccess = (JCObject)retObjectCreateOriginSchemeAccess;
-            return new CodeConnectAccess(objCreateOriginSchemeAccess);
+            return new CodeConnectAccess(retObjectCreateOriginSchemeAccess);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateOriginSchemeAccess != null ? retObjectCreateOriginSchemeAccess.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateOriginSchemeAccess != null ? retObjectCreateOriginSchemeAccess.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

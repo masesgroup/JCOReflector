@@ -171,10 +171,9 @@ public class ConfigurationBuilder extends system.configuration.provider.Provider
         java.lang.Object retObjectProcessConfigurationSection = null;
         try {
             retObjectProcessConfigurationSection = classInstance.Invoke("ProcessConfigurationSection", configSection == null ? null : configSection.getJCOInstance());
-            JCObject objProcessConfigurationSection = (JCObject)retObjectProcessConfigurationSection;
-            return new ConfigurationSection(objProcessConfigurationSection);
+            return new ConfigurationSection(retObjectProcessConfigurationSection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProcessConfigurationSection != null ? retObjectProcessConfigurationSection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProcessConfigurationSection != null ? retObjectProcessConfigurationSection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -194,10 +193,9 @@ public class ConfigurationBuilder extends system.configuration.provider.Provider
         java.lang.Object retObjectProcessRawXml = null;
         try {
             retObjectProcessRawXml = classInstance.Invoke("ProcessRawXml", rawXml == null ? null : rawXml.getJCOInstance());
-            JCObject objProcessRawXml = (JCObject)retObjectProcessRawXml;
-            return new XmlNode(objProcessRawXml);
+            return new XmlNode(retObjectProcessRawXml);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProcessRawXml != null ? retObjectProcessRawXml.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProcessRawXml != null ? retObjectProcessRawXml.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

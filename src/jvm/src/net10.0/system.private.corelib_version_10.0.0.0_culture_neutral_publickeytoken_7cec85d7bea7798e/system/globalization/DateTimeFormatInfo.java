@@ -271,10 +271,9 @@ public class DateTimeFormatInfo extends NetObject  {
         java.lang.Object retObjectGetInstance = null;
         try {
             retObjectGetInstance = classType.Invoke("GetInstance", provider == null ? null : provider.getJCOInstance());
-            JCObject objGetInstance = (JCObject)retObjectGetInstance;
-            return new DateTimeFormatInfo(objGetInstance);
+            return new DateTimeFormatInfo(retObjectGetInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetInstance != null ? retObjectGetInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetInstance != null ? retObjectGetInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -303,10 +302,9 @@ public class DateTimeFormatInfo extends NetObject  {
         java.lang.Object retObjectReadOnly = null;
         try {
             retObjectReadOnly = classType.Invoke("ReadOnly", dtfi == null ? null : dtfi.getJCOInstance());
-            JCObject objReadOnly = (JCObject)retObjectReadOnly;
-            return new DateTimeFormatInfo(objReadOnly);
+            return new DateTimeFormatInfo(retObjectReadOnly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadOnly != null ? retObjectReadOnly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadOnly != null ? retObjectReadOnly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -330,10 +328,9 @@ public class DateTimeFormatInfo extends NetObject  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -353,10 +350,9 @@ public class DateTimeFormatInfo extends NetObject  {
         java.lang.Object retObjectGetFormat = null;
         try {
             retObjectGetFormat = classInstance.Invoke("GetFormat", formatType == null ? null : formatType.getJCOInstance());
-            JCObject objGetFormat = (JCObject)retObjectGetFormat;
-            return new NetObject(objGetFormat);
+            return new NetObject(retObjectGetFormat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFormat != null ? retObjectGetFormat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFormat != null ? retObjectGetFormat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -747,10 +743,9 @@ public class DateTimeFormatInfo extends NetObject  {
         java.lang.Object retObjectFirstDayOfWeek = null;
         try {
             retObjectFirstDayOfWeek = classInstance.Get("FirstDayOfWeek");
-            JCObject val = (JCObject)retObjectFirstDayOfWeek;
-            return new DayOfWeek(val);
+            return new DayOfWeek(retObjectFirstDayOfWeek);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFirstDayOfWeek != null ? retObjectFirstDayOfWeek.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFirstDayOfWeek != null ? retObjectFirstDayOfWeek.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -797,10 +792,9 @@ public class DateTimeFormatInfo extends NetObject  {
         java.lang.Object retObjectCalendar = null;
         try {
             retObjectCalendar = classInstance.Get("Calendar");
-            JCObject val = (JCObject)retObjectCalendar;
-            return new Calendar(val);
+            return new Calendar(retObjectCalendar);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCalendar != null ? retObjectCalendar.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCalendar != null ? retObjectCalendar.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -848,10 +842,9 @@ public class DateTimeFormatInfo extends NetObject  {
         java.lang.Object retObjectCalendarWeekRule = null;
         try {
             retObjectCalendarWeekRule = classInstance.Get("CalendarWeekRule");
-            JCObject val = (JCObject)retObjectCalendarWeekRule;
-            return new CalendarWeekRule(val);
+            return new CalendarWeekRule(retObjectCalendarWeekRule);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCalendarWeekRule != null ? retObjectCalendarWeekRule.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCalendarWeekRule != null ? retObjectCalendarWeekRule.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -911,10 +904,9 @@ public class DateTimeFormatInfo extends NetObject  {
         java.lang.Object retObjectCurrentInfo = null;
         try {
             retObjectCurrentInfo = classType.Get("CurrentInfo");
-            JCObject val = (JCObject)retObjectCurrentInfo;
-            return new DateTimeFormatInfo(val);
+            return new DateTimeFormatInfo(retObjectCurrentInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentInfo != null ? retObjectCurrentInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentInfo != null ? retObjectCurrentInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -933,10 +925,9 @@ public class DateTimeFormatInfo extends NetObject  {
         java.lang.Object retObjectInvariantInfo = null;
         try {
             retObjectInvariantInfo = classType.Get("InvariantInfo");
-            JCObject val = (JCObject)retObjectInvariantInfo;
-            return new DateTimeFormatInfo(val);
+            return new DateTimeFormatInfo(retObjectInvariantInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvariantInfo != null ? retObjectInvariantInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvariantInfo != null ? retObjectInvariantInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

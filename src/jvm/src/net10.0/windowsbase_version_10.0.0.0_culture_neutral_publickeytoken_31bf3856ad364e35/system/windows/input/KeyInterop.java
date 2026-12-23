@@ -217,10 +217,9 @@ public class KeyInterop extends NetObject  {
         java.lang.Object retObjectKeyFromVirtualKey = null;
         try {
             retObjectKeyFromVirtualKey = classType.Invoke("KeyFromVirtualKey", virtualKey);
-            JCObject objKeyFromVirtualKey = (JCObject)retObjectKeyFromVirtualKey;
-            return new Key(objKeyFromVirtualKey);
+            return new Key(retObjectKeyFromVirtualKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyFromVirtualKey != null ? retObjectKeyFromVirtualKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyFromVirtualKey != null ? retObjectKeyFromVirtualKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

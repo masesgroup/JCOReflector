@@ -240,10 +240,9 @@ public class TraversalRequest extends NetObject  {
         java.lang.Object retObjectFocusNavigationDirection = null;
         try {
             retObjectFocusNavigationDirection = classInstance.Get("FocusNavigationDirection");
-            JCObject val = (JCObject)retObjectFocusNavigationDirection;
-            return new FocusNavigationDirection(val);
+            return new FocusNavigationDirection(retObjectFocusNavigationDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFocusNavigationDirection != null ? retObjectFocusNavigationDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFocusNavigationDirection != null ? retObjectFocusNavigationDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

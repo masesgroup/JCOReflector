@@ -292,10 +292,9 @@ public class HelpProvider extends system.componentmodel.Component  {
         java.lang.Object retObjectGetHelpNavigator = null;
         try {
             retObjectGetHelpNavigator = classInstance.Invoke("GetHelpNavigator", ctl == null ? null : ctl.getJCOInstance());
-            JCObject objGetHelpNavigator = (JCObject)retObjectGetHelpNavigator;
-            return new HelpNavigator(objGetHelpNavigator);
+            return new HelpNavigator(retObjectGetHelpNavigator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetHelpNavigator != null ? retObjectGetHelpNavigator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetHelpNavigator != null ? retObjectGetHelpNavigator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -480,10 +479,9 @@ public class HelpProvider extends system.componentmodel.Component  {
         java.lang.Object retObjectTag = null;
         try {
             retObjectTag = classInstance.Get("Tag");
-            JCObject val = (JCObject)retObjectTag;
-            return new NetObject(val);
+            return new NetObject(retObjectTag);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTag != null ? retObjectTag.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTag != null ? retObjectTag.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

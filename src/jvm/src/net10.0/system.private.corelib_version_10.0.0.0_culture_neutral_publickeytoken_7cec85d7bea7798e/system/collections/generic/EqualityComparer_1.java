@@ -38,6 +38,8 @@ import org.mases.jcobridge.netreflection.*;
 import java.util.ArrayList;
 
 // Import section
+import system.Func_3;
+import system.Func_2;
 
 
 /**
@@ -223,6 +225,15 @@ public class EqualityComparer_1<T extends IJCOBridgeReflected> extends NetObject
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
+    }
+
+    @SuppressWarnings("unchecked")
+    public static <T extends IJCOBridgeReflected> EqualityComparer_1<T> Create(java.lang.Class<T> typeArgumentT, Func_3 equals, Func_2 getHashCode) throws Throwable {
+        java.lang.Class<?>[] typeArguments = new java.lang.Class<?>[] { typeArgumentT };
+        java.lang.Object handle = invokeOnClosedType(className, assemblyFullName, assemblyShortName, typeArguments, "Create", equals == null ? null : equals.getJCOInstance(), getHashCode == null ? null : getHashCode.getJCOInstance());
+        EqualityComparer_1<T> result = new EqualityComparer_1<T>(handle);
+        result.setGenericArgumentClasses(typeArguments);
+        return result;
     }
 
     /**

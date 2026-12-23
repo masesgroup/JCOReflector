@@ -269,10 +269,9 @@ public class ReplicationOperation extends NetObject  {
         java.lang.Object retObjectTimeEnqueued = null;
         try {
             retObjectTimeEnqueued = classInstance.Get("TimeEnqueued");
-            JCObject val = (JCObject)retObjectTimeEnqueued;
-            return new DateTime(val);
+            return new DateTime(retObjectTimeEnqueued);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTimeEnqueued != null ? retObjectTimeEnqueued.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTimeEnqueued != null ? retObjectTimeEnqueued.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -291,10 +290,9 @@ public class ReplicationOperation extends NetObject  {
         java.lang.Object retObjectOperationType = null;
         try {
             retObjectOperationType = classInstance.Get("OperationType");
-            JCObject val = (JCObject)retObjectOperationType;
-            return new ReplicationOperationType(val);
+            return new ReplicationOperationType(retObjectOperationType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOperationType != null ? retObjectOperationType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOperationType != null ? retObjectOperationType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

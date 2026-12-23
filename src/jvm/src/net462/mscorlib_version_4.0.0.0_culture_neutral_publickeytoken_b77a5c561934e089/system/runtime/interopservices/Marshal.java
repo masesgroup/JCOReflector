@@ -52,7 +52,6 @@ import system.runtime.interopservices.comtypes.ITypeInfoImplementation;
 import system.runtime.interopservices.UCOMITypeInfo;
 import system.runtime.interopservices.UCOMITypeInfoImplementation;
 import system.threading.Thread;
-import system.Single;
 
 
 /**
@@ -1254,10 +1253,9 @@ public class Marshal extends NetObject  {
         java.lang.Object retObjectGetExceptionForHR = null;
         try {
             retObjectGetExceptionForHR = classType.Invoke("GetExceptionForHR", errorCode);
-            JCObject objGetExceptionForHR = (JCObject)retObjectGetExceptionForHR;
-            return new NetException(objGetExceptionForHR);
+            return new NetException(retObjectGetExceptionForHR);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetExceptionForHR != null ? retObjectGetExceptionForHR.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetExceptionForHR != null ? retObjectGetExceptionForHR.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1277,10 +1275,9 @@ public class Marshal extends NetObject  {
         java.lang.Object retObjectGenerateGuidForType = null;
         try {
             retObjectGenerateGuidForType = classType.Invoke("GenerateGuidForType", type == null ? null : type.getJCOInstance());
-            JCObject objGenerateGuidForType = (JCObject)retObjectGenerateGuidForType;
-            return new Guid(objGenerateGuidForType);
+            return new Guid(retObjectGenerateGuidForType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGenerateGuidForType != null ? retObjectGenerateGuidForType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGenerateGuidForType != null ? retObjectGenerateGuidForType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1300,10 +1297,9 @@ public class Marshal extends NetObject  {
         java.lang.Object retObjectGetTypeLibGuid = null;
         try {
             retObjectGetTypeLibGuid = classType.Invoke("GetTypeLibGuid", typelib == null ? null : typelib.getJCOInstance());
-            JCObject objGetTypeLibGuid = (JCObject)retObjectGetTypeLibGuid;
-            return new Guid(objGetTypeLibGuid);
+            return new Guid(retObjectGetTypeLibGuid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTypeLibGuid != null ? retObjectGetTypeLibGuid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTypeLibGuid != null ? retObjectGetTypeLibGuid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1323,10 +1319,9 @@ public class Marshal extends NetObject  {
         java.lang.Object retObjectGetTypeLibGuid = null;
         try {
             retObjectGetTypeLibGuid = classType.Invoke("GetTypeLibGuid", pTLB == null ? null : pTLB.getJCOInstance());
-            JCObject objGetTypeLibGuid = (JCObject)retObjectGetTypeLibGuid;
-            return new Guid(objGetTypeLibGuid);
+            return new Guid(retObjectGetTypeLibGuid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTypeLibGuid != null ? retObjectGetTypeLibGuid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTypeLibGuid != null ? retObjectGetTypeLibGuid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1348,10 +1343,9 @@ public class Marshal extends NetObject  {
         java.lang.Object retObjectGetTypeLibGuidForAssembly = null;
         try {
             retObjectGetTypeLibGuidForAssembly = classType.Invoke("GetTypeLibGuidForAssembly", asm == null ? null : asm.getJCOInstance());
-            JCObject objGetTypeLibGuidForAssembly = (JCObject)retObjectGetTypeLibGuidForAssembly;
-            return new Guid(objGetTypeLibGuidForAssembly);
+            return new Guid(retObjectGetTypeLibGuidForAssembly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTypeLibGuidForAssembly != null ? retObjectGetTypeLibGuidForAssembly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTypeLibGuidForAssembly != null ? retObjectGetTypeLibGuidForAssembly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1371,10 +1365,9 @@ public class Marshal extends NetObject  {
         java.lang.Object retObjectBindToMoniker = null;
         try {
             retObjectBindToMoniker = classType.Invoke("BindToMoniker", monikerName);
-            JCObject objBindToMoniker = (JCObject)retObjectBindToMoniker;
-            return new NetObject(objBindToMoniker);
+            return new NetObject(retObjectBindToMoniker);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBindToMoniker != null ? retObjectBindToMoniker.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBindToMoniker != null ? retObjectBindToMoniker.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1403,10 +1396,9 @@ public class Marshal extends NetObject  {
         java.lang.Object retObjectCreateWrapperOfType = null;
         try {
             retObjectCreateWrapperOfType = classType.Invoke("CreateWrapperOfType", o == null ? null : o.getJCOInstance(), t == null ? null : t.getJCOInstance());
-            JCObject objCreateWrapperOfType = (JCObject)retObjectCreateWrapperOfType;
-            return new NetObject(objCreateWrapperOfType);
+            return new NetObject(retObjectCreateWrapperOfType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateWrapperOfType != null ? retObjectCreateWrapperOfType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateWrapperOfType != null ? retObjectCreateWrapperOfType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1426,10 +1418,9 @@ public class Marshal extends NetObject  {
         java.lang.Object retObjectGetActiveObject = null;
         try {
             retObjectGetActiveObject = classType.Invoke("GetActiveObject", progID);
-            JCObject objGetActiveObject = (JCObject)retObjectGetActiveObject;
-            return new NetObject(objGetActiveObject);
+            return new NetObject(retObjectGetActiveObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetActiveObject != null ? retObjectGetActiveObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetActiveObject != null ? retObjectGetActiveObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1455,10 +1446,9 @@ public class Marshal extends NetObject  {
         java.lang.Object retObjectGetComObjectData = null;
         try {
             retObjectGetComObjectData = classType.Invoke("GetComObjectData", obj == null ? null : obj.getJCOInstance(), key == null ? null : key.getJCOInstance());
-            JCObject objGetComObjectData = (JCObject)retObjectGetComObjectData;
-            return new NetObject(objGetComObjectData);
+            return new NetObject(retObjectGetComObjectData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetComObjectData != null ? retObjectGetComObjectData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetComObjectData != null ? retObjectGetComObjectData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1480,10 +1470,9 @@ public class Marshal extends NetObject  {
         java.lang.Object retObjectGetMethodInfoForComSlot = null;
         try {
             retObjectGetMethodInfoForComSlot = classType.Invoke("GetMethodInfoForComSlot", t == null ? null : t.getJCOInstance(), slot, memberType.getJCRefOut());
-            JCObject objGetMethodInfoForComSlot = (JCObject)retObjectGetMethodInfoForComSlot;
-            return new MemberInfo(objGetMethodInfoForComSlot);
+            return new MemberInfo(retObjectGetMethodInfoForComSlot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMethodInfoForComSlot != null ? retObjectGetMethodInfoForComSlot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMethodInfoForComSlot != null ? retObjectGetMethodInfoForComSlot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1627,10 +1616,9 @@ public class Marshal extends NetObject  {
         java.lang.Object retObjectGetThreadFromFiberCookie = null;
         try {
             retObjectGetThreadFromFiberCookie = classType.Invoke("GetThreadFromFiberCookie", cookie);
-            JCObject objGetThreadFromFiberCookie = (JCObject)retObjectGetThreadFromFiberCookie;
-            return new Thread(objGetThreadFromFiberCookie);
+            return new Thread(retObjectGetThreadFromFiberCookie);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetThreadFromFiberCookie != null ? retObjectGetThreadFromFiberCookie.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetThreadFromFiberCookie != null ? retObjectGetThreadFromFiberCookie.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1650,10 +1638,9 @@ public class Marshal extends NetObject  {
         java.lang.Object retObjectGetTypeFromCLSID = null;
         try {
             retObjectGetTypeFromCLSID = classType.Invoke("GetTypeFromCLSID", clsid == null ? null : clsid.getJCOInstance());
-            JCObject objGetTypeFromCLSID = (JCObject)retObjectGetTypeFromCLSID;
-            return new NetType(objGetTypeFromCLSID);
+            return new NetType(retObjectGetTypeFromCLSID);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTypeFromCLSID != null ? retObjectGetTypeFromCLSID.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTypeFromCLSID != null ? retObjectGetTypeFromCLSID.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

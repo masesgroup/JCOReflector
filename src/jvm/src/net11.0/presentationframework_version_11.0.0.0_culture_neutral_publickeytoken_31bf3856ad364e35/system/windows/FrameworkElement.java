@@ -386,10 +386,9 @@ public class FrameworkElement extends system.windows.UIElement  {
         java.lang.Object retObjectFindName = null;
         try {
             retObjectFindName = classInstance.Invoke("FindName", name);
-            JCObject objFindName = (JCObject)retObjectFindName;
-            return new NetObject(objFindName);
+            return new NetObject(retObjectFindName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindName != null ? retObjectFindName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindName != null ? retObjectFindName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -428,10 +427,9 @@ public class FrameworkElement extends system.windows.UIElement  {
         java.lang.Object retObjectFindResource = null;
         try {
             retObjectFindResource = classInstance.Invoke("FindResource", resourceKey == null ? null : resourceKey.getJCOInstance());
-            JCObject objFindResource = (JCObject)retObjectFindResource;
-            return new NetObject(objFindResource);
+            return new NetObject(retObjectFindResource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindResource != null ? retObjectFindResource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindResource != null ? retObjectFindResource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -469,10 +467,9 @@ public class FrameworkElement extends system.windows.UIElement  {
         java.lang.Object retObjectTryFindResource = null;
         try {
             retObjectTryFindResource = classInstance.Invoke("TryFindResource", resourceKey == null ? null : resourceKey.getJCOInstance());
-            JCObject objTryFindResource = (JCObject)retObjectTryFindResource;
-            return new NetObject(objTryFindResource);
+            return new NetObject(retObjectTryFindResource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTryFindResource != null ? retObjectTryFindResource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTryFindResource != null ? retObjectTryFindResource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -500,10 +497,9 @@ public class FrameworkElement extends system.windows.UIElement  {
         java.lang.Object retObjectGetBindingExpression = null;
         try {
             retObjectGetBindingExpression = classInstance.Invoke("GetBindingExpression", dp == null ? null : dp.getJCOInstance());
-            JCObject objGetBindingExpression = (JCObject)retObjectGetBindingExpression;
-            return new BindingExpression(objGetBindingExpression);
+            return new BindingExpression(retObjectGetBindingExpression);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBindingExpression != null ? retObjectGetBindingExpression.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBindingExpression != null ? retObjectGetBindingExpression.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -540,10 +536,9 @@ public class FrameworkElement extends system.windows.UIElement  {
         java.lang.Object retObjectSetBinding = null;
         try {
             retObjectSetBinding = classInstance.Invoke("SetBinding", dp == null ? null : dp.getJCOInstance(), path);
-            JCObject objSetBinding = (JCObject)retObjectSetBinding;
-            return new BindingExpression(objSetBinding);
+            return new BindingExpression(retObjectSetBinding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSetBinding != null ? retObjectSetBinding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSetBinding != null ? retObjectSetBinding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -573,10 +568,9 @@ public class FrameworkElement extends system.windows.UIElement  {
         java.lang.Object retObjectSetBinding = null;
         try {
             retObjectSetBinding = classInstance.Invoke("SetBinding", dp == null ? null : dp.getJCOInstance(), binding == null ? null : binding.getJCOInstance());
-            JCObject objSetBinding = (JCObject)retObjectSetBinding;
-            return new BindingExpressionBase(objSetBinding);
+            return new BindingExpressionBase(retObjectSetBinding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSetBinding != null ? retObjectSetBinding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSetBinding != null ? retObjectSetBinding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -602,10 +596,9 @@ public class FrameworkElement extends system.windows.UIElement  {
         java.lang.Object retObjectPredictFocus = null;
         try {
             retObjectPredictFocus = classInstance.Invoke("PredictFocus", direction == null ? null : direction.getJCOInstance());
-            JCObject objPredictFocus = (JCObject)retObjectPredictFocus;
-            return new DependencyObject(objPredictFocus);
+            return new DependencyObject(retObjectPredictFocus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPredictFocus != null ? retObjectPredictFocus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPredictFocus != null ? retObjectPredictFocus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -634,10 +627,9 @@ public class FrameworkElement extends system.windows.UIElement  {
         java.lang.Object retObjectGetFlowDirection = null;
         try {
             retObjectGetFlowDirection = classType.Invoke("GetFlowDirection", element == null ? null : element.getJCOInstance());
-            JCObject objGetFlowDirection = (JCObject)retObjectGetFlowDirection;
-            return new FlowDirection(objGetFlowDirection);
+            return new FlowDirection(retObjectGetFlowDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFlowDirection != null ? retObjectGetFlowDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFlowDirection != null ? retObjectGetFlowDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1815,10 +1807,9 @@ public class FrameworkElement extends system.windows.UIElement  {
         java.lang.Object retObjectDataContext = null;
         try {
             retObjectDataContext = classInstance.Get("DataContext");
-            JCObject val = (JCObject)retObjectDataContext;
-            return new NetObject(val);
+            return new NetObject(retObjectDataContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataContext != null ? retObjectDataContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataContext != null ? retObjectDataContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1871,10 +1862,9 @@ public class FrameworkElement extends system.windows.UIElement  {
         java.lang.Object retObjectTag = null;
         try {
             retObjectTag = classInstance.Get("Tag");
-            JCObject val = (JCObject)retObjectTag;
-            return new NetObject(val);
+            return new NetObject(retObjectTag);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTag != null ? retObjectTag.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTag != null ? retObjectTag.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1927,10 +1917,9 @@ public class FrameworkElement extends system.windows.UIElement  {
         java.lang.Object retObjectToolTip = null;
         try {
             retObjectToolTip = classInstance.Get("ToolTip");
-            JCObject val = (JCObject)retObjectToolTip;
-            return new NetObject(val);
+            return new NetObject(retObjectToolTip);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToolTip != null ? retObjectToolTip.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToolTip != null ? retObjectToolTip.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2038,10 +2027,9 @@ public class FrameworkElement extends system.windows.UIElement  {
         java.lang.Object retObjectContextMenu = null;
         try {
             retObjectContextMenu = classInstance.Get("ContextMenu");
-            JCObject val = (JCObject)retObjectContextMenu;
-            return new ContextMenu(val);
+            return new ContextMenu(retObjectContextMenu);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextMenu != null ? retObjectContextMenu.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextMenu != null ? retObjectContextMenu.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2094,10 +2082,9 @@ public class FrameworkElement extends system.windows.UIElement  {
         java.lang.Object retObjectBindingGroup = null;
         try {
             retObjectBindingGroup = classInstance.Get("BindingGroup");
-            JCObject val = (JCObject)retObjectBindingGroup;
-            return new BindingGroup(val);
+            return new BindingGroup(retObjectBindingGroup);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBindingGroup != null ? retObjectBindingGroup.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBindingGroup != null ? retObjectBindingGroup.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2142,10 +2129,9 @@ public class FrameworkElement extends system.windows.UIElement  {
         java.lang.Object retObjectParent = null;
         try {
             retObjectParent = classInstance.Get("Parent");
-            JCObject val = (JCObject)retObjectParent;
-            return new DependencyObject(val);
+            return new DependencyObject(retObjectParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2164,10 +2150,9 @@ public class FrameworkElement extends system.windows.UIElement  {
         java.lang.Object retObjectTemplatedParent = null;
         try {
             retObjectTemplatedParent = classInstance.Get("TemplatedParent");
-            JCObject val = (JCObject)retObjectTemplatedParent;
-            return new DependencyObject(val);
+            return new DependencyObject(retObjectTemplatedParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTemplatedParent != null ? retObjectTemplatedParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTemplatedParent != null ? retObjectTemplatedParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2186,10 +2171,9 @@ public class FrameworkElement extends system.windows.UIElement  {
         java.lang.Object retObjectFlowDirection = null;
         try {
             retObjectFlowDirection = classInstance.Get("FlowDirection");
-            JCObject val = (JCObject)retObjectFlowDirection;
-            return new FlowDirection(val);
+            return new FlowDirection(retObjectFlowDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlowDirection != null ? retObjectFlowDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlowDirection != null ? retObjectFlowDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2242,10 +2226,9 @@ public class FrameworkElement extends system.windows.UIElement  {
         java.lang.Object retObjectHorizontalAlignment = null;
         try {
             retObjectHorizontalAlignment = classInstance.Get("HorizontalAlignment");
-            JCObject val = (JCObject)retObjectHorizontalAlignment;
-            return new HorizontalAlignment(val);
+            return new HorizontalAlignment(retObjectHorizontalAlignment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHorizontalAlignment != null ? retObjectHorizontalAlignment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHorizontalAlignment != null ? retObjectHorizontalAlignment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2298,10 +2281,9 @@ public class FrameworkElement extends system.windows.UIElement  {
         java.lang.Object retObjectCursor = null;
         try {
             retObjectCursor = classInstance.Get("Cursor");
-            JCObject val = (JCObject)retObjectCursor;
-            return new Cursor(val);
+            return new Cursor(retObjectCursor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCursor != null ? retObjectCursor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCursor != null ? retObjectCursor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2354,10 +2336,9 @@ public class FrameworkElement extends system.windows.UIElement  {
         java.lang.Object retObjectInputScope = null;
         try {
             retObjectInputScope = classInstance.Get("InputScope");
-            JCObject val = (JCObject)retObjectInputScope;
-            return new InputScope(val);
+            return new InputScope(retObjectInputScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInputScope != null ? retObjectInputScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInputScope != null ? retObjectInputScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2410,10 +2391,9 @@ public class FrameworkElement extends system.windows.UIElement  {
         java.lang.Object retObjectLanguage = null;
         try {
             retObjectLanguage = classInstance.Get("Language");
-            JCObject val = (JCObject)retObjectLanguage;
-            return new XmlLanguage(val);
+            return new XmlLanguage(retObjectLanguage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLanguage != null ? retObjectLanguage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLanguage != null ? retObjectLanguage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2466,10 +2446,9 @@ public class FrameworkElement extends system.windows.UIElement  {
         java.lang.Object retObjectLayoutTransform = null;
         try {
             retObjectLayoutTransform = classInstance.Get("LayoutTransform");
-            JCObject val = (JCObject)retObjectLayoutTransform;
-            return new Transform(val);
+            return new Transform(retObjectLayoutTransform);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLayoutTransform != null ? retObjectLayoutTransform.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLayoutTransform != null ? retObjectLayoutTransform.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2525,10 +2504,9 @@ public class FrameworkElement extends system.windows.UIElement  {
         java.lang.Object retObjectResources = null;
         try {
             retObjectResources = classInstance.Get("Resources");
-            JCObject val = (JCObject)retObjectResources;
-            return new ResourceDictionary(val);
+            return new ResourceDictionary(retObjectResources);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResources != null ? retObjectResources.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResources != null ? retObjectResources.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2588,10 +2566,9 @@ public class FrameworkElement extends system.windows.UIElement  {
         java.lang.Object retObjectFocusVisualStyle = null;
         try {
             retObjectFocusVisualStyle = classInstance.Get("FocusVisualStyle");
-            JCObject val = (JCObject)retObjectFocusVisualStyle;
-            return new Style(val);
+            return new Style(retObjectFocusVisualStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFocusVisualStyle != null ? retObjectFocusVisualStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFocusVisualStyle != null ? retObjectFocusVisualStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2636,10 +2613,9 @@ public class FrameworkElement extends system.windows.UIElement  {
         java.lang.Object retObjectStyle = null;
         try {
             retObjectStyle = classInstance.Get("Style");
-            JCObject val = (JCObject)retObjectStyle;
-            return new Style(val);
+            return new Style(retObjectStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStyle != null ? retObjectStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStyle != null ? retObjectStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2692,10 +2668,9 @@ public class FrameworkElement extends system.windows.UIElement  {
         java.lang.Object retObjectMargin = null;
         try {
             retObjectMargin = classInstance.Get("Margin");
-            JCObject val = (JCObject)retObjectMargin;
-            return new Thickness(val);
+            return new Thickness(retObjectMargin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMargin != null ? retObjectMargin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMargin != null ? retObjectMargin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2746,10 +2721,9 @@ public class FrameworkElement extends system.windows.UIElement  {
         java.lang.Object retObjectTriggers = null;
         try {
             retObjectTriggers = classInstance.Get("Triggers");
-            JCObject val = (JCObject)retObjectTriggers;
-            return new TriggerCollection(val);
+            return new TriggerCollection(retObjectTriggers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTriggers != null ? retObjectTriggers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTriggers != null ? retObjectTriggers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2776,10 +2750,9 @@ public class FrameworkElement extends system.windows.UIElement  {
         java.lang.Object retObjectVerticalAlignment = null;
         try {
             retObjectVerticalAlignment = classInstance.Get("VerticalAlignment");
-            JCObject val = (JCObject)retObjectVerticalAlignment;
-            return new VerticalAlignment(val);
+            return new VerticalAlignment(retObjectVerticalAlignment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerticalAlignment != null ? retObjectVerticalAlignment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerticalAlignment != null ? retObjectVerticalAlignment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

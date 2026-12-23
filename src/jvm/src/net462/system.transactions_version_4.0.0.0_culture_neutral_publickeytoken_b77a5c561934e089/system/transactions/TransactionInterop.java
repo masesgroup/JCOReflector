@@ -390,10 +390,9 @@ public class TransactionInterop extends NetObject  {
         java.lang.Object retObjectGetDtcTransaction = null;
         try {
             retObjectGetDtcTransaction = classType.Invoke("GetDtcTransaction", transaction == null ? null : transaction.getJCOInstance());
-            JCObject objGetDtcTransaction = (JCObject)retObjectGetDtcTransaction;
-            return new IDtcTransactionImplementation(objGetDtcTransaction);
+            return new IDtcTransactionImplementation(retObjectGetDtcTransaction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDtcTransaction != null ? retObjectGetDtcTransaction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDtcTransaction != null ? retObjectGetDtcTransaction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -440,10 +439,9 @@ public class TransactionInterop extends NetObject  {
         java.lang.Object retObjectGetTransactionFromDtcTransaction = null;
         try {
             retObjectGetTransactionFromDtcTransaction = classType.Invoke("GetTransactionFromDtcTransaction", transactionNative == null ? null : transactionNative.getJCOInstance());
-            JCObject objGetTransactionFromDtcTransaction = (JCObject)retObjectGetTransactionFromDtcTransaction;
-            return new Transaction(objGetTransactionFromDtcTransaction);
+            return new Transaction(retObjectGetTransactionFromDtcTransaction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTransactionFromDtcTransaction != null ? retObjectGetTransactionFromDtcTransaction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTransactionFromDtcTransaction != null ? retObjectGetTransactionFromDtcTransaction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -490,10 +488,9 @@ public class TransactionInterop extends NetObject  {
         java.lang.Object retObjectGetTransactionFromExportCookie = null;
         try {
             retObjectGetTransactionFromExportCookie = classType.Invoke("GetTransactionFromExportCookie", (java.lang.Object)cookie);
-            JCObject objGetTransactionFromExportCookie = (JCObject)retObjectGetTransactionFromExportCookie;
-            return new Transaction(objGetTransactionFromExportCookie);
+            return new Transaction(retObjectGetTransactionFromExportCookie);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTransactionFromExportCookie != null ? retObjectGetTransactionFromExportCookie.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTransactionFromExportCookie != null ? retObjectGetTransactionFromExportCookie.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -540,10 +537,9 @@ public class TransactionInterop extends NetObject  {
         java.lang.Object retObjectGetTransactionFromExportCookie = null;
         try {
             retObjectGetTransactionFromExportCookie = classType.Invoke("GetTransactionFromExportCookie", (java.lang.Object)dupParam0.getJCRefOut());
-            JCObject objGetTransactionFromExportCookie = (JCObject)retObjectGetTransactionFromExportCookie;
-            return new Transaction(objGetTransactionFromExportCookie);
+            return new Transaction(retObjectGetTransactionFromExportCookie);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTransactionFromExportCookie != null ? retObjectGetTransactionFromExportCookie.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTransactionFromExportCookie != null ? retObjectGetTransactionFromExportCookie.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -588,10 +584,9 @@ public class TransactionInterop extends NetObject  {
         java.lang.Object retObjectGetTransactionFromTransmitterPropagationToken = null;
         try {
             retObjectGetTransactionFromTransmitterPropagationToken = classType.Invoke("GetTransactionFromTransmitterPropagationToken", (java.lang.Object)propagationToken);
-            JCObject objGetTransactionFromTransmitterPropagationToken = (JCObject)retObjectGetTransactionFromTransmitterPropagationToken;
-            return new Transaction(objGetTransactionFromTransmitterPropagationToken);
+            return new Transaction(retObjectGetTransactionFromTransmitterPropagationToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTransactionFromTransmitterPropagationToken != null ? retObjectGetTransactionFromTransmitterPropagationToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTransactionFromTransmitterPropagationToken != null ? retObjectGetTransactionFromTransmitterPropagationToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -636,10 +631,9 @@ public class TransactionInterop extends NetObject  {
         java.lang.Object retObjectGetTransactionFromTransmitterPropagationToken = null;
         try {
             retObjectGetTransactionFromTransmitterPropagationToken = classType.Invoke("GetTransactionFromTransmitterPropagationToken", (java.lang.Object)dupParam0.getJCRefOut());
-            JCObject objGetTransactionFromTransmitterPropagationToken = (JCObject)retObjectGetTransactionFromTransmitterPropagationToken;
-            return new Transaction(objGetTransactionFromTransmitterPropagationToken);
+            return new Transaction(retObjectGetTransactionFromTransmitterPropagationToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTransactionFromTransmitterPropagationToken != null ? retObjectGetTransactionFromTransmitterPropagationToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTransactionFromTransmitterPropagationToken != null ? retObjectGetTransactionFromTransmitterPropagationToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

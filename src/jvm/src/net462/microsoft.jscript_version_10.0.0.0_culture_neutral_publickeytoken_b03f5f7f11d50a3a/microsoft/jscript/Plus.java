@@ -199,10 +199,9 @@ public class Plus extends microsoft.jscript.BinaryOp  {
         java.lang.Object retObjectDoOp = null;
         try {
             retObjectDoOp = classType.Invoke("DoOp", v1 == null ? null : v1.getJCOInstance(), v2 == null ? null : v2.getJCOInstance());
-            JCObject objDoOp = (JCObject)retObjectDoOp;
-            return new NetObject(objDoOp);
+            return new NetObject(retObjectDoOp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDoOp != null ? retObjectDoOp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDoOp != null ? retObjectDoOp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -237,10 +236,9 @@ public class Plus extends microsoft.jscript.BinaryOp  {
         java.lang.Object retObjectEvaluatePlus = null;
         try {
             retObjectEvaluatePlus = classInstance.Invoke("EvaluatePlus", v1 == null ? null : v1.getJCOInstance(), v2 == null ? null : v2.getJCOInstance());
-            JCObject objEvaluatePlus = (JCObject)retObjectEvaluatePlus;
-            return new NetObject(objEvaluatePlus);
+            return new NetObject(retObjectEvaluatePlus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEvaluatePlus != null ? retObjectEvaluatePlus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEvaluatePlus != null ? retObjectEvaluatePlus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

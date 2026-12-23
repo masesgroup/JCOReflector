@@ -209,10 +209,9 @@ public class HostElement extends system.configuration.ConfigurationElement  {
         java.lang.Object retObjectBaseAddresses = null;
         try {
             retObjectBaseAddresses = classInstance.Get("BaseAddresses");
-            JCObject val = (JCObject)retObjectBaseAddresses;
-            return new BaseAddressElementCollection(val);
+            return new BaseAddressElementCollection(retObjectBaseAddresses);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBaseAddresses != null ? retObjectBaseAddresses.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBaseAddresses != null ? retObjectBaseAddresses.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -248,10 +247,9 @@ public class HostElement extends system.configuration.ConfigurationElement  {
         java.lang.Object retObjectTimeouts = null;
         try {
             retObjectTimeouts = classInstance.Get("Timeouts");
-            JCObject val = (JCObject)retObjectTimeouts;
-            return new HostTimeoutsElement(val);
+            return new HostTimeoutsElement(retObjectTimeouts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTimeouts != null ? retObjectTimeouts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTimeouts != null ? retObjectTimeouts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

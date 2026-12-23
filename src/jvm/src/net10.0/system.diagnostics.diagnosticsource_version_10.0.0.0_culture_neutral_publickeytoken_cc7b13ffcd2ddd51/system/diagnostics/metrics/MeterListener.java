@@ -196,10 +196,9 @@ public class MeterListener extends NetObject implements AutoCloseable {
         java.lang.Object retObjectDisableMeasurementEvents = null;
         try {
             retObjectDisableMeasurementEvents = classInstance.Invoke("DisableMeasurementEvents", instrument == null ? null : instrument.getJCOInstance());
-            JCObject objDisableMeasurementEvents = (JCObject)retObjectDisableMeasurementEvents;
-            return new NetObject(objDisableMeasurementEvents);
+            return new NetObject(retObjectDisableMeasurementEvents);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisableMeasurementEvents != null ? retObjectDisableMeasurementEvents.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisableMeasurementEvents != null ? retObjectDisableMeasurementEvents.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

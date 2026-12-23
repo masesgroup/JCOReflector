@@ -209,10 +209,9 @@ public class ProfileElement extends system.servicemodel.activities.tracking.conf
         java.lang.Object retObjectImplementationVisibility = null;
         try {
             retObjectImplementationVisibility = classInstance.Get("ImplementationVisibility");
-            JCObject val = (JCObject)retObjectImplementationVisibility;
-            return new ImplementationVisibility(val);
+            return new ImplementationVisibility(retObjectImplementationVisibility);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImplementationVisibility != null ? retObjectImplementationVisibility.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImplementationVisibility != null ? retObjectImplementationVisibility.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -283,10 +282,9 @@ public class ProfileElement extends system.servicemodel.activities.tracking.conf
         java.lang.Object retObjectWorkflows = null;
         try {
             retObjectWorkflows = classInstance.Get("Workflows");
-            JCObject val = (JCObject)retObjectWorkflows;
-            return new ProfileWorkflowElementCollection(val);
+            return new ProfileWorkflowElementCollection(retObjectWorkflows);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWorkflows != null ? retObjectWorkflows.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWorkflows != null ? retObjectWorkflows.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

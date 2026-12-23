@@ -225,10 +225,9 @@ public class WebSocketCreationOptions extends NetObject  {
         java.lang.Object retObjectDangerousDeflateOptions = null;
         try {
             retObjectDangerousDeflateOptions = classInstance.Get("DangerousDeflateOptions");
-            JCObject val = (JCObject)retObjectDangerousDeflateOptions;
-            return new WebSocketDeflateOptions(val);
+            return new WebSocketDeflateOptions(retObjectDangerousDeflateOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDangerousDeflateOptions != null ? retObjectDangerousDeflateOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDangerousDeflateOptions != null ? retObjectDangerousDeflateOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -314,10 +313,9 @@ public class WebSocketCreationOptions extends NetObject  {
         java.lang.Object retObjectKeepAliveInterval = null;
         try {
             retObjectKeepAliveInterval = classInstance.Get("KeepAliveInterval");
-            JCObject val = (JCObject)retObjectKeepAliveInterval;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectKeepAliveInterval);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeepAliveInterval != null ? retObjectKeepAliveInterval.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeepAliveInterval != null ? retObjectKeepAliveInterval.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -361,10 +359,9 @@ public class WebSocketCreationOptions extends NetObject  {
         java.lang.Object retObjectKeepAliveTimeout = null;
         try {
             retObjectKeepAliveTimeout = classInstance.Get("KeepAliveTimeout");
-            JCObject val = (JCObject)retObjectKeepAliveTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectKeepAliveTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeepAliveTimeout != null ? retObjectKeepAliveTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeepAliveTimeout != null ? retObjectKeepAliveTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

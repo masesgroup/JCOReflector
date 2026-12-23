@@ -198,10 +198,9 @@ public class ToolLocationHelper extends NetObject  {
         java.lang.Object retObjectGetPlatformExtensionSDKLocations = null;
         try {
             retObjectGetPlatformExtensionSDKLocations = classType.Invoke("GetPlatformExtensionSDKLocations", targetPlatformIdentifier, targetPlatformVersion == null ? null : targetPlatformVersion.getJCOInstance());
-            JCObject objGetPlatformExtensionSDKLocations = (JCObject)retObjectGetPlatformExtensionSDKLocations;
-            return new IDictionary_2Implementation(objGetPlatformExtensionSDKLocations);
+            return new IDictionary_2Implementation(retObjectGetPlatformExtensionSDKLocations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPlatformExtensionSDKLocations != null ? retObjectGetPlatformExtensionSDKLocations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPlatformExtensionSDKLocations != null ? retObjectGetPlatformExtensionSDKLocations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -241,10 +240,9 @@ public class ToolLocationHelper extends NetObject  {
         java.lang.Object retObjectGetPlatformExtensionSDKLocations = null;
         try {
             retObjectGetPlatformExtensionSDKLocations = classType.Invoke("GetPlatformExtensionSDKLocations", diskRoots, registryRoot, targetPlatformIdentifier, targetPlatformVersion == null ? null : targetPlatformVersion.getJCOInstance());
-            JCObject objGetPlatformExtensionSDKLocations = (JCObject)retObjectGetPlatformExtensionSDKLocations;
-            return new IDictionary_2Implementation(objGetPlatformExtensionSDKLocations);
+            return new IDictionary_2Implementation(retObjectGetPlatformExtensionSDKLocations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPlatformExtensionSDKLocations != null ? retObjectGetPlatformExtensionSDKLocations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPlatformExtensionSDKLocations != null ? retObjectGetPlatformExtensionSDKLocations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -284,10 +282,9 @@ public class ToolLocationHelper extends NetObject  {
         java.lang.Object retObjectGetPlatformExtensionSDKLocations = null;
         try {
             retObjectGetPlatformExtensionSDKLocations = classType.Invoke("GetPlatformExtensionSDKLocations", dupParam0.getJCRefOut(), dupParam1, dupParam2, dupParam3 == null ? null : dupParam3.getJCOInstance());
-            JCObject objGetPlatformExtensionSDKLocations = (JCObject)retObjectGetPlatformExtensionSDKLocations;
-            return new IDictionary_2Implementation(objGetPlatformExtensionSDKLocations);
+            return new IDictionary_2Implementation(retObjectGetPlatformExtensionSDKLocations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPlatformExtensionSDKLocations != null ? retObjectGetPlatformExtensionSDKLocations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPlatformExtensionSDKLocations != null ? retObjectGetPlatformExtensionSDKLocations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -325,10 +322,9 @@ public class ToolLocationHelper extends NetObject  {
         java.lang.Object retObjectGetAssemblyFoldersExInfo = null;
         try {
             retObjectGetAssemblyFoldersExInfo = classType.Invoke("GetAssemblyFoldersExInfo", registryRoot, targetFrameworkVersion, registryKeySuffix, osVersion, platform, targetProcessorArchitecture == null ? null : targetProcessorArchitecture.getJCOInstance());
-            JCObject objGetAssemblyFoldersExInfo = (JCObject)retObjectGetAssemblyFoldersExInfo;
-            return new IList_1Implementation(objGetAssemblyFoldersExInfo);
+            return new IList_1Implementation(retObjectGetAssemblyFoldersExInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAssemblyFoldersExInfo != null ? retObjectGetAssemblyFoldersExInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAssemblyFoldersExInfo != null ? retObjectGetAssemblyFoldersExInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -362,10 +358,9 @@ public class ToolLocationHelper extends NetObject  {
         java.lang.Object retObjectGetTargetPlatformSdks = null;
         try {
             retObjectGetTargetPlatformSdks = classType.Invoke("GetTargetPlatformSdks");
-            JCObject objGetTargetPlatformSdks = (JCObject)retObjectGetTargetPlatformSdks;
-            return new IList_1Implementation(objGetTargetPlatformSdks);
+            return new IList_1Implementation(retObjectGetTargetPlatformSdks);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTargetPlatformSdks != null ? retObjectGetTargetPlatformSdks.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTargetPlatformSdks != null ? retObjectGetTargetPlatformSdks.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -400,10 +395,9 @@ public class ToolLocationHelper extends NetObject  {
         java.lang.Object retObjectGetTargetPlatformSdks = null;
         try {
             retObjectGetTargetPlatformSdks = classType.Invoke("GetTargetPlatformSdks", diskRoots, registryRoot);
-            JCObject objGetTargetPlatformSdks = (JCObject)retObjectGetTargetPlatformSdks;
-            return new IList_1Implementation(objGetTargetPlatformSdks);
+            return new IList_1Implementation(retObjectGetTargetPlatformSdks);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTargetPlatformSdks != null ? retObjectGetTargetPlatformSdks.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTargetPlatformSdks != null ? retObjectGetTargetPlatformSdks.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -438,10 +432,9 @@ public class ToolLocationHelper extends NetObject  {
         java.lang.Object retObjectGetTargetPlatformSdks = null;
         try {
             retObjectGetTargetPlatformSdks = classType.Invoke("GetTargetPlatformSdks", dupParam0.getJCRefOut(), dupParam1);
-            JCObject objGetTargetPlatformSdks = (JCObject)retObjectGetTargetPlatformSdks;
-            return new IList_1Implementation(objGetTargetPlatformSdks);
+            return new IList_1Implementation(retObjectGetTargetPlatformSdks);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTargetPlatformSdks != null ? retObjectGetTargetPlatformSdks.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTargetPlatformSdks != null ? retObjectGetTargetPlatformSdks.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -473,10 +466,9 @@ public class ToolLocationHelper extends NetObject  {
         java.lang.Object retObjectGetPathToReferenceAssemblies = null;
         try {
             retObjectGetPathToReferenceAssemblies = classType.Invoke("GetPathToReferenceAssemblies", frameworkName == null ? null : frameworkName.getJCOInstance());
-            JCObject objGetPathToReferenceAssemblies = (JCObject)retObjectGetPathToReferenceAssemblies;
-            return new IList_1Implementation(objGetPathToReferenceAssemblies);
+            return new IList_1Implementation(retObjectGetPathToReferenceAssemblies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPathToReferenceAssemblies != null ? retObjectGetPathToReferenceAssemblies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPathToReferenceAssemblies != null ? retObjectGetPathToReferenceAssemblies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -515,10 +507,9 @@ public class ToolLocationHelper extends NetObject  {
         java.lang.Object retObjectGetPathToReferenceAssemblies = null;
         try {
             retObjectGetPathToReferenceAssemblies = classType.Invoke("GetPathToReferenceAssemblies", targetFrameworkRootPath, frameworkName == null ? null : frameworkName.getJCOInstance());
-            JCObject objGetPathToReferenceAssemblies = (JCObject)retObjectGetPathToReferenceAssemblies;
-            return new IList_1Implementation(objGetPathToReferenceAssemblies);
+            return new IList_1Implementation(retObjectGetPathToReferenceAssemblies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPathToReferenceAssemblies != null ? retObjectGetPathToReferenceAssemblies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPathToReferenceAssemblies != null ? retObjectGetPathToReferenceAssemblies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -555,10 +546,9 @@ public class ToolLocationHelper extends NetObject  {
         java.lang.Object retObjectGetPathToReferenceAssemblies = null;
         try {
             retObjectGetPathToReferenceAssemblies = classType.Invoke("GetPathToReferenceAssemblies", targetFrameworkIdentifier, targetFrameworkVersion, targetFrameworkProfile);
-            JCObject objGetPathToReferenceAssemblies = (JCObject)retObjectGetPathToReferenceAssemblies;
-            return new IList_1Implementation(objGetPathToReferenceAssemblies);
+            return new IList_1Implementation(retObjectGetPathToReferenceAssemblies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPathToReferenceAssemblies != null ? retObjectGetPathToReferenceAssemblies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPathToReferenceAssemblies != null ? retObjectGetPathToReferenceAssemblies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -587,10 +577,9 @@ public class ToolLocationHelper extends NetObject  {
         java.lang.Object retObjectGetSDKDesignTimeFolders = null;
         try {
             retObjectGetSDKDesignTimeFolders = classType.Invoke("GetSDKDesignTimeFolders", sdkRoot);
-            JCObject objGetSDKDesignTimeFolders = (JCObject)retObjectGetSDKDesignTimeFolders;
-            return new IList_1Implementation(objGetSDKDesignTimeFolders);
+            return new IList_1Implementation(retObjectGetSDKDesignTimeFolders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSDKDesignTimeFolders != null ? retObjectGetSDKDesignTimeFolders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSDKDesignTimeFolders != null ? retObjectGetSDKDesignTimeFolders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -622,10 +611,9 @@ public class ToolLocationHelper extends NetObject  {
         java.lang.Object retObjectGetSDKDesignTimeFolders = null;
         try {
             retObjectGetSDKDesignTimeFolders = classType.Invoke("GetSDKDesignTimeFolders", sdkRoot, targetConfiguration, targetArchitecture);
-            JCObject objGetSDKDesignTimeFolders = (JCObject)retObjectGetSDKDesignTimeFolders;
-            return new IList_1Implementation(objGetSDKDesignTimeFolders);
+            return new IList_1Implementation(retObjectGetSDKDesignTimeFolders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSDKDesignTimeFolders != null ? retObjectGetSDKDesignTimeFolders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSDKDesignTimeFolders != null ? retObjectGetSDKDesignTimeFolders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -654,10 +642,9 @@ public class ToolLocationHelper extends NetObject  {
         java.lang.Object retObjectGetSDKRedistFolders = null;
         try {
             retObjectGetSDKRedistFolders = classType.Invoke("GetSDKRedistFolders", sdkRoot);
-            JCObject objGetSDKRedistFolders = (JCObject)retObjectGetSDKRedistFolders;
-            return new IList_1Implementation(objGetSDKRedistFolders);
+            return new IList_1Implementation(retObjectGetSDKRedistFolders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSDKRedistFolders != null ? retObjectGetSDKRedistFolders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSDKRedistFolders != null ? retObjectGetSDKRedistFolders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -689,10 +676,9 @@ public class ToolLocationHelper extends NetObject  {
         java.lang.Object retObjectGetSDKRedistFolders = null;
         try {
             retObjectGetSDKRedistFolders = classType.Invoke("GetSDKRedistFolders", sdkRoot, targetConfiguration, targetArchitecture);
-            JCObject objGetSDKRedistFolders = (JCObject)retObjectGetSDKRedistFolders;
-            return new IList_1Implementation(objGetSDKRedistFolders);
+            return new IList_1Implementation(retObjectGetSDKRedistFolders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSDKRedistFolders != null ? retObjectGetSDKRedistFolders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSDKRedistFolders != null ? retObjectGetSDKRedistFolders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -726,10 +712,9 @@ public class ToolLocationHelper extends NetObject  {
         java.lang.Object retObjectGetSDKReferenceFolders = null;
         try {
             retObjectGetSDKReferenceFolders = classType.Invoke("GetSDKReferenceFolders", sdkRoot);
-            JCObject objGetSDKReferenceFolders = (JCObject)retObjectGetSDKReferenceFolders;
-            return new IList_1Implementation(objGetSDKReferenceFolders);
+            return new IList_1Implementation(retObjectGetSDKReferenceFolders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSDKReferenceFolders != null ? retObjectGetSDKReferenceFolders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSDKReferenceFolders != null ? retObjectGetSDKReferenceFolders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -766,10 +751,9 @@ public class ToolLocationHelper extends NetObject  {
         java.lang.Object retObjectGetSDKReferenceFolders = null;
         try {
             retObjectGetSDKReferenceFolders = classType.Invoke("GetSDKReferenceFolders", sdkRoot, targetConfiguration, targetArchitecture);
-            JCObject objGetSDKReferenceFolders = (JCObject)retObjectGetSDKReferenceFolders;
-            return new IList_1Implementation(objGetSDKReferenceFolders);
+            return new IList_1Implementation(retObjectGetSDKReferenceFolders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSDKReferenceFolders != null ? retObjectGetSDKReferenceFolders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSDKReferenceFolders != null ? retObjectGetSDKReferenceFolders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -804,10 +788,9 @@ public class ToolLocationHelper extends NetObject  {
         java.lang.Object retObjectGetSupportedTargetFrameworks = null;
         try {
             retObjectGetSupportedTargetFrameworks = classType.Invoke("GetSupportedTargetFrameworks");
-            JCObject objGetSupportedTargetFrameworks = (JCObject)retObjectGetSupportedTargetFrameworks;
-            return new IList_1Implementation(objGetSupportedTargetFrameworks);
+            return new IList_1Implementation(retObjectGetSupportedTargetFrameworks);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSupportedTargetFrameworks != null ? retObjectGetSupportedTargetFrameworks.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSupportedTargetFrameworks != null ? retObjectGetSupportedTargetFrameworks.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -850,10 +833,9 @@ public class ToolLocationHelper extends NetObject  {
         java.lang.Object retObjectHighestVersionOfTargetFrameworkIdentifier = null;
         try {
             retObjectHighestVersionOfTargetFrameworkIdentifier = classType.Invoke("HighestVersionOfTargetFrameworkIdentifier", targetFrameworkRootDirectory, frameworkIdentifier);
-            JCObject objHighestVersionOfTargetFrameworkIdentifier = (JCObject)retObjectHighestVersionOfTargetFrameworkIdentifier;
-            return new FrameworkName(objHighestVersionOfTargetFrameworkIdentifier);
+            return new FrameworkName(retObjectHighestVersionOfTargetFrameworkIdentifier);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHighestVersionOfTargetFrameworkIdentifier != null ? retObjectHighestVersionOfTargetFrameworkIdentifier.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHighestVersionOfTargetFrameworkIdentifier != null ? retObjectHighestVersionOfTargetFrameworkIdentifier.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

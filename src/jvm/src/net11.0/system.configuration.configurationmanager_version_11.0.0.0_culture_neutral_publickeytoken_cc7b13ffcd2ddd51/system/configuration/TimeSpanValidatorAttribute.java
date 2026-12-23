@@ -326,10 +326,9 @@ public class TimeSpanValidatorAttribute extends system.configuration.Configurati
         java.lang.Object retObjectMaxValue = null;
         try {
             retObjectMaxValue = classInstance.Get("MaxValue");
-            JCObject val = (JCObject)retObjectMaxValue;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectMaxValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaxValue != null ? retObjectMaxValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaxValue != null ? retObjectMaxValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -365,10 +364,9 @@ public class TimeSpanValidatorAttribute extends system.configuration.Configurati
         java.lang.Object retObjectMinValue = null;
         try {
             retObjectMinValue = classInstance.Get("MinValue");
-            JCObject val = (JCObject)retObjectMinValue;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectMinValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinValue != null ? retObjectMinValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinValue != null ? retObjectMinValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

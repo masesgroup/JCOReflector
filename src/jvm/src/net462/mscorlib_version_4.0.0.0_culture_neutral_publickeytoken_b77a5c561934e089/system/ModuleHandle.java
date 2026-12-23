@@ -204,10 +204,9 @@ public class ModuleHandle extends system.ValueType  {
         java.lang.Object retObjectGetRuntimeFieldHandleFromMetadataToken = null;
         try {
             retObjectGetRuntimeFieldHandleFromMetadataToken = classInstance.Invoke("GetRuntimeFieldHandleFromMetadataToken", fieldToken);
-            JCObject objGetRuntimeFieldHandleFromMetadataToken = (JCObject)retObjectGetRuntimeFieldHandleFromMetadataToken;
-            return new RuntimeFieldHandle(objGetRuntimeFieldHandleFromMetadataToken);
+            return new RuntimeFieldHandle(retObjectGetRuntimeFieldHandleFromMetadataToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRuntimeFieldHandleFromMetadataToken != null ? retObjectGetRuntimeFieldHandleFromMetadataToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRuntimeFieldHandleFromMetadataToken != null ? retObjectGetRuntimeFieldHandleFromMetadataToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -236,10 +235,9 @@ public class ModuleHandle extends system.ValueType  {
         java.lang.Object retObjectResolveFieldHandle = null;
         try {
             retObjectResolveFieldHandle = classInstance.Invoke("ResolveFieldHandle", fieldToken);
-            JCObject objResolveFieldHandle = (JCObject)retObjectResolveFieldHandle;
-            return new RuntimeFieldHandle(objResolveFieldHandle);
+            return new RuntimeFieldHandle(retObjectResolveFieldHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveFieldHandle != null ? retObjectResolveFieldHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveFieldHandle != null ? retObjectResolveFieldHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -270,10 +268,9 @@ public class ModuleHandle extends system.ValueType  {
         java.lang.Object retObjectResolveFieldHandle = null;
         try {
             retObjectResolveFieldHandle = classInstance.Invoke("ResolveFieldHandle", fieldToken, toObjectFromArray(typeInstantiationContext), toObjectFromArray(methodInstantiationContext));
-            JCObject objResolveFieldHandle = (JCObject)retObjectResolveFieldHandle;
-            return new RuntimeFieldHandle(objResolveFieldHandle);
+            return new RuntimeFieldHandle(retObjectResolveFieldHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveFieldHandle != null ? retObjectResolveFieldHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveFieldHandle != null ? retObjectResolveFieldHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -297,10 +294,9 @@ public class ModuleHandle extends system.ValueType  {
         java.lang.Object retObjectGetRuntimeMethodHandleFromMetadataToken = null;
         try {
             retObjectGetRuntimeMethodHandleFromMetadataToken = classInstance.Invoke("GetRuntimeMethodHandleFromMetadataToken", methodToken);
-            JCObject objGetRuntimeMethodHandleFromMetadataToken = (JCObject)retObjectGetRuntimeMethodHandleFromMetadataToken;
-            return new RuntimeMethodHandle(objGetRuntimeMethodHandleFromMetadataToken);
+            return new RuntimeMethodHandle(retObjectGetRuntimeMethodHandleFromMetadataToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRuntimeMethodHandleFromMetadataToken != null ? retObjectGetRuntimeMethodHandleFromMetadataToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRuntimeMethodHandleFromMetadataToken != null ? retObjectGetRuntimeMethodHandleFromMetadataToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -325,10 +321,9 @@ public class ModuleHandle extends system.ValueType  {
         java.lang.Object retObjectResolveMethodHandle = null;
         try {
             retObjectResolveMethodHandle = classInstance.Invoke("ResolveMethodHandle", methodToken);
-            JCObject objResolveMethodHandle = (JCObject)retObjectResolveMethodHandle;
-            return new RuntimeMethodHandle(objResolveMethodHandle);
+            return new RuntimeMethodHandle(retObjectResolveMethodHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveMethodHandle != null ? retObjectResolveMethodHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveMethodHandle != null ? retObjectResolveMethodHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -357,10 +352,9 @@ public class ModuleHandle extends system.ValueType  {
         java.lang.Object retObjectResolveMethodHandle = null;
         try {
             retObjectResolveMethodHandle = classInstance.Invoke("ResolveMethodHandle", methodToken, toObjectFromArray(typeInstantiationContext), toObjectFromArray(methodInstantiationContext));
-            JCObject objResolveMethodHandle = (JCObject)retObjectResolveMethodHandle;
-            return new RuntimeMethodHandle(objResolveMethodHandle);
+            return new RuntimeMethodHandle(retObjectResolveMethodHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveMethodHandle != null ? retObjectResolveMethodHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveMethodHandle != null ? retObjectResolveMethodHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -387,10 +381,9 @@ public class ModuleHandle extends system.ValueType  {
         java.lang.Object retObjectGetRuntimeTypeHandleFromMetadataToken = null;
         try {
             retObjectGetRuntimeTypeHandleFromMetadataToken = classInstance.Invoke("GetRuntimeTypeHandleFromMetadataToken", typeToken);
-            JCObject objGetRuntimeTypeHandleFromMetadataToken = (JCObject)retObjectGetRuntimeTypeHandleFromMetadataToken;
-            return new RuntimeTypeHandle(objGetRuntimeTypeHandleFromMetadataToken);
+            return new RuntimeTypeHandle(retObjectGetRuntimeTypeHandleFromMetadataToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRuntimeTypeHandleFromMetadataToken != null ? retObjectGetRuntimeTypeHandleFromMetadataToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRuntimeTypeHandleFromMetadataToken != null ? retObjectGetRuntimeTypeHandleFromMetadataToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -419,10 +412,9 @@ public class ModuleHandle extends system.ValueType  {
         java.lang.Object retObjectResolveTypeHandle = null;
         try {
             retObjectResolveTypeHandle = classInstance.Invoke("ResolveTypeHandle", typeToken);
-            JCObject objResolveTypeHandle = (JCObject)retObjectResolveTypeHandle;
-            return new RuntimeTypeHandle(objResolveTypeHandle);
+            return new RuntimeTypeHandle(retObjectResolveTypeHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveTypeHandle != null ? retObjectResolveTypeHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveTypeHandle != null ? retObjectResolveTypeHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -453,10 +445,9 @@ public class ModuleHandle extends system.ValueType  {
         java.lang.Object retObjectResolveTypeHandle = null;
         try {
             retObjectResolveTypeHandle = classInstance.Invoke("ResolveTypeHandle", typeToken, toObjectFromArray(typeInstantiationContext), toObjectFromArray(methodInstantiationContext));
-            JCObject objResolveTypeHandle = (JCObject)retObjectResolveTypeHandle;
-            return new RuntimeTypeHandle(objResolveTypeHandle);
+            return new RuntimeTypeHandle(retObjectResolveTypeHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveTypeHandle != null ? retObjectResolveTypeHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveTypeHandle != null ? retObjectResolveTypeHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

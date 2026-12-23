@@ -374,10 +374,9 @@ public class GenericSecurityDescriptor extends NetObject  {
         java.lang.Object retObjectControlFlags = null;
         try {
             retObjectControlFlags = classInstance.Get("ControlFlags");
-            JCObject val = (JCObject)retObjectControlFlags;
-            return new ControlFlags(val);
+            return new ControlFlags(retObjectControlFlags);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectControlFlags != null ? retObjectControlFlags.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectControlFlags != null ? retObjectControlFlags.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -396,10 +395,9 @@ public class GenericSecurityDescriptor extends NetObject  {
         java.lang.Object retObjectGroup = null;
         try {
             retObjectGroup = classInstance.Get("Group");
-            JCObject val = (JCObject)retObjectGroup;
-            return new SecurityIdentifier(val);
+            return new SecurityIdentifier(retObjectGroup);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGroup != null ? retObjectGroup.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroup != null ? retObjectGroup.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -435,10 +433,9 @@ public class GenericSecurityDescriptor extends NetObject  {
         java.lang.Object retObjectOwner = null;
         try {
             retObjectOwner = classInstance.Get("Owner");
-            JCObject val = (JCObject)retObjectOwner;
-            return new SecurityIdentifier(val);
+            return new SecurityIdentifier(retObjectOwner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOwner != null ? retObjectOwner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOwner != null ? retObjectOwner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -249,10 +249,9 @@ public class LoginView extends system.web.ui.Control implements system.web.ui.IN
         java.lang.Object retObjectAnonymousTemplate = null;
         try {
             retObjectAnonymousTemplate = classInstance.Get("AnonymousTemplate");
-            JCObject val = (JCObject)retObjectAnonymousTemplate;
-            return new ITemplateImplementation(val);
+            return new ITemplateImplementation(retObjectAnonymousTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAnonymousTemplate != null ? retObjectAnonymousTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAnonymousTemplate != null ? retObjectAnonymousTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -288,10 +287,9 @@ public class LoginView extends system.web.ui.Control implements system.web.ui.IN
         java.lang.Object retObjectLoggedInTemplate = null;
         try {
             retObjectLoggedInTemplate = classInstance.Get("LoggedInTemplate");
-            JCObject val = (JCObject)retObjectLoggedInTemplate;
-            return new ITemplateImplementation(val);
+            return new ITemplateImplementation(retObjectLoggedInTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoggedInTemplate != null ? retObjectLoggedInTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoggedInTemplate != null ? retObjectLoggedInTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -327,10 +325,9 @@ public class LoginView extends system.web.ui.Control implements system.web.ui.IN
         java.lang.Object retObjectRoleGroups = null;
         try {
             retObjectRoleGroups = classInstance.Get("RoleGroups");
-            JCObject val = (JCObject)retObjectRoleGroups;
-            return new RoleGroupCollection(val);
+            return new RoleGroupCollection(retObjectRoleGroups);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRoleGroups != null ? retObjectRoleGroups.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRoleGroups != null ? retObjectRoleGroups.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

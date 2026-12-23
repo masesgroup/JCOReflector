@@ -186,10 +186,9 @@ public class X509CertificateLoader extends NetObject  {
         java.lang.Object retObjectLoadCertificate = null;
         try {
             retObjectLoadCertificate = classType.Invoke("LoadCertificate", (java.lang.Object)data);
-            JCObject objLoadCertificate = (JCObject)retObjectLoadCertificate;
-            return new X509Certificate2(objLoadCertificate);
+            return new X509Certificate2(retObjectLoadCertificate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadCertificate != null ? retObjectLoadCertificate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadCertificate != null ? retObjectLoadCertificate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -223,10 +222,9 @@ public class X509CertificateLoader extends NetObject  {
         java.lang.Object retObjectLoadCertificate = null;
         try {
             retObjectLoadCertificate = classType.Invoke("LoadCertificate", (java.lang.Object)dupParam0.getJCRefOut());
-            JCObject objLoadCertificate = (JCObject)retObjectLoadCertificate;
-            return new X509Certificate2(objLoadCertificate);
+            return new X509Certificate2(retObjectLoadCertificate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadCertificate != null ? retObjectLoadCertificate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadCertificate != null ? retObjectLoadCertificate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -258,10 +256,9 @@ public class X509CertificateLoader extends NetObject  {
         java.lang.Object retObjectLoadCertificateFromFile = null;
         try {
             retObjectLoadCertificateFromFile = classType.Invoke("LoadCertificateFromFile", path);
-            JCObject objLoadCertificateFromFile = (JCObject)retObjectLoadCertificateFromFile;
-            return new X509Certificate2(objLoadCertificateFromFile);
+            return new X509Certificate2(retObjectLoadCertificateFromFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadCertificateFromFile != null ? retObjectLoadCertificateFromFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadCertificateFromFile != null ? retObjectLoadCertificateFromFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -302,10 +299,9 @@ public class X509CertificateLoader extends NetObject  {
         java.lang.Object retObjectLoadPkcs12 = null;
         try {
             retObjectLoadPkcs12 = classType.Invoke("LoadPkcs12", data, password, keyStorageFlags == null ? null : keyStorageFlags.getJCOInstance(), loaderLimits == null ? null : loaderLimits.getJCOInstance());
-            JCObject objLoadPkcs12 = (JCObject)retObjectLoadPkcs12;
-            return new X509Certificate2(objLoadPkcs12);
+            return new X509Certificate2(retObjectLoadPkcs12);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadPkcs12 != null ? retObjectLoadPkcs12.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadPkcs12 != null ? retObjectLoadPkcs12.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -346,10 +342,9 @@ public class X509CertificateLoader extends NetObject  {
         java.lang.Object retObjectLoadPkcs12 = null;
         try {
             retObjectLoadPkcs12 = classType.Invoke("LoadPkcs12", dupParam0.getJCRefOut(), dupParam1, dupParam2 == null ? null : dupParam2.getJCOInstance(), dupParam3 == null ? null : dupParam3.getJCOInstance());
-            JCObject objLoadPkcs12 = (JCObject)retObjectLoadPkcs12;
-            return new X509Certificate2(objLoadPkcs12);
+            return new X509Certificate2(retObjectLoadPkcs12);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadPkcs12 != null ? retObjectLoadPkcs12.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadPkcs12 != null ? retObjectLoadPkcs12.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,10 +384,9 @@ public class X509CertificateLoader extends NetObject  {
         java.lang.Object retObjectLoadPkcs12FromFile = null;
         try {
             retObjectLoadPkcs12FromFile = classType.Invoke("LoadPkcs12FromFile", path, password, keyStorageFlags == null ? null : keyStorageFlags.getJCOInstance(), loaderLimits == null ? null : loaderLimits.getJCOInstance());
-            JCObject objLoadPkcs12FromFile = (JCObject)retObjectLoadPkcs12FromFile;
-            return new X509Certificate2(objLoadPkcs12FromFile);
+            return new X509Certificate2(retObjectLoadPkcs12FromFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadPkcs12FromFile != null ? retObjectLoadPkcs12FromFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadPkcs12FromFile != null ? retObjectLoadPkcs12FromFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -433,10 +427,9 @@ public class X509CertificateLoader extends NetObject  {
         java.lang.Object retObjectLoadPkcs12Collection = null;
         try {
             retObjectLoadPkcs12Collection = classType.Invoke("LoadPkcs12Collection", data, password, keyStorageFlags == null ? null : keyStorageFlags.getJCOInstance(), loaderLimits == null ? null : loaderLimits.getJCOInstance());
-            JCObject objLoadPkcs12Collection = (JCObject)retObjectLoadPkcs12Collection;
-            return new X509Certificate2Collection(objLoadPkcs12Collection);
+            return new X509Certificate2Collection(retObjectLoadPkcs12Collection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadPkcs12Collection != null ? retObjectLoadPkcs12Collection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadPkcs12Collection != null ? retObjectLoadPkcs12Collection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -477,10 +470,9 @@ public class X509CertificateLoader extends NetObject  {
         java.lang.Object retObjectLoadPkcs12Collection = null;
         try {
             retObjectLoadPkcs12Collection = classType.Invoke("LoadPkcs12Collection", dupParam0.getJCRefOut(), dupParam1, dupParam2 == null ? null : dupParam2.getJCOInstance(), dupParam3 == null ? null : dupParam3.getJCOInstance());
-            JCObject objLoadPkcs12Collection = (JCObject)retObjectLoadPkcs12Collection;
-            return new X509Certificate2Collection(objLoadPkcs12Collection);
+            return new X509Certificate2Collection(retObjectLoadPkcs12Collection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadPkcs12Collection != null ? retObjectLoadPkcs12Collection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadPkcs12Collection != null ? retObjectLoadPkcs12Collection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -520,10 +512,9 @@ public class X509CertificateLoader extends NetObject  {
         java.lang.Object retObjectLoadPkcs12CollectionFromFile = null;
         try {
             retObjectLoadPkcs12CollectionFromFile = classType.Invoke("LoadPkcs12CollectionFromFile", path, password, keyStorageFlags == null ? null : keyStorageFlags.getJCOInstance(), loaderLimits == null ? null : loaderLimits.getJCOInstance());
-            JCObject objLoadPkcs12CollectionFromFile = (JCObject)retObjectLoadPkcs12CollectionFromFile;
-            return new X509Certificate2Collection(objLoadPkcs12CollectionFromFile);
+            return new X509Certificate2Collection(retObjectLoadPkcs12CollectionFromFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadPkcs12CollectionFromFile != null ? retObjectLoadPkcs12CollectionFromFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadPkcs12CollectionFromFile != null ? retObjectLoadPkcs12CollectionFromFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

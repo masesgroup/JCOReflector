@@ -385,10 +385,9 @@ public class SiteMapNode extends NetObject  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new SiteMapNode(objClone);
+            return new SiteMapNode(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -420,10 +419,9 @@ public class SiteMapNode extends NetObject  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone", cloneParentNodes);
-            JCObject objClone = (JCObject)retObjectClone;
-            return new SiteMapNode(objClone);
+            return new SiteMapNode(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -446,10 +444,9 @@ public class SiteMapNode extends NetObject  {
         java.lang.Object retObjectGetAllNodes = null;
         try {
             retObjectGetAllNodes = classInstance.Invoke("GetAllNodes");
-            JCObject objGetAllNodes = (JCObject)retObjectGetAllNodes;
-            return new SiteMapNodeCollection(objGetAllNodes);
+            return new SiteMapNodeCollection(retObjectGetAllNodes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAllNodes != null ? retObjectGetAllNodes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAllNodes != null ? retObjectGetAllNodes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -474,10 +471,9 @@ public class SiteMapNode extends NetObject  {
         java.lang.Object retObjectGetDataSourceView = null;
         try {
             retObjectGetDataSourceView = classInstance.Invoke("GetDataSourceView", owner == null ? null : owner.getJCOInstance(), viewName);
-            JCObject objGetDataSourceView = (JCObject)retObjectGetDataSourceView;
-            return new SiteMapDataSourceView(objGetDataSourceView);
+            return new SiteMapDataSourceView(retObjectGetDataSourceView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDataSourceView != null ? retObjectGetDataSourceView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDataSourceView != null ? retObjectGetDataSourceView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -499,10 +495,9 @@ public class SiteMapNode extends NetObject  {
         java.lang.Object retObjectGetHierarchicalDataSourceView = null;
         try {
             retObjectGetHierarchicalDataSourceView = classInstance.Invoke("GetHierarchicalDataSourceView");
-            JCObject objGetHierarchicalDataSourceView = (JCObject)retObjectGetHierarchicalDataSourceView;
-            return new SiteMapHierarchicalDataSourceView(objGetHierarchicalDataSourceView);
+            return new SiteMapHierarchicalDataSourceView(retObjectGetHierarchicalDataSourceView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetHierarchicalDataSourceView != null ? retObjectGetHierarchicalDataSourceView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetHierarchicalDataSourceView != null ? retObjectGetHierarchicalDataSourceView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -610,10 +605,9 @@ public class SiteMapNode extends NetObject  {
         java.lang.Object retObjectRoles = null;
         try {
             retObjectRoles = classInstance.Get("Roles");
-            JCObject val = (JCObject)retObjectRoles;
-            return new IListImplementation(val);
+            return new IListImplementation(retObjectRoles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRoles != null ? retObjectRoles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRoles != null ? retObjectRoles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -909,10 +903,9 @@ public class SiteMapNode extends NetObject  {
         java.lang.Object retObjectNextSibling = null;
         try {
             retObjectNextSibling = classInstance.Get("NextSibling");
-            JCObject val = (JCObject)retObjectNextSibling;
-            return new SiteMapNode(val);
+            return new SiteMapNode(retObjectNextSibling);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNextSibling != null ? retObjectNextSibling.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNextSibling != null ? retObjectNextSibling.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -931,10 +924,9 @@ public class SiteMapNode extends NetObject  {
         java.lang.Object retObjectParentNode = null;
         try {
             retObjectParentNode = classInstance.Get("ParentNode");
-            JCObject val = (JCObject)retObjectParentNode;
-            return new SiteMapNode(val);
+            return new SiteMapNode(retObjectParentNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParentNode != null ? retObjectParentNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParentNode != null ? retObjectParentNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -982,10 +974,9 @@ public class SiteMapNode extends NetObject  {
         java.lang.Object retObjectPreviousSibling = null;
         try {
             retObjectPreviousSibling = classInstance.Get("PreviousSibling");
-            JCObject val = (JCObject)retObjectPreviousSibling;
-            return new SiteMapNode(val);
+            return new SiteMapNode(retObjectPreviousSibling);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreviousSibling != null ? retObjectPreviousSibling.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreviousSibling != null ? retObjectPreviousSibling.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1017,10 +1008,9 @@ public class SiteMapNode extends NetObject  {
         java.lang.Object retObjectRootNode = null;
         try {
             retObjectRootNode = classInstance.Get("RootNode");
-            JCObject val = (JCObject)retObjectRootNode;
-            return new SiteMapNode(val);
+            return new SiteMapNode(retObjectRootNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRootNode != null ? retObjectRootNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRootNode != null ? retObjectRootNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1039,10 +1029,9 @@ public class SiteMapNode extends NetObject  {
         java.lang.Object retObjectChildNodes = null;
         try {
             retObjectChildNodes = classInstance.Get("ChildNodes");
-            JCObject val = (JCObject)retObjectChildNodes;
-            return new SiteMapNodeCollection(val);
+            return new SiteMapNodeCollection(retObjectChildNodes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChildNodes != null ? retObjectChildNodes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChildNodes != null ? retObjectChildNodes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1090,10 +1079,9 @@ public class SiteMapNode extends NetObject  {
         java.lang.Object retObjectProvider = null;
         try {
             retObjectProvider = classInstance.Get("Provider");
-            JCObject val = (JCObject)retObjectProvider;
-            return new SiteMapProvider(val);
+            return new SiteMapProvider(retObjectProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProvider != null ? retObjectProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProvider != null ? retObjectProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

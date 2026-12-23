@@ -794,10 +794,9 @@ public class DelegatingXmlDictionaryReader extends system.xml.XmlDictionaryReade
         java.lang.Object retObjectReadContentAsUniqueId = null;
         try {
             retObjectReadContentAsUniqueId = classInstance.Invoke("ReadContentAsUniqueId");
-            JCObject objReadContentAsUniqueId = (JCObject)retObjectReadContentAsUniqueId;
-            return new UniqueId(objReadContentAsUniqueId);
+            return new UniqueId(retObjectReadContentAsUniqueId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadContentAsUniqueId != null ? retObjectReadContentAsUniqueId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadContentAsUniqueId != null ? retObjectReadContentAsUniqueId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

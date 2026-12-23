@@ -189,10 +189,9 @@ public class ThreadingAclExtensions extends NetObject  {
         java.lang.Object retObjectGetAccessControl = null;
         try {
             retObjectGetAccessControl = classType.Invoke("GetAccessControl", handle == null ? null : handle.getJCOInstance());
-            JCObject objGetAccessControl = (JCObject)retObjectGetAccessControl;
-            return new EventWaitHandleSecurity(objGetAccessControl);
+            return new EventWaitHandleSecurity(retObjectGetAccessControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAccessControl != null ? retObjectGetAccessControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAccessControl != null ? retObjectGetAccessControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -227,10 +226,9 @@ public class ThreadingAclExtensions extends NetObject  {
         java.lang.Object retObjectGetAccessControl = null;
         try {
             retObjectGetAccessControl = classType.Invoke("GetAccessControl", mutex == null ? null : mutex.getJCOInstance());
-            JCObject objGetAccessControl = (JCObject)retObjectGetAccessControl;
-            return new MutexSecurity(objGetAccessControl);
+            return new MutexSecurity(retObjectGetAccessControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAccessControl != null ? retObjectGetAccessControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAccessControl != null ? retObjectGetAccessControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -265,10 +263,9 @@ public class ThreadingAclExtensions extends NetObject  {
         java.lang.Object retObjectGetAccessControl = null;
         try {
             retObjectGetAccessControl = classType.Invoke("GetAccessControl", semaphore == null ? null : semaphore.getJCOInstance());
-            JCObject objGetAccessControl = (JCObject)retObjectGetAccessControl;
-            return new SemaphoreSecurity(objGetAccessControl);
+            return new SemaphoreSecurity(retObjectGetAccessControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAccessControl != null ? retObjectGetAccessControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAccessControl != null ? retObjectGetAccessControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

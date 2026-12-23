@@ -171,10 +171,9 @@ public class BitmapSizeOptions extends NetObject  {
         java.lang.Object retObjectFromEmptyOptions = null;
         try {
             retObjectFromEmptyOptions = classType.Invoke("FromEmptyOptions");
-            JCObject objFromEmptyOptions = (JCObject)retObjectFromEmptyOptions;
-            return new BitmapSizeOptions(objFromEmptyOptions);
+            return new BitmapSizeOptions(retObjectFromEmptyOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromEmptyOptions != null ? retObjectFromEmptyOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromEmptyOptions != null ? retObjectFromEmptyOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -204,10 +203,9 @@ public class BitmapSizeOptions extends NetObject  {
         java.lang.Object retObjectFromHeight = null;
         try {
             retObjectFromHeight = classType.Invoke("FromHeight", pixelHeight);
-            JCObject objFromHeight = (JCObject)retObjectFromHeight;
-            return new BitmapSizeOptions(objFromHeight);
+            return new BitmapSizeOptions(retObjectFromHeight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromHeight != null ? retObjectFromHeight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromHeight != null ? retObjectFromHeight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -235,10 +233,9 @@ public class BitmapSizeOptions extends NetObject  {
         java.lang.Object retObjectFromRotation = null;
         try {
             retObjectFromRotation = classType.Invoke("FromRotation", rotation == null ? null : rotation.getJCOInstance());
-            JCObject objFromRotation = (JCObject)retObjectFromRotation;
-            return new BitmapSizeOptions(objFromRotation);
+            return new BitmapSizeOptions(retObjectFromRotation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromRotation != null ? retObjectFromRotation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromRotation != null ? retObjectFromRotation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -268,10 +265,9 @@ public class BitmapSizeOptions extends NetObject  {
         java.lang.Object retObjectFromWidth = null;
         try {
             retObjectFromWidth = classType.Invoke("FromWidth", pixelWidth);
-            JCObject objFromWidth = (JCObject)retObjectFromWidth;
-            return new BitmapSizeOptions(objFromWidth);
+            return new BitmapSizeOptions(retObjectFromWidth);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromWidth != null ? retObjectFromWidth.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromWidth != null ? retObjectFromWidth.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -302,10 +298,9 @@ public class BitmapSizeOptions extends NetObject  {
         java.lang.Object retObjectFromWidthAndHeight = null;
         try {
             retObjectFromWidthAndHeight = classType.Invoke("FromWidthAndHeight", pixelWidth, pixelHeight);
-            JCObject objFromWidthAndHeight = (JCObject)retObjectFromWidthAndHeight;
-            return new BitmapSizeOptions(objFromWidthAndHeight);
+            return new BitmapSizeOptions(retObjectFromWidthAndHeight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromWidthAndHeight != null ? retObjectFromWidthAndHeight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromWidthAndHeight != null ? retObjectFromWidthAndHeight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -443,10 +438,9 @@ public class BitmapSizeOptions extends NetObject  {
         java.lang.Object retObjectRotation = null;
         try {
             retObjectRotation = classInstance.Get("Rotation");
-            JCObject val = (JCObject)retObjectRotation;
-            return new Rotation(val);
+            return new Rotation(retObjectRotation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRotation != null ? retObjectRotation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRotation != null ? retObjectRotation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

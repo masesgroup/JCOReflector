@@ -45,7 +45,6 @@ import system.DateTimeOffset;
 import system.Decimal;
 import system.Guid;
 import system.SByte;
-import system.Single;
 import system.UInt16;
 import system.UInt32;
 import system.UInt64;
@@ -634,7 +633,7 @@ public class JsonElement extends system.ValueType  {
     /**
      * Invokes the .NET member TryGetSingle.
      *
-     * @param value the argument of type {@code JCORefOut<Single>}
+     * @param value the argument of type {@code JCORefOut<java.util.concurrent.atomic.AtomicReference<java.lang.Float>>}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentException if the .NET member raises it
@@ -651,7 +650,7 @@ public class JsonElement extends system.ValueType  {
      * @throws system.OverflowException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.JsonElement.TryGetSingle" target="_top">.NET documentation</a>
      */
-    public boolean TryGetSingle(JCORefOut<Single> value) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.InvalidOperationException, system.PlatformNotSupportedException, system.ArrayTypeMismatchException, system.NotSupportedException, system.ObjectDisposedException, system.RankException, system.IndexOutOfRangeException, system.FormatException, system.OverflowException {
+    public boolean TryGetSingle(JCORefOut<java.util.concurrent.atomic.AtomicReference<java.lang.Float>> value) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.InvalidOperationException, system.PlatformNotSupportedException, system.ArrayTypeMismatchException, system.NotSupportedException, system.ObjectDisposedException, system.RankException, system.IndexOutOfRangeException, system.FormatException, system.OverflowException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectTryGetSingle = null;
@@ -1247,10 +1246,9 @@ public class JsonElement extends system.ValueType  {
         java.lang.Object retObjectGetSByte = null;
         try {
             retObjectGetSByte = classInstance.Invoke("GetSByte");
-            JCObject objGetSByte = (JCObject)retObjectGetSByte;
-            return new SByte(objGetSByte);
+            return new SByte(retObjectGetSByte);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSByte != null ? retObjectGetSByte.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSByte != null ? retObjectGetSByte.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1272,16 +1270,41 @@ public class JsonElement extends system.ValueType  {
      * @throws system.OverflowException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.JsonElement.GetSingle" target="_top">.NET documentation</a>
      */
-    public Single GetSingle() throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException, system.OverflowException {
+    public float GetSingle() throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException, system.OverflowException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectGetSingle = null;
         try {
             retObjectGetSingle = classInstance.Invoke("GetSingle");
-            JCObject objGetSingle = (JCObject)retObjectGetSingle;
-            return new Single(objGetSingle);
+            return (float)retObjectGetSingle;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSingle != null ? retObjectGetSingle.getClass() : "null"), cce);
+            boolean reportGetSingleError = true;
+            java.lang.String retObjectGetSingle_ToString = retObjectGetSingle == null ? "null" : retObjectGetSingle.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectGetSingle != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectGetSingleClass = retObjectGetSingle.getClass();
+                    // java.lang.reflect.Method retObjectGetSingleMethod = retObjectGetSingleClass.getMethod("floatValue");
+                    // return (float)retObjectGetSingleMethod.invoke(retObjectGetSingle);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectGetSingleNumber = java.text.NumberFormat.getInstance().parse(retObjectGetSingle_ToString);
+                    return retObjectGetSingleNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportGetSingleError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectGetSingle != null ? retObjectGetSingle.getClass() : "null", retObjectGetSingle_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportGetSingleError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1308,10 +1331,9 @@ public class JsonElement extends system.ValueType  {
         java.lang.Object retObjectGetDateTime = null;
         try {
             retObjectGetDateTime = classInstance.Invoke("GetDateTime");
-            JCObject objGetDateTime = (JCObject)retObjectGetDateTime;
-            return new DateTime(objGetDateTime);
+            return new DateTime(retObjectGetDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDateTime != null ? retObjectGetDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDateTime != null ? retObjectGetDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1338,10 +1360,9 @@ public class JsonElement extends system.ValueType  {
         java.lang.Object retObjectGetDateTimeOffset = null;
         try {
             retObjectGetDateTimeOffset = classInstance.Invoke("GetDateTimeOffset");
-            JCObject objGetDateTimeOffset = (JCObject)retObjectGetDateTimeOffset;
-            return new DateTimeOffset(objGetDateTimeOffset);
+            return new DateTimeOffset(retObjectGetDateTimeOffset);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDateTimeOffset != null ? retObjectGetDateTimeOffset.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDateTimeOffset != null ? retObjectGetDateTimeOffset.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1368,10 +1389,9 @@ public class JsonElement extends system.ValueType  {
         java.lang.Object retObjectGetDecimal = null;
         try {
             retObjectGetDecimal = classInstance.Invoke("GetDecimal");
-            JCObject objGetDecimal = (JCObject)retObjectGetDecimal;
-            return new Decimal(objGetDecimal);
+            return new Decimal(retObjectGetDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDecimal != null ? retObjectGetDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDecimal != null ? retObjectGetDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1398,10 +1418,9 @@ public class JsonElement extends system.ValueType  {
         java.lang.Object retObjectGetGuid = null;
         try {
             retObjectGetGuid = classInstance.Invoke("GetGuid");
-            JCObject objGetGuid = (JCObject)retObjectGetGuid;
-            return new Guid(objGetGuid);
+            return new Guid(retObjectGetGuid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetGuid != null ? retObjectGetGuid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetGuid != null ? retObjectGetGuid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1492,10 +1511,9 @@ public class JsonElement extends system.ValueType  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new JsonElement(objClone);
+            return new JsonElement(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1525,10 +1543,9 @@ public class JsonElement extends system.ValueType  {
         java.lang.Object retObjectGetProperty = null;
         try {
             retObjectGetProperty = classInstance.Invoke("GetProperty", propertyName);
-            JCObject objGetProperty = (JCObject)retObjectGetProperty;
-            return new JsonElement(objGetProperty);
+            return new JsonElement(retObjectGetProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetProperty != null ? retObjectGetProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetProperty != null ? retObjectGetProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1558,10 +1575,9 @@ public class JsonElement extends system.ValueType  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", json, options == null ? null : options.getJCOInstance());
-            JCObject objParse = (JCObject)retObjectParse;
-            return new JsonElement(objParse);
+            return new JsonElement(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1588,10 +1604,9 @@ public class JsonElement extends system.ValueType  {
         java.lang.Object retObjectGetUInt16 = null;
         try {
             retObjectGetUInt16 = classInstance.Invoke("GetUInt16");
-            JCObject objGetUInt16 = (JCObject)retObjectGetUInt16;
-            return new UInt16(objGetUInt16);
+            return new UInt16(retObjectGetUInt16);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUInt16 != null ? retObjectGetUInt16.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUInt16 != null ? retObjectGetUInt16.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1618,10 +1633,9 @@ public class JsonElement extends system.ValueType  {
         java.lang.Object retObjectGetUInt32 = null;
         try {
             retObjectGetUInt32 = classInstance.Invoke("GetUInt32");
-            JCObject objGetUInt32 = (JCObject)retObjectGetUInt32;
-            return new UInt32(objGetUInt32);
+            return new UInt32(retObjectGetUInt32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUInt32 != null ? retObjectGetUInt32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUInt32 != null ? retObjectGetUInt32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1648,10 +1662,9 @@ public class JsonElement extends system.ValueType  {
         java.lang.Object retObjectGetUInt64 = null;
         try {
             retObjectGetUInt64 = classInstance.Invoke("GetUInt64");
-            JCObject objGetUInt64 = (JCObject)retObjectGetUInt64;
-            return new UInt64(objGetUInt64);
+            return new UInt64(retObjectGetUInt64);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUInt64 != null ? retObjectGetUInt64.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUInt64 != null ? retObjectGetUInt64.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1708,10 +1721,9 @@ public class JsonElement extends system.ValueType  {
         java.lang.Object retObjectValueKind = null;
         try {
             retObjectValueKind = classInstance.Get("ValueKind");
-            JCObject val = (JCObject)retObjectValueKind;
-            return new JsonValueKind(val);
+            return new JsonValueKind(retObjectValueKind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValueKind != null ? retObjectValueKind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValueKind != null ? retObjectValueKind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

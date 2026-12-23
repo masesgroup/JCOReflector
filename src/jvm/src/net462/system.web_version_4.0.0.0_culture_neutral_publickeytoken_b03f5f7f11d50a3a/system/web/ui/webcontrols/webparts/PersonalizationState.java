@@ -336,10 +336,9 @@ public class PersonalizationState extends NetObject  {
         java.lang.Object retObjectWebPartManager = null;
         try {
             retObjectWebPartManager = classInstance.Get("WebPartManager");
-            JCObject val = (JCObject)retObjectWebPartManager;
-            return new WebPartManager(val);
+            return new WebPartManager(retObjectWebPartManager);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWebPartManager != null ? retObjectWebPartManager.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWebPartManager != null ? retObjectWebPartManager.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -299,10 +299,9 @@ public class WorkflowServiceHost extends system.servicemodel.ServiceHostBase  {
         java.lang.Object retObjectAddServiceEndpoint = null;
         try {
             retObjectAddServiceEndpoint = classInstance.Invoke("AddServiceEndpoint", implementedContract, binding == null ? null : binding.getJCOInstance(), address);
-            JCObject objAddServiceEndpoint = (JCObject)retObjectAddServiceEndpoint;
-            return new ServiceEndpoint(objAddServiceEndpoint);
+            return new ServiceEndpoint(retObjectAddServiceEndpoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddServiceEndpoint != null ? retObjectAddServiceEndpoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddServiceEndpoint != null ? retObjectAddServiceEndpoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -344,10 +343,9 @@ public class WorkflowServiceHost extends system.servicemodel.ServiceHostBase  {
         java.lang.Object retObjectAddServiceEndpoint = null;
         try {
             retObjectAddServiceEndpoint = classInstance.Invoke("AddServiceEndpoint", implementedContract, binding == null ? null : binding.getJCOInstance(), address, listenUri == null ? null : listenUri.getJCOInstance());
-            JCObject objAddServiceEndpoint = (JCObject)retObjectAddServiceEndpoint;
-            return new ServiceEndpoint(objAddServiceEndpoint);
+            return new ServiceEndpoint(retObjectAddServiceEndpoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddServiceEndpoint != null ? retObjectAddServiceEndpoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddServiceEndpoint != null ? retObjectAddServiceEndpoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -381,10 +379,9 @@ public class WorkflowServiceHost extends system.servicemodel.ServiceHostBase  {
         java.lang.Object retObjectAddServiceEndpoint = null;
         try {
             retObjectAddServiceEndpoint = classInstance.Invoke("AddServiceEndpoint", implementedContract, binding == null ? null : binding.getJCOInstance(), address == null ? null : address.getJCOInstance());
-            JCObject objAddServiceEndpoint = (JCObject)retObjectAddServiceEndpoint;
-            return new ServiceEndpoint(objAddServiceEndpoint);
+            return new ServiceEndpoint(retObjectAddServiceEndpoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddServiceEndpoint != null ? retObjectAddServiceEndpoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddServiceEndpoint != null ? retObjectAddServiceEndpoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -424,10 +421,9 @@ public class WorkflowServiceHost extends system.servicemodel.ServiceHostBase  {
         java.lang.Object retObjectAddServiceEndpoint = null;
         try {
             retObjectAddServiceEndpoint = classInstance.Invoke("AddServiceEndpoint", implementedContract, binding == null ? null : binding.getJCOInstance(), address == null ? null : address.getJCOInstance(), listenUri == null ? null : listenUri.getJCOInstance());
-            JCObject objAddServiceEndpoint = (JCObject)retObjectAddServiceEndpoint;
-            return new ServiceEndpoint(objAddServiceEndpoint);
+            return new ServiceEndpoint(retObjectAddServiceEndpoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddServiceEndpoint != null ? retObjectAddServiceEndpoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddServiceEndpoint != null ? retObjectAddServiceEndpoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -471,10 +467,9 @@ public class WorkflowServiceHost extends system.servicemodel.ServiceHostBase  {
         java.lang.Object retObjectAddServiceEndpoint = null;
         try {
             retObjectAddServiceEndpoint = classInstance.Invoke("AddServiceEndpoint", serviceContractName == null ? null : serviceContractName.getJCOInstance(), binding == null ? null : binding.getJCOInstance(), address, listenUri == null ? null : listenUri.getJCOInstance(), behaviorConfigurationName);
-            JCObject objAddServiceEndpoint = (JCObject)retObjectAddServiceEndpoint;
-            return new ServiceEndpoint(objAddServiceEndpoint);
+            return new ServiceEndpoint(retObjectAddServiceEndpoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddServiceEndpoint != null ? retObjectAddServiceEndpoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddServiceEndpoint != null ? retObjectAddServiceEndpoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -513,10 +508,9 @@ public class WorkflowServiceHost extends system.servicemodel.ServiceHostBase  {
         java.lang.Object retObjectAddServiceEndpoint = null;
         try {
             retObjectAddServiceEndpoint = classInstance.Invoke("AddServiceEndpoint", serviceContractName == null ? null : serviceContractName.getJCOInstance(), binding == null ? null : binding.getJCOInstance(), address == null ? null : address.getJCOInstance(), listenUri == null ? null : listenUri.getJCOInstance(), behaviorConfigurationName);
-            JCObject objAddServiceEndpoint = (JCObject)retObjectAddServiceEndpoint;
-            return new ServiceEndpoint(objAddServiceEndpoint);
+            return new ServiceEndpoint(retObjectAddServiceEndpoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddServiceEndpoint != null ? retObjectAddServiceEndpoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddServiceEndpoint != null ? retObjectAddServiceEndpoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -565,10 +559,9 @@ public class WorkflowServiceHost extends system.servicemodel.ServiceHostBase  {
         java.lang.Object retObjectActivity = null;
         try {
             retObjectActivity = classInstance.Get("Activity");
-            JCObject val = (JCObject)retObjectActivity;
-            return new Activity(val);
+            return new Activity(retObjectActivity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivity != null ? retObjectActivity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivity != null ? retObjectActivity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -587,10 +580,9 @@ public class WorkflowServiceHost extends system.servicemodel.ServiceHostBase  {
         java.lang.Object retObjectWorkflowExtensions = null;
         try {
             retObjectWorkflowExtensions = classInstance.Get("WorkflowExtensions");
-            JCObject val = (JCObject)retObjectWorkflowExtensions;
-            return new WorkflowInstanceExtensionManager(val);
+            return new WorkflowInstanceExtensionManager(retObjectWorkflowExtensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWorkflowExtensions != null ? retObjectWorkflowExtensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWorkflowExtensions != null ? retObjectWorkflowExtensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -609,10 +601,9 @@ public class WorkflowServiceHost extends system.servicemodel.ServiceHostBase  {
         java.lang.Object retObjectSupportedVersions = null;
         try {
             retObjectSupportedVersions = classInstance.Get("SupportedVersions");
-            JCObject val = (JCObject)retObjectSupportedVersions;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectSupportedVersions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSupportedVersions != null ? retObjectSupportedVersions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSupportedVersions != null ? retObjectSupportedVersions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -631,10 +622,9 @@ public class WorkflowServiceHost extends system.servicemodel.ServiceHostBase  {
         java.lang.Object retObjectDurableInstancingOptions = null;
         try {
             retObjectDurableInstancingOptions = classInstance.Get("DurableInstancingOptions");
-            JCObject val = (JCObject)retObjectDurableInstancingOptions;
-            return new DurableInstancingOptions(val);
+            return new DurableInstancingOptions(retObjectDurableInstancingOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDurableInstancingOptions != null ? retObjectDurableInstancingOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDurableInstancingOptions != null ? retObjectDurableInstancingOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

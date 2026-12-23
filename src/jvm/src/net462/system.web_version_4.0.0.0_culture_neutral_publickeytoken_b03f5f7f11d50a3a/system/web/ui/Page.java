@@ -432,10 +432,9 @@ public class Page extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectGetDataItem = null;
         try {
             retObjectGetDataItem = classInstance.Invoke("GetDataItem");
-            JCObject objGetDataItem = (JCObject)retObjectGetDataItem;
-            return new NetObject(objGetDataItem);
+            return new NetObject(retObjectGetDataItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDataItem != null ? retObjectGetDataItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDataItem != null ? retObjectGetDataItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -632,10 +631,9 @@ public class Page extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectFindControl = null;
         try {
             retObjectFindControl = classInstance.Invoke("FindControl", id);
-            JCObject objFindControl = (JCObject)retObjectFindControl;
-            return new Control(objFindControl);
+            return new Control(retObjectFindControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindControl != null ? retObjectFindControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindControl != null ? retObjectFindControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -671,10 +669,9 @@ public class Page extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectCreateHtmlTextWriterFromType = null;
         try {
             retObjectCreateHtmlTextWriterFromType = classType.Invoke("CreateHtmlTextWriterFromType", tw == null ? null : tw.getJCOInstance(), writerType == null ? null : writerType.getJCOInstance());
-            JCObject objCreateHtmlTextWriterFromType = (JCObject)retObjectCreateHtmlTextWriterFromType;
-            return new HtmlTextWriter(objCreateHtmlTextWriterFromType);
+            return new HtmlTextWriter(retObjectCreateHtmlTextWriterFromType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateHtmlTextWriterFromType != null ? retObjectCreateHtmlTextWriterFromType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateHtmlTextWriterFromType != null ? retObjectCreateHtmlTextWriterFromType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -703,10 +700,9 @@ public class Page extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectGetValidators = null;
         try {
             retObjectGetValidators = classInstance.Invoke("GetValidators", validationGroup);
-            JCObject objGetValidators = (JCObject)retObjectGetValidators;
-            return new ValidatorCollection(objGetValidators);
+            return new ValidatorCollection(retObjectGetValidators);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValidators != null ? retObjectGetValidators.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValidators != null ? retObjectGetValidators.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2208,10 +2204,9 @@ public class Page extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectItems = null;
         try {
             retObjectItems = classInstance.Get("Items");
-            JCObject val = (JCObject)retObjectItems;
-            return new IDictionaryImplementation(val);
+            return new IDictionaryImplementation(retObjectItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItems != null ? retObjectItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItems != null ? retObjectItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2230,10 +2225,9 @@ public class Page extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectUser = null;
         try {
             retObjectUser = classInstance.Get("User");
-            JCObject val = (JCObject)retObjectUser;
-            return new IPrincipalImplementation(val);
+            return new IPrincipalImplementation(retObjectUser);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUser != null ? retObjectUser.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUser != null ? retObjectUser.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3039,10 +3033,9 @@ public class Page extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectAsyncTimeout = null;
         try {
             retObjectAsyncTimeout = classInstance.Get("AsyncTimeout");
-            JCObject val = (JCObject)retObjectAsyncTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectAsyncTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsyncTimeout != null ? retObjectAsyncTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsyncTimeout != null ? retObjectAsyncTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3101,10 +3094,9 @@ public class Page extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectCache = null;
         try {
             retObjectCache = classInstance.Get("Cache");
-            JCObject val = (JCObject)retObjectCache;
-            return new Cache(val);
+            return new Cache(retObjectCache);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCache != null ? retObjectCache.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCache != null ? retObjectCache.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3123,10 +3115,9 @@ public class Page extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectApplication = null;
         try {
             retObjectApplication = classInstance.Get("Application");
-            JCObject val = (JCObject)retObjectApplication;
-            return new HttpApplicationState(val);
+            return new HttpApplicationState(retObjectApplication);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectApplication != null ? retObjectApplication.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectApplication != null ? retObjectApplication.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3157,10 +3148,9 @@ public class Page extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectRequest = null;
         try {
             retObjectRequest = classInstance.Get("Request");
-            JCObject val = (JCObject)retObjectRequest;
-            return new HttpRequest(val);
+            return new HttpRequest(retObjectRequest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRequest != null ? retObjectRequest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRequest != null ? retObjectRequest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3191,10 +3181,9 @@ public class Page extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectResponse = null;
         try {
             retObjectResponse = classInstance.Get("Response");
-            JCObject val = (JCObject)retObjectResponse;
-            return new HttpResponse(val);
+            return new HttpResponse(retObjectResponse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResponse != null ? retObjectResponse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResponse != null ? retObjectResponse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3213,10 +3202,9 @@ public class Page extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectServer = null;
         try {
             retObjectServer = classInstance.Get("Server");
-            JCObject val = (JCObject)retObjectServer;
-            return new HttpServerUtility(val);
+            return new HttpServerUtility(retObjectServer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServer != null ? retObjectServer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServer != null ? retObjectServer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3245,10 +3233,9 @@ public class Page extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectModelBindingExecutionContext = null;
         try {
             retObjectModelBindingExecutionContext = classInstance.Get("ModelBindingExecutionContext");
-            JCObject val = (JCObject)retObjectModelBindingExecutionContext;
-            return new ModelBindingExecutionContext(val);
+            return new ModelBindingExecutionContext(retObjectModelBindingExecutionContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectModelBindingExecutionContext != null ? retObjectModelBindingExecutionContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectModelBindingExecutionContext != null ? retObjectModelBindingExecutionContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3269,10 +3256,9 @@ public class Page extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectModelState = null;
         try {
             retObjectModelState = classInstance.Get("ModelState");
-            JCObject val = (JCObject)retObjectModelState;
-            return new ModelStateDictionary(val);
+            return new ModelStateDictionary(retObjectModelState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectModelState != null ? retObjectModelState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectModelState != null ? retObjectModelState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3302,10 +3288,9 @@ public class Page extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectRouteData = null;
         try {
             retObjectRouteData = classInstance.Get("RouteData");
-            JCObject val = (JCObject)retObjectRouteData;
-            return new RouteData(val);
+            return new RouteData(retObjectRouteData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRouteData != null ? retObjectRouteData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRouteData != null ? retObjectRouteData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3332,10 +3317,9 @@ public class Page extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectSession = null;
         try {
             retObjectSession = classInstance.Get("Session");
-            JCObject val = (JCObject)retObjectSession;
-            return new HttpSessionState(val);
+            return new HttpSessionState(retObjectSession);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSession != null ? retObjectSession.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSession != null ? retObjectSession.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3362,10 +3346,9 @@ public class Page extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectTrace = null;
         try {
             retObjectTrace = classInstance.Get("Trace");
-            JCObject val = (JCObject)retObjectTrace;
-            return new TraceContext(val);
+            return new TraceContext(retObjectTrace);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrace != null ? retObjectTrace.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrace != null ? retObjectTrace.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3392,10 +3375,9 @@ public class Page extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectTraceModeValue = null;
         try {
             retObjectTraceModeValue = classInstance.Get("TraceModeValue");
-            JCObject val = (JCObject)retObjectTraceModeValue;
-            return new TraceMode(val);
+            return new TraceMode(retObjectTraceModeValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTraceModeValue != null ? retObjectTraceModeValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTraceModeValue != null ? retObjectTraceModeValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3462,10 +3444,9 @@ public class Page extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectPageAdapter = null;
         try {
             retObjectPageAdapter = classInstance.Get("PageAdapter");
-            JCObject val = (JCObject)retObjectPageAdapter;
-            return new PageAdapter(val);
+            return new PageAdapter(retObjectPageAdapter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPageAdapter != null ? retObjectPageAdapter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPageAdapter != null ? retObjectPageAdapter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3484,10 +3465,9 @@ public class Page extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectClientScript = null;
         try {
             retObjectClientScript = classInstance.Get("ClientScript");
-            JCObject val = (JCObject)retObjectClientScript;
-            return new ClientScriptManager(val);
+            return new ClientScriptManager(retObjectClientScript);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientScript != null ? retObjectClientScript.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientScript != null ? retObjectClientScript.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3506,10 +3486,9 @@ public class Page extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectAutoPostBackControl = null;
         try {
             retObjectAutoPostBackControl = classInstance.Get("AutoPostBackControl");
-            JCObject val = (JCObject)retObjectAutoPostBackControl;
-            return new Control(val);
+            return new Control(retObjectAutoPostBackControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoPostBackControl != null ? retObjectAutoPostBackControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoPostBackControl != null ? retObjectAutoPostBackControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3545,10 +3524,9 @@ public class Page extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectForm = null;
         try {
             retObjectForm = classInstance.Get("Form");
-            JCObject val = (JCObject)retObjectForm;
-            return new HtmlForm(val);
+            return new HtmlForm(retObjectForm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForm != null ? retObjectForm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForm != null ? retObjectForm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3567,10 +3545,9 @@ public class Page extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectHeader = null;
         try {
             retObjectHeader = classInstance.Get("Header");
-            JCObject val = (JCObject)retObjectHeader;
-            return new HtmlHead(val);
+            return new HtmlHead(retObjectHeader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeader != null ? retObjectHeader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeader != null ? retObjectHeader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3605,10 +3582,9 @@ public class Page extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectMaster = null;
         try {
             retObjectMaster = classInstance.Get("Master");
-            JCObject val = (JCObject)retObjectMaster;
-            return new MasterPage(val);
+            return new MasterPage(retObjectMaster);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaster != null ? retObjectMaster.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaster != null ? retObjectMaster.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3656,10 +3632,9 @@ public class Page extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectPreviousPage = null;
         try {
             retObjectPreviousPage = classInstance.Get("PreviousPage");
-            JCObject val = (JCObject)retObjectPreviousPage;
-            return new Page(val);
+            return new Page(retObjectPreviousPage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreviousPage != null ? retObjectPreviousPage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreviousPage != null ? retObjectPreviousPage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3691,10 +3666,9 @@ public class Page extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectUnobtrusiveValidationMode = null;
         try {
             retObjectUnobtrusiveValidationMode = classInstance.Get("UnobtrusiveValidationMode");
-            JCObject val = (JCObject)retObjectUnobtrusiveValidationMode;
-            return new UnobtrusiveValidationMode(val);
+            return new UnobtrusiveValidationMode(retObjectUnobtrusiveValidationMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnobtrusiveValidationMode != null ? retObjectUnobtrusiveValidationMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnobtrusiveValidationMode != null ? retObjectUnobtrusiveValidationMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3731,10 +3705,9 @@ public class Page extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectValidators = null;
         try {
             retObjectValidators = classInstance.Get("Validators");
-            JCObject val = (JCObject)retObjectValidators;
-            return new ValidatorCollection(val);
+            return new ValidatorCollection(retObjectValidators);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidators != null ? retObjectValidators.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidators != null ? retObjectValidators.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3753,10 +3726,9 @@ public class Page extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectViewStateEncryptionMode = null;
         try {
             retObjectViewStateEncryptionMode = classInstance.Get("ViewStateEncryptionMode");
-            JCObject val = (JCObject)retObjectViewStateEncryptionMode;
-            return new ViewStateEncryptionMode(val);
+            return new ViewStateEncryptionMode(retObjectViewStateEncryptionMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectViewStateEncryptionMode != null ? retObjectViewStateEncryptionMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectViewStateEncryptionMode != null ? retObjectViewStateEncryptionMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -199,10 +199,9 @@ public class OleDbEnumerator extends NetObject  {
         java.lang.Object retObjectGetElements = null;
         try {
             retObjectGetElements = classInstance.Invoke("GetElements");
-            JCObject objGetElements = (JCObject)retObjectGetElements;
-            return new DataTable(objGetElements);
+            return new DataTable(retObjectGetElements);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetElements != null ? retObjectGetElements.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetElements != null ? retObjectGetElements.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -237,10 +236,9 @@ public class OleDbEnumerator extends NetObject  {
         java.lang.Object retObjectGetEnumerator = null;
         try {
             retObjectGetEnumerator = classType.Invoke("GetEnumerator", type == null ? null : type.getJCOInstance());
-            JCObject objGetEnumerator = (JCObject)retObjectGetEnumerator;
-            return new OleDbDataReader(objGetEnumerator);
+            return new OleDbDataReader(retObjectGetEnumerator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEnumerator != null ? retObjectGetEnumerator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEnumerator != null ? retObjectGetEnumerator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -274,10 +272,9 @@ public class OleDbEnumerator extends NetObject  {
         java.lang.Object retObjectGetRootEnumerator = null;
         try {
             retObjectGetRootEnumerator = classType.Invoke("GetRootEnumerator");
-            JCObject objGetRootEnumerator = (JCObject)retObjectGetRootEnumerator;
-            return new OleDbDataReader(objGetRootEnumerator);
+            return new OleDbDataReader(retObjectGetRootEnumerator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRootEnumerator != null ? retObjectGetRootEnumerator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRootEnumerator != null ? retObjectGetRootEnumerator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

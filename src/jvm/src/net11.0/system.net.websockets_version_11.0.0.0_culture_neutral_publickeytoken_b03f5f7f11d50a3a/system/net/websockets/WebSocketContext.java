@@ -242,10 +242,9 @@ public class WebSocketContext extends NetObject  {
         java.lang.Object retObjectSecWebSocketProtocols = null;
         try {
             retObjectSecWebSocketProtocols = classInstance.Get("SecWebSocketProtocols");
-            JCObject val = (JCObject)retObjectSecWebSocketProtocols;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectSecWebSocketProtocols);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecWebSocketProtocols != null ? retObjectSecWebSocketProtocols.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecWebSocketProtocols != null ? retObjectSecWebSocketProtocols.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -264,10 +263,9 @@ public class WebSocketContext extends NetObject  {
         java.lang.Object retObjectHeaders = null;
         try {
             retObjectHeaders = classInstance.Get("Headers");
-            JCObject val = (JCObject)retObjectHeaders;
-            return new NameValueCollection(val);
+            return new NameValueCollection(retObjectHeaders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaders != null ? retObjectHeaders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaders != null ? retObjectHeaders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -286,10 +284,9 @@ public class WebSocketContext extends NetObject  {
         java.lang.Object retObjectCookieCollection = null;
         try {
             retObjectCookieCollection = classInstance.Get("CookieCollection");
-            JCObject val = (JCObject)retObjectCookieCollection;
-            return new CookieCollection(val);
+            return new CookieCollection(retObjectCookieCollection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCookieCollection != null ? retObjectCookieCollection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCookieCollection != null ? retObjectCookieCollection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -308,10 +305,9 @@ public class WebSocketContext extends NetObject  {
         java.lang.Object retObjectWebSocket = null;
         try {
             retObjectWebSocket = classInstance.Get("WebSocket");
-            JCObject val = (JCObject)retObjectWebSocket;
-            return new WebSocket(val);
+            return new WebSocket(retObjectWebSocket);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWebSocket != null ? retObjectWebSocket.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWebSocket != null ? retObjectWebSocket.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -330,10 +326,9 @@ public class WebSocketContext extends NetObject  {
         java.lang.Object retObjectUser = null;
         try {
             retObjectUser = classInstance.Get("User");
-            JCObject val = (JCObject)retObjectUser;
-            return new IPrincipalImplementation(val);
+            return new IPrincipalImplementation(retObjectUser);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUser != null ? retObjectUser.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUser != null ? retObjectUser.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -415,10 +410,9 @@ public class WebSocketContext extends NetObject  {
         java.lang.Object retObjectRequestUri = null;
         try {
             retObjectRequestUri = classInstance.Get("RequestUri");
-            JCObject val = (JCObject)retObjectRequestUri;
-            return new Uri(val);
+            return new Uri(retObjectRequestUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRequestUri != null ? retObjectRequestUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRequestUri != null ? retObjectRequestUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

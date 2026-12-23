@@ -248,10 +248,9 @@ public class CorrelationManager extends NetObject  {
         java.lang.Object retObjectLogicalOperationStack = null;
         try {
             retObjectLogicalOperationStack = classInstance.Get("LogicalOperationStack");
-            JCObject val = (JCObject)retObjectLogicalOperationStack;
-            return new Stack(val);
+            return new Stack(retObjectLogicalOperationStack);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLogicalOperationStack != null ? retObjectLogicalOperationStack.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLogicalOperationStack != null ? retObjectLogicalOperationStack.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -271,10 +270,9 @@ public class CorrelationManager extends NetObject  {
         java.lang.Object retObjectActivityId = null;
         try {
             retObjectActivityId = classInstance.Get("ActivityId");
-            JCObject val = (JCObject)retObjectActivityId;
-            return new Guid(val);
+            return new Guid(retObjectActivityId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivityId != null ? retObjectActivityId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivityId != null ? retObjectActivityId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

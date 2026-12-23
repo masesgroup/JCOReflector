@@ -234,10 +234,9 @@ public class ActivatableWorkflowsQueryResult extends system.runtime.durableinsta
         java.lang.Object retObjectActivationParameters = null;
         try {
             retObjectActivationParameters = classInstance.Get("ActivationParameters");
-            JCObject val = (JCObject)retObjectActivationParameters;
-            return new List_1(val);
+            return new List_1(retObjectActivationParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivationParameters != null ? retObjectActivationParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivationParameters != null ? retObjectActivationParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

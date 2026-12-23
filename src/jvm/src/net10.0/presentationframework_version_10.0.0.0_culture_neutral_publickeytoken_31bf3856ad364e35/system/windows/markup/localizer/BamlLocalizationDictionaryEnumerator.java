@@ -108,8 +108,8 @@ public class BamlLocalizationDictionaryEnumerator extends NetObject implements I
      *
      * @param instance the underlying bridge object: it must be a {@code JCObject}
      */
-    public BamlLocalizationDictionaryEnumerator(JCObject instance) {
-        classInstance = instance.iterator();
+    public BamlLocalizationDictionaryEnumerator(java.lang.Object instance) {
+        classInstance = ((JCObject) instance).iterator();
     }
 
     public String getJCOAssemblyName() {

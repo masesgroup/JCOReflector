@@ -295,10 +295,9 @@ public class AttributeCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectFromExisting = null;
         try {
             retObjectFromExisting = classType.Invoke("FromExisting", existing == null ? null : existing.getJCOInstance(), toObjectFromArray(newAttributes));
-            JCObject objFromExisting = (JCObject)retObjectFromExisting;
-            return new AttributeCollection(objFromExisting);
+            return new AttributeCollection(retObjectFromExisting);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromExisting != null ? retObjectFromExisting.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromExisting != null ? retObjectFromExisting.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -179,10 +179,9 @@ public class ModelFactory extends NetObject  {
         java.lang.Object retObjectCreateItem = null;
         try {
             retObjectCreateItem = classType.Invoke("CreateItem", context == null ? null : context.getJCOInstance(), item == null ? null : item.getJCOInstance());
-            JCObject objCreateItem = (JCObject)retObjectCreateItem;
-            return new ModelItem(objCreateItem);
+            return new ModelItem(retObjectCreateItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateItem != null ? retObjectCreateItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateItem != null ? retObjectCreateItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -212,10 +211,9 @@ public class ModelFactory extends NetObject  {
         java.lang.Object retObjectCreateItem = null;
         try {
             retObjectCreateItem = classType.Invoke("CreateItem", context == null ? null : context.getJCOInstance(), itemType == null ? null : itemType.getJCOInstance(), options == null ? null : options.getJCOInstance(), toObjectFromArray(arguments));
-            JCObject objCreateItem = (JCObject)retObjectCreateItem;
-            return new ModelItem(objCreateItem);
+            return new ModelItem(retObjectCreateItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateItem != null ? retObjectCreateItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateItem != null ? retObjectCreateItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -246,10 +244,9 @@ public class ModelFactory extends NetObject  {
         java.lang.Object retObjectCreateItem = null;
         try {
             retObjectCreateItem = classType.Invoke("CreateItem", context == null ? null : context.getJCOInstance(), itemType == null ? null : itemType.getJCOInstance(), toObjectFromArray(arguments));
-            JCObject objCreateItem = (JCObject)retObjectCreateItem;
-            return new ModelItem(objCreateItem);
+            return new ModelItem(retObjectCreateItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateItem != null ? retObjectCreateItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateItem != null ? retObjectCreateItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -278,10 +275,9 @@ public class ModelFactory extends NetObject  {
         java.lang.Object retObjectCreateStaticMemberItem = null;
         try {
             retObjectCreateStaticMemberItem = classType.Invoke("CreateStaticMemberItem", context == null ? null : context.getJCOInstance(), type == null ? null : type.getJCOInstance(), memberName);
-            JCObject objCreateStaticMemberItem = (JCObject)retObjectCreateStaticMemberItem;
-            return new ModelItem(objCreateStaticMemberItem);
+            return new ModelItem(retObjectCreateStaticMemberItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateStaticMemberItem != null ? retObjectCreateStaticMemberItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateStaticMemberItem != null ? retObjectCreateStaticMemberItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

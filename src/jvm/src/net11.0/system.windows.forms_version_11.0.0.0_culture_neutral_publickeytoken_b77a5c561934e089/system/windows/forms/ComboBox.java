@@ -1409,10 +1409,9 @@ public class ComboBox extends system.windows.forms.ListControl  {
         java.lang.Object retObjectDataSource = null;
         try {
             retObjectDataSource = classInstance.Get("DataSource");
-            JCObject val = (JCObject)retObjectDataSource;
-            return new NetObject(val);
+            return new NetObject(retObjectDataSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataSource != null ? retObjectDataSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataSource != null ? retObjectDataSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1469,10 +1468,9 @@ public class ComboBox extends system.windows.forms.ListControl  {
         java.lang.Object retObjectSelectedItem = null;
         try {
             retObjectSelectedItem = classInstance.Get("SelectedItem");
-            JCObject val = (JCObject)retObjectSelectedItem;
-            return new NetObject(val);
+            return new NetObject(retObjectSelectedItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectedItem != null ? retObjectSelectedItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectedItem != null ? retObjectSelectedItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1575,10 +1573,9 @@ public class ComboBox extends system.windows.forms.ListControl  {
         java.lang.Object retObjectAutoCompleteMode = null;
         try {
             retObjectAutoCompleteMode = classInstance.Get("AutoCompleteMode");
-            JCObject val = (JCObject)retObjectAutoCompleteMode;
-            return new AutoCompleteMode(val);
+            return new AutoCompleteMode(retObjectAutoCompleteMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoCompleteMode != null ? retObjectAutoCompleteMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoCompleteMode != null ? retObjectAutoCompleteMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1632,10 +1629,9 @@ public class ComboBox extends system.windows.forms.ListControl  {
         java.lang.Object retObjectAutoCompleteSource = null;
         try {
             retObjectAutoCompleteSource = classInstance.Get("AutoCompleteSource");
-            JCObject val = (JCObject)retObjectAutoCompleteSource;
-            return new AutoCompleteSource(val);
+            return new AutoCompleteSource(retObjectAutoCompleteSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoCompleteSource != null ? retObjectAutoCompleteSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoCompleteSource != null ? retObjectAutoCompleteSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1707,10 +1703,9 @@ public class ComboBox extends system.windows.forms.ListControl  {
         java.lang.Object retObjectAutoCompleteCustomSource = null;
         try {
             retObjectAutoCompleteCustomSource = classInstance.Get("AutoCompleteCustomSource");
-            JCObject val = (JCObject)retObjectAutoCompleteCustomSource;
-            return new AutoCompleteStringCollection(val);
+            return new AutoCompleteStringCollection(retObjectAutoCompleteCustomSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoCompleteCustomSource != null ? retObjectAutoCompleteCustomSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoCompleteCustomSource != null ? retObjectAutoCompleteCustomSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1772,10 +1767,9 @@ public class ComboBox extends system.windows.forms.ListControl  {
         java.lang.Object retObjectDropDownStyle = null;
         try {
             retObjectDropDownStyle = classInstance.Get("DropDownStyle");
-            JCObject val = (JCObject)retObjectDropDownStyle;
-            return new ComboBoxStyle(val);
+            return new ComboBoxStyle(retObjectDropDownStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDropDownStyle != null ? retObjectDropDownStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDropDownStyle != null ? retObjectDropDownStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1837,10 +1831,9 @@ public class ComboBox extends system.windows.forms.ListControl  {
         java.lang.Object retObjectDrawMode = null;
         try {
             retObjectDrawMode = classInstance.Get("DrawMode");
-            JCObject val = (JCObject)retObjectDrawMode;
-            return new DrawMode(val);
+            return new DrawMode(retObjectDrawMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDrawMode != null ? retObjectDrawMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDrawMode != null ? retObjectDrawMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1895,10 +1888,9 @@ public class ComboBox extends system.windows.forms.ListControl  {
         java.lang.Object retObjectFlatStyle = null;
         try {
             retObjectFlatStyle = classInstance.Get("FlatStyle");
-            JCObject val = (JCObject)retObjectFlatStyle;
-            return new FlatStyle(val);
+            return new FlatStyle(retObjectFlatStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlatStyle != null ? retObjectFlatStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlatStyle != null ? retObjectFlatStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1961,10 +1953,9 @@ public class ComboBox extends system.windows.forms.ListControl  {
         java.lang.Object retObjectPadding = null;
         try {
             retObjectPadding = classInstance.Get("Padding");
-            JCObject val = (JCObject)retObjectPadding;
-            return new Padding(val);
+            return new Padding(retObjectPadding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

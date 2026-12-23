@@ -176,10 +176,9 @@ public class PrimitiveType extends system.data.metadata.edm.SimpleType  {
         java.lang.Object retObjectGetEdmPrimitiveTypes = null;
         try {
             retObjectGetEdmPrimitiveTypes = classType.Invoke("GetEdmPrimitiveTypes");
-            JCObject objGetEdmPrimitiveTypes = (JCObject)retObjectGetEdmPrimitiveTypes;
-            return new ReadOnlyCollection_1(objGetEdmPrimitiveTypes);
+            return new ReadOnlyCollection_1(retObjectGetEdmPrimitiveTypes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEdmPrimitiveTypes != null ? retObjectGetEdmPrimitiveTypes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEdmPrimitiveTypes != null ? retObjectGetEdmPrimitiveTypes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -202,10 +201,9 @@ public class PrimitiveType extends system.data.metadata.edm.SimpleType  {
         java.lang.Object retObjectGetEdmPrimitiveType = null;
         try {
             retObjectGetEdmPrimitiveType = classInstance.Invoke("GetEdmPrimitiveType");
-            JCObject objGetEdmPrimitiveType = (JCObject)retObjectGetEdmPrimitiveType;
-            return new EdmType(objGetEdmPrimitiveType);
+            return new EdmType(retObjectGetEdmPrimitiveType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEdmPrimitiveType != null ? retObjectGetEdmPrimitiveType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEdmPrimitiveType != null ? retObjectGetEdmPrimitiveType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -229,10 +227,9 @@ public class PrimitiveType extends system.data.metadata.edm.SimpleType  {
         java.lang.Object retObjectGetEdmPrimitiveType = null;
         try {
             retObjectGetEdmPrimitiveType = classType.Invoke("GetEdmPrimitiveType", primitiveTypeKind == null ? null : primitiveTypeKind.getJCOInstance());
-            JCObject objGetEdmPrimitiveType = (JCObject)retObjectGetEdmPrimitiveType;
-            return new PrimitiveType(objGetEdmPrimitiveType);
+            return new PrimitiveType(retObjectGetEdmPrimitiveType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEdmPrimitiveType != null ? retObjectGetEdmPrimitiveType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEdmPrimitiveType != null ? retObjectGetEdmPrimitiveType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -255,10 +252,9 @@ public class PrimitiveType extends system.data.metadata.edm.SimpleType  {
         java.lang.Object retObjectFacetDescriptions = null;
         try {
             retObjectFacetDescriptions = classInstance.Get("FacetDescriptions");
-            JCObject val = (JCObject)retObjectFacetDescriptions;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectFacetDescriptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFacetDescriptions != null ? retObjectFacetDescriptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFacetDescriptions != null ? retObjectFacetDescriptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -277,10 +273,9 @@ public class PrimitiveType extends system.data.metadata.edm.SimpleType  {
         java.lang.Object retObjectPrimitiveTypeKind = null;
         try {
             retObjectPrimitiveTypeKind = classInstance.Get("PrimitiveTypeKind");
-            JCObject val = (JCObject)retObjectPrimitiveTypeKind;
-            return new PrimitiveTypeKind(val);
+            return new PrimitiveTypeKind(retObjectPrimitiveTypeKind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrimitiveTypeKind != null ? retObjectPrimitiveTypeKind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrimitiveTypeKind != null ? retObjectPrimitiveTypeKind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -316,10 +311,9 @@ public class PrimitiveType extends system.data.metadata.edm.SimpleType  {
         java.lang.Object retObjectClrEquivalentType = null;
         try {
             retObjectClrEquivalentType = classInstance.Get("ClrEquivalentType");
-            JCObject val = (JCObject)retObjectClrEquivalentType;
-            return new NetType(val);
+            return new NetType(retObjectClrEquivalentType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClrEquivalentType != null ? retObjectClrEquivalentType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClrEquivalentType != null ? retObjectClrEquivalentType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

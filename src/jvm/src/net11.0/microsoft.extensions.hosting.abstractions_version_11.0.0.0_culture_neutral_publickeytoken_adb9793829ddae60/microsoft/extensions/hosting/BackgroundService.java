@@ -181,10 +181,9 @@ public class BackgroundService extends NetObject implements AutoCloseable {
         java.lang.Object retObjectStartAsync = null;
         try {
             retObjectStartAsync = classInstance.Invoke("StartAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objStartAsync = (JCObject)retObjectStartAsync;
-            return new Task(objStartAsync);
+            return new Task(retObjectStartAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartAsync != null ? retObjectStartAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartAsync != null ? retObjectStartAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -210,10 +209,9 @@ public class BackgroundService extends NetObject implements AutoCloseable {
         java.lang.Object retObjectStopAsync = null;
         try {
             retObjectStopAsync = classInstance.Invoke("StopAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objStopAsync = (JCObject)retObjectStopAsync;
-            return new Task(objStopAsync);
+            return new Task(retObjectStopAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStopAsync != null ? retObjectStopAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStopAsync != null ? retObjectStopAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -273,10 +271,9 @@ public class BackgroundService extends NetObject implements AutoCloseable {
         java.lang.Object retObjectExecuteTask = null;
         try {
             retObjectExecuteTask = classInstance.Get("ExecuteTask");
-            JCObject val = (JCObject)retObjectExecuteTask;
-            return new Task(val);
+            return new Task(retObjectExecuteTask);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExecuteTask != null ? retObjectExecuteTask.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExecuteTask != null ? retObjectExecuteTask.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

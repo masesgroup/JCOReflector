@@ -188,10 +188,9 @@ public class SecurityTokenServiceDescriptor extends system.identitymodel.metadat
         java.lang.Object retObjectPassiveRequestorEndpoints = null;
         try {
             retObjectPassiveRequestorEndpoints = classInstance.Get("PassiveRequestorEndpoints");
-            JCObject val = (JCObject)retObjectPassiveRequestorEndpoints;
-            return new Collection_1(val);
+            return new Collection_1(retObjectPassiveRequestorEndpoints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPassiveRequestorEndpoints != null ? retObjectPassiveRequestorEndpoints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPassiveRequestorEndpoints != null ? retObjectPassiveRequestorEndpoints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -210,10 +209,9 @@ public class SecurityTokenServiceDescriptor extends system.identitymodel.metadat
         java.lang.Object retObjectSecurityTokenServiceEndpoints = null;
         try {
             retObjectSecurityTokenServiceEndpoints = classInstance.Get("SecurityTokenServiceEndpoints");
-            JCObject val = (JCObject)retObjectSecurityTokenServiceEndpoints;
-            return new Collection_1(val);
+            return new Collection_1(retObjectSecurityTokenServiceEndpoints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurityTokenServiceEndpoints != null ? retObjectSecurityTokenServiceEndpoints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurityTokenServiceEndpoints != null ? retObjectSecurityTokenServiceEndpoints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

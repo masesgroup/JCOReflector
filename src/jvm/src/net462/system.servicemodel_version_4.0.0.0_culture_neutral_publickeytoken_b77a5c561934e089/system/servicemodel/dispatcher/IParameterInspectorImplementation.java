@@ -158,10 +158,9 @@ public class IParameterInspectorImplementation extends NetObject implements IPar
         java.lang.Object retObjectBeforeCall = null;
         try {
             retObjectBeforeCall = classInstance.Invoke("BeforeCall", operationName, toObjectFromArray(inputs));
-            JCObject objBeforeCall = (JCObject)retObjectBeforeCall;
-            return new NetObject(objBeforeCall);
+            return new NetObject(retObjectBeforeCall);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeforeCall != null ? retObjectBeforeCall.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeforeCall != null ? retObjectBeforeCall.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

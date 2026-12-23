@@ -180,10 +180,9 @@ public class SystemIcons extends NetObject  {
         java.lang.Object retObjectGetStockIcon = null;
         try {
             retObjectGetStockIcon = classType.Invoke("GetStockIcon", stockIcon == null ? null : stockIcon.getJCOInstance(), size);
-            JCObject objGetStockIcon = (JCObject)retObjectGetStockIcon;
-            return new Icon(objGetStockIcon);
+            return new Icon(retObjectGetStockIcon);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStockIcon != null ? retObjectGetStockIcon.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStockIcon != null ? retObjectGetStockIcon.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -212,10 +211,9 @@ public class SystemIcons extends NetObject  {
         java.lang.Object retObjectGetStockIcon = null;
         try {
             retObjectGetStockIcon = classType.Invoke("GetStockIcon", stockIcon == null ? null : stockIcon.getJCOInstance(), options == null ? null : options.getJCOInstance());
-            JCObject objGetStockIcon = (JCObject)retObjectGetStockIcon;
-            return new Icon(objGetStockIcon);
+            return new Icon(retObjectGetStockIcon);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStockIcon != null ? retObjectGetStockIcon.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStockIcon != null ? retObjectGetStockIcon.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -246,10 +244,9 @@ public class SystemIcons extends NetObject  {
         java.lang.Object retObjectApplication = null;
         try {
             retObjectApplication = classType.Get("Application");
-            JCObject val = (JCObject)retObjectApplication;
-            return new Icon(val);
+            return new Icon(retObjectApplication);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectApplication != null ? retObjectApplication.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectApplication != null ? retObjectApplication.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -276,10 +273,9 @@ public class SystemIcons extends NetObject  {
         java.lang.Object retObjectAsterisk = null;
         try {
             retObjectAsterisk = classType.Get("Asterisk");
-            JCObject val = (JCObject)retObjectAsterisk;
-            return new Icon(val);
+            return new Icon(retObjectAsterisk);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsterisk != null ? retObjectAsterisk.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsterisk != null ? retObjectAsterisk.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -306,10 +302,9 @@ public class SystemIcons extends NetObject  {
         java.lang.Object retObjectError = null;
         try {
             retObjectError = classType.Get("Error");
-            JCObject val = (JCObject)retObjectError;
-            return new Icon(val);
+            return new Icon(retObjectError);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectError != null ? retObjectError.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectError != null ? retObjectError.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -336,10 +331,9 @@ public class SystemIcons extends NetObject  {
         java.lang.Object retObjectExclamation = null;
         try {
             retObjectExclamation = classType.Get("Exclamation");
-            JCObject val = (JCObject)retObjectExclamation;
-            return new Icon(val);
+            return new Icon(retObjectExclamation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExclamation != null ? retObjectExclamation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExclamation != null ? retObjectExclamation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -366,10 +360,9 @@ public class SystemIcons extends NetObject  {
         java.lang.Object retObjectHand = null;
         try {
             retObjectHand = classType.Get("Hand");
-            JCObject val = (JCObject)retObjectHand;
-            return new Icon(val);
+            return new Icon(retObjectHand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHand != null ? retObjectHand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHand != null ? retObjectHand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -396,10 +389,9 @@ public class SystemIcons extends NetObject  {
         java.lang.Object retObjectInformation = null;
         try {
             retObjectInformation = classType.Get("Information");
-            JCObject val = (JCObject)retObjectInformation;
-            return new Icon(val);
+            return new Icon(retObjectInformation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInformation != null ? retObjectInformation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInformation != null ? retObjectInformation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -426,10 +418,9 @@ public class SystemIcons extends NetObject  {
         java.lang.Object retObjectQuestion = null;
         try {
             retObjectQuestion = classType.Get("Question");
-            JCObject val = (JCObject)retObjectQuestion;
-            return new Icon(val);
+            return new Icon(retObjectQuestion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectQuestion != null ? retObjectQuestion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectQuestion != null ? retObjectQuestion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -460,10 +451,9 @@ public class SystemIcons extends NetObject  {
         java.lang.Object retObjectShield = null;
         try {
             retObjectShield = classType.Get("Shield");
-            JCObject val = (JCObject)retObjectShield;
-            return new Icon(val);
+            return new Icon(retObjectShield);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShield != null ? retObjectShield.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShield != null ? retObjectShield.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -490,10 +480,9 @@ public class SystemIcons extends NetObject  {
         java.lang.Object retObjectWarning = null;
         try {
             retObjectWarning = classType.Get("Warning");
-            JCObject val = (JCObject)retObjectWarning;
-            return new Icon(val);
+            return new Icon(retObjectWarning);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWarning != null ? retObjectWarning.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWarning != null ? retObjectWarning.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -520,10 +509,9 @@ public class SystemIcons extends NetObject  {
         java.lang.Object retObjectWinLogo = null;
         try {
             retObjectWinLogo = classType.Get("WinLogo");
-            JCObject val = (JCObject)retObjectWinLogo;
-            return new Icon(val);
+            return new Icon(retObjectWinLogo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWinLogo != null ? retObjectWinLogo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWinLogo != null ? retObjectWinLogo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

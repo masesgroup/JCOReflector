@@ -201,10 +201,9 @@ public class SequentialActivityDesigner extends system.workflow.componentmodel.d
         java.lang.Object retObjectGetNextSelectableObject = null;
         try {
             retObjectGetNextSelectableObject = classInstance.Invoke("GetNextSelectableObject", obj == null ? null : obj.getJCOInstance(), direction == null ? null : direction.getJCOInstance());
-            JCObject objGetNextSelectableObject = (JCObject)retObjectGetNextSelectableObject;
-            return new NetObject(objGetNextSelectableObject);
+            return new NetObject(retObjectGetNextSelectableObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNextSelectableObject != null ? retObjectGetNextSelectableObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNextSelectableObject != null ? retObjectGetNextSelectableObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -235,10 +234,9 @@ public class SequentialActivityDesigner extends system.workflow.componentmodel.d
         java.lang.Object retObjectHitTest = null;
         try {
             retObjectHitTest = classInstance.Invoke("HitTest", point == null ? null : point.getJCOInstance());
-            JCObject objHitTest = (JCObject)retObjectHitTest;
-            return new HitTestInfo(objHitTest);
+            return new HitTestInfo(retObjectHitTest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHitTest != null ? retObjectHitTest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHitTest != null ? retObjectHitTest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

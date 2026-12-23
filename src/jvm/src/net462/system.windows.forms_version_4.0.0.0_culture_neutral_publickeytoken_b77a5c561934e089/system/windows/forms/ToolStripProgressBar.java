@@ -758,10 +758,9 @@ public class ToolStripProgressBar extends system.windows.forms.ToolStripControlH
         java.lang.Object retObjectProgressBar = null;
         try {
             retObjectProgressBar = classInstance.Get("ProgressBar");
-            JCObject val = (JCObject)retObjectProgressBar;
-            return new ProgressBar(val);
+            return new ProgressBar(retObjectProgressBar);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProgressBar != null ? retObjectProgressBar.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProgressBar != null ? retObjectProgressBar.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -780,10 +779,9 @@ public class ToolStripProgressBar extends system.windows.forms.ToolStripControlH
         java.lang.Object retObjectStyle = null;
         try {
             retObjectStyle = classInstance.Get("Style");
-            JCObject val = (JCObject)retObjectStyle;
-            return new ProgressBarStyle(val);
+            return new ProgressBarStyle(retObjectStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStyle != null ? retObjectStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStyle != null ? retObjectStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -288,10 +288,9 @@ public class Domain extends system.directoryservices.activedirectory.ActiveDirec
         java.lang.Object retObjectGetComputerDomain = null;
         try {
             retObjectGetComputerDomain = classType.Invoke("GetComputerDomain");
-            JCObject objGetComputerDomain = (JCObject)retObjectGetComputerDomain;
-            return new Domain(objGetComputerDomain);
+            return new Domain(retObjectGetComputerDomain);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetComputerDomain != null ? retObjectGetComputerDomain.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetComputerDomain != null ? retObjectGetComputerDomain.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -332,10 +331,9 @@ public class Domain extends system.directoryservices.activedirectory.ActiveDirec
         java.lang.Object retObjectGetCurrentDomain = null;
         try {
             retObjectGetCurrentDomain = classType.Invoke("GetCurrentDomain");
-            JCObject objGetCurrentDomain = (JCObject)retObjectGetCurrentDomain;
-            return new Domain(objGetCurrentDomain);
+            return new Domain(retObjectGetCurrentDomain);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCurrentDomain != null ? retObjectGetCurrentDomain.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCurrentDomain != null ? retObjectGetCurrentDomain.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -377,10 +375,9 @@ public class Domain extends system.directoryservices.activedirectory.ActiveDirec
         java.lang.Object retObjectGetDomain = null;
         try {
             retObjectGetDomain = classType.Invoke("GetDomain", context == null ? null : context.getJCOInstance());
-            JCObject objGetDomain = (JCObject)retObjectGetDomain;
-            return new Domain(objGetDomain);
+            return new Domain(retObjectGetDomain);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDomain != null ? retObjectGetDomain.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDomain != null ? retObjectGetDomain.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -417,10 +414,9 @@ public class Domain extends system.directoryservices.activedirectory.ActiveDirec
         java.lang.Object retObjectFindDomainController = null;
         try {
             retObjectFindDomainController = classInstance.Invoke("FindDomainController");
-            JCObject objFindDomainController = (JCObject)retObjectFindDomainController;
-            return new DomainController(objFindDomainController);
+            return new DomainController(retObjectFindDomainController);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindDomainController != null ? retObjectFindDomainController.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindDomainController != null ? retObjectFindDomainController.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -458,10 +454,9 @@ public class Domain extends system.directoryservices.activedirectory.ActiveDirec
         java.lang.Object retObjectFindDomainController = null;
         try {
             retObjectFindDomainController = classInstance.Invoke("FindDomainController", flag == null ? null : flag.getJCOInstance());
-            JCObject objFindDomainController = (JCObject)retObjectFindDomainController;
-            return new DomainController(objFindDomainController);
+            return new DomainController(retObjectFindDomainController);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindDomainController != null ? retObjectFindDomainController.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindDomainController != null ? retObjectFindDomainController.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -499,10 +494,9 @@ public class Domain extends system.directoryservices.activedirectory.ActiveDirec
         java.lang.Object retObjectFindDomainController = null;
         try {
             retObjectFindDomainController = classInstance.Invoke("FindDomainController", siteName);
-            JCObject objFindDomainController = (JCObject)retObjectFindDomainController;
-            return new DomainController(objFindDomainController);
+            return new DomainController(retObjectFindDomainController);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindDomainController != null ? retObjectFindDomainController.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindDomainController != null ? retObjectFindDomainController.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -541,10 +535,9 @@ public class Domain extends system.directoryservices.activedirectory.ActiveDirec
         java.lang.Object retObjectFindDomainController = null;
         try {
             retObjectFindDomainController = classInstance.Invoke("FindDomainController", siteName, flag == null ? null : flag.getJCOInstance());
-            JCObject objFindDomainController = (JCObject)retObjectFindDomainController;
-            return new DomainController(objFindDomainController);
+            return new DomainController(retObjectFindDomainController);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindDomainController != null ? retObjectFindDomainController.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindDomainController != null ? retObjectFindDomainController.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -575,10 +568,9 @@ public class Domain extends system.directoryservices.activedirectory.ActiveDirec
         java.lang.Object retObjectFindAllDiscoverableDomainControllers = null;
         try {
             retObjectFindAllDiscoverableDomainControllers = classInstance.Invoke("FindAllDiscoverableDomainControllers");
-            JCObject objFindAllDiscoverableDomainControllers = (JCObject)retObjectFindAllDiscoverableDomainControllers;
-            return new DomainControllerCollection(objFindAllDiscoverableDomainControllers);
+            return new DomainControllerCollection(retObjectFindAllDiscoverableDomainControllers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindAllDiscoverableDomainControllers != null ? retObjectFindAllDiscoverableDomainControllers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindAllDiscoverableDomainControllers != null ? retObjectFindAllDiscoverableDomainControllers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -613,10 +605,9 @@ public class Domain extends system.directoryservices.activedirectory.ActiveDirec
         java.lang.Object retObjectFindAllDiscoverableDomainControllers = null;
         try {
             retObjectFindAllDiscoverableDomainControllers = classInstance.Invoke("FindAllDiscoverableDomainControllers", siteName);
-            JCObject objFindAllDiscoverableDomainControllers = (JCObject)retObjectFindAllDiscoverableDomainControllers;
-            return new DomainControllerCollection(objFindAllDiscoverableDomainControllers);
+            return new DomainControllerCollection(retObjectFindAllDiscoverableDomainControllers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindAllDiscoverableDomainControllers != null ? retObjectFindAllDiscoverableDomainControllers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindAllDiscoverableDomainControllers != null ? retObjectFindAllDiscoverableDomainControllers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -654,10 +645,9 @@ public class Domain extends system.directoryservices.activedirectory.ActiveDirec
         java.lang.Object retObjectFindAllDomainControllers = null;
         try {
             retObjectFindAllDomainControllers = classInstance.Invoke("FindAllDomainControllers");
-            JCObject objFindAllDomainControllers = (JCObject)retObjectFindAllDomainControllers;
-            return new DomainControllerCollection(objFindAllDomainControllers);
+            return new DomainControllerCollection(retObjectFindAllDomainControllers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindAllDomainControllers != null ? retObjectFindAllDomainControllers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindAllDomainControllers != null ? retObjectFindAllDomainControllers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -696,10 +686,9 @@ public class Domain extends system.directoryservices.activedirectory.ActiveDirec
         java.lang.Object retObjectFindAllDomainControllers = null;
         try {
             retObjectFindAllDomainControllers = classInstance.Invoke("FindAllDomainControllers", siteName);
-            JCObject objFindAllDomainControllers = (JCObject)retObjectFindAllDomainControllers;
-            return new DomainControllerCollection(objFindAllDomainControllers);
+            return new DomainControllerCollection(retObjectFindAllDomainControllers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindAllDomainControllers != null ? retObjectFindAllDomainControllers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindAllDomainControllers != null ? retObjectFindAllDomainControllers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -740,10 +729,9 @@ public class Domain extends system.directoryservices.activedirectory.ActiveDirec
         java.lang.Object retObjectGetTrustRelationship = null;
         try {
             retObjectGetTrustRelationship = classInstance.Invoke("GetTrustRelationship", targetDomainName);
-            JCObject objGetTrustRelationship = (JCObject)retObjectGetTrustRelationship;
-            return new TrustRelationshipInformation(objGetTrustRelationship);
+            return new TrustRelationshipInformation(retObjectGetTrustRelationship);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTrustRelationship != null ? retObjectGetTrustRelationship.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTrustRelationship != null ? retObjectGetTrustRelationship.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -783,10 +771,9 @@ public class Domain extends system.directoryservices.activedirectory.ActiveDirec
         java.lang.Object retObjectGetAllTrustRelationships = null;
         try {
             retObjectGetAllTrustRelationships = classInstance.Invoke("GetAllTrustRelationships");
-            JCObject objGetAllTrustRelationships = (JCObject)retObjectGetAllTrustRelationships;
-            return new TrustRelationshipInformationCollection(objGetAllTrustRelationships);
+            return new TrustRelationshipInformationCollection(retObjectGetAllTrustRelationships);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAllTrustRelationships != null ? retObjectGetAllTrustRelationships.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAllTrustRelationships != null ? retObjectGetAllTrustRelationships.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -821,10 +808,9 @@ public class Domain extends system.directoryservices.activedirectory.ActiveDirec
         java.lang.Object retObjectGetDirectoryEntry = null;
         try {
             retObjectGetDirectoryEntry = classInstance.Invoke("GetDirectoryEntry");
-            JCObject objGetDirectoryEntry = (JCObject)retObjectGetDirectoryEntry;
-            return new DirectoryEntry(objGetDirectoryEntry);
+            return new DirectoryEntry(retObjectGetDirectoryEntry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDirectoryEntry != null ? retObjectGetDirectoryEntry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDirectoryEntry != null ? retObjectGetDirectoryEntry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1446,10 +1432,9 @@ public class Domain extends system.directoryservices.activedirectory.ActiveDirec
         java.lang.Object retObjectParent = null;
         try {
             retObjectParent = classInstance.Get("Parent");
-            JCObject val = (JCObject)retObjectParent;
-            return new Domain(val);
+            return new Domain(retObjectParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1480,10 +1465,9 @@ public class Domain extends system.directoryservices.activedirectory.ActiveDirec
         java.lang.Object retObjectChildren = null;
         try {
             retObjectChildren = classInstance.Get("Children");
-            JCObject val = (JCObject)retObjectChildren;
-            return new DomainCollection(val);
+            return new DomainCollection(retObjectChildren);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChildren != null ? retObjectChildren.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChildren != null ? retObjectChildren.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1517,10 +1501,9 @@ public class Domain extends system.directoryservices.activedirectory.ActiveDirec
         java.lang.Object retObjectInfrastructureRoleOwner = null;
         try {
             retObjectInfrastructureRoleOwner = classInstance.Get("InfrastructureRoleOwner");
-            JCObject val = (JCObject)retObjectInfrastructureRoleOwner;
-            return new DomainController(val);
+            return new DomainController(retObjectInfrastructureRoleOwner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInfrastructureRoleOwner != null ? retObjectInfrastructureRoleOwner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInfrastructureRoleOwner != null ? retObjectInfrastructureRoleOwner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1554,10 +1537,9 @@ public class Domain extends system.directoryservices.activedirectory.ActiveDirec
         java.lang.Object retObjectPdcRoleOwner = null;
         try {
             retObjectPdcRoleOwner = classInstance.Get("PdcRoleOwner");
-            JCObject val = (JCObject)retObjectPdcRoleOwner;
-            return new DomainController(val);
+            return new DomainController(retObjectPdcRoleOwner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPdcRoleOwner != null ? retObjectPdcRoleOwner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPdcRoleOwner != null ? retObjectPdcRoleOwner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1591,10 +1573,9 @@ public class Domain extends system.directoryservices.activedirectory.ActiveDirec
         java.lang.Object retObjectRidRoleOwner = null;
         try {
             retObjectRidRoleOwner = classInstance.Get("RidRoleOwner");
-            JCObject val = (JCObject)retObjectRidRoleOwner;
-            return new DomainController(val);
+            return new DomainController(retObjectRidRoleOwner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRidRoleOwner != null ? retObjectRidRoleOwner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRidRoleOwner != null ? retObjectRidRoleOwner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1629,10 +1610,9 @@ public class Domain extends system.directoryservices.activedirectory.ActiveDirec
         java.lang.Object retObjectDomainControllers = null;
         try {
             retObjectDomainControllers = classInstance.Get("DomainControllers");
-            JCObject val = (JCObject)retObjectDomainControllers;
-            return new DomainControllerCollection(val);
+            return new DomainControllerCollection(retObjectDomainControllers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDomainControllers != null ? retObjectDomainControllers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDomainControllers != null ? retObjectDomainControllers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1661,10 +1641,9 @@ public class Domain extends system.directoryservices.activedirectory.ActiveDirec
         java.lang.Object retObjectDomainMode = null;
         try {
             retObjectDomainMode = classInstance.Get("DomainMode");
-            JCObject val = (JCObject)retObjectDomainMode;
-            return new DomainMode(val);
+            return new DomainMode(retObjectDomainMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDomainMode != null ? retObjectDomainMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDomainMode != null ? retObjectDomainMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1698,10 +1677,9 @@ public class Domain extends system.directoryservices.activedirectory.ActiveDirec
         java.lang.Object retObjectForest = null;
         try {
             retObjectForest = classInstance.Get("Forest");
-            JCObject val = (JCObject)retObjectForest;
-            return new Forest(val);
+            return new Forest(retObjectForest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForest != null ? retObjectForest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForest != null ? retObjectForest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

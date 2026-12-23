@@ -258,10 +258,9 @@ public class QuicListenerOptions extends NetObject  {
         java.lang.Object retObjectApplicationProtocols = null;
         try {
             retObjectApplicationProtocols = classInstance.Get("ApplicationProtocols");
-            JCObject val = (JCObject)retObjectApplicationProtocols;
-            return new List_1(val);
+            return new List_1(retObjectApplicationProtocols);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectApplicationProtocols != null ? retObjectApplicationProtocols.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectApplicationProtocols != null ? retObjectApplicationProtocols.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -335,10 +334,9 @@ public class QuicListenerOptions extends NetObject  {
         java.lang.Object retObjectListenEndPoint = null;
         try {
             retObjectListenEndPoint = classInstance.Get("ListenEndPoint");
-            JCObject val = (JCObject)retObjectListenEndPoint;
-            return new IPEndPoint(val);
+            return new IPEndPoint(retObjectListenEndPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectListenEndPoint != null ? retObjectListenEndPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectListenEndPoint != null ? retObjectListenEndPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

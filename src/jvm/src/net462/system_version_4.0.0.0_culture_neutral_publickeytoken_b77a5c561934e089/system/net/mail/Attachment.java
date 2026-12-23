@@ -383,10 +383,9 @@ public class Attachment extends system.net.mail.AttachmentBase  {
         java.lang.Object retObjectCreateAttachmentFromString = null;
         try {
             retObjectCreateAttachmentFromString = classType.Invoke("CreateAttachmentFromString", content, contentType == null ? null : contentType.getJCOInstance());
-            JCObject objCreateAttachmentFromString = (JCObject)retObjectCreateAttachmentFromString;
-            return new Attachment(objCreateAttachmentFromString);
+            return new Attachment(retObjectCreateAttachmentFromString);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateAttachmentFromString != null ? retObjectCreateAttachmentFromString.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateAttachmentFromString != null ? retObjectCreateAttachmentFromString.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -416,10 +415,9 @@ public class Attachment extends system.net.mail.AttachmentBase  {
         java.lang.Object retObjectCreateAttachmentFromString = null;
         try {
             retObjectCreateAttachmentFromString = classType.Invoke("CreateAttachmentFromString", content, name);
-            JCObject objCreateAttachmentFromString = (JCObject)retObjectCreateAttachmentFromString;
-            return new Attachment(objCreateAttachmentFromString);
+            return new Attachment(retObjectCreateAttachmentFromString);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateAttachmentFromString != null ? retObjectCreateAttachmentFromString.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateAttachmentFromString != null ? retObjectCreateAttachmentFromString.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -451,10 +449,9 @@ public class Attachment extends system.net.mail.AttachmentBase  {
         java.lang.Object retObjectCreateAttachmentFromString = null;
         try {
             retObjectCreateAttachmentFromString = classType.Invoke("CreateAttachmentFromString", content, name, contentEncoding == null ? null : contentEncoding.getJCOInstance(), mediaType);
-            JCObject objCreateAttachmentFromString = (JCObject)retObjectCreateAttachmentFromString;
-            return new Attachment(objCreateAttachmentFromString);
+            return new Attachment(retObjectCreateAttachmentFromString);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateAttachmentFromString != null ? retObjectCreateAttachmentFromString.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateAttachmentFromString != null ? retObjectCreateAttachmentFromString.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -477,10 +474,9 @@ public class Attachment extends system.net.mail.AttachmentBase  {
         java.lang.Object retObjectContentDisposition = null;
         try {
             retObjectContentDisposition = classInstance.Get("ContentDisposition");
-            JCObject val = (JCObject)retObjectContentDisposition;
-            return new ContentDisposition(val);
+            return new ContentDisposition(retObjectContentDisposition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContentDisposition != null ? retObjectContentDisposition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContentDisposition != null ? retObjectContentDisposition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -548,10 +544,9 @@ public class Attachment extends system.net.mail.AttachmentBase  {
         java.lang.Object retObjectNameEncoding = null;
         try {
             retObjectNameEncoding = classInstance.Get("NameEncoding");
-            JCObject val = (JCObject)retObjectNameEncoding;
-            return new Encoding(val);
+            return new Encoding(retObjectNameEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNameEncoding != null ? retObjectNameEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNameEncoding != null ? retObjectNameEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

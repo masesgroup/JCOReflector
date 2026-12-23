@@ -174,10 +174,9 @@ public class PolicyVersion extends NetObject  {
         java.lang.Object retObjectDefault = null;
         try {
             retObjectDefault = classType.Get("Default");
-            JCObject val = (JCObject)retObjectDefault;
-            return new PolicyVersion(val);
+            return new PolicyVersion(retObjectDefault);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -196,10 +195,9 @@ public class PolicyVersion extends NetObject  {
         java.lang.Object retObjectPolicy12 = null;
         try {
             retObjectPolicy12 = classType.Get("Policy12");
-            JCObject val = (JCObject)retObjectPolicy12;
-            return new PolicyVersion(val);
+            return new PolicyVersion(retObjectPolicy12);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPolicy12 != null ? retObjectPolicy12.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPolicy12 != null ? retObjectPolicy12.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -218,10 +216,9 @@ public class PolicyVersion extends NetObject  {
         java.lang.Object retObjectPolicy15 = null;
         try {
             retObjectPolicy15 = classType.Get("Policy15");
-            JCObject val = (JCObject)retObjectPolicy15;
-            return new PolicyVersion(val);
+            return new PolicyVersion(retObjectPolicy15);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPolicy15 != null ? retObjectPolicy15.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPolicy15 != null ? retObjectPolicy15.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

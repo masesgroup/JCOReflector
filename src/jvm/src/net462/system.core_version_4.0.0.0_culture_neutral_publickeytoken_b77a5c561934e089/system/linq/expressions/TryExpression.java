@@ -188,10 +188,9 @@ public class TryExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectUpdate = null;
         try {
             retObjectUpdate = classInstance.Invoke("Update", body == null ? null : body.getJCOInstance(), handlers == null ? null : handlers.getJCOInstance(), _finally == null ? null : _finally.getJCOInstance(), fault == null ? null : fault.getJCOInstance());
-            JCObject objUpdate = (JCObject)retObjectUpdate;
-            return new TryExpression(objUpdate);
+            return new TryExpression(retObjectUpdate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUpdate != null ? retObjectUpdate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUpdate != null ? retObjectUpdate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -214,10 +213,9 @@ public class TryExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectHandlers = null;
         try {
             retObjectHandlers = classInstance.Get("Handlers");
-            JCObject val = (JCObject)retObjectHandlers;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectHandlers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHandlers != null ? retObjectHandlers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHandlers != null ? retObjectHandlers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -236,10 +234,9 @@ public class TryExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectBody = null;
         try {
             retObjectBody = classInstance.Get("Body");
-            JCObject val = (JCObject)retObjectBody;
-            return new Expression(val);
+            return new Expression(retObjectBody);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBody != null ? retObjectBody.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBody != null ? retObjectBody.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -258,10 +255,9 @@ public class TryExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectFault = null;
         try {
             retObjectFault = classInstance.Get("Fault");
-            JCObject val = (JCObject)retObjectFault;
-            return new Expression(val);
+            return new Expression(retObjectFault);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFault != null ? retObjectFault.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFault != null ? retObjectFault.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -280,10 +276,9 @@ public class TryExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectFinally = null;
         try {
             retObjectFinally = classInstance.Get("Finally");
-            JCObject val = (JCObject)retObjectFinally;
-            return new Expression(val);
+            return new Expression(retObjectFinally);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFinally != null ? retObjectFinally.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFinally != null ? retObjectFinally.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

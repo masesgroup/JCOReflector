@@ -572,10 +572,9 @@ public class HashAlgorithm extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create");
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new HashAlgorithm(objCreate);
+            return new HashAlgorithm(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -606,10 +605,9 @@ public class HashAlgorithm extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", hashName);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new HashAlgorithm(objCreate);
+            return new HashAlgorithm(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -639,10 +637,9 @@ public class HashAlgorithm extends NetObject implements AutoCloseable {
         java.lang.Object retObjectComputeHashAsync = null;
         try {
             retObjectComputeHashAsync = classInstance.Invoke("ComputeHashAsync", inputStream == null ? null : inputStream.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objComputeHashAsync = (JCObject)retObjectComputeHashAsync;
-            return new Task_1(objComputeHashAsync);
+            return new Task_1(retObjectComputeHashAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectComputeHashAsync != null ? retObjectComputeHashAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectComputeHashAsync != null ? retObjectComputeHashAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

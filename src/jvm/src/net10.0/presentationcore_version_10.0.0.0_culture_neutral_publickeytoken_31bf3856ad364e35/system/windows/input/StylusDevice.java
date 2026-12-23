@@ -226,10 +226,9 @@ public class StylusDevice extends system.windows.input.InputDevice  {
         java.lang.Object retObjectGetStylusPoints = null;
         try {
             retObjectGetStylusPoints = classInstance.Invoke("GetStylusPoints", relativeTo == null ? null : relativeTo.getJCOInstance(), subsetToReformatTo == null ? null : subsetToReformatTo.getJCOInstance());
-            JCObject objGetStylusPoints = (JCObject)retObjectGetStylusPoints;
-            return new StylusPointCollection(objGetStylusPoints);
+            return new StylusPointCollection(retObjectGetStylusPoints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStylusPoints != null ? retObjectGetStylusPoints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStylusPoints != null ? retObjectGetStylusPoints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -254,10 +253,9 @@ public class StylusDevice extends system.windows.input.InputDevice  {
         java.lang.Object retObjectGetStylusPoints = null;
         try {
             retObjectGetStylusPoints = classInstance.Invoke("GetStylusPoints", relativeTo == null ? null : relativeTo.getJCOInstance());
-            JCObject objGetStylusPoints = (JCObject)retObjectGetStylusPoints;
-            return new StylusPointCollection(objGetStylusPoints);
+            return new StylusPointCollection(retObjectGetStylusPoints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStylusPoints != null ? retObjectGetStylusPoints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStylusPoints != null ? retObjectGetStylusPoints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -282,10 +280,9 @@ public class StylusDevice extends system.windows.input.InputDevice  {
         java.lang.Object retObjectGetPosition = null;
         try {
             retObjectGetPosition = classInstance.Invoke("GetPosition", relativeTo == null ? null : relativeTo.getJCOInstance());
-            JCObject objGetPosition = (JCObject)retObjectGetPosition;
-            return new Point(objGetPosition);
+            return new Point(retObjectGetPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPosition != null ? retObjectGetPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPosition != null ? retObjectGetPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -506,10 +503,9 @@ public class StylusDevice extends system.windows.input.InputDevice  {
         java.lang.Object retObjectCaptured = null;
         try {
             retObjectCaptured = classInstance.Get("Captured");
-            JCObject val = (JCObject)retObjectCaptured;
-            return new IInputElementImplementation(val);
+            return new IInputElementImplementation(retObjectCaptured);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCaptured != null ? retObjectCaptured.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCaptured != null ? retObjectCaptured.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -533,10 +529,9 @@ public class StylusDevice extends system.windows.input.InputDevice  {
         java.lang.Object retObjectDirectlyOver = null;
         try {
             retObjectDirectlyOver = classInstance.Get("DirectlyOver");
-            JCObject val = (JCObject)retObjectDirectlyOver;
-            return new IInputElementImplementation(val);
+            return new IInputElementImplementation(retObjectDirectlyOver);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDirectlyOver != null ? retObjectDirectlyOver.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDirectlyOver != null ? retObjectDirectlyOver.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -560,10 +555,9 @@ public class StylusDevice extends system.windows.input.InputDevice  {
         java.lang.Object retObjectStylusButtons = null;
         try {
             retObjectStylusButtons = classInstance.Get("StylusButtons");
-            JCObject val = (JCObject)retObjectStylusButtons;
-            return new StylusButtonCollection(val);
+            return new StylusButtonCollection(retObjectStylusButtons);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStylusButtons != null ? retObjectStylusButtons.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStylusButtons != null ? retObjectStylusButtons.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -582,10 +576,9 @@ public class StylusDevice extends system.windows.input.InputDevice  {
         java.lang.Object retObjectTabletDevice = null;
         try {
             retObjectTabletDevice = classInstance.Get("TabletDevice");
-            JCObject val = (JCObject)retObjectTabletDevice;
-            return new TabletDevice(val);
+            return new TabletDevice(retObjectTabletDevice);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTabletDevice != null ? retObjectTabletDevice.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTabletDevice != null ? retObjectTabletDevice.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

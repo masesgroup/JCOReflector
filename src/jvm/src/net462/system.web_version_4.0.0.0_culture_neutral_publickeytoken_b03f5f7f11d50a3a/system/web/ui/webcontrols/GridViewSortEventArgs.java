@@ -231,10 +231,9 @@ public class GridViewSortEventArgs extends system.componentmodel.CancelEventArgs
         java.lang.Object retObjectSortDirection = null;
         try {
             retObjectSortDirection = classInstance.Get("SortDirection");
-            JCObject val = (JCObject)retObjectSortDirection;
-            return new SortDirection(val);
+            return new SortDirection(retObjectSortDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSortDirection != null ? retObjectSortDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSortDirection != null ? retObjectSortDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

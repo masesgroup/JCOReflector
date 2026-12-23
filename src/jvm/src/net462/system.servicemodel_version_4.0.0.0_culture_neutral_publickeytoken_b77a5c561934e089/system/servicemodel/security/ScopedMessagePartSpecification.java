@@ -409,10 +409,9 @@ public class ScopedMessagePartSpecification extends NetObject  {
         java.lang.Object retObjectActions = null;
         try {
             retObjectActions = classInstance.Get("Actions");
-            JCObject val = (JCObject)retObjectActions;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectActions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActions != null ? retObjectActions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActions != null ? retObjectActions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -431,10 +430,9 @@ public class ScopedMessagePartSpecification extends NetObject  {
         java.lang.Object retObjectChannelParts = null;
         try {
             retObjectChannelParts = classInstance.Get("ChannelParts");
-            JCObject val = (JCObject)retObjectChannelParts;
-            return new MessagePartSpecification(val);
+            return new MessagePartSpecification(retObjectChannelParts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChannelParts != null ? retObjectChannelParts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChannelParts != null ? retObjectChannelParts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

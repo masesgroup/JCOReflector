@@ -205,10 +205,9 @@ public class Pkcs12ShroudedKeyBag extends system.security.cryptography.pkcs.Pkcs
         java.lang.Object retObjectEncryptedPkcs8PrivateKey = null;
         try {
             retObjectEncryptedPkcs8PrivateKey = classInstance.Get("EncryptedPkcs8PrivateKey");
-            JCObject val = (JCObject)retObjectEncryptedPkcs8PrivateKey;
-            return new ReadOnlyMemory_1(val);
+            return new ReadOnlyMemory_1(retObjectEncryptedPkcs8PrivateKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEncryptedPkcs8PrivateKey != null ? retObjectEncryptedPkcs8PrivateKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncryptedPkcs8PrivateKey != null ? retObjectEncryptedPkcs8PrivateKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

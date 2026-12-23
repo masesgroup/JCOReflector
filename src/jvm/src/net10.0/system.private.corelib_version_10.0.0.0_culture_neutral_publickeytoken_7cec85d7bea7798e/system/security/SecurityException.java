@@ -278,10 +278,9 @@ public class SecurityException extends system.SystemException {
         java.lang.Object retObjectDemanded = null;
         try {
             retObjectDemanded = classInstance.Get("Demanded");
-            JCObject val = (JCObject)retObjectDemanded;
-            return new NetObject(val);
+            return new NetObject(retObjectDemanded);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDemanded != null ? retObjectDemanded.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDemanded != null ? retObjectDemanded.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -317,10 +316,9 @@ public class SecurityException extends system.SystemException {
         java.lang.Object retObjectDenySetInstance = null;
         try {
             retObjectDenySetInstance = classInstance.Get("DenySetInstance");
-            JCObject val = (JCObject)retObjectDenySetInstance;
-            return new NetObject(val);
+            return new NetObject(retObjectDenySetInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDenySetInstance != null ? retObjectDenySetInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDenySetInstance != null ? retObjectDenySetInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -356,10 +354,9 @@ public class SecurityException extends system.SystemException {
         java.lang.Object retObjectPermitOnlySetInstance = null;
         try {
             retObjectPermitOnlySetInstance = classInstance.Get("PermitOnlySetInstance");
-            JCObject val = (JCObject)retObjectPermitOnlySetInstance;
-            return new NetObject(val);
+            return new NetObject(retObjectPermitOnlySetInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPermitOnlySetInstance != null ? retObjectPermitOnlySetInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPermitOnlySetInstance != null ? retObjectPermitOnlySetInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -395,10 +392,9 @@ public class SecurityException extends system.SystemException {
         java.lang.Object retObjectFailedAssemblyInfo = null;
         try {
             retObjectFailedAssemblyInfo = classInstance.Get("FailedAssemblyInfo");
-            JCObject val = (JCObject)retObjectFailedAssemblyInfo;
-            return new AssemblyName(val);
+            return new AssemblyName(retObjectFailedAssemblyInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFailedAssemblyInfo != null ? retObjectFailedAssemblyInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFailedAssemblyInfo != null ? retObjectFailedAssemblyInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -434,10 +430,9 @@ public class SecurityException extends system.SystemException {
         java.lang.Object retObjectMethod = null;
         try {
             retObjectMethod = classInstance.Get("Method");
-            JCObject val = (JCObject)retObjectMethod;
-            return new MethodInfo(val);
+            return new MethodInfo(retObjectMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMethod != null ? retObjectMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMethod != null ? retObjectMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -625,10 +620,9 @@ public class SecurityException extends system.SystemException {
         java.lang.Object retObjectPermissionType = null;
         try {
             retObjectPermissionType = classInstance.Get("PermissionType");
-            JCObject val = (JCObject)retObjectPermissionType;
-            return new NetType(val);
+            return new NetType(retObjectPermissionType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPermissionType != null ? retObjectPermissionType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPermissionType != null ? retObjectPermissionType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

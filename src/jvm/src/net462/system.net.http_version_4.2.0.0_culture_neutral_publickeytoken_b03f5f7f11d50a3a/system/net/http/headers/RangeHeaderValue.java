@@ -249,10 +249,9 @@ public class RangeHeaderValue extends NetObject  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", input);
-            JCObject objParse = (JCObject)retObjectParse;
-            return new RangeHeaderValue(objParse);
+            return new RangeHeaderValue(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -289,10 +288,9 @@ public class RangeHeaderValue extends NetObject  {
         java.lang.Object retObjectRanges = null;
         try {
             retObjectRanges = classInstance.Get("Ranges");
-            JCObject val = (JCObject)retObjectRanges;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectRanges);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRanges != null ? retObjectRanges.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRanges != null ? retObjectRanges.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -173,10 +173,9 @@ public class TrustVersion extends NetObject  {
         java.lang.Object retObjectDefault = null;
         try {
             retObjectDefault = classType.Get("Default");
-            JCObject val = (JCObject)retObjectDefault;
-            return new TrustVersion(val);
+            return new TrustVersion(retObjectDefault);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -195,10 +194,9 @@ public class TrustVersion extends NetObject  {
         java.lang.Object retObjectWSTrust13 = null;
         try {
             retObjectWSTrust13 = classType.Get("WSTrust13");
-            JCObject val = (JCObject)retObjectWSTrust13;
-            return new TrustVersion(val);
+            return new TrustVersion(retObjectWSTrust13);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWSTrust13 != null ? retObjectWSTrust13.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWSTrust13 != null ? retObjectWSTrust13.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -217,10 +215,9 @@ public class TrustVersion extends NetObject  {
         java.lang.Object retObjectWSTrustFeb2005 = null;
         try {
             retObjectWSTrustFeb2005 = classType.Get("WSTrustFeb2005");
-            JCObject val = (JCObject)retObjectWSTrustFeb2005;
-            return new TrustVersion(val);
+            return new TrustVersion(retObjectWSTrustFeb2005);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWSTrustFeb2005 != null ? retObjectWSTrustFeb2005.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWSTrustFeb2005 != null ? retObjectWSTrustFeb2005.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -239,10 +236,9 @@ public class TrustVersion extends NetObject  {
         java.lang.Object retObjectNamespace = null;
         try {
             retObjectNamespace = classInstance.Get("Namespace");
-            JCObject val = (JCObject)retObjectNamespace;
-            return new XmlDictionaryString(val);
+            return new XmlDictionaryString(retObjectNamespace);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNamespace != null ? retObjectNamespace.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNamespace != null ? retObjectNamespace.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -261,10 +257,9 @@ public class TrustVersion extends NetObject  {
         java.lang.Object retObjectPrefix = null;
         try {
             retObjectPrefix = classInstance.Get("Prefix");
-            JCObject val = (JCObject)retObjectPrefix;
-            return new XmlDictionaryString(val);
+            return new XmlDictionaryString(retObjectPrefix);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrefix != null ? retObjectPrefix.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrefix != null ? retObjectPrefix.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -237,10 +237,9 @@ public class MetadataAggregator extends NetObject  {
         java.lang.Object retObjectGetGenerationHandle = null;
         try {
             retObjectGetGenerationHandle = classInstance.Invoke("GetGenerationHandle", handle == null ? null : handle.getJCOInstance(), generation.getJCRefOut());
-            JCObject objGetGenerationHandle = (JCObject)retObjectGetGenerationHandle;
-            return new Handle(objGetGenerationHandle);
+            return new Handle(retObjectGetGenerationHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetGenerationHandle != null ? retObjectGetGenerationHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetGenerationHandle != null ? retObjectGetGenerationHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

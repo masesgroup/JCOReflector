@@ -191,10 +191,9 @@ public class MetadataViewImplementationAttribute extends system.Attribute  {
         java.lang.Object retObjectImplementationType = null;
         try {
             retObjectImplementationType = classInstance.Get("ImplementationType");
-            JCObject val = (JCObject)retObjectImplementationType;
-            return new NetType(val);
+            return new NetType(retObjectImplementationType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImplementationType != null ? retObjectImplementationType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImplementationType != null ? retObjectImplementationType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

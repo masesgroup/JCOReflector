@@ -436,10 +436,9 @@ public class CodeArrayCreateExpression extends system.codedom.CodeExpression  {
         java.lang.Object retObjectSizeExpression = null;
         try {
             retObjectSizeExpression = classInstance.Get("SizeExpression");
-            JCObject val = (JCObject)retObjectSizeExpression;
-            return new CodeExpression(val);
+            return new CodeExpression(retObjectSizeExpression);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSizeExpression != null ? retObjectSizeExpression.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSizeExpression != null ? retObjectSizeExpression.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -475,10 +474,9 @@ public class CodeArrayCreateExpression extends system.codedom.CodeExpression  {
         java.lang.Object retObjectInitializers = null;
         try {
             retObjectInitializers = classInstance.Get("Initializers");
-            JCObject val = (JCObject)retObjectInitializers;
-            return new CodeExpressionCollection(val);
+            return new CodeExpressionCollection(retObjectInitializers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInitializers != null ? retObjectInitializers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInitializers != null ? retObjectInitializers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -501,10 +499,9 @@ public class CodeArrayCreateExpression extends system.codedom.CodeExpression  {
         java.lang.Object retObjectCreateType = null;
         try {
             retObjectCreateType = classInstance.Get("CreateType");
-            JCObject val = (JCObject)retObjectCreateType;
-            return new CodeTypeReference(val);
+            return new CodeTypeReference(retObjectCreateType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateType != null ? retObjectCreateType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateType != null ? retObjectCreateType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

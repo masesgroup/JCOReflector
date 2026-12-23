@@ -175,10 +175,9 @@ public class Screen extends NetObject  {
         java.lang.Object retObjectGetBounds = null;
         try {
             retObjectGetBounds = classType.Invoke("GetBounds", pt == null ? null : pt.getJCOInstance());
-            JCObject objGetBounds = (JCObject)retObjectGetBounds;
-            return new Rectangle(objGetBounds);
+            return new Rectangle(retObjectGetBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBounds != null ? retObjectGetBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBounds != null ? retObjectGetBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -199,10 +198,9 @@ public class Screen extends NetObject  {
         java.lang.Object retObjectGetBounds = null;
         try {
             retObjectGetBounds = classType.Invoke("GetBounds", rect == null ? null : rect.getJCOInstance());
-            JCObject objGetBounds = (JCObject)retObjectGetBounds;
-            return new Rectangle(objGetBounds);
+            return new Rectangle(retObjectGetBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBounds != null ? retObjectGetBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBounds != null ? retObjectGetBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -237,10 +235,9 @@ public class Screen extends NetObject  {
         java.lang.Object retObjectGetBounds = null;
         try {
             retObjectGetBounds = classType.Invoke("GetBounds", ctl == null ? null : ctl.getJCOInstance());
-            JCObject objGetBounds = (JCObject)retObjectGetBounds;
-            return new Rectangle(objGetBounds);
+            return new Rectangle(retObjectGetBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBounds != null ? retObjectGetBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBounds != null ? retObjectGetBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -274,10 +271,9 @@ public class Screen extends NetObject  {
         java.lang.Object retObjectGetWorkingArea = null;
         try {
             retObjectGetWorkingArea = classType.Invoke("GetWorkingArea", pt == null ? null : pt.getJCOInstance());
-            JCObject objGetWorkingArea = (JCObject)retObjectGetWorkingArea;
-            return new Rectangle(objGetWorkingArea);
+            return new Rectangle(retObjectGetWorkingArea);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetWorkingArea != null ? retObjectGetWorkingArea.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetWorkingArea != null ? retObjectGetWorkingArea.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -311,10 +307,9 @@ public class Screen extends NetObject  {
         java.lang.Object retObjectGetWorkingArea = null;
         try {
             retObjectGetWorkingArea = classType.Invoke("GetWorkingArea", rect == null ? null : rect.getJCOInstance());
-            JCObject objGetWorkingArea = (JCObject)retObjectGetWorkingArea;
-            return new Rectangle(objGetWorkingArea);
+            return new Rectangle(retObjectGetWorkingArea);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetWorkingArea != null ? retObjectGetWorkingArea.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetWorkingArea != null ? retObjectGetWorkingArea.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -352,10 +347,9 @@ public class Screen extends NetObject  {
         java.lang.Object retObjectGetWorkingArea = null;
         try {
             retObjectGetWorkingArea = classType.Invoke("GetWorkingArea", ctl == null ? null : ctl.getJCOInstance());
-            JCObject objGetWorkingArea = (JCObject)retObjectGetWorkingArea;
-            return new Rectangle(objGetWorkingArea);
+            return new Rectangle(retObjectGetWorkingArea);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetWorkingArea != null ? retObjectGetWorkingArea.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetWorkingArea != null ? retObjectGetWorkingArea.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -390,10 +384,9 @@ public class Screen extends NetObject  {
         java.lang.Object retObjectFromControl = null;
         try {
             retObjectFromControl = classType.Invoke("FromControl", control == null ? null : control.getJCOInstance());
-            JCObject objFromControl = (JCObject)retObjectFromControl;
-            return new Screen(objFromControl);
+            return new Screen(retObjectFromControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromControl != null ? retObjectFromControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromControl != null ? retObjectFromControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -414,10 +407,9 @@ public class Screen extends NetObject  {
         java.lang.Object retObjectFromPoint = null;
         try {
             retObjectFromPoint = classType.Invoke("FromPoint", point == null ? null : point.getJCOInstance());
-            JCObject objFromPoint = (JCObject)retObjectFromPoint;
-            return new Screen(objFromPoint);
+            return new Screen(retObjectFromPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromPoint != null ? retObjectFromPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromPoint != null ? retObjectFromPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -438,10 +430,9 @@ public class Screen extends NetObject  {
         java.lang.Object retObjectFromRectangle = null;
         try {
             retObjectFromRectangle = classType.Invoke("FromRectangle", rect == null ? null : rect.getJCOInstance());
-            JCObject objFromRectangle = (JCObject)retObjectFromRectangle;
-            return new Screen(objFromRectangle);
+            return new Screen(retObjectFromRectangle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromRectangle != null ? retObjectFromRectangle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromRectangle != null ? retObjectFromRectangle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -532,10 +523,9 @@ public class Screen extends NetObject  {
         java.lang.Object retObjectBounds = null;
         try {
             retObjectBounds = classInstance.Get("Bounds");
-            JCObject val = (JCObject)retObjectBounds;
-            return new Rectangle(val);
+            return new Rectangle(retObjectBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBounds != null ? retObjectBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBounds != null ? retObjectBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -573,10 +563,9 @@ public class Screen extends NetObject  {
         java.lang.Object retObjectWorkingArea = null;
         try {
             retObjectWorkingArea = classInstance.Get("WorkingArea");
-            JCObject val = (JCObject)retObjectWorkingArea;
-            return new Rectangle(val);
+            return new Rectangle(retObjectWorkingArea);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWorkingArea != null ? retObjectWorkingArea.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWorkingArea != null ? retObjectWorkingArea.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -631,10 +620,9 @@ public class Screen extends NetObject  {
         java.lang.Object retObjectPrimaryScreen = null;
         try {
             retObjectPrimaryScreen = classType.Get("PrimaryScreen");
-            JCObject val = (JCObject)retObjectPrimaryScreen;
-            return new Screen(val);
+            return new Screen(retObjectPrimaryScreen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrimaryScreen != null ? retObjectPrimaryScreen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrimaryScreen != null ? retObjectPrimaryScreen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

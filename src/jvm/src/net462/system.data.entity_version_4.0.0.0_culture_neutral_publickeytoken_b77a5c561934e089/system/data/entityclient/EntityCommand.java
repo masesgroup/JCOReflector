@@ -323,10 +323,9 @@ public class EntityCommand extends system.data.common.DbCommand  {
         java.lang.Object retObjectExecuteReader = null;
         try {
             retObjectExecuteReader = classInstance.Invoke("ExecuteReader");
-            JCObject objExecuteReader = (JCObject)retObjectExecuteReader;
-            return new EntityDataReader(objExecuteReader);
+            return new EntityDataReader(retObjectExecuteReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExecuteReader != null ? retObjectExecuteReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExecuteReader != null ? retObjectExecuteReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -361,10 +360,9 @@ public class EntityCommand extends system.data.common.DbCommand  {
         java.lang.Object retObjectExecuteReader = null;
         try {
             retObjectExecuteReader = classInstance.Invoke("ExecuteReader", behavior == null ? null : behavior.getJCOInstance());
-            JCObject objExecuteReader = (JCObject)retObjectExecuteReader;
-            return new EntityDataReader(objExecuteReader);
+            return new EntityDataReader(retObjectExecuteReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExecuteReader != null ? retObjectExecuteReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExecuteReader != null ? retObjectExecuteReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -383,10 +381,9 @@ public class EntityCommand extends system.data.common.DbCommand  {
         java.lang.Object retObjectCreateParameter = null;
         try {
             retObjectCreateParameter = classInstance.Invoke("CreateParameter");
-            JCObject objCreateParameter = (JCObject)retObjectCreateParameter;
-            return new EntityParameter(objCreateParameter);
+            return new EntityParameter(retObjectCreateParameter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateParameter != null ? retObjectCreateParameter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateParameter != null ? retObjectCreateParameter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -417,10 +414,9 @@ public class EntityCommand extends system.data.common.DbCommand  {
         java.lang.Object retObjectExecuteScalar = null;
         try {
             retObjectExecuteScalar = classInstance.Invoke("ExecuteScalar");
-            JCObject objExecuteScalar = (JCObject)retObjectExecuteScalar;
-            return new NetObject(objExecuteScalar);
+            return new NetObject(retObjectExecuteScalar);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExecuteScalar != null ? retObjectExecuteScalar.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExecuteScalar != null ? retObjectExecuteScalar.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -583,10 +579,9 @@ public class EntityCommand extends system.data.common.DbCommand  {
         java.lang.Object retObjectCommandTree = null;
         try {
             retObjectCommandTree = classInstance.Get("CommandTree");
-            JCObject val = (JCObject)retObjectCommandTree;
-            return new DbCommandTree(val);
+            return new DbCommandTree(retObjectCommandTree);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCommandTree != null ? retObjectCommandTree.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCommandTree != null ? retObjectCommandTree.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -631,10 +626,9 @@ public class EntityCommand extends system.data.common.DbCommand  {
         java.lang.Object retObjectConnection = null;
         try {
             retObjectConnection = classInstance.Get("Connection");
-            JCObject val = (JCObject)retObjectConnection;
-            return new EntityConnection(val);
+            return new EntityConnection(retObjectConnection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnection != null ? retObjectConnection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnection != null ? retObjectConnection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -679,10 +673,9 @@ public class EntityCommand extends system.data.common.DbCommand  {
         java.lang.Object retObjectParameters = null;
         try {
             retObjectParameters = classInstance.Get("Parameters");
-            JCObject val = (JCObject)retObjectParameters;
-            return new EntityParameterCollection(val);
+            return new EntityParameterCollection(retObjectParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParameters != null ? retObjectParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParameters != null ? retObjectParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -701,10 +694,9 @@ public class EntityCommand extends system.data.common.DbCommand  {
         java.lang.Object retObjectTransaction = null;
         try {
             retObjectTransaction = classInstance.Get("Transaction");
-            JCObject val = (JCObject)retObjectTransaction;
-            return new EntityTransaction(val);
+            return new EntityTransaction(retObjectTransaction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransaction != null ? retObjectTransaction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransaction != null ? retObjectTransaction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

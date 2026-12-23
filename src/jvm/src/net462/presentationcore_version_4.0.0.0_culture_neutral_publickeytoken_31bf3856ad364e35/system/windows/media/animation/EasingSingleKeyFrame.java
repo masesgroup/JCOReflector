@@ -39,7 +39,6 @@ import java.util.ArrayList;
 
 // Import section
 import system.windows.media.animation.SingleKeyFrame;
-import system.Single;
 import system.windows.media.animation.KeyTime;
 import system.windows.media.animation.IEasingFunction;
 import system.windows.media.animation.IEasingFunctionImplementation;
@@ -178,7 +177,7 @@ public class EasingSingleKeyFrame extends system.windows.media.animation.SingleK
     /**
      * Initializes a new instance by invoking the .NET constructor.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @throws Throwable if the .NET constructor fails
      * @throws system.ArgumentException if the .NET member raises it
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -188,11 +187,11 @@ public class EasingSingleKeyFrame extends system.windows.media.animation.SingleK
      * @throws system.NotSupportedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Media.Animation.EasingSingleKeyFrame.-ctor" target="_top">.NET documentation</a>
      */
-    public EasingSingleKeyFrame(Single value) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.componentmodel.Win32Exception, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.NotSupportedException {
+    public EasingSingleKeyFrame(float value) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.componentmodel.Win32Exception, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.NotSupportedException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(value == null ? null : value.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(value));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -201,7 +200,7 @@ public class EasingSingleKeyFrame extends system.windows.media.animation.SingleK
     /**
      * Initializes a new instance by invoking the .NET constructor.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @param keyTime the argument of type {@code KeyTime}
      * @throws Throwable if the .NET constructor fails
      * @throws system.ArgumentException if the .NET member raises it
@@ -212,11 +211,11 @@ public class EasingSingleKeyFrame extends system.windows.media.animation.SingleK
      * @throws system.NotSupportedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Media.Animation.EasingSingleKeyFrame.-ctor" target="_top">.NET documentation</a>
      */
-    public EasingSingleKeyFrame(Single value, KeyTime keyTime) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.componentmodel.Win32Exception, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.NotSupportedException {
+    public EasingSingleKeyFrame(float value, KeyTime keyTime) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.componentmodel.Win32Exception, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.NotSupportedException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(value == null ? null : value.getJCOInstance(), keyTime == null ? null : keyTime.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(value, keyTime == null ? null : keyTime.getJCOInstance()));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -225,7 +224,7 @@ public class EasingSingleKeyFrame extends system.windows.media.animation.SingleK
     /**
      * Initializes a new instance by invoking the .NET constructor.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @param keyTime the argument of type {@code KeyTime}
      * @param easingFunction the argument of type {@code IEasingFunction}
      * @throws Throwable if the .NET constructor fails
@@ -237,11 +236,11 @@ public class EasingSingleKeyFrame extends system.windows.media.animation.SingleK
      * @throws system.NotSupportedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Media.Animation.EasingSingleKeyFrame.-ctor" target="_top">.NET documentation</a>
      */
-    public EasingSingleKeyFrame(Single value, KeyTime keyTime, IEasingFunction easingFunction) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.componentmodel.Win32Exception, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.NotSupportedException {
+    public EasingSingleKeyFrame(float value, KeyTime keyTime, IEasingFunction easingFunction) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.componentmodel.Win32Exception, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.NotSupportedException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(value == null ? null : value.getJCOInstance(), keyTime == null ? null : keyTime.getJCOInstance(), easingFunction == null ? null : easingFunction.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(value, keyTime == null ? null : keyTime.getJCOInstance(), easingFunction == null ? null : easingFunction.getJCOInstance()));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -276,10 +275,9 @@ public class EasingSingleKeyFrame extends system.windows.media.animation.SingleK
         java.lang.Object retObjectEasingFunction = null;
         try {
             retObjectEasingFunction = classInstance.Get("EasingFunction");
-            JCObject val = (JCObject)retObjectEasingFunction;
-            return new IEasingFunctionImplementation(val);
+            return new IEasingFunctionImplementation(retObjectEasingFunction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEasingFunction != null ? retObjectEasingFunction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEasingFunction != null ? retObjectEasingFunction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

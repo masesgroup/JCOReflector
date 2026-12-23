@@ -231,10 +231,9 @@ public class TimeProvider extends NetObject  {
         java.lang.Object retObjectGetLocalNow = null;
         try {
             retObjectGetLocalNow = classInstance.Invoke("GetLocalNow");
-            JCObject objGetLocalNow = (JCObject)retObjectGetLocalNow;
-            return new DateTimeOffset(objGetLocalNow);
+            return new DateTimeOffset(retObjectGetLocalNow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLocalNow != null ? retObjectGetLocalNow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLocalNow != null ? retObjectGetLocalNow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -258,10 +257,9 @@ public class TimeProvider extends NetObject  {
         java.lang.Object retObjectGetUtcNow = null;
         try {
             retObjectGetUtcNow = classInstance.Invoke("GetUtcNow");
-            JCObject objGetUtcNow = (JCObject)retObjectGetUtcNow;
-            return new DateTimeOffset(objGetUtcNow);
+            return new DateTimeOffset(retObjectGetUtcNow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUtcNow != null ? retObjectGetUtcNow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUtcNow != null ? retObjectGetUtcNow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -296,10 +294,9 @@ public class TimeProvider extends NetObject  {
         java.lang.Object retObjectCreateTimer = null;
         try {
             retObjectCreateTimer = classInstance.Invoke("CreateTimer", callback, state == null ? null : state.getJCOInstance(), dueTime == null ? null : dueTime.getJCOInstance(), period == null ? null : period.getJCOInstance());
-            JCObject objCreateTimer = (JCObject)retObjectCreateTimer;
-            return new ITimerImplementation(objCreateTimer);
+            return new ITimerImplementation(retObjectCreateTimer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateTimer != null ? retObjectCreateTimer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateTimer != null ? retObjectCreateTimer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -329,10 +326,9 @@ public class TimeProvider extends NetObject  {
         java.lang.Object retObjectGetElapsedTime = null;
         try {
             retObjectGetElapsedTime = classInstance.Invoke("GetElapsedTime", startingTimestamp, endingTimestamp);
-            JCObject objGetElapsedTime = (JCObject)retObjectGetElapsedTime;
-            return new TimeSpan(objGetElapsedTime);
+            return new TimeSpan(retObjectGetElapsedTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetElapsedTime != null ? retObjectGetElapsedTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetElapsedTime != null ? retObjectGetElapsedTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -356,10 +352,9 @@ public class TimeProvider extends NetObject  {
         java.lang.Object retObjectGetElapsedTime = null;
         try {
             retObjectGetElapsedTime = classInstance.Invoke("GetElapsedTime", startingTimestamp);
-            JCObject objGetElapsedTime = (JCObject)retObjectGetElapsedTime;
-            return new TimeSpan(objGetElapsedTime);
+            return new TimeSpan(retObjectGetElapsedTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetElapsedTime != null ? retObjectGetElapsedTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetElapsedTime != null ? retObjectGetElapsedTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -429,10 +424,9 @@ public class TimeProvider extends NetObject  {
         java.lang.Object retObjectSystem = null;
         try {
             retObjectSystem = classType.Get("System");
-            JCObject val = (JCObject)retObjectSystem;
-            return new TimeProvider(val);
+            return new TimeProvider(retObjectSystem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSystem != null ? retObjectSystem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSystem != null ? retObjectSystem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -462,10 +456,9 @@ public class TimeProvider extends NetObject  {
         java.lang.Object retObjectLocalTimeZone = null;
         try {
             retObjectLocalTimeZone = classInstance.Get("LocalTimeZone");
-            JCObject val = (JCObject)retObjectLocalTimeZone;
-            return new TimeZoneInfo(val);
+            return new TimeZoneInfo(retObjectLocalTimeZone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocalTimeZone != null ? retObjectLocalTimeZone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocalTimeZone != null ? retObjectLocalTimeZone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

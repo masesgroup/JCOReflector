@@ -301,10 +301,9 @@ public class WebProxyScriptElement extends system.configuration.ConfigurationEle
         java.lang.Object retObjectDownloadTimeout = null;
         try {
             retObjectDownloadTimeout = classInstance.Get("DownloadTimeout");
-            JCObject val = (JCObject)retObjectDownloadTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectDownloadTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDownloadTimeout != null ? retObjectDownloadTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDownloadTimeout != null ? retObjectDownloadTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

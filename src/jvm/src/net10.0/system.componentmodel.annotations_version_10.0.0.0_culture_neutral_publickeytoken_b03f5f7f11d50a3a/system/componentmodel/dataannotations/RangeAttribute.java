@@ -459,10 +459,9 @@ public class RangeAttribute extends system.componentmodel.dataannotations.Valida
         java.lang.Object retObjectMaximum = null;
         try {
             retObjectMaximum = classInstance.Get("Maximum");
-            JCObject val = (JCObject)retObjectMaximum;
-            return new NetObject(val);
+            return new NetObject(retObjectMaximum);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaximum != null ? retObjectMaximum.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaximum != null ? retObjectMaximum.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -498,10 +497,9 @@ public class RangeAttribute extends system.componentmodel.dataannotations.Valida
         java.lang.Object retObjectMinimum = null;
         try {
             retObjectMinimum = classInstance.Get("Minimum");
-            JCObject val = (JCObject)retObjectMinimum;
-            return new NetObject(val);
+            return new NetObject(retObjectMinimum);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinimum != null ? retObjectMinimum.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinimum != null ? retObjectMinimum.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -537,10 +535,9 @@ public class RangeAttribute extends system.componentmodel.dataannotations.Valida
         java.lang.Object retObjectOperandType = null;
         try {
             retObjectOperandType = classInstance.Get("OperandType");
-            JCObject val = (JCObject)retObjectOperandType;
-            return new NetType(val);
+            return new NetType(retObjectOperandType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOperandType != null ? retObjectOperandType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOperandType != null ? retObjectOperandType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

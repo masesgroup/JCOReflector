@@ -223,10 +223,9 @@ public class SessionStateUtility extends NetObject  {
         java.lang.Object retObjectGetSessionStaticObjects = null;
         try {
             retObjectGetSessionStaticObjects = classType.Invoke("GetSessionStaticObjects", context == null ? null : context.getJCOInstance());
-            JCObject objGetSessionStaticObjects = (JCObject)retObjectGetSessionStaticObjects;
-            return new HttpStaticObjectsCollection(objGetSessionStaticObjects);
+            return new HttpStaticObjectsCollection(retObjectGetSessionStaticObjects);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSessionStaticObjects != null ? retObjectGetSessionStaticObjects.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSessionStaticObjects != null ? retObjectGetSessionStaticObjects.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -254,10 +253,9 @@ public class SessionStateUtility extends NetObject  {
         java.lang.Object retObjectGetHttpSessionStateFromContext = null;
         try {
             retObjectGetHttpSessionStateFromContext = classType.Invoke("GetHttpSessionStateFromContext", context == null ? null : context.getJCOInstance());
-            JCObject objGetHttpSessionStateFromContext = (JCObject)retObjectGetHttpSessionStateFromContext;
-            return new IHttpSessionStateImplementation(objGetHttpSessionStateFromContext);
+            return new IHttpSessionStateImplementation(retObjectGetHttpSessionStateFromContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetHttpSessionStateFromContext != null ? retObjectGetHttpSessionStateFromContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetHttpSessionStateFromContext != null ? retObjectGetHttpSessionStateFromContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -366,10 +364,9 @@ public class SessionStateUtility extends NetObject  {
         java.lang.Object retObjectSerializationSurrogateSelector = null;
         try {
             retObjectSerializationSurrogateSelector = classType.Get("SerializationSurrogateSelector");
-            JCObject val = (JCObject)retObjectSerializationSurrogateSelector;
-            return new ISurrogateSelectorImplementation(val);
+            return new ISurrogateSelectorImplementation(retObjectSerializationSurrogateSelector);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSerializationSurrogateSelector != null ? retObjectSerializationSurrogateSelector.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSerializationSurrogateSelector != null ? retObjectSerializationSurrogateSelector.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

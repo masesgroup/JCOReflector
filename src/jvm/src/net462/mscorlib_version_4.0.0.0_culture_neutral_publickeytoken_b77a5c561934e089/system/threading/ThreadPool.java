@@ -352,10 +352,9 @@ public class ThreadPool extends NetObject  {
         java.lang.Object retObjectRegisterWaitForSingleObject = null;
         try {
             retObjectRegisterWaitForSingleObject = classType.Invoke("RegisterWaitForSingleObject", waitObject == null ? null : waitObject.getJCOInstance(), callBack, state == null ? null : state.getJCOInstance(), millisecondsTimeOutInterval, executeOnlyOnce);
-            JCObject objRegisterWaitForSingleObject = (JCObject)retObjectRegisterWaitForSingleObject;
-            return new RegisteredWaitHandle(objRegisterWaitForSingleObject);
+            return new RegisteredWaitHandle(retObjectRegisterWaitForSingleObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegisterWaitForSingleObject != null ? retObjectRegisterWaitForSingleObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegisterWaitForSingleObject != null ? retObjectRegisterWaitForSingleObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -385,10 +384,9 @@ public class ThreadPool extends NetObject  {
         java.lang.Object retObjectRegisterWaitForSingleObject = null;
         try {
             retObjectRegisterWaitForSingleObject = classType.Invoke("RegisterWaitForSingleObject", waitObject == null ? null : waitObject.getJCOInstance(), callBack, state == null ? null : state.getJCOInstance(), millisecondsTimeOutInterval, executeOnlyOnce);
-            JCObject objRegisterWaitForSingleObject = (JCObject)retObjectRegisterWaitForSingleObject;
-            return new RegisteredWaitHandle(objRegisterWaitForSingleObject);
+            return new RegisteredWaitHandle(retObjectRegisterWaitForSingleObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegisterWaitForSingleObject != null ? retObjectRegisterWaitForSingleObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegisterWaitForSingleObject != null ? retObjectRegisterWaitForSingleObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -418,10 +416,9 @@ public class ThreadPool extends NetObject  {
         java.lang.Object retObjectRegisterWaitForSingleObject = null;
         try {
             retObjectRegisterWaitForSingleObject = classType.Invoke("RegisterWaitForSingleObject", waitObject == null ? null : waitObject.getJCOInstance(), callBack, state == null ? null : state.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance(), executeOnlyOnce);
-            JCObject objRegisterWaitForSingleObject = (JCObject)retObjectRegisterWaitForSingleObject;
-            return new RegisteredWaitHandle(objRegisterWaitForSingleObject);
+            return new RegisteredWaitHandle(retObjectRegisterWaitForSingleObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegisterWaitForSingleObject != null ? retObjectRegisterWaitForSingleObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegisterWaitForSingleObject != null ? retObjectRegisterWaitForSingleObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -451,10 +448,9 @@ public class ThreadPool extends NetObject  {
         java.lang.Object retObjectRegisterWaitForSingleObject = null;
         try {
             retObjectRegisterWaitForSingleObject = classType.Invoke("RegisterWaitForSingleObject", waitObject == null ? null : waitObject.getJCOInstance(), callBack, state == null ? null : state.getJCOInstance(), millisecondsTimeOutInterval == null ? null : millisecondsTimeOutInterval.getJCOInstance(), executeOnlyOnce);
-            JCObject objRegisterWaitForSingleObject = (JCObject)retObjectRegisterWaitForSingleObject;
-            return new RegisteredWaitHandle(objRegisterWaitForSingleObject);
+            return new RegisteredWaitHandle(retObjectRegisterWaitForSingleObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegisterWaitForSingleObject != null ? retObjectRegisterWaitForSingleObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegisterWaitForSingleObject != null ? retObjectRegisterWaitForSingleObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -484,10 +480,9 @@ public class ThreadPool extends NetObject  {
         java.lang.Object retObjectUnsafeRegisterWaitForSingleObject = null;
         try {
             retObjectUnsafeRegisterWaitForSingleObject = classType.Invoke("UnsafeRegisterWaitForSingleObject", waitObject == null ? null : waitObject.getJCOInstance(), callBack, state == null ? null : state.getJCOInstance(), millisecondsTimeOutInterval, executeOnlyOnce);
-            JCObject objUnsafeRegisterWaitForSingleObject = (JCObject)retObjectUnsafeRegisterWaitForSingleObject;
-            return new RegisteredWaitHandle(objUnsafeRegisterWaitForSingleObject);
+            return new RegisteredWaitHandle(retObjectUnsafeRegisterWaitForSingleObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnsafeRegisterWaitForSingleObject != null ? retObjectUnsafeRegisterWaitForSingleObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnsafeRegisterWaitForSingleObject != null ? retObjectUnsafeRegisterWaitForSingleObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -517,10 +512,9 @@ public class ThreadPool extends NetObject  {
         java.lang.Object retObjectUnsafeRegisterWaitForSingleObject = null;
         try {
             retObjectUnsafeRegisterWaitForSingleObject = classType.Invoke("UnsafeRegisterWaitForSingleObject", waitObject == null ? null : waitObject.getJCOInstance(), callBack, state == null ? null : state.getJCOInstance(), millisecondsTimeOutInterval, executeOnlyOnce);
-            JCObject objUnsafeRegisterWaitForSingleObject = (JCObject)retObjectUnsafeRegisterWaitForSingleObject;
-            return new RegisteredWaitHandle(objUnsafeRegisterWaitForSingleObject);
+            return new RegisteredWaitHandle(retObjectUnsafeRegisterWaitForSingleObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnsafeRegisterWaitForSingleObject != null ? retObjectUnsafeRegisterWaitForSingleObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnsafeRegisterWaitForSingleObject != null ? retObjectUnsafeRegisterWaitForSingleObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -550,10 +544,9 @@ public class ThreadPool extends NetObject  {
         java.lang.Object retObjectUnsafeRegisterWaitForSingleObject = null;
         try {
             retObjectUnsafeRegisterWaitForSingleObject = classType.Invoke("UnsafeRegisterWaitForSingleObject", waitObject == null ? null : waitObject.getJCOInstance(), callBack, state == null ? null : state.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance(), executeOnlyOnce);
-            JCObject objUnsafeRegisterWaitForSingleObject = (JCObject)retObjectUnsafeRegisterWaitForSingleObject;
-            return new RegisteredWaitHandle(objUnsafeRegisterWaitForSingleObject);
+            return new RegisteredWaitHandle(retObjectUnsafeRegisterWaitForSingleObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnsafeRegisterWaitForSingleObject != null ? retObjectUnsafeRegisterWaitForSingleObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnsafeRegisterWaitForSingleObject != null ? retObjectUnsafeRegisterWaitForSingleObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -583,10 +576,9 @@ public class ThreadPool extends NetObject  {
         java.lang.Object retObjectUnsafeRegisterWaitForSingleObject = null;
         try {
             retObjectUnsafeRegisterWaitForSingleObject = classType.Invoke("UnsafeRegisterWaitForSingleObject", waitObject == null ? null : waitObject.getJCOInstance(), callBack, state == null ? null : state.getJCOInstance(), millisecondsTimeOutInterval == null ? null : millisecondsTimeOutInterval.getJCOInstance(), executeOnlyOnce);
-            JCObject objUnsafeRegisterWaitForSingleObject = (JCObject)retObjectUnsafeRegisterWaitForSingleObject;
-            return new RegisteredWaitHandle(objUnsafeRegisterWaitForSingleObject);
+            return new RegisteredWaitHandle(retObjectUnsafeRegisterWaitForSingleObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnsafeRegisterWaitForSingleObject != null ? retObjectUnsafeRegisterWaitForSingleObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnsafeRegisterWaitForSingleObject != null ? retObjectUnsafeRegisterWaitForSingleObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

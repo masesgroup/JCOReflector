@@ -162,10 +162,9 @@ public class IDesignerSerializationProviderImplementation extends NetObject impl
         java.lang.Object retObjectGetSerializer = null;
         try {
             retObjectGetSerializer = classInstance.Invoke("GetSerializer", manager == null ? null : manager.getJCOInstance(), currentSerializer == null ? null : currentSerializer.getJCOInstance(), objectType == null ? null : objectType.getJCOInstance(), serializerType == null ? null : serializerType.getJCOInstance());
-            JCObject objGetSerializer = (JCObject)retObjectGetSerializer;
-            return new NetObject(objGetSerializer);
+            return new NetObject(retObjectGetSerializer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSerializer != null ? retObjectGetSerializer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSerializer != null ? retObjectGetSerializer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

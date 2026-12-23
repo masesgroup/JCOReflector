@@ -267,10 +267,9 @@ public class HostingEnvironmentSection extends system.configuration.Configuratio
         java.lang.Object retObjectIdleTimeout = null;
         try {
             retObjectIdleTimeout = classInstance.Get("IdleTimeout");
-            JCObject val = (JCObject)retObjectIdleTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectIdleTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIdleTimeout != null ? retObjectIdleTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIdleTimeout != null ? retObjectIdleTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -331,10 +330,9 @@ public class HostingEnvironmentSection extends system.configuration.Configuratio
         java.lang.Object retObjectShutdownTimeout = null;
         try {
             retObjectShutdownTimeout = classInstance.Get("ShutdownTimeout");
-            JCObject val = (JCObject)retObjectShutdownTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectShutdownTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShutdownTimeout != null ? retObjectShutdownTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShutdownTimeout != null ? retObjectShutdownTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -395,10 +393,9 @@ public class HostingEnvironmentSection extends system.configuration.Configuratio
         java.lang.Object retObjectUrlMetadataSlidingExpiration = null;
         try {
             retObjectUrlMetadataSlidingExpiration = classInstance.Get("UrlMetadataSlidingExpiration");
-            JCObject val = (JCObject)retObjectUrlMetadataSlidingExpiration;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectUrlMetadataSlidingExpiration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUrlMetadataSlidingExpiration != null ? retObjectUrlMetadataSlidingExpiration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUrlMetadataSlidingExpiration != null ? retObjectUrlMetadataSlidingExpiration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -161,10 +161,9 @@ public class IHostedLifecycleServiceImplementation extends NetObject implements 
         java.lang.Object retObjectStartAsync = null;
         try {
             retObjectStartAsync = classInstance.Invoke("StartAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objStartAsync = (JCObject)retObjectStartAsync;
-            return new Task(objStartAsync);
+            return new Task(retObjectStartAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartAsync != null ? retObjectStartAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartAsync != null ? retObjectStartAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -184,10 +183,9 @@ public class IHostedLifecycleServiceImplementation extends NetObject implements 
         java.lang.Object retObjectStartedAsync = null;
         try {
             retObjectStartedAsync = classInstance.Invoke("StartedAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objStartedAsync = (JCObject)retObjectStartedAsync;
-            return new Task(objStartedAsync);
+            return new Task(retObjectStartedAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartedAsync != null ? retObjectStartedAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartedAsync != null ? retObjectStartedAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -207,10 +205,9 @@ public class IHostedLifecycleServiceImplementation extends NetObject implements 
         java.lang.Object retObjectStartingAsync = null;
         try {
             retObjectStartingAsync = classInstance.Invoke("StartingAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objStartingAsync = (JCObject)retObjectStartingAsync;
-            return new Task(objStartingAsync);
+            return new Task(retObjectStartingAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartingAsync != null ? retObjectStartingAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartingAsync != null ? retObjectStartingAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -230,10 +227,9 @@ public class IHostedLifecycleServiceImplementation extends NetObject implements 
         java.lang.Object retObjectStopAsync = null;
         try {
             retObjectStopAsync = classInstance.Invoke("StopAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objStopAsync = (JCObject)retObjectStopAsync;
-            return new Task(objStopAsync);
+            return new Task(retObjectStopAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStopAsync != null ? retObjectStopAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStopAsync != null ? retObjectStopAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -253,10 +249,9 @@ public class IHostedLifecycleServiceImplementation extends NetObject implements 
         java.lang.Object retObjectStoppedAsync = null;
         try {
             retObjectStoppedAsync = classInstance.Invoke("StoppedAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objStoppedAsync = (JCObject)retObjectStoppedAsync;
-            return new Task(objStoppedAsync);
+            return new Task(retObjectStoppedAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStoppedAsync != null ? retObjectStoppedAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStoppedAsync != null ? retObjectStoppedAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -276,10 +271,9 @@ public class IHostedLifecycleServiceImplementation extends NetObject implements 
         java.lang.Object retObjectStoppingAsync = null;
         try {
             retObjectStoppingAsync = classInstance.Invoke("StoppingAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objStoppingAsync = (JCObject)retObjectStoppingAsync;
-            return new Task(objStoppingAsync);
+            return new Task(retObjectStoppingAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStoppingAsync != null ? retObjectStoppingAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStoppingAsync != null ? retObjectStoppingAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

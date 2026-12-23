@@ -235,10 +235,9 @@ public class CategoryAttribute extends system.Attribute  {
         java.lang.Object retObjectAction = null;
         try {
             retObjectAction = classType.Get("Action");
-            JCObject val = (JCObject)retObjectAction;
-            return new CategoryAttribute(val);
+            return new CategoryAttribute(retObjectAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAction != null ? retObjectAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAction != null ? retObjectAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -257,10 +256,9 @@ public class CategoryAttribute extends system.Attribute  {
         java.lang.Object retObjectAppearance = null;
         try {
             retObjectAppearance = classType.Get("Appearance");
-            JCObject val = (JCObject)retObjectAppearance;
-            return new CategoryAttribute(val);
+            return new CategoryAttribute(retObjectAppearance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAppearance != null ? retObjectAppearance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAppearance != null ? retObjectAppearance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -279,10 +277,9 @@ public class CategoryAttribute extends system.Attribute  {
         java.lang.Object retObjectAsynchronous = null;
         try {
             retObjectAsynchronous = classType.Get("Asynchronous");
-            JCObject val = (JCObject)retObjectAsynchronous;
-            return new CategoryAttribute(val);
+            return new CategoryAttribute(retObjectAsynchronous);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsynchronous != null ? retObjectAsynchronous.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsynchronous != null ? retObjectAsynchronous.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -301,10 +298,9 @@ public class CategoryAttribute extends system.Attribute  {
         java.lang.Object retObjectBehavior = null;
         try {
             retObjectBehavior = classType.Get("Behavior");
-            JCObject val = (JCObject)retObjectBehavior;
-            return new CategoryAttribute(val);
+            return new CategoryAttribute(retObjectBehavior);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBehavior != null ? retObjectBehavior.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBehavior != null ? retObjectBehavior.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -323,10 +319,9 @@ public class CategoryAttribute extends system.Attribute  {
         java.lang.Object retObjectData = null;
         try {
             retObjectData = classType.Get("Data");
-            JCObject val = (JCObject)retObjectData;
-            return new CategoryAttribute(val);
+            return new CategoryAttribute(retObjectData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectData != null ? retObjectData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectData != null ? retObjectData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -345,10 +340,9 @@ public class CategoryAttribute extends system.Attribute  {
         java.lang.Object retObjectDefault = null;
         try {
             retObjectDefault = classType.Get("Default");
-            JCObject val = (JCObject)retObjectDefault;
-            return new CategoryAttribute(val);
+            return new CategoryAttribute(retObjectDefault);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -367,10 +361,9 @@ public class CategoryAttribute extends system.Attribute  {
         java.lang.Object retObjectDesign = null;
         try {
             retObjectDesign = classType.Get("Design");
-            JCObject val = (JCObject)retObjectDesign;
-            return new CategoryAttribute(val);
+            return new CategoryAttribute(retObjectDesign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesign != null ? retObjectDesign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesign != null ? retObjectDesign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,10 +382,9 @@ public class CategoryAttribute extends system.Attribute  {
         java.lang.Object retObjectDragDrop = null;
         try {
             retObjectDragDrop = classType.Get("DragDrop");
-            JCObject val = (JCObject)retObjectDragDrop;
-            return new CategoryAttribute(val);
+            return new CategoryAttribute(retObjectDragDrop);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDragDrop != null ? retObjectDragDrop.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDragDrop != null ? retObjectDragDrop.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -411,10 +403,9 @@ public class CategoryAttribute extends system.Attribute  {
         java.lang.Object retObjectFocus = null;
         try {
             retObjectFocus = classType.Get("Focus");
-            JCObject val = (JCObject)retObjectFocus;
-            return new CategoryAttribute(val);
+            return new CategoryAttribute(retObjectFocus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFocus != null ? retObjectFocus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFocus != null ? retObjectFocus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -433,10 +424,9 @@ public class CategoryAttribute extends system.Attribute  {
         java.lang.Object retObjectFormat = null;
         try {
             retObjectFormat = classType.Get("Format");
-            JCObject val = (JCObject)retObjectFormat;
-            return new CategoryAttribute(val);
+            return new CategoryAttribute(retObjectFormat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFormat != null ? retObjectFormat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFormat != null ? retObjectFormat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -455,10 +445,9 @@ public class CategoryAttribute extends system.Attribute  {
         java.lang.Object retObjectKey = null;
         try {
             retObjectKey = classType.Get("Key");
-            JCObject val = (JCObject)retObjectKey;
-            return new CategoryAttribute(val);
+            return new CategoryAttribute(retObjectKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKey != null ? retObjectKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKey != null ? retObjectKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -477,10 +466,9 @@ public class CategoryAttribute extends system.Attribute  {
         java.lang.Object retObjectLayout = null;
         try {
             retObjectLayout = classType.Get("Layout");
-            JCObject val = (JCObject)retObjectLayout;
-            return new CategoryAttribute(val);
+            return new CategoryAttribute(retObjectLayout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLayout != null ? retObjectLayout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLayout != null ? retObjectLayout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -499,10 +487,9 @@ public class CategoryAttribute extends system.Attribute  {
         java.lang.Object retObjectMouse = null;
         try {
             retObjectMouse = classType.Get("Mouse");
-            JCObject val = (JCObject)retObjectMouse;
-            return new CategoryAttribute(val);
+            return new CategoryAttribute(retObjectMouse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMouse != null ? retObjectMouse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMouse != null ? retObjectMouse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -521,10 +508,9 @@ public class CategoryAttribute extends system.Attribute  {
         java.lang.Object retObjectWindowStyle = null;
         try {
             retObjectWindowStyle = classType.Get("WindowStyle");
-            JCObject val = (JCObject)retObjectWindowStyle;
-            return new CategoryAttribute(val);
+            return new CategoryAttribute(retObjectWindowStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWindowStyle != null ? retObjectWindowStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWindowStyle != null ? retObjectWindowStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

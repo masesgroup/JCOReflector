@@ -171,10 +171,9 @@ public class MessageBuffer extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateMessage = null;
         try {
             retObjectCreateMessage = classInstance.Invoke("CreateMessage");
-            JCObject objCreateMessage = (JCObject)retObjectCreateMessage;
-            return new Message(objCreateMessage);
+            return new Message(retObjectCreateMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateMessage != null ? retObjectCreateMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMessage != null ? retObjectCreateMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -209,10 +208,9 @@ public class MessageBuffer extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateNavigator = null;
         try {
             retObjectCreateNavigator = classInstance.Invoke("CreateNavigator");
-            JCObject objCreateNavigator = (JCObject)retObjectCreateNavigator;
-            return new XPathNavigator(objCreateNavigator);
+            return new XPathNavigator(retObjectCreateNavigator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateNavigator != null ? retObjectCreateNavigator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateNavigator != null ? retObjectCreateNavigator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -248,10 +246,9 @@ public class MessageBuffer extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateNavigator = null;
         try {
             retObjectCreateNavigator = classInstance.Invoke("CreateNavigator", nodeQuota);
-            JCObject objCreateNavigator = (JCObject)retObjectCreateNavigator;
-            return new XPathNavigator(objCreateNavigator);
+            return new XPathNavigator(retObjectCreateNavigator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateNavigator != null ? retObjectCreateNavigator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateNavigator != null ? retObjectCreateNavigator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -287,10 +284,9 @@ public class MessageBuffer extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateNavigator = null;
         try {
             retObjectCreateNavigator = classInstance.Invoke("CreateNavigator", nodeQuota, space == null ? null : space.getJCOInstance());
-            JCObject objCreateNavigator = (JCObject)retObjectCreateNavigator;
-            return new XPathNavigator(objCreateNavigator);
+            return new XPathNavigator(retObjectCreateNavigator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateNavigator != null ? retObjectCreateNavigator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateNavigator != null ? retObjectCreateNavigator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -326,10 +322,9 @@ public class MessageBuffer extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateNavigator = null;
         try {
             retObjectCreateNavigator = classInstance.Invoke("CreateNavigator", space == null ? null : space.getJCOInstance());
-            JCObject objCreateNavigator = (JCObject)retObjectCreateNavigator;
-            return new XPathNavigator(objCreateNavigator);
+            return new XPathNavigator(retObjectCreateNavigator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateNavigator != null ? retObjectCreateNavigator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateNavigator != null ? retObjectCreateNavigator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

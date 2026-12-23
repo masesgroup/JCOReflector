@@ -223,10 +223,9 @@ public class SocketsHttpPlaintextStreamFilterContext extends NetObject  {
         java.lang.Object retObjectPlaintextStream = null;
         try {
             retObjectPlaintextStream = classInstance.Get("PlaintextStream");
-            JCObject val = (JCObject)retObjectPlaintextStream;
-            return new Stream(val);
+            return new Stream(retObjectPlaintextStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPlaintextStream != null ? retObjectPlaintextStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPlaintextStream != null ? retObjectPlaintextStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -245,10 +244,9 @@ public class SocketsHttpPlaintextStreamFilterContext extends NetObject  {
         java.lang.Object retObjectInitialRequestMessage = null;
         try {
             retObjectInitialRequestMessage = classInstance.Get("InitialRequestMessage");
-            JCObject val = (JCObject)retObjectInitialRequestMessage;
-            return new HttpRequestMessage(val);
+            return new HttpRequestMessage(retObjectInitialRequestMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInitialRequestMessage != null ? retObjectInitialRequestMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInitialRequestMessage != null ? retObjectInitialRequestMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -267,10 +265,9 @@ public class SocketsHttpPlaintextStreamFilterContext extends NetObject  {
         java.lang.Object retObjectNegotiatedHttpVersion = null;
         try {
             retObjectNegotiatedHttpVersion = classInstance.Get("NegotiatedHttpVersion");
-            JCObject val = (JCObject)retObjectNegotiatedHttpVersion;
-            return new Version(val);
+            return new Version(retObjectNegotiatedHttpVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNegotiatedHttpVersion != null ? retObjectNegotiatedHttpVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNegotiatedHttpVersion != null ? retObjectNegotiatedHttpVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

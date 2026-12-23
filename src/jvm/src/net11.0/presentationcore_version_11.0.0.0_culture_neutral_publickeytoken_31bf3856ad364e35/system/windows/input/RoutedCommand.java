@@ -346,10 +346,9 @@ public class RoutedCommand extends NetObject  {
         java.lang.Object retObjectOwnerType = null;
         try {
             retObjectOwnerType = classInstance.Get("OwnerType");
-            JCObject val = (JCObject)retObjectOwnerType;
-            return new NetType(val);
+            return new NetType(retObjectOwnerType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOwnerType != null ? retObjectOwnerType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOwnerType != null ? retObjectOwnerType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -376,10 +375,9 @@ public class RoutedCommand extends NetObject  {
         java.lang.Object retObjectInputGestures = null;
         try {
             retObjectInputGestures = classInstance.Get("InputGestures");
-            JCObject val = (JCObject)retObjectInputGestures;
-            return new InputGestureCollection(val);
+            return new InputGestureCollection(retObjectInputGestures);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInputGestures != null ? retObjectInputGestures.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInputGestures != null ? retObjectInputGestures.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

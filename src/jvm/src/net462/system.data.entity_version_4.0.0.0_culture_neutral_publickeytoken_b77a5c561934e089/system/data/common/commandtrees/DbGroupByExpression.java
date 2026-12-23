@@ -197,10 +197,9 @@ public class DbGroupByExpression extends system.data.common.commandtrees.DbExpre
         java.lang.Object retObjectAggregates = null;
         try {
             retObjectAggregates = classInstance.Get("Aggregates");
-            JCObject val = (JCObject)retObjectAggregates;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectAggregates);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAggregates != null ? retObjectAggregates.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAggregates != null ? retObjectAggregates.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -219,10 +218,9 @@ public class DbGroupByExpression extends system.data.common.commandtrees.DbExpre
         java.lang.Object retObjectKeys = null;
         try {
             retObjectKeys = classInstance.Get("Keys");
-            JCObject val = (JCObject)retObjectKeys;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectKeys);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeys != null ? retObjectKeys.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeys != null ? retObjectKeys.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -241,10 +239,9 @@ public class DbGroupByExpression extends system.data.common.commandtrees.DbExpre
         java.lang.Object retObjectInput = null;
         try {
             retObjectInput = classInstance.Get("Input");
-            JCObject val = (JCObject)retObjectInput;
-            return new DbGroupExpressionBinding(val);
+            return new DbGroupExpressionBinding(retObjectInput);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInput != null ? retObjectInput.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInput != null ? retObjectInput.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -192,10 +192,9 @@ public class HttpContentJsonExtensions extends NetObject  {
         java.lang.Object retObjectReadFromJsonAsAsyncEnumerable = null;
         try {
             retObjectReadFromJsonAsAsyncEnumerable = classType.Invoke("ReadFromJsonAsAsyncEnumerable", content == null ? null : content.getJCOInstance(), options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objReadFromJsonAsAsyncEnumerable = (JCObject)retObjectReadFromJsonAsAsyncEnumerable;
-            return new IAsyncEnumerable_1Implementation(objReadFromJsonAsAsyncEnumerable);
+            return new IAsyncEnumerable_1Implementation(retObjectReadFromJsonAsAsyncEnumerable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadFromJsonAsAsyncEnumerable != null ? retObjectReadFromJsonAsAsyncEnumerable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadFromJsonAsAsyncEnumerable != null ? retObjectReadFromJsonAsAsyncEnumerable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -227,10 +226,9 @@ public class HttpContentJsonExtensions extends NetObject  {
         java.lang.Object retObjectReadFromJsonAsAsyncEnumerable = null;
         try {
             retObjectReadFromJsonAsAsyncEnumerable = classType.Invoke("ReadFromJsonAsAsyncEnumerable", content == null ? null : content.getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objReadFromJsonAsAsyncEnumerable = (JCObject)retObjectReadFromJsonAsAsyncEnumerable;
-            return new IAsyncEnumerable_1Implementation(objReadFromJsonAsAsyncEnumerable);
+            return new IAsyncEnumerable_1Implementation(retObjectReadFromJsonAsAsyncEnumerable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadFromJsonAsAsyncEnumerable != null ? retObjectReadFromJsonAsAsyncEnumerable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadFromJsonAsAsyncEnumerable != null ? retObjectReadFromJsonAsAsyncEnumerable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -260,10 +258,9 @@ public class HttpContentJsonExtensions extends NetObject  {
         java.lang.Object retObjectReadFromJsonAsAsyncEnumerable = null;
         try {
             retObjectReadFromJsonAsAsyncEnumerable = classType.Invoke("ReadFromJsonAsAsyncEnumerable", content == null ? null : content.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objReadFromJsonAsAsyncEnumerable = (JCObject)retObjectReadFromJsonAsAsyncEnumerable;
-            return new IAsyncEnumerable_1Implementation(objReadFromJsonAsAsyncEnumerable);
+            return new IAsyncEnumerable_1Implementation(retObjectReadFromJsonAsAsyncEnumerable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadFromJsonAsAsyncEnumerable != null ? retObjectReadFromJsonAsAsyncEnumerable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadFromJsonAsAsyncEnumerable != null ? retObjectReadFromJsonAsAsyncEnumerable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -295,10 +292,9 @@ public class HttpContentJsonExtensions extends NetObject  {
         java.lang.Object retObjectReadFromJsonAsync = null;
         try {
             retObjectReadFromJsonAsync = classType.Invoke("ReadFromJsonAsync", content == null ? null : content.getJCOInstance(), type == null ? null : type.getJCOInstance(), options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objReadFromJsonAsync = (JCObject)retObjectReadFromJsonAsync;
-            return new Task_1(objReadFromJsonAsync);
+            return new Task_1(retObjectReadFromJsonAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadFromJsonAsync != null ? retObjectReadFromJsonAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadFromJsonAsync != null ? retObjectReadFromJsonAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -330,10 +326,9 @@ public class HttpContentJsonExtensions extends NetObject  {
         java.lang.Object retObjectReadFromJsonAsync = null;
         try {
             retObjectReadFromJsonAsync = classType.Invoke("ReadFromJsonAsync", content == null ? null : content.getJCOInstance(), type == null ? null : type.getJCOInstance(), context == null ? null : context.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objReadFromJsonAsync = (JCObject)retObjectReadFromJsonAsync;
-            return new Task_1(objReadFromJsonAsync);
+            return new Task_1(retObjectReadFromJsonAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadFromJsonAsync != null ? retObjectReadFromJsonAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadFromJsonAsync != null ? retObjectReadFromJsonAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -361,10 +356,9 @@ public class HttpContentJsonExtensions extends NetObject  {
         java.lang.Object retObjectReadFromJsonAsync = null;
         try {
             retObjectReadFromJsonAsync = classType.Invoke("ReadFromJsonAsync", content == null ? null : content.getJCOInstance(), type == null ? null : type.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objReadFromJsonAsync = (JCObject)retObjectReadFromJsonAsync;
-            return new Task_1(objReadFromJsonAsync);
+            return new Task_1(retObjectReadFromJsonAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadFromJsonAsync != null ? retObjectReadFromJsonAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadFromJsonAsync != null ? retObjectReadFromJsonAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -396,10 +390,9 @@ public class HttpContentJsonExtensions extends NetObject  {
         java.lang.Object retObjectReadFromJsonAsync = null;
         try {
             retObjectReadFromJsonAsync = classType.Invoke("ReadFromJsonAsync", content == null ? null : content.getJCOInstance(), options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objReadFromJsonAsync = (JCObject)retObjectReadFromJsonAsync;
-            return new Task_1(objReadFromJsonAsync);
+            return new Task_1(retObjectReadFromJsonAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadFromJsonAsync != null ? retObjectReadFromJsonAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadFromJsonAsync != null ? retObjectReadFromJsonAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -431,10 +424,9 @@ public class HttpContentJsonExtensions extends NetObject  {
         java.lang.Object retObjectReadFromJsonAsync = null;
         try {
             retObjectReadFromJsonAsync = classType.Invoke("ReadFromJsonAsync", content == null ? null : content.getJCOInstance(), jsonTypeInfo == null ? null : jsonTypeInfo.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objReadFromJsonAsync = (JCObject)retObjectReadFromJsonAsync;
-            return new Task_1(objReadFromJsonAsync);
+            return new Task_1(retObjectReadFromJsonAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadFromJsonAsync != null ? retObjectReadFromJsonAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadFromJsonAsync != null ? retObjectReadFromJsonAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -462,10 +454,9 @@ public class HttpContentJsonExtensions extends NetObject  {
         java.lang.Object retObjectReadFromJsonAsync = null;
         try {
             retObjectReadFromJsonAsync = classType.Invoke("ReadFromJsonAsync", content == null ? null : content.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objReadFromJsonAsync = (JCObject)retObjectReadFromJsonAsync;
-            return new Task_1(objReadFromJsonAsync);
+            return new Task_1(retObjectReadFromJsonAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadFromJsonAsync != null ? retObjectReadFromJsonAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadFromJsonAsync != null ? retObjectReadFromJsonAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

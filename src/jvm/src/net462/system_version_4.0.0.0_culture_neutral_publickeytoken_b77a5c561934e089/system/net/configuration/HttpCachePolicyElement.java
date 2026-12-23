@@ -212,10 +212,9 @@ public class HttpCachePolicyElement extends system.configuration.ConfigurationEl
         java.lang.Object retObjectPolicyLevel = null;
         try {
             retObjectPolicyLevel = classInstance.Get("PolicyLevel");
-            JCObject val = (JCObject)retObjectPolicyLevel;
-            return new HttpRequestCacheLevel(val);
+            return new HttpRequestCacheLevel(retObjectPolicyLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPolicyLevel != null ? retObjectPolicyLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPolicyLevel != null ? retObjectPolicyLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -276,10 +275,9 @@ public class HttpCachePolicyElement extends system.configuration.ConfigurationEl
         java.lang.Object retObjectMaximumAge = null;
         try {
             retObjectMaximumAge = classInstance.Get("MaximumAge");
-            JCObject val = (JCObject)retObjectMaximumAge;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectMaximumAge);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaximumAge != null ? retObjectMaximumAge.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaximumAge != null ? retObjectMaximumAge.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -340,10 +338,9 @@ public class HttpCachePolicyElement extends system.configuration.ConfigurationEl
         java.lang.Object retObjectMaximumStale = null;
         try {
             retObjectMaximumStale = classInstance.Get("MaximumStale");
-            JCObject val = (JCObject)retObjectMaximumStale;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectMaximumStale);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaximumStale != null ? retObjectMaximumStale.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaximumStale != null ? retObjectMaximumStale.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -404,10 +401,9 @@ public class HttpCachePolicyElement extends system.configuration.ConfigurationEl
         java.lang.Object retObjectMinimumFresh = null;
         try {
             retObjectMinimumFresh = classInstance.Get("MinimumFresh");
-            JCObject val = (JCObject)retObjectMinimumFresh;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectMinimumFresh);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinimumFresh != null ? retObjectMinimumFresh.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinimumFresh != null ? retObjectMinimumFresh.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

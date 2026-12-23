@@ -192,10 +192,9 @@ public class ComEventInterfaceAttribute extends system.Attribute  {
         java.lang.Object retObjectEventProvider = null;
         try {
             retObjectEventProvider = classInstance.Get("EventProvider");
-            JCObject val = (JCObject)retObjectEventProvider;
-            return new NetType(val);
+            return new NetType(retObjectEventProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEventProvider != null ? retObjectEventProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEventProvider != null ? retObjectEventProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -214,10 +213,9 @@ public class ComEventInterfaceAttribute extends system.Attribute  {
         java.lang.Object retObjectSourceInterface = null;
         try {
             retObjectSourceInterface = classInstance.Get("SourceInterface");
-            JCObject val = (JCObject)retObjectSourceInterface;
-            return new NetType(val);
+            return new NetType(retObjectSourceInterface);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSourceInterface != null ? retObjectSourceInterface.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSourceInterface != null ? retObjectSourceInterface.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

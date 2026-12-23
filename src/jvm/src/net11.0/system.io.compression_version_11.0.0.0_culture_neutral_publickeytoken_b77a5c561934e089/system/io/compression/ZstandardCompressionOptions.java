@@ -769,10 +769,9 @@ public class ZstandardCompressionOptions extends NetObject  {
         java.lang.Object retObjectDictionary = null;
         try {
             retObjectDictionary = classInstance.Get("Dictionary");
-            JCObject val = (JCObject)retObjectDictionary;
-            return new ZstandardDictionary(val);
+            return new ZstandardDictionary(retObjectDictionary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDictionary != null ? retObjectDictionary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDictionary != null ? retObjectDictionary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

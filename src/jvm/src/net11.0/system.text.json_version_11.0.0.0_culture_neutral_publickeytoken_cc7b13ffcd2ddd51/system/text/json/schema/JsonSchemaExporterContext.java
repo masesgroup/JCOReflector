@@ -176,10 +176,9 @@ public class JsonSchemaExporterContext extends system.ValueType  {
         java.lang.Object retObjectPropertyInfo = null;
         try {
             retObjectPropertyInfo = classInstance.Get("PropertyInfo");
-            JCObject val = (JCObject)retObjectPropertyInfo;
-            return new JsonPropertyInfo(val);
+            return new JsonPropertyInfo(retObjectPropertyInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPropertyInfo != null ? retObjectPropertyInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPropertyInfo != null ? retObjectPropertyInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -198,10 +197,9 @@ public class JsonSchemaExporterContext extends system.ValueType  {
         java.lang.Object retObjectBaseTypeInfo = null;
         try {
             retObjectBaseTypeInfo = classInstance.Get("BaseTypeInfo");
-            JCObject val = (JCObject)retObjectBaseTypeInfo;
-            return new JsonTypeInfo(val);
+            return new JsonTypeInfo(retObjectBaseTypeInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBaseTypeInfo != null ? retObjectBaseTypeInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBaseTypeInfo != null ? retObjectBaseTypeInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -220,10 +218,9 @@ public class JsonSchemaExporterContext extends system.ValueType  {
         java.lang.Object retObjectTypeInfo = null;
         try {
             retObjectTypeInfo = classInstance.Get("TypeInfo");
-            JCObject val = (JCObject)retObjectTypeInfo;
-            return new JsonTypeInfo(val);
+            return new JsonTypeInfo(retObjectTypeInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTypeInfo != null ? retObjectTypeInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTypeInfo != null ? retObjectTypeInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

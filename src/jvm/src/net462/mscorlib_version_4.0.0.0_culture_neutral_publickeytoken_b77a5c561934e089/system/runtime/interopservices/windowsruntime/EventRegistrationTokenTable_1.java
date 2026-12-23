@@ -203,10 +203,9 @@ public class EventRegistrationTokenTable_1<T extends IJCOBridgeReflected> extend
         java.lang.Object retObjectAddEventHandler = null;
         try {
             retObjectAddEventHandler = classInstance.Invoke("AddEventHandler", handler == null ? null : ((IJCOBridgeReflected)handler).getJCOInstance());
-            JCObject objAddEventHandler = (JCObject)retObjectAddEventHandler;
-            return new EventRegistrationToken(objAddEventHandler);
+            return new EventRegistrationToken(retObjectAddEventHandler);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddEventHandler != null ? retObjectAddEventHandler.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddEventHandler != null ? retObjectAddEventHandler.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

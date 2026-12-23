@@ -160,10 +160,9 @@ public class IConfigMapPathFactoryImplementation extends NetObject implements IC
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classInstance.Invoke("Create", virtualPath, physicalPath);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new IConfigMapPathImplementation(objCreate);
+            return new IConfigMapPathImplementation(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

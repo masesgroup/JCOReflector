@@ -173,10 +173,9 @@ public class Channel_2<TWrite extends IJCOBridgeReflected, TRead extends IJCOBri
         java.lang.Object retObjectReader = null;
         try {
             retObjectReader = classInstance.Get("Reader");
-            JCObject val = (JCObject)retObjectReader;
-            return new ChannelReader_1(val);
+            return new ChannelReader_1(retObjectReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReader != null ? retObjectReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReader != null ? retObjectReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -212,10 +211,9 @@ public class Channel_2<TWrite extends IJCOBridgeReflected, TRead extends IJCOBri
         java.lang.Object retObjectWriter = null;
         try {
             retObjectWriter = classInstance.Get("Writer");
-            JCObject val = (JCObject)retObjectWriter;
-            return new ChannelWriter_1(val);
+            return new ChannelWriter_1(retObjectWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriter != null ? retObjectWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriter != null ? retObjectWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

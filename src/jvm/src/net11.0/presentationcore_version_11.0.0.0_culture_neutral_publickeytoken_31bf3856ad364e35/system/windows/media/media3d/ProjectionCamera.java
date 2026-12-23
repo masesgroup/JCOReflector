@@ -177,10 +177,9 @@ public class ProjectionCamera extends system.windows.media.media3d.Camera  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new ProjectionCamera(objClone);
+            return new ProjectionCamera(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -209,10 +208,9 @@ public class ProjectionCamera extends system.windows.media.media3d.Camera  {
         java.lang.Object retObjectCloneCurrentValue = null;
         try {
             retObjectCloneCurrentValue = classInstance.Invoke("CloneCurrentValue");
-            JCObject objCloneCurrentValue = (JCObject)retObjectCloneCurrentValue;
-            return new ProjectionCamera(objCloneCurrentValue);
+            return new ProjectionCamera(retObjectCloneCurrentValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -405,10 +403,9 @@ public class ProjectionCamera extends system.windows.media.media3d.Camera  {
         java.lang.Object retObjectPosition = null;
         try {
             retObjectPosition = classInstance.Get("Position");
-            JCObject val = (JCObject)retObjectPosition;
-            return new Point3D(val);
+            return new Point3D(retObjectPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPosition != null ? retObjectPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPosition != null ? retObjectPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -461,10 +458,9 @@ public class ProjectionCamera extends system.windows.media.media3d.Camera  {
         java.lang.Object retObjectLookDirection = null;
         try {
             retObjectLookDirection = classInstance.Get("LookDirection");
-            JCObject val = (JCObject)retObjectLookDirection;
-            return new Vector3D(val);
+            return new Vector3D(retObjectLookDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLookDirection != null ? retObjectLookDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLookDirection != null ? retObjectLookDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -517,10 +513,9 @@ public class ProjectionCamera extends system.windows.media.media3d.Camera  {
         java.lang.Object retObjectUpDirection = null;
         try {
             retObjectUpDirection = classInstance.Get("UpDirection");
-            JCObject val = (JCObject)retObjectUpDirection;
-            return new Vector3D(val);
+            return new Vector3D(retObjectUpDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUpDirection != null ? retObjectUpDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUpDirection != null ? retObjectUpDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

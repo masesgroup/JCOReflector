@@ -297,10 +297,9 @@ public class RenderOptions extends NetObject  {
         java.lang.Object retObjectGetBitmapScalingMode = null;
         try {
             retObjectGetBitmapScalingMode = classType.Invoke("GetBitmapScalingMode", target == null ? null : target.getJCOInstance());
-            JCObject objGetBitmapScalingMode = (JCObject)retObjectGetBitmapScalingMode;
-            return new BitmapScalingMode(objGetBitmapScalingMode);
+            return new BitmapScalingMode(retObjectGetBitmapScalingMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBitmapScalingMode != null ? retObjectGetBitmapScalingMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBitmapScalingMode != null ? retObjectGetBitmapScalingMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -329,10 +328,9 @@ public class RenderOptions extends NetObject  {
         java.lang.Object retObjectGetCachingHint = null;
         try {
             retObjectGetCachingHint = classType.Invoke("GetCachingHint", target == null ? null : target.getJCOInstance());
-            JCObject objGetCachingHint = (JCObject)retObjectGetCachingHint;
-            return new CachingHint(objGetCachingHint);
+            return new CachingHint(retObjectGetCachingHint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCachingHint != null ? retObjectGetCachingHint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCachingHint != null ? retObjectGetCachingHint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -361,10 +359,9 @@ public class RenderOptions extends NetObject  {
         java.lang.Object retObjectGetClearTypeHint = null;
         try {
             retObjectGetClearTypeHint = classType.Invoke("GetClearTypeHint", target == null ? null : target.getJCOInstance());
-            JCObject objGetClearTypeHint = (JCObject)retObjectGetClearTypeHint;
-            return new ClearTypeHint(objGetClearTypeHint);
+            return new ClearTypeHint(retObjectGetClearTypeHint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetClearTypeHint != null ? retObjectGetClearTypeHint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetClearTypeHint != null ? retObjectGetClearTypeHint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -393,10 +390,9 @@ public class RenderOptions extends NetObject  {
         java.lang.Object retObjectGetEdgeMode = null;
         try {
             retObjectGetEdgeMode = classType.Invoke("GetEdgeMode", target == null ? null : target.getJCOInstance());
-            JCObject objGetEdgeMode = (JCObject)retObjectGetEdgeMode;
-            return new EdgeMode(objGetEdgeMode);
+            return new EdgeMode(retObjectGetEdgeMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEdgeMode != null ? retObjectGetEdgeMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEdgeMode != null ? retObjectGetEdgeMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -575,10 +571,9 @@ public class RenderOptions extends NetObject  {
         java.lang.Object retObjectProcessRenderMode = null;
         try {
             retObjectProcessRenderMode = classType.Get("ProcessRenderMode");
-            JCObject val = (JCObject)retObjectProcessRenderMode;
-            return new RenderMode(val);
+            return new RenderMode(retObjectProcessRenderMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProcessRenderMode != null ? retObjectProcessRenderMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProcessRenderMode != null ? retObjectProcessRenderMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -392,10 +392,9 @@ public class EventProvider extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateActivityId = null;
         try {
             retObjectCreateActivityId = classType.Invoke("CreateActivityId");
-            JCObject objCreateActivityId = (JCObject)retObjectCreateActivityId;
-            return new Guid(objCreateActivityId);
+            return new Guid(retObjectCreateActivityId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateActivityId != null ? retObjectCreateActivityId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateActivityId != null ? retObjectCreateActivityId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

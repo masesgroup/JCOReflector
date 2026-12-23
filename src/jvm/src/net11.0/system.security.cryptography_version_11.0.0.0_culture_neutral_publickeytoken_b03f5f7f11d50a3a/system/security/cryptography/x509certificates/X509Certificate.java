@@ -1080,10 +1080,9 @@ public class X509Certificate extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateFromCertFile = null;
         try {
             retObjectCreateFromCertFile = classType.Invoke("CreateFromCertFile", filename);
-            JCObject objCreateFromCertFile = (JCObject)retObjectCreateFromCertFile;
-            return new X509Certificate(objCreateFromCertFile);
+            return new X509Certificate(retObjectCreateFromCertFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromCertFile != null ? retObjectCreateFromCertFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromCertFile != null ? retObjectCreateFromCertFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1115,10 +1114,9 @@ public class X509Certificate extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateFromSignedFile = null;
         try {
             retObjectCreateFromSignedFile = classType.Invoke("CreateFromSignedFile", filename);
-            JCObject objCreateFromSignedFile = (JCObject)retObjectCreateFromSignedFile;
-            return new X509Certificate(objCreateFromSignedFile);
+            return new X509Certificate(retObjectCreateFromSignedFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromSignedFile != null ? retObjectCreateFromSignedFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromSignedFile != null ? retObjectCreateFromSignedFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1860,10 +1858,9 @@ public class X509Certificate extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSerialNumberBytes = null;
         try {
             retObjectSerialNumberBytes = classInstance.Get("SerialNumberBytes");
-            JCObject val = (JCObject)retObjectSerialNumberBytes;
-            return new ReadOnlyMemory_1(val);
+            return new ReadOnlyMemory_1(retObjectSerialNumberBytes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSerialNumberBytes != null ? retObjectSerialNumberBytes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSerialNumberBytes != null ? retObjectSerialNumberBytes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

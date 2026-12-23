@@ -205,10 +205,9 @@ public class Border extends system.windows.controls.Decorator  {
         java.lang.Object retObjectCornerRadius = null;
         try {
             retObjectCornerRadius = classInstance.Get("CornerRadius");
-            JCObject val = (JCObject)retObjectCornerRadius;
-            return new CornerRadius(val);
+            return new CornerRadius(retObjectCornerRadius);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCornerRadius != null ? retObjectCornerRadius.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCornerRadius != null ? retObjectCornerRadius.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -260,10 +259,9 @@ public class Border extends system.windows.controls.Decorator  {
         java.lang.Object retObjectBackground = null;
         try {
             retObjectBackground = classInstance.Get("Background");
-            JCObject val = (JCObject)retObjectBackground;
-            return new Brush(val);
+            return new Brush(retObjectBackground);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBackground != null ? retObjectBackground.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBackground != null ? retObjectBackground.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -315,10 +313,9 @@ public class Border extends system.windows.controls.Decorator  {
         java.lang.Object retObjectBorderBrush = null;
         try {
             retObjectBorderBrush = classInstance.Get("BorderBrush");
-            JCObject val = (JCObject)retObjectBorderBrush;
-            return new Brush(val);
+            return new Brush(retObjectBorderBrush);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBorderBrush != null ? retObjectBorderBrush.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBorderBrush != null ? retObjectBorderBrush.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -370,10 +367,9 @@ public class Border extends system.windows.controls.Decorator  {
         java.lang.Object retObjectBorderThickness = null;
         try {
             retObjectBorderThickness = classInstance.Get("BorderThickness");
-            JCObject val = (JCObject)retObjectBorderThickness;
-            return new Thickness(val);
+            return new Thickness(retObjectBorderThickness);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBorderThickness != null ? retObjectBorderThickness.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBorderThickness != null ? retObjectBorderThickness.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -425,10 +421,9 @@ public class Border extends system.windows.controls.Decorator  {
         java.lang.Object retObjectPadding = null;
         try {
             retObjectPadding = classInstance.Get("Padding");
-            JCObject val = (JCObject)retObjectPadding;
-            return new Thickness(val);
+            return new Thickness(retObjectPadding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

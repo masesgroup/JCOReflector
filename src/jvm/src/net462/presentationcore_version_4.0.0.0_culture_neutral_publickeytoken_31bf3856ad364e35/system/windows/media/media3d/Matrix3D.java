@@ -287,10 +287,9 @@ public class Matrix3D extends system.ValueType  {
         java.lang.Object retObjectMultiply = null;
         try {
             retObjectMultiply = classType.Invoke("Multiply", matrix1 == null ? null : matrix1.getJCOInstance(), matrix2 == null ? null : matrix2.getJCOInstance());
-            JCObject objMultiply = (JCObject)retObjectMultiply;
-            return new Matrix3D(objMultiply);
+            return new Matrix3D(retObjectMultiply);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMultiply != null ? retObjectMultiply.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMultiply != null ? retObjectMultiply.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -322,10 +321,9 @@ public class Matrix3D extends system.ValueType  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", source);
-            JCObject objParse = (JCObject)retObjectParse;
-            return new Matrix3D(objParse);
+            return new Matrix3D(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -345,10 +343,9 @@ public class Matrix3D extends system.ValueType  {
         java.lang.Object retObjectTransform = null;
         try {
             retObjectTransform = classInstance.Invoke("Transform", point == null ? null : point.getJCOInstance());
-            JCObject objTransform = (JCObject)retObjectTransform;
-            return new Point3D(objTransform);
+            return new Point3D(retObjectTransform);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -368,10 +365,9 @@ public class Matrix3D extends system.ValueType  {
         java.lang.Object retObjectTransform = null;
         try {
             retObjectTransform = classInstance.Invoke("Transform", point == null ? null : point.getJCOInstance());
-            JCObject objTransform = (JCObject)retObjectTransform;
-            return new Point4D(objTransform);
+            return new Point4D(retObjectTransform);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -391,10 +387,9 @@ public class Matrix3D extends system.ValueType  {
         java.lang.Object retObjectTransform = null;
         try {
             retObjectTransform = classInstance.Invoke("Transform", vector == null ? null : vector.getJCOInstance());
-            JCObject objTransform = (JCObject)retObjectTransform;
-            return new Vector3D(objTransform);
+            return new Vector3D(retObjectTransform);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1868,10 +1863,9 @@ public class Matrix3D extends system.ValueType  {
         java.lang.Object retObjectIdentity = null;
         try {
             retObjectIdentity = classType.Get("Identity");
-            JCObject val = (JCObject)retObjectIdentity;
-            return new Matrix3D(val);
+            return new Matrix3D(retObjectIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIdentity != null ? retObjectIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIdentity != null ? retObjectIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

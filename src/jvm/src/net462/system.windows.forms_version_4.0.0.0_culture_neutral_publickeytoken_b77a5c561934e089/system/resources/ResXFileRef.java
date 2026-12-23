@@ -255,10 +255,9 @@ public class ResXFileRef extends NetObject  {
         java.lang.Object retObjectTextFileEncoding = null;
         try {
             retObjectTextFileEncoding = classInstance.Get("TextFileEncoding");
-            JCObject val = (JCObject)retObjectTextFileEncoding;
-            return new Encoding(val);
+            return new Encoding(retObjectTextFileEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextFileEncoding != null ? retObjectTextFileEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextFileEncoding != null ? retObjectTextFileEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

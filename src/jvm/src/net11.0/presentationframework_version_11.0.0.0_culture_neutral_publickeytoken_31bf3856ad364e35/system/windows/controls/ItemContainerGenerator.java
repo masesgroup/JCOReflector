@@ -304,10 +304,9 @@ public class ItemContainerGenerator extends NetObject  {
         java.lang.Object retObjectGenerateBatches = null;
         try {
             retObjectGenerateBatches = classInstance.Invoke("GenerateBatches");
-            JCObject objGenerateBatches = (JCObject)retObjectGenerateBatches;
-            return new IDisposableImplementation(objGenerateBatches);
+            return new IDisposableImplementation(retObjectGenerateBatches);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGenerateBatches != null ? retObjectGenerateBatches.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGenerateBatches != null ? retObjectGenerateBatches.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -334,10 +333,9 @@ public class ItemContainerGenerator extends NetObject  {
         java.lang.Object retObjectItemFromContainer = null;
         try {
             retObjectItemFromContainer = classInstance.Invoke("ItemFromContainer", container == null ? null : container.getJCOInstance());
-            JCObject objItemFromContainer = (JCObject)retObjectItemFromContainer;
-            return new NetObject(objItemFromContainer);
+            return new NetObject(retObjectItemFromContainer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItemFromContainer != null ? retObjectItemFromContainer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItemFromContainer != null ? retObjectItemFromContainer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -357,10 +355,9 @@ public class ItemContainerGenerator extends NetObject  {
         java.lang.Object retObjectContainerFromIndex = null;
         try {
             retObjectContainerFromIndex = classInstance.Invoke("ContainerFromIndex", index);
-            JCObject objContainerFromIndex = (JCObject)retObjectContainerFromIndex;
-            return new DependencyObject(objContainerFromIndex);
+            return new DependencyObject(retObjectContainerFromIndex);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContainerFromIndex != null ? retObjectContainerFromIndex.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContainerFromIndex != null ? retObjectContainerFromIndex.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -381,10 +378,9 @@ public class ItemContainerGenerator extends NetObject  {
         java.lang.Object retObjectContainerFromItem = null;
         try {
             retObjectContainerFromItem = classInstance.Invoke("ContainerFromItem", item == null ? null : item.getJCOInstance());
-            JCObject objContainerFromItem = (JCObject)retObjectContainerFromItem;
-            return new DependencyObject(objContainerFromItem);
+            return new DependencyObject(retObjectContainerFromItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContainerFromItem != null ? retObjectContainerFromItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContainerFromItem != null ? retObjectContainerFromItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -581,10 +577,9 @@ public class ItemContainerGenerator extends NetObject  {
         java.lang.Object retObjectItems = null;
         try {
             retObjectItems = classInstance.Get("Items");
-            JCObject val = (JCObject)retObjectItems;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItems != null ? retObjectItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItems != null ? retObjectItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -603,10 +598,9 @@ public class ItemContainerGenerator extends NetObject  {
         java.lang.Object retObjectStatus = null;
         try {
             retObjectStatus = classInstance.Get("Status");
-            JCObject val = (JCObject)retObjectStatus;
-            return new GeneratorStatus(val);
+            return new GeneratorStatus(retObjectStatus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStatus != null ? retObjectStatus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStatus != null ? retObjectStatus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

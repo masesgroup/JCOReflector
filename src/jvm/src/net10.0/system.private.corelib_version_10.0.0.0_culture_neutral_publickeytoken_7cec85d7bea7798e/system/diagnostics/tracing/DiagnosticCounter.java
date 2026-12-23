@@ -238,10 +238,9 @@ public class DiagnosticCounter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectEventSource = null;
         try {
             retObjectEventSource = classInstance.Get("EventSource");
-            JCObject val = (JCObject)retObjectEventSource;
-            return new EventSource(val);
+            return new EventSource(retObjectEventSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEventSource != null ? retObjectEventSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEventSource != null ? retObjectEventSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

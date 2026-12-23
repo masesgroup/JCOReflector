@@ -312,10 +312,9 @@ public class SafeProcessHandle extends microsoft.win32.safehandles.SafeHandleZer
         java.lang.Object retObjectOpen = null;
         try {
             retObjectOpen = classType.Invoke("Open", processId);
-            JCObject objOpen = (JCObject)retObjectOpen;
-            return new SafeProcessHandle(objOpen);
+            return new SafeProcessHandle(retObjectOpen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -354,10 +353,9 @@ public class SafeProcessHandle extends microsoft.win32.safehandles.SafeHandleZer
         java.lang.Object retObjectStart = null;
         try {
             retObjectStart = classType.Invoke("Start", startInfo == null ? null : startInfo.getJCOInstance());
-            JCObject objStart = (JCObject)retObjectStart;
-            return new SafeProcessHandle(objStart);
+            return new SafeProcessHandle(retObjectStart);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStart != null ? retObjectStart.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStart != null ? retObjectStart.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -393,10 +391,9 @@ public class SafeProcessHandle extends microsoft.win32.safehandles.SafeHandleZer
         java.lang.Object retObjectWaitForExit = null;
         try {
             retObjectWaitForExit = classInstance.Invoke("WaitForExit");
-            JCObject objWaitForExit = (JCObject)retObjectWaitForExit;
-            return new ProcessExitStatus(objWaitForExit);
+            return new ProcessExitStatus(retObjectWaitForExit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitForExit != null ? retObjectWaitForExit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitForExit != null ? retObjectWaitForExit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -435,10 +432,9 @@ public class SafeProcessHandle extends microsoft.win32.safehandles.SafeHandleZer
         java.lang.Object retObjectWaitForExitOrKillOnTimeout = null;
         try {
             retObjectWaitForExitOrKillOnTimeout = classInstance.Invoke("WaitForExitOrKillOnTimeout", timeout == null ? null : timeout.getJCOInstance());
-            JCObject objWaitForExitOrKillOnTimeout = (JCObject)retObjectWaitForExitOrKillOnTimeout;
-            return new ProcessExitStatus(objWaitForExitOrKillOnTimeout);
+            return new ProcessExitStatus(retObjectWaitForExitOrKillOnTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitForExitOrKillOnTimeout != null ? retObjectWaitForExitOrKillOnTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitForExitOrKillOnTimeout != null ? retObjectWaitForExitOrKillOnTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -479,10 +475,9 @@ public class SafeProcessHandle extends microsoft.win32.safehandles.SafeHandleZer
         java.lang.Object retObjectWaitForExitAsync = null;
         try {
             retObjectWaitForExitAsync = classInstance.Invoke("WaitForExitAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objWaitForExitAsync = (JCObject)retObjectWaitForExitAsync;
-            return new Task_1(objWaitForExitAsync);
+            return new Task_1(retObjectWaitForExitAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitForExitAsync != null ? retObjectWaitForExitAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitForExitAsync != null ? retObjectWaitForExitAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -523,10 +518,9 @@ public class SafeProcessHandle extends microsoft.win32.safehandles.SafeHandleZer
         java.lang.Object retObjectWaitForExitOrKillOnCancellationAsync = null;
         try {
             retObjectWaitForExitOrKillOnCancellationAsync = classInstance.Invoke("WaitForExitOrKillOnCancellationAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objWaitForExitOrKillOnCancellationAsync = (JCObject)retObjectWaitForExitOrKillOnCancellationAsync;
-            return new Task_1(objWaitForExitOrKillOnCancellationAsync);
+            return new Task_1(retObjectWaitForExitOrKillOnCancellationAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitForExitOrKillOnCancellationAsync != null ? retObjectWaitForExitOrKillOnCancellationAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitForExitOrKillOnCancellationAsync != null ? retObjectWaitForExitOrKillOnCancellationAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -171,10 +171,9 @@ public class StreamUpgradeBindingElement extends system.servicemodel.channels.Bi
         java.lang.Object retObjectBuildClientStreamUpgradeProvider = null;
         try {
             retObjectBuildClientStreamUpgradeProvider = classInstance.Invoke("BuildClientStreamUpgradeProvider", context == null ? null : context.getJCOInstance());
-            JCObject objBuildClientStreamUpgradeProvider = (JCObject)retObjectBuildClientStreamUpgradeProvider;
-            return new StreamUpgradeProvider(objBuildClientStreamUpgradeProvider);
+            return new StreamUpgradeProvider(retObjectBuildClientStreamUpgradeProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildClientStreamUpgradeProvider != null ? retObjectBuildClientStreamUpgradeProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildClientStreamUpgradeProvider != null ? retObjectBuildClientStreamUpgradeProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -194,10 +193,9 @@ public class StreamUpgradeBindingElement extends system.servicemodel.channels.Bi
         java.lang.Object retObjectBuildServerStreamUpgradeProvider = null;
         try {
             retObjectBuildServerStreamUpgradeProvider = classInstance.Invoke("BuildServerStreamUpgradeProvider", context == null ? null : context.getJCOInstance());
-            JCObject objBuildServerStreamUpgradeProvider = (JCObject)retObjectBuildServerStreamUpgradeProvider;
-            return new StreamUpgradeProvider(objBuildServerStreamUpgradeProvider);
+            return new StreamUpgradeProvider(retObjectBuildServerStreamUpgradeProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildServerStreamUpgradeProvider != null ? retObjectBuildServerStreamUpgradeProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildServerStreamUpgradeProvider != null ? retObjectBuildServerStreamUpgradeProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

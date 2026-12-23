@@ -242,10 +242,9 @@ public class DetailsViewRow extends system.web.ui.webcontrols.TableRow  {
         java.lang.Object retObjectRowState = null;
         try {
             retObjectRowState = classInstance.Get("RowState");
-            JCObject val = (JCObject)retObjectRowState;
-            return new DataControlRowState(val);
+            return new DataControlRowState(retObjectRowState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRowState != null ? retObjectRowState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRowState != null ? retObjectRowState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -264,10 +263,9 @@ public class DetailsViewRow extends system.web.ui.webcontrols.TableRow  {
         java.lang.Object retObjectRowType = null;
         try {
             retObjectRowType = classInstance.Get("RowType");
-            JCObject val = (JCObject)retObjectRowType;
-            return new DataControlRowType(val);
+            return new DataControlRowType(retObjectRowType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRowType != null ? retObjectRowType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRowType != null ? retObjectRowType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

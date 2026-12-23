@@ -196,10 +196,9 @@ public class MultiView extends system.web.ui.Control  {
         java.lang.Object retObjectGetActiveView = null;
         try {
             retObjectGetActiveView = classInstance.Invoke("GetActiveView");
-            JCObject objGetActiveView = (JCObject)retObjectGetActiveView;
-            return new View(objGetActiveView);
+            return new View(retObjectGetActiveView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetActiveView != null ? retObjectGetActiveView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetActiveView != null ? retObjectGetActiveView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -329,10 +328,9 @@ public class MultiView extends system.web.ui.Control  {
         java.lang.Object retObjectViews = null;
         try {
             retObjectViews = classInstance.Get("Views");
-            JCObject val = (JCObject)retObjectViews;
-            return new ViewCollection(val);
+            return new ViewCollection(retObjectViews);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectViews != null ? retObjectViews.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectViews != null ? retObjectViews.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

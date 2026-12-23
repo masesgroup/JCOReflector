@@ -783,10 +783,9 @@ public class XsltFunctions extends NetObject  {
         java.lang.Object retObjectSystemProperty = null;
         try {
             retObjectSystemProperty = classType.Invoke("SystemProperty", name == null ? null : name.getJCOInstance());
-            JCObject objSystemProperty = (JCObject)retObjectSystemProperty;
-            return new XPathItem(objSystemProperty);
+            return new XPathItem(retObjectSystemProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSystemProperty != null ? retObjectSystemProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSystemProperty != null ? retObjectSystemProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

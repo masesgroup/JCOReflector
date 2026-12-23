@@ -188,10 +188,9 @@ public class FieldInfo extends system.reflection.MemberInfo  {
         java.lang.Object retObjectGetRawConstantValue = null;
         try {
             retObjectGetRawConstantValue = classInstance.Invoke("GetRawConstantValue");
-            JCObject objGetRawConstantValue = (JCObject)retObjectGetRawConstantValue;
-            return new NetObject(objGetRawConstantValue);
+            return new NetObject(retObjectGetRawConstantValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRawConstantValue != null ? retObjectGetRawConstantValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRawConstantValue != null ? retObjectGetRawConstantValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -211,10 +210,9 @@ public class FieldInfo extends system.reflection.MemberInfo  {
         java.lang.Object retObjectGetValue = null;
         try {
             retObjectGetValue = classInstance.Invoke("GetValue", obj == null ? null : obj.getJCOInstance());
-            JCObject objGetValue = (JCObject)retObjectGetValue;
-            return new NetObject(objGetValue);
+            return new NetObject(retObjectGetValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValue != null ? retObjectGetValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValue != null ? retObjectGetValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -249,10 +247,9 @@ public class FieldInfo extends system.reflection.MemberInfo  {
         java.lang.Object retObjectGetFieldFromHandle = null;
         try {
             retObjectGetFieldFromHandle = classType.Invoke("GetFieldFromHandle", handle == null ? null : handle.getJCOInstance(), declaringType == null ? null : declaringType.getJCOInstance());
-            JCObject objGetFieldFromHandle = (JCObject)retObjectGetFieldFromHandle;
-            return new FieldInfo(objGetFieldFromHandle);
+            return new FieldInfo(retObjectGetFieldFromHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFieldFromHandle != null ? retObjectGetFieldFromHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFieldFromHandle != null ? retObjectGetFieldFromHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -286,10 +283,9 @@ public class FieldInfo extends system.reflection.MemberInfo  {
         java.lang.Object retObjectGetFieldFromHandle = null;
         try {
             retObjectGetFieldFromHandle = classType.Invoke("GetFieldFromHandle", handle == null ? null : handle.getJCOInstance());
-            JCObject objGetFieldFromHandle = (JCObject)retObjectGetFieldFromHandle;
-            return new FieldInfo(objGetFieldFromHandle);
+            return new FieldInfo(retObjectGetFieldFromHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFieldFromHandle != null ? retObjectGetFieldFromHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFieldFromHandle != null ? retObjectGetFieldFromHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -317,10 +313,9 @@ public class FieldInfo extends system.reflection.MemberInfo  {
         java.lang.Object retObjectGetModifiedFieldType = null;
         try {
             retObjectGetModifiedFieldType = classInstance.Invoke("GetModifiedFieldType");
-            JCObject objGetModifiedFieldType = (JCObject)retObjectGetModifiedFieldType;
-            return new NetType(objGetModifiedFieldType);
+            return new NetType(retObjectGetModifiedFieldType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetModifiedFieldType != null ? retObjectGetModifiedFieldType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetModifiedFieldType != null ? retObjectGetModifiedFieldType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -771,10 +766,9 @@ public class FieldInfo extends system.reflection.MemberInfo  {
         java.lang.Object retObjectAttributes = null;
         try {
             retObjectAttributes = classInstance.Get("Attributes");
-            JCObject val = (JCObject)retObjectAttributes;
-            return new FieldAttributes(val);
+            return new FieldAttributes(retObjectAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -793,10 +787,9 @@ public class FieldInfo extends system.reflection.MemberInfo  {
         java.lang.Object retObjectFieldHandle = null;
         try {
             retObjectFieldHandle = classInstance.Get("FieldHandle");
-            JCObject val = (JCObject)retObjectFieldHandle;
-            return new RuntimeFieldHandle(val);
+            return new RuntimeFieldHandle(retObjectFieldHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFieldHandle != null ? retObjectFieldHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFieldHandle != null ? retObjectFieldHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -815,10 +808,9 @@ public class FieldInfo extends system.reflection.MemberInfo  {
         java.lang.Object retObjectFieldType = null;
         try {
             retObjectFieldType = classInstance.Get("FieldType");
-            JCObject val = (JCObject)retObjectFieldType;
-            return new NetType(val);
+            return new NetType(retObjectFieldType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFieldType != null ? retObjectFieldType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFieldType != null ? retObjectFieldType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

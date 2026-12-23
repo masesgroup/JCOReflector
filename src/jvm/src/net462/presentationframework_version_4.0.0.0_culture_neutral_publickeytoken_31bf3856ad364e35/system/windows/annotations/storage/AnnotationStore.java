@@ -175,10 +175,9 @@ public class AnnotationStore extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetAnnotations = null;
         try {
             retObjectGetAnnotations = classInstance.Invoke("GetAnnotations");
-            JCObject objGetAnnotations = (JCObject)retObjectGetAnnotations;
-            return new IList_1Implementation(objGetAnnotations);
+            return new IList_1Implementation(retObjectGetAnnotations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAnnotations != null ? retObjectGetAnnotations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAnnotations != null ? retObjectGetAnnotations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -198,10 +197,9 @@ public class AnnotationStore extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetAnnotations = null;
         try {
             retObjectGetAnnotations = classInstance.Invoke("GetAnnotations", anchorLocator == null ? null : anchorLocator.getJCOInstance());
-            JCObject objGetAnnotations = (JCObject)retObjectGetAnnotations;
-            return new IList_1Implementation(objGetAnnotations);
+            return new IList_1Implementation(retObjectGetAnnotations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAnnotations != null ? retObjectGetAnnotations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAnnotations != null ? retObjectGetAnnotations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -221,10 +219,9 @@ public class AnnotationStore extends NetObject implements AutoCloseable {
         java.lang.Object retObjectDeleteAnnotation = null;
         try {
             retObjectDeleteAnnotation = classInstance.Invoke("DeleteAnnotation", annotationId == null ? null : annotationId.getJCOInstance());
-            JCObject objDeleteAnnotation = (JCObject)retObjectDeleteAnnotation;
-            return new Annotation(objDeleteAnnotation);
+            return new Annotation(retObjectDeleteAnnotation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeleteAnnotation != null ? retObjectDeleteAnnotation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeleteAnnotation != null ? retObjectDeleteAnnotation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -244,10 +241,9 @@ public class AnnotationStore extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetAnnotation = null;
         try {
             retObjectGetAnnotation = classInstance.Invoke("GetAnnotation", annotationId == null ? null : annotationId.getJCOInstance());
-            JCObject objGetAnnotation = (JCObject)retObjectGetAnnotation;
-            return new Annotation(objGetAnnotation);
+            return new Annotation(retObjectGetAnnotation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAnnotation != null ? retObjectGetAnnotation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAnnotation != null ? retObjectGetAnnotation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

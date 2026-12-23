@@ -283,10 +283,9 @@ public class ValidationContext extends NetObject  {
         java.lang.Object retObjectGetService = null;
         try {
             retObjectGetService = classInstance.Invoke("GetService", serviceType == null ? null : serviceType.getJCOInstance());
-            JCObject objGetService = (JCObject)retObjectGetService;
-            return new NetObject(objGetService);
+            return new NetObject(retObjectGetService);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetService != null ? retObjectGetService.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetService != null ? retObjectGetService.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -326,10 +325,9 @@ public class ValidationContext extends NetObject  {
         java.lang.Object retObjectItems = null;
         try {
             retObjectItems = classInstance.Get("Items");
-            JCObject val = (JCObject)retObjectItems;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItems != null ? retObjectItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItems != null ? retObjectItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -348,10 +346,9 @@ public class ValidationContext extends NetObject  {
         java.lang.Object retObjectObjectInstance = null;
         try {
             retObjectObjectInstance = classInstance.Get("ObjectInstance");
-            JCObject val = (JCObject)retObjectObjectInstance;
-            return new NetObject(val);
+            return new NetObject(retObjectObjectInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectObjectInstance != null ? retObjectObjectInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectObjectInstance != null ? retObjectObjectInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -464,10 +461,9 @@ public class ValidationContext extends NetObject  {
         java.lang.Object retObjectObjectType = null;
         try {
             retObjectObjectType = classInstance.Get("ObjectType");
-            JCObject val = (JCObject)retObjectObjectType;
-            return new NetType(val);
+            return new NetType(retObjectObjectType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectObjectType != null ? retObjectObjectType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectObjectType != null ? retObjectObjectType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -555,10 +555,9 @@ public class SecurityAlgorithmSuite extends NetObject  {
         java.lang.Object retObjectBasic128 = null;
         try {
             retObjectBasic128 = classType.Get("Basic128");
-            JCObject val = (JCObject)retObjectBasic128;
-            return new SecurityAlgorithmSuite(val);
+            return new SecurityAlgorithmSuite(retObjectBasic128);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBasic128 != null ? retObjectBasic128.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBasic128 != null ? retObjectBasic128.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -577,10 +576,9 @@ public class SecurityAlgorithmSuite extends NetObject  {
         java.lang.Object retObjectBasic128Rsa15 = null;
         try {
             retObjectBasic128Rsa15 = classType.Get("Basic128Rsa15");
-            JCObject val = (JCObject)retObjectBasic128Rsa15;
-            return new SecurityAlgorithmSuite(val);
+            return new SecurityAlgorithmSuite(retObjectBasic128Rsa15);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBasic128Rsa15 != null ? retObjectBasic128Rsa15.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBasic128Rsa15 != null ? retObjectBasic128Rsa15.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -599,10 +597,9 @@ public class SecurityAlgorithmSuite extends NetObject  {
         java.lang.Object retObjectBasic128Sha256 = null;
         try {
             retObjectBasic128Sha256 = classType.Get("Basic128Sha256");
-            JCObject val = (JCObject)retObjectBasic128Sha256;
-            return new SecurityAlgorithmSuite(val);
+            return new SecurityAlgorithmSuite(retObjectBasic128Sha256);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBasic128Sha256 != null ? retObjectBasic128Sha256.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBasic128Sha256 != null ? retObjectBasic128Sha256.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -621,10 +618,9 @@ public class SecurityAlgorithmSuite extends NetObject  {
         java.lang.Object retObjectBasic128Sha256Rsa15 = null;
         try {
             retObjectBasic128Sha256Rsa15 = classType.Get("Basic128Sha256Rsa15");
-            JCObject val = (JCObject)retObjectBasic128Sha256Rsa15;
-            return new SecurityAlgorithmSuite(val);
+            return new SecurityAlgorithmSuite(retObjectBasic128Sha256Rsa15);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBasic128Sha256Rsa15 != null ? retObjectBasic128Sha256Rsa15.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBasic128Sha256Rsa15 != null ? retObjectBasic128Sha256Rsa15.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -643,10 +639,9 @@ public class SecurityAlgorithmSuite extends NetObject  {
         java.lang.Object retObjectBasic192 = null;
         try {
             retObjectBasic192 = classType.Get("Basic192");
-            JCObject val = (JCObject)retObjectBasic192;
-            return new SecurityAlgorithmSuite(val);
+            return new SecurityAlgorithmSuite(retObjectBasic192);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBasic192 != null ? retObjectBasic192.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBasic192 != null ? retObjectBasic192.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -665,10 +660,9 @@ public class SecurityAlgorithmSuite extends NetObject  {
         java.lang.Object retObjectBasic192Rsa15 = null;
         try {
             retObjectBasic192Rsa15 = classType.Get("Basic192Rsa15");
-            JCObject val = (JCObject)retObjectBasic192Rsa15;
-            return new SecurityAlgorithmSuite(val);
+            return new SecurityAlgorithmSuite(retObjectBasic192Rsa15);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBasic192Rsa15 != null ? retObjectBasic192Rsa15.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBasic192Rsa15 != null ? retObjectBasic192Rsa15.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -687,10 +681,9 @@ public class SecurityAlgorithmSuite extends NetObject  {
         java.lang.Object retObjectBasic192Sha256 = null;
         try {
             retObjectBasic192Sha256 = classType.Get("Basic192Sha256");
-            JCObject val = (JCObject)retObjectBasic192Sha256;
-            return new SecurityAlgorithmSuite(val);
+            return new SecurityAlgorithmSuite(retObjectBasic192Sha256);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBasic192Sha256 != null ? retObjectBasic192Sha256.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBasic192Sha256 != null ? retObjectBasic192Sha256.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -709,10 +702,9 @@ public class SecurityAlgorithmSuite extends NetObject  {
         java.lang.Object retObjectBasic192Sha256Rsa15 = null;
         try {
             retObjectBasic192Sha256Rsa15 = classType.Get("Basic192Sha256Rsa15");
-            JCObject val = (JCObject)retObjectBasic192Sha256Rsa15;
-            return new SecurityAlgorithmSuite(val);
+            return new SecurityAlgorithmSuite(retObjectBasic192Sha256Rsa15);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBasic192Sha256Rsa15 != null ? retObjectBasic192Sha256Rsa15.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBasic192Sha256Rsa15 != null ? retObjectBasic192Sha256Rsa15.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -731,10 +723,9 @@ public class SecurityAlgorithmSuite extends NetObject  {
         java.lang.Object retObjectBasic256 = null;
         try {
             retObjectBasic256 = classType.Get("Basic256");
-            JCObject val = (JCObject)retObjectBasic256;
-            return new SecurityAlgorithmSuite(val);
+            return new SecurityAlgorithmSuite(retObjectBasic256);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBasic256 != null ? retObjectBasic256.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBasic256 != null ? retObjectBasic256.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -753,10 +744,9 @@ public class SecurityAlgorithmSuite extends NetObject  {
         java.lang.Object retObjectBasic256Rsa15 = null;
         try {
             retObjectBasic256Rsa15 = classType.Get("Basic256Rsa15");
-            JCObject val = (JCObject)retObjectBasic256Rsa15;
-            return new SecurityAlgorithmSuite(val);
+            return new SecurityAlgorithmSuite(retObjectBasic256Rsa15);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBasic256Rsa15 != null ? retObjectBasic256Rsa15.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBasic256Rsa15 != null ? retObjectBasic256Rsa15.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -775,10 +765,9 @@ public class SecurityAlgorithmSuite extends NetObject  {
         java.lang.Object retObjectBasic256Sha256 = null;
         try {
             retObjectBasic256Sha256 = classType.Get("Basic256Sha256");
-            JCObject val = (JCObject)retObjectBasic256Sha256;
-            return new SecurityAlgorithmSuite(val);
+            return new SecurityAlgorithmSuite(retObjectBasic256Sha256);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBasic256Sha256 != null ? retObjectBasic256Sha256.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBasic256Sha256 != null ? retObjectBasic256Sha256.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -797,10 +786,9 @@ public class SecurityAlgorithmSuite extends NetObject  {
         java.lang.Object retObjectBasic256Sha256Rsa15 = null;
         try {
             retObjectBasic256Sha256Rsa15 = classType.Get("Basic256Sha256Rsa15");
-            JCObject val = (JCObject)retObjectBasic256Sha256Rsa15;
-            return new SecurityAlgorithmSuite(val);
+            return new SecurityAlgorithmSuite(retObjectBasic256Sha256Rsa15);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBasic256Sha256Rsa15 != null ? retObjectBasic256Sha256Rsa15.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBasic256Sha256Rsa15 != null ? retObjectBasic256Sha256Rsa15.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -819,10 +807,9 @@ public class SecurityAlgorithmSuite extends NetObject  {
         java.lang.Object retObjectDefault = null;
         try {
             retObjectDefault = classType.Get("Default");
-            JCObject val = (JCObject)retObjectDefault;
-            return new SecurityAlgorithmSuite(val);
+            return new SecurityAlgorithmSuite(retObjectDefault);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -841,10 +828,9 @@ public class SecurityAlgorithmSuite extends NetObject  {
         java.lang.Object retObjectTripleDes = null;
         try {
             retObjectTripleDes = classType.Get("TripleDes");
-            JCObject val = (JCObject)retObjectTripleDes;
-            return new SecurityAlgorithmSuite(val);
+            return new SecurityAlgorithmSuite(retObjectTripleDes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTripleDes != null ? retObjectTripleDes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTripleDes != null ? retObjectTripleDes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -863,10 +849,9 @@ public class SecurityAlgorithmSuite extends NetObject  {
         java.lang.Object retObjectTripleDesRsa15 = null;
         try {
             retObjectTripleDesRsa15 = classType.Get("TripleDesRsa15");
-            JCObject val = (JCObject)retObjectTripleDesRsa15;
-            return new SecurityAlgorithmSuite(val);
+            return new SecurityAlgorithmSuite(retObjectTripleDesRsa15);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTripleDesRsa15 != null ? retObjectTripleDesRsa15.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTripleDesRsa15 != null ? retObjectTripleDesRsa15.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -885,10 +870,9 @@ public class SecurityAlgorithmSuite extends NetObject  {
         java.lang.Object retObjectTripleDesSha256 = null;
         try {
             retObjectTripleDesSha256 = classType.Get("TripleDesSha256");
-            JCObject val = (JCObject)retObjectTripleDesSha256;
-            return new SecurityAlgorithmSuite(val);
+            return new SecurityAlgorithmSuite(retObjectTripleDesSha256);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTripleDesSha256 != null ? retObjectTripleDesSha256.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTripleDesSha256 != null ? retObjectTripleDesSha256.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -907,10 +891,9 @@ public class SecurityAlgorithmSuite extends NetObject  {
         java.lang.Object retObjectTripleDesSha256Rsa15 = null;
         try {
             retObjectTripleDesSha256Rsa15 = classType.Get("TripleDesSha256Rsa15");
-            JCObject val = (JCObject)retObjectTripleDesSha256Rsa15;
-            return new SecurityAlgorithmSuite(val);
+            return new SecurityAlgorithmSuite(retObjectTripleDesSha256Rsa15);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTripleDesSha256Rsa15 != null ? retObjectTripleDesSha256Rsa15.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTripleDesSha256Rsa15 != null ? retObjectTripleDesSha256Rsa15.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -462,10 +462,9 @@ public class DriveInfo extends NetObject  {
         java.lang.Object retObjectRootDirectory = null;
         try {
             retObjectRootDirectory = classInstance.Get("RootDirectory");
-            JCObject val = (JCObject)retObjectRootDirectory;
-            return new DirectoryInfo(val);
+            return new DirectoryInfo(retObjectRootDirectory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRootDirectory != null ? retObjectRootDirectory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRootDirectory != null ? retObjectRootDirectory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -484,10 +483,9 @@ public class DriveInfo extends NetObject  {
         java.lang.Object retObjectDriveType = null;
         try {
             retObjectDriveType = classInstance.Get("DriveType");
-            JCObject val = (JCObject)retObjectDriveType;
-            return new DriveType(val);
+            return new DriveType(retObjectDriveType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDriveType != null ? retObjectDriveType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDriveType != null ? retObjectDriveType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -330,10 +330,9 @@ public class CallExternalMethodActivity extends system.workflow.componentmodel.A
         java.lang.Object retObjectInterfaceType = null;
         try {
             retObjectInterfaceType = classInstance.Get("InterfaceType");
-            JCObject val = (JCObject)retObjectInterfaceType;
-            return new NetType(val);
+            return new NetType(retObjectInterfaceType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInterfaceType != null ? retObjectInterfaceType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInterfaceType != null ? retObjectInterfaceType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -391,10 +390,9 @@ public class CallExternalMethodActivity extends system.workflow.componentmodel.A
         java.lang.Object retObjectParameterBindings = null;
         try {
             retObjectParameterBindings = classInstance.Get("ParameterBindings");
-            JCObject val = (JCObject)retObjectParameterBindings;
-            return new WorkflowParameterBindingCollection(val);
+            return new WorkflowParameterBindingCollection(retObjectParameterBindings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParameterBindings != null ? retObjectParameterBindings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParameterBindings != null ? retObjectParameterBindings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -424,10 +422,9 @@ public class CallExternalMethodActivity extends system.workflow.componentmodel.A
         java.lang.Object retObjectCorrelationToken = null;
         try {
             retObjectCorrelationToken = classInstance.Get("CorrelationToken");
-            JCObject val = (JCObject)retObjectCorrelationToken;
-            return new CorrelationToken(val);
+            return new CorrelationToken(retObjectCorrelationToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCorrelationToken != null ? retObjectCorrelationToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCorrelationToken != null ? retObjectCorrelationToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

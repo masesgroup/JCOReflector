@@ -182,10 +182,9 @@ public class AutomationEvent extends system.windows.automation.AutomationIdentif
         java.lang.Object retObjectLookupById = null;
         try {
             retObjectLookupById = classType.Invoke("LookupById", id);
-            JCObject objLookupById = (JCObject)retObjectLookupById;
-            return new AutomationEvent(objLookupById);
+            return new AutomationEvent(retObjectLookupById);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLookupById != null ? retObjectLookupById.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLookupById != null ? retObjectLookupById.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

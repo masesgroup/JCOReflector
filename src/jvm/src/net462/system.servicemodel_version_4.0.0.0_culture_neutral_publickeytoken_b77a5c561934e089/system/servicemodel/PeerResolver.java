@@ -176,10 +176,9 @@ public class PeerResolver extends NetObject  {
         java.lang.Object retObjectResolve = null;
         try {
             retObjectResolve = classInstance.Invoke("Resolve", meshId, maxAddresses, timeout == null ? null : timeout.getJCOInstance());
-            JCObject objResolve = (JCObject)retObjectResolve;
-            return new ReadOnlyCollection_1(objResolve);
+            return new ReadOnlyCollection_1(retObjectResolve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -201,10 +200,9 @@ public class PeerResolver extends NetObject  {
         java.lang.Object retObjectRegister = null;
         try {
             retObjectRegister = classInstance.Invoke("Register", meshId, nodeAddress == null ? null : nodeAddress.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance());
-            JCObject objRegister = (JCObject)retObjectRegister;
-            return new NetObject(objRegister);
+            return new NetObject(retObjectRegister);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegister != null ? retObjectRegister.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegister != null ? retObjectRegister.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -196,10 +196,9 @@ public class DbCrossJoinExpression extends system.data.common.commandtrees.DbExp
         java.lang.Object retObjectInputs = null;
         try {
             retObjectInputs = classInstance.Get("Inputs");
-            JCObject val = (JCObject)retObjectInputs;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectInputs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInputs != null ? retObjectInputs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInputs != null ? retObjectInputs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

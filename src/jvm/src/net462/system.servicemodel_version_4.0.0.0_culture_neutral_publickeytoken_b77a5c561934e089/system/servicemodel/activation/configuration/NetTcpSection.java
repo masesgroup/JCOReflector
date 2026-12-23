@@ -588,10 +588,9 @@ public class NetTcpSection extends system.configuration.ConfigurationSection  {
         java.lang.Object retObjectAllowAccounts = null;
         try {
             retObjectAllowAccounts = classInstance.Get("AllowAccounts");
-            JCObject val = (JCObject)retObjectAllowAccounts;
-            return new SecurityIdentifierElementCollection(val);
+            return new SecurityIdentifierElementCollection(retObjectAllowAccounts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAllowAccounts != null ? retObjectAllowAccounts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAllowAccounts != null ? retObjectAllowAccounts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -627,10 +626,9 @@ public class NetTcpSection extends system.configuration.ConfigurationSection  {
         java.lang.Object retObjectReceiveTimeout = null;
         try {
             retObjectReceiveTimeout = classInstance.Get("ReceiveTimeout");
-            JCObject val = (JCObject)retObjectReceiveTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectReceiveTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReceiveTimeout != null ? retObjectReceiveTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReceiveTimeout != null ? retObjectReceiveTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

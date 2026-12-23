@@ -168,10 +168,9 @@ public class IOrderedAsyncEnumerable_1Implementation<TElement extends IJCOBridge
         java.lang.Object retObjectGetAsyncEnumerator = null;
         try {
             retObjectGetAsyncEnumerator = classInstance.Invoke("GetAsyncEnumerator", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objGetAsyncEnumerator = (JCObject)retObjectGetAsyncEnumerator;
-            return new IAsyncEnumerator_1Implementation(objGetAsyncEnumerator);
+            return new IAsyncEnumerator_1Implementation(retObjectGetAsyncEnumerator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAsyncEnumerator != null ? retObjectGetAsyncEnumerator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAsyncEnumerator != null ? retObjectGetAsyncEnumerator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -194,10 +193,9 @@ public class IOrderedAsyncEnumerable_1Implementation<TElement extends IJCOBridge
         java.lang.Object retObjectCreateOrderedAsyncEnumerable = null;
         try {
             retObjectCreateOrderedAsyncEnumerable = classInstance.Invoke("CreateOrderedAsyncEnumerable", keySelector, comparer == null ? null : comparer.getJCOInstance(), descending);
-            JCObject objCreateOrderedAsyncEnumerable = (JCObject)retObjectCreateOrderedAsyncEnumerable;
-            return new IOrderedAsyncEnumerable_1Implementation(objCreateOrderedAsyncEnumerable);
+            return new IOrderedAsyncEnumerable_1Implementation(retObjectCreateOrderedAsyncEnumerable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateOrderedAsyncEnumerable != null ? retObjectCreateOrderedAsyncEnumerable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateOrderedAsyncEnumerable != null ? retObjectCreateOrderedAsyncEnumerable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -220,10 +218,9 @@ public class IOrderedAsyncEnumerable_1Implementation<TElement extends IJCOBridge
         java.lang.Object retObjectCreateOrderedAsyncEnumerable = null;
         try {
             retObjectCreateOrderedAsyncEnumerable = classInstance.Invoke("CreateOrderedAsyncEnumerable", keySelector, comparer == null ? null : comparer.getJCOInstance(), descending);
-            JCObject objCreateOrderedAsyncEnumerable = (JCObject)retObjectCreateOrderedAsyncEnumerable;
-            return new IOrderedAsyncEnumerable_1Implementation(objCreateOrderedAsyncEnumerable);
+            return new IOrderedAsyncEnumerable_1Implementation(retObjectCreateOrderedAsyncEnumerable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateOrderedAsyncEnumerable != null ? retObjectCreateOrderedAsyncEnumerable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateOrderedAsyncEnumerable != null ? retObjectCreateOrderedAsyncEnumerable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

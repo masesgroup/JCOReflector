@@ -193,10 +193,9 @@ public class ApplicationSettingsBase extends system.configuration.SettingsBase  
         java.lang.Object retObjectGetPreviousVersion = null;
         try {
             retObjectGetPreviousVersion = classInstance.Invoke("GetPreviousVersion", propertyName);
-            JCObject objGetPreviousVersion = (JCObject)retObjectGetPreviousVersion;
-            return new NetObject(objGetPreviousVersion);
+            return new NetObject(retObjectGetPreviousVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPreviousVersion != null ? retObjectGetPreviousVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPreviousVersion != null ? retObjectGetPreviousVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

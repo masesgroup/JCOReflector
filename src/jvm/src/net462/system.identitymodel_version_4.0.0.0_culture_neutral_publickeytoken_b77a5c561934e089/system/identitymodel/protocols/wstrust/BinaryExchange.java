@@ -270,10 +270,9 @@ public class BinaryExchange extends NetObject  {
         java.lang.Object retObjectEncodingType = null;
         try {
             retObjectEncodingType = classInstance.Get("EncodingType");
-            JCObject val = (JCObject)retObjectEncodingType;
-            return new Uri(val);
+            return new Uri(retObjectEncodingType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEncodingType != null ? retObjectEncodingType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncodingType != null ? retObjectEncodingType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -292,10 +291,9 @@ public class BinaryExchange extends NetObject  {
         java.lang.Object retObjectValueType = null;
         try {
             retObjectValueType = classInstance.Get("ValueType");
-            JCObject val = (JCObject)retObjectValueType;
-            return new Uri(val);
+            return new Uri(retObjectValueType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValueType != null ? retObjectValueType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValueType != null ? retObjectValueType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

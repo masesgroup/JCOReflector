@@ -193,10 +193,9 @@ public class ActivityDelegate extends NetObject  {
         java.lang.Object retObjectHandler = null;
         try {
             retObjectHandler = classInstance.Get("Handler");
-            JCObject val = (JCObject)retObjectHandler;
-            return new Activity(val);
+            return new Activity(retObjectHandler);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHandler != null ? retObjectHandler.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHandler != null ? retObjectHandler.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

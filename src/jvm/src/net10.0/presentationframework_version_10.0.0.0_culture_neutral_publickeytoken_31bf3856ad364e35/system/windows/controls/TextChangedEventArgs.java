@@ -237,10 +237,9 @@ public class TextChangedEventArgs extends system.windows.RoutedEventArgs  {
         java.lang.Object retObjectChanges = null;
         try {
             retObjectChanges = classInstance.Get("Changes");
-            JCObject val = (JCObject)retObjectChanges;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectChanges);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChanges != null ? retObjectChanges.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChanges != null ? retObjectChanges.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -259,10 +258,9 @@ public class TextChangedEventArgs extends system.windows.RoutedEventArgs  {
         java.lang.Object retObjectUndoAction = null;
         try {
             retObjectUndoAction = classInstance.Get("UndoAction");
-            JCObject val = (JCObject)retObjectUndoAction;
-            return new UndoAction(val);
+            return new UndoAction(retObjectUndoAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUndoAction != null ? retObjectUndoAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUndoAction != null ? retObjectUndoAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

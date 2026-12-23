@@ -235,10 +235,9 @@ public class AspNetCompatibilityRequirementsAttribute extends system.Attribute  
         java.lang.Object retObjectRequirementsMode = null;
         try {
             retObjectRequirementsMode = classInstance.Get("RequirementsMode");
-            JCObject val = (JCObject)retObjectRequirementsMode;
-            return new AspNetCompatibilityRequirementsMode(val);
+            return new AspNetCompatibilityRequirementsMode(retObjectRequirementsMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRequirementsMode != null ? retObjectRequirementsMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRequirementsMode != null ? retObjectRequirementsMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

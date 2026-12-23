@@ -207,10 +207,9 @@ public class X509CertificateClaimSet extends system.identitymodel.claims.ClaimSe
         java.lang.Object retObjectFindClaims = null;
         try {
             retObjectFindClaims = classInstance.Invoke("FindClaims", claimType, right);
-            JCObject objFindClaims = (JCObject)retObjectFindClaims;
-            return new IEnumerable_1Implementation(objFindClaims);
+            return new IEnumerable_1Implementation(retObjectFindClaims);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindClaims != null ? retObjectFindClaims.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindClaims != null ? retObjectFindClaims.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -290,10 +289,9 @@ public class X509CertificateClaimSet extends system.identitymodel.claims.ClaimSe
         java.lang.Object retObjectExpirationTime = null;
         try {
             retObjectExpirationTime = classInstance.Get("ExpirationTime");
-            JCObject val = (JCObject)retObjectExpirationTime;
-            return new DateTime(val);
+            return new DateTime(retObjectExpirationTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpirationTime != null ? retObjectExpirationTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpirationTime != null ? retObjectExpirationTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -326,10 +324,9 @@ public class X509CertificateClaimSet extends system.identitymodel.claims.ClaimSe
         java.lang.Object retObjectX509Certificate = null;
         try {
             retObjectX509Certificate = classInstance.Get("X509Certificate");
-            JCObject val = (JCObject)retObjectX509Certificate;
-            return new X509Certificate2(val);
+            return new X509Certificate2(retObjectX509Certificate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectX509Certificate != null ? retObjectX509Certificate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectX509Certificate != null ? retObjectX509Certificate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

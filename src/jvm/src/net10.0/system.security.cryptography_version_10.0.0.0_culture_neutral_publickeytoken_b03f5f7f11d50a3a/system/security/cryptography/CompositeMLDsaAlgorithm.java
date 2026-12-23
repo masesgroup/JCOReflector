@@ -245,10 +245,9 @@ public class CompositeMLDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectMLDsa44WithECDsaP256 = null;
         try {
             retObjectMLDsa44WithECDsaP256 = classType.Get("MLDsa44WithECDsaP256");
-            JCObject val = (JCObject)retObjectMLDsa44WithECDsaP256;
-            return new CompositeMLDsaAlgorithm(val);
+            return new CompositeMLDsaAlgorithm(retObjectMLDsa44WithECDsaP256);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMLDsa44WithECDsaP256 != null ? retObjectMLDsa44WithECDsaP256.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMLDsa44WithECDsaP256 != null ? retObjectMLDsa44WithECDsaP256.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -267,10 +266,9 @@ public class CompositeMLDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectMLDsa44WithEd25519 = null;
         try {
             retObjectMLDsa44WithEd25519 = classType.Get("MLDsa44WithEd25519");
-            JCObject val = (JCObject)retObjectMLDsa44WithEd25519;
-            return new CompositeMLDsaAlgorithm(val);
+            return new CompositeMLDsaAlgorithm(retObjectMLDsa44WithEd25519);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMLDsa44WithEd25519 != null ? retObjectMLDsa44WithEd25519.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMLDsa44WithEd25519 != null ? retObjectMLDsa44WithEd25519.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -289,10 +287,9 @@ public class CompositeMLDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectMLDsa44WithRSA2048Pkcs15 = null;
         try {
             retObjectMLDsa44WithRSA2048Pkcs15 = classType.Get("MLDsa44WithRSA2048Pkcs15");
-            JCObject val = (JCObject)retObjectMLDsa44WithRSA2048Pkcs15;
-            return new CompositeMLDsaAlgorithm(val);
+            return new CompositeMLDsaAlgorithm(retObjectMLDsa44WithRSA2048Pkcs15);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMLDsa44WithRSA2048Pkcs15 != null ? retObjectMLDsa44WithRSA2048Pkcs15.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMLDsa44WithRSA2048Pkcs15 != null ? retObjectMLDsa44WithRSA2048Pkcs15.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -311,10 +308,9 @@ public class CompositeMLDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectMLDsa44WithRSA2048Pss = null;
         try {
             retObjectMLDsa44WithRSA2048Pss = classType.Get("MLDsa44WithRSA2048Pss");
-            JCObject val = (JCObject)retObjectMLDsa44WithRSA2048Pss;
-            return new CompositeMLDsaAlgorithm(val);
+            return new CompositeMLDsaAlgorithm(retObjectMLDsa44WithRSA2048Pss);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMLDsa44WithRSA2048Pss != null ? retObjectMLDsa44WithRSA2048Pss.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMLDsa44WithRSA2048Pss != null ? retObjectMLDsa44WithRSA2048Pss.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -333,10 +329,9 @@ public class CompositeMLDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectMLDsa65WithECDsaBrainpoolP256r1 = null;
         try {
             retObjectMLDsa65WithECDsaBrainpoolP256r1 = classType.Get("MLDsa65WithECDsaBrainpoolP256r1");
-            JCObject val = (JCObject)retObjectMLDsa65WithECDsaBrainpoolP256r1;
-            return new CompositeMLDsaAlgorithm(val);
+            return new CompositeMLDsaAlgorithm(retObjectMLDsa65WithECDsaBrainpoolP256r1);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMLDsa65WithECDsaBrainpoolP256r1 != null ? retObjectMLDsa65WithECDsaBrainpoolP256r1.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMLDsa65WithECDsaBrainpoolP256r1 != null ? retObjectMLDsa65WithECDsaBrainpoolP256r1.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -355,10 +350,9 @@ public class CompositeMLDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectMLDsa65WithECDsaP256 = null;
         try {
             retObjectMLDsa65WithECDsaP256 = classType.Get("MLDsa65WithECDsaP256");
-            JCObject val = (JCObject)retObjectMLDsa65WithECDsaP256;
-            return new CompositeMLDsaAlgorithm(val);
+            return new CompositeMLDsaAlgorithm(retObjectMLDsa65WithECDsaP256);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMLDsa65WithECDsaP256 != null ? retObjectMLDsa65WithECDsaP256.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMLDsa65WithECDsaP256 != null ? retObjectMLDsa65WithECDsaP256.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -377,10 +371,9 @@ public class CompositeMLDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectMLDsa65WithECDsaP384 = null;
         try {
             retObjectMLDsa65WithECDsaP384 = classType.Get("MLDsa65WithECDsaP384");
-            JCObject val = (JCObject)retObjectMLDsa65WithECDsaP384;
-            return new CompositeMLDsaAlgorithm(val);
+            return new CompositeMLDsaAlgorithm(retObjectMLDsa65WithECDsaP384);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMLDsa65WithECDsaP384 != null ? retObjectMLDsa65WithECDsaP384.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMLDsa65WithECDsaP384 != null ? retObjectMLDsa65WithECDsaP384.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -399,10 +392,9 @@ public class CompositeMLDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectMLDsa65WithEd25519 = null;
         try {
             retObjectMLDsa65WithEd25519 = classType.Get("MLDsa65WithEd25519");
-            JCObject val = (JCObject)retObjectMLDsa65WithEd25519;
-            return new CompositeMLDsaAlgorithm(val);
+            return new CompositeMLDsaAlgorithm(retObjectMLDsa65WithEd25519);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMLDsa65WithEd25519 != null ? retObjectMLDsa65WithEd25519.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMLDsa65WithEd25519 != null ? retObjectMLDsa65WithEd25519.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -421,10 +413,9 @@ public class CompositeMLDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectMLDsa65WithRSA3072Pkcs15 = null;
         try {
             retObjectMLDsa65WithRSA3072Pkcs15 = classType.Get("MLDsa65WithRSA3072Pkcs15");
-            JCObject val = (JCObject)retObjectMLDsa65WithRSA3072Pkcs15;
-            return new CompositeMLDsaAlgorithm(val);
+            return new CompositeMLDsaAlgorithm(retObjectMLDsa65WithRSA3072Pkcs15);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMLDsa65WithRSA3072Pkcs15 != null ? retObjectMLDsa65WithRSA3072Pkcs15.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMLDsa65WithRSA3072Pkcs15 != null ? retObjectMLDsa65WithRSA3072Pkcs15.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -443,10 +434,9 @@ public class CompositeMLDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectMLDsa65WithRSA3072Pss = null;
         try {
             retObjectMLDsa65WithRSA3072Pss = classType.Get("MLDsa65WithRSA3072Pss");
-            JCObject val = (JCObject)retObjectMLDsa65WithRSA3072Pss;
-            return new CompositeMLDsaAlgorithm(val);
+            return new CompositeMLDsaAlgorithm(retObjectMLDsa65WithRSA3072Pss);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMLDsa65WithRSA3072Pss != null ? retObjectMLDsa65WithRSA3072Pss.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMLDsa65WithRSA3072Pss != null ? retObjectMLDsa65WithRSA3072Pss.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -465,10 +455,9 @@ public class CompositeMLDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectMLDsa65WithRSA4096Pkcs15 = null;
         try {
             retObjectMLDsa65WithRSA4096Pkcs15 = classType.Get("MLDsa65WithRSA4096Pkcs15");
-            JCObject val = (JCObject)retObjectMLDsa65WithRSA4096Pkcs15;
-            return new CompositeMLDsaAlgorithm(val);
+            return new CompositeMLDsaAlgorithm(retObjectMLDsa65WithRSA4096Pkcs15);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMLDsa65WithRSA4096Pkcs15 != null ? retObjectMLDsa65WithRSA4096Pkcs15.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMLDsa65WithRSA4096Pkcs15 != null ? retObjectMLDsa65WithRSA4096Pkcs15.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -487,10 +476,9 @@ public class CompositeMLDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectMLDsa65WithRSA4096Pss = null;
         try {
             retObjectMLDsa65WithRSA4096Pss = classType.Get("MLDsa65WithRSA4096Pss");
-            JCObject val = (JCObject)retObjectMLDsa65WithRSA4096Pss;
-            return new CompositeMLDsaAlgorithm(val);
+            return new CompositeMLDsaAlgorithm(retObjectMLDsa65WithRSA4096Pss);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMLDsa65WithRSA4096Pss != null ? retObjectMLDsa65WithRSA4096Pss.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMLDsa65WithRSA4096Pss != null ? retObjectMLDsa65WithRSA4096Pss.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -509,10 +497,9 @@ public class CompositeMLDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectMLDsa87WithECDsaBrainpoolP384r1 = null;
         try {
             retObjectMLDsa87WithECDsaBrainpoolP384r1 = classType.Get("MLDsa87WithECDsaBrainpoolP384r1");
-            JCObject val = (JCObject)retObjectMLDsa87WithECDsaBrainpoolP384r1;
-            return new CompositeMLDsaAlgorithm(val);
+            return new CompositeMLDsaAlgorithm(retObjectMLDsa87WithECDsaBrainpoolP384r1);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMLDsa87WithECDsaBrainpoolP384r1 != null ? retObjectMLDsa87WithECDsaBrainpoolP384r1.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMLDsa87WithECDsaBrainpoolP384r1 != null ? retObjectMLDsa87WithECDsaBrainpoolP384r1.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -531,10 +518,9 @@ public class CompositeMLDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectMLDsa87WithECDsaP384 = null;
         try {
             retObjectMLDsa87WithECDsaP384 = classType.Get("MLDsa87WithECDsaP384");
-            JCObject val = (JCObject)retObjectMLDsa87WithECDsaP384;
-            return new CompositeMLDsaAlgorithm(val);
+            return new CompositeMLDsaAlgorithm(retObjectMLDsa87WithECDsaP384);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMLDsa87WithECDsaP384 != null ? retObjectMLDsa87WithECDsaP384.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMLDsa87WithECDsaP384 != null ? retObjectMLDsa87WithECDsaP384.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -553,10 +539,9 @@ public class CompositeMLDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectMLDsa87WithECDsaP521 = null;
         try {
             retObjectMLDsa87WithECDsaP521 = classType.Get("MLDsa87WithECDsaP521");
-            JCObject val = (JCObject)retObjectMLDsa87WithECDsaP521;
-            return new CompositeMLDsaAlgorithm(val);
+            return new CompositeMLDsaAlgorithm(retObjectMLDsa87WithECDsaP521);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMLDsa87WithECDsaP521 != null ? retObjectMLDsa87WithECDsaP521.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMLDsa87WithECDsaP521 != null ? retObjectMLDsa87WithECDsaP521.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -575,10 +560,9 @@ public class CompositeMLDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectMLDsa87WithEd448 = null;
         try {
             retObjectMLDsa87WithEd448 = classType.Get("MLDsa87WithEd448");
-            JCObject val = (JCObject)retObjectMLDsa87WithEd448;
-            return new CompositeMLDsaAlgorithm(val);
+            return new CompositeMLDsaAlgorithm(retObjectMLDsa87WithEd448);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMLDsa87WithEd448 != null ? retObjectMLDsa87WithEd448.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMLDsa87WithEd448 != null ? retObjectMLDsa87WithEd448.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -597,10 +581,9 @@ public class CompositeMLDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectMLDsa87WithRSA3072Pss = null;
         try {
             retObjectMLDsa87WithRSA3072Pss = classType.Get("MLDsa87WithRSA3072Pss");
-            JCObject val = (JCObject)retObjectMLDsa87WithRSA3072Pss;
-            return new CompositeMLDsaAlgorithm(val);
+            return new CompositeMLDsaAlgorithm(retObjectMLDsa87WithRSA3072Pss);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMLDsa87WithRSA3072Pss != null ? retObjectMLDsa87WithRSA3072Pss.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMLDsa87WithRSA3072Pss != null ? retObjectMLDsa87WithRSA3072Pss.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -619,10 +602,9 @@ public class CompositeMLDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectMLDsa87WithRSA4096Pss = null;
         try {
             retObjectMLDsa87WithRSA4096Pss = classType.Get("MLDsa87WithRSA4096Pss");
-            JCObject val = (JCObject)retObjectMLDsa87WithRSA4096Pss;
-            return new CompositeMLDsaAlgorithm(val);
+            return new CompositeMLDsaAlgorithm(retObjectMLDsa87WithRSA4096Pss);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMLDsa87WithRSA4096Pss != null ? retObjectMLDsa87WithRSA4096Pss.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMLDsa87WithRSA4096Pss != null ? retObjectMLDsa87WithRSA4096Pss.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -1709,10 +1709,9 @@ public class Regex extends NetObject  {
         java.lang.Object retObjectMatch = null;
         try {
             retObjectMatch = classInstance.Invoke("Match", input, beginning, length);
-            JCObject objMatch = (JCObject)retObjectMatch;
-            return new Match(objMatch);
+            return new Match(retObjectMatch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMatch != null ? retObjectMatch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMatch != null ? retObjectMatch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1745,10 +1744,9 @@ public class Regex extends NetObject  {
         java.lang.Object retObjectMatch = null;
         try {
             retObjectMatch = classInstance.Invoke("Match", input, startat);
-            JCObject objMatch = (JCObject)retObjectMatch;
-            return new Match(objMatch);
+            return new Match(retObjectMatch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMatch != null ? retObjectMatch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMatch != null ? retObjectMatch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1788,10 +1786,9 @@ public class Regex extends NetObject  {
         java.lang.Object retObjectMatch = null;
         try {
             retObjectMatch = classType.Invoke("Match", input, pattern, options == null ? null : options.getJCOInstance(), matchTimeout == null ? null : matchTimeout.getJCOInstance());
-            JCObject objMatch = (JCObject)retObjectMatch;
-            return new Match(objMatch);
+            return new Match(retObjectMatch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMatch != null ? retObjectMatch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMatch != null ? retObjectMatch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1830,10 +1827,9 @@ public class Regex extends NetObject  {
         java.lang.Object retObjectMatch = null;
         try {
             retObjectMatch = classType.Invoke("Match", input, pattern, options == null ? null : options.getJCOInstance());
-            JCObject objMatch = (JCObject)retObjectMatch;
-            return new Match(objMatch);
+            return new Match(retObjectMatch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMatch != null ? retObjectMatch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMatch != null ? retObjectMatch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1867,10 +1863,9 @@ public class Regex extends NetObject  {
         java.lang.Object retObjectMatch = null;
         try {
             retObjectMatch = classType.Invoke("Match", input, pattern);
-            JCObject objMatch = (JCObject)retObjectMatch;
-            return new Match(objMatch);
+            return new Match(retObjectMatch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMatch != null ? retObjectMatch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMatch != null ? retObjectMatch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1902,10 +1897,9 @@ public class Regex extends NetObject  {
         java.lang.Object retObjectMatch = null;
         try {
             retObjectMatch = classInstance.Invoke("Match", input);
-            JCObject objMatch = (JCObject)retObjectMatch;
-            return new Match(objMatch);
+            return new Match(retObjectMatch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMatch != null ? retObjectMatch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMatch != null ? retObjectMatch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1935,10 +1929,9 @@ public class Regex extends NetObject  {
         java.lang.Object retObjectMatches = null;
         try {
             retObjectMatches = classInstance.Invoke("Matches", input, startat);
-            JCObject objMatches = (JCObject)retObjectMatches;
-            return new MatchCollection(objMatches);
+            return new MatchCollection(retObjectMatches);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMatches != null ? retObjectMatches.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMatches != null ? retObjectMatches.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1976,10 +1969,9 @@ public class Regex extends NetObject  {
         java.lang.Object retObjectMatches = null;
         try {
             retObjectMatches = classType.Invoke("Matches", input, pattern, options == null ? null : options.getJCOInstance(), matchTimeout == null ? null : matchTimeout.getJCOInstance());
-            JCObject objMatches = (JCObject)retObjectMatches;
-            return new MatchCollection(objMatches);
+            return new MatchCollection(retObjectMatches);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMatches != null ? retObjectMatches.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMatches != null ? retObjectMatches.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2016,10 +2008,9 @@ public class Regex extends NetObject  {
         java.lang.Object retObjectMatches = null;
         try {
             retObjectMatches = classType.Invoke("Matches", input, pattern, options == null ? null : options.getJCOInstance());
-            JCObject objMatches = (JCObject)retObjectMatches;
-            return new MatchCollection(objMatches);
+            return new MatchCollection(retObjectMatches);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMatches != null ? retObjectMatches.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMatches != null ? retObjectMatches.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2050,10 +2041,9 @@ public class Regex extends NetObject  {
         java.lang.Object retObjectMatches = null;
         try {
             retObjectMatches = classType.Invoke("Matches", input, pattern);
-            JCObject objMatches = (JCObject)retObjectMatches;
-            return new MatchCollection(objMatches);
+            return new MatchCollection(retObjectMatches);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMatches != null ? retObjectMatches.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMatches != null ? retObjectMatches.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2082,10 +2072,9 @@ public class Regex extends NetObject  {
         java.lang.Object retObjectMatches = null;
         try {
             retObjectMatches = classInstance.Invoke("Matches", input);
-            JCObject objMatches = (JCObject)retObjectMatches;
-            return new MatchCollection(objMatches);
+            return new MatchCollection(retObjectMatches);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMatches != null ? retObjectMatches.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMatches != null ? retObjectMatches.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2307,10 +2296,9 @@ public class Regex extends NetObject  {
         java.lang.Object retObjectOptions = null;
         try {
             retObjectOptions = classInstance.Get("Options");
-            JCObject val = (JCObject)retObjectOptions;
-            return new RegexOptions(val);
+            return new RegexOptions(retObjectOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOptions != null ? retObjectOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOptions != null ? retObjectOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2329,10 +2317,9 @@ public class Regex extends NetObject  {
         java.lang.Object retObjectMatchTimeout = null;
         try {
             retObjectMatchTimeout = classInstance.Get("MatchTimeout");
-            JCObject val = (JCObject)retObjectMatchTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectMatchTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMatchTimeout != null ? retObjectMatchTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMatchTimeout != null ? retObjectMatchTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -180,10 +180,9 @@ public class ManagementDateTimeConverter extends NetObject  {
         java.lang.Object retObjectToDateTime = null;
         try {
             retObjectToDateTime = classType.Invoke("ToDateTime", dmtfDate);
-            JCObject objToDateTime = (JCObject)retObjectToDateTime;
-            return new DateTime(objToDateTime);
+            return new DateTime(retObjectToDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -272,10 +271,9 @@ public class ManagementDateTimeConverter extends NetObject  {
         java.lang.Object retObjectToTimeSpan = null;
         try {
             retObjectToTimeSpan = classType.Invoke("ToTimeSpan", dmtfTimespan);
-            JCObject objToTimeSpan = (JCObject)retObjectToTimeSpan;
-            return new TimeSpan(objToTimeSpan);
+            return new TimeSpan(retObjectToTimeSpan);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToTimeSpan != null ? retObjectToTimeSpan.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToTimeSpan != null ? retObjectToTimeSpan.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

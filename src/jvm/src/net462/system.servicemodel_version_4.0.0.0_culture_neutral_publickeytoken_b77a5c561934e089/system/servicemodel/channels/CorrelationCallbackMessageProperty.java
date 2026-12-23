@@ -262,10 +262,9 @@ public class CorrelationCallbackMessageProperty extends NetObject  {
         java.lang.Object retObjectBeginFinalizeCorrelation = null;
         try {
             retObjectBeginFinalizeCorrelation = classInstance.Invoke("BeginFinalizeCorrelation", message == null ? null : message.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginFinalizeCorrelation = (JCObject)retObjectBeginFinalizeCorrelation;
-            return new IAsyncResultImplementation(objBeginFinalizeCorrelation);
+            return new IAsyncResultImplementation(retObjectBeginFinalizeCorrelation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginFinalizeCorrelation != null ? retObjectBeginFinalizeCorrelation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginFinalizeCorrelation != null ? retObjectBeginFinalizeCorrelation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -284,10 +283,9 @@ public class CorrelationCallbackMessageProperty extends NetObject  {
         java.lang.Object retObjectCreateCopy = null;
         try {
             retObjectCreateCopy = classInstance.Invoke("CreateCopy");
-            JCObject objCreateCopy = (JCObject)retObjectCreateCopy;
-            return new IMessagePropertyImplementation(objCreateCopy);
+            return new IMessagePropertyImplementation(retObjectCreateCopy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateCopy != null ? retObjectCreateCopy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateCopy != null ? retObjectCreateCopy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -318,10 +316,9 @@ public class CorrelationCallbackMessageProperty extends NetObject  {
         java.lang.Object retObjectEndFinalizeCorrelation = null;
         try {
             retObjectEndFinalizeCorrelation = classInstance.Invoke("EndFinalizeCorrelation", result == null ? null : result.getJCOInstance());
-            JCObject objEndFinalizeCorrelation = (JCObject)retObjectEndFinalizeCorrelation;
-            return new Message(objEndFinalizeCorrelation);
+            return new Message(retObjectEndFinalizeCorrelation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndFinalizeCorrelation != null ? retObjectEndFinalizeCorrelation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndFinalizeCorrelation != null ? retObjectEndFinalizeCorrelation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -353,10 +350,9 @@ public class CorrelationCallbackMessageProperty extends NetObject  {
         java.lang.Object retObjectFinalizeCorrelation = null;
         try {
             retObjectFinalizeCorrelation = classInstance.Invoke("FinalizeCorrelation", message == null ? null : message.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance());
-            JCObject objFinalizeCorrelation = (JCObject)retObjectFinalizeCorrelation;
-            return new Message(objFinalizeCorrelation);
+            return new Message(retObjectFinalizeCorrelation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFinalizeCorrelation != null ? retObjectFinalizeCorrelation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFinalizeCorrelation != null ? retObjectFinalizeCorrelation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -429,10 +425,9 @@ public class CorrelationCallbackMessageProperty extends NetObject  {
         java.lang.Object retObjectNeededData = null;
         try {
             retObjectNeededData = classInstance.Get("NeededData");
-            JCObject val = (JCObject)retObjectNeededData;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectNeededData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNeededData != null ? retObjectNeededData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNeededData != null ? retObjectNeededData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -160,10 +160,9 @@ public class IDynamicExpressionImplementation extends NetObject implements IDyna
         java.lang.Object retObjectGetArgument = null;
         try {
             retObjectGetArgument = classInstance.Invoke("GetArgument", index);
-            JCObject objGetArgument = (JCObject)retObjectGetArgument;
-            return new Expression(objGetArgument);
+            return new Expression(retObjectGetArgument);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetArgument != null ? retObjectGetArgument.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetArgument != null ? retObjectGetArgument.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -183,10 +182,9 @@ public class IDynamicExpressionImplementation extends NetObject implements IDyna
         java.lang.Object retObjectRewrite = null;
         try {
             retObjectRewrite = classInstance.Invoke("Rewrite", (java.lang.Object)toObjectFromArray(args));
-            JCObject objRewrite = (JCObject)retObjectRewrite;
-            return new Expression(objRewrite);
+            return new Expression(retObjectRewrite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRewrite != null ? retObjectRewrite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRewrite != null ? retObjectRewrite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -205,10 +203,9 @@ public class IDynamicExpressionImplementation extends NetObject implements IDyna
         java.lang.Object retObjectCreateCallSite = null;
         try {
             retObjectCreateCallSite = classInstance.Invoke("CreateCallSite");
-            JCObject objCreateCallSite = (JCObject)retObjectCreateCallSite;
-            return new NetObject(objCreateCallSite);
+            return new NetObject(retObjectCreateCallSite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateCallSite != null ? retObjectCreateCallSite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateCallSite != null ? retObjectCreateCallSite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -278,10 +275,9 @@ public class IDynamicExpressionImplementation extends NetObject implements IDyna
         java.lang.Object retObjectDelegateType = null;
         try {
             retObjectDelegateType = classInstance.Get("DelegateType");
-            JCObject val = (JCObject)retObjectDelegateType;
-            return new NetType(val);
+            return new NetType(retObjectDelegateType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDelegateType != null ? retObjectDelegateType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDelegateType != null ? retObjectDelegateType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

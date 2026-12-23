@@ -191,10 +191,9 @@ public class DesignTimeData extends NetObject  {
         java.lang.Object retObjectGetDataMember = null;
         try {
             retObjectGetDataMember = classType.Invoke("GetDataMember", dataSource == null ? null : dataSource.getJCOInstance(), dataMember);
-            JCObject objGetDataMember = (JCObject)retObjectGetDataMember;
-            return new IEnumerableImplementation(objGetDataMember);
+            return new IEnumerableImplementation(retObjectGetDataMember);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDataMember != null ? retObjectGetDataMember.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDataMember != null ? retObjectGetDataMember.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -228,10 +227,9 @@ public class DesignTimeData extends NetObject  {
         java.lang.Object retObjectGetDesignTimeDataSource = null;
         try {
             retObjectGetDesignTimeDataSource = classType.Invoke("GetDesignTimeDataSource", dataTable == null ? null : dataTable.getJCOInstance(), minimumRows);
-            JCObject objGetDesignTimeDataSource = (JCObject)retObjectGetDesignTimeDataSource;
-            return new IEnumerableImplementation(objGetDesignTimeDataSource);
+            return new IEnumerableImplementation(retObjectGetDesignTimeDataSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDesignTimeDataSource != null ? retObjectGetDesignTimeDataSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDesignTimeDataSource != null ? retObjectGetDesignTimeDataSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -266,10 +264,9 @@ public class DesignTimeData extends NetObject  {
         java.lang.Object retObjectGetSelectedDataSource = null;
         try {
             retObjectGetSelectedDataSource = classType.Invoke("GetSelectedDataSource", component == null ? null : component.getJCOInstance(), dataSource, dataMember);
-            JCObject objGetSelectedDataSource = (JCObject)retObjectGetSelectedDataSource;
-            return new IEnumerableImplementation(objGetSelectedDataSource);
+            return new IEnumerableImplementation(retObjectGetSelectedDataSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSelectedDataSource != null ? retObjectGetSelectedDataSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSelectedDataSource != null ? retObjectGetSelectedDataSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -297,10 +294,9 @@ public class DesignTimeData extends NetObject  {
         java.lang.Object retObjectGetDataFields = null;
         try {
             retObjectGetDataFields = classType.Invoke("GetDataFields", dataSource == null ? null : dataSource.getJCOInstance());
-            JCObject objGetDataFields = (JCObject)retObjectGetDataFields;
-            return new PropertyDescriptorCollection(objGetDataFields);
+            return new PropertyDescriptorCollection(retObjectGetDataFields);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDataFields != null ? retObjectGetDataFields.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDataFields != null ? retObjectGetDataFields.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -334,10 +330,9 @@ public class DesignTimeData extends NetObject  {
         java.lang.Object retObjectCreateDummyDataBoundDataTable = null;
         try {
             retObjectCreateDummyDataBoundDataTable = classType.Invoke("CreateDummyDataBoundDataTable");
-            JCObject objCreateDummyDataBoundDataTable = (JCObject)retObjectCreateDummyDataBoundDataTable;
-            return new DataTable(objCreateDummyDataBoundDataTable);
+            return new DataTable(retObjectCreateDummyDataBoundDataTable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDummyDataBoundDataTable != null ? retObjectCreateDummyDataBoundDataTable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDummyDataBoundDataTable != null ? retObjectCreateDummyDataBoundDataTable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -371,10 +366,9 @@ public class DesignTimeData extends NetObject  {
         java.lang.Object retObjectCreateDummyDataTable = null;
         try {
             retObjectCreateDummyDataTable = classType.Invoke("CreateDummyDataTable");
-            JCObject objCreateDummyDataTable = (JCObject)retObjectCreateDummyDataTable;
-            return new DataTable(objCreateDummyDataTable);
+            return new DataTable(retObjectCreateDummyDataTable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDummyDataTable != null ? retObjectCreateDummyDataTable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDummyDataTable != null ? retObjectCreateDummyDataTable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -407,10 +401,9 @@ public class DesignTimeData extends NetObject  {
         java.lang.Object retObjectCreateSampleDataTable = null;
         try {
             retObjectCreateSampleDataTable = classType.Invoke("CreateSampleDataTable", referenceData == null ? null : referenceData.getJCOInstance());
-            JCObject objCreateSampleDataTable = (JCObject)retObjectCreateSampleDataTable;
-            return new DataTable(objCreateSampleDataTable);
+            return new DataTable(retObjectCreateSampleDataTable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSampleDataTable != null ? retObjectCreateSampleDataTable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSampleDataTable != null ? retObjectCreateSampleDataTable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -444,10 +437,9 @@ public class DesignTimeData extends NetObject  {
         java.lang.Object retObjectCreateSampleDataTable = null;
         try {
             retObjectCreateSampleDataTable = classType.Invoke("CreateSampleDataTable", referenceData == null ? null : referenceData.getJCOInstance(), useDataBoundData);
-            JCObject objCreateSampleDataTable = (JCObject)retObjectCreateSampleDataTable;
-            return new DataTable(objCreateSampleDataTable);
+            return new DataTable(retObjectCreateSampleDataTable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSampleDataTable != null ? retObjectCreateSampleDataTable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSampleDataTable != null ? retObjectCreateSampleDataTable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -475,10 +467,9 @@ public class DesignTimeData extends NetObject  {
         java.lang.Object retObjectGetSelectedDataSource = null;
         try {
             retObjectGetSelectedDataSource = classType.Invoke("GetSelectedDataSource", component == null ? null : component.getJCOInstance(), dataSource);
-            JCObject objGetSelectedDataSource = (JCObject)retObjectGetSelectedDataSource;
-            return new NetObject(objGetSelectedDataSource);
+            return new NetObject(retObjectGetSelectedDataSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSelectedDataSource != null ? retObjectGetSelectedDataSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSelectedDataSource != null ? retObjectGetSelectedDataSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

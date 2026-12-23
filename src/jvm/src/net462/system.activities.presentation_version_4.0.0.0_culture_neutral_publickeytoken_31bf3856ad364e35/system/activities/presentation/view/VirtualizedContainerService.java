@@ -220,10 +220,9 @@ public class VirtualizedContainerService extends NetObject  {
         java.lang.Object retObjectGetViewElement = null;
         try {
             retObjectGetViewElement = classInstance.Invoke("GetViewElement", modelItem == null ? null : modelItem.getJCOInstance(), sourceContainer == null ? null : sourceContainer.getJCOInstance());
-            JCObject objGetViewElement = (JCObject)retObjectGetViewElement;
-            return new WorkflowViewElement(objGetViewElement);
+            return new WorkflowViewElement(retObjectGetViewElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetViewElement != null ? retObjectGetViewElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetViewElement != null ? retObjectGetViewElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -249,10 +248,9 @@ public class VirtualizedContainerService extends NetObject  {
         java.lang.Object retObjectGetHintSize = null;
         try {
             retObjectGetHintSize = classType.Invoke("GetHintSize", instance == null ? null : instance.getJCOInstance());
-            JCObject objGetHintSize = (JCObject)retObjectGetHintSize;
-            return new NetObject(objGetHintSize);
+            return new NetObject(retObjectGetHintSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetHintSize != null ? retObjectGetHintSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetHintSize != null ? retObjectGetHintSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -286,10 +284,9 @@ public class VirtualizedContainerService extends NetObject  {
         java.lang.Object retObjectGetContainer = null;
         try {
             retObjectGetContainer = classInstance.Invoke("GetContainer", modelItem == null ? null : modelItem.getJCOInstance(), sourceContainer == null ? null : sourceContainer.getJCOInstance());
-            JCObject objGetContainer = (JCObject)retObjectGetContainer;
-            return new UIElement(objGetContainer);
+            return new UIElement(retObjectGetContainer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetContainer != null ? retObjectGetContainer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetContainer != null ? retObjectGetContainer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

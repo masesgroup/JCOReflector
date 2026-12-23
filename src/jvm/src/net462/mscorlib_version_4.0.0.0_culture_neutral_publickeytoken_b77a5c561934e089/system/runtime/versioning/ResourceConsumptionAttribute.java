@@ -210,10 +210,9 @@ public class ResourceConsumptionAttribute extends system.Attribute  {
         java.lang.Object retObjectConsumptionScope = null;
         try {
             retObjectConsumptionScope = classInstance.Get("ConsumptionScope");
-            JCObject val = (JCObject)retObjectConsumptionScope;
-            return new ResourceScope(val);
+            return new ResourceScope(retObjectConsumptionScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConsumptionScope != null ? retObjectConsumptionScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConsumptionScope != null ? retObjectConsumptionScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -232,10 +231,9 @@ public class ResourceConsumptionAttribute extends system.Attribute  {
         java.lang.Object retObjectResourceScope = null;
         try {
             retObjectResourceScope = classInstance.Get("ResourceScope");
-            JCObject val = (JCObject)retObjectResourceScope;
-            return new ResourceScope(val);
+            return new ResourceScope(retObjectResourceScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResourceScope != null ? retObjectResourceScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResourceScope != null ? retObjectResourceScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

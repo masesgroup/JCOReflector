@@ -39,7 +39,6 @@ import java.util.ArrayList;
 
 // Import section
 import system.ValueType;
-import system.Single;
 import system.numerics.Matrix3x2;
 import system.numerics.Vector2;
 
@@ -158,22 +157,22 @@ public class Matrix3x2 extends system.ValueType  {
     /**
      * Initializes a new instance by invoking the .NET constructor.
      *
-     * @param m11 the argument of type {@code Single}
-     * @param m12 the argument of type {@code Single}
-     * @param m21 the argument of type {@code Single}
-     * @param m22 the argument of type {@code Single}
-     * @param m31 the argument of type {@code Single}
-     * @param m32 the argument of type {@code Single}
+     * @param m11 the argument of type {@code float}
+     * @param m12 the argument of type {@code float}
+     * @param m21 the argument of type {@code float}
+     * @param m22 the argument of type {@code float}
+     * @param m31 the argument of type {@code float}
+     * @param m32 the argument of type {@code float}
      * @throws Throwable if the .NET constructor fails
      * @throws system.PlatformNotSupportedException if the .NET member raises it
      * @throws system.NotSupportedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Matrix3x2.-ctor" target="_top">.NET documentation</a>
      */
-    public Matrix3x2(Single m11, Single m12, Single m21, Single m22, Single m31, Single m32) throws Throwable, system.PlatformNotSupportedException, system.NotSupportedException {
+    public Matrix3x2(float m11, float m12, float m21, float m22, float m31, float m32) throws Throwable, system.PlatformNotSupportedException, system.NotSupportedException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(m11 == null ? null : m11.getJCOInstance(), m12 == null ? null : m12.getJCOInstance(), m21 == null ? null : m21.getJCOInstance(), m22 == null ? null : m22.getJCOInstance(), m31 == null ? null : m31.getJCOInstance(), m32 == null ? null : m32.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(m11, m12, m21, m22, m31, m32));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -264,16 +263,41 @@ public class Matrix3x2 extends system.ValueType  {
      * @throws system.ArrayTypeMismatchException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Matrix3x2.GetDeterminant" target="_top">.NET documentation</a>
      */
-    public Single GetDeterminant() throws Throwable, system.ArgumentException, system.ArgumentNullException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.RankException, system.ArrayTypeMismatchException {
+    public float GetDeterminant() throws Throwable, system.ArgumentException, system.ArgumentNullException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.RankException, system.ArrayTypeMismatchException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectGetDeterminant = null;
         try {
             retObjectGetDeterminant = classInstance.Invoke("GetDeterminant");
-            JCObject objGetDeterminant = (JCObject)retObjectGetDeterminant;
-            return new Single(objGetDeterminant);
+            return (float)retObjectGetDeterminant;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDeterminant != null ? retObjectGetDeterminant.getClass() : "null"), cce);
+            boolean reportGetDeterminantError = true;
+            java.lang.String retObjectGetDeterminant_ToString = retObjectGetDeterminant == null ? "null" : retObjectGetDeterminant.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectGetDeterminant != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectGetDeterminantClass = retObjectGetDeterminant.getClass();
+                    // java.lang.reflect.Method retObjectGetDeterminantMethod = retObjectGetDeterminantClass.getMethod("floatValue");
+                    // return (float)retObjectGetDeterminantMethod.invoke(retObjectGetDeterminant);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectGetDeterminantNumber = java.text.NumberFormat.getInstance().parse(retObjectGetDeterminant_ToString);
+                    return retObjectGetDeterminantNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportGetDeterminantError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectGetDeterminant != null ? retObjectGetDeterminant.getClass() : "null", retObjectGetDeterminant_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportGetDeterminantError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -292,16 +316,41 @@ public class Matrix3x2 extends system.ValueType  {
      * @throws system.ArgumentOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Matrix3x2.GetElement" target="_top">.NET documentation</a>
      */
-    public Single GetElement(int row, int column) throws Throwable, system.NotSupportedException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException {
+    public float GetElement(int row, int column) throws Throwable, system.NotSupportedException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectGetElement = null;
         try {
             retObjectGetElement = classInstance.Invoke("GetElement", row, column);
-            JCObject objGetElement = (JCObject)retObjectGetElement;
-            return new Single(objGetElement);
+            return (float)retObjectGetElement;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetElement != null ? retObjectGetElement.getClass() : "null"), cce);
+            boolean reportGetElementError = true;
+            java.lang.String retObjectGetElement_ToString = retObjectGetElement == null ? "null" : retObjectGetElement.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectGetElement != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectGetElementClass = retObjectGetElement.getClass();
+                    // java.lang.reflect.Method retObjectGetElementMethod = retObjectGetElementClass.getMethod("floatValue");
+                    // return (float)retObjectGetElementMethod.invoke(retObjectGetElement);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectGetElementNumber = java.text.NumberFormat.getInstance().parse(retObjectGetElement_ToString);
+                    return retObjectGetElementNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportGetElementError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectGetElement != null ? retObjectGetElement.getClass() : "null", retObjectGetElement_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportGetElementError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -331,10 +380,9 @@ public class Matrix3x2 extends system.ValueType  {
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classType.Invoke("Add", value1 == null ? null : value1.getJCOInstance(), value2 == null ? null : value2.getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new Matrix3x2(objAdd);
+            return new Matrix3x2(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -343,12 +391,12 @@ public class Matrix3x2 extends system.ValueType  {
     /**
      * Invokes the .NET member Create.
      *
-     * @param m11 the argument of type {@code Single}
-     * @param m12 the argument of type {@code Single}
-     * @param m21 the argument of type {@code Single}
-     * @param m22 the argument of type {@code Single}
-     * @param m31 the argument of type {@code Single}
-     * @param m32 the argument of type {@code Single}
+     * @param m11 the argument of type {@code float}
+     * @param m12 the argument of type {@code float}
+     * @param m21 the argument of type {@code float}
+     * @param m22 the argument of type {@code float}
+     * @param m31 the argument of type {@code float}
+     * @param m32 the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.NotSupportedException if the .NET member raises it
@@ -356,16 +404,15 @@ public class Matrix3x2 extends system.ValueType  {
      * @throws system.PlatformNotSupportedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Matrix3x2.Create" target="_top">.NET documentation</a>
      */
-    public static Matrix3x2 Create(Single m11, Single m12, Single m21, Single m22, Single m31, Single m32) throws Throwable, system.NotSupportedException, system.ArgumentException, system.PlatformNotSupportedException {
+    public static Matrix3x2 Create(float m11, float m12, float m21, float m22, float m31, float m32) throws Throwable, system.NotSupportedException, system.ArgumentException, system.PlatformNotSupportedException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreate = null;
         try {
-            retObjectCreate = classType.Invoke("Create", m11 == null ? null : m11.getJCOInstance(), m12 == null ? null : m12.getJCOInstance(), m21 == null ? null : m21.getJCOInstance(), m22 == null ? null : m22.getJCOInstance(), m31 == null ? null : m31.getJCOInstance(), m32 == null ? null : m32.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new Matrix3x2(objCreate);
+            retObjectCreate = classType.Invoke("Create", m11, m12, m21, m22, m31, m32);
+            return new Matrix3x2(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -374,23 +421,22 @@ public class Matrix3x2 extends system.ValueType  {
     /**
      * Invokes the .NET member Create.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.PlatformNotSupportedException if the .NET member raises it
      * @throws system.NotSupportedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Matrix3x2.Create" target="_top">.NET documentation</a>
      */
-    public static Matrix3x2 Create(Single value) throws Throwable, system.PlatformNotSupportedException, system.NotSupportedException {
+    public static Matrix3x2 Create(float value) throws Throwable, system.PlatformNotSupportedException, system.NotSupportedException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreate = null;
         try {
-            retObjectCreate = classType.Invoke("Create", value == null ? null : value.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new Matrix3x2(objCreate);
+            retObjectCreate = classType.Invoke("Create", value);
+            return new Matrix3x2(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -422,10 +468,9 @@ public class Matrix3x2 extends system.ValueType  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance(), z == null ? null : z.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new Matrix3x2(objCreate);
+            return new Matrix3x2(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -454,10 +499,9 @@ public class Matrix3x2 extends system.ValueType  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", value == null ? null : value.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new Matrix3x2(objCreate);
+            return new Matrix3x2(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -466,7 +510,7 @@ public class Matrix3x2 extends system.ValueType  {
     /**
      * Invokes the .NET member CreateRotation.
      *
-     * @param radians the argument of type {@code Single}
+     * @param radians the argument of type {@code float}
      * @param centerPoint the argument of type {@code Vector2}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
@@ -475,16 +519,15 @@ public class Matrix3x2 extends system.ValueType  {
      * @throws system.ArithmeticException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Matrix3x2.CreateRotation" target="_top">.NET documentation</a>
      */
-    public static Matrix3x2 CreateRotation(Single radians, Vector2 centerPoint) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArithmeticException {
+    public static Matrix3x2 CreateRotation(float radians, Vector2 centerPoint) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArithmeticException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateRotation = null;
         try {
-            retObjectCreateRotation = classType.Invoke("CreateRotation", radians == null ? null : radians.getJCOInstance(), centerPoint == null ? null : centerPoint.getJCOInstance());
-            JCObject objCreateRotation = (JCObject)retObjectCreateRotation;
-            return new Matrix3x2(objCreateRotation);
+            retObjectCreateRotation = classType.Invoke("CreateRotation", radians, centerPoint == null ? null : centerPoint.getJCOInstance());
+            return new Matrix3x2(retObjectCreateRotation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateRotation != null ? retObjectCreateRotation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRotation != null ? retObjectCreateRotation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -493,7 +536,7 @@ public class Matrix3x2 extends system.ValueType  {
     /**
      * Invokes the .NET member CreateRotation.
      *
-     * @param radians the argument of type {@code Single}
+     * @param radians the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.NotSupportedException if the .NET member raises it
@@ -501,16 +544,15 @@ public class Matrix3x2 extends system.ValueType  {
      * @throws system.ArithmeticException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Matrix3x2.CreateRotation" target="_top">.NET documentation</a>
      */
-    public static Matrix3x2 CreateRotation(Single radians) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArithmeticException {
+    public static Matrix3x2 CreateRotation(float radians) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArithmeticException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateRotation = null;
         try {
-            retObjectCreateRotation = classType.Invoke("CreateRotation", radians == null ? null : radians.getJCOInstance());
-            JCObject objCreateRotation = (JCObject)retObjectCreateRotation;
-            return new Matrix3x2(objCreateRotation);
+            retObjectCreateRotation = classType.Invoke("CreateRotation", radians);
+            return new Matrix3x2(retObjectCreateRotation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateRotation != null ? retObjectCreateRotation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRotation != null ? retObjectCreateRotation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -519,8 +561,8 @@ public class Matrix3x2 extends system.ValueType  {
     /**
      * Invokes the .NET member CreateScale.
      *
-     * @param xScale the argument of type {@code Single}
-     * @param yScale the argument of type {@code Single}
+     * @param xScale the argument of type {@code float}
+     * @param yScale the argument of type {@code float}
      * @param centerPoint the argument of type {@code Vector2}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
@@ -528,16 +570,15 @@ public class Matrix3x2 extends system.ValueType  {
      * @throws system.PlatformNotSupportedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Matrix3x2.CreateScale" target="_top">.NET documentation</a>
      */
-    public static Matrix3x2 CreateScale(Single xScale, Single yScale, Vector2 centerPoint) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException {
+    public static Matrix3x2 CreateScale(float xScale, float yScale, Vector2 centerPoint) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateScale = null;
         try {
-            retObjectCreateScale = classType.Invoke("CreateScale", xScale == null ? null : xScale.getJCOInstance(), yScale == null ? null : yScale.getJCOInstance(), centerPoint == null ? null : centerPoint.getJCOInstance());
-            JCObject objCreateScale = (JCObject)retObjectCreateScale;
-            return new Matrix3x2(objCreateScale);
+            retObjectCreateScale = classType.Invoke("CreateScale", xScale, yScale, centerPoint == null ? null : centerPoint.getJCOInstance());
+            return new Matrix3x2(retObjectCreateScale);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateScale != null ? retObjectCreateScale.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateScale != null ? retObjectCreateScale.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -546,24 +587,23 @@ public class Matrix3x2 extends system.ValueType  {
     /**
      * Invokes the .NET member CreateScale.
      *
-     * @param xScale the argument of type {@code Single}
-     * @param yScale the argument of type {@code Single}
+     * @param xScale the argument of type {@code float}
+     * @param yScale the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.NotSupportedException if the .NET member raises it
      * @throws system.PlatformNotSupportedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Matrix3x2.CreateScale" target="_top">.NET documentation</a>
      */
-    public static Matrix3x2 CreateScale(Single xScale, Single yScale) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException {
+    public static Matrix3x2 CreateScale(float xScale, float yScale) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateScale = null;
         try {
-            retObjectCreateScale = classType.Invoke("CreateScale", xScale == null ? null : xScale.getJCOInstance(), yScale == null ? null : yScale.getJCOInstance());
-            JCObject objCreateScale = (JCObject)retObjectCreateScale;
-            return new Matrix3x2(objCreateScale);
+            retObjectCreateScale = classType.Invoke("CreateScale", xScale, yScale);
+            return new Matrix3x2(retObjectCreateScale);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateScale != null ? retObjectCreateScale.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateScale != null ? retObjectCreateScale.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -572,7 +612,7 @@ public class Matrix3x2 extends system.ValueType  {
     /**
      * Invokes the .NET member CreateScale.
      *
-     * @param scale the argument of type {@code Single}
+     * @param scale the argument of type {@code float}
      * @param centerPoint the argument of type {@code Vector2}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
@@ -580,16 +620,15 @@ public class Matrix3x2 extends system.ValueType  {
      * @throws system.PlatformNotSupportedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Matrix3x2.CreateScale" target="_top">.NET documentation</a>
      */
-    public static Matrix3x2 CreateScale(Single scale, Vector2 centerPoint) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException {
+    public static Matrix3x2 CreateScale(float scale, Vector2 centerPoint) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateScale = null;
         try {
-            retObjectCreateScale = classType.Invoke("CreateScale", scale == null ? null : scale.getJCOInstance(), centerPoint == null ? null : centerPoint.getJCOInstance());
-            JCObject objCreateScale = (JCObject)retObjectCreateScale;
-            return new Matrix3x2(objCreateScale);
+            retObjectCreateScale = classType.Invoke("CreateScale", scale, centerPoint == null ? null : centerPoint.getJCOInstance());
+            return new Matrix3x2(retObjectCreateScale);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateScale != null ? retObjectCreateScale.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateScale != null ? retObjectCreateScale.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -598,23 +637,22 @@ public class Matrix3x2 extends system.ValueType  {
     /**
      * Invokes the .NET member CreateScale.
      *
-     * @param scale the argument of type {@code Single}
+     * @param scale the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.NotSupportedException if the .NET member raises it
      * @throws system.PlatformNotSupportedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Matrix3x2.CreateScale" target="_top">.NET documentation</a>
      */
-    public static Matrix3x2 CreateScale(Single scale) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException {
+    public static Matrix3x2 CreateScale(float scale) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateScale = null;
         try {
-            retObjectCreateScale = classType.Invoke("CreateScale", scale == null ? null : scale.getJCOInstance());
-            JCObject objCreateScale = (JCObject)retObjectCreateScale;
-            return new Matrix3x2(objCreateScale);
+            retObjectCreateScale = classType.Invoke("CreateScale", scale);
+            return new Matrix3x2(retObjectCreateScale);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateScale != null ? retObjectCreateScale.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateScale != null ? retObjectCreateScale.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -637,10 +675,9 @@ public class Matrix3x2 extends system.ValueType  {
         java.lang.Object retObjectCreateScale = null;
         try {
             retObjectCreateScale = classType.Invoke("CreateScale", scales == null ? null : scales.getJCOInstance(), centerPoint == null ? null : centerPoint.getJCOInstance());
-            JCObject objCreateScale = (JCObject)retObjectCreateScale;
-            return new Matrix3x2(objCreateScale);
+            return new Matrix3x2(retObjectCreateScale);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateScale != null ? retObjectCreateScale.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateScale != null ? retObjectCreateScale.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -662,10 +699,9 @@ public class Matrix3x2 extends system.ValueType  {
         java.lang.Object retObjectCreateScale = null;
         try {
             retObjectCreateScale = classType.Invoke("CreateScale", scales == null ? null : scales.getJCOInstance());
-            JCObject objCreateScale = (JCObject)retObjectCreateScale;
-            return new Matrix3x2(objCreateScale);
+            return new Matrix3x2(retObjectCreateScale);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateScale != null ? retObjectCreateScale.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateScale != null ? retObjectCreateScale.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -674,8 +710,8 @@ public class Matrix3x2 extends system.ValueType  {
     /**
      * Invokes the .NET member CreateSkew.
      *
-     * @param radiansX the argument of type {@code Single}
-     * @param radiansY the argument of type {@code Single}
+     * @param radiansX the argument of type {@code float}
+     * @param radiansY the argument of type {@code float}
      * @param centerPoint the argument of type {@code Vector2}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
@@ -683,16 +719,15 @@ public class Matrix3x2 extends system.ValueType  {
      * @throws system.NotSupportedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Matrix3x2.CreateSkew" target="_top">.NET documentation</a>
      */
-    public static Matrix3x2 CreateSkew(Single radiansX, Single radiansY, Vector2 centerPoint) throws Throwable, system.PlatformNotSupportedException, system.NotSupportedException {
+    public static Matrix3x2 CreateSkew(float radiansX, float radiansY, Vector2 centerPoint) throws Throwable, system.PlatformNotSupportedException, system.NotSupportedException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateSkew = null;
         try {
-            retObjectCreateSkew = classType.Invoke("CreateSkew", radiansX == null ? null : radiansX.getJCOInstance(), radiansY == null ? null : radiansY.getJCOInstance(), centerPoint == null ? null : centerPoint.getJCOInstance());
-            JCObject objCreateSkew = (JCObject)retObjectCreateSkew;
-            return new Matrix3x2(objCreateSkew);
+            retObjectCreateSkew = classType.Invoke("CreateSkew", radiansX, radiansY, centerPoint == null ? null : centerPoint.getJCOInstance());
+            return new Matrix3x2(retObjectCreateSkew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSkew != null ? retObjectCreateSkew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSkew != null ? retObjectCreateSkew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -701,24 +736,23 @@ public class Matrix3x2 extends system.ValueType  {
     /**
      * Invokes the .NET member CreateSkew.
      *
-     * @param radiansX the argument of type {@code Single}
-     * @param radiansY the argument of type {@code Single}
+     * @param radiansX the argument of type {@code float}
+     * @param radiansY the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.PlatformNotSupportedException if the .NET member raises it
      * @throws system.NotSupportedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Matrix3x2.CreateSkew" target="_top">.NET documentation</a>
      */
-    public static Matrix3x2 CreateSkew(Single radiansX, Single radiansY) throws Throwable, system.PlatformNotSupportedException, system.NotSupportedException {
+    public static Matrix3x2 CreateSkew(float radiansX, float radiansY) throws Throwable, system.PlatformNotSupportedException, system.NotSupportedException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateSkew = null;
         try {
-            retObjectCreateSkew = classType.Invoke("CreateSkew", radiansX == null ? null : radiansX.getJCOInstance(), radiansY == null ? null : radiansY.getJCOInstance());
-            JCObject objCreateSkew = (JCObject)retObjectCreateSkew;
-            return new Matrix3x2(objCreateSkew);
+            retObjectCreateSkew = classType.Invoke("CreateSkew", radiansX, radiansY);
+            return new Matrix3x2(retObjectCreateSkew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSkew != null ? retObjectCreateSkew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSkew != null ? retObjectCreateSkew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -727,24 +761,23 @@ public class Matrix3x2 extends system.ValueType  {
     /**
      * Invokes the .NET member CreateTranslation.
      *
-     * @param xPosition the argument of type {@code Single}
-     * @param yPosition the argument of type {@code Single}
+     * @param xPosition the argument of type {@code float}
+     * @param yPosition the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.NotSupportedException if the .NET member raises it
      * @throws system.PlatformNotSupportedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Matrix3x2.CreateTranslation" target="_top">.NET documentation</a>
      */
-    public static Matrix3x2 CreateTranslation(Single xPosition, Single yPosition) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException {
+    public static Matrix3x2 CreateTranslation(float xPosition, float yPosition) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectCreateTranslation = null;
         try {
-            retObjectCreateTranslation = classType.Invoke("CreateTranslation", xPosition == null ? null : xPosition.getJCOInstance(), yPosition == null ? null : yPosition.getJCOInstance());
-            JCObject objCreateTranslation = (JCObject)retObjectCreateTranslation;
-            return new Matrix3x2(objCreateTranslation);
+            retObjectCreateTranslation = classType.Invoke("CreateTranslation", xPosition, yPosition);
+            return new Matrix3x2(retObjectCreateTranslation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateTranslation != null ? retObjectCreateTranslation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateTranslation != null ? retObjectCreateTranslation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -766,10 +799,9 @@ public class Matrix3x2 extends system.ValueType  {
         java.lang.Object retObjectCreateTranslation = null;
         try {
             retObjectCreateTranslation = classType.Invoke("CreateTranslation", position == null ? null : position.getJCOInstance());
-            JCObject objCreateTranslation = (JCObject)retObjectCreateTranslation;
-            return new Matrix3x2(objCreateTranslation);
+            return new Matrix3x2(retObjectCreateTranslation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateTranslation != null ? retObjectCreateTranslation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateTranslation != null ? retObjectCreateTranslation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -780,7 +812,7 @@ public class Matrix3x2 extends system.ValueType  {
      *
      * @param matrix1 the argument of type {@code Matrix3x2}
      * @param matrix2 the argument of type {@code Matrix3x2}
-     * @param amount the argument of type {@code Single}
+     * @param amount the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentException if the .NET member raises it
@@ -794,16 +826,15 @@ public class Matrix3x2 extends system.ValueType  {
      * @throws system.ArrayTypeMismatchException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Matrix3x2.Lerp" target="_top">.NET documentation</a>
      */
-    public static Matrix3x2 Lerp(Matrix3x2 matrix1, Matrix3x2 matrix2, Single amount) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.RankException, system.ArrayTypeMismatchException {
+    public static Matrix3x2 Lerp(Matrix3x2 matrix1, Matrix3x2 matrix2, float amount) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.RankException, system.ArrayTypeMismatchException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLerp = null;
         try {
-            retObjectLerp = classType.Invoke("Lerp", matrix1 == null ? null : matrix1.getJCOInstance(), matrix2 == null ? null : matrix2.getJCOInstance(), amount == null ? null : amount.getJCOInstance());
-            JCObject objLerp = (JCObject)retObjectLerp;
-            return new Matrix3x2(objLerp);
+            retObjectLerp = classType.Invoke("Lerp", matrix1 == null ? null : matrix1.getJCOInstance(), matrix2 == null ? null : matrix2.getJCOInstance(), amount);
+            return new Matrix3x2(retObjectLerp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLerp != null ? retObjectLerp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLerp != null ? retObjectLerp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -813,7 +844,7 @@ public class Matrix3x2 extends system.ValueType  {
      * Invokes the .NET member Multiply.
      *
      * @param value1 the argument of type {@code Matrix3x2}
-     * @param value2 the argument of type {@code Single}
+     * @param value2 the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentException if the .NET member raises it
@@ -827,16 +858,15 @@ public class Matrix3x2 extends system.ValueType  {
      * @throws system.ArrayTypeMismatchException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Matrix3x2.Multiply" target="_top">.NET documentation</a>
      */
-    public static Matrix3x2 Multiply(Matrix3x2 value1, Single value2) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.RankException, system.ArrayTypeMismatchException {
+    public static Matrix3x2 Multiply(Matrix3x2 value1, float value2) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.RankException, system.ArrayTypeMismatchException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectMultiply = null;
         try {
-            retObjectMultiply = classType.Invoke("Multiply", value1 == null ? null : value1.getJCOInstance(), value2 == null ? null : value2.getJCOInstance());
-            JCObject objMultiply = (JCObject)retObjectMultiply;
-            return new Matrix3x2(objMultiply);
+            retObjectMultiply = classType.Invoke("Multiply", value1 == null ? null : value1.getJCOInstance(), value2);
+            return new Matrix3x2(retObjectMultiply);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMultiply != null ? retObjectMultiply.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMultiply != null ? retObjectMultiply.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -866,10 +896,9 @@ public class Matrix3x2 extends system.ValueType  {
         java.lang.Object retObjectMultiply = null;
         try {
             retObjectMultiply = classType.Invoke("Multiply", value1 == null ? null : value1.getJCOInstance(), value2 == null ? null : value2.getJCOInstance());
-            JCObject objMultiply = (JCObject)retObjectMultiply;
-            return new Matrix3x2(objMultiply);
+            return new Matrix3x2(retObjectMultiply);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMultiply != null ? retObjectMultiply.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMultiply != null ? retObjectMultiply.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -898,10 +927,9 @@ public class Matrix3x2 extends system.ValueType  {
         java.lang.Object retObjectNegate = null;
         try {
             retObjectNegate = classType.Invoke("Negate", value == null ? null : value.getJCOInstance());
-            JCObject objNegate = (JCObject)retObjectNegate;
-            return new Matrix3x2(objNegate);
+            return new Matrix3x2(retObjectNegate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNegate != null ? retObjectNegate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNegate != null ? retObjectNegate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -931,10 +959,9 @@ public class Matrix3x2 extends system.ValueType  {
         java.lang.Object retObjectSubtract = null;
         try {
             retObjectSubtract = classType.Invoke("Subtract", value1 == null ? null : value1.getJCOInstance(), value2 == null ? null : value2.getJCOInstance());
-            JCObject objSubtract = (JCObject)retObjectSubtract;
-            return new Matrix3x2(objSubtract);
+            return new Matrix3x2(retObjectSubtract);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubtract != null ? retObjectSubtract.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubtract != null ? retObjectSubtract.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -945,7 +972,7 @@ public class Matrix3x2 extends system.ValueType  {
      *
      * @param row the argument of type {@code int}
      * @param column the argument of type {@code int}
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.NotSupportedException if the .NET member raises it
@@ -954,16 +981,15 @@ public class Matrix3x2 extends system.ValueType  {
      * @throws system.ArgumentOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Numerics.Matrix3x2.WithElement" target="_top">.NET documentation</a>
      */
-    public Matrix3x2 WithElement(int row, int column, Single value) throws Throwable, system.NotSupportedException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException {
+    public Matrix3x2 WithElement(int row, int column, float value) throws Throwable, system.NotSupportedException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectWithElement = null;
         try {
-            retObjectWithElement = classInstance.Invoke("WithElement", row, column, value == null ? null : value.getJCOInstance());
-            JCObject objWithElement = (JCObject)retObjectWithElement;
-            return new Matrix3x2(objWithElement);
+            retObjectWithElement = classInstance.Invoke("WithElement", row, column, value);
+            return new Matrix3x2(retObjectWithElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWithElement != null ? retObjectWithElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWithElement != null ? retObjectWithElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -988,10 +1014,9 @@ public class Matrix3x2 extends system.ValueType  {
         java.lang.Object retObjectWithRow = null;
         try {
             retObjectWithRow = classInstance.Invoke("WithRow", index, value == null ? null : value.getJCOInstance());
-            JCObject objWithRow = (JCObject)retObjectWithRow;
-            return new Matrix3x2(objWithRow);
+            return new Matrix3x2(retObjectWithRow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWithRow != null ? retObjectWithRow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWithRow != null ? retObjectWithRow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1015,10 +1040,9 @@ public class Matrix3x2 extends system.ValueType  {
         java.lang.Object retObjectGetRow = null;
         try {
             retObjectGetRow = classInstance.Invoke("GetRow", index);
-            JCObject objGetRow = (JCObject)retObjectGetRow;
-            return new Vector2(objGetRow);
+            return new Vector2(retObjectGetRow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRow != null ? retObjectGetRow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRow != null ? retObjectGetRow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1069,10 +1093,9 @@ public class Matrix3x2 extends system.ValueType  {
         java.lang.Object retObjectIdentity = null;
         try {
             retObjectIdentity = classType.Get("Identity");
-            JCObject val = (JCObject)retObjectIdentity;
-            return new Matrix3x2(val);
+            return new Matrix3x2(retObjectIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIdentity != null ? retObjectIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIdentity != null ? retObjectIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1096,10 +1119,9 @@ public class Matrix3x2 extends system.ValueType  {
         java.lang.Object retObjectTranslation = null;
         try {
             retObjectTranslation = classInstance.Get("Translation");
-            JCObject val = (JCObject)retObjectTranslation;
-            return new Vector2(val);
+            return new Vector2(retObjectTranslation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTranslation != null ? retObjectTranslation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTranslation != null ? retObjectTranslation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1149,10 +1171,9 @@ public class Matrix3x2 extends system.ValueType  {
         java.lang.Object retObjectX = null;
         try {
             retObjectX = classInstance.Get("X");
-            JCObject val = (JCObject)retObjectX;
-            return new Vector2(val);
+            return new Vector2(retObjectX);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectX != null ? retObjectX.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectX != null ? retObjectX.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1206,10 +1227,9 @@ public class Matrix3x2 extends system.ValueType  {
         java.lang.Object retObjectY = null;
         try {
             retObjectY = classInstance.Get("Y");
-            JCObject val = (JCObject)retObjectY;
-            return new Vector2(val);
+            return new Vector2(retObjectY);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectY != null ? retObjectY.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectY != null ? retObjectY.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1263,10 +1283,9 @@ public class Matrix3x2 extends system.ValueType  {
         java.lang.Object retObjectZ = null;
         try {
             retObjectZ = classInstance.Get("Z");
-            JCObject val = (JCObject)retObjectZ;
-            return new Vector2(val);
+            return new Vector2(retObjectZ);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectZ != null ? retObjectZ.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectZ != null ? retObjectZ.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

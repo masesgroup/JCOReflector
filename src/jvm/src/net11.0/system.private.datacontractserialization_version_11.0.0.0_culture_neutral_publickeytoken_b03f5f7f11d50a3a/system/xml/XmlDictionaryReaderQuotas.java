@@ -571,10 +571,9 @@ public class XmlDictionaryReaderQuotas extends NetObject  {
         java.lang.Object retObjectMax = null;
         try {
             retObjectMax = classType.Get("Max");
-            JCObject val = (JCObject)retObjectMax;
-            return new XmlDictionaryReaderQuotas(val);
+            return new XmlDictionaryReaderQuotas(retObjectMax);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMax != null ? retObjectMax.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMax != null ? retObjectMax.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -593,10 +592,9 @@ public class XmlDictionaryReaderQuotas extends NetObject  {
         java.lang.Object retObjectModifiedQuotas = null;
         try {
             retObjectModifiedQuotas = classInstance.Get("ModifiedQuotas");
-            JCObject val = (JCObject)retObjectModifiedQuotas;
-            return new XmlDictionaryReaderQuotaTypes(val);
+            return new XmlDictionaryReaderQuotaTypes(retObjectModifiedQuotas);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectModifiedQuotas != null ? retObjectModifiedQuotas.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectModifiedQuotas != null ? retObjectModifiedQuotas.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

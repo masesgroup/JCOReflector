@@ -191,10 +191,9 @@ public class GetChildSubtree extends system.activities.CodeActivity_1<IEnumerabl
         java.lang.Object retObjectValidationContext = null;
         try {
             retObjectValidationContext = classInstance.Get("ValidationContext");
-            JCObject val = (JCObject)retObjectValidationContext;
-            return new InArgument_1(val);
+            return new InArgument_1(retObjectValidationContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidationContext != null ? retObjectValidationContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidationContext != null ? retObjectValidationContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

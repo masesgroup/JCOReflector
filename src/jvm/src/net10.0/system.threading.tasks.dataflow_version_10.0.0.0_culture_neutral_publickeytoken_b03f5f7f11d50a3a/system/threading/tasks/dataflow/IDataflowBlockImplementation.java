@@ -194,10 +194,9 @@ public class IDataflowBlockImplementation extends NetObject implements IDataflow
         java.lang.Object retObjectCompletion = null;
         try {
             retObjectCompletion = classInstance.Get("Completion");
-            JCObject val = (JCObject)retObjectCompletion;
-            return new Task(val);
+            return new Task(retObjectCompletion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompletion != null ? retObjectCompletion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompletion != null ? retObjectCompletion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

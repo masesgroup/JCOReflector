@@ -267,10 +267,9 @@ public class ExtendedDNControl extends system.directoryservices.protocols.Direct
         java.lang.Object retObjectFlag = null;
         try {
             retObjectFlag = classInstance.Get("Flag");
-            JCObject val = (JCObject)retObjectFlag;
-            return new ExtendedDNFlag(val);
+            return new ExtendedDNFlag(retObjectFlag);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlag != null ? retObjectFlag.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlag != null ? retObjectFlag.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

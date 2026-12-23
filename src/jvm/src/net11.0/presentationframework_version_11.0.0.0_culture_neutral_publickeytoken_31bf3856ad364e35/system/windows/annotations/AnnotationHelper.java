@@ -191,10 +191,9 @@ public class AnnotationHelper extends NetObject  {
         java.lang.Object retObjectCreateHighlightForSelection = null;
         try {
             retObjectCreateHighlightForSelection = classType.Invoke("CreateHighlightForSelection", service == null ? null : service.getJCOInstance(), author, highlightBrush == null ? null : highlightBrush.getJCOInstance());
-            JCObject objCreateHighlightForSelection = (JCObject)retObjectCreateHighlightForSelection;
-            return new Annotation(objCreateHighlightForSelection);
+            return new Annotation(retObjectCreateHighlightForSelection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateHighlightForSelection != null ? retObjectCreateHighlightForSelection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateHighlightForSelection != null ? retObjectCreateHighlightForSelection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -228,10 +227,9 @@ public class AnnotationHelper extends NetObject  {
         java.lang.Object retObjectCreateInkStickyNoteForSelection = null;
         try {
             retObjectCreateInkStickyNoteForSelection = classType.Invoke("CreateInkStickyNoteForSelection", service == null ? null : service.getJCOInstance(), author);
-            JCObject objCreateInkStickyNoteForSelection = (JCObject)retObjectCreateInkStickyNoteForSelection;
-            return new Annotation(objCreateInkStickyNoteForSelection);
+            return new Annotation(retObjectCreateInkStickyNoteForSelection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateInkStickyNoteForSelection != null ? retObjectCreateInkStickyNoteForSelection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateInkStickyNoteForSelection != null ? retObjectCreateInkStickyNoteForSelection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -265,10 +263,9 @@ public class AnnotationHelper extends NetObject  {
         java.lang.Object retObjectCreateTextStickyNoteForSelection = null;
         try {
             retObjectCreateTextStickyNoteForSelection = classType.Invoke("CreateTextStickyNoteForSelection", service == null ? null : service.getJCOInstance(), author);
-            JCObject objCreateTextStickyNoteForSelection = (JCObject)retObjectCreateTextStickyNoteForSelection;
-            return new Annotation(objCreateTextStickyNoteForSelection);
+            return new Annotation(retObjectCreateTextStickyNoteForSelection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateTextStickyNoteForSelection != null ? retObjectCreateTextStickyNoteForSelection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateTextStickyNoteForSelection != null ? retObjectCreateTextStickyNoteForSelection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -304,10 +301,9 @@ public class AnnotationHelper extends NetObject  {
         java.lang.Object retObjectGetAnchorInfo = null;
         try {
             retObjectGetAnchorInfo = classType.Invoke("GetAnchorInfo", service == null ? null : service.getJCOInstance(), annotation == null ? null : annotation.getJCOInstance());
-            JCObject objGetAnchorInfo = (JCObject)retObjectGetAnchorInfo;
-            return new IAnchorInfoImplementation(objGetAnchorInfo);
+            return new IAnchorInfoImplementation(retObjectGetAnchorInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAnchorInfo != null ? retObjectGetAnchorInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAnchorInfo != null ? retObjectGetAnchorInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -191,10 +191,9 @@ public class ContentWrapperAttribute extends system.Attribute  {
         java.lang.Object retObjectContentWrapper = null;
         try {
             retObjectContentWrapper = classInstance.Get("ContentWrapper");
-            JCObject val = (JCObject)retObjectContentWrapper;
-            return new NetType(val);
+            return new NetType(retObjectContentWrapper);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContentWrapper != null ? retObjectContentWrapper.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContentWrapper != null ? retObjectContentWrapper.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

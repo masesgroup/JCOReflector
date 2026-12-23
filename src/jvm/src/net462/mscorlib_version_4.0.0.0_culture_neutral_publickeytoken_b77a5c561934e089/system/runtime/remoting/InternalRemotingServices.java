@@ -185,10 +185,9 @@ public class InternalRemotingServices extends NetObject  {
         java.lang.Object retObjectGetCachedSoapAttribute = null;
         try {
             retObjectGetCachedSoapAttribute = classType.Invoke("GetCachedSoapAttribute", reflectionObject == null ? null : reflectionObject.getJCOInstance());
-            JCObject objGetCachedSoapAttribute = (JCObject)retObjectGetCachedSoapAttribute;
-            return new SoapAttribute(objGetCachedSoapAttribute);
+            return new SoapAttribute(retObjectGetCachedSoapAttribute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCachedSoapAttribute != null ? retObjectGetCachedSoapAttribute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCachedSoapAttribute != null ? retObjectGetCachedSoapAttribute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

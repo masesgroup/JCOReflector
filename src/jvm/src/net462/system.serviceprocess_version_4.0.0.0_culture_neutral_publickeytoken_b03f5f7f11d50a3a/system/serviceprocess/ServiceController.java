@@ -846,10 +846,9 @@ public class ServiceController extends system.componentmodel.Component  {
         java.lang.Object retObjectServiceHandle = null;
         try {
             retObjectServiceHandle = classInstance.Get("ServiceHandle");
-            JCObject val = (JCObject)retObjectServiceHandle;
-            return new SafeHandle(val);
+            return new SafeHandle(retObjectServiceHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServiceHandle != null ? retObjectServiceHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServiceHandle != null ? retObjectServiceHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -964,10 +963,9 @@ public class ServiceController extends system.componentmodel.Component  {
         java.lang.Object retObjectStatus = null;
         try {
             retObjectStatus = classInstance.Get("Status");
-            JCObject val = (JCObject)retObjectStatus;
-            return new ServiceControllerStatus(val);
+            return new ServiceControllerStatus(retObjectStatus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStatus != null ? retObjectStatus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStatus != null ? retObjectStatus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1000,10 +998,9 @@ public class ServiceController extends system.componentmodel.Component  {
         java.lang.Object retObjectStartType = null;
         try {
             retObjectStartType = classInstance.Get("StartType");
-            JCObject val = (JCObject)retObjectStartType;
-            return new ServiceStartMode(val);
+            return new ServiceStartMode(retObjectStartType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartType != null ? retObjectStartType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartType != null ? retObjectStartType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1034,10 +1031,9 @@ public class ServiceController extends system.componentmodel.Component  {
         java.lang.Object retObjectServiceType = null;
         try {
             retObjectServiceType = classInstance.Get("ServiceType");
-            JCObject val = (JCObject)retObjectServiceType;
-            return new ServiceType(val);
+            return new ServiceType(retObjectServiceType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServiceType != null ? retObjectServiceType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServiceType != null ? retObjectServiceType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

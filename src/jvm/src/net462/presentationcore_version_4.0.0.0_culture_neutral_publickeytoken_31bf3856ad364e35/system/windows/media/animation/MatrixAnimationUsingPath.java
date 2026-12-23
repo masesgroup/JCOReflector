@@ -187,10 +187,9 @@ public class MatrixAnimationUsingPath extends system.windows.media.animation.Mat
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new MatrixAnimationUsingPath(objClone);
+            return new MatrixAnimationUsingPath(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -433,10 +432,9 @@ public class MatrixAnimationUsingPath extends system.windows.media.animation.Mat
         java.lang.Object retObjectPathGeometry = null;
         try {
             retObjectPathGeometry = classInstance.Get("PathGeometry");
-            JCObject val = (JCObject)retObjectPathGeometry;
-            return new PathGeometry(val);
+            return new PathGeometry(retObjectPathGeometry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPathGeometry != null ? retObjectPathGeometry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPathGeometry != null ? retObjectPathGeometry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

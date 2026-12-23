@@ -225,10 +225,9 @@ public class UnregisterInfo extends NetObject  {
         java.lang.Object retObjectRegistrationId = null;
         try {
             retObjectRegistrationId = classInstance.Get("RegistrationId");
-            JCObject val = (JCObject)retObjectRegistrationId;
-            return new Guid(val);
+            return new Guid(retObjectRegistrationId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegistrationId != null ? retObjectRegistrationId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegistrationId != null ? retObjectRegistrationId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

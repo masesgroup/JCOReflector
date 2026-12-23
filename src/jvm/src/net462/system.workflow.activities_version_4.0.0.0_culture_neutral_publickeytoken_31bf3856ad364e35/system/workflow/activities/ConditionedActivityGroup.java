@@ -292,10 +292,9 @@ public class ConditionedActivityGroup extends system.workflow.componentmodel.Com
         java.lang.Object retObjectGetWhenCondition = null;
         try {
             retObjectGetWhenCondition = classType.Invoke("GetWhenCondition", dependencyObject == null ? null : dependencyObject.getJCOInstance());
-            JCObject objGetWhenCondition = (JCObject)retObjectGetWhenCondition;
-            return new NetObject(objGetWhenCondition);
+            return new NetObject(retObjectGetWhenCondition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetWhenCondition != null ? retObjectGetWhenCondition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetWhenCondition != null ? retObjectGetWhenCondition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -324,10 +323,9 @@ public class ConditionedActivityGroup extends system.workflow.componentmodel.Com
         java.lang.Object retObjectGetDynamicActivity = null;
         try {
             retObjectGetDynamicActivity = classInstance.Invoke("GetDynamicActivity", childActivityName);
-            JCObject objGetDynamicActivity = (JCObject)retObjectGetDynamicActivity;
-            return new Activity(objGetDynamicActivity);
+            return new Activity(retObjectGetDynamicActivity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDynamicActivity != null ? retObjectGetDynamicActivity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDynamicActivity != null ? retObjectGetDynamicActivity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -406,10 +404,9 @@ public class ConditionedActivityGroup extends system.workflow.componentmodel.Com
         java.lang.Object retObjectUntilCondition = null;
         try {
             retObjectUntilCondition = classInstance.Get("UntilCondition");
-            JCObject val = (JCObject)retObjectUntilCondition;
-            return new ActivityCondition(val);
+            return new ActivityCondition(retObjectUntilCondition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUntilCondition != null ? retObjectUntilCondition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUntilCondition != null ? retObjectUntilCondition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

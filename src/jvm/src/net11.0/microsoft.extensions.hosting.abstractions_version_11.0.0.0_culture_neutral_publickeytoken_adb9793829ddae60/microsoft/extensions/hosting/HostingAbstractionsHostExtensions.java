@@ -180,10 +180,9 @@ public class HostingAbstractionsHostExtensions extends NetObject  {
         java.lang.Object retObjectRunAsync = null;
         try {
             retObjectRunAsync = classType.Invoke("RunAsync", host == null ? null : host.getJCOInstance(), token == null ? null : token.getJCOInstance());
-            JCObject objRunAsync = (JCObject)retObjectRunAsync;
-            return new Task(objRunAsync);
+            return new Task(retObjectRunAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRunAsync != null ? retObjectRunAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRunAsync != null ? retObjectRunAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -210,10 +209,9 @@ public class HostingAbstractionsHostExtensions extends NetObject  {
         java.lang.Object retObjectStopAsync = null;
         try {
             retObjectStopAsync = classType.Invoke("StopAsync", host == null ? null : host.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance());
-            JCObject objStopAsync = (JCObject)retObjectStopAsync;
-            return new Task(objStopAsync);
+            return new Task(retObjectStopAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStopAsync != null ? retObjectStopAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStopAsync != null ? retObjectStopAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -240,10 +238,9 @@ public class HostingAbstractionsHostExtensions extends NetObject  {
         java.lang.Object retObjectWaitForShutdownAsync = null;
         try {
             retObjectWaitForShutdownAsync = classType.Invoke("WaitForShutdownAsync", host == null ? null : host.getJCOInstance(), token == null ? null : token.getJCOInstance());
-            JCObject objWaitForShutdownAsync = (JCObject)retObjectWaitForShutdownAsync;
-            return new Task(objWaitForShutdownAsync);
+            return new Task(retObjectWaitForShutdownAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitForShutdownAsync != null ? retObjectWaitForShutdownAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitForShutdownAsync != null ? retObjectWaitForShutdownAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

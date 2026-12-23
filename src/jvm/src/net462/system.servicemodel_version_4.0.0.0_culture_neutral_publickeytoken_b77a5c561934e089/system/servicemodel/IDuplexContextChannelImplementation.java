@@ -180,10 +180,9 @@ public class IDuplexContextChannelImplementation extends NetObject implements ID
         java.lang.Object retObjectBeginClose = null;
         try {
             retObjectBeginClose = classInstance.Invoke("BeginClose", callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginClose = (JCObject)retObjectBeginClose;
-            return new IAsyncResultImplementation(objBeginClose);
+            return new IAsyncResultImplementation(retObjectBeginClose);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginClose != null ? retObjectBeginClose.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginClose != null ? retObjectBeginClose.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -205,10 +204,9 @@ public class IDuplexContextChannelImplementation extends NetObject implements ID
         java.lang.Object retObjectBeginClose = null;
         try {
             retObjectBeginClose = classInstance.Invoke("BeginClose", timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginClose = (JCObject)retObjectBeginClose;
-            return new IAsyncResultImplementation(objBeginClose);
+            return new IAsyncResultImplementation(retObjectBeginClose);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginClose != null ? retObjectBeginClose.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginClose != null ? retObjectBeginClose.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -230,10 +228,9 @@ public class IDuplexContextChannelImplementation extends NetObject implements ID
         java.lang.Object retObjectBeginCloseOutputSession = null;
         try {
             retObjectBeginCloseOutputSession = classInstance.Invoke("BeginCloseOutputSession", timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginCloseOutputSession = (JCObject)retObjectBeginCloseOutputSession;
-            return new IAsyncResultImplementation(objBeginCloseOutputSession);
+            return new IAsyncResultImplementation(retObjectBeginCloseOutputSession);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginCloseOutputSession != null ? retObjectBeginCloseOutputSession.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginCloseOutputSession != null ? retObjectBeginCloseOutputSession.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -254,10 +251,9 @@ public class IDuplexContextChannelImplementation extends NetObject implements ID
         java.lang.Object retObjectBeginOpen = null;
         try {
             retObjectBeginOpen = classInstance.Invoke("BeginOpen", callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginOpen = (JCObject)retObjectBeginOpen;
-            return new IAsyncResultImplementation(objBeginOpen);
+            return new IAsyncResultImplementation(retObjectBeginOpen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginOpen != null ? retObjectBeginOpen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginOpen != null ? retObjectBeginOpen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -279,10 +275,9 @@ public class IDuplexContextChannelImplementation extends NetObject implements ID
         java.lang.Object retObjectBeginOpen = null;
         try {
             retObjectBeginOpen = classInstance.Invoke("BeginOpen", timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginOpen = (JCObject)retObjectBeginOpen;
-            return new IAsyncResultImplementation(objBeginOpen);
+            return new IAsyncResultImplementation(retObjectBeginOpen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginOpen != null ? retObjectBeginOpen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginOpen != null ? retObjectBeginOpen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -531,10 +526,9 @@ public class IDuplexContextChannelImplementation extends NetObject implements ID
         java.lang.Object retObjectInputSession = null;
         try {
             retObjectInputSession = classInstance.Get("InputSession");
-            JCObject val = (JCObject)retObjectInputSession;
-            return new IInputSessionImplementation(val);
+            return new IInputSessionImplementation(retObjectInputSession);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInputSession != null ? retObjectInputSession.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInputSession != null ? retObjectInputSession.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -553,10 +547,9 @@ public class IDuplexContextChannelImplementation extends NetObject implements ID
         java.lang.Object retObjectOutputSession = null;
         try {
             retObjectOutputSession = classInstance.Get("OutputSession");
-            JCObject val = (JCObject)retObjectOutputSession;
-            return new IOutputSessionImplementation(val);
+            return new IOutputSessionImplementation(retObjectOutputSession);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutputSession != null ? retObjectOutputSession.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutputSession != null ? retObjectOutputSession.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -575,10 +568,9 @@ public class IDuplexContextChannelImplementation extends NetObject implements ID
         java.lang.Object retObjectState = null;
         try {
             retObjectState = classInstance.Get("State");
-            JCObject val = (JCObject)retObjectState;
-            return new CommunicationState(val);
+            return new CommunicationState(retObjectState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectState != null ? retObjectState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectState != null ? retObjectState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -597,10 +589,9 @@ public class IDuplexContextChannelImplementation extends NetObject implements ID
         java.lang.Object retObjectLocalAddress = null;
         try {
             retObjectLocalAddress = classInstance.Get("LocalAddress");
-            JCObject val = (JCObject)retObjectLocalAddress;
-            return new EndpointAddress(val);
+            return new EndpointAddress(retObjectLocalAddress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocalAddress != null ? retObjectLocalAddress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocalAddress != null ? retObjectLocalAddress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -619,10 +610,9 @@ public class IDuplexContextChannelImplementation extends NetObject implements ID
         java.lang.Object retObjectRemoteAddress = null;
         try {
             retObjectRemoteAddress = classInstance.Get("RemoteAddress");
-            JCObject val = (JCObject)retObjectRemoteAddress;
-            return new EndpointAddress(val);
+            return new EndpointAddress(retObjectRemoteAddress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoteAddress != null ? retObjectRemoteAddress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoteAddress != null ? retObjectRemoteAddress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -641,10 +631,9 @@ public class IDuplexContextChannelImplementation extends NetObject implements ID
         java.lang.Object retObjectExtensions = null;
         try {
             retObjectExtensions = classInstance.Get("Extensions");
-            JCObject val = (JCObject)retObjectExtensions;
-            return new IExtensionCollection_1Implementation(val);
+            return new IExtensionCollection_1Implementation(retObjectExtensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtensions != null ? retObjectExtensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtensions != null ? retObjectExtensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -663,10 +652,9 @@ public class IDuplexContextChannelImplementation extends NetObject implements ID
         java.lang.Object retObjectCallbackInstance = null;
         try {
             retObjectCallbackInstance = classInstance.Get("CallbackInstance");
-            JCObject val = (JCObject)retObjectCallbackInstance;
-            return new InstanceContext(val);
+            return new InstanceContext(retObjectCallbackInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCallbackInstance != null ? retObjectCallbackInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCallbackInstance != null ? retObjectCallbackInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -723,10 +711,9 @@ public class IDuplexContextChannelImplementation extends NetObject implements ID
         java.lang.Object retObjectOperationTimeout = null;
         try {
             retObjectOperationTimeout = classInstance.Get("OperationTimeout");
-            JCObject val = (JCObject)retObjectOperationTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectOperationTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOperationTimeout != null ? retObjectOperationTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOperationTimeout != null ? retObjectOperationTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

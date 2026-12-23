@@ -348,10 +348,9 @@ public class DataGridTextBoxColumn extends system.windows.forms.DataGridColumnSt
         java.lang.Object retObjectFormatInfo = null;
         try {
             retObjectFormatInfo = classInstance.Get("FormatInfo");
-            JCObject val = (JCObject)retObjectFormatInfo;
-            return new IFormatProviderImplementation(val);
+            return new IFormatProviderImplementation(retObjectFormatInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFormatInfo != null ? retObjectFormatInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFormatInfo != null ? retObjectFormatInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -433,10 +432,9 @@ public class DataGridTextBoxColumn extends system.windows.forms.DataGridColumnSt
         java.lang.Object retObjectTextBox = null;
         try {
             retObjectTextBox = classInstance.Get("TextBox");
-            JCObject val = (JCObject)retObjectTextBox;
-            return new TextBox(val);
+            return new TextBox(retObjectTextBox);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextBox != null ? retObjectTextBox.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextBox != null ? retObjectTextBox.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

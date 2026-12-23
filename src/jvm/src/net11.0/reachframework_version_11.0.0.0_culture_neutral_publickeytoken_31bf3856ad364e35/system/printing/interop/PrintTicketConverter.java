@@ -299,10 +299,9 @@ public class PrintTicketConverter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectConvertDevModeToPrintTicket = null;
         try {
             retObjectConvertDevModeToPrintTicket = classInstance.Invoke("ConvertDevModeToPrintTicket", devMode, scope == null ? null : scope.getJCOInstance());
-            JCObject objConvertDevModeToPrintTicket = (JCObject)retObjectConvertDevModeToPrintTicket;
-            return new PrintTicket(objConvertDevModeToPrintTicket);
+            return new PrintTicket(retObjectConvertDevModeToPrintTicket);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConvertDevModeToPrintTicket != null ? retObjectConvertDevModeToPrintTicket.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConvertDevModeToPrintTicket != null ? retObjectConvertDevModeToPrintTicket.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -334,10 +333,9 @@ public class PrintTicketConverter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectConvertDevModeToPrintTicket = null;
         try {
             retObjectConvertDevModeToPrintTicket = classInstance.Invoke("ConvertDevModeToPrintTicket", dupParam0.getJCRefOut(), dupParam1 == null ? null : dupParam1.getJCOInstance());
-            JCObject objConvertDevModeToPrintTicket = (JCObject)retObjectConvertDevModeToPrintTicket;
-            return new PrintTicket(objConvertDevModeToPrintTicket);
+            return new PrintTicket(retObjectConvertDevModeToPrintTicket);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConvertDevModeToPrintTicket != null ? retObjectConvertDevModeToPrintTicket.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConvertDevModeToPrintTicket != null ? retObjectConvertDevModeToPrintTicket.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -370,10 +368,9 @@ public class PrintTicketConverter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectConvertDevModeToPrintTicket = null;
         try {
             retObjectConvertDevModeToPrintTicket = classInstance.Invoke("ConvertDevModeToPrintTicket", (java.lang.Object)devMode);
-            JCObject objConvertDevModeToPrintTicket = (JCObject)retObjectConvertDevModeToPrintTicket;
-            return new PrintTicket(objConvertDevModeToPrintTicket);
+            return new PrintTicket(retObjectConvertDevModeToPrintTicket);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConvertDevModeToPrintTicket != null ? retObjectConvertDevModeToPrintTicket.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConvertDevModeToPrintTicket != null ? retObjectConvertDevModeToPrintTicket.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -406,10 +403,9 @@ public class PrintTicketConverter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectConvertDevModeToPrintTicket = null;
         try {
             retObjectConvertDevModeToPrintTicket = classInstance.Invoke("ConvertDevModeToPrintTicket", (java.lang.Object)dupParam0.getJCRefOut());
-            JCObject objConvertDevModeToPrintTicket = (JCObject)retObjectConvertDevModeToPrintTicket;
-            return new PrintTicket(objConvertDevModeToPrintTicket);
+            return new PrintTicket(retObjectConvertDevModeToPrintTicket);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConvertDevModeToPrintTicket != null ? retObjectConvertDevModeToPrintTicket.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConvertDevModeToPrintTicket != null ? retObjectConvertDevModeToPrintTicket.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

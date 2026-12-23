@@ -237,10 +237,9 @@ public class KnownAce extends system.security.accesscontrol.GenericAce  {
         java.lang.Object retObjectSecurityIdentifier = null;
         try {
             retObjectSecurityIdentifier = classInstance.Get("SecurityIdentifier");
-            JCObject val = (JCObject)retObjectSecurityIdentifier;
-            return new SecurityIdentifier(val);
+            return new SecurityIdentifier(retObjectSecurityIdentifier);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurityIdentifier != null ? retObjectSecurityIdentifier.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurityIdentifier != null ? retObjectSecurityIdentifier.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

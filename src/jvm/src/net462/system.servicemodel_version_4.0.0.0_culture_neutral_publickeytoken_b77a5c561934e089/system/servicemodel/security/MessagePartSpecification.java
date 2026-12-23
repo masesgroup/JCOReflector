@@ -398,10 +398,9 @@ public class MessagePartSpecification extends NetObject  {
         java.lang.Object retObjectHeaderTypes = null;
         try {
             retObjectHeaderTypes = classInstance.Get("HeaderTypes");
-            JCObject val = (JCObject)retObjectHeaderTypes;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectHeaderTypes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaderTypes != null ? retObjectHeaderTypes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaderTypes != null ? retObjectHeaderTypes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -421,10 +420,9 @@ public class MessagePartSpecification extends NetObject  {
         java.lang.Object retObjectNoParts = null;
         try {
             retObjectNoParts = classType.Get("NoParts");
-            JCObject val = (JCObject)retObjectNoParts;
-            return new MessagePartSpecification(val);
+            return new MessagePartSpecification(retObjectNoParts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNoParts != null ? retObjectNoParts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNoParts != null ? retObjectNoParts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

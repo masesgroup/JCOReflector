@@ -108,8 +108,8 @@ public class X509Certificate2Enumerator extends NetObject implements Iterator<X5
      *
      * @param instance the underlying bridge object: it must be a {@code JCObject}
      */
-    public X509Certificate2Enumerator(JCObject instance) {
-        classInstance = instance.iterator();
+    public X509Certificate2Enumerator(java.lang.Object instance) {
+        classInstance = ((JCObject) instance).iterator();
     }
 
     public String getJCOAssemblyName() {

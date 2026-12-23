@@ -262,10 +262,9 @@ public class HostSettings extends NetObject  {
         java.lang.Object retObjectScopeName = null;
         try {
             retObjectScopeName = classInstance.Get("ScopeName");
-            JCObject val = (JCObject)retObjectScopeName;
-            return new XName(val);
+            return new XName(retObjectScopeName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScopeName != null ? retObjectScopeName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScopeName != null ? retObjectScopeName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

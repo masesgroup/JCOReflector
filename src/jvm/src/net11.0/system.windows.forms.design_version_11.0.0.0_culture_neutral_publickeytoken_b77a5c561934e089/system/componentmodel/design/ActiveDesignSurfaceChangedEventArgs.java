@@ -193,10 +193,9 @@ public class ActiveDesignSurfaceChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectNewSurface = null;
         try {
             retObjectNewSurface = classInstance.Get("NewSurface");
-            JCObject val = (JCObject)retObjectNewSurface;
-            return new DesignSurface(val);
+            return new DesignSurface(retObjectNewSurface);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewSurface != null ? retObjectNewSurface.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewSurface != null ? retObjectNewSurface.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -215,10 +214,9 @@ public class ActiveDesignSurfaceChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectOldSurface = null;
         try {
             retObjectOldSurface = classInstance.Get("OldSurface");
-            JCObject val = (JCObject)retObjectOldSurface;
-            return new DesignSurface(val);
+            return new DesignSurface(retObjectOldSurface);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOldSurface != null ? retObjectOldSurface.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOldSurface != null ? retObjectOldSurface.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

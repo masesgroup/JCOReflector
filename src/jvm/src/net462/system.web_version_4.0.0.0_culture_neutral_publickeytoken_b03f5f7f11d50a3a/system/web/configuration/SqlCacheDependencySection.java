@@ -356,10 +356,9 @@ public class SqlCacheDependencySection extends system.configuration.Configuratio
         java.lang.Object retObjectDatabases = null;
         try {
             retObjectDatabases = classInstance.Get("Databases");
-            JCObject val = (JCObject)retObjectDatabases;
-            return new SqlCacheDependencyDatabaseCollection(val);
+            return new SqlCacheDependencyDatabaseCollection(retObjectDatabases);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDatabases != null ? retObjectDatabases.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDatabases != null ? retObjectDatabases.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

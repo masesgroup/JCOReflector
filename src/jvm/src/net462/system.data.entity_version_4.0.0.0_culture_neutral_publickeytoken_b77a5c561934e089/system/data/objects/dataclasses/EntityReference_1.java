@@ -200,10 +200,9 @@ public class EntityReference_1<TEntity extends IJCOBridgeReflected> extends syst
         java.lang.Object retObjectCreateSourceQuery = null;
         try {
             retObjectCreateSourceQuery = classInstance.Invoke("CreateSourceQuery");
-            JCObject objCreateSourceQuery = (JCObject)retObjectCreateSourceQuery;
-            return new ObjectQuery_1(objCreateSourceQuery);
+            return new ObjectQuery_1(retObjectCreateSourceQuery);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSourceQuery != null ? retObjectCreateSourceQuery.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSourceQuery != null ? retObjectCreateSourceQuery.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

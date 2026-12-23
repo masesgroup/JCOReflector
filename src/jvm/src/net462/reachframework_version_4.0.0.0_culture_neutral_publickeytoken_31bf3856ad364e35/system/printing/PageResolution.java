@@ -229,10 +229,9 @@ public class PageResolution extends NetObject  {
         java.lang.Object retObjectX = null;
         try {
             retObjectX = classInstance.Get("X");
-            JCObject val = (JCObject)retObjectX;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectX);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectX != null ? retObjectX.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectX != null ? retObjectX.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -251,10 +250,9 @@ public class PageResolution extends NetObject  {
         java.lang.Object retObjectY = null;
         try {
             retObjectY = classInstance.Get("Y");
-            JCObject val = (JCObject)retObjectY;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectY);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectY != null ? retObjectY.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectY != null ? retObjectY.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -273,10 +271,9 @@ public class PageResolution extends NetObject  {
         java.lang.Object retObjectQualitativeResolution = null;
         try {
             retObjectQualitativeResolution = classInstance.Get("QualitativeResolution");
-            JCObject val = (JCObject)retObjectQualitativeResolution;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectQualitativeResolution);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectQualitativeResolution != null ? retObjectQualitativeResolution.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectQualitativeResolution != null ? retObjectQualitativeResolution.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

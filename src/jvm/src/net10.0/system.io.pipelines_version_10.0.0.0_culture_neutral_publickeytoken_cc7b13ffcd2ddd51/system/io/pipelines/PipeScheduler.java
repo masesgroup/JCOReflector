@@ -192,10 +192,9 @@ public class PipeScheduler extends NetObject  {
         java.lang.Object retObjectInline = null;
         try {
             retObjectInline = classType.Get("Inline");
-            JCObject val = (JCObject)retObjectInline;
-            return new PipeScheduler(val);
+            return new PipeScheduler(retObjectInline);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInline != null ? retObjectInline.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInline != null ? retObjectInline.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -214,10 +213,9 @@ public class PipeScheduler extends NetObject  {
         java.lang.Object retObjectThreadPool = null;
         try {
             retObjectThreadPool = classType.Get("ThreadPool");
-            JCObject val = (JCObject)retObjectThreadPool;
-            return new PipeScheduler(val);
+            return new PipeScheduler(retObjectThreadPool);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectThreadPool != null ? retObjectThreadPool.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThreadPool != null ? retObjectThreadPool.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

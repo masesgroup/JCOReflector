@@ -458,10 +458,9 @@ public class SectionHeader extends system.ValueType  {
         java.lang.Object retObjectSectionCharacteristics = null;
         try {
             retObjectSectionCharacteristics = classInstance.Get("SectionCharacteristics");
-            JCObject val = (JCObject)retObjectSectionCharacteristics;
-            return new SectionCharacteristics(val);
+            return new SectionCharacteristics(retObjectSectionCharacteristics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSectionCharacteristics != null ? retObjectSectionCharacteristics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSectionCharacteristics != null ? retObjectSectionCharacteristics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -501,10 +500,9 @@ public class SectionHeader extends system.ValueType  {
         java.lang.Object retObjectNumberOfLineNumbers = null;
         try {
             retObjectNumberOfLineNumbers = classInstance.Get("NumberOfLineNumbers");
-            JCObject val = (JCObject)retObjectNumberOfLineNumbers;
-            return new UInt16(val);
+            return new UInt16(retObjectNumberOfLineNumbers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNumberOfLineNumbers != null ? retObjectNumberOfLineNumbers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNumberOfLineNumbers != null ? retObjectNumberOfLineNumbers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -523,10 +521,9 @@ public class SectionHeader extends system.ValueType  {
         java.lang.Object retObjectNumberOfRelocations = null;
         try {
             retObjectNumberOfRelocations = classInstance.Get("NumberOfRelocations");
-            JCObject val = (JCObject)retObjectNumberOfRelocations;
-            return new UInt16(val);
+            return new UInt16(retObjectNumberOfRelocations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNumberOfRelocations != null ? retObjectNumberOfRelocations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNumberOfRelocations != null ? retObjectNumberOfRelocations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

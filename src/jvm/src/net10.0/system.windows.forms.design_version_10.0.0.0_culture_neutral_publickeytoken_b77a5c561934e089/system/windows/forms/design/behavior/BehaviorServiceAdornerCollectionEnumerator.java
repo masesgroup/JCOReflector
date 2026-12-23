@@ -108,8 +108,8 @@ public class BehaviorServiceAdornerCollectionEnumerator extends NetObject implem
      *
      * @param instance the underlying bridge object: it must be a {@code JCObject}
      */
-    public BehaviorServiceAdornerCollectionEnumerator(JCObject instance) {
-        classInstance = instance.iterator();
+    public BehaviorServiceAdornerCollectionEnumerator(java.lang.Object instance) {
+        classInstance = ((JCObject) instance).iterator();
     }
 
     public String getJCOAssemblyName() {

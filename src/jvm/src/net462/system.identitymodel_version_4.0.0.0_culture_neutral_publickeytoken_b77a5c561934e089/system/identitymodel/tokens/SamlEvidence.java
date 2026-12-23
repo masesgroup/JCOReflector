@@ -374,10 +374,9 @@ public class SamlEvidence extends NetObject  {
         java.lang.Object retObjectAssertions = null;
         try {
             retObjectAssertions = classInstance.Get("Assertions");
-            JCObject val = (JCObject)retObjectAssertions;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectAssertions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAssertions != null ? retObjectAssertions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAssertions != null ? retObjectAssertions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -396,10 +395,9 @@ public class SamlEvidence extends NetObject  {
         java.lang.Object retObjectAssertionIdReferences = null;
         try {
             retObjectAssertionIdReferences = classInstance.Get("AssertionIdReferences");
-            JCObject val = (JCObject)retObjectAssertionIdReferences;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectAssertionIdReferences);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAssertionIdReferences != null ? retObjectAssertionIdReferences.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAssertionIdReferences != null ? retObjectAssertionIdReferences.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

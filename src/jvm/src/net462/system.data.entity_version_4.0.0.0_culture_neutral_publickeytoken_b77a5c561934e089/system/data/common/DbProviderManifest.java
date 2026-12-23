@@ -196,10 +196,9 @@ public class DbProviderManifest extends NetObject  {
         java.lang.Object retObjectGetStoreFunctions = null;
         try {
             retObjectGetStoreFunctions = classInstance.Invoke("GetStoreFunctions");
-            JCObject objGetStoreFunctions = (JCObject)retObjectGetStoreFunctions;
-            return new ReadOnlyCollection_1(objGetStoreFunctions);
+            return new ReadOnlyCollection_1(retObjectGetStoreFunctions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStoreFunctions != null ? retObjectGetStoreFunctions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStoreFunctions != null ? retObjectGetStoreFunctions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -219,10 +218,9 @@ public class DbProviderManifest extends NetObject  {
         java.lang.Object retObjectGetFacetDescriptions = null;
         try {
             retObjectGetFacetDescriptions = classInstance.Invoke("GetFacetDescriptions", edmType == null ? null : edmType.getJCOInstance());
-            JCObject objGetFacetDescriptions = (JCObject)retObjectGetFacetDescriptions;
-            return new ReadOnlyCollection_1(objGetFacetDescriptions);
+            return new ReadOnlyCollection_1(retObjectGetFacetDescriptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFacetDescriptions != null ? retObjectGetFacetDescriptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFacetDescriptions != null ? retObjectGetFacetDescriptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -241,10 +239,9 @@ public class DbProviderManifest extends NetObject  {
         java.lang.Object retObjectGetStoreTypes = null;
         try {
             retObjectGetStoreTypes = classInstance.Invoke("GetStoreTypes");
-            JCObject objGetStoreTypes = (JCObject)retObjectGetStoreTypes;
-            return new ReadOnlyCollection_1(objGetStoreTypes);
+            return new ReadOnlyCollection_1(retObjectGetStoreTypes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStoreTypes != null ? retObjectGetStoreTypes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStoreTypes != null ? retObjectGetStoreTypes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -264,10 +261,9 @@ public class DbProviderManifest extends NetObject  {
         java.lang.Object retObjectGetEdmType = null;
         try {
             retObjectGetEdmType = classInstance.Invoke("GetEdmType", storeType == null ? null : storeType.getJCOInstance());
-            JCObject objGetEdmType = (JCObject)retObjectGetEdmType;
-            return new TypeUsage(objGetEdmType);
+            return new TypeUsage(retObjectGetEdmType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEdmType != null ? retObjectGetEdmType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEdmType != null ? retObjectGetEdmType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -287,10 +283,9 @@ public class DbProviderManifest extends NetObject  {
         java.lang.Object retObjectGetStoreType = null;
         try {
             retObjectGetStoreType = classInstance.Invoke("GetStoreType", edmType == null ? null : edmType.getJCOInstance());
-            JCObject objGetStoreType = (JCObject)retObjectGetStoreType;
-            return new TypeUsage(objGetStoreType);
+            return new TypeUsage(retObjectGetStoreType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStoreType != null ? retObjectGetStoreType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStoreType != null ? retObjectGetStoreType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -358,10 +353,9 @@ public class DbProviderManifest extends NetObject  {
         java.lang.Object retObjectGetInformation = null;
         try {
             retObjectGetInformation = classInstance.Invoke("GetInformation", informationType);
-            JCObject objGetInformation = (JCObject)retObjectGetInformation;
-            return new XmlReader(objGetInformation);
+            return new XmlReader(retObjectGetInformation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetInformation != null ? retObjectGetInformation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetInformation != null ? retObjectGetInformation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

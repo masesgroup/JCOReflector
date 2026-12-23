@@ -191,10 +191,9 @@ public class TypeForwardedToAttribute extends system.Attribute  {
         java.lang.Object retObjectDestination = null;
         try {
             retObjectDestination = classInstance.Get("Destination");
-            JCObject val = (JCObject)retObjectDestination;
-            return new NetType(val);
+            return new NetType(retObjectDestination);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDestination != null ? retObjectDestination.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDestination != null ? retObjectDestination.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

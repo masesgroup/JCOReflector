@@ -167,10 +167,9 @@ public class IDataEnvironmentImplementation extends NetObject implements IDataEn
         java.lang.Object retObjectGetCodeExpression = null;
         try {
             retObjectGetCodeExpression = classInstance.Invoke("GetCodeExpression", connection == null ? null : connection.getJCOInstance());
-            JCObject objGetCodeExpression = (JCObject)retObjectGetCodeExpression;
-            return new CodeExpression(objGetCodeExpression);
+            return new CodeExpression(retObjectGetCodeExpression);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCodeExpression != null ? retObjectGetCodeExpression.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCodeExpression != null ? retObjectGetCodeExpression.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -191,10 +190,9 @@ public class IDataEnvironmentImplementation extends NetObject implements IDataEn
         java.lang.Object retObjectBuildConnection = null;
         try {
             retObjectBuildConnection = classInstance.Invoke("BuildConnection", owner == null ? null : owner.getJCOInstance(), initialConnection == null ? null : initialConnection.getJCOInstance());
-            JCObject objBuildConnection = (JCObject)retObjectBuildConnection;
-            return new DesignerDataConnection(objBuildConnection);
+            return new DesignerDataConnection(retObjectBuildConnection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildConnection != null ? retObjectBuildConnection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildConnection != null ? retObjectBuildConnection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +214,9 @@ public class IDataEnvironmentImplementation extends NetObject implements IDataEn
         java.lang.Object retObjectConfigureConnection = null;
         try {
             retObjectConfigureConnection = classInstance.Invoke("ConfigureConnection", owner == null ? null : owner.getJCOInstance(), connection == null ? null : connection.getJCOInstance(), name);
-            JCObject objConfigureConnection = (JCObject)retObjectConfigureConnection;
-            return new DesignerDataConnection(objConfigureConnection);
+            return new DesignerDataConnection(retObjectConfigureConnection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConfigureConnection != null ? retObjectConfigureConnection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConfigureConnection != null ? retObjectConfigureConnection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -239,10 +236,9 @@ public class IDataEnvironmentImplementation extends NetObject implements IDataEn
         java.lang.Object retObjectGetConnectionSchema = null;
         try {
             retObjectGetConnectionSchema = classInstance.Invoke("GetConnectionSchema", connection == null ? null : connection.getJCOInstance());
-            JCObject objGetConnectionSchema = (JCObject)retObjectGetConnectionSchema;
-            return new IDesignerDataSchemaImplementation(objGetConnectionSchema);
+            return new IDesignerDataSchemaImplementation(retObjectGetConnectionSchema);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetConnectionSchema != null ? retObjectGetConnectionSchema.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetConnectionSchema != null ? retObjectGetConnectionSchema.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -262,10 +258,9 @@ public class IDataEnvironmentImplementation extends NetObject implements IDataEn
         java.lang.Object retObjectGetDesignTimeConnection = null;
         try {
             retObjectGetDesignTimeConnection = classInstance.Invoke("GetDesignTimeConnection", connection == null ? null : connection.getJCOInstance());
-            JCObject objGetDesignTimeConnection = (JCObject)retObjectGetDesignTimeConnection;
-            return new DbConnection(objGetDesignTimeConnection);
+            return new DbConnection(retObjectGetDesignTimeConnection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDesignTimeConnection != null ? retObjectGetDesignTimeConnection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDesignTimeConnection != null ? retObjectGetDesignTimeConnection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -313,10 +308,9 @@ public class IDataEnvironmentImplementation extends NetObject implements IDataEn
         java.lang.Object retObjectConnections = null;
         try {
             retObjectConnections = classInstance.Get("Connections");
-            JCObject val = (JCObject)retObjectConnections;
-            return new ICollectionImplementation(val);
+            return new ICollectionImplementation(retObjectConnections);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnections != null ? retObjectConnections.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnections != null ? retObjectConnections.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

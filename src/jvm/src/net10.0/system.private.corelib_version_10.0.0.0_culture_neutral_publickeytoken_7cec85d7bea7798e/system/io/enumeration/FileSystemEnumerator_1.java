@@ -108,8 +108,8 @@ public class FileSystemEnumerator_1<TResult extends IJCOBridgeReflected> extends
      * @param instance the underlying bridge object: it must be a {@code JCObject}
      */
     @SuppressWarnings("unchecked")
-    public FileSystemEnumerator_1(JCObject instance) {
-        classInstance = (Iterator<JCObject>) instance.iterator();
+    public FileSystemEnumerator_1(java.lang.Object instance) {
+        classInstance = (Iterator<JCObject>) ((JCObject) instance).iterator();
     }
 
     public String getJCOAssemblyName() {

@@ -208,10 +208,9 @@ public class ComContractsSection extends system.configuration.ConfigurationSecti
         java.lang.Object retObjectComContracts = null;
         try {
             retObjectComContracts = classInstance.Get("ComContracts");
-            JCObject val = (JCObject)retObjectComContracts;
-            return new ComContractElementCollection(val);
+            return new ComContractElementCollection(retObjectComContracts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectComContracts != null ? retObjectComContracts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectComContracts != null ? retObjectComContracts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

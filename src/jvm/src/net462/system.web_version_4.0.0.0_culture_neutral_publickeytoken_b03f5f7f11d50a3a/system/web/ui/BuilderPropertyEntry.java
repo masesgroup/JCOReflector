@@ -173,10 +173,9 @@ public class BuilderPropertyEntry extends system.web.ui.PropertyEntry  {
         java.lang.Object retObjectBuilder = null;
         try {
             retObjectBuilder = classInstance.Get("Builder");
-            JCObject val = (JCObject)retObjectBuilder;
-            return new ControlBuilder(val);
+            return new ControlBuilder(retObjectBuilder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuilder != null ? retObjectBuilder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuilder != null ? retObjectBuilder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

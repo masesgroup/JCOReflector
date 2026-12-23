@@ -172,10 +172,9 @@ public class CodeExporter extends NetObject  {
         java.lang.Object retObjectIncludeMetadata = null;
         try {
             retObjectIncludeMetadata = classInstance.Get("IncludeMetadata");
-            JCObject val = (JCObject)retObjectIncludeMetadata;
-            return new CodeAttributeDeclarationCollection(val);
+            return new CodeAttributeDeclarationCollection(retObjectIncludeMetadata);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIncludeMetadata != null ? retObjectIncludeMetadata.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIncludeMetadata != null ? retObjectIncludeMetadata.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

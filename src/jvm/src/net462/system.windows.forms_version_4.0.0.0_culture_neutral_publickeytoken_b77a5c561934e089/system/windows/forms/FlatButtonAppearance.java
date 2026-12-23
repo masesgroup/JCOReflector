@@ -253,10 +253,9 @@ public class FlatButtonAppearance extends NetObject  {
         java.lang.Object retObjectBorderColor = null;
         try {
             retObjectBorderColor = classInstance.Get("BorderColor");
-            JCObject val = (JCObject)retObjectBorderColor;
-            return new Color(val);
+            return new Color(retObjectBorderColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBorderColor != null ? retObjectBorderColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBorderColor != null ? retObjectBorderColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -308,10 +307,9 @@ public class FlatButtonAppearance extends NetObject  {
         java.lang.Object retObjectCheckedBackColor = null;
         try {
             retObjectCheckedBackColor = classInstance.Get("CheckedBackColor");
-            JCObject val = (JCObject)retObjectCheckedBackColor;
-            return new Color(val);
+            return new Color(retObjectCheckedBackColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCheckedBackColor != null ? retObjectCheckedBackColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCheckedBackColor != null ? retObjectCheckedBackColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -360,10 +358,9 @@ public class FlatButtonAppearance extends NetObject  {
         java.lang.Object retObjectMouseDownBackColor = null;
         try {
             retObjectMouseDownBackColor = classInstance.Get("MouseDownBackColor");
-            JCObject val = (JCObject)retObjectMouseDownBackColor;
-            return new Color(val);
+            return new Color(retObjectMouseDownBackColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMouseDownBackColor != null ? retObjectMouseDownBackColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMouseDownBackColor != null ? retObjectMouseDownBackColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -412,10 +409,9 @@ public class FlatButtonAppearance extends NetObject  {
         java.lang.Object retObjectMouseOverBackColor = null;
         try {
             retObjectMouseOverBackColor = classInstance.Get("MouseOverBackColor");
-            JCObject val = (JCObject)retObjectMouseOverBackColor;
-            return new Color(val);
+            return new Color(retObjectMouseOverBackColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMouseOverBackColor != null ? retObjectMouseOverBackColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMouseOverBackColor != null ? retObjectMouseOverBackColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -346,10 +346,9 @@ public class Table extends system.windows.documents.Block  {
         java.lang.Object retObjectColumns = null;
         try {
             retObjectColumns = classInstance.Get("Columns");
-            JCObject val = (JCObject)retObjectColumns;
-            return new TableColumnCollection(val);
+            return new TableColumnCollection(retObjectColumns);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColumns != null ? retObjectColumns.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColumns != null ? retObjectColumns.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -368,10 +367,9 @@ public class Table extends system.windows.documents.Block  {
         java.lang.Object retObjectRowGroups = null;
         try {
             retObjectRowGroups = classInstance.Get("RowGroups");
-            JCObject val = (JCObject)retObjectRowGroups;
-            return new TableRowGroupCollection(val);
+            return new TableRowGroupCollection(retObjectRowGroups);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRowGroups != null ? retObjectRowGroups.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRowGroups != null ? retObjectRowGroups.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

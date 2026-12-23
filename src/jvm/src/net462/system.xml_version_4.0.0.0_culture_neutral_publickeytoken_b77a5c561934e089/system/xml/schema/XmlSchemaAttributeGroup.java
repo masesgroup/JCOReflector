@@ -228,10 +228,9 @@ public class XmlSchemaAttributeGroup extends system.xml.schema.XmlSchemaAnnotate
         java.lang.Object retObjectAnyAttribute = null;
         try {
             retObjectAnyAttribute = classInstance.Get("AnyAttribute");
-            JCObject val = (JCObject)retObjectAnyAttribute;
-            return new XmlSchemaAnyAttribute(val);
+            return new XmlSchemaAnyAttribute(retObjectAnyAttribute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAnyAttribute != null ? retObjectAnyAttribute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAnyAttribute != null ? retObjectAnyAttribute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -267,10 +266,9 @@ public class XmlSchemaAttributeGroup extends system.xml.schema.XmlSchemaAnnotate
         java.lang.Object retObjectRedefinedAttributeGroup = null;
         try {
             retObjectRedefinedAttributeGroup = classInstance.Get("RedefinedAttributeGroup");
-            JCObject val = (JCObject)retObjectRedefinedAttributeGroup;
-            return new XmlSchemaAttributeGroup(val);
+            return new XmlSchemaAttributeGroup(retObjectRedefinedAttributeGroup);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRedefinedAttributeGroup != null ? retObjectRedefinedAttributeGroup.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRedefinedAttributeGroup != null ? retObjectRedefinedAttributeGroup.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -289,10 +287,9 @@ public class XmlSchemaAttributeGroup extends system.xml.schema.XmlSchemaAnnotate
         java.lang.Object retObjectAttributes = null;
         try {
             retObjectAttributes = classInstance.Get("Attributes");
-            JCObject val = (JCObject)retObjectAttributes;
-            return new XmlSchemaObjectCollection(val);
+            return new XmlSchemaObjectCollection(retObjectAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -311,10 +308,9 @@ public class XmlSchemaAttributeGroup extends system.xml.schema.XmlSchemaAnnotate
         java.lang.Object retObjectQualifiedName = null;
         try {
             retObjectQualifiedName = classInstance.Get("QualifiedName");
-            JCObject val = (JCObject)retObjectQualifiedName;
-            return new XmlQualifiedName(val);
+            return new XmlQualifiedName(retObjectQualifiedName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectQualifiedName != null ? retObjectQualifiedName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectQualifiedName != null ? retObjectQualifiedName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -270,10 +270,9 @@ public class X509SignatureGenerator extends NetObject  {
         java.lang.Object retObjectCreateForECDsa = null;
         try {
             retObjectCreateForECDsa = classType.Invoke("CreateForECDsa", key == null ? null : key.getJCOInstance());
-            JCObject objCreateForECDsa = (JCObject)retObjectCreateForECDsa;
-            return new X509SignatureGenerator(objCreateForECDsa);
+            return new X509SignatureGenerator(retObjectCreateForECDsa);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateForECDsa != null ? retObjectCreateForECDsa.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateForECDsa != null ? retObjectCreateForECDsa.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -305,10 +304,9 @@ public class X509SignatureGenerator extends NetObject  {
         java.lang.Object retObjectCreateForRSA = null;
         try {
             retObjectCreateForRSA = classType.Invoke("CreateForRSA", key == null ? null : key.getJCOInstance(), signaturePadding == null ? null : signaturePadding.getJCOInstance());
-            JCObject objCreateForRSA = (JCObject)retObjectCreateForRSA;
-            return new X509SignatureGenerator(objCreateForRSA);
+            return new X509SignatureGenerator(retObjectCreateForRSA);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateForRSA != null ? retObjectCreateForRSA.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateForRSA != null ? retObjectCreateForRSA.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -331,10 +329,9 @@ public class X509SignatureGenerator extends NetObject  {
         java.lang.Object retObjectPublicKey = null;
         try {
             retObjectPublicKey = classInstance.Get("PublicKey");
-            JCObject val = (JCObject)retObjectPublicKey;
-            return new PublicKey(val);
+            return new PublicKey(retObjectPublicKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPublicKey != null ? retObjectPublicKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPublicKey != null ? retObjectPublicKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

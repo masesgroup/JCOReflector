@@ -194,10 +194,9 @@ public class ViewStateService extends NetObject  {
         java.lang.Object retObjectRetrieveAllViewState = null;
         try {
             retObjectRetrieveAllViewState = classInstance.Invoke("RetrieveAllViewState", modelItem == null ? null : modelItem.getJCOInstance());
-            JCObject objRetrieveAllViewState = (JCObject)retObjectRetrieveAllViewState;
-            return new Dictionary_2(objRetrieveAllViewState);
+            return new Dictionary_2(retObjectRetrieveAllViewState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRetrieveAllViewState != null ? retObjectRetrieveAllViewState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRetrieveAllViewState != null ? retObjectRetrieveAllViewState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -218,10 +217,9 @@ public class ViewStateService extends NetObject  {
         java.lang.Object retObjectRetrieveViewState = null;
         try {
             retObjectRetrieveViewState = classInstance.Invoke("RetrieveViewState", modelItem == null ? null : modelItem.getJCOInstance(), key);
-            JCObject objRetrieveViewState = (JCObject)retObjectRetrieveViewState;
-            return new NetObject(objRetrieveViewState);
+            return new NetObject(retObjectRetrieveViewState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRetrieveViewState != null ? retObjectRetrieveViewState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRetrieveViewState != null ? retObjectRetrieveViewState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

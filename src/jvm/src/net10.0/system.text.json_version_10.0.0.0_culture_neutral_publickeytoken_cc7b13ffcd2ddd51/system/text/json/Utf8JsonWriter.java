@@ -46,7 +46,6 @@ import system.threading.tasks.Task;
 import system.threading.CancellationToken;
 import system.threading.tasks.ValueTask;
 import system.text.json.JsonEncodedText;
-import system.Single;
 import system.Decimal;
 import system.UInt32;
 import system.UInt64;
@@ -246,10 +245,9 @@ public class Utf8JsonWriter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectFlushAsync = null;
         try {
             retObjectFlushAsync = classInstance.Invoke("FlushAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objFlushAsync = (JCObject)retObjectFlushAsync;
-            return new Task(objFlushAsync);
+            return new Task(retObjectFlushAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlushAsync != null ? retObjectFlushAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlushAsync != null ? retObjectFlushAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -274,10 +272,9 @@ public class Utf8JsonWriter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectDisposeAsync = null;
         try {
             retObjectDisposeAsync = classInstance.Invoke("DisposeAsync");
-            JCObject objDisposeAsync = (JCObject)retObjectDisposeAsync;
-            return new ValueTask(objDisposeAsync);
+            return new ValueTask(retObjectDisposeAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisposeAsync != null ? retObjectDisposeAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisposeAsync != null ? retObjectDisposeAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -746,7 +743,7 @@ public class Utf8JsonWriter extends NetObject implements AutoCloseable {
      * Invokes the .NET member WriteNumber.
      *
      * @param propertyName the argument of type {@code java.lang.String}
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentException if the .NET member raises it
      * @throws system.ArgumentOutOfRangeException if the .NET member raises it
@@ -761,11 +758,11 @@ public class Utf8JsonWriter extends NetObject implements AutoCloseable {
      * @throws system.OutOfMemoryException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.Utf8JsonWriter.WriteNumber" target="_top">.NET documentation</a>
      */
-    public void WriteNumber(java.lang.String propertyName, Single value) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.RankException, system.ArrayTypeMismatchException, system.ArgumentNullException, system.IndexOutOfRangeException, system.OutOfMemoryException {
+    public void WriteNumber(java.lang.String propertyName, float value) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.RankException, system.ArrayTypeMismatchException, system.ArgumentNullException, system.IndexOutOfRangeException, system.OutOfMemoryException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("WriteNumber", propertyName, value == null ? null : value.getJCOInstance());
+            classInstance.Invoke("WriteNumber", propertyName, value);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -947,7 +944,7 @@ public class Utf8JsonWriter extends NetObject implements AutoCloseable {
      * Invokes the .NET member WriteNumber.
      *
      * @param propertyName the argument of type {@code JsonEncodedText}
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.NotSupportedException if the .NET member raises it
      * @throws system.PlatformNotSupportedException if the .NET member raises it
@@ -962,11 +959,11 @@ public class Utf8JsonWriter extends NetObject implements AutoCloseable {
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.Utf8JsonWriter.WriteNumber" target="_top">.NET documentation</a>
      */
-    public void WriteNumber(JsonEncodedText propertyName, Single value) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArgumentNullException, system.ArgumentException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ObjectDisposedException, system.InvalidOperationException, system.OutOfMemoryException, system.ArrayTypeMismatchException, system.IndexOutOfRangeException {
+    public void WriteNumber(JsonEncodedText propertyName, float value) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArgumentNullException, system.ArgumentException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ObjectDisposedException, system.InvalidOperationException, system.OutOfMemoryException, system.ArrayTypeMismatchException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("WriteNumber", propertyName == null ? null : propertyName.getJCOInstance(), value == null ? null : value.getJCOInstance());
+            classInstance.Invoke("WriteNumber", propertyName == null ? null : propertyName.getJCOInstance(), value);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1136,7 +1133,7 @@ public class Utf8JsonWriter extends NetObject implements AutoCloseable {
     /**
      * Invokes the .NET member WriteNumberValue.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.NotSupportedException if the .NET member raises it
      * @throws system.PlatformNotSupportedException if the .NET member raises it
@@ -1151,11 +1148,11 @@ public class Utf8JsonWriter extends NetObject implements AutoCloseable {
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Text.Json.Utf8JsonWriter.WriteNumberValue" target="_top">.NET documentation</a>
      */
-    public void WriteNumberValue(Single value) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArgumentNullException, system.ArgumentException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ObjectDisposedException, system.InvalidOperationException, system.OutOfMemoryException, system.ArrayTypeMismatchException, system.IndexOutOfRangeException {
+    public void WriteNumberValue(float value) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArgumentNullException, system.ArgumentException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ObjectDisposedException, system.InvalidOperationException, system.OutOfMemoryException, system.ArrayTypeMismatchException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("WriteNumberValue", value == null ? null : value.getJCOInstance());
+            classInstance.Invoke("WriteNumberValue", value);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2124,10 +2121,9 @@ public class Utf8JsonWriter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectOptions = null;
         try {
             retObjectOptions = classInstance.Get("Options");
-            JCObject val = (JCObject)retObjectOptions;
-            return new JsonWriterOptions(val);
+            return new JsonWriterOptions(retObjectOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOptions != null ? retObjectOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOptions != null ? retObjectOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

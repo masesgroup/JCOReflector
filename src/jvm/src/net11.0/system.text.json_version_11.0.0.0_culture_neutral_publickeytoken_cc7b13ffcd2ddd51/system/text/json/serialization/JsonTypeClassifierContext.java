@@ -178,10 +178,9 @@ public class JsonTypeClassifierContext extends NetObject  {
         java.lang.Object retObjectDerivedTypes = null;
         try {
             retObjectDerivedTypes = classInstance.Get("DerivedTypes");
-            JCObject val = (JCObject)retObjectDerivedTypes;
-            return new IReadOnlyList_1Implementation(val);
+            return new IReadOnlyList_1Implementation(retObjectDerivedTypes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDerivedTypes != null ? retObjectDerivedTypes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDerivedTypes != null ? retObjectDerivedTypes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -200,10 +199,9 @@ public class JsonTypeClassifierContext extends NetObject  {
         java.lang.Object retObjectUnionCases = null;
         try {
             retObjectUnionCases = classInstance.Get("UnionCases");
-            JCObject val = (JCObject)retObjectUnionCases;
-            return new IReadOnlyList_1Implementation(val);
+            return new IReadOnlyList_1Implementation(retObjectUnionCases);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnionCases != null ? retObjectUnionCases.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnionCases != null ? retObjectUnionCases.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -243,10 +241,9 @@ public class JsonTypeClassifierContext extends NetObject  {
         java.lang.Object retObjectKind = null;
         try {
             retObjectKind = classInstance.Get("Kind");
-            JCObject val = (JCObject)retObjectKind;
-            return new JsonTypeClassifierKind(val);
+            return new JsonTypeClassifierKind(retObjectKind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKind != null ? retObjectKind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKind != null ? retObjectKind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -265,10 +262,9 @@ public class JsonTypeClassifierContext extends NetObject  {
         java.lang.Object retObjectDeclaringType = null;
         try {
             retObjectDeclaringType = classInstance.Get("DeclaringType");
-            JCObject val = (JCObject)retObjectDeclaringType;
-            return new NetType(val);
+            return new NetType(retObjectDeclaringType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeclaringType != null ? retObjectDeclaringType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeclaringType != null ? retObjectDeclaringType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

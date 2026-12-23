@@ -187,10 +187,9 @@ public class WindowsFormsDesignerOptionService extends system.componentmodel.des
         java.lang.Object retObjectCompatibilityOptions = null;
         try {
             retObjectCompatibilityOptions = classInstance.Get("CompatibilityOptions");
-            JCObject val = (JCObject)retObjectCompatibilityOptions;
-            return new DesignerOptions(val);
+            return new DesignerOptions(retObjectCompatibilityOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompatibilityOptions != null ? retObjectCompatibilityOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompatibilityOptions != null ? retObjectCompatibilityOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -197,10 +197,9 @@ public class EventHandlerService extends NetObject  {
         java.lang.Object retObjectGetHandler = null;
         try {
             retObjectGetHandler = classInstance.Invoke("GetHandler", handlerType == null ? null : handlerType.getJCOInstance());
-            JCObject objGetHandler = (JCObject)retObjectGetHandler;
-            return new NetObject(objGetHandler);
+            return new NetObject(retObjectGetHandler);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetHandler != null ? retObjectGetHandler.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetHandler != null ? retObjectGetHandler.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -271,10 +270,9 @@ public class EventHandlerService extends NetObject  {
         java.lang.Object retObjectFocusWindow = null;
         try {
             retObjectFocusWindow = classInstance.Get("FocusWindow");
-            JCObject val = (JCObject)retObjectFocusWindow;
-            return new Control(val);
+            return new Control(retObjectFocusWindow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFocusWindow != null ? retObjectFocusWindow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFocusWindow != null ? retObjectFocusWindow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

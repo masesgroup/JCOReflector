@@ -193,10 +193,9 @@ public class PropertyValueChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectOldValue = null;
         try {
             retObjectOldValue = classInstance.Get("OldValue");
-            JCObject val = (JCObject)retObjectOldValue;
-            return new NetObject(val);
+            return new NetObject(retObjectOldValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOldValue != null ? retObjectOldValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOldValue != null ? retObjectOldValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -215,10 +214,9 @@ public class PropertyValueChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectChangedItem = null;
         try {
             retObjectChangedItem = classInstance.Get("ChangedItem");
-            JCObject val = (JCObject)retObjectChangedItem;
-            return new GridItem(val);
+            return new GridItem(retObjectChangedItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChangedItem != null ? retObjectChangedItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChangedItem != null ? retObjectChangedItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

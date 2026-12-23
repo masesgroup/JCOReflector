@@ -374,10 +374,9 @@ public class PerformanceCounterInstaller extends system.configuration.install.Co
         java.lang.Object retObjectUninstallAction = null;
         try {
             retObjectUninstallAction = classInstance.Get("UninstallAction");
-            JCObject val = (JCObject)retObjectUninstallAction;
-            return new UninstallAction(val);
+            return new UninstallAction(retObjectUninstallAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUninstallAction != null ? retObjectUninstallAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUninstallAction != null ? retObjectUninstallAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -427,10 +426,9 @@ public class PerformanceCounterInstaller extends system.configuration.install.Co
         java.lang.Object retObjectCounters = null;
         try {
             retObjectCounters = classInstance.Get("Counters");
-            JCObject val = (JCObject)retObjectCounters;
-            return new CounterCreationDataCollection(val);
+            return new CounterCreationDataCollection(retObjectCounters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCounters != null ? retObjectCounters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCounters != null ? retObjectCounters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -449,10 +447,9 @@ public class PerformanceCounterInstaller extends system.configuration.install.Co
         java.lang.Object retObjectCategoryType = null;
         try {
             retObjectCategoryType = classInstance.Get("CategoryType");
-            JCObject val = (JCObject)retObjectCategoryType;
-            return new PerformanceCounterCategoryType(val);
+            return new PerformanceCounterCategoryType(retObjectCategoryType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCategoryType != null ? retObjectCategoryType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCategoryType != null ? retObjectCategoryType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

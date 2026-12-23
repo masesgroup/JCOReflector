@@ -298,10 +298,9 @@ public class DoubleAnimation extends system.windows.media.animation.DoubleAnimat
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new DoubleAnimation(objClone);
+            return new DoubleAnimation(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -442,10 +441,9 @@ public class DoubleAnimation extends system.windows.media.animation.DoubleAnimat
         java.lang.Object retObjectBy = null;
         try {
             retObjectBy = classInstance.Get("By");
-            JCObject val = (JCObject)retObjectBy;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectBy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBy != null ? retObjectBy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBy != null ? retObjectBy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -498,10 +496,9 @@ public class DoubleAnimation extends system.windows.media.animation.DoubleAnimat
         java.lang.Object retObjectFrom = null;
         try {
             retObjectFrom = classInstance.Get("From");
-            JCObject val = (JCObject)retObjectFrom;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectFrom);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFrom != null ? retObjectFrom.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFrom != null ? retObjectFrom.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -554,10 +551,9 @@ public class DoubleAnimation extends system.windows.media.animation.DoubleAnimat
         java.lang.Object retObjectTo = null;
         try {
             retObjectTo = classInstance.Get("To");
-            JCObject val = (JCObject)retObjectTo;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectTo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTo != null ? retObjectTo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTo != null ? retObjectTo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -610,10 +606,9 @@ public class DoubleAnimation extends system.windows.media.animation.DoubleAnimat
         java.lang.Object retObjectEasingFunction = null;
         try {
             retObjectEasingFunction = classInstance.Get("EasingFunction");
-            JCObject val = (JCObject)retObjectEasingFunction;
-            return new IEasingFunctionImplementation(val);
+            return new IEasingFunctionImplementation(retObjectEasingFunction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEasingFunction != null ? retObjectEasingFunction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEasingFunction != null ? retObjectEasingFunction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

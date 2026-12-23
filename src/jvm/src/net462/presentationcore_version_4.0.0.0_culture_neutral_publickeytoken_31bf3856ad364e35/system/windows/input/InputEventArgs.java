@@ -240,10 +240,9 @@ public class InputEventArgs extends system.windows.RoutedEventArgs  {
         java.lang.Object retObjectDevice = null;
         try {
             retObjectDevice = classInstance.Get("Device");
-            JCObject val = (JCObject)retObjectDevice;
-            return new InputDevice(val);
+            return new InputDevice(retObjectDevice);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDevice != null ? retObjectDevice.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDevice != null ? retObjectDevice.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

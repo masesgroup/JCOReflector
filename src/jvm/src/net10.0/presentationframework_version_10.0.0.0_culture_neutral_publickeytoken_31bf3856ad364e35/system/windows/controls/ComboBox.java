@@ -622,10 +622,9 @@ public class ComboBox extends system.windows.controls.primitives.Selector  {
         java.lang.Object retObjectSelectionBoxItem = null;
         try {
             retObjectSelectionBoxItem = classInstance.Get("SelectionBoxItem");
-            JCObject val = (JCObject)retObjectSelectionBoxItem;
-            return new NetObject(val);
+            return new NetObject(retObjectSelectionBoxItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectionBoxItem != null ? retObjectSelectionBoxItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectionBoxItem != null ? retObjectSelectionBoxItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -788,10 +787,9 @@ public class ComboBox extends system.windows.controls.primitives.Selector  {
         java.lang.Object retObjectSelectionBoxItemTemplate = null;
         try {
             retObjectSelectionBoxItemTemplate = classInstance.Get("SelectionBoxItemTemplate");
-            JCObject val = (JCObject)retObjectSelectionBoxItemTemplate;
-            return new DataTemplate(val);
+            return new DataTemplate(retObjectSelectionBoxItemTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectionBoxItemTemplate != null ? retObjectSelectionBoxItemTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectionBoxItemTemplate != null ? retObjectSelectionBoxItemTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

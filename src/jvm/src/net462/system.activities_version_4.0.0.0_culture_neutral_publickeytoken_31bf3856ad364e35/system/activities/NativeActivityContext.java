@@ -336,10 +336,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleAction = null;
         try {
             retObjectScheduleAction = classInstance.Invoke("ScheduleAction", activityAction == null ? null : activityAction.getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleAction = (JCObject)retObjectScheduleAction;
-            return new ActivityInstance(objScheduleAction);
+            return new ActivityInstance(retObjectScheduleAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -375,10 +374,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleAction = null;
         try {
             retObjectScheduleAction = classInstance.Invoke("ScheduleAction", activityAction == null ? null : activityAction.getJCOInstance(), argument == null ? null : ((IJCOBridgeReflected)argument).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleAction = (JCObject)retObjectScheduleAction;
-            return new ActivityInstance(objScheduleAction);
+            return new ActivityInstance(retObjectScheduleAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -444,10 +442,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleAction = null;
         try {
             retObjectScheduleAction = classInstance.Invoke("ScheduleAction", activityAction == null ? null : activityAction.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), argument3 == null ? null : ((IJCOBridgeReflected)argument3).getJCOInstance(), argument4 == null ? null : ((IJCOBridgeReflected)argument4).getJCOInstance(), argument5 == null ? null : ((IJCOBridgeReflected)argument5).getJCOInstance(), argument6 == null ? null : ((IJCOBridgeReflected)argument6).getJCOInstance(), argument7 == null ? null : ((IJCOBridgeReflected)argument7).getJCOInstance(), argument8 == null ? null : ((IJCOBridgeReflected)argument8).getJCOInstance(), argument9 == null ? null : ((IJCOBridgeReflected)argument9).getJCOInstance(), argument10 == null ? null : ((IJCOBridgeReflected)argument10).getJCOInstance(), argument11 == null ? null : ((IJCOBridgeReflected)argument11).getJCOInstance(), argument12 == null ? null : ((IJCOBridgeReflected)argument12).getJCOInstance(), argument13 == null ? null : ((IJCOBridgeReflected)argument13).getJCOInstance(), argument14 == null ? null : ((IJCOBridgeReflected)argument14).getJCOInstance(), argument15 == null ? null : ((IJCOBridgeReflected)argument15).getJCOInstance(), argument16 == null ? null : ((IJCOBridgeReflected)argument16).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleAction = (JCObject)retObjectScheduleAction;
-            return new ActivityInstance(objScheduleAction);
+            return new ActivityInstance(retObjectScheduleAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -511,10 +508,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleAction = null;
         try {
             retObjectScheduleAction = classInstance.Invoke("ScheduleAction", activityAction == null ? null : activityAction.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), argument3 == null ? null : ((IJCOBridgeReflected)argument3).getJCOInstance(), argument4 == null ? null : ((IJCOBridgeReflected)argument4).getJCOInstance(), argument5 == null ? null : ((IJCOBridgeReflected)argument5).getJCOInstance(), argument6 == null ? null : ((IJCOBridgeReflected)argument6).getJCOInstance(), argument7 == null ? null : ((IJCOBridgeReflected)argument7).getJCOInstance(), argument8 == null ? null : ((IJCOBridgeReflected)argument8).getJCOInstance(), argument9 == null ? null : ((IJCOBridgeReflected)argument9).getJCOInstance(), argument10 == null ? null : ((IJCOBridgeReflected)argument10).getJCOInstance(), argument11 == null ? null : ((IJCOBridgeReflected)argument11).getJCOInstance(), argument12 == null ? null : ((IJCOBridgeReflected)argument12).getJCOInstance(), argument13 == null ? null : ((IJCOBridgeReflected)argument13).getJCOInstance(), argument14 == null ? null : ((IJCOBridgeReflected)argument14).getJCOInstance(), argument15 == null ? null : ((IJCOBridgeReflected)argument15).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleAction = (JCObject)retObjectScheduleAction;
-            return new ActivityInstance(objScheduleAction);
+            return new ActivityInstance(retObjectScheduleAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -576,10 +572,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleAction = null;
         try {
             retObjectScheduleAction = classInstance.Invoke("ScheduleAction", activityAction == null ? null : activityAction.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), argument3 == null ? null : ((IJCOBridgeReflected)argument3).getJCOInstance(), argument4 == null ? null : ((IJCOBridgeReflected)argument4).getJCOInstance(), argument5 == null ? null : ((IJCOBridgeReflected)argument5).getJCOInstance(), argument6 == null ? null : ((IJCOBridgeReflected)argument6).getJCOInstance(), argument7 == null ? null : ((IJCOBridgeReflected)argument7).getJCOInstance(), argument8 == null ? null : ((IJCOBridgeReflected)argument8).getJCOInstance(), argument9 == null ? null : ((IJCOBridgeReflected)argument9).getJCOInstance(), argument10 == null ? null : ((IJCOBridgeReflected)argument10).getJCOInstance(), argument11 == null ? null : ((IJCOBridgeReflected)argument11).getJCOInstance(), argument12 == null ? null : ((IJCOBridgeReflected)argument12).getJCOInstance(), argument13 == null ? null : ((IJCOBridgeReflected)argument13).getJCOInstance(), argument14 == null ? null : ((IJCOBridgeReflected)argument14).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleAction = (JCObject)retObjectScheduleAction;
-            return new ActivityInstance(objScheduleAction);
+            return new ActivityInstance(retObjectScheduleAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -639,10 +634,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleAction = null;
         try {
             retObjectScheduleAction = classInstance.Invoke("ScheduleAction", activityAction == null ? null : activityAction.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), argument3 == null ? null : ((IJCOBridgeReflected)argument3).getJCOInstance(), argument4 == null ? null : ((IJCOBridgeReflected)argument4).getJCOInstance(), argument5 == null ? null : ((IJCOBridgeReflected)argument5).getJCOInstance(), argument6 == null ? null : ((IJCOBridgeReflected)argument6).getJCOInstance(), argument7 == null ? null : ((IJCOBridgeReflected)argument7).getJCOInstance(), argument8 == null ? null : ((IJCOBridgeReflected)argument8).getJCOInstance(), argument9 == null ? null : ((IJCOBridgeReflected)argument9).getJCOInstance(), argument10 == null ? null : ((IJCOBridgeReflected)argument10).getJCOInstance(), argument11 == null ? null : ((IJCOBridgeReflected)argument11).getJCOInstance(), argument12 == null ? null : ((IJCOBridgeReflected)argument12).getJCOInstance(), argument13 == null ? null : ((IJCOBridgeReflected)argument13).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleAction = (JCObject)retObjectScheduleAction;
-            return new ActivityInstance(objScheduleAction);
+            return new ActivityInstance(retObjectScheduleAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -700,10 +694,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleAction = null;
         try {
             retObjectScheduleAction = classInstance.Invoke("ScheduleAction", activityAction == null ? null : activityAction.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), argument3 == null ? null : ((IJCOBridgeReflected)argument3).getJCOInstance(), argument4 == null ? null : ((IJCOBridgeReflected)argument4).getJCOInstance(), argument5 == null ? null : ((IJCOBridgeReflected)argument5).getJCOInstance(), argument6 == null ? null : ((IJCOBridgeReflected)argument6).getJCOInstance(), argument7 == null ? null : ((IJCOBridgeReflected)argument7).getJCOInstance(), argument8 == null ? null : ((IJCOBridgeReflected)argument8).getJCOInstance(), argument9 == null ? null : ((IJCOBridgeReflected)argument9).getJCOInstance(), argument10 == null ? null : ((IJCOBridgeReflected)argument10).getJCOInstance(), argument11 == null ? null : ((IJCOBridgeReflected)argument11).getJCOInstance(), argument12 == null ? null : ((IJCOBridgeReflected)argument12).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleAction = (JCObject)retObjectScheduleAction;
-            return new ActivityInstance(objScheduleAction);
+            return new ActivityInstance(retObjectScheduleAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -759,10 +752,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleAction = null;
         try {
             retObjectScheduleAction = classInstance.Invoke("ScheduleAction", activityAction == null ? null : activityAction.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), argument3 == null ? null : ((IJCOBridgeReflected)argument3).getJCOInstance(), argument4 == null ? null : ((IJCOBridgeReflected)argument4).getJCOInstance(), argument5 == null ? null : ((IJCOBridgeReflected)argument5).getJCOInstance(), argument6 == null ? null : ((IJCOBridgeReflected)argument6).getJCOInstance(), argument7 == null ? null : ((IJCOBridgeReflected)argument7).getJCOInstance(), argument8 == null ? null : ((IJCOBridgeReflected)argument8).getJCOInstance(), argument9 == null ? null : ((IJCOBridgeReflected)argument9).getJCOInstance(), argument10 == null ? null : ((IJCOBridgeReflected)argument10).getJCOInstance(), argument11 == null ? null : ((IJCOBridgeReflected)argument11).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleAction = (JCObject)retObjectScheduleAction;
-            return new ActivityInstance(objScheduleAction);
+            return new ActivityInstance(retObjectScheduleAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -816,10 +808,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleAction = null;
         try {
             retObjectScheduleAction = classInstance.Invoke("ScheduleAction", activityAction == null ? null : activityAction.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), argument3 == null ? null : ((IJCOBridgeReflected)argument3).getJCOInstance(), argument4 == null ? null : ((IJCOBridgeReflected)argument4).getJCOInstance(), argument5 == null ? null : ((IJCOBridgeReflected)argument5).getJCOInstance(), argument6 == null ? null : ((IJCOBridgeReflected)argument6).getJCOInstance(), argument7 == null ? null : ((IJCOBridgeReflected)argument7).getJCOInstance(), argument8 == null ? null : ((IJCOBridgeReflected)argument8).getJCOInstance(), argument9 == null ? null : ((IJCOBridgeReflected)argument9).getJCOInstance(), argument10 == null ? null : ((IJCOBridgeReflected)argument10).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleAction = (JCObject)retObjectScheduleAction;
-            return new ActivityInstance(objScheduleAction);
+            return new ActivityInstance(retObjectScheduleAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -871,10 +862,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleAction = null;
         try {
             retObjectScheduleAction = classInstance.Invoke("ScheduleAction", activityAction == null ? null : activityAction.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), argument3 == null ? null : ((IJCOBridgeReflected)argument3).getJCOInstance(), argument4 == null ? null : ((IJCOBridgeReflected)argument4).getJCOInstance(), argument5 == null ? null : ((IJCOBridgeReflected)argument5).getJCOInstance(), argument6 == null ? null : ((IJCOBridgeReflected)argument6).getJCOInstance(), argument7 == null ? null : ((IJCOBridgeReflected)argument7).getJCOInstance(), argument8 == null ? null : ((IJCOBridgeReflected)argument8).getJCOInstance(), argument9 == null ? null : ((IJCOBridgeReflected)argument9).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleAction = (JCObject)retObjectScheduleAction;
-            return new ActivityInstance(objScheduleAction);
+            return new ActivityInstance(retObjectScheduleAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -924,10 +914,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleAction = null;
         try {
             retObjectScheduleAction = classInstance.Invoke("ScheduleAction", activityAction == null ? null : activityAction.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), argument3 == null ? null : ((IJCOBridgeReflected)argument3).getJCOInstance(), argument4 == null ? null : ((IJCOBridgeReflected)argument4).getJCOInstance(), argument5 == null ? null : ((IJCOBridgeReflected)argument5).getJCOInstance(), argument6 == null ? null : ((IJCOBridgeReflected)argument6).getJCOInstance(), argument7 == null ? null : ((IJCOBridgeReflected)argument7).getJCOInstance(), argument8 == null ? null : ((IJCOBridgeReflected)argument8).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleAction = (JCObject)retObjectScheduleAction;
-            return new ActivityInstance(objScheduleAction);
+            return new ActivityInstance(retObjectScheduleAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -975,10 +964,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleAction = null;
         try {
             retObjectScheduleAction = classInstance.Invoke("ScheduleAction", activityAction == null ? null : activityAction.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), argument3 == null ? null : ((IJCOBridgeReflected)argument3).getJCOInstance(), argument4 == null ? null : ((IJCOBridgeReflected)argument4).getJCOInstance(), argument5 == null ? null : ((IJCOBridgeReflected)argument5).getJCOInstance(), argument6 == null ? null : ((IJCOBridgeReflected)argument6).getJCOInstance(), argument7 == null ? null : ((IJCOBridgeReflected)argument7).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleAction = (JCObject)retObjectScheduleAction;
-            return new ActivityInstance(objScheduleAction);
+            return new ActivityInstance(retObjectScheduleAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1024,10 +1012,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleAction = null;
         try {
             retObjectScheduleAction = classInstance.Invoke("ScheduleAction", activityAction == null ? null : activityAction.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), argument3 == null ? null : ((IJCOBridgeReflected)argument3).getJCOInstance(), argument4 == null ? null : ((IJCOBridgeReflected)argument4).getJCOInstance(), argument5 == null ? null : ((IJCOBridgeReflected)argument5).getJCOInstance(), argument6 == null ? null : ((IJCOBridgeReflected)argument6).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleAction = (JCObject)retObjectScheduleAction;
-            return new ActivityInstance(objScheduleAction);
+            return new ActivityInstance(retObjectScheduleAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1071,10 +1058,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleAction = null;
         try {
             retObjectScheduleAction = classInstance.Invoke("ScheduleAction", activityAction == null ? null : activityAction.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), argument3 == null ? null : ((IJCOBridgeReflected)argument3).getJCOInstance(), argument4 == null ? null : ((IJCOBridgeReflected)argument4).getJCOInstance(), argument5 == null ? null : ((IJCOBridgeReflected)argument5).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleAction = (JCObject)retObjectScheduleAction;
-            return new ActivityInstance(objScheduleAction);
+            return new ActivityInstance(retObjectScheduleAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1116,10 +1102,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleAction = null;
         try {
             retObjectScheduleAction = classInstance.Invoke("ScheduleAction", activityAction == null ? null : activityAction.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), argument3 == null ? null : ((IJCOBridgeReflected)argument3).getJCOInstance(), argument4 == null ? null : ((IJCOBridgeReflected)argument4).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleAction = (JCObject)retObjectScheduleAction;
-            return new ActivityInstance(objScheduleAction);
+            return new ActivityInstance(retObjectScheduleAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1159,10 +1144,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleAction = null;
         try {
             retObjectScheduleAction = classInstance.Invoke("ScheduleAction", activityAction == null ? null : activityAction.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), argument3 == null ? null : ((IJCOBridgeReflected)argument3).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleAction = (JCObject)retObjectScheduleAction;
-            return new ActivityInstance(objScheduleAction);
+            return new ActivityInstance(retObjectScheduleAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1200,10 +1184,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleAction = null;
         try {
             retObjectScheduleAction = classInstance.Invoke("ScheduleAction", activityAction == null ? null : activityAction.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleAction = (JCObject)retObjectScheduleAction;
-            return new ActivityInstance(objScheduleAction);
+            return new ActivityInstance(retObjectScheduleAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleAction != null ? retObjectScheduleAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1236,10 +1219,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleActivity = null;
         try {
             retObjectScheduleActivity = classInstance.Invoke("ScheduleActivity", activity == null ? null : activity.getJCOInstance());
-            JCObject objScheduleActivity = (JCObject)retObjectScheduleActivity;
-            return new ActivityInstance(objScheduleActivity);
+            return new ActivityInstance(retObjectScheduleActivity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleActivity != null ? retObjectScheduleActivity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleActivity != null ? retObjectScheduleActivity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1273,10 +1255,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleActivity = null;
         try {
             retObjectScheduleActivity = classInstance.Invoke("ScheduleActivity", activity == null ? null : activity.getJCOInstance(), onCompleted);
-            JCObject objScheduleActivity = (JCObject)retObjectScheduleActivity;
-            return new ActivityInstance(objScheduleActivity);
+            return new ActivityInstance(retObjectScheduleActivity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleActivity != null ? retObjectScheduleActivity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleActivity != null ? retObjectScheduleActivity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1309,10 +1290,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleActivity = null;
         try {
             retObjectScheduleActivity = classInstance.Invoke("ScheduleActivity", activity == null ? null : activity.getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleActivity = (JCObject)retObjectScheduleActivity;
-            return new ActivityInstance(objScheduleActivity);
+            return new ActivityInstance(retObjectScheduleActivity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleActivity != null ? retObjectScheduleActivity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleActivity != null ? retObjectScheduleActivity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1346,10 +1326,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleActivity = null;
         try {
             retObjectScheduleActivity = classInstance.Invoke("ScheduleActivity", activity == null ? null : activity.getJCOInstance(), onFaulted);
-            JCObject objScheduleActivity = (JCObject)retObjectScheduleActivity;
-            return new ActivityInstance(objScheduleActivity);
+            return new ActivityInstance(retObjectScheduleActivity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleActivity != null ? retObjectScheduleActivity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleActivity != null ? retObjectScheduleActivity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1383,10 +1362,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleActivity = null;
         try {
             retObjectScheduleActivity = classInstance.Invoke("ScheduleActivity", activity == null ? null : activity.getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleActivity = (JCObject)retObjectScheduleActivity;
-            return new ActivityInstance(objScheduleActivity);
+            return new ActivityInstance(retObjectScheduleActivity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleActivity != null ? retObjectScheduleActivity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleActivity != null ? retObjectScheduleActivity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1422,10 +1400,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleDelegate = null;
         try {
             retObjectScheduleDelegate = classInstance.Invoke("ScheduleDelegate", activityDelegate == null ? null : activityDelegate.getJCOInstance(), inputParameters == null ? null : inputParameters.getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleDelegate = (JCObject)retObjectScheduleDelegate;
-            return new ActivityInstance(objScheduleDelegate);
+            return new ActivityInstance(retObjectScheduleDelegate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleDelegate != null ? retObjectScheduleDelegate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleDelegate != null ? retObjectScheduleDelegate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1462,10 +1439,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleFunc = null;
         try {
             retObjectScheduleFunc = classInstance.Invoke("ScheduleFunc", activityFunc == null ? null : activityFunc.getJCOInstance(), argument == null ? null : ((IJCOBridgeReflected)argument).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleFunc = (JCObject)retObjectScheduleFunc;
-            return new ActivityInstance(objScheduleFunc);
+            return new ActivityInstance(retObjectScheduleFunc);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1532,10 +1508,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleFunc = null;
         try {
             retObjectScheduleFunc = classInstance.Invoke("ScheduleFunc", activityFunc == null ? null : activityFunc.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), argument3 == null ? null : ((IJCOBridgeReflected)argument3).getJCOInstance(), argument4 == null ? null : ((IJCOBridgeReflected)argument4).getJCOInstance(), argument5 == null ? null : ((IJCOBridgeReflected)argument5).getJCOInstance(), argument6 == null ? null : ((IJCOBridgeReflected)argument6).getJCOInstance(), argument7 == null ? null : ((IJCOBridgeReflected)argument7).getJCOInstance(), argument8 == null ? null : ((IJCOBridgeReflected)argument8).getJCOInstance(), argument9 == null ? null : ((IJCOBridgeReflected)argument9).getJCOInstance(), argument10 == null ? null : ((IJCOBridgeReflected)argument10).getJCOInstance(), argument11 == null ? null : ((IJCOBridgeReflected)argument11).getJCOInstance(), argument12 == null ? null : ((IJCOBridgeReflected)argument12).getJCOInstance(), argument13 == null ? null : ((IJCOBridgeReflected)argument13).getJCOInstance(), argument14 == null ? null : ((IJCOBridgeReflected)argument14).getJCOInstance(), argument15 == null ? null : ((IJCOBridgeReflected)argument15).getJCOInstance(), argument16 == null ? null : ((IJCOBridgeReflected)argument16).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleFunc = (JCObject)retObjectScheduleFunc;
-            return new ActivityInstance(objScheduleFunc);
+            return new ActivityInstance(retObjectScheduleFunc);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1600,10 +1575,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleFunc = null;
         try {
             retObjectScheduleFunc = classInstance.Invoke("ScheduleFunc", activityFunc == null ? null : activityFunc.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), argument3 == null ? null : ((IJCOBridgeReflected)argument3).getJCOInstance(), argument4 == null ? null : ((IJCOBridgeReflected)argument4).getJCOInstance(), argument5 == null ? null : ((IJCOBridgeReflected)argument5).getJCOInstance(), argument6 == null ? null : ((IJCOBridgeReflected)argument6).getJCOInstance(), argument7 == null ? null : ((IJCOBridgeReflected)argument7).getJCOInstance(), argument8 == null ? null : ((IJCOBridgeReflected)argument8).getJCOInstance(), argument9 == null ? null : ((IJCOBridgeReflected)argument9).getJCOInstance(), argument10 == null ? null : ((IJCOBridgeReflected)argument10).getJCOInstance(), argument11 == null ? null : ((IJCOBridgeReflected)argument11).getJCOInstance(), argument12 == null ? null : ((IJCOBridgeReflected)argument12).getJCOInstance(), argument13 == null ? null : ((IJCOBridgeReflected)argument13).getJCOInstance(), argument14 == null ? null : ((IJCOBridgeReflected)argument14).getJCOInstance(), argument15 == null ? null : ((IJCOBridgeReflected)argument15).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleFunc = (JCObject)retObjectScheduleFunc;
-            return new ActivityInstance(objScheduleFunc);
+            return new ActivityInstance(retObjectScheduleFunc);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1666,10 +1640,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleFunc = null;
         try {
             retObjectScheduleFunc = classInstance.Invoke("ScheduleFunc", activityFunc == null ? null : activityFunc.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), argument3 == null ? null : ((IJCOBridgeReflected)argument3).getJCOInstance(), argument4 == null ? null : ((IJCOBridgeReflected)argument4).getJCOInstance(), argument5 == null ? null : ((IJCOBridgeReflected)argument5).getJCOInstance(), argument6 == null ? null : ((IJCOBridgeReflected)argument6).getJCOInstance(), argument7 == null ? null : ((IJCOBridgeReflected)argument7).getJCOInstance(), argument8 == null ? null : ((IJCOBridgeReflected)argument8).getJCOInstance(), argument9 == null ? null : ((IJCOBridgeReflected)argument9).getJCOInstance(), argument10 == null ? null : ((IJCOBridgeReflected)argument10).getJCOInstance(), argument11 == null ? null : ((IJCOBridgeReflected)argument11).getJCOInstance(), argument12 == null ? null : ((IJCOBridgeReflected)argument12).getJCOInstance(), argument13 == null ? null : ((IJCOBridgeReflected)argument13).getJCOInstance(), argument14 == null ? null : ((IJCOBridgeReflected)argument14).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleFunc = (JCObject)retObjectScheduleFunc;
-            return new ActivityInstance(objScheduleFunc);
+            return new ActivityInstance(retObjectScheduleFunc);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1730,10 +1703,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleFunc = null;
         try {
             retObjectScheduleFunc = classInstance.Invoke("ScheduleFunc", activityFunc == null ? null : activityFunc.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), argument3 == null ? null : ((IJCOBridgeReflected)argument3).getJCOInstance(), argument4 == null ? null : ((IJCOBridgeReflected)argument4).getJCOInstance(), argument5 == null ? null : ((IJCOBridgeReflected)argument5).getJCOInstance(), argument6 == null ? null : ((IJCOBridgeReflected)argument6).getJCOInstance(), argument7 == null ? null : ((IJCOBridgeReflected)argument7).getJCOInstance(), argument8 == null ? null : ((IJCOBridgeReflected)argument8).getJCOInstance(), argument9 == null ? null : ((IJCOBridgeReflected)argument9).getJCOInstance(), argument10 == null ? null : ((IJCOBridgeReflected)argument10).getJCOInstance(), argument11 == null ? null : ((IJCOBridgeReflected)argument11).getJCOInstance(), argument12 == null ? null : ((IJCOBridgeReflected)argument12).getJCOInstance(), argument13 == null ? null : ((IJCOBridgeReflected)argument13).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleFunc = (JCObject)retObjectScheduleFunc;
-            return new ActivityInstance(objScheduleFunc);
+            return new ActivityInstance(retObjectScheduleFunc);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1792,10 +1764,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleFunc = null;
         try {
             retObjectScheduleFunc = classInstance.Invoke("ScheduleFunc", activityFunc == null ? null : activityFunc.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), argument3 == null ? null : ((IJCOBridgeReflected)argument3).getJCOInstance(), argument4 == null ? null : ((IJCOBridgeReflected)argument4).getJCOInstance(), argument5 == null ? null : ((IJCOBridgeReflected)argument5).getJCOInstance(), argument6 == null ? null : ((IJCOBridgeReflected)argument6).getJCOInstance(), argument7 == null ? null : ((IJCOBridgeReflected)argument7).getJCOInstance(), argument8 == null ? null : ((IJCOBridgeReflected)argument8).getJCOInstance(), argument9 == null ? null : ((IJCOBridgeReflected)argument9).getJCOInstance(), argument10 == null ? null : ((IJCOBridgeReflected)argument10).getJCOInstance(), argument11 == null ? null : ((IJCOBridgeReflected)argument11).getJCOInstance(), argument12 == null ? null : ((IJCOBridgeReflected)argument12).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleFunc = (JCObject)retObjectScheduleFunc;
-            return new ActivityInstance(objScheduleFunc);
+            return new ActivityInstance(retObjectScheduleFunc);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1852,10 +1823,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleFunc = null;
         try {
             retObjectScheduleFunc = classInstance.Invoke("ScheduleFunc", activityFunc == null ? null : activityFunc.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), argument3 == null ? null : ((IJCOBridgeReflected)argument3).getJCOInstance(), argument4 == null ? null : ((IJCOBridgeReflected)argument4).getJCOInstance(), argument5 == null ? null : ((IJCOBridgeReflected)argument5).getJCOInstance(), argument6 == null ? null : ((IJCOBridgeReflected)argument6).getJCOInstance(), argument7 == null ? null : ((IJCOBridgeReflected)argument7).getJCOInstance(), argument8 == null ? null : ((IJCOBridgeReflected)argument8).getJCOInstance(), argument9 == null ? null : ((IJCOBridgeReflected)argument9).getJCOInstance(), argument10 == null ? null : ((IJCOBridgeReflected)argument10).getJCOInstance(), argument11 == null ? null : ((IJCOBridgeReflected)argument11).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleFunc = (JCObject)retObjectScheduleFunc;
-            return new ActivityInstance(objScheduleFunc);
+            return new ActivityInstance(retObjectScheduleFunc);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1910,10 +1880,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleFunc = null;
         try {
             retObjectScheduleFunc = classInstance.Invoke("ScheduleFunc", activityFunc == null ? null : activityFunc.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), argument3 == null ? null : ((IJCOBridgeReflected)argument3).getJCOInstance(), argument4 == null ? null : ((IJCOBridgeReflected)argument4).getJCOInstance(), argument5 == null ? null : ((IJCOBridgeReflected)argument5).getJCOInstance(), argument6 == null ? null : ((IJCOBridgeReflected)argument6).getJCOInstance(), argument7 == null ? null : ((IJCOBridgeReflected)argument7).getJCOInstance(), argument8 == null ? null : ((IJCOBridgeReflected)argument8).getJCOInstance(), argument9 == null ? null : ((IJCOBridgeReflected)argument9).getJCOInstance(), argument10 == null ? null : ((IJCOBridgeReflected)argument10).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleFunc = (JCObject)retObjectScheduleFunc;
-            return new ActivityInstance(objScheduleFunc);
+            return new ActivityInstance(retObjectScheduleFunc);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1966,10 +1935,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleFunc = null;
         try {
             retObjectScheduleFunc = classInstance.Invoke("ScheduleFunc", activityFunc == null ? null : activityFunc.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), argument3 == null ? null : ((IJCOBridgeReflected)argument3).getJCOInstance(), argument4 == null ? null : ((IJCOBridgeReflected)argument4).getJCOInstance(), argument5 == null ? null : ((IJCOBridgeReflected)argument5).getJCOInstance(), argument6 == null ? null : ((IJCOBridgeReflected)argument6).getJCOInstance(), argument7 == null ? null : ((IJCOBridgeReflected)argument7).getJCOInstance(), argument8 == null ? null : ((IJCOBridgeReflected)argument8).getJCOInstance(), argument9 == null ? null : ((IJCOBridgeReflected)argument9).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleFunc = (JCObject)retObjectScheduleFunc;
-            return new ActivityInstance(objScheduleFunc);
+            return new ActivityInstance(retObjectScheduleFunc);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2020,10 +1988,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleFunc = null;
         try {
             retObjectScheduleFunc = classInstance.Invoke("ScheduleFunc", activityFunc == null ? null : activityFunc.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), argument3 == null ? null : ((IJCOBridgeReflected)argument3).getJCOInstance(), argument4 == null ? null : ((IJCOBridgeReflected)argument4).getJCOInstance(), argument5 == null ? null : ((IJCOBridgeReflected)argument5).getJCOInstance(), argument6 == null ? null : ((IJCOBridgeReflected)argument6).getJCOInstance(), argument7 == null ? null : ((IJCOBridgeReflected)argument7).getJCOInstance(), argument8 == null ? null : ((IJCOBridgeReflected)argument8).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleFunc = (JCObject)retObjectScheduleFunc;
-            return new ActivityInstance(objScheduleFunc);
+            return new ActivityInstance(retObjectScheduleFunc);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2072,10 +2039,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleFunc = null;
         try {
             retObjectScheduleFunc = classInstance.Invoke("ScheduleFunc", activityFunc == null ? null : activityFunc.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), argument3 == null ? null : ((IJCOBridgeReflected)argument3).getJCOInstance(), argument4 == null ? null : ((IJCOBridgeReflected)argument4).getJCOInstance(), argument5 == null ? null : ((IJCOBridgeReflected)argument5).getJCOInstance(), argument6 == null ? null : ((IJCOBridgeReflected)argument6).getJCOInstance(), argument7 == null ? null : ((IJCOBridgeReflected)argument7).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleFunc = (JCObject)retObjectScheduleFunc;
-            return new ActivityInstance(objScheduleFunc);
+            return new ActivityInstance(retObjectScheduleFunc);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2122,10 +2088,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleFunc = null;
         try {
             retObjectScheduleFunc = classInstance.Invoke("ScheduleFunc", activityFunc == null ? null : activityFunc.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), argument3 == null ? null : ((IJCOBridgeReflected)argument3).getJCOInstance(), argument4 == null ? null : ((IJCOBridgeReflected)argument4).getJCOInstance(), argument5 == null ? null : ((IJCOBridgeReflected)argument5).getJCOInstance(), argument6 == null ? null : ((IJCOBridgeReflected)argument6).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleFunc = (JCObject)retObjectScheduleFunc;
-            return new ActivityInstance(objScheduleFunc);
+            return new ActivityInstance(retObjectScheduleFunc);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2170,10 +2135,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleFunc = null;
         try {
             retObjectScheduleFunc = classInstance.Invoke("ScheduleFunc", activityFunc == null ? null : activityFunc.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), argument3 == null ? null : ((IJCOBridgeReflected)argument3).getJCOInstance(), argument4 == null ? null : ((IJCOBridgeReflected)argument4).getJCOInstance(), argument5 == null ? null : ((IJCOBridgeReflected)argument5).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleFunc = (JCObject)retObjectScheduleFunc;
-            return new ActivityInstance(objScheduleFunc);
+            return new ActivityInstance(retObjectScheduleFunc);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2216,10 +2180,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleFunc = null;
         try {
             retObjectScheduleFunc = classInstance.Invoke("ScheduleFunc", activityFunc == null ? null : activityFunc.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), argument3 == null ? null : ((IJCOBridgeReflected)argument3).getJCOInstance(), argument4 == null ? null : ((IJCOBridgeReflected)argument4).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleFunc = (JCObject)retObjectScheduleFunc;
-            return new ActivityInstance(objScheduleFunc);
+            return new ActivityInstance(retObjectScheduleFunc);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2260,10 +2223,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleFunc = null;
         try {
             retObjectScheduleFunc = classInstance.Invoke("ScheduleFunc", activityFunc == null ? null : activityFunc.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), argument3 == null ? null : ((IJCOBridgeReflected)argument3).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleFunc = (JCObject)retObjectScheduleFunc;
-            return new ActivityInstance(objScheduleFunc);
+            return new ActivityInstance(retObjectScheduleFunc);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2302,10 +2264,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleFunc = null;
         try {
             retObjectScheduleFunc = classInstance.Invoke("ScheduleFunc", activityFunc == null ? null : activityFunc.getJCOInstance(), argument1 == null ? null : ((IJCOBridgeReflected)argument1).getJCOInstance(), argument2 == null ? null : ((IJCOBridgeReflected)argument2).getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleFunc = (JCObject)retObjectScheduleFunc;
-            return new ActivityInstance(objScheduleFunc);
+            return new ActivityInstance(retObjectScheduleFunc);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2340,10 +2301,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectScheduleFunc = null;
         try {
             retObjectScheduleFunc = classInstance.Invoke("ScheduleFunc", activityFunc == null ? null : activityFunc.getJCOInstance(), onCompleted, onFaulted);
-            JCObject objScheduleFunc = (JCObject)retObjectScheduleFunc;
-            return new ActivityInstance(objScheduleFunc);
+            return new ActivityInstance(retObjectScheduleFunc);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScheduleFunc != null ? retObjectScheduleFunc.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2374,10 +2334,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectCreateBookmark = null;
         try {
             retObjectCreateBookmark = classInstance.Invoke("CreateBookmark");
-            JCObject objCreateBookmark = (JCObject)retObjectCreateBookmark;
-            return new Bookmark(objCreateBookmark);
+            return new Bookmark(retObjectCreateBookmark);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBookmark != null ? retObjectCreateBookmark.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBookmark != null ? retObjectCreateBookmark.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2410,10 +2369,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectCreateBookmark = null;
         try {
             retObjectCreateBookmark = classInstance.Invoke("CreateBookmark", callback);
-            JCObject objCreateBookmark = (JCObject)retObjectCreateBookmark;
-            return new Bookmark(objCreateBookmark);
+            return new Bookmark(retObjectCreateBookmark);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBookmark != null ? retObjectCreateBookmark.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBookmark != null ? retObjectCreateBookmark.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2446,10 +2404,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectCreateBookmark = null;
         try {
             retObjectCreateBookmark = classInstance.Invoke("CreateBookmark", callback, options == null ? null : options.getJCOInstance());
-            JCObject objCreateBookmark = (JCObject)retObjectCreateBookmark;
-            return new Bookmark(objCreateBookmark);
+            return new Bookmark(retObjectCreateBookmark);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBookmark != null ? retObjectCreateBookmark.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBookmark != null ? retObjectCreateBookmark.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2481,10 +2438,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectCreateBookmark = null;
         try {
             retObjectCreateBookmark = classInstance.Invoke("CreateBookmark", name);
-            JCObject objCreateBookmark = (JCObject)retObjectCreateBookmark;
-            return new Bookmark(objCreateBookmark);
+            return new Bookmark(retObjectCreateBookmark);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBookmark != null ? retObjectCreateBookmark.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBookmark != null ? retObjectCreateBookmark.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2518,10 +2474,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectCreateBookmark = null;
         try {
             retObjectCreateBookmark = classInstance.Invoke("CreateBookmark", name, callback);
-            JCObject objCreateBookmark = (JCObject)retObjectCreateBookmark;
-            return new Bookmark(objCreateBookmark);
+            return new Bookmark(retObjectCreateBookmark);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBookmark != null ? retObjectCreateBookmark.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBookmark != null ? retObjectCreateBookmark.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2555,10 +2510,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectCreateBookmark = null;
         try {
             retObjectCreateBookmark = classInstance.Invoke("CreateBookmark", name, callback, options == null ? null : options.getJCOInstance());
-            JCObject objCreateBookmark = (JCObject)retObjectCreateBookmark;
-            return new Bookmark(objCreateBookmark);
+            return new Bookmark(retObjectCreateBookmark);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBookmark != null ? retObjectCreateBookmark.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBookmark != null ? retObjectCreateBookmark.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2593,10 +2547,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectCreateBookmark = null;
         try {
             retObjectCreateBookmark = classInstance.Invoke("CreateBookmark", name, callback, scope == null ? null : scope.getJCOInstance());
-            JCObject objCreateBookmark = (JCObject)retObjectCreateBookmark;
-            return new Bookmark(objCreateBookmark);
+            return new Bookmark(retObjectCreateBookmark);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBookmark != null ? retObjectCreateBookmark.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBookmark != null ? retObjectCreateBookmark.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2630,10 +2583,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectCreateBookmark = null;
         try {
             retObjectCreateBookmark = classInstance.Invoke("CreateBookmark", name, callback, scope == null ? null : scope.getJCOInstance(), options == null ? null : options.getJCOInstance());
-            JCObject objCreateBookmark = (JCObject)retObjectCreateBookmark;
-            return new Bookmark(objCreateBookmark);
+            return new Bookmark(retObjectCreateBookmark);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBookmark != null ? retObjectCreateBookmark.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBookmark != null ? retObjectCreateBookmark.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2665,10 +2617,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectResumeBookmark = null;
         try {
             retObjectResumeBookmark = classInstance.Invoke("ResumeBookmark", bookmark == null ? null : bookmark.getJCOInstance(), value == null ? null : value.getJCOInstance());
-            JCObject objResumeBookmark = (JCObject)retObjectResumeBookmark;
-            return new BookmarkResumptionResult(objResumeBookmark);
+            return new BookmarkResumptionResult(retObjectResumeBookmark);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResumeBookmark != null ? retObjectResumeBookmark.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResumeBookmark != null ? retObjectResumeBookmark.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2697,10 +2648,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectGetChildren = null;
         try {
             retObjectGetChildren = classInstance.Invoke("GetChildren");
-            JCObject objGetChildren = (JCObject)retObjectGetChildren;
-            return new ReadOnlyCollection_1(objGetChildren);
+            return new ReadOnlyCollection_1(retObjectGetChildren);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetChildren != null ? retObjectGetChildren.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetChildren != null ? retObjectGetChildren.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2730,10 +2680,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectGetValue = null;
         try {
             retObjectGetValue = classInstance.Invoke("GetValue", variable == null ? null : variable.getJCOInstance());
-            JCObject objGetValue = (JCObject)retObjectGetValue;
-            return new NetObject(objGetValue);
+            return new NetObject(retObjectGetValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValue != null ? retObjectGetValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValue != null ? retObjectGetValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3106,10 +3055,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectDefaultBookmarkScope = null;
         try {
             retObjectDefaultBookmarkScope = classInstance.Get("DefaultBookmarkScope");
-            JCObject val = (JCObject)retObjectDefaultBookmarkScope;
-            return new BookmarkScope(val);
+            return new BookmarkScope(retObjectDefaultBookmarkScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultBookmarkScope != null ? retObjectDefaultBookmarkScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultBookmarkScope != null ? retObjectDefaultBookmarkScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3138,10 +3086,9 @@ public class NativeActivityContext extends system.activities.ActivityContext  {
         java.lang.Object retObjectProperties = null;
         try {
             retObjectProperties = classInstance.Get("Properties");
-            JCObject val = (JCObject)retObjectProperties;
-            return new ExecutionProperties(val);
+            return new ExecutionProperties(retObjectProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

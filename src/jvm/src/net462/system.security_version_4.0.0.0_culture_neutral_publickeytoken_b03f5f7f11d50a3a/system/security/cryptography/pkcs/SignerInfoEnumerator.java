@@ -108,8 +108,8 @@ public class SignerInfoEnumerator extends NetObject implements Iterator<SignerIn
      *
      * @param instance the underlying bridge object: it must be a {@code JCObject}
      */
-    public SignerInfoEnumerator(JCObject instance) {
-        classInstance = instance.iterator();
+    public SignerInfoEnumerator(java.lang.Object instance) {
+        classInstance = ((JCObject) instance).iterator();
     }
 
     public String getJCOAssemblyName() {

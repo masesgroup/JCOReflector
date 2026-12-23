@@ -228,10 +228,9 @@ public class XpsSignatureDefinition extends NetObject  {
         java.lang.Object retObjectCulture = null;
         try {
             retObjectCulture = classInstance.Get("Culture");
-            JCObject val = (JCObject)retObjectCulture;
-            return new CultureInfo(val);
+            return new CultureInfo(retObjectCulture);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCulture != null ? retObjectCulture.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCulture != null ? retObjectCulture.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -267,10 +266,9 @@ public class XpsSignatureDefinition extends NetObject  {
         java.lang.Object retObjectSignBy = null;
         try {
             retObjectSignBy = classInstance.Get("SignBy");
-            JCObject val = (JCObject)retObjectSignBy;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectSignBy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSignBy != null ? retObjectSignBy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSignBy != null ? retObjectSignBy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -306,10 +304,9 @@ public class XpsSignatureDefinition extends NetObject  {
         java.lang.Object retObjectSpotId = null;
         try {
             retObjectSpotId = classInstance.Get("SpotId");
-            JCObject val = (JCObject)retObjectSpotId;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectSpotId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSpotId != null ? retObjectSpotId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSpotId != null ? retObjectSpotId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -459,10 +456,9 @@ public class XpsSignatureDefinition extends NetObject  {
         java.lang.Object retObjectSpotLocation = null;
         try {
             retObjectSpotLocation = classInstance.Get("SpotLocation");
-            JCObject val = (JCObject)retObjectSpotLocation;
-            return new SpotLocation(val);
+            return new SpotLocation(retObjectSpotLocation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSpotLocation != null ? retObjectSpotLocation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSpotLocation != null ? retObjectSpotLocation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -257,10 +257,9 @@ public class InputMethod extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectGetPreferredImeConversionMode = null;
         try {
             retObjectGetPreferredImeConversionMode = classType.Invoke("GetPreferredImeConversionMode", target == null ? null : target.getJCOInstance());
-            JCObject objGetPreferredImeConversionMode = (JCObject)retObjectGetPreferredImeConversionMode;
-            return new ImeConversionModeValues(objGetPreferredImeConversionMode);
+            return new ImeConversionModeValues(retObjectGetPreferredImeConversionMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPreferredImeConversionMode != null ? retObjectGetPreferredImeConversionMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPreferredImeConversionMode != null ? retObjectGetPreferredImeConversionMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -291,10 +290,9 @@ public class InputMethod extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectGetPreferredImeSentenceMode = null;
         try {
             retObjectGetPreferredImeSentenceMode = classType.Invoke("GetPreferredImeSentenceMode", target == null ? null : target.getJCOInstance());
-            JCObject objGetPreferredImeSentenceMode = (JCObject)retObjectGetPreferredImeSentenceMode;
-            return new ImeSentenceModeValues(objGetPreferredImeSentenceMode);
+            return new ImeSentenceModeValues(retObjectGetPreferredImeSentenceMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPreferredImeSentenceMode != null ? retObjectGetPreferredImeSentenceMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPreferredImeSentenceMode != null ? retObjectGetPreferredImeSentenceMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -325,10 +323,9 @@ public class InputMethod extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectGetPreferredImeState = null;
         try {
             retObjectGetPreferredImeState = classType.Invoke("GetPreferredImeState", target == null ? null : target.getJCOInstance());
-            JCObject objGetPreferredImeState = (JCObject)retObjectGetPreferredImeState;
-            return new InputMethodState(objGetPreferredImeState);
+            return new InputMethodState(retObjectGetPreferredImeState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPreferredImeState != null ? retObjectGetPreferredImeState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPreferredImeState != null ? retObjectGetPreferredImeState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -359,10 +356,9 @@ public class InputMethod extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectGetInputScope = null;
         try {
             retObjectGetInputScope = classType.Invoke("GetInputScope", target == null ? null : target.getJCOInstance());
-            JCObject objGetInputScope = (JCObject)retObjectGetInputScope;
-            return new InputScope(objGetInputScope);
+            return new InputScope(retObjectGetInputScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetInputScope != null ? retObjectGetInputScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetInputScope != null ? retObjectGetInputScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -781,10 +777,9 @@ public class InputMethod extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectImeConversionMode = null;
         try {
             retObjectImeConversionMode = classInstance.Get("ImeConversionMode");
-            JCObject val = (JCObject)retObjectImeConversionMode;
-            return new ImeConversionModeValues(val);
+            return new ImeConversionModeValues(retObjectImeConversionMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImeConversionMode != null ? retObjectImeConversionMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImeConversionMode != null ? retObjectImeConversionMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -854,10 +849,9 @@ public class InputMethod extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectImeSentenceMode = null;
         try {
             retObjectImeSentenceMode = classInstance.Get("ImeSentenceMode");
-            JCObject val = (JCObject)retObjectImeSentenceMode;
-            return new ImeSentenceModeValues(val);
+            return new ImeSentenceModeValues(retObjectImeSentenceMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImeSentenceMode != null ? retObjectImeSentenceMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImeSentenceMode != null ? retObjectImeSentenceMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -922,10 +916,9 @@ public class InputMethod extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectCurrent = null;
         try {
             retObjectCurrent = classType.Get("Current");
-            JCObject val = (JCObject)retObjectCurrent;
-            return new InputMethod(val);
+            return new InputMethod(retObjectCurrent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrent != null ? retObjectCurrent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrent != null ? retObjectCurrent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -965,10 +958,9 @@ public class InputMethod extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectHandwritingState = null;
         try {
             retObjectHandwritingState = classInstance.Get("HandwritingState");
-            JCObject val = (JCObject)retObjectHandwritingState;
-            return new InputMethodState(val);
+            return new InputMethodState(retObjectHandwritingState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHandwritingState != null ? retObjectHandwritingState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHandwritingState != null ? retObjectHandwritingState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1046,10 +1038,9 @@ public class InputMethod extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectImeState = null;
         try {
             retObjectImeState = classInstance.Get("ImeState");
-            JCObject val = (JCObject)retObjectImeState;
-            return new InputMethodState(val);
+            return new InputMethodState(retObjectImeState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImeState != null ? retObjectImeState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImeState != null ? retObjectImeState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1127,10 +1118,9 @@ public class InputMethod extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectMicrophoneState = null;
         try {
             retObjectMicrophoneState = classInstance.Get("MicrophoneState");
-            JCObject val = (JCObject)retObjectMicrophoneState;
-            return new InputMethodState(val);
+            return new InputMethodState(retObjectMicrophoneState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMicrophoneState != null ? retObjectMicrophoneState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMicrophoneState != null ? retObjectMicrophoneState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1208,10 +1198,9 @@ public class InputMethod extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectSpeechMode = null;
         try {
             retObjectSpeechMode = classInstance.Get("SpeechMode");
-            JCObject val = (JCObject)retObjectSpeechMode;
-            return new SpeechMode(val);
+            return new SpeechMode(retObjectSpeechMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSpeechMode != null ? retObjectSpeechMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSpeechMode != null ? retObjectSpeechMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

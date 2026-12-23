@@ -657,10 +657,9 @@ public class SocketAsyncEventArgs extends system.EventArgs implements AutoClosea
         java.lang.Object retObjectBufferList = null;
         try {
             retObjectBufferList = classInstance.Get("BufferList");
-            JCObject val = (JCObject)retObjectBufferList;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectBufferList);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBufferList != null ? retObjectBufferList.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBufferList != null ? retObjectBufferList.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -708,10 +707,9 @@ public class SocketAsyncEventArgs extends system.EventArgs implements AutoClosea
         java.lang.Object retObjectConnectByNameError = null;
         try {
             retObjectConnectByNameError = classInstance.Get("ConnectByNameError");
-            JCObject val = (JCObject)retObjectConnectByNameError;
-            return new NetException(val);
+            return new NetException(retObjectConnectByNameError);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnectByNameError != null ? retObjectConnectByNameError.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnectByNameError != null ? retObjectConnectByNameError.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -730,10 +728,9 @@ public class SocketAsyncEventArgs extends system.EventArgs implements AutoClosea
         java.lang.Object retObjectMemoryBuffer = null;
         try {
             retObjectMemoryBuffer = classInstance.Get("MemoryBuffer");
-            JCObject val = (JCObject)retObjectMemoryBuffer;
-            return new Memory_1(val);
+            return new Memory_1(retObjectMemoryBuffer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMemoryBuffer != null ? retObjectMemoryBuffer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMemoryBuffer != null ? retObjectMemoryBuffer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -752,10 +749,9 @@ public class SocketAsyncEventArgs extends system.EventArgs implements AutoClosea
         java.lang.Object retObjectRemoteEndPoint = null;
         try {
             retObjectRemoteEndPoint = classInstance.Get("RemoteEndPoint");
-            JCObject val = (JCObject)retObjectRemoteEndPoint;
-            return new EndPoint(val);
+            return new EndPoint(retObjectRemoteEndPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoteEndPoint != null ? retObjectRemoteEndPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoteEndPoint != null ? retObjectRemoteEndPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -791,10 +787,9 @@ public class SocketAsyncEventArgs extends system.EventArgs implements AutoClosea
         java.lang.Object retObjectReceiveMessageFromPacketInfo = null;
         try {
             retObjectReceiveMessageFromPacketInfo = classInstance.Get("ReceiveMessageFromPacketInfo");
-            JCObject val = (JCObject)retObjectReceiveMessageFromPacketInfo;
-            return new IPPacketInformation(val);
+            return new IPPacketInformation(retObjectReceiveMessageFromPacketInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReceiveMessageFromPacketInfo != null ? retObjectReceiveMessageFromPacketInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReceiveMessageFromPacketInfo != null ? retObjectReceiveMessageFromPacketInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -865,10 +860,9 @@ public class SocketAsyncEventArgs extends system.EventArgs implements AutoClosea
         java.lang.Object retObjectAcceptSocket = null;
         try {
             retObjectAcceptSocket = classInstance.Get("AcceptSocket");
-            JCObject val = (JCObject)retObjectAcceptSocket;
-            return new Socket(val);
+            return new Socket(retObjectAcceptSocket);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcceptSocket != null ? retObjectAcceptSocket.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAcceptSocket != null ? retObjectAcceptSocket.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -904,10 +898,9 @@ public class SocketAsyncEventArgs extends system.EventArgs implements AutoClosea
         java.lang.Object retObjectConnectSocket = null;
         try {
             retObjectConnectSocket = classInstance.Get("ConnectSocket");
-            JCObject val = (JCObject)retObjectConnectSocket;
-            return new Socket(val);
+            return new Socket(retObjectConnectSocket);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnectSocket != null ? retObjectConnectSocket.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnectSocket != null ? retObjectConnectSocket.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -926,10 +919,9 @@ public class SocketAsyncEventArgs extends system.EventArgs implements AutoClosea
         java.lang.Object retObjectLastOperation = null;
         try {
             retObjectLastOperation = classInstance.Get("LastOperation");
-            JCObject val = (JCObject)retObjectLastOperation;
-            return new SocketAsyncOperation(val);
+            return new SocketAsyncOperation(retObjectLastOperation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLastOperation != null ? retObjectLastOperation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLastOperation != null ? retObjectLastOperation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -948,10 +940,9 @@ public class SocketAsyncEventArgs extends system.EventArgs implements AutoClosea
         java.lang.Object retObjectSocketError = null;
         try {
             retObjectSocketError = classInstance.Get("SocketError");
-            JCObject val = (JCObject)retObjectSocketError;
-            return new SocketError(val);
+            return new SocketError(retObjectSocketError);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSocketError != null ? retObjectSocketError.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSocketError != null ? retObjectSocketError.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -987,10 +978,9 @@ public class SocketAsyncEventArgs extends system.EventArgs implements AutoClosea
         java.lang.Object retObjectSocketFlags = null;
         try {
             retObjectSocketFlags = classInstance.Get("SocketFlags");
-            JCObject val = (JCObject)retObjectSocketFlags;
-            return new SocketFlags(val);
+            return new SocketFlags(retObjectSocketFlags);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSocketFlags != null ? retObjectSocketFlags.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSocketFlags != null ? retObjectSocketFlags.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1026,10 +1016,9 @@ public class SocketAsyncEventArgs extends system.EventArgs implements AutoClosea
         java.lang.Object retObjectSendPacketsFlags = null;
         try {
             retObjectSendPacketsFlags = classInstance.Get("SendPacketsFlags");
-            JCObject val = (JCObject)retObjectSendPacketsFlags;
-            return new TransmitFileOptions(val);
+            return new TransmitFileOptions(retObjectSendPacketsFlags);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendPacketsFlags != null ? retObjectSendPacketsFlags.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendPacketsFlags != null ? retObjectSendPacketsFlags.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1065,10 +1054,9 @@ public class SocketAsyncEventArgs extends system.EventArgs implements AutoClosea
         java.lang.Object retObjectUserToken = null;
         try {
             retObjectUserToken = classInstance.Get("UserToken");
-            JCObject val = (JCObject)retObjectUserToken;
-            return new NetObject(val);
+            return new NetObject(retObjectUserToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUserToken != null ? retObjectUserToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUserToken != null ? retObjectUserToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

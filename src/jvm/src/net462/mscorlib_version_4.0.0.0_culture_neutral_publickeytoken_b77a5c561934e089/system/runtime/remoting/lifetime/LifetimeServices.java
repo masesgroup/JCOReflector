@@ -186,10 +186,9 @@ public class LifetimeServices extends NetObject  {
         java.lang.Object retObjectLeaseManagerPollTime = null;
         try {
             retObjectLeaseManagerPollTime = classType.Get("LeaseManagerPollTime");
-            JCObject val = (JCObject)retObjectLeaseManagerPollTime;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectLeaseManagerPollTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLeaseManagerPollTime != null ? retObjectLeaseManagerPollTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLeaseManagerPollTime != null ? retObjectLeaseManagerPollTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -226,10 +225,9 @@ public class LifetimeServices extends NetObject  {
         java.lang.Object retObjectLeaseTime = null;
         try {
             retObjectLeaseTime = classType.Get("LeaseTime");
-            JCObject val = (JCObject)retObjectLeaseTime;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectLeaseTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLeaseTime != null ? retObjectLeaseTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLeaseTime != null ? retObjectLeaseTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -277,10 +275,9 @@ public class LifetimeServices extends NetObject  {
         java.lang.Object retObjectRenewOnCallTime = null;
         try {
             retObjectRenewOnCallTime = classType.Get("RenewOnCallTime");
-            JCObject val = (JCObject)retObjectRenewOnCallTime;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectRenewOnCallTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRenewOnCallTime != null ? retObjectRenewOnCallTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRenewOnCallTime != null ? retObjectRenewOnCallTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -328,10 +325,9 @@ public class LifetimeServices extends NetObject  {
         java.lang.Object retObjectSponsorshipTimeout = null;
         try {
             retObjectSponsorshipTimeout = classType.Get("SponsorshipTimeout");
-            JCObject val = (JCObject)retObjectSponsorshipTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectSponsorshipTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSponsorshipTimeout != null ? retObjectSponsorshipTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSponsorshipTimeout != null ? retObjectSponsorshipTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

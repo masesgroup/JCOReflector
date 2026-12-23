@@ -366,10 +366,9 @@ public class OperationContractGenerationContext extends NetObject  {
         java.lang.Object retObjectBeginMethod = null;
         try {
             retObjectBeginMethod = classInstance.Get("BeginMethod");
-            JCObject val = (JCObject)retObjectBeginMethod;
-            return new CodeMemberMethod(val);
+            return new CodeMemberMethod(retObjectBeginMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginMethod != null ? retObjectBeginMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginMethod != null ? retObjectBeginMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -388,10 +387,9 @@ public class OperationContractGenerationContext extends NetObject  {
         java.lang.Object retObjectEndMethod = null;
         try {
             retObjectEndMethod = classInstance.Get("EndMethod");
-            JCObject val = (JCObject)retObjectEndMethod;
-            return new CodeMemberMethod(val);
+            return new CodeMemberMethod(retObjectEndMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndMethod != null ? retObjectEndMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndMethod != null ? retObjectEndMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -410,10 +408,9 @@ public class OperationContractGenerationContext extends NetObject  {
         java.lang.Object retObjectSyncMethod = null;
         try {
             retObjectSyncMethod = classInstance.Get("SyncMethod");
-            JCObject val = (JCObject)retObjectSyncMethod;
-            return new CodeMemberMethod(val);
+            return new CodeMemberMethod(retObjectSyncMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSyncMethod != null ? retObjectSyncMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSyncMethod != null ? retObjectSyncMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -432,10 +429,9 @@ public class OperationContractGenerationContext extends NetObject  {
         java.lang.Object retObjectTaskMethod = null;
         try {
             retObjectTaskMethod = classInstance.Get("TaskMethod");
-            JCObject val = (JCObject)retObjectTaskMethod;
-            return new CodeMemberMethod(val);
+            return new CodeMemberMethod(retObjectTaskMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTaskMethod != null ? retObjectTaskMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTaskMethod != null ? retObjectTaskMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -454,10 +450,9 @@ public class OperationContractGenerationContext extends NetObject  {
         java.lang.Object retObjectDeclaringType = null;
         try {
             retObjectDeclaringType = classInstance.Get("DeclaringType");
-            JCObject val = (JCObject)retObjectDeclaringType;
-            return new CodeTypeDeclaration(val);
+            return new CodeTypeDeclaration(retObjectDeclaringType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeclaringType != null ? retObjectDeclaringType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeclaringType != null ? retObjectDeclaringType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -476,10 +471,9 @@ public class OperationContractGenerationContext extends NetObject  {
         java.lang.Object retObjectOperation = null;
         try {
             retObjectOperation = classInstance.Get("Operation");
-            JCObject val = (JCObject)retObjectOperation;
-            return new OperationDescription(val);
+            return new OperationDescription(retObjectOperation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOperation != null ? retObjectOperation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOperation != null ? retObjectOperation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -498,10 +492,9 @@ public class OperationContractGenerationContext extends NetObject  {
         java.lang.Object retObjectContract = null;
         try {
             retObjectContract = classInstance.Get("Contract");
-            JCObject val = (JCObject)retObjectContract;
-            return new ServiceContractGenerationContext(val);
+            return new ServiceContractGenerationContext(retObjectContract);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContract != null ? retObjectContract.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContract != null ? retObjectContract.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -520,10 +513,9 @@ public class OperationContractGenerationContext extends NetObject  {
         java.lang.Object retObjectServiceContractGenerator = null;
         try {
             retObjectServiceContractGenerator = classInstance.Get("ServiceContractGenerator");
-            JCObject val = (JCObject)retObjectServiceContractGenerator;
-            return new ServiceContractGenerator(val);
+            return new ServiceContractGenerator(retObjectServiceContractGenerator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServiceContractGenerator != null ? retObjectServiceContractGenerator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServiceContractGenerator != null ? retObjectServiceContractGenerator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -226,10 +226,9 @@ public class DbProviderServices extends NetObject  {
         java.lang.Object retObjectCreateCommandDefinition = null;
         try {
             retObjectCreateCommandDefinition = classInstance.Invoke("CreateCommandDefinition", commandTree == null ? null : commandTree.getJCOInstance());
-            JCObject objCreateCommandDefinition = (JCObject)retObjectCreateCommandDefinition;
-            return new DbCommandDefinition(objCreateCommandDefinition);
+            return new DbCommandDefinition(retObjectCreateCommandDefinition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateCommandDefinition != null ? retObjectCreateCommandDefinition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateCommandDefinition != null ? retObjectCreateCommandDefinition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -256,10 +255,9 @@ public class DbProviderServices extends NetObject  {
         java.lang.Object retObjectCreateCommandDefinition = null;
         try {
             retObjectCreateCommandDefinition = classInstance.Invoke("CreateCommandDefinition", prototype == null ? null : prototype.getJCOInstance());
-            JCObject objCreateCommandDefinition = (JCObject)retObjectCreateCommandDefinition;
-            return new DbCommandDefinition(objCreateCommandDefinition);
+            return new DbCommandDefinition(retObjectCreateCommandDefinition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateCommandDefinition != null ? retObjectCreateCommandDefinition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateCommandDefinition != null ? retObjectCreateCommandDefinition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -291,10 +289,9 @@ public class DbProviderServices extends NetObject  {
         java.lang.Object retObjectCreateCommandDefinition = null;
         try {
             retObjectCreateCommandDefinition = classInstance.Invoke("CreateCommandDefinition", providerManifest == null ? null : providerManifest.getJCOInstance(), commandTree == null ? null : commandTree.getJCOInstance());
-            JCObject objCreateCommandDefinition = (JCObject)retObjectCreateCommandDefinition;
-            return new DbCommandDefinition(objCreateCommandDefinition);
+            return new DbCommandDefinition(retObjectCreateCommandDefinition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateCommandDefinition != null ? retObjectCreateCommandDefinition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateCommandDefinition != null ? retObjectCreateCommandDefinition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -326,10 +323,9 @@ public class DbProviderServices extends NetObject  {
         java.lang.Object retObjectGetProviderFactory = null;
         try {
             retObjectGetProviderFactory = classType.Invoke("GetProviderFactory", connection == null ? null : connection.getJCOInstance());
-            JCObject objGetProviderFactory = (JCObject)retObjectGetProviderFactory;
-            return new DbProviderFactory(objGetProviderFactory);
+            return new DbProviderFactory(retObjectGetProviderFactory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetProviderFactory != null ? retObjectGetProviderFactory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetProviderFactory != null ? retObjectGetProviderFactory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -360,10 +356,9 @@ public class DbProviderServices extends NetObject  {
         java.lang.Object retObjectGetProviderManifest = null;
         try {
             retObjectGetProviderManifest = classInstance.Invoke("GetProviderManifest", manifestToken);
-            JCObject objGetProviderManifest = (JCObject)retObjectGetProviderManifest;
-            return new DbProviderManifest(objGetProviderManifest);
+            return new DbProviderManifest(retObjectGetProviderManifest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetProviderManifest != null ? retObjectGetProviderManifest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetProviderManifest != null ? retObjectGetProviderManifest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -393,10 +388,9 @@ public class DbProviderServices extends NetObject  {
         java.lang.Object retObjectGetProviderServices = null;
         try {
             retObjectGetProviderServices = classType.Invoke("GetProviderServices", connection == null ? null : connection.getJCOInstance());
-            JCObject objGetProviderServices = (JCObject)retObjectGetProviderServices;
-            return new DbProviderServices(objGetProviderServices);
+            return new DbProviderServices(retObjectGetProviderServices);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetProviderServices != null ? retObjectGetProviderServices.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetProviderServices != null ? retObjectGetProviderServices.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -427,10 +421,9 @@ public class DbProviderServices extends NetObject  {
         java.lang.Object retObjectGetSpatialDataReader = null;
         try {
             retObjectGetSpatialDataReader = classInstance.Invoke("GetSpatialDataReader", fromReader == null ? null : fromReader.getJCOInstance(), manifestToken);
-            JCObject objGetSpatialDataReader = (JCObject)retObjectGetSpatialDataReader;
-            return new DbSpatialDataReader(objGetSpatialDataReader);
+            return new DbSpatialDataReader(retObjectGetSpatialDataReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSpatialDataReader != null ? retObjectGetSpatialDataReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSpatialDataReader != null ? retObjectGetSpatialDataReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -460,10 +453,9 @@ public class DbProviderServices extends NetObject  {
         java.lang.Object retObjectGetSpatialServices = null;
         try {
             retObjectGetSpatialServices = classInstance.Invoke("GetSpatialServices", manifestToken);
-            JCObject objGetSpatialServices = (JCObject)retObjectGetSpatialServices;
-            return new DbSpatialServices(objGetSpatialServices);
+            return new DbSpatialServices(retObjectGetSpatialServices);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSpatialServices != null ? retObjectGetSpatialServices.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSpatialServices != null ? retObjectGetSpatialServices.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

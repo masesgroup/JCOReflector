@@ -258,10 +258,9 @@ public class ArraySegment_1<T extends IJCOBridgeReflected> extends system.ValueT
         java.lang.Object retObjectSlice = null;
         try {
             retObjectSlice = classInstance.Invoke("Slice", index, count);
-            JCObject objSlice = (JCObject)retObjectSlice;
-            return new ArraySegment_1(objSlice);
+            return new ArraySegment_1(retObjectSlice);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSlice != null ? retObjectSlice.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSlice != null ? retObjectSlice.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -285,10 +284,9 @@ public class ArraySegment_1<T extends IJCOBridgeReflected> extends system.ValueT
         java.lang.Object retObjectSlice = null;
         try {
             retObjectSlice = classInstance.Invoke("Slice", index);
-            JCObject objSlice = (JCObject)retObjectSlice;
-            return new ArraySegment_1(objSlice);
+            return new ArraySegment_1(retObjectSlice);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSlice != null ? retObjectSlice.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSlice != null ? retObjectSlice.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

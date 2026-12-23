@@ -180,10 +180,9 @@ public class PackageStore extends NetObject  {
         java.lang.Object retObjectGetPackage = null;
         try {
             retObjectGetPackage = classType.Invoke("GetPackage", uri == null ? null : uri.getJCOInstance());
-            JCObject objGetPackage = (JCObject)retObjectGetPackage;
-            return new Package(objGetPackage);
+            return new Package(retObjectGetPackage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPackage != null ? retObjectGetPackage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPackage != null ? retObjectGetPackage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

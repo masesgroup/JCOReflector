@@ -160,10 +160,9 @@ public class IWindowsFormsEditorServiceImplementation extends NetObject implemen
         java.lang.Object retObjectShowDialog = null;
         try {
             retObjectShowDialog = classInstance.Invoke("ShowDialog", dialog == null ? null : dialog.getJCOInstance());
-            JCObject objShowDialog = (JCObject)retObjectShowDialog;
-            return new DialogResult(objShowDialog);
+            return new DialogResult(retObjectShowDialog);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShowDialog != null ? retObjectShowDialog.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShowDialog != null ? retObjectShowDialog.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

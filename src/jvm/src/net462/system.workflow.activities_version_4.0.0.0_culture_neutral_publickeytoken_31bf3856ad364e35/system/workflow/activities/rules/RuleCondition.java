@@ -217,10 +217,9 @@ public class RuleCondition extends NetObject  {
         java.lang.Object retObjectGetDependencies = null;
         try {
             retObjectGetDependencies = classInstance.Invoke("GetDependencies", validation == null ? null : validation.getJCOInstance());
-            JCObject objGetDependencies = (JCObject)retObjectGetDependencies;
-            return new ICollection_1Implementation(objGetDependencies);
+            return new ICollection_1Implementation(retObjectGetDependencies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDependencies != null ? retObjectGetDependencies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDependencies != null ? retObjectGetDependencies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -239,10 +238,9 @@ public class RuleCondition extends NetObject  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new RuleCondition(objClone);
+            return new RuleCondition(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

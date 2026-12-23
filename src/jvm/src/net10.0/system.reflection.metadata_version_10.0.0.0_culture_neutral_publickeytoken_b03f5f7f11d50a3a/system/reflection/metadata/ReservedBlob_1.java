@@ -172,10 +172,9 @@ public class ReservedBlob_1<THandle extends IJCOBridgeReflected> extends system.
         java.lang.Object retObjectCreateWriter = null;
         try {
             retObjectCreateWriter = classInstance.Invoke("CreateWriter");
-            JCObject objCreateWriter = (JCObject)retObjectCreateWriter;
-            return new BlobWriter(objCreateWriter);
+            return new BlobWriter(retObjectCreateWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateWriter != null ? retObjectCreateWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateWriter != null ? retObjectCreateWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -198,10 +197,9 @@ public class ReservedBlob_1<THandle extends IJCOBridgeReflected> extends system.
         java.lang.Object retObjectContent = null;
         try {
             retObjectContent = classInstance.Get("Content");
-            JCObject val = (JCObject)retObjectContent;
-            return new Blob(val);
+            return new Blob(retObjectContent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContent != null ? retObjectContent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContent != null ? retObjectContent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

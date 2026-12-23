@@ -245,10 +245,9 @@ public class ActiveDirectorySite extends NetObject implements AutoCloseable {
         java.lang.Object retObjectFindByName = null;
         try {
             retObjectFindByName = classType.Invoke("FindByName", context == null ? null : context.getJCOInstance(), siteName);
-            JCObject objFindByName = (JCObject)retObjectFindByName;
-            return new ActiveDirectorySite(objFindByName);
+            return new ActiveDirectorySite(retObjectFindByName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindByName != null ? retObjectFindByName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindByName != null ? retObjectFindByName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -286,10 +285,9 @@ public class ActiveDirectorySite extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetComputerSite = null;
         try {
             retObjectGetComputerSite = classType.Invoke("GetComputerSite");
-            JCObject objGetComputerSite = (JCObject)retObjectGetComputerSite;
-            return new ActiveDirectorySite(objGetComputerSite);
+            return new ActiveDirectorySite(retObjectGetComputerSite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetComputerSite != null ? retObjectGetComputerSite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetComputerSite != null ? retObjectGetComputerSite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -319,10 +317,9 @@ public class ActiveDirectorySite extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetDirectoryEntry = null;
         try {
             retObjectGetDirectoryEntry = classInstance.Invoke("GetDirectoryEntry");
-            JCObject objGetDirectoryEntry = (JCObject)retObjectGetDirectoryEntry;
-            return new DirectoryEntry(objGetDirectoryEntry);
+            return new DirectoryEntry(retObjectGetDirectoryEntry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDirectoryEntry != null ? retObjectGetDirectoryEntry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDirectoryEntry != null ? retObjectGetDirectoryEntry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -461,10 +458,9 @@ public class ActiveDirectorySite extends NetObject implements AutoCloseable {
         java.lang.Object retObjectIntraSiteReplicationSchedule = null;
         try {
             retObjectIntraSiteReplicationSchedule = classInstance.Get("IntraSiteReplicationSchedule");
-            JCObject val = (JCObject)retObjectIntraSiteReplicationSchedule;
-            return new ActiveDirectorySchedule(val);
+            return new ActiveDirectorySchedule(retObjectIntraSiteReplicationSchedule);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIntraSiteReplicationSchedule != null ? retObjectIntraSiteReplicationSchedule.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIntraSiteReplicationSchedule != null ? retObjectIntraSiteReplicationSchedule.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -530,10 +526,9 @@ public class ActiveDirectorySite extends NetObject implements AutoCloseable {
         java.lang.Object retObjectOptions = null;
         try {
             retObjectOptions = classInstance.Get("Options");
-            JCObject val = (JCObject)retObjectOptions;
-            return new ActiveDirectorySiteOptions(val);
+            return new ActiveDirectorySiteOptions(retObjectOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOptions != null ? retObjectOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOptions != null ? retObjectOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -598,10 +593,9 @@ public class ActiveDirectorySite extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSubnets = null;
         try {
             retObjectSubnets = classInstance.Get("Subnets");
-            JCObject val = (JCObject)retObjectSubnets;
-            return new ActiveDirectorySubnetCollection(val);
+            return new ActiveDirectorySubnetCollection(retObjectSubnets);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubnets != null ? retObjectSubnets.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubnets != null ? retObjectSubnets.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -634,10 +628,9 @@ public class ActiveDirectorySite extends NetObject implements AutoCloseable {
         java.lang.Object retObjectInterSiteTopologyGenerator = null;
         try {
             retObjectInterSiteTopologyGenerator = classInstance.Get("InterSiteTopologyGenerator");
-            JCObject val = (JCObject)retObjectInterSiteTopologyGenerator;
-            return new DirectoryServer(val);
+            return new DirectoryServer(retObjectInterSiteTopologyGenerator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInterSiteTopologyGenerator != null ? retObjectInterSiteTopologyGenerator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInterSiteTopologyGenerator != null ? retObjectInterSiteTopologyGenerator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -702,10 +695,9 @@ public class ActiveDirectorySite extends NetObject implements AutoCloseable {
         java.lang.Object retObjectPreferredRpcBridgeheadServers = null;
         try {
             retObjectPreferredRpcBridgeheadServers = classInstance.Get("PreferredRpcBridgeheadServers");
-            JCObject val = (JCObject)retObjectPreferredRpcBridgeheadServers;
-            return new DirectoryServerCollection(val);
+            return new DirectoryServerCollection(retObjectPreferredRpcBridgeheadServers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreferredRpcBridgeheadServers != null ? retObjectPreferredRpcBridgeheadServers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreferredRpcBridgeheadServers != null ? retObjectPreferredRpcBridgeheadServers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -739,10 +731,9 @@ public class ActiveDirectorySite extends NetObject implements AutoCloseable {
         java.lang.Object retObjectPreferredSmtpBridgeheadServers = null;
         try {
             retObjectPreferredSmtpBridgeheadServers = classInstance.Get("PreferredSmtpBridgeheadServers");
-            JCObject val = (JCObject)retObjectPreferredSmtpBridgeheadServers;
-            return new DirectoryServerCollection(val);
+            return new DirectoryServerCollection(retObjectPreferredSmtpBridgeheadServers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreferredSmtpBridgeheadServers != null ? retObjectPreferredSmtpBridgeheadServers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreferredSmtpBridgeheadServers != null ? retObjectPreferredSmtpBridgeheadServers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -772,10 +763,9 @@ public class ActiveDirectorySite extends NetObject implements AutoCloseable {
         java.lang.Object retObjectDomains = null;
         try {
             retObjectDomains = classInstance.Get("Domains");
-            JCObject val = (JCObject)retObjectDomains;
-            return new DomainCollection(val);
+            return new DomainCollection(retObjectDomains);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDomains != null ? retObjectDomains.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDomains != null ? retObjectDomains.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -808,10 +798,9 @@ public class ActiveDirectorySite extends NetObject implements AutoCloseable {
         java.lang.Object retObjectBridgeheadServers = null;
         try {
             retObjectBridgeheadServers = classInstance.Get("BridgeheadServers");
-            JCObject val = (JCObject)retObjectBridgeheadServers;
-            return new ReadOnlyDirectoryServerCollection(val);
+            return new ReadOnlyDirectoryServerCollection(retObjectBridgeheadServers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBridgeheadServers != null ? retObjectBridgeheadServers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBridgeheadServers != null ? retObjectBridgeheadServers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -849,10 +838,9 @@ public class ActiveDirectorySite extends NetObject implements AutoCloseable {
         java.lang.Object retObjectServers = null;
         try {
             retObjectServers = classInstance.Get("Servers");
-            JCObject val = (JCObject)retObjectServers;
-            return new ReadOnlyDirectoryServerCollection(val);
+            return new ReadOnlyDirectoryServerCollection(retObjectServers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServers != null ? retObjectServers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServers != null ? retObjectServers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -884,10 +872,9 @@ public class ActiveDirectorySite extends NetObject implements AutoCloseable {
         java.lang.Object retObjectAdjacentSites = null;
         try {
             retObjectAdjacentSites = classInstance.Get("AdjacentSites");
-            JCObject val = (JCObject)retObjectAdjacentSites;
-            return new ReadOnlySiteCollection(val);
+            return new ReadOnlySiteCollection(retObjectAdjacentSites);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdjacentSites != null ? retObjectAdjacentSites.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdjacentSites != null ? retObjectAdjacentSites.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -919,10 +906,9 @@ public class ActiveDirectorySite extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSiteLinks = null;
         try {
             retObjectSiteLinks = classInstance.Get("SiteLinks");
-            JCObject val = (JCObject)retObjectSiteLinks;
-            return new ReadOnlySiteLinkCollection(val);
+            return new ReadOnlySiteLinkCollection(retObjectSiteLinks);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSiteLinks != null ? retObjectSiteLinks.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSiteLinks != null ? retObjectSiteLinks.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

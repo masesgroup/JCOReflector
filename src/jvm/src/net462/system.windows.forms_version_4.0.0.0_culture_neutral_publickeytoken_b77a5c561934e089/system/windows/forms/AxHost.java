@@ -256,10 +256,9 @@ public class AxHost extends system.windows.forms.Control  {
         java.lang.Object retObjectGetOcx = null;
         try {
             retObjectGetOcx = classInstance.Invoke("GetOcx");
-            JCObject objGetOcx = (JCObject)retObjectGetOcx;
-            return new NetObject(objGetOcx);
+            return new NetObject(retObjectGetOcx);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetOcx != null ? retObjectGetOcx.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetOcx != null ? retObjectGetOcx.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -846,10 +845,9 @@ public class AxHost extends system.windows.forms.Control  {
         java.lang.Object retObjectContainingControl = null;
         try {
             retObjectContainingControl = classInstance.Get("ContainingControl");
-            JCObject val = (JCObject)retObjectContainingControl;
-            return new ContainerControl(val);
+            return new ContainerControl(retObjectContainingControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContainingControl != null ? retObjectContainingControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContainingControl != null ? retObjectContainingControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -885,10 +883,9 @@ public class AxHost extends system.windows.forms.Control  {
         java.lang.Object retObjectImeMode = null;
         try {
             retObjectImeMode = classInstance.Get("ImeMode");
-            JCObject val = (JCObject)retObjectImeMode;
-            return new ImeMode(val);
+            return new ImeMode(retObjectImeMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImeMode != null ? retObjectImeMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImeMode != null ? retObjectImeMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -272,10 +272,9 @@ public class DataTypeAttribute extends system.componentmodel.dataannotations.Val
         java.lang.Object retObjectDataType = null;
         try {
             retObjectDataType = classInstance.Get("DataType");
-            JCObject val = (JCObject)retObjectDataType;
-            return new DataType(val);
+            return new DataType(retObjectDataType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataType != null ? retObjectDataType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataType != null ? retObjectDataType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -294,10 +293,9 @@ public class DataTypeAttribute extends system.componentmodel.dataannotations.Val
         java.lang.Object retObjectDisplayFormat = null;
         try {
             retObjectDisplayFormat = classInstance.Get("DisplayFormat");
-            JCObject val = (JCObject)retObjectDisplayFormat;
-            return new DisplayFormatAttribute(val);
+            return new DisplayFormatAttribute(retObjectDisplayFormat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisplayFormat != null ? retObjectDisplayFormat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisplayFormat != null ? retObjectDisplayFormat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

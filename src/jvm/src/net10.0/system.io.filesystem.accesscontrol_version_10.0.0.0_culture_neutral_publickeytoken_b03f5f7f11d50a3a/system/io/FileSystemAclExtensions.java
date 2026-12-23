@@ -192,10 +192,9 @@ public class FileSystemAclExtensions extends NetObject  {
         java.lang.Object retObjectCreateDirectory = null;
         try {
             retObjectCreateDirectory = classType.Invoke("CreateDirectory", directorySecurity == null ? null : directorySecurity.getJCOInstance(), path);
-            JCObject objCreateDirectory = (JCObject)retObjectCreateDirectory;
-            return new DirectoryInfo(objCreateDirectory);
+            return new DirectoryInfo(retObjectCreateDirectory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDirectory != null ? retObjectCreateDirectory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDirectory != null ? retObjectCreateDirectory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -239,10 +238,9 @@ public class FileSystemAclExtensions extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", fileInfo == null ? null : fileInfo.getJCOInstance(), mode == null ? null : mode.getJCOInstance(), rights == null ? null : rights.getJCOInstance(), share == null ? null : share.getJCOInstance(), bufferSize, options == null ? null : options.getJCOInstance(), fileSecurity == null ? null : fileSecurity.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new FileStream(objCreate);
+            return new FileStream(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -280,10 +278,9 @@ public class FileSystemAclExtensions extends NetObject  {
         java.lang.Object retObjectGetAccessControl = null;
         try {
             retObjectGetAccessControl = classType.Invoke("GetAccessControl", directoryInfo == null ? null : directoryInfo.getJCOInstance(), includeSections == null ? null : includeSections.getJCOInstance());
-            JCObject objGetAccessControl = (JCObject)retObjectGetAccessControl;
-            return new DirectorySecurity(objGetAccessControl);
+            return new DirectorySecurity(retObjectGetAccessControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAccessControl != null ? retObjectGetAccessControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAccessControl != null ? retObjectGetAccessControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -320,10 +317,9 @@ public class FileSystemAclExtensions extends NetObject  {
         java.lang.Object retObjectGetAccessControl = null;
         try {
             retObjectGetAccessControl = classType.Invoke("GetAccessControl", directoryInfo == null ? null : directoryInfo.getJCOInstance());
-            JCObject objGetAccessControl = (JCObject)retObjectGetAccessControl;
-            return new DirectorySecurity(objGetAccessControl);
+            return new DirectorySecurity(retObjectGetAccessControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAccessControl != null ? retObjectGetAccessControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAccessControl != null ? retObjectGetAccessControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -361,10 +357,9 @@ public class FileSystemAclExtensions extends NetObject  {
         java.lang.Object retObjectGetAccessControl = null;
         try {
             retObjectGetAccessControl = classType.Invoke("GetAccessControl", fileInfo == null ? null : fileInfo.getJCOInstance(), includeSections == null ? null : includeSections.getJCOInstance());
-            JCObject objGetAccessControl = (JCObject)retObjectGetAccessControl;
-            return new FileSecurity(objGetAccessControl);
+            return new FileSecurity(retObjectGetAccessControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAccessControl != null ? retObjectGetAccessControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAccessControl != null ? retObjectGetAccessControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -400,10 +395,9 @@ public class FileSystemAclExtensions extends NetObject  {
         java.lang.Object retObjectGetAccessControl = null;
         try {
             retObjectGetAccessControl = classType.Invoke("GetAccessControl", fileInfo == null ? null : fileInfo.getJCOInstance());
-            JCObject objGetAccessControl = (JCObject)retObjectGetAccessControl;
-            return new FileSecurity(objGetAccessControl);
+            return new FileSecurity(retObjectGetAccessControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAccessControl != null ? retObjectGetAccessControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAccessControl != null ? retObjectGetAccessControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -438,10 +432,9 @@ public class FileSystemAclExtensions extends NetObject  {
         java.lang.Object retObjectGetAccessControl = null;
         try {
             retObjectGetAccessControl = classType.Invoke("GetAccessControl", fileStream == null ? null : fileStream.getJCOInstance());
-            JCObject objGetAccessControl = (JCObject)retObjectGetAccessControl;
-            return new FileSecurity(objGetAccessControl);
+            return new FileSecurity(retObjectGetAccessControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAccessControl != null ? retObjectGetAccessControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAccessControl != null ? retObjectGetAccessControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

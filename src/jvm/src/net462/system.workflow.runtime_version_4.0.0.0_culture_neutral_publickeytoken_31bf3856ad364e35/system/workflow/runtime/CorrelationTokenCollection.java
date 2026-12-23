@@ -197,10 +197,9 @@ public class CorrelationTokenCollection extends system.collections.objectmodel.K
         java.lang.Object retObjectGetCorrelationToken = null;
         try {
             retObjectGetCorrelationToken = classType.Invoke("GetCorrelationToken", activity == null ? null : activity.getJCOInstance(), correlationTokenName, ownerActivityName);
-            JCObject objGetCorrelationToken = (JCObject)retObjectGetCorrelationToken;
-            return new CorrelationToken(objGetCorrelationToken);
+            return new CorrelationToken(retObjectGetCorrelationToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCorrelationToken != null ? retObjectGetCorrelationToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCorrelationToken != null ? retObjectGetCorrelationToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -222,10 +221,9 @@ public class CorrelationTokenCollection extends system.collections.objectmodel.K
         java.lang.Object retObjectGetItem = null;
         try {
             retObjectGetItem = classInstance.Invoke("GetItem", key);
-            JCObject objGetItem = (JCObject)retObjectGetItem;
-            return new CorrelationToken(objGetItem);
+            return new CorrelationToken(retObjectGetItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetItem != null ? retObjectGetItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetItem != null ? retObjectGetItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

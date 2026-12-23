@@ -193,10 +193,9 @@ public class PropertyTabChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectNewTab = null;
         try {
             retObjectNewTab = classInstance.Get("NewTab");
-            JCObject val = (JCObject)retObjectNewTab;
-            return new PropertyTab(val);
+            return new PropertyTab(retObjectNewTab);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewTab != null ? retObjectNewTab.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewTab != null ? retObjectNewTab.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -215,10 +214,9 @@ public class PropertyTabChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectOldTab = null;
         try {
             retObjectOldTab = classInstance.Get("OldTab");
-            JCObject val = (JCObject)retObjectOldTab;
-            return new PropertyTab(val);
+            return new PropertyTab(retObjectOldTab);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOldTab != null ? retObjectOldTab.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOldTab != null ? retObjectOldTab.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

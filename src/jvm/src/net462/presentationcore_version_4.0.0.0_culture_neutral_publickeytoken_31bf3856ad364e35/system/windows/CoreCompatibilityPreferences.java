@@ -222,10 +222,9 @@ public class CoreCompatibilityPreferences extends NetObject  {
         java.lang.Object retObjectEnableMultiMonitorDisplayClipping = null;
         try {
             retObjectEnableMultiMonitorDisplayClipping = classType.Get("EnableMultiMonitorDisplayClipping");
-            JCObject val = (JCObject)retObjectEnableMultiMonitorDisplayClipping;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectEnableMultiMonitorDisplayClipping);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnableMultiMonitorDisplayClipping != null ? retObjectEnableMultiMonitorDisplayClipping.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnableMultiMonitorDisplayClipping != null ? retObjectEnableMultiMonitorDisplayClipping.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

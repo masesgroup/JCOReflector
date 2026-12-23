@@ -242,10 +242,9 @@ public class ElementLocalizability extends NetObject  {
         java.lang.Object retObjectAttribute = null;
         try {
             retObjectAttribute = classInstance.Get("Attribute");
-            JCObject val = (JCObject)retObjectAttribute;
-            return new LocalizabilityAttribute(val);
+            return new LocalizabilityAttribute(retObjectAttribute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAttribute != null ? retObjectAttribute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAttribute != null ? retObjectAttribute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

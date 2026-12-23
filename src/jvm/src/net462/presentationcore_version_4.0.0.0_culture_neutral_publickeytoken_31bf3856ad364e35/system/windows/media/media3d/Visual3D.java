@@ -247,10 +247,9 @@ public class Visual3D extends system.windows.DependencyObject  {
         java.lang.Object retObjectGetAnimationBaseValue = null;
         try {
             retObjectGetAnimationBaseValue = classInstance.Invoke("GetAnimationBaseValue", dp == null ? null : dp.getJCOInstance());
-            JCObject objGetAnimationBaseValue = (JCObject)retObjectGetAnimationBaseValue;
-            return new NetObject(objGetAnimationBaseValue);
+            return new NetObject(retObjectGetAnimationBaseValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAnimationBaseValue != null ? retObjectGetAnimationBaseValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAnimationBaseValue != null ? retObjectGetAnimationBaseValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -275,10 +274,9 @@ public class Visual3D extends system.windows.DependencyObject  {
         java.lang.Object retObjectFindCommonVisualAncestor = null;
         try {
             retObjectFindCommonVisualAncestor = classInstance.Invoke("FindCommonVisualAncestor", otherVisual == null ? null : otherVisual.getJCOInstance());
-            JCObject objFindCommonVisualAncestor = (JCObject)retObjectFindCommonVisualAncestor;
-            return new DependencyObject(objFindCommonVisualAncestor);
+            return new DependencyObject(retObjectFindCommonVisualAncestor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindCommonVisualAncestor != null ? retObjectFindCommonVisualAncestor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindCommonVisualAncestor != null ? retObjectFindCommonVisualAncestor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -305,10 +303,9 @@ public class Visual3D extends system.windows.DependencyObject  {
         java.lang.Object retObjectTransformToAncestor = null;
         try {
             retObjectTransformToAncestor = classInstance.Invoke("TransformToAncestor", ancestor == null ? null : ancestor.getJCOInstance());
-            JCObject objTransformToAncestor = (JCObject)retObjectTransformToAncestor;
-            return new GeneralTransform3D(objTransformToAncestor);
+            return new GeneralTransform3D(retObjectTransformToAncestor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransformToAncestor != null ? retObjectTransformToAncestor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransformToAncestor != null ? retObjectTransformToAncestor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -335,10 +332,9 @@ public class Visual3D extends system.windows.DependencyObject  {
         java.lang.Object retObjectTransformToDescendant = null;
         try {
             retObjectTransformToDescendant = classInstance.Invoke("TransformToDescendant", descendant == null ? null : descendant.getJCOInstance());
-            JCObject objTransformToDescendant = (JCObject)retObjectTransformToDescendant;
-            return new GeneralTransform3D(objTransformToDescendant);
+            return new GeneralTransform3D(retObjectTransformToDescendant);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransformToDescendant != null ? retObjectTransformToDescendant.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransformToDescendant != null ? retObjectTransformToDescendant.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -366,10 +362,9 @@ public class Visual3D extends system.windows.DependencyObject  {
         java.lang.Object retObjectTransformToAncestor = null;
         try {
             retObjectTransformToAncestor = classInstance.Invoke("TransformToAncestor", ancestor == null ? null : ancestor.getJCOInstance());
-            JCObject objTransformToAncestor = (JCObject)retObjectTransformToAncestor;
-            return new GeneralTransform3DTo2D(objTransformToAncestor);
+            return new GeneralTransform3DTo2D(retObjectTransformToAncestor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransformToAncestor != null ? retObjectTransformToAncestor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransformToAncestor != null ? retObjectTransformToAncestor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -551,10 +546,9 @@ public class Visual3D extends system.windows.DependencyObject  {
         java.lang.Object retObjectTransform = null;
         try {
             retObjectTransform = classInstance.Get("Transform");
-            JCObject val = (JCObject)retObjectTransform;
-            return new Transform3D(val);
+            return new Transform3D(retObjectTransform);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

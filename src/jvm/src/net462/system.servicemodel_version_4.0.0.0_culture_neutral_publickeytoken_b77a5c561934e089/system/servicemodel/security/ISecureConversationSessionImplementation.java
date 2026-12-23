@@ -206,10 +206,9 @@ public class ISecureConversationSessionImplementation extends NetObject implemen
         java.lang.Object retObjectRemoteIdentity = null;
         try {
             retObjectRemoteIdentity = classInstance.Get("RemoteIdentity");
-            JCObject val = (JCObject)retObjectRemoteIdentity;
-            return new EndpointIdentity(val);
+            return new EndpointIdentity(retObjectRemoteIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoteIdentity != null ? retObjectRemoteIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoteIdentity != null ? retObjectRemoteIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -162,10 +162,9 @@ public class IEnvoyInfoImplementation extends NetObject implements IEnvoyInfo {
         java.lang.Object retObjectEnvoySinks = null;
         try {
             retObjectEnvoySinks = classInstance.Get("EnvoySinks");
-            JCObject val = (JCObject)retObjectEnvoySinks;
-            return new IMessageSinkImplementation(val);
+            return new IMessageSinkImplementation(retObjectEnvoySinks);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnvoySinks != null ? retObjectEnvoySinks.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnvoySinks != null ? retObjectEnvoySinks.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

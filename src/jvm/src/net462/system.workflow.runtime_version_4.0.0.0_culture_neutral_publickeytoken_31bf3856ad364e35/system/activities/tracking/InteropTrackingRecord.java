@@ -200,10 +200,9 @@ public class InteropTrackingRecord extends system.activities.tracking.CustomTrac
         java.lang.Object retObjectTrackingRecord = null;
         try {
             retObjectTrackingRecord = classInstance.Get("TrackingRecord");
-            JCObject val = (JCObject)retObjectTrackingRecord;
-            return new TrackingRecord(val);
+            return new TrackingRecord(retObjectTrackingRecord);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrackingRecord != null ? retObjectTrackingRecord.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrackingRecord != null ? retObjectTrackingRecord.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

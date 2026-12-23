@@ -207,10 +207,9 @@ public class CredentialCache extends NetObjectEnumerable  {
         java.lang.Object retObjectGetCredential = null;
         try {
             retObjectGetCredential = classInstance.Invoke("GetCredential", host, port, authenticationType);
-            JCObject objGetCredential = (JCObject)retObjectGetCredential;
-            return new NetworkCredential(objGetCredential);
+            return new NetworkCredential(retObjectGetCredential);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCredential != null ? retObjectGetCredential.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCredential != null ? retObjectGetCredential.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -243,10 +242,9 @@ public class CredentialCache extends NetObjectEnumerable  {
         java.lang.Object retObjectGetCredential = null;
         try {
             retObjectGetCredential = classInstance.Invoke("GetCredential", uriPrefix == null ? null : uriPrefix.getJCOInstance(), authType);
-            JCObject objGetCredential = (JCObject)retObjectGetCredential;
-            return new NetworkCredential(objGetCredential);
+            return new NetworkCredential(retObjectGetCredential);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCredential != null ? retObjectGetCredential.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCredential != null ? retObjectGetCredential.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -384,10 +382,9 @@ public class CredentialCache extends NetObjectEnumerable  {
         java.lang.Object retObjectDefaultCredentials = null;
         try {
             retObjectDefaultCredentials = classType.Get("DefaultCredentials");
-            JCObject val = (JCObject)retObjectDefaultCredentials;
-            return new ICredentialsImplementation(val);
+            return new ICredentialsImplementation(retObjectDefaultCredentials);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultCredentials != null ? retObjectDefaultCredentials.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultCredentials != null ? retObjectDefaultCredentials.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -413,10 +410,9 @@ public class CredentialCache extends NetObjectEnumerable  {
         java.lang.Object retObjectDefaultNetworkCredentials = null;
         try {
             retObjectDefaultNetworkCredentials = classType.Get("DefaultNetworkCredentials");
-            JCObject val = (JCObject)retObjectDefaultNetworkCredentials;
-            return new NetworkCredential(val);
+            return new NetworkCredential(retObjectDefaultNetworkCredentials);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultNetworkCredentials != null ? retObjectDefaultNetworkCredentials.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultNetworkCredentials != null ? retObjectDefaultNetworkCredentials.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

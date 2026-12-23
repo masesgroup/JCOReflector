@@ -187,10 +187,9 @@ public class ControlMutationExtensions extends NetObject  {
         java.lang.Object retObjectSuspendPainting = null;
         try {
             retObjectSuspendPainting = classType.Invoke("SuspendPainting", target == null ? null : target.getJCOInstance(), suspendLayoutContainerFilter);
-            JCObject objSuspendPainting = (JCObject)retObjectSuspendPainting;
-            return new IDisposableImplementation(objSuspendPainting);
+            return new IDisposableImplementation(retObjectSuspendPainting);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSuspendPainting != null ? retObjectSuspendPainting.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSuspendPainting != null ? retObjectSuspendPainting.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -224,10 +223,9 @@ public class ControlMutationExtensions extends NetObject  {
         java.lang.Object retObjectSuspendPainting = null;
         try {
             retObjectSuspendPainting = classType.Invoke("SuspendPainting", target == null ? null : target.getJCOInstance(), layoutSuspendTraversal == null ? null : layoutSuspendTraversal.getJCOInstance());
-            JCObject objSuspendPainting = (JCObject)retObjectSuspendPainting;
-            return new IDisposableImplementation(objSuspendPainting);
+            return new IDisposableImplementation(retObjectSuspendPainting);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSuspendPainting != null ? retObjectSuspendPainting.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSuspendPainting != null ? retObjectSuspendPainting.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -259,10 +257,9 @@ public class ControlMutationExtensions extends NetObject  {
         java.lang.Object retObjectSuspendPainting = null;
         try {
             retObjectSuspendPainting = classType.Invoke("SuspendPainting", target == null ? null : target.getJCOInstance());
-            JCObject objSuspendPainting = (JCObject)retObjectSuspendPainting;
-            return new IDisposableImplementation(objSuspendPainting);
+            return new IDisposableImplementation(retObjectSuspendPainting);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSuspendPainting != null ? retObjectSuspendPainting.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSuspendPainting != null ? retObjectSuspendPainting.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

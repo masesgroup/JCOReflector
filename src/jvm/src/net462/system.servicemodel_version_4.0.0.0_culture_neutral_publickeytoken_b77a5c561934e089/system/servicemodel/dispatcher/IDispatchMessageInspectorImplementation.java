@@ -163,10 +163,9 @@ public class IDispatchMessageInspectorImplementation extends NetObject implement
         java.lang.Object retObjectAfterReceiveRequest = null;
         try {
             retObjectAfterReceiveRequest = classInstance.Invoke("AfterReceiveRequest", request.getJCRefOut(), channel == null ? null : channel.getJCOInstance(), instanceContext == null ? null : instanceContext.getJCOInstance());
-            JCObject objAfterReceiveRequest = (JCObject)retObjectAfterReceiveRequest;
-            return new NetObject(objAfterReceiveRequest);
+            return new NetObject(retObjectAfterReceiveRequest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAfterReceiveRequest != null ? retObjectAfterReceiveRequest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAfterReceiveRequest != null ? retObjectAfterReceiveRequest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

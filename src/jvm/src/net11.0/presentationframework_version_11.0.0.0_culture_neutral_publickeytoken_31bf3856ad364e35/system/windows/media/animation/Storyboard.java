@@ -463,10 +463,9 @@ public class Storyboard extends system.windows.media.animation.ParallelTimeline 
         java.lang.Object retObjectGetCurrentGlobalSpeed = null;
         try {
             retObjectGetCurrentGlobalSpeed = classInstance.Invoke("GetCurrentGlobalSpeed", containingObject == null ? null : containingObject.getJCOInstance());
-            JCObject objGetCurrentGlobalSpeed = (JCObject)retObjectGetCurrentGlobalSpeed;
-            return new Nullable_1(objGetCurrentGlobalSpeed);
+            return new Nullable_1(retObjectGetCurrentGlobalSpeed);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCurrentGlobalSpeed != null ? retObjectGetCurrentGlobalSpeed.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCurrentGlobalSpeed != null ? retObjectGetCurrentGlobalSpeed.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -495,10 +494,9 @@ public class Storyboard extends system.windows.media.animation.ParallelTimeline 
         java.lang.Object retObjectGetCurrentGlobalSpeed = null;
         try {
             retObjectGetCurrentGlobalSpeed = classInstance.Invoke("GetCurrentGlobalSpeed", containingObject == null ? null : containingObject.getJCOInstance());
-            JCObject objGetCurrentGlobalSpeed = (JCObject)retObjectGetCurrentGlobalSpeed;
-            return new Nullable_1(objGetCurrentGlobalSpeed);
+            return new Nullable_1(retObjectGetCurrentGlobalSpeed);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCurrentGlobalSpeed != null ? retObjectGetCurrentGlobalSpeed.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCurrentGlobalSpeed != null ? retObjectGetCurrentGlobalSpeed.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -527,10 +525,9 @@ public class Storyboard extends system.windows.media.animation.ParallelTimeline 
         java.lang.Object retObjectGetCurrentProgress = null;
         try {
             retObjectGetCurrentProgress = classInstance.Invoke("GetCurrentProgress", containingObject == null ? null : containingObject.getJCOInstance());
-            JCObject objGetCurrentProgress = (JCObject)retObjectGetCurrentProgress;
-            return new Nullable_1(objGetCurrentProgress);
+            return new Nullable_1(retObjectGetCurrentProgress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCurrentProgress != null ? retObjectGetCurrentProgress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCurrentProgress != null ? retObjectGetCurrentProgress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -559,10 +556,9 @@ public class Storyboard extends system.windows.media.animation.ParallelTimeline 
         java.lang.Object retObjectGetCurrentProgress = null;
         try {
             retObjectGetCurrentProgress = classInstance.Invoke("GetCurrentProgress", containingObject == null ? null : containingObject.getJCOInstance());
-            JCObject objGetCurrentProgress = (JCObject)retObjectGetCurrentProgress;
-            return new Nullable_1(objGetCurrentProgress);
+            return new Nullable_1(retObjectGetCurrentProgress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCurrentProgress != null ? retObjectGetCurrentProgress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCurrentProgress != null ? retObjectGetCurrentProgress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -591,10 +587,9 @@ public class Storyboard extends system.windows.media.animation.ParallelTimeline 
         java.lang.Object retObjectGetCurrentIteration = null;
         try {
             retObjectGetCurrentIteration = classInstance.Invoke("GetCurrentIteration", containingObject == null ? null : containingObject.getJCOInstance());
-            JCObject objGetCurrentIteration = (JCObject)retObjectGetCurrentIteration;
-            return new Nullable_1(objGetCurrentIteration);
+            return new Nullable_1(retObjectGetCurrentIteration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCurrentIteration != null ? retObjectGetCurrentIteration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCurrentIteration != null ? retObjectGetCurrentIteration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -623,10 +618,9 @@ public class Storyboard extends system.windows.media.animation.ParallelTimeline 
         java.lang.Object retObjectGetCurrentIteration = null;
         try {
             retObjectGetCurrentIteration = classInstance.Invoke("GetCurrentIteration", containingObject == null ? null : containingObject.getJCOInstance());
-            JCObject objGetCurrentIteration = (JCObject)retObjectGetCurrentIteration;
-            return new Nullable_1(objGetCurrentIteration);
+            return new Nullable_1(retObjectGetCurrentIteration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCurrentIteration != null ? retObjectGetCurrentIteration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCurrentIteration != null ? retObjectGetCurrentIteration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -655,10 +649,9 @@ public class Storyboard extends system.windows.media.animation.ParallelTimeline 
         java.lang.Object retObjectGetCurrentTime = null;
         try {
             retObjectGetCurrentTime = classInstance.Invoke("GetCurrentTime", containingObject == null ? null : containingObject.getJCOInstance());
-            JCObject objGetCurrentTime = (JCObject)retObjectGetCurrentTime;
-            return new Nullable_1(objGetCurrentTime);
+            return new Nullable_1(retObjectGetCurrentTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCurrentTime != null ? retObjectGetCurrentTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCurrentTime != null ? retObjectGetCurrentTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -687,10 +680,9 @@ public class Storyboard extends system.windows.media.animation.ParallelTimeline 
         java.lang.Object retObjectGetCurrentTime = null;
         try {
             retObjectGetCurrentTime = classInstance.Invoke("GetCurrentTime", containingObject == null ? null : containingObject.getJCOInstance());
-            JCObject objGetCurrentTime = (JCObject)retObjectGetCurrentTime;
-            return new Nullable_1(objGetCurrentTime);
+            return new Nullable_1(retObjectGetCurrentTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCurrentTime != null ? retObjectGetCurrentTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCurrentTime != null ? retObjectGetCurrentTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -749,10 +741,9 @@ public class Storyboard extends system.windows.media.animation.ParallelTimeline 
         java.lang.Object retObjectGetCurrentTime = null;
         try {
             retObjectGetCurrentTime = classInstance.Invoke("GetCurrentTime");
-            JCObject objGetCurrentTime = (JCObject)retObjectGetCurrentTime;
-            return new TimeSpan(objGetCurrentTime);
+            return new TimeSpan(retObjectGetCurrentTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCurrentTime != null ? retObjectGetCurrentTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCurrentTime != null ? retObjectGetCurrentTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -781,10 +772,9 @@ public class Storyboard extends system.windows.media.animation.ParallelTimeline 
         java.lang.Object retObjectGetTarget = null;
         try {
             retObjectGetTarget = classType.Invoke("GetTarget", element == null ? null : element.getJCOInstance());
-            JCObject objGetTarget = (JCObject)retObjectGetTarget;
-            return new DependencyObject(objGetTarget);
+            return new DependencyObject(retObjectGetTarget);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTarget != null ? retObjectGetTarget.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTarget != null ? retObjectGetTarget.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -812,10 +802,9 @@ public class Storyboard extends system.windows.media.animation.ParallelTimeline 
         java.lang.Object retObjectGetCurrentState = null;
         try {
             retObjectGetCurrentState = classInstance.Invoke("GetCurrentState");
-            JCObject objGetCurrentState = (JCObject)retObjectGetCurrentState;
-            return new ClockState(objGetCurrentState);
+            return new ClockState(retObjectGetCurrentState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCurrentState != null ? retObjectGetCurrentState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCurrentState != null ? retObjectGetCurrentState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -844,10 +833,9 @@ public class Storyboard extends system.windows.media.animation.ParallelTimeline 
         java.lang.Object retObjectGetCurrentState = null;
         try {
             retObjectGetCurrentState = classInstance.Invoke("GetCurrentState", containingObject == null ? null : containingObject.getJCOInstance());
-            JCObject objGetCurrentState = (JCObject)retObjectGetCurrentState;
-            return new ClockState(objGetCurrentState);
+            return new ClockState(retObjectGetCurrentState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCurrentState != null ? retObjectGetCurrentState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCurrentState != null ? retObjectGetCurrentState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -876,10 +864,9 @@ public class Storyboard extends system.windows.media.animation.ParallelTimeline 
         java.lang.Object retObjectGetCurrentState = null;
         try {
             retObjectGetCurrentState = classInstance.Invoke("GetCurrentState", containingObject == null ? null : containingObject.getJCOInstance());
-            JCObject objGetCurrentState = (JCObject)retObjectGetCurrentState;
-            return new ClockState(objGetCurrentState);
+            return new ClockState(retObjectGetCurrentState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCurrentState != null ? retObjectGetCurrentState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCurrentState != null ? retObjectGetCurrentState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -900,10 +887,9 @@ public class Storyboard extends system.windows.media.animation.ParallelTimeline 
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new Storyboard(objClone);
+            return new Storyboard(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -932,10 +918,9 @@ public class Storyboard extends system.windows.media.animation.ParallelTimeline 
         java.lang.Object retObjectGetTargetProperty = null;
         try {
             retObjectGetTargetProperty = classType.Invoke("GetTargetProperty", element == null ? null : element.getJCOInstance());
-            JCObject objGetTargetProperty = (JCObject)retObjectGetTargetProperty;
-            return new PropertyPath(objGetTargetProperty);
+            return new PropertyPath(retObjectGetTargetProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTargetProperty != null ? retObjectGetTargetProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTargetProperty != null ? retObjectGetTargetProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

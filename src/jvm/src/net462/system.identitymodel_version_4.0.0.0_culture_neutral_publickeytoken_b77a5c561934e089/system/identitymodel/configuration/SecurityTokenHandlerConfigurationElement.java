@@ -287,10 +287,9 @@ public class SecurityTokenHandlerConfigurationElement extends system.configurati
         java.lang.Object retObjectAudienceUris = null;
         try {
             retObjectAudienceUris = classInstance.Get("AudienceUris");
-            JCObject val = (JCObject)retObjectAudienceUris;
-            return new AudienceUriElementCollection(val);
+            return new AudienceUriElementCollection(retObjectAudienceUris);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAudienceUris != null ? retObjectAudienceUris.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAudienceUris != null ? retObjectAudienceUris.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -326,10 +325,9 @@ public class SecurityTokenHandlerConfigurationElement extends system.configurati
         java.lang.Object retObjectIssuerTokenResolver = null;
         try {
             retObjectIssuerTokenResolver = classInstance.Get("IssuerTokenResolver");
-            JCObject val = (JCObject)retObjectIssuerTokenResolver;
-            return new CustomTypeElement(val);
+            return new CustomTypeElement(retObjectIssuerTokenResolver);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIssuerTokenResolver != null ? retObjectIssuerTokenResolver.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIssuerTokenResolver != null ? retObjectIssuerTokenResolver.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -400,10 +398,9 @@ public class SecurityTokenHandlerConfigurationElement extends system.configurati
         java.lang.Object retObjectServiceTokenResolver = null;
         try {
             retObjectServiceTokenResolver = classInstance.Get("ServiceTokenResolver");
-            JCObject val = (JCObject)retObjectServiceTokenResolver;
-            return new CustomTypeElement(val);
+            return new CustomTypeElement(retObjectServiceTokenResolver);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServiceTokenResolver != null ? retObjectServiceTokenResolver.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServiceTokenResolver != null ? retObjectServiceTokenResolver.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -474,10 +471,9 @@ public class SecurityTokenHandlerConfigurationElement extends system.configurati
         java.lang.Object retObjectCaches = null;
         try {
             retObjectCaches = classInstance.Get("Caches");
-            JCObject val = (JCObject)retObjectCaches;
-            return new IdentityModelCachesElement(val);
+            return new IdentityModelCachesElement(retObjectCaches);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCaches != null ? retObjectCaches.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCaches != null ? retObjectCaches.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -548,10 +544,9 @@ public class SecurityTokenHandlerConfigurationElement extends system.configurati
         java.lang.Object retObjectIssuerNameRegistry = null;
         try {
             retObjectIssuerNameRegistry = classInstance.Get("IssuerNameRegistry");
-            JCObject val = (JCObject)retObjectIssuerNameRegistry;
-            return new IssuerNameRegistryElement(val);
+            return new IssuerNameRegistryElement(retObjectIssuerNameRegistry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIssuerNameRegistry != null ? retObjectIssuerNameRegistry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIssuerNameRegistry != null ? retObjectIssuerNameRegistry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -622,10 +617,9 @@ public class SecurityTokenHandlerConfigurationElement extends system.configurati
         java.lang.Object retObjectTokenReplayDetection = null;
         try {
             retObjectTokenReplayDetection = classInstance.Get("TokenReplayDetection");
-            JCObject val = (JCObject)retObjectTokenReplayDetection;
-            return new TokenReplayDetectionElement(val);
+            return new TokenReplayDetectionElement(retObjectTokenReplayDetection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTokenReplayDetection != null ? retObjectTokenReplayDetection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTokenReplayDetection != null ? retObjectTokenReplayDetection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -696,10 +690,9 @@ public class SecurityTokenHandlerConfigurationElement extends system.configurati
         java.lang.Object retObjectCertificateValidation = null;
         try {
             retObjectCertificateValidation = classInstance.Get("CertificateValidation");
-            JCObject val = (JCObject)retObjectCertificateValidation;
-            return new X509CertificateValidationElement(val);
+            return new X509CertificateValidationElement(retObjectCertificateValidation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCertificateValidation != null ? retObjectCertificateValidation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCertificateValidation != null ? retObjectCertificateValidation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -843,10 +836,9 @@ public class SecurityTokenHandlerConfigurationElement extends system.configurati
         java.lang.Object retObjectMaximumClockSkew = null;
         try {
             retObjectMaximumClockSkew = classInstance.Get("MaximumClockSkew");
-            JCObject val = (JCObject)retObjectMaximumClockSkew;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectMaximumClockSkew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaximumClockSkew != null ? retObjectMaximumClockSkew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaximumClockSkew != null ? retObjectMaximumClockSkew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

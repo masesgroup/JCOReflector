@@ -214,10 +214,9 @@ public class InputBinding extends system.windows.Freezable  {
         java.lang.Object retObjectCommandParameter = null;
         try {
             retObjectCommandParameter = classInstance.Get("CommandParameter");
-            JCObject val = (JCObject)retObjectCommandParameter;
-            return new NetObject(val);
+            return new NetObject(retObjectCommandParameter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCommandParameter != null ? retObjectCommandParameter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCommandParameter != null ? retObjectCommandParameter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -269,10 +268,9 @@ public class InputBinding extends system.windows.Freezable  {
         java.lang.Object retObjectCommandTarget = null;
         try {
             retObjectCommandTarget = classInstance.Get("CommandTarget");
-            JCObject val = (JCObject)retObjectCommandTarget;
-            return new IInputElementImplementation(val);
+            return new IInputElementImplementation(retObjectCommandTarget);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCommandTarget != null ? retObjectCommandTarget.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCommandTarget != null ? retObjectCommandTarget.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -324,10 +322,9 @@ public class InputBinding extends system.windows.Freezable  {
         java.lang.Object retObjectCommand = null;
         try {
             retObjectCommand = classInstance.Get("Command");
-            JCObject val = (JCObject)retObjectCommand;
-            return new ICommandImplementation(val);
+            return new ICommandImplementation(retObjectCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCommand != null ? retObjectCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCommand != null ? retObjectCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -377,10 +374,9 @@ public class InputBinding extends system.windows.Freezable  {
         java.lang.Object retObjectGesture = null;
         try {
             retObjectGesture = classInstance.Get("Gesture");
-            JCObject val = (JCObject)retObjectGesture;
-            return new InputGesture(val);
+            return new InputGesture(retObjectGesture);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGesture != null ? retObjectGesture.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGesture != null ? retObjectGesture.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

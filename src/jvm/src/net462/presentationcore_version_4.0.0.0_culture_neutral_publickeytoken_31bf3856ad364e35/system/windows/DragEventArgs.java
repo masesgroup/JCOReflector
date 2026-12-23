@@ -185,10 +185,9 @@ public class DragEventArgs extends system.windows.RoutedEventArgs  {
         java.lang.Object retObjectGetPosition = null;
         try {
             retObjectGetPosition = classInstance.Invoke("GetPosition", relativeTo == null ? null : relativeTo.getJCOInstance());
-            JCObject objGetPosition = (JCObject)retObjectGetPosition;
-            return new Point(objGetPosition);
+            return new Point(retObjectGetPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPosition != null ? retObjectGetPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPosition != null ? retObjectGetPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -211,10 +210,9 @@ public class DragEventArgs extends system.windows.RoutedEventArgs  {
         java.lang.Object retObjectAllowedEffects = null;
         try {
             retObjectAllowedEffects = classInstance.Get("AllowedEffects");
-            JCObject val = (JCObject)retObjectAllowedEffects;
-            return new DragDropEffects(val);
+            return new DragDropEffects(retObjectAllowedEffects);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAllowedEffects != null ? retObjectAllowedEffects.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAllowedEffects != null ? retObjectAllowedEffects.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -233,10 +231,9 @@ public class DragEventArgs extends system.windows.RoutedEventArgs  {
         java.lang.Object retObjectEffects = null;
         try {
             retObjectEffects = classInstance.Get("Effects");
-            JCObject val = (JCObject)retObjectEffects;
-            return new DragDropEffects(val);
+            return new DragDropEffects(retObjectEffects);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEffects != null ? retObjectEffects.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEffects != null ? retObjectEffects.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -283,10 +280,9 @@ public class DragEventArgs extends system.windows.RoutedEventArgs  {
         java.lang.Object retObjectKeyStates = null;
         try {
             retObjectKeyStates = classInstance.Get("KeyStates");
-            JCObject val = (JCObject)retObjectKeyStates;
-            return new DragDropKeyStates(val);
+            return new DragDropKeyStates(retObjectKeyStates);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyStates != null ? retObjectKeyStates.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyStates != null ? retObjectKeyStates.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -305,10 +301,9 @@ public class DragEventArgs extends system.windows.RoutedEventArgs  {
         java.lang.Object retObjectData = null;
         try {
             retObjectData = classInstance.Get("Data");
-            JCObject val = (JCObject)retObjectData;
-            return new IDataObjectImplementation(val);
+            return new IDataObjectImplementation(retObjectData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectData != null ? retObjectData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectData != null ? retObjectData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

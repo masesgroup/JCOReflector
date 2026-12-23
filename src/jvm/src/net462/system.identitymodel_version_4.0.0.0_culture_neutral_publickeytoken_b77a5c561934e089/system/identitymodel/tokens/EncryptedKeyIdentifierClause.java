@@ -422,10 +422,9 @@ public class EncryptedKeyIdentifierClause extends system.identitymodel.tokens.Bi
         java.lang.Object retObjectEncryptingKeyIdentifier = null;
         try {
             retObjectEncryptingKeyIdentifier = classInstance.Get("EncryptingKeyIdentifier");
-            JCObject val = (JCObject)retObjectEncryptingKeyIdentifier;
-            return new SecurityKeyIdentifier(val);
+            return new SecurityKeyIdentifier(retObjectEncryptingKeyIdentifier);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEncryptingKeyIdentifier != null ? retObjectEncryptingKeyIdentifier.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncryptingKeyIdentifier != null ? retObjectEncryptingKeyIdentifier.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

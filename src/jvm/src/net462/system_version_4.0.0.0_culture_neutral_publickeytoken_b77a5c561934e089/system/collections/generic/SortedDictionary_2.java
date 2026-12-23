@@ -516,10 +516,9 @@ public class SortedDictionary_2<TKey extends IJCOBridgeReflected, TValue extends
         java.lang.Object retObjectComparer = null;
         try {
             retObjectComparer = classInstance.Get("Comparer");
-            JCObject val = (JCObject)retObjectComparer;
-            return new IComparer_1Implementation(val);
+            return new IComparer_1Implementation(retObjectComparer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectComparer != null ? retObjectComparer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectComparer != null ? retObjectComparer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

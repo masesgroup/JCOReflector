@@ -231,10 +231,9 @@ public class TextLine extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetIndexedGlyphRuns = null;
         try {
             retObjectGetIndexedGlyphRuns = classInstance.Invoke("GetIndexedGlyphRuns");
-            JCObject objGetIndexedGlyphRuns = (JCObject)retObjectGetIndexedGlyphRuns;
-            return new IEnumerable_1Implementation(objGetIndexedGlyphRuns);
+            return new IEnumerable_1Implementation(retObjectGetIndexedGlyphRuns);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetIndexedGlyphRuns != null ? retObjectGetIndexedGlyphRuns.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetIndexedGlyphRuns != null ? retObjectGetIndexedGlyphRuns.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -255,10 +254,9 @@ public class TextLine extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetTextBounds = null;
         try {
             retObjectGetTextBounds = classInstance.Invoke("GetTextBounds", firstTextSourceCharacterIndex, textLength);
-            JCObject objGetTextBounds = (JCObject)retObjectGetTextBounds;
-            return new IList_1Implementation(objGetTextBounds);
+            return new IList_1Implementation(retObjectGetTextBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTextBounds != null ? retObjectGetTextBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTextBounds != null ? retObjectGetTextBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -277,10 +275,9 @@ public class TextLine extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetTextCollapsedRanges = null;
         try {
             retObjectGetTextCollapsedRanges = classInstance.Invoke("GetTextCollapsedRanges");
-            JCObject objGetTextCollapsedRanges = (JCObject)retObjectGetTextCollapsedRanges;
-            return new IList_1Implementation(objGetTextCollapsedRanges);
+            return new IList_1Implementation(retObjectGetTextCollapsedRanges);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTextCollapsedRanges != null ? retObjectGetTextCollapsedRanges.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTextCollapsedRanges != null ? retObjectGetTextCollapsedRanges.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -299,10 +296,9 @@ public class TextLine extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetTextRunSpans = null;
         try {
             retObjectGetTextRunSpans = classInstance.Invoke("GetTextRunSpans");
-            JCObject objGetTextRunSpans = (JCObject)retObjectGetTextRunSpans;
-            return new IList_1Implementation(objGetTextRunSpans);
+            return new IList_1Implementation(retObjectGetTextRunSpans);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTextRunSpans != null ? retObjectGetTextRunSpans.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTextRunSpans != null ? retObjectGetTextRunSpans.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -322,10 +318,9 @@ public class TextLine extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetBackspaceCaretCharacterHit = null;
         try {
             retObjectGetBackspaceCaretCharacterHit = classInstance.Invoke("GetBackspaceCaretCharacterHit", characterHit == null ? null : characterHit.getJCOInstance());
-            JCObject objGetBackspaceCaretCharacterHit = (JCObject)retObjectGetBackspaceCaretCharacterHit;
-            return new CharacterHit(objGetBackspaceCaretCharacterHit);
+            return new CharacterHit(retObjectGetBackspaceCaretCharacterHit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBackspaceCaretCharacterHit != null ? retObjectGetBackspaceCaretCharacterHit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBackspaceCaretCharacterHit != null ? retObjectGetBackspaceCaretCharacterHit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -345,10 +340,9 @@ public class TextLine extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetCharacterHitFromDistance = null;
         try {
             retObjectGetCharacterHitFromDistance = classInstance.Invoke("GetCharacterHitFromDistance", distance);
-            JCObject objGetCharacterHitFromDistance = (JCObject)retObjectGetCharacterHitFromDistance;
-            return new CharacterHit(objGetCharacterHitFromDistance);
+            return new CharacterHit(retObjectGetCharacterHitFromDistance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCharacterHitFromDistance != null ? retObjectGetCharacterHitFromDistance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCharacterHitFromDistance != null ? retObjectGetCharacterHitFromDistance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -368,10 +362,9 @@ public class TextLine extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetNextCaretCharacterHit = null;
         try {
             retObjectGetNextCaretCharacterHit = classInstance.Invoke("GetNextCaretCharacterHit", characterHit == null ? null : characterHit.getJCOInstance());
-            JCObject objGetNextCaretCharacterHit = (JCObject)retObjectGetNextCaretCharacterHit;
-            return new CharacterHit(objGetNextCaretCharacterHit);
+            return new CharacterHit(retObjectGetNextCaretCharacterHit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNextCaretCharacterHit != null ? retObjectGetNextCaretCharacterHit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNextCaretCharacterHit != null ? retObjectGetNextCaretCharacterHit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -391,10 +384,9 @@ public class TextLine extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetPreviousCaretCharacterHit = null;
         try {
             retObjectGetPreviousCaretCharacterHit = classInstance.Invoke("GetPreviousCaretCharacterHit", characterHit == null ? null : characterHit.getJCOInstance());
-            JCObject objGetPreviousCaretCharacterHit = (JCObject)retObjectGetPreviousCaretCharacterHit;
-            return new CharacterHit(objGetPreviousCaretCharacterHit);
+            return new CharacterHit(retObjectGetPreviousCaretCharacterHit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPreviousCaretCharacterHit != null ? retObjectGetPreviousCaretCharacterHit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPreviousCaretCharacterHit != null ? retObjectGetPreviousCaretCharacterHit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -414,10 +406,9 @@ public class TextLine extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCollapse = null;
         try {
             retObjectCollapse = classInstance.Invoke("Collapse", (java.lang.Object)toObjectFromArray(collapsingPropertiesList));
-            JCObject objCollapse = (JCObject)retObjectCollapse;
-            return new TextLine(objCollapse);
+            return new TextLine(retObjectCollapse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCollapse != null ? retObjectCollapse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCollapse != null ? retObjectCollapse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -436,10 +427,9 @@ public class TextLine extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetTextLineBreak = null;
         try {
             retObjectGetTextLineBreak = classInstance.Invoke("GetTextLineBreak");
-            JCObject objGetTextLineBreak = (JCObject)retObjectGetTextLineBreak;
-            return new TextLineBreak(objGetTextLineBreak);
+            return new TextLineBreak(retObjectGetTextLineBreak);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTextLineBreak != null ? retObjectGetTextLineBreak.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTextLineBreak != null ? retObjectGetTextLineBreak.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

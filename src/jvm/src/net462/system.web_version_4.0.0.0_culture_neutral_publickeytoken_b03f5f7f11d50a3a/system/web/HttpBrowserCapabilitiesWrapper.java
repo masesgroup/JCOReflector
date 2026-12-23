@@ -374,10 +374,9 @@ public class HttpBrowserCapabilitiesWrapper extends system.web.HttpBrowserCapabi
         java.lang.Object retObjectCreateHtmlTextWriter = null;
         try {
             retObjectCreateHtmlTextWriter = classInstance.Invoke("CreateHtmlTextWriter", w == null ? null : w.getJCOInstance());
-            JCObject objCreateHtmlTextWriter = (JCObject)retObjectCreateHtmlTextWriter;
-            return new HtmlTextWriter(objCreateHtmlTextWriter);
+            return new HtmlTextWriter(retObjectCreateHtmlTextWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateHtmlTextWriter != null ? retObjectCreateHtmlTextWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateHtmlTextWriter != null ? retObjectCreateHtmlTextWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

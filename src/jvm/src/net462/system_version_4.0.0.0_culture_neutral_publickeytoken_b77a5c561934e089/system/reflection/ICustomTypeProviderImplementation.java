@@ -156,10 +156,9 @@ public class ICustomTypeProviderImplementation extends NetObject implements ICus
         java.lang.Object retObjectGetCustomType = null;
         try {
             retObjectGetCustomType = classInstance.Invoke("GetCustomType");
-            JCObject objGetCustomType = (JCObject)retObjectGetCustomType;
-            return new NetType(objGetCustomType);
+            return new NetType(retObjectGetCustomType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCustomType != null ? retObjectGetCustomType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCustomType != null ? retObjectGetCustomType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -187,10 +187,9 @@ public class JsonIgnoreAttribute extends system.text.json.serialization.JsonAttr
         java.lang.Object retObjectCondition = null;
         try {
             retObjectCondition = classInstance.Get("Condition");
-            JCObject val = (JCObject)retObjectCondition;
-            return new JsonIgnoreCondition(val);
+            return new JsonIgnoreCondition(retObjectCondition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCondition != null ? retObjectCondition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCondition != null ? retObjectCondition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

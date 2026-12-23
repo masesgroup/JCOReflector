@@ -210,10 +210,9 @@ public class PeerResolverElement extends system.servicemodel.configuration.Servi
         java.lang.Object retObjectCustom = null;
         try {
             retObjectCustom = classInstance.Get("Custom");
-            JCObject val = (JCObject)retObjectCustom;
-            return new PeerCustomResolverElement(val);
+            return new PeerCustomResolverElement(retObjectCustom);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCustom != null ? retObjectCustom.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCustom != null ? retObjectCustom.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -249,10 +248,9 @@ public class PeerResolverElement extends system.servicemodel.configuration.Servi
         java.lang.Object retObjectReferralPolicy = null;
         try {
             retObjectReferralPolicy = classInstance.Get("ReferralPolicy");
-            JCObject val = (JCObject)retObjectReferralPolicy;
-            return new PeerReferralPolicy(val);
+            return new PeerReferralPolicy(retObjectReferralPolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReferralPolicy != null ? retObjectReferralPolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReferralPolicy != null ? retObjectReferralPolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -323,10 +321,9 @@ public class PeerResolverElement extends system.servicemodel.configuration.Servi
         java.lang.Object retObjectMode = null;
         try {
             retObjectMode = classInstance.Get("Mode");
-            JCObject val = (JCObject)retObjectMode;
-            return new PeerResolverMode(val);
+            return new PeerResolverMode(retObjectMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMode != null ? retObjectMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMode != null ? retObjectMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

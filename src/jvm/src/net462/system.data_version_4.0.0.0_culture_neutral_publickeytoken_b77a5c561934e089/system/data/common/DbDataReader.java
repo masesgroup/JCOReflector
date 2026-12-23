@@ -39,7 +39,6 @@ import java.util.ArrayList;
 
 // Import section
 import system.MarshalByRefObject;
-import system.Single;
 import system.data.common.DbDataReader;
 import system.data.DataTable;
 import system.DateTime;
@@ -873,16 +872,41 @@ public class DbDataReader extends system.MarshalByRefObject implements AutoClose
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Data.Common.DbDataReader.GetFloat" target="_top">.NET documentation</a>
      */
-    public Single GetFloat(int ordinal) throws Throwable {
+    public float GetFloat(int ordinal) throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectGetFloat = null;
         try {
             retObjectGetFloat = classInstance.Invoke("GetFloat", ordinal);
-            JCObject objGetFloat = (JCObject)retObjectGetFloat;
-            return new Single(objGetFloat);
+            return (float)retObjectGetFloat;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFloat != null ? retObjectGetFloat.getClass() : "null"), cce);
+            boolean reportGetFloatError = true;
+            java.lang.String retObjectGetFloat_ToString = retObjectGetFloat == null ? "null" : retObjectGetFloat.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectGetFloat != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectGetFloatClass = retObjectGetFloat.getClass();
+                    // java.lang.reflect.Method retObjectGetFloatMethod = retObjectGetFloatClass.getMethod("floatValue");
+                    // return (float)retObjectGetFloatMethod.invoke(retObjectGetFloat);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectGetFloatNumber = java.text.NumberFormat.getInstance().parse(retObjectGetFloat_ToString);
+                    return retObjectGetFloatNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportGetFloatError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectGetFloat != null ? retObjectGetFloat.getClass() : "null", retObjectGetFloat_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportGetFloatError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -903,10 +927,9 @@ public class DbDataReader extends system.MarshalByRefObject implements AutoClose
         java.lang.Object retObjectGetData = null;
         try {
             retObjectGetData = classInstance.Invoke("GetData", ordinal);
-            JCObject objGetData = (JCObject)retObjectGetData;
-            return new DbDataReader(objGetData);
+            return new DbDataReader(retObjectGetData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetData != null ? retObjectGetData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetData != null ? retObjectGetData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -926,10 +949,9 @@ public class DbDataReader extends system.MarshalByRefObject implements AutoClose
         java.lang.Object retObjectGetSchemaTable = null;
         try {
             retObjectGetSchemaTable = classInstance.Invoke("GetSchemaTable");
-            JCObject objGetSchemaTable = (JCObject)retObjectGetSchemaTable;
-            return new DataTable(objGetSchemaTable);
+            return new DataTable(retObjectGetSchemaTable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSchemaTable != null ? retObjectGetSchemaTable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSchemaTable != null ? retObjectGetSchemaTable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -949,10 +971,9 @@ public class DbDataReader extends system.MarshalByRefObject implements AutoClose
         java.lang.Object retObjectGetDateTime = null;
         try {
             retObjectGetDateTime = classInstance.Invoke("GetDateTime", ordinal);
-            JCObject objGetDateTime = (JCObject)retObjectGetDateTime;
-            return new DateTime(objGetDateTime);
+            return new DateTime(retObjectGetDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDateTime != null ? retObjectGetDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDateTime != null ? retObjectGetDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -972,10 +993,9 @@ public class DbDataReader extends system.MarshalByRefObject implements AutoClose
         java.lang.Object retObjectGetDecimal = null;
         try {
             retObjectGetDecimal = classInstance.Invoke("GetDecimal", ordinal);
-            JCObject objGetDecimal = (JCObject)retObjectGetDecimal;
-            return new Decimal(objGetDecimal);
+            return new Decimal(retObjectGetDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDecimal != null ? retObjectGetDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDecimal != null ? retObjectGetDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -995,10 +1015,9 @@ public class DbDataReader extends system.MarshalByRefObject implements AutoClose
         java.lang.Object retObjectGetGuid = null;
         try {
             retObjectGetGuid = classInstance.Invoke("GetGuid", ordinal);
-            JCObject objGetGuid = (JCObject)retObjectGetGuid;
-            return new Guid(objGetGuid);
+            return new Guid(retObjectGetGuid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetGuid != null ? retObjectGetGuid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetGuid != null ? retObjectGetGuid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1020,10 +1039,9 @@ public class DbDataReader extends system.MarshalByRefObject implements AutoClose
         java.lang.Object retObjectGetStream = null;
         try {
             retObjectGetStream = classInstance.Invoke("GetStream", ordinal);
-            JCObject objGetStream = (JCObject)retObjectGetStream;
-            return new Stream(objGetStream);
+            return new Stream(retObjectGetStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStream != null ? retObjectGetStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStream != null ? retObjectGetStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1044,10 +1062,9 @@ public class DbDataReader extends system.MarshalByRefObject implements AutoClose
         java.lang.Object retObjectGetTextReader = null;
         try {
             retObjectGetTextReader = classInstance.Invoke("GetTextReader", ordinal);
-            JCObject objGetTextReader = (JCObject)retObjectGetTextReader;
-            return new TextReader(objGetTextReader);
+            return new TextReader(retObjectGetTextReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTextReader != null ? retObjectGetTextReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTextReader != null ? retObjectGetTextReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1067,10 +1084,9 @@ public class DbDataReader extends system.MarshalByRefObject implements AutoClose
         java.lang.Object retObjectGetProviderSpecificValue = null;
         try {
             retObjectGetProviderSpecificValue = classInstance.Invoke("GetProviderSpecificValue", ordinal);
-            JCObject objGetProviderSpecificValue = (JCObject)retObjectGetProviderSpecificValue;
-            return new NetObject(objGetProviderSpecificValue);
+            return new NetObject(retObjectGetProviderSpecificValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetProviderSpecificValue != null ? retObjectGetProviderSpecificValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetProviderSpecificValue != null ? retObjectGetProviderSpecificValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1090,10 +1106,9 @@ public class DbDataReader extends system.MarshalByRefObject implements AutoClose
         java.lang.Object retObjectGetValue = null;
         try {
             retObjectGetValue = classInstance.Invoke("GetValue", ordinal);
-            JCObject objGetValue = (JCObject)retObjectGetValue;
-            return new NetObject(objGetValue);
+            return new NetObject(retObjectGetValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValue != null ? retObjectGetValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValue != null ? retObjectGetValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1181,10 +1196,9 @@ public class DbDataReader extends system.MarshalByRefObject implements AutoClose
         java.lang.Object retObjectIsDBNullAsync = null;
         try {
             retObjectIsDBNullAsync = classInstance.Invoke("IsDBNullAsync", ordinal);
-            JCObject objIsDBNullAsync = (JCObject)retObjectIsDBNullAsync;
-            return new Task_1(objIsDBNullAsync);
+            return new Task_1(retObjectIsDBNullAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIsDBNullAsync != null ? retObjectIsDBNullAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsDBNullAsync != null ? retObjectIsDBNullAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1207,10 +1221,9 @@ public class DbDataReader extends system.MarshalByRefObject implements AutoClose
         java.lang.Object retObjectIsDBNullAsync = null;
         try {
             retObjectIsDBNullAsync = classInstance.Invoke("IsDBNullAsync", ordinal, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objIsDBNullAsync = (JCObject)retObjectIsDBNullAsync;
-            return new Task_1(objIsDBNullAsync);
+            return new Task_1(retObjectIsDBNullAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIsDBNullAsync != null ? retObjectIsDBNullAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsDBNullAsync != null ? retObjectIsDBNullAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1231,10 +1244,9 @@ public class DbDataReader extends system.MarshalByRefObject implements AutoClose
         java.lang.Object retObjectNextResultAsync = null;
         try {
             retObjectNextResultAsync = classInstance.Invoke("NextResultAsync");
-            JCObject objNextResultAsync = (JCObject)retObjectNextResultAsync;
-            return new Task_1(objNextResultAsync);
+            return new Task_1(retObjectNextResultAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNextResultAsync != null ? retObjectNextResultAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNextResultAsync != null ? retObjectNextResultAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1256,10 +1268,9 @@ public class DbDataReader extends system.MarshalByRefObject implements AutoClose
         java.lang.Object retObjectNextResultAsync = null;
         try {
             retObjectNextResultAsync = classInstance.Invoke("NextResultAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objNextResultAsync = (JCObject)retObjectNextResultAsync;
-            return new Task_1(objNextResultAsync);
+            return new Task_1(retObjectNextResultAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNextResultAsync != null ? retObjectNextResultAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNextResultAsync != null ? retObjectNextResultAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1280,10 +1291,9 @@ public class DbDataReader extends system.MarshalByRefObject implements AutoClose
         java.lang.Object retObjectReadAsync = null;
         try {
             retObjectReadAsync = classInstance.Invoke("ReadAsync");
-            JCObject objReadAsync = (JCObject)retObjectReadAsync;
-            return new Task_1(objReadAsync);
+            return new Task_1(retObjectReadAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadAsync != null ? retObjectReadAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadAsync != null ? retObjectReadAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1305,10 +1315,9 @@ public class DbDataReader extends system.MarshalByRefObject implements AutoClose
         java.lang.Object retObjectReadAsync = null;
         try {
             retObjectReadAsync = classInstance.Invoke("ReadAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objReadAsync = (JCObject)retObjectReadAsync;
-            return new Task_1(objReadAsync);
+            return new Task_1(retObjectReadAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadAsync != null ? retObjectReadAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadAsync != null ? retObjectReadAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1331,10 +1340,9 @@ public class DbDataReader extends system.MarshalByRefObject implements AutoClose
         java.lang.Object retObjectGetFieldValueAsync = null;
         try {
             retObjectGetFieldValueAsync = classInstance.Invoke("GetFieldValueAsync", ordinal);
-            JCObject objGetFieldValueAsync = (JCObject)retObjectGetFieldValueAsync;
-            return new Task_1(objGetFieldValueAsync);
+            return new Task_1(retObjectGetFieldValueAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFieldValueAsync != null ? retObjectGetFieldValueAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFieldValueAsync != null ? retObjectGetFieldValueAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1358,10 +1366,9 @@ public class DbDataReader extends system.MarshalByRefObject implements AutoClose
         java.lang.Object retObjectGetFieldValueAsync = null;
         try {
             retObjectGetFieldValueAsync = classInstance.Invoke("GetFieldValueAsync", ordinal, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objGetFieldValueAsync = (JCObject)retObjectGetFieldValueAsync;
-            return new Task_1(objGetFieldValueAsync);
+            return new Task_1(retObjectGetFieldValueAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFieldValueAsync != null ? retObjectGetFieldValueAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFieldValueAsync != null ? retObjectGetFieldValueAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1381,10 +1388,9 @@ public class DbDataReader extends system.MarshalByRefObject implements AutoClose
         java.lang.Object retObjectGetFieldType = null;
         try {
             retObjectGetFieldType = classInstance.Invoke("GetFieldType", ordinal);
-            JCObject objGetFieldType = (JCObject)retObjectGetFieldType;
-            return new NetType(objGetFieldType);
+            return new NetType(retObjectGetFieldType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFieldType != null ? retObjectGetFieldType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFieldType != null ? retObjectGetFieldType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1404,10 +1410,9 @@ public class DbDataReader extends system.MarshalByRefObject implements AutoClose
         java.lang.Object retObjectGetProviderSpecificFieldType = null;
         try {
             retObjectGetProviderSpecificFieldType = classInstance.Invoke("GetProviderSpecificFieldType", ordinal);
-            JCObject objGetProviderSpecificFieldType = (JCObject)retObjectGetProviderSpecificFieldType;
-            return new NetType(objGetProviderSpecificFieldType);
+            return new NetType(retObjectGetProviderSpecificFieldType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetProviderSpecificFieldType != null ? retObjectGetProviderSpecificFieldType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetProviderSpecificFieldType != null ? retObjectGetProviderSpecificFieldType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -194,10 +194,9 @@ public class IButtonControlImplementation extends NetObject implements IButtonCo
         java.lang.Object retObjectDialogResult = null;
         try {
             retObjectDialogResult = classInstance.Get("DialogResult");
-            JCObject val = (JCObject)retObjectDialogResult;
-            return new DialogResult(val);
+            return new DialogResult(retObjectDialogResult);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDialogResult != null ? retObjectDialogResult.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDialogResult != null ? retObjectDialogResult.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

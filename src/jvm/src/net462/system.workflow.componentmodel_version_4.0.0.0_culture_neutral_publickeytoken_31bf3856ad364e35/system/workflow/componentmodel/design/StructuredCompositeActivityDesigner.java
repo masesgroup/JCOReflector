@@ -246,10 +246,9 @@ public class StructuredCompositeActivityDesigner extends system.workflow.compone
         java.lang.Object retObjectGetNextSelectableObject = null;
         try {
             retObjectGetNextSelectableObject = classInstance.Invoke("GetNextSelectableObject", current == null ? null : current.getJCOInstance(), direction == null ? null : direction.getJCOInstance());
-            JCObject objGetNextSelectableObject = (JCObject)retObjectGetNextSelectableObject;
-            return new NetObject(objGetNextSelectableObject);
+            return new NetObject(retObjectGetNextSelectableObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNextSelectableObject != null ? retObjectGetNextSelectableObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNextSelectableObject != null ? retObjectGetNextSelectableObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -374,10 +373,9 @@ public class StructuredCompositeActivityDesigner extends system.workflow.compone
         java.lang.Object retObjectViews = null;
         try {
             retObjectViews = classInstance.Get("Views");
-            JCObject val = (JCObject)retObjectViews;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectViews);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectViews != null ? retObjectViews.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectViews != null ? retObjectViews.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -407,10 +405,9 @@ public class StructuredCompositeActivityDesigner extends system.workflow.compone
         java.lang.Object retObjectActiveView = null;
         try {
             retObjectActiveView = classInstance.Get("ActiveView");
-            JCObject val = (JCObject)retObjectActiveView;
-            return new DesignerView(val);
+            return new DesignerView(retObjectActiveView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActiveView != null ? retObjectActiveView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActiveView != null ? retObjectActiveView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

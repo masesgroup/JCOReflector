@@ -251,10 +251,9 @@ public class TypedDataSetGeneratorException extends system.data.DataException {
         java.lang.Object retObjectErrorList = null;
         try {
             retObjectErrorList = classInstance.Get("ErrorList");
-            JCObject val = (JCObject)retObjectErrorList;
-            return new IListImplementation(val);
+            return new IListImplementation(retObjectErrorList);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectErrorList != null ? retObjectErrorList.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectErrorList != null ? retObjectErrorList.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

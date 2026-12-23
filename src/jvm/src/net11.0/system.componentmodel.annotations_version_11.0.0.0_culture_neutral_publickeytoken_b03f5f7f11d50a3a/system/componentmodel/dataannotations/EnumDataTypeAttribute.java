@@ -225,10 +225,9 @@ public class EnumDataTypeAttribute extends system.componentmodel.dataannotations
         java.lang.Object retObjectEnumType = null;
         try {
             retObjectEnumType = classInstance.Get("EnumType");
-            JCObject val = (JCObject)retObjectEnumType;
-            return new NetType(val);
+            return new NetType(retObjectEnumType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnumType != null ? retObjectEnumType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnumType != null ? retObjectEnumType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

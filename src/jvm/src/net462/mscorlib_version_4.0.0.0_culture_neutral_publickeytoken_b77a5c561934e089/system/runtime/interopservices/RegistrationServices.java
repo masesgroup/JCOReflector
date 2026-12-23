@@ -357,10 +357,9 @@ public class RegistrationServices extends NetObject  {
         java.lang.Object retObjectGetManagedCategoryGuid = null;
         try {
             retObjectGetManagedCategoryGuid = classInstance.Invoke("GetManagedCategoryGuid");
-            JCObject objGetManagedCategoryGuid = (JCObject)retObjectGetManagedCategoryGuid;
-            return new Guid(objGetManagedCategoryGuid);
+            return new Guid(retObjectGetManagedCategoryGuid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetManagedCategoryGuid != null ? retObjectGetManagedCategoryGuid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetManagedCategoryGuid != null ? retObjectGetManagedCategoryGuid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

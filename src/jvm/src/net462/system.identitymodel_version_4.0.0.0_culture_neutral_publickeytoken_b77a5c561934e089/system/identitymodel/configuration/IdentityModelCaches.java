@@ -195,10 +195,9 @@ public class IdentityModelCaches extends NetObject  {
         java.lang.Object retObjectSessionSecurityTokenCache = null;
         try {
             retObjectSessionSecurityTokenCache = classInstance.Get("SessionSecurityTokenCache");
-            JCObject val = (JCObject)retObjectSessionSecurityTokenCache;
-            return new SessionSecurityTokenCache(val);
+            return new SessionSecurityTokenCache(retObjectSessionSecurityTokenCache);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSessionSecurityTokenCache != null ? retObjectSessionSecurityTokenCache.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSessionSecurityTokenCache != null ? retObjectSessionSecurityTokenCache.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -245,10 +244,9 @@ public class IdentityModelCaches extends NetObject  {
         java.lang.Object retObjectTokenReplayCache = null;
         try {
             retObjectTokenReplayCache = classInstance.Get("TokenReplayCache");
-            JCObject val = (JCObject)retObjectTokenReplayCache;
-            return new TokenReplayCache(val);
+            return new TokenReplayCache(retObjectTokenReplayCache);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTokenReplayCache != null ? retObjectTokenReplayCache.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTokenReplayCache != null ? retObjectTokenReplayCache.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

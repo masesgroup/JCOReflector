@@ -393,10 +393,9 @@ public class PersonalizationProvider extends system.configuration.provider.Provi
         java.lang.Object retObjectDetermineUserCapabilities = null;
         try {
             retObjectDetermineUserCapabilities = classInstance.Invoke("DetermineUserCapabilities", webPartManager == null ? null : webPartManager.getJCOInstance());
-            JCObject objDetermineUserCapabilities = (JCObject)retObjectDetermineUserCapabilities;
-            return new IDictionaryImplementation(objDetermineUserCapabilities);
+            return new IDictionaryImplementation(retObjectDetermineUserCapabilities);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDetermineUserCapabilities != null ? retObjectDetermineUserCapabilities.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDetermineUserCapabilities != null ? retObjectDetermineUserCapabilities.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -449,10 +448,9 @@ public class PersonalizationProvider extends system.configuration.provider.Provi
         java.lang.Object retObjectDetermineInitialScope = null;
         try {
             retObjectDetermineInitialScope = classInstance.Invoke("DetermineInitialScope", webPartManager == null ? null : webPartManager.getJCOInstance(), loadedState == null ? null : loadedState.getJCOInstance());
-            JCObject objDetermineInitialScope = (JCObject)retObjectDetermineInitialScope;
-            return new PersonalizationScope(objDetermineInitialScope);
+            return new PersonalizationScope(retObjectDetermineInitialScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDetermineInitialScope != null ? retObjectDetermineInitialScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDetermineInitialScope != null ? retObjectDetermineInitialScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -491,10 +489,9 @@ public class PersonalizationProvider extends system.configuration.provider.Provi
         java.lang.Object retObjectLoadPersonalizationState = null;
         try {
             retObjectLoadPersonalizationState = classInstance.Invoke("LoadPersonalizationState", webPartManager == null ? null : webPartManager.getJCOInstance(), ignoreCurrentUser);
-            JCObject objLoadPersonalizationState = (JCObject)retObjectLoadPersonalizationState;
-            return new PersonalizationState(objLoadPersonalizationState);
+            return new PersonalizationState(retObjectLoadPersonalizationState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadPersonalizationState != null ? retObjectLoadPersonalizationState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadPersonalizationState != null ? retObjectLoadPersonalizationState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -518,10 +515,9 @@ public class PersonalizationProvider extends system.configuration.provider.Provi
         java.lang.Object retObjectFindState = null;
         try {
             retObjectFindState = classInstance.Invoke("FindState", scope == null ? null : scope.getJCOInstance(), query == null ? null : query.getJCOInstance(), pageIndex, pageSize, totalRecords.getJCRefOut());
-            JCObject objFindState = (JCObject)retObjectFindState;
-            return new PersonalizationStateInfoCollection(objFindState);
+            return new PersonalizationStateInfoCollection(retObjectFindState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindState != null ? retObjectFindState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindState != null ? retObjectFindState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

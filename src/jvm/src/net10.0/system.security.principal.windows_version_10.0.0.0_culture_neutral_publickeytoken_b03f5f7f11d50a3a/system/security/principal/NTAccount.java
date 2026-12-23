@@ -253,10 +253,9 @@ public class NTAccount extends system.security.principal.IdentityReference  {
         java.lang.Object retObjectTranslate = null;
         try {
             retObjectTranslate = classInstance.Invoke("Translate", targetType == null ? null : targetType.getJCOInstance());
-            JCObject objTranslate = (JCObject)retObjectTranslate;
-            return new IdentityReference(objTranslate);
+            return new IdentityReference(retObjectTranslate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTranslate != null ? retObjectTranslate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTranslate != null ? retObjectTranslate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

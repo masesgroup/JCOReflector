@@ -238,10 +238,9 @@ public class ManipulationInertiaStartingEventArgs extends system.windows.input.I
         java.lang.Object retObjectManipulators = null;
         try {
             retObjectManipulators = classInstance.Get("Manipulators");
-            JCObject val = (JCObject)retObjectManipulators;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectManipulators);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectManipulators != null ? retObjectManipulators.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectManipulators != null ? retObjectManipulators.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -260,10 +259,9 @@ public class ManipulationInertiaStartingEventArgs extends system.windows.input.I
         java.lang.Object retObjectManipulationContainer = null;
         try {
             retObjectManipulationContainer = classInstance.Get("ManipulationContainer");
-            JCObject val = (JCObject)retObjectManipulationContainer;
-            return new IInputElementImplementation(val);
+            return new IInputElementImplementation(retObjectManipulationContainer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectManipulationContainer != null ? retObjectManipulationContainer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectManipulationContainer != null ? retObjectManipulationContainer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -299,10 +297,9 @@ public class ManipulationInertiaStartingEventArgs extends system.windows.input.I
         java.lang.Object retObjectExpansionBehavior = null;
         try {
             retObjectExpansionBehavior = classInstance.Get("ExpansionBehavior");
-            JCObject val = (JCObject)retObjectExpansionBehavior;
-            return new InertiaExpansionBehavior(val);
+            return new InertiaExpansionBehavior(retObjectExpansionBehavior);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpansionBehavior != null ? retObjectExpansionBehavior.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpansionBehavior != null ? retObjectExpansionBehavior.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -338,10 +335,9 @@ public class ManipulationInertiaStartingEventArgs extends system.windows.input.I
         java.lang.Object retObjectRotationBehavior = null;
         try {
             retObjectRotationBehavior = classInstance.Get("RotationBehavior");
-            JCObject val = (JCObject)retObjectRotationBehavior;
-            return new InertiaRotationBehavior(val);
+            return new InertiaRotationBehavior(retObjectRotationBehavior);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRotationBehavior != null ? retObjectRotationBehavior.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRotationBehavior != null ? retObjectRotationBehavior.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -377,10 +373,9 @@ public class ManipulationInertiaStartingEventArgs extends system.windows.input.I
         java.lang.Object retObjectTranslationBehavior = null;
         try {
             retObjectTranslationBehavior = classInstance.Get("TranslationBehavior");
-            JCObject val = (JCObject)retObjectTranslationBehavior;
-            return new InertiaTranslationBehavior(val);
+            return new InertiaTranslationBehavior(retObjectTranslationBehavior);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTranslationBehavior != null ? retObjectTranslationBehavior.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTranslationBehavior != null ? retObjectTranslationBehavior.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -416,10 +411,9 @@ public class ManipulationInertiaStartingEventArgs extends system.windows.input.I
         java.lang.Object retObjectInitialVelocities = null;
         try {
             retObjectInitialVelocities = classInstance.Get("InitialVelocities");
-            JCObject val = (JCObject)retObjectInitialVelocities;
-            return new ManipulationVelocities(val);
+            return new ManipulationVelocities(retObjectInitialVelocities);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInitialVelocities != null ? retObjectInitialVelocities.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInitialVelocities != null ? retObjectInitialVelocities.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -455,10 +449,9 @@ public class ManipulationInertiaStartingEventArgs extends system.windows.input.I
         java.lang.Object retObjectManipulationOrigin = null;
         try {
             retObjectManipulationOrigin = classInstance.Get("ManipulationOrigin");
-            JCObject val = (JCObject)retObjectManipulationOrigin;
-            return new Point(val);
+            return new Point(retObjectManipulationOrigin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectManipulationOrigin != null ? retObjectManipulationOrigin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectManipulationOrigin != null ? retObjectManipulationOrigin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -228,10 +228,9 @@ public class HttpWebClientProtocol extends system.web.services.protocols.WebClie
         java.lang.Object retObjectGenerateXmlMappings = null;
         try {
             retObjectGenerateXmlMappings = classType.Invoke("GenerateXmlMappings", toObjectFromArray(types), mappings == null ? null : mappings.getJCOInstance());
-            JCObject objGenerateXmlMappings = (JCObject)retObjectGenerateXmlMappings;
-            return new Hashtable(objGenerateXmlMappings);
+            return new Hashtable(retObjectGenerateXmlMappings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGenerateXmlMappings != null ? retObjectGenerateXmlMappings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGenerateXmlMappings != null ? retObjectGenerateXmlMappings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -368,10 +367,9 @@ public class HttpWebClientProtocol extends system.web.services.protocols.WebClie
         java.lang.Object retObjectCookieContainer = null;
         try {
             retObjectCookieContainer = classInstance.Get("CookieContainer");
-            JCObject val = (JCObject)retObjectCookieContainer;
-            return new CookieContainer(val);
+            return new CookieContainer(retObjectCookieContainer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCookieContainer != null ? retObjectCookieContainer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCookieContainer != null ? retObjectCookieContainer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -407,10 +405,9 @@ public class HttpWebClientProtocol extends system.web.services.protocols.WebClie
         java.lang.Object retObjectProxy = null;
         try {
             retObjectProxy = classInstance.Get("Proxy");
-            JCObject val = (JCObject)retObjectProxy;
-            return new IWebProxyImplementation(val);
+            return new IWebProxyImplementation(retObjectProxy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProxy != null ? retObjectProxy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProxy != null ? retObjectProxy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -446,10 +443,9 @@ public class HttpWebClientProtocol extends system.web.services.protocols.WebClie
         java.lang.Object retObjectClientCertificates = null;
         try {
             retObjectClientCertificates = classInstance.Get("ClientCertificates");
-            JCObject val = (JCObject)retObjectClientCertificates;
-            return new X509CertificateCollection(val);
+            return new X509CertificateCollection(retObjectClientCertificates);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientCertificates != null ? retObjectClientCertificates.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientCertificates != null ? retObjectClientCertificates.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

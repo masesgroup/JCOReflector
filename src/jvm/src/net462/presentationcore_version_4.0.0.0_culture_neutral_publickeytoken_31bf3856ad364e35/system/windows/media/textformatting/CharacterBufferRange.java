@@ -299,10 +299,9 @@ public class CharacterBufferRange extends system.ValueType  {
         java.lang.Object retObjectEmpty = null;
         try {
             retObjectEmpty = classType.Get("Empty");
-            JCObject val = (JCObject)retObjectEmpty;
-            return new CharacterBufferRange(val);
+            return new CharacterBufferRange(retObjectEmpty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEmpty != null ? retObjectEmpty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEmpty != null ? retObjectEmpty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -321,10 +320,9 @@ public class CharacterBufferRange extends system.ValueType  {
         java.lang.Object retObjectCharacterBufferReference = null;
         try {
             retObjectCharacterBufferReference = classInstance.Get("CharacterBufferReference");
-            JCObject val = (JCObject)retObjectCharacterBufferReference;
-            return new CharacterBufferReference(val);
+            return new CharacterBufferReference(retObjectCharacterBufferReference);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCharacterBufferReference != null ? retObjectCharacterBufferReference.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCharacterBufferReference != null ? retObjectCharacterBufferReference.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

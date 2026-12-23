@@ -157,10 +157,9 @@ public class IWebFormsDocumentServiceImplementation extends NetObject implements
         java.lang.Object retObjectCreateDiscardableUndoUnit = null;
         try {
             retObjectCreateDiscardableUndoUnit = classInstance.Invoke("CreateDiscardableUndoUnit");
-            JCObject objCreateDiscardableUndoUnit = (JCObject)retObjectCreateDiscardableUndoUnit;
-            return new NetObject(objCreateDiscardableUndoUnit);
+            return new NetObject(retObjectCreateDiscardableUndoUnit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDiscardableUndoUnit != null ? retObjectCreateDiscardableUndoUnit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDiscardableUndoUnit != null ? retObjectCreateDiscardableUndoUnit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -192,10 +192,9 @@ public class ToolStripDropDownClosedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectCloseReason = null;
         try {
             retObjectCloseReason = classInstance.Get("CloseReason");
-            JCObject val = (JCObject)retObjectCloseReason;
-            return new ToolStripDropDownCloseReason(val);
+            return new ToolStripDropDownCloseReason(retObjectCloseReason);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloseReason != null ? retObjectCloseReason.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloseReason != null ? retObjectCloseReason.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

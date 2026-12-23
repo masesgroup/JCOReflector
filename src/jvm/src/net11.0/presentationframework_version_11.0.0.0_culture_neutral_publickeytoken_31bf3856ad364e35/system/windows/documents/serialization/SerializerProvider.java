@@ -226,10 +226,9 @@ public class SerializerProvider extends NetObject  {
         java.lang.Object retObjectCreateSerializerWriter = null;
         try {
             retObjectCreateSerializerWriter = classInstance.Invoke("CreateSerializerWriter", serializerDescriptor == null ? null : serializerDescriptor.getJCOInstance(), stream == null ? null : stream.getJCOInstance());
-            JCObject objCreateSerializerWriter = (JCObject)retObjectCreateSerializerWriter;
-            return new SerializerWriter(objCreateSerializerWriter);
+            return new SerializerWriter(retObjectCreateSerializerWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSerializerWriter != null ? retObjectCreateSerializerWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSerializerWriter != null ? retObjectCreateSerializerWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -318,10 +317,9 @@ public class SerializerProvider extends NetObject  {
         java.lang.Object retObjectInstalledSerializers = null;
         try {
             retObjectInstalledSerializers = classInstance.Get("InstalledSerializers");
-            JCObject val = (JCObject)retObjectInstalledSerializers;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectInstalledSerializers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInstalledSerializers != null ? retObjectInstalledSerializers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInstalledSerializers != null ? retObjectInstalledSerializers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

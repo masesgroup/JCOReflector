@@ -339,10 +339,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectGetFontStream = null;
         try {
             retObjectGetFontStream = classInstance.Invoke("GetFontStream");
-            JCObject objGetFontStream = (JCObject)retObjectGetFontStream;
-            return new Stream(objGetFontStream);
+            return new Stream(retObjectGetFontStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFontStream != null ? retObjectGetFontStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFontStream != null ? retObjectGetFontStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -379,10 +378,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectGetGlyphOutline = null;
         try {
             retObjectGetGlyphOutline = classInstance.Invoke("GetGlyphOutline", glyphIndex == null ? null : glyphIndex.getJCOInstance(), renderingEmSize, hintingEmSize);
-            JCObject objGetGlyphOutline = (JCObject)retObjectGetGlyphOutline;
-            return new Geometry(objGetGlyphOutline);
+            return new Geometry(retObjectGetGlyphOutline);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetGlyphOutline != null ? retObjectGetGlyphOutline.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetGlyphOutline != null ? retObjectGetGlyphOutline.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1029,10 +1027,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectCopyrights = null;
         try {
             retObjectCopyrights = classInstance.Get("Copyrights");
-            JCObject val = (JCObject)retObjectCopyrights;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectCopyrights);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCopyrights != null ? retObjectCopyrights.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCopyrights != null ? retObjectCopyrights.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1062,10 +1059,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectDescriptions = null;
         try {
             retObjectDescriptions = classInstance.Get("Descriptions");
-            JCObject val = (JCObject)retObjectDescriptions;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectDescriptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDescriptions != null ? retObjectDescriptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDescriptions != null ? retObjectDescriptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1095,10 +1091,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectDesignerNames = null;
         try {
             retObjectDesignerNames = classInstance.Get("DesignerNames");
-            JCObject val = (JCObject)retObjectDesignerNames;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectDesignerNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesignerNames != null ? retObjectDesignerNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesignerNames != null ? retObjectDesignerNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1128,10 +1123,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectDesignerUrls = null;
         try {
             retObjectDesignerUrls = classInstance.Get("DesignerUrls");
-            JCObject val = (JCObject)retObjectDesignerUrls;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectDesignerUrls);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesignerUrls != null ? retObjectDesignerUrls.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesignerUrls != null ? retObjectDesignerUrls.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1161,10 +1155,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectFaceNames = null;
         try {
             retObjectFaceNames = classInstance.Get("FaceNames");
-            JCObject val = (JCObject)retObjectFaceNames;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectFaceNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFaceNames != null ? retObjectFaceNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFaceNames != null ? retObjectFaceNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1194,10 +1187,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectFamilyNames = null;
         try {
             retObjectFamilyNames = classInstance.Get("FamilyNames");
-            JCObject val = (JCObject)retObjectFamilyNames;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectFamilyNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFamilyNames != null ? retObjectFamilyNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFamilyNames != null ? retObjectFamilyNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1227,10 +1219,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectLicenseDescriptions = null;
         try {
             retObjectLicenseDescriptions = classInstance.Get("LicenseDescriptions");
-            JCObject val = (JCObject)retObjectLicenseDescriptions;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectLicenseDescriptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLicenseDescriptions != null ? retObjectLicenseDescriptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLicenseDescriptions != null ? retObjectLicenseDescriptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1260,10 +1251,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectManufacturerNames = null;
         try {
             retObjectManufacturerNames = classInstance.Get("ManufacturerNames");
-            JCObject val = (JCObject)retObjectManufacturerNames;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectManufacturerNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectManufacturerNames != null ? retObjectManufacturerNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectManufacturerNames != null ? retObjectManufacturerNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1293,10 +1283,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectSampleTexts = null;
         try {
             retObjectSampleTexts = classInstance.Get("SampleTexts");
-            JCObject val = (JCObject)retObjectSampleTexts;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectSampleTexts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSampleTexts != null ? retObjectSampleTexts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSampleTexts != null ? retObjectSampleTexts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1326,10 +1315,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectTrademarks = null;
         try {
             retObjectTrademarks = classInstance.Get("Trademarks");
-            JCObject val = (JCObject)retObjectTrademarks;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectTrademarks);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrademarks != null ? retObjectTrademarks.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrademarks != null ? retObjectTrademarks.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1359,10 +1347,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectVendorUrls = null;
         try {
             retObjectVendorUrls = classInstance.Get("VendorUrls");
-            JCObject val = (JCObject)retObjectVendorUrls;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectVendorUrls);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVendorUrls != null ? retObjectVendorUrls.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVendorUrls != null ? retObjectVendorUrls.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1392,10 +1379,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectVersionStrings = null;
         try {
             retObjectVersionStrings = classInstance.Get("VersionStrings");
-            JCObject val = (JCObject)retObjectVersionStrings;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectVersionStrings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVersionStrings != null ? retObjectVersionStrings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVersionStrings != null ? retObjectVersionStrings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1425,10 +1411,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectWin32FaceNames = null;
         try {
             retObjectWin32FaceNames = classInstance.Get("Win32FaceNames");
-            JCObject val = (JCObject)retObjectWin32FaceNames;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectWin32FaceNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWin32FaceNames != null ? retObjectWin32FaceNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWin32FaceNames != null ? retObjectWin32FaceNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1458,10 +1443,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectWin32FamilyNames = null;
         try {
             retObjectWin32FamilyNames = classInstance.Get("Win32FamilyNames");
-            JCObject val = (JCObject)retObjectWin32FamilyNames;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectWin32FamilyNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWin32FamilyNames != null ? retObjectWin32FamilyNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWin32FamilyNames != null ? retObjectWin32FamilyNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1488,10 +1472,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectCharacterToGlyphMap = null;
         try {
             retObjectCharacterToGlyphMap = classInstance.Get("CharacterToGlyphMap");
-            JCObject val = (JCObject)retObjectCharacterToGlyphMap;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectCharacterToGlyphMap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCharacterToGlyphMap != null ? retObjectCharacterToGlyphMap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCharacterToGlyphMap != null ? retObjectCharacterToGlyphMap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1521,10 +1504,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectAdvanceHeights = null;
         try {
             retObjectAdvanceHeights = classInstance.Get("AdvanceHeights");
-            JCObject val = (JCObject)retObjectAdvanceHeights;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectAdvanceHeights);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdvanceHeights != null ? retObjectAdvanceHeights.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdvanceHeights != null ? retObjectAdvanceHeights.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1554,10 +1536,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectAdvanceWidths = null;
         try {
             retObjectAdvanceWidths = classInstance.Get("AdvanceWidths");
-            JCObject val = (JCObject)retObjectAdvanceWidths;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectAdvanceWidths);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdvanceWidths != null ? retObjectAdvanceWidths.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdvanceWidths != null ? retObjectAdvanceWidths.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1587,10 +1568,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectBottomSideBearings = null;
         try {
             retObjectBottomSideBearings = classInstance.Get("BottomSideBearings");
-            JCObject val = (JCObject)retObjectBottomSideBearings;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectBottomSideBearings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBottomSideBearings != null ? retObjectBottomSideBearings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBottomSideBearings != null ? retObjectBottomSideBearings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1620,10 +1600,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectDistancesFromHorizontalBaselineToBlackBoxBottom = null;
         try {
             retObjectDistancesFromHorizontalBaselineToBlackBoxBottom = classInstance.Get("DistancesFromHorizontalBaselineToBlackBoxBottom");
-            JCObject val = (JCObject)retObjectDistancesFromHorizontalBaselineToBlackBoxBottom;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectDistancesFromHorizontalBaselineToBlackBoxBottom);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDistancesFromHorizontalBaselineToBlackBoxBottom != null ? retObjectDistancesFromHorizontalBaselineToBlackBoxBottom.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDistancesFromHorizontalBaselineToBlackBoxBottom != null ? retObjectDistancesFromHorizontalBaselineToBlackBoxBottom.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1653,10 +1632,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectLeftSideBearings = null;
         try {
             retObjectLeftSideBearings = classInstance.Get("LeftSideBearings");
-            JCObject val = (JCObject)retObjectLeftSideBearings;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectLeftSideBearings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLeftSideBearings != null ? retObjectLeftSideBearings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLeftSideBearings != null ? retObjectLeftSideBearings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1686,10 +1664,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectRightSideBearings = null;
         try {
             retObjectRightSideBearings = classInstance.Get("RightSideBearings");
-            JCObject val = (JCObject)retObjectRightSideBearings;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectRightSideBearings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRightSideBearings != null ? retObjectRightSideBearings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRightSideBearings != null ? retObjectRightSideBearings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1719,10 +1696,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectTopSideBearings = null;
         try {
             retObjectTopSideBearings = classInstance.Get("TopSideBearings");
-            JCObject val = (JCObject)retObjectTopSideBearings;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectTopSideBearings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTopSideBearings != null ? retObjectTopSideBearings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTopSideBearings != null ? retObjectTopSideBearings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1749,10 +1725,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectFontUri = null;
         try {
             retObjectFontUri = classInstance.Get("FontUri");
-            JCObject val = (JCObject)retObjectFontUri;
-            return new Uri(val);
+            return new Uri(retObjectFontUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFontUri != null ? retObjectFontUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFontUri != null ? retObjectFontUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1804,10 +1779,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectStretch = null;
         try {
             retObjectStretch = classInstance.Get("Stretch");
-            JCObject val = (JCObject)retObjectStretch;
-            return new FontStretch(val);
+            return new FontStretch(retObjectStretch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStretch != null ? retObjectStretch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStretch != null ? retObjectStretch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1834,10 +1808,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectStyle = null;
         try {
             retObjectStyle = classInstance.Get("Style");
-            JCObject val = (JCObject)retObjectStyle;
-            return new FontStyle(val);
+            return new FontStyle(retObjectStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStyle != null ? retObjectStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStyle != null ? retObjectStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1864,10 +1837,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectWeight = null;
         try {
             retObjectWeight = classInstance.Get("Weight");
-            JCObject val = (JCObject)retObjectWeight;
-            return new FontWeight(val);
+            return new FontWeight(retObjectWeight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWeight != null ? retObjectWeight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWeight != null ? retObjectWeight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1897,10 +1869,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectEmbeddingRights = null;
         try {
             retObjectEmbeddingRights = classInstance.Get("EmbeddingRights");
-            JCObject val = (JCObject)retObjectEmbeddingRights;
-            return new FontEmbeddingRight(val);
+            return new FontEmbeddingRight(retObjectEmbeddingRights);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEmbeddingRights != null ? retObjectEmbeddingRights.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEmbeddingRights != null ? retObjectEmbeddingRights.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1927,10 +1898,9 @@ public class GlyphTypeface extends NetObject  {
         java.lang.Object retObjectStyleSimulations = null;
         try {
             retObjectStyleSimulations = classInstance.Get("StyleSimulations");
-            JCObject val = (JCObject)retObjectStyleSimulations;
-            return new StyleSimulations(val);
+            return new StyleSimulations(retObjectStyleSimulations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStyleSimulations != null ? retObjectStyleSimulations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStyleSimulations != null ? retObjectStyleSimulations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

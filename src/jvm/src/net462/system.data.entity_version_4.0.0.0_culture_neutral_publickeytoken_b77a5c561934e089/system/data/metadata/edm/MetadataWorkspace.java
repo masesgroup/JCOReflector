@@ -618,10 +618,9 @@ public class MetadataWorkspace extends NetObject  {
         java.lang.Object retObjectGetRequiredOriginalValueMembers = null;
         try {
             retObjectGetRequiredOriginalValueMembers = classInstance.Invoke("GetRequiredOriginalValueMembers", entitySet == null ? null : entitySet.getJCOInstance(), entityType == null ? null : entityType.getJCOInstance());
-            JCObject objGetRequiredOriginalValueMembers = (JCObject)retObjectGetRequiredOriginalValueMembers;
-            return new IEnumerable_1Implementation(objGetRequiredOriginalValueMembers);
+            return new IEnumerable_1Implementation(retObjectGetRequiredOriginalValueMembers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRequiredOriginalValueMembers != null ? retObjectGetRequiredOriginalValueMembers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRequiredOriginalValueMembers != null ? retObjectGetRequiredOriginalValueMembers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -656,10 +655,9 @@ public class MetadataWorkspace extends NetObject  {
         java.lang.Object retObjectGetFunctions = null;
         try {
             retObjectGetFunctions = classInstance.Invoke("GetFunctions", name, namespaceName, dataSpace == null ? null : dataSpace.getJCOInstance());
-            JCObject objGetFunctions = (JCObject)retObjectGetFunctions;
-            return new ReadOnlyCollection_1(objGetFunctions);
+            return new ReadOnlyCollection_1(retObjectGetFunctions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFunctions != null ? retObjectGetFunctions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFunctions != null ? retObjectGetFunctions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -695,10 +693,9 @@ public class MetadataWorkspace extends NetObject  {
         java.lang.Object retObjectGetFunctions = null;
         try {
             retObjectGetFunctions = classInstance.Invoke("GetFunctions", name, namespaceName, dataSpace == null ? null : dataSpace.getJCOInstance(), ignoreCase);
-            JCObject objGetFunctions = (JCObject)retObjectGetFunctions;
-            return new ReadOnlyCollection_1(objGetFunctions);
+            return new ReadOnlyCollection_1(retObjectGetFunctions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFunctions != null ? retObjectGetFunctions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFunctions != null ? retObjectGetFunctions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -730,10 +727,9 @@ public class MetadataWorkspace extends NetObject  {
         java.lang.Object retObjectGetRelevantMembersForUpdate = null;
         try {
             retObjectGetRelevantMembersForUpdate = classInstance.Invoke("GetRelevantMembersForUpdate", entitySet == null ? null : entitySet.getJCOInstance(), entityType == null ? null : entityType.getJCOInstance(), partialUpdateSupported);
-            JCObject objGetRelevantMembersForUpdate = (JCObject)retObjectGetRelevantMembersForUpdate;
-            return new ReadOnlyCollection_1(objGetRelevantMembersForUpdate);
+            return new ReadOnlyCollection_1(retObjectGetRelevantMembersForUpdate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRelevantMembersForUpdate != null ? retObjectGetRelevantMembersForUpdate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRelevantMembersForUpdate != null ? retObjectGetRelevantMembersForUpdate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -766,10 +762,9 @@ public class MetadataWorkspace extends NetObject  {
         java.lang.Object retObjectGetItems = null;
         try {
             retObjectGetItems = classInstance.Invoke("GetItems", dataSpace == null ? null : dataSpace.getJCOInstance());
-            JCObject objGetItems = (JCObject)retObjectGetItems;
-            return new ReadOnlyCollection_1(objGetItems);
+            return new ReadOnlyCollection_1(retObjectGetItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetItems != null ? retObjectGetItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetItems != null ? retObjectGetItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -802,10 +797,9 @@ public class MetadataWorkspace extends NetObject  {
         java.lang.Object retObjectGetPrimitiveTypes = null;
         try {
             retObjectGetPrimitiveTypes = classInstance.Invoke("GetPrimitiveTypes", dataSpace == null ? null : dataSpace.getJCOInstance());
-            JCObject objGetPrimitiveTypes = (JCObject)retObjectGetPrimitiveTypes;
-            return new ReadOnlyCollection_1(objGetPrimitiveTypes);
+            return new ReadOnlyCollection_1(retObjectGetPrimitiveTypes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPrimitiveTypes != null ? retObjectGetPrimitiveTypes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPrimitiveTypes != null ? retObjectGetPrimitiveTypes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -834,10 +828,9 @@ public class MetadataWorkspace extends NetObject  {
         java.lang.Object retObjectCreateQueryCommandTree = null;
         try {
             retObjectCreateQueryCommandTree = classInstance.Invoke("CreateQueryCommandTree", query == null ? null : query.getJCOInstance());
-            JCObject objCreateQueryCommandTree = (JCObject)retObjectCreateQueryCommandTree;
-            return new DbQueryCommandTree(objCreateQueryCommandTree);
+            return new DbQueryCommandTree(retObjectCreateQueryCommandTree);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateQueryCommandTree != null ? retObjectCreateQueryCommandTree.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateQueryCommandTree != null ? retObjectCreateQueryCommandTree.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -857,10 +850,9 @@ public class MetadataWorkspace extends NetObject  {
         java.lang.Object retObjectCreateEntitySqlParser = null;
         try {
             retObjectCreateEntitySqlParser = classInstance.Invoke("CreateEntitySqlParser");
-            JCObject objCreateEntitySqlParser = (JCObject)retObjectCreateEntitySqlParser;
-            return new EntitySqlParser(objCreateEntitySqlParser);
+            return new EntitySqlParser(retObjectCreateEntitySqlParser);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateEntitySqlParser != null ? retObjectCreateEntitySqlParser.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateEntitySqlParser != null ? retObjectCreateEntitySqlParser.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -891,10 +883,9 @@ public class MetadataWorkspace extends NetObject  {
         java.lang.Object retObjectGetType = null;
         try {
             retObjectGetType = classInstance.Invoke("GetType", name, namespaceName, ignoreCase, dataSpace == null ? null : dataSpace.getJCOInstance());
-            JCObject objGetType = (JCObject)retObjectGetType;
-            return new EdmType(objGetType);
+            return new EdmType(retObjectGetType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetType != null ? retObjectGetType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetType != null ? retObjectGetType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -924,10 +915,9 @@ public class MetadataWorkspace extends NetObject  {
         java.lang.Object retObjectGetType = null;
         try {
             retObjectGetType = classInstance.Invoke("GetType", name, namespaceName, dataSpace == null ? null : dataSpace.getJCOInstance());
-            JCObject objGetType = (JCObject)retObjectGetType;
-            return new EdmType(objGetType);
+            return new EdmType(retObjectGetType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetType != null ? retObjectGetType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetType != null ? retObjectGetType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -957,10 +947,9 @@ public class MetadataWorkspace extends NetObject  {
         java.lang.Object retObjectGetEntityContainer = null;
         try {
             retObjectGetEntityContainer = classInstance.Invoke("GetEntityContainer", name, ignoreCase, dataSpace == null ? null : dataSpace.getJCOInstance());
-            JCObject objGetEntityContainer = (JCObject)retObjectGetEntityContainer;
-            return new EntityContainer(objGetEntityContainer);
+            return new EntityContainer(retObjectGetEntityContainer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEntityContainer != null ? retObjectGetEntityContainer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEntityContainer != null ? retObjectGetEntityContainer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -989,10 +978,9 @@ public class MetadataWorkspace extends NetObject  {
         java.lang.Object retObjectGetEntityContainer = null;
         try {
             retObjectGetEntityContainer = classInstance.Invoke("GetEntityContainer", name, dataSpace == null ? null : dataSpace.getJCOInstance());
-            JCObject objGetEntityContainer = (JCObject)retObjectGetEntityContainer;
-            return new EntityContainer(objGetEntityContainer);
+            return new EntityContainer(retObjectGetEntityContainer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEntityContainer != null ? retObjectGetEntityContainer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEntityContainer != null ? retObjectGetEntityContainer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1021,10 +1009,9 @@ public class MetadataWorkspace extends NetObject  {
         java.lang.Object retObjectGetEdmSpaceType = null;
         try {
             retObjectGetEdmSpaceType = classInstance.Invoke("GetEdmSpaceType", objectSpaceType == null ? null : objectSpaceType.getJCOInstance());
-            JCObject objGetEdmSpaceType = (JCObject)retObjectGetEdmSpaceType;
-            return new EnumType(objGetEdmSpaceType);
+            return new EnumType(retObjectGetEdmSpaceType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEdmSpaceType != null ? retObjectGetEdmSpaceType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEdmSpaceType != null ? retObjectGetEdmSpaceType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1053,10 +1040,9 @@ public class MetadataWorkspace extends NetObject  {
         java.lang.Object retObjectGetObjectSpaceType = null;
         try {
             retObjectGetObjectSpaceType = classInstance.Invoke("GetObjectSpaceType", edmSpaceType == null ? null : edmSpaceType.getJCOInstance());
-            JCObject objGetObjectSpaceType = (JCObject)retObjectGetObjectSpaceType;
-            return new EnumType(objGetObjectSpaceType);
+            return new EnumType(retObjectGetObjectSpaceType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetObjectSpaceType != null ? retObjectGetObjectSpaceType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetObjectSpaceType != null ? retObjectGetObjectSpaceType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1084,10 +1070,9 @@ public class MetadataWorkspace extends NetObject  {
         java.lang.Object retObjectGetItemCollection = null;
         try {
             retObjectGetItemCollection = classInstance.Invoke("GetItemCollection", dataSpace == null ? null : dataSpace.getJCOInstance());
-            JCObject objGetItemCollection = (JCObject)retObjectGetItemCollection;
-            return new ItemCollection(objGetItemCollection);
+            return new ItemCollection(retObjectGetItemCollection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetItemCollection != null ? retObjectGetItemCollection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetItemCollection != null ? retObjectGetItemCollection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1116,10 +1101,9 @@ public class MetadataWorkspace extends NetObject  {
         java.lang.Object retObjectGetEdmSpaceType = null;
         try {
             retObjectGetEdmSpaceType = classInstance.Invoke("GetEdmSpaceType", objectSpaceType == null ? null : objectSpaceType.getJCOInstance());
-            JCObject objGetEdmSpaceType = (JCObject)retObjectGetEdmSpaceType;
-            return new StructuralType(objGetEdmSpaceType);
+            return new StructuralType(retObjectGetEdmSpaceType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEdmSpaceType != null ? retObjectGetEdmSpaceType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEdmSpaceType != null ? retObjectGetEdmSpaceType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1148,10 +1132,9 @@ public class MetadataWorkspace extends NetObject  {
         java.lang.Object retObjectGetObjectSpaceType = null;
         try {
             retObjectGetObjectSpaceType = classInstance.Invoke("GetObjectSpaceType", edmSpaceType == null ? null : edmSpaceType.getJCOInstance());
-            JCObject objGetObjectSpaceType = (JCObject)retObjectGetObjectSpaceType;
-            return new StructuralType(objGetObjectSpaceType);
+            return new StructuralType(retObjectGetObjectSpaceType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetObjectSpaceType != null ? retObjectGetObjectSpaceType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetObjectSpaceType != null ? retObjectGetObjectSpaceType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

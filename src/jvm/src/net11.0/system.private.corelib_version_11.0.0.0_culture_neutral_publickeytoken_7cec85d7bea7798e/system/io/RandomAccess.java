@@ -313,10 +313,9 @@ public class RandomAccess extends NetObject  {
         java.lang.Object retObjectWriteAsync = null;
         try {
             retObjectWriteAsync = classType.Invoke("WriteAsync", handle == null ? null : handle.getJCOInstance(), buffers == null ? null : buffers.getJCOInstance(), fileOffset, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objWriteAsync = (JCObject)retObjectWriteAsync;
-            return new ValueTask(objWriteAsync);
+            return new ValueTask(retObjectWriteAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriteAsync != null ? retObjectWriteAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriteAsync != null ? retObjectWriteAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -354,10 +353,9 @@ public class RandomAccess extends NetObject  {
         java.lang.Object retObjectWriteAsync = null;
         try {
             retObjectWriteAsync = classType.Invoke("WriteAsync", handle == null ? null : handle.getJCOInstance(), buffer == null ? null : buffer.getJCOInstance(), fileOffset, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objWriteAsync = (JCObject)retObjectWriteAsync;
-            return new ValueTask(objWriteAsync);
+            return new ValueTask(retObjectWriteAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriteAsync != null ? retObjectWriteAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriteAsync != null ? retObjectWriteAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -395,10 +393,9 @@ public class RandomAccess extends NetObject  {
         java.lang.Object retObjectReadAsync = null;
         try {
             retObjectReadAsync = classType.Invoke("ReadAsync", handle == null ? null : handle.getJCOInstance(), buffer == null ? null : buffer.getJCOInstance(), fileOffset, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objReadAsync = (JCObject)retObjectReadAsync;
-            return new ValueTask_1(objReadAsync);
+            return new ValueTask_1(retObjectReadAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadAsync != null ? retObjectReadAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadAsync != null ? retObjectReadAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -437,10 +434,9 @@ public class RandomAccess extends NetObject  {
         java.lang.Object retObjectReadAsync = null;
         try {
             retObjectReadAsync = classType.Invoke("ReadAsync", handle == null ? null : handle.getJCOInstance(), buffers == null ? null : buffers.getJCOInstance(), fileOffset, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objReadAsync = (JCObject)retObjectReadAsync;
-            return new ValueTask_1(objReadAsync);
+            return new ValueTask_1(retObjectReadAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadAsync != null ? retObjectReadAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadAsync != null ? retObjectReadAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

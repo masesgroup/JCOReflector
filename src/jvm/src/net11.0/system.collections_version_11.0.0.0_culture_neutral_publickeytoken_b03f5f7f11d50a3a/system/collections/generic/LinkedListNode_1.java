@@ -194,10 +194,9 @@ public class LinkedListNode_1<T extends IJCOBridgeReflected> extends NetObject  
         java.lang.Object retObjectList = null;
         try {
             retObjectList = classInstance.Get("List");
-            JCObject val = (JCObject)retObjectList;
-            return new LinkedList_1(val);
+            return new LinkedList_1(retObjectList);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectList != null ? retObjectList.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectList != null ? retObjectList.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +215,9 @@ public class LinkedListNode_1<T extends IJCOBridgeReflected> extends NetObject  
         java.lang.Object retObjectNext = null;
         try {
             retObjectNext = classInstance.Get("Next");
-            JCObject val = (JCObject)retObjectNext;
-            return new LinkedListNode_1(val);
+            return new LinkedListNode_1(retObjectNext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNext != null ? retObjectNext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNext != null ? retObjectNext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -238,10 +236,9 @@ public class LinkedListNode_1<T extends IJCOBridgeReflected> extends NetObject  
         java.lang.Object retObjectPrevious = null;
         try {
             retObjectPrevious = classInstance.Get("Previous");
-            JCObject val = (JCObject)retObjectPrevious;
-            return new LinkedListNode_1(val);
+            return new LinkedListNode_1(retObjectPrevious);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrevious != null ? retObjectPrevious.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrevious != null ? retObjectPrevious.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -298,13 +295,12 @@ public class LinkedListNode_1<T extends IJCOBridgeReflected> extends NetObject  
         java.lang.Object retObjectValueRef = null;
         try {
             retObjectValueRef = classInstance.Get("ValueRef");
-            JCObject val = (JCObject)retObjectValueRef;
             // "new T(...)" is never legal Java when it's a
             // class-level generic parameter (erasure); build it reflectively instead, via the
             // Class<T> captured at construction time.
-            return this.<T>instantiateGenericArgument(0, val);
+            return this.<T>instantiateGenericArgument(0, retObjectValueRef);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValueRef != null ? retObjectValueRef.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValueRef != null ? retObjectValueRef.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

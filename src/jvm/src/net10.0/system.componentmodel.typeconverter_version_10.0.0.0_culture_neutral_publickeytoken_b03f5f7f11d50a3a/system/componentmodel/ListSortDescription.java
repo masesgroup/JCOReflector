@@ -193,10 +193,9 @@ public class ListSortDescription extends NetObject  {
         java.lang.Object retObjectSortDirection = null;
         try {
             retObjectSortDirection = classInstance.Get("SortDirection");
-            JCObject val = (JCObject)retObjectSortDirection;
-            return new ListSortDirection(val);
+            return new ListSortDirection(retObjectSortDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSortDirection != null ? retObjectSortDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSortDirection != null ? retObjectSortDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -232,10 +231,9 @@ public class ListSortDescription extends NetObject  {
         java.lang.Object retObjectPropertyDescriptor = null;
         try {
             retObjectPropertyDescriptor = classInstance.Get("PropertyDescriptor");
-            JCObject val = (JCObject)retObjectPropertyDescriptor;
-            return new PropertyDescriptor(val);
+            return new PropertyDescriptor(retObjectPropertyDescriptor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPropertyDescriptor != null ? retObjectPropertyDescriptor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPropertyDescriptor != null ? retObjectPropertyDescriptor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

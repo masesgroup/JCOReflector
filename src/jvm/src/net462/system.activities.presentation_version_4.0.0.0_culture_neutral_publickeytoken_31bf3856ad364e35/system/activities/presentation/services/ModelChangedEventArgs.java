@@ -177,10 +177,9 @@ public class ModelChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectModelChangeInfo = null;
         try {
             retObjectModelChangeInfo = classInstance.Get("ModelChangeInfo");
-            JCObject val = (JCObject)retObjectModelChangeInfo;
-            return new ModelChangeInfo(val);
+            return new ModelChangeInfo(retObjectModelChangeInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectModelChangeInfo != null ? retObjectModelChangeInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectModelChangeInfo != null ? retObjectModelChangeInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -199,10 +198,9 @@ public class ModelChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectItemsAdded = null;
         try {
             retObjectItemsAdded = classInstance.Get("ItemsAdded");
-            JCObject val = (JCObject)retObjectItemsAdded;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectItemsAdded);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItemsAdded != null ? retObjectItemsAdded.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItemsAdded != null ? retObjectItemsAdded.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -221,10 +219,9 @@ public class ModelChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectItemsRemoved = null;
         try {
             retObjectItemsRemoved = classInstance.Get("ItemsRemoved");
-            JCObject val = (JCObject)retObjectItemsRemoved;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectItemsRemoved);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItemsRemoved != null ? retObjectItemsRemoved.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItemsRemoved != null ? retObjectItemsRemoved.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -243,10 +240,9 @@ public class ModelChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectPropertiesChanged = null;
         try {
             retObjectPropertiesChanged = classInstance.Get("PropertiesChanged");
-            JCObject val = (JCObject)retObjectPropertiesChanged;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectPropertiesChanged);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPropertiesChanged != null ? retObjectPropertiesChanged.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPropertiesChanged != null ? retObjectPropertiesChanged.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

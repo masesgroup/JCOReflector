@@ -174,10 +174,9 @@ public class PeerInvitationResponse extends NetObject  {
         java.lang.Object retObjectPeerInvitationResponseType = null;
         try {
             retObjectPeerInvitationResponseType = classInstance.Get("PeerInvitationResponseType");
-            JCObject val = (JCObject)retObjectPeerInvitationResponseType;
-            return new PeerInvitationResponseType(val);
+            return new PeerInvitationResponseType(retObjectPeerInvitationResponseType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPeerInvitationResponseType != null ? retObjectPeerInvitationResponseType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPeerInvitationResponseType != null ? retObjectPeerInvitationResponseType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

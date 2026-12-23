@@ -326,10 +326,9 @@ public class PropertyGroupDescription extends system.componentmodel.GroupDescrip
         java.lang.Object retObjectGroupNameFromItem = null;
         try {
             retObjectGroupNameFromItem = classInstance.Invoke("GroupNameFromItem", item == null ? null : item.getJCOInstance(), level, culture == null ? null : culture.getJCOInstance());
-            JCObject objGroupNameFromItem = (JCObject)retObjectGroupNameFromItem;
-            return new NetObject(objGroupNameFromItem);
+            return new NetObject(retObjectGroupNameFromItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGroupNameFromItem != null ? retObjectGroupNameFromItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupNameFromItem != null ? retObjectGroupNameFromItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -352,10 +351,9 @@ public class PropertyGroupDescription extends system.componentmodel.GroupDescrip
         java.lang.Object retObjectCompareNameAscending = null;
         try {
             retObjectCompareNameAscending = classType.Get("CompareNameAscending");
-            JCObject val = (JCObject)retObjectCompareNameAscending;
-            return new IComparerImplementation(val);
+            return new IComparerImplementation(retObjectCompareNameAscending);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompareNameAscending != null ? retObjectCompareNameAscending.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompareNameAscending != null ? retObjectCompareNameAscending.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -374,10 +372,9 @@ public class PropertyGroupDescription extends system.componentmodel.GroupDescrip
         java.lang.Object retObjectCompareNameDescending = null;
         try {
             retObjectCompareNameDescending = classType.Get("CompareNameDescending");
-            JCObject val = (JCObject)retObjectCompareNameDescending;
-            return new IComparerImplementation(val);
+            return new IComparerImplementation(retObjectCompareNameDescending);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompareNameDescending != null ? retObjectCompareNameDescending.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompareNameDescending != null ? retObjectCompareNameDescending.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -446,10 +443,9 @@ public class PropertyGroupDescription extends system.componentmodel.GroupDescrip
         java.lang.Object retObjectStringComparison = null;
         try {
             retObjectStringComparison = classInstance.Get("StringComparison");
-            JCObject val = (JCObject)retObjectStringComparison;
-            return new StringComparison(val);
+            return new StringComparison(retObjectStringComparison);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStringComparison != null ? retObjectStringComparison.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStringComparison != null ? retObjectStringComparison.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -485,10 +481,9 @@ public class PropertyGroupDescription extends system.componentmodel.GroupDescrip
         java.lang.Object retObjectConverter = null;
         try {
             retObjectConverter = classInstance.Get("Converter");
-            JCObject val = (JCObject)retObjectConverter;
-            return new IValueConverterImplementation(val);
+            return new IValueConverterImplementation(retObjectConverter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConverter != null ? retObjectConverter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConverter != null ? retObjectConverter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

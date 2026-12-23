@@ -213,10 +213,9 @@ public class PageParser extends system.web.ui.TemplateControlParser  {
         java.lang.Object retObjectGetCompiledPageInstance = null;
         try {
             retObjectGetCompiledPageInstance = classType.Invoke("GetCompiledPageInstance", virtualPath, inputFile, context == null ? null : context.getJCOInstance());
-            JCObject objGetCompiledPageInstance = (JCObject)retObjectGetCompiledPageInstance;
-            return new IHttpHandlerImplementation(objGetCompiledPageInstance);
+            return new IHttpHandlerImplementation(retObjectGetCompiledPageInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCompiledPageInstance != null ? retObjectGetCompiledPageInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCompiledPageInstance != null ? retObjectGetCompiledPageInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -287,10 +286,9 @@ public class PageParser extends system.web.ui.TemplateControlParser  {
         java.lang.Object retObjectDefaultApplicationBaseType = null;
         try {
             retObjectDefaultApplicationBaseType = classType.Get("DefaultApplicationBaseType");
-            JCObject val = (JCObject)retObjectDefaultApplicationBaseType;
-            return new NetType(val);
+            return new NetType(retObjectDefaultApplicationBaseType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultApplicationBaseType != null ? retObjectDefaultApplicationBaseType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultApplicationBaseType != null ? retObjectDefaultApplicationBaseType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -337,10 +335,9 @@ public class PageParser extends system.web.ui.TemplateControlParser  {
         java.lang.Object retObjectDefaultPageBaseType = null;
         try {
             retObjectDefaultPageBaseType = classType.Get("DefaultPageBaseType");
-            JCObject val = (JCObject)retObjectDefaultPageBaseType;
-            return new NetType(val);
+            return new NetType(retObjectDefaultPageBaseType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultPageBaseType != null ? retObjectDefaultPageBaseType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultPageBaseType != null ? retObjectDefaultPageBaseType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -387,10 +384,9 @@ public class PageParser extends system.web.ui.TemplateControlParser  {
         java.lang.Object retObjectDefaultPageParserFilterType = null;
         try {
             retObjectDefaultPageParserFilterType = classType.Get("DefaultPageParserFilterType");
-            JCObject val = (JCObject)retObjectDefaultPageParserFilterType;
-            return new NetType(val);
+            return new NetType(retObjectDefaultPageParserFilterType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultPageParserFilterType != null ? retObjectDefaultPageParserFilterType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultPageParserFilterType != null ? retObjectDefaultPageParserFilterType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -437,10 +433,9 @@ public class PageParser extends system.web.ui.TemplateControlParser  {
         java.lang.Object retObjectDefaultUserControlBaseType = null;
         try {
             retObjectDefaultUserControlBaseType = classType.Get("DefaultUserControlBaseType");
-            JCObject val = (JCObject)retObjectDefaultUserControlBaseType;
-            return new NetType(val);
+            return new NetType(retObjectDefaultUserControlBaseType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultUserControlBaseType != null ? retObjectDefaultUserControlBaseType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultUserControlBaseType != null ? retObjectDefaultUserControlBaseType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -334,10 +334,9 @@ public class ContentDisposition extends NetObject  {
         java.lang.Object retObjectParameters = null;
         try {
             retObjectParameters = classInstance.Get("Parameters");
-            JCObject val = (JCObject)retObjectParameters;
-            return new StringDictionary(val);
+            return new StringDictionary(retObjectParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParameters != null ? retObjectParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParameters != null ? retObjectParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -362,10 +361,9 @@ public class ContentDisposition extends NetObject  {
         java.lang.Object retObjectCreationDate = null;
         try {
             retObjectCreationDate = classInstance.Get("CreationDate");
-            JCObject val = (JCObject)retObjectCreationDate;
-            return new DateTime(val);
+            return new DateTime(retObjectCreationDate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreationDate != null ? retObjectCreationDate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreationDate != null ? retObjectCreationDate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -421,10 +419,9 @@ public class ContentDisposition extends NetObject  {
         java.lang.Object retObjectModificationDate = null;
         try {
             retObjectModificationDate = classInstance.Get("ModificationDate");
-            JCObject val = (JCObject)retObjectModificationDate;
-            return new DateTime(val);
+            return new DateTime(retObjectModificationDate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectModificationDate != null ? retObjectModificationDate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectModificationDate != null ? retObjectModificationDate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -480,10 +477,9 @@ public class ContentDisposition extends NetObject  {
         java.lang.Object retObjectReadDate = null;
         try {
             retObjectReadDate = classInstance.Get("ReadDate");
-            JCObject val = (JCObject)retObjectReadDate;
-            return new DateTime(val);
+            return new DateTime(retObjectReadDate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadDate != null ? retObjectReadDate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadDate != null ? retObjectReadDate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

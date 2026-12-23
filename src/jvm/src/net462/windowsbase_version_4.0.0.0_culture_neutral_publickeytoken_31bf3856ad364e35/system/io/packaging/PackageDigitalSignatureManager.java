@@ -226,10 +226,9 @@ public class PackageDigitalSignatureManager extends NetObject  {
         java.lang.Object retObjectCountersign = null;
         try {
             retObjectCountersign = classInstance.Invoke("Countersign");
-            JCObject objCountersign = (JCObject)retObjectCountersign;
-            return new PackageDigitalSignature(objCountersign);
+            return new PackageDigitalSignature(retObjectCountersign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCountersign != null ? retObjectCountersign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCountersign != null ? retObjectCountersign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -264,10 +263,9 @@ public class PackageDigitalSignatureManager extends NetObject  {
         java.lang.Object retObjectCountersign = null;
         try {
             retObjectCountersign = classInstance.Invoke("Countersign", certificate == null ? null : certificate.getJCOInstance());
-            JCObject objCountersign = (JCObject)retObjectCountersign;
-            return new PackageDigitalSignature(objCountersign);
+            return new PackageDigitalSignature(retObjectCountersign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCountersign != null ? retObjectCountersign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCountersign != null ? retObjectCountersign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -303,10 +301,9 @@ public class PackageDigitalSignatureManager extends NetObject  {
         java.lang.Object retObjectCountersign = null;
         try {
             retObjectCountersign = classInstance.Invoke("Countersign", certificate == null ? null : certificate.getJCOInstance(), signatures == null ? null : signatures.getJCOInstance());
-            JCObject objCountersign = (JCObject)retObjectCountersign;
-            return new PackageDigitalSignature(objCountersign);
+            return new PackageDigitalSignature(retObjectCountersign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCountersign != null ? retObjectCountersign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCountersign != null ? retObjectCountersign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -337,10 +334,9 @@ public class PackageDigitalSignatureManager extends NetObject  {
         java.lang.Object retObjectGetSignature = null;
         try {
             retObjectGetSignature = classInstance.Invoke("GetSignature", signatureUri == null ? null : signatureUri.getJCOInstance());
-            JCObject objGetSignature = (JCObject)retObjectGetSignature;
-            return new PackageDigitalSignature(objGetSignature);
+            return new PackageDigitalSignature(retObjectGetSignature);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSignature != null ? retObjectGetSignature.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSignature != null ? retObjectGetSignature.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -381,10 +377,9 @@ public class PackageDigitalSignatureManager extends NetObject  {
         java.lang.Object retObjectSign = null;
         try {
             retObjectSign = classInstance.Invoke("Sign", parts == null ? null : parts.getJCOInstance());
-            JCObject objSign = (JCObject)retObjectSign;
-            return new PackageDigitalSignature(objSign);
+            return new PackageDigitalSignature(retObjectSign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSign != null ? retObjectSign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSign != null ? retObjectSign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -421,10 +416,9 @@ public class PackageDigitalSignatureManager extends NetObject  {
         java.lang.Object retObjectSign = null;
         try {
             retObjectSign = classInstance.Invoke("Sign", parts == null ? null : parts.getJCOInstance(), certificate == null ? null : certificate.getJCOInstance());
-            JCObject objSign = (JCObject)retObjectSign;
-            return new PackageDigitalSignature(objSign);
+            return new PackageDigitalSignature(retObjectSign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSign != null ? retObjectSign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSign != null ? retObjectSign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -466,10 +460,9 @@ public class PackageDigitalSignatureManager extends NetObject  {
         java.lang.Object retObjectSign = null;
         try {
             retObjectSign = classInstance.Invoke("Sign", parts == null ? null : parts.getJCOInstance(), certificate == null ? null : certificate.getJCOInstance(), relationshipSelectors == null ? null : relationshipSelectors.getJCOInstance());
-            JCObject objSign = (JCObject)retObjectSign;
-            return new PackageDigitalSignature(objSign);
+            return new PackageDigitalSignature(retObjectSign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSign != null ? retObjectSign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSign != null ? retObjectSign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -515,10 +508,9 @@ public class PackageDigitalSignatureManager extends NetObject  {
         java.lang.Object retObjectSign = null;
         try {
             retObjectSign = classInstance.Invoke("Sign", parts == null ? null : parts.getJCOInstance(), certificate == null ? null : certificate.getJCOInstance(), relationshipSelectors == null ? null : relationshipSelectors.getJCOInstance(), signatureId);
-            JCObject objSign = (JCObject)retObjectSign;
-            return new PackageDigitalSignature(objSign);
+            return new PackageDigitalSignature(retObjectSign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSign != null ? retObjectSign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSign != null ? retObjectSign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -566,10 +558,9 @@ public class PackageDigitalSignatureManager extends NetObject  {
         java.lang.Object retObjectSign = null;
         try {
             retObjectSign = classInstance.Invoke("Sign", parts == null ? null : parts.getJCOInstance(), certificate == null ? null : certificate.getJCOInstance(), relationshipSelectors == null ? null : relationshipSelectors.getJCOInstance(), signatureId, signatureObjects == null ? null : signatureObjects.getJCOInstance(), objectReferences == null ? null : objectReferences.getJCOInstance());
-            JCObject objSign = (JCObject)retObjectSign;
-            return new PackageDigitalSignature(objSign);
+            return new PackageDigitalSignature(retObjectSign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSign != null ? retObjectSign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSign != null ? retObjectSign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -608,10 +599,9 @@ public class PackageDigitalSignatureManager extends NetObject  {
         java.lang.Object retObjectVerifySignatures = null;
         try {
             retObjectVerifySignatures = classInstance.Invoke("VerifySignatures", exitOnFailure);
-            JCObject objVerifySignatures = (JCObject)retObjectVerifySignatures;
-            return new VerifyResult(objVerifySignatures);
+            return new VerifyResult(retObjectVerifySignatures);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerifySignatures != null ? retObjectVerifySignatures.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerifySignatures != null ? retObjectVerifySignatures.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -650,10 +640,9 @@ public class PackageDigitalSignatureManager extends NetObject  {
         java.lang.Object retObjectVerifyCertificate = null;
         try {
             retObjectVerifyCertificate = classType.Invoke("VerifyCertificate", certificate == null ? null : certificate.getJCOInstance());
-            JCObject objVerifyCertificate = (JCObject)retObjectVerifyCertificate;
-            return new X509ChainStatusFlags(objVerifyCertificate);
+            return new X509ChainStatusFlags(retObjectVerifyCertificate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerifyCertificate != null ? retObjectVerifyCertificate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerifyCertificate != null ? retObjectVerifyCertificate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -772,10 +761,9 @@ public class PackageDigitalSignatureManager extends NetObject  {
         java.lang.Object retObjectTransformMapping = null;
         try {
             retObjectTransformMapping = classInstance.Get("TransformMapping");
-            JCObject val = (JCObject)retObjectTransformMapping;
-            return new Dictionary_2(val);
+            return new Dictionary_2(retObjectTransformMapping);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransformMapping != null ? retObjectTransformMapping.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransformMapping != null ? retObjectTransformMapping.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -806,10 +794,9 @@ public class PackageDigitalSignatureManager extends NetObject  {
         java.lang.Object retObjectSignatures = null;
         try {
             retObjectSignatures = classInstance.Get("Signatures");
-            JCObject val = (JCObject)retObjectSignatures;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectSignatures);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSignatures != null ? retObjectSignatures.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSignatures != null ? retObjectSignatures.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -828,10 +815,9 @@ public class PackageDigitalSignatureManager extends NetObject  {
         java.lang.Object retObjectCertificateOption = null;
         try {
             retObjectCertificateOption = classInstance.Get("CertificateOption");
-            JCObject val = (JCObject)retObjectCertificateOption;
-            return new CertificateEmbeddingOption(val);
+            return new CertificateEmbeddingOption(retObjectCertificateOption);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCertificateOption != null ? retObjectCertificateOption.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCertificateOption != null ? retObjectCertificateOption.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1022,10 +1008,9 @@ public class PackageDigitalSignatureManager extends NetObject  {
         java.lang.Object retObjectSignatureOrigin = null;
         try {
             retObjectSignatureOrigin = classInstance.Get("SignatureOrigin");
-            JCObject val = (JCObject)retObjectSignatureOrigin;
-            return new Uri(val);
+            return new Uri(retObjectSignatureOrigin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSignatureOrigin != null ? retObjectSignatureOrigin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSignatureOrigin != null ? retObjectSignatureOrigin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -205,10 +205,9 @@ public class MembershipSection extends system.configuration.ConfigurationSection
         java.lang.Object retObjectProviders = null;
         try {
             retObjectProviders = classInstance.Get("Providers");
-            JCObject val = (JCObject)retObjectProviders;
-            return new ProviderSettingsCollection(val);
+            return new ProviderSettingsCollection(retObjectProviders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProviders != null ? retObjectProviders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProviders != null ? retObjectProviders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -366,10 +365,9 @@ public class MembershipSection extends system.configuration.ConfigurationSection
         java.lang.Object retObjectUserIsOnlineTimeWindow = null;
         try {
             retObjectUserIsOnlineTimeWindow = classInstance.Get("UserIsOnlineTimeWindow");
-            JCObject val = (JCObject)retObjectUserIsOnlineTimeWindow;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectUserIsOnlineTimeWindow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUserIsOnlineTimeWindow != null ? retObjectUserIsOnlineTimeWindow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUserIsOnlineTimeWindow != null ? retObjectUserIsOnlineTimeWindow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

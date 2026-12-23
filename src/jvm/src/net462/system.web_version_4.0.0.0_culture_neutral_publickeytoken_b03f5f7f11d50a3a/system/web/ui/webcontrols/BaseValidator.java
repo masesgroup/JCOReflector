@@ -182,10 +182,9 @@ public class BaseValidator extends system.web.ui.webcontrols.Label  {
         java.lang.Object retObjectGetValidationProperty = null;
         try {
             retObjectGetValidationProperty = classType.Invoke("GetValidationProperty", component == null ? null : component.getJCOInstance());
-            JCObject objGetValidationProperty = (JCObject)retObjectGetValidationProperty;
-            return new PropertyDescriptor(objGetValidationProperty);
+            return new PropertyDescriptor(retObjectGetValidationProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValidationProperty != null ? retObjectGetValidationProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValidationProperty != null ? retObjectGetValidationProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -562,10 +561,9 @@ public class BaseValidator extends system.web.ui.webcontrols.Label  {
         java.lang.Object retObjectDisplay = null;
         try {
             retObjectDisplay = classInstance.Get("Display");
-            JCObject val = (JCObject)retObjectDisplay;
-            return new ValidatorDisplay(val);
+            return new ValidatorDisplay(retObjectDisplay);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisplay != null ? retObjectDisplay.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisplay != null ? retObjectDisplay.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

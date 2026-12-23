@@ -212,10 +212,9 @@ public class PeerNameResolver extends NetObject  {
         java.lang.Object retObjectResolve = null;
         try {
             retObjectResolve = classInstance.Invoke("Resolve", peerName == null ? null : peerName.getJCOInstance());
-            JCObject objResolve = (JCObject)retObjectResolve;
-            return new PeerNameRecordCollection(objResolve);
+            return new PeerNameRecordCollection(retObjectResolve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -258,10 +257,9 @@ public class PeerNameResolver extends NetObject  {
         java.lang.Object retObjectResolve = null;
         try {
             retObjectResolve = classInstance.Invoke("Resolve", peerName == null ? null : peerName.getJCOInstance(), maxRecords);
-            JCObject objResolve = (JCObject)retObjectResolve;
-            return new PeerNameRecordCollection(objResolve);
+            return new PeerNameRecordCollection(retObjectResolve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -304,10 +302,9 @@ public class PeerNameResolver extends NetObject  {
         java.lang.Object retObjectResolve = null;
         try {
             retObjectResolve = classInstance.Invoke("Resolve", peerName == null ? null : peerName.getJCOInstance(), cloud == null ? null : cloud.getJCOInstance());
-            JCObject objResolve = (JCObject)retObjectResolve;
-            return new PeerNameRecordCollection(objResolve);
+            return new PeerNameRecordCollection(retObjectResolve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -353,10 +350,9 @@ public class PeerNameResolver extends NetObject  {
         java.lang.Object retObjectResolve = null;
         try {
             retObjectResolve = classInstance.Invoke("Resolve", peerName == null ? null : peerName.getJCOInstance(), cloud == null ? null : cloud.getJCOInstance(), maxRecords);
-            JCObject objResolve = (JCObject)retObjectResolve;
-            return new PeerNameRecordCollection(objResolve);
+            return new PeerNameRecordCollection(retObjectResolve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

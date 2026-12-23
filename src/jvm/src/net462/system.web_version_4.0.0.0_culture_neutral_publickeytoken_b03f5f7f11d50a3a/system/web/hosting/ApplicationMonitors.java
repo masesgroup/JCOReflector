@@ -175,10 +175,9 @@ public class ApplicationMonitors extends NetObject  {
         java.lang.Object retObjectMemoryMonitor = null;
         try {
             retObjectMemoryMonitor = classInstance.Get("MemoryMonitor");
-            JCObject val = (JCObject)retObjectMemoryMonitor;
-            return new IApplicationMonitorImplementation(val);
+            return new IApplicationMonitorImplementation(retObjectMemoryMonitor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMemoryMonitor != null ? retObjectMemoryMonitor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMemoryMonitor != null ? retObjectMemoryMonitor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

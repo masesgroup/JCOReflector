@@ -317,10 +317,9 @@ public class PropertyEntry extends NetObject  {
         java.lang.Object retObjectParentValue = null;
         try {
             retObjectParentValue = classInstance.Get("ParentValue");
-            JCObject val = (JCObject)retObjectParentValue;
-            return new PropertyValue(val);
+            return new PropertyValue(retObjectParentValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParentValue != null ? retObjectParentValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParentValue != null ? retObjectParentValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -339,10 +338,9 @@ public class PropertyEntry extends NetObject  {
         java.lang.Object retObjectPropertyValue = null;
         try {
             retObjectPropertyValue = classInstance.Get("PropertyValue");
-            JCObject val = (JCObject)retObjectPropertyValue;
-            return new PropertyValue(val);
+            return new PropertyValue(retObjectPropertyValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPropertyValue != null ? retObjectPropertyValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPropertyValue != null ? retObjectPropertyValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -361,10 +359,9 @@ public class PropertyEntry extends NetObject  {
         java.lang.Object retObjectPropertyValueEditor = null;
         try {
             retObjectPropertyValueEditor = classInstance.Get("PropertyValueEditor");
-            JCObject val = (JCObject)retObjectPropertyValueEditor;
-            return new PropertyValueEditor(val);
+            return new PropertyValueEditor(retObjectPropertyValueEditor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPropertyValueEditor != null ? retObjectPropertyValueEditor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPropertyValueEditor != null ? retObjectPropertyValueEditor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -383,10 +380,9 @@ public class PropertyEntry extends NetObject  {
         java.lang.Object retObjectStandardValues = null;
         try {
             retObjectStandardValues = classInstance.Get("StandardValues");
-            JCObject val = (JCObject)retObjectStandardValues;
-            return new ICollectionImplementation(val);
+            return new ICollectionImplementation(retObjectStandardValues);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStandardValues != null ? retObjectStandardValues.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStandardValues != null ? retObjectStandardValues.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -489,10 +485,9 @@ public class PropertyEntry extends NetObject  {
         java.lang.Object retObjectPropertyType = null;
         try {
             retObjectPropertyType = classInstance.Get("PropertyType");
-            JCObject val = (JCObject)retObjectPropertyType;
-            return new NetType(val);
+            return new NetType(retObjectPropertyType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPropertyType != null ? retObjectPropertyType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPropertyType != null ? retObjectPropertyType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

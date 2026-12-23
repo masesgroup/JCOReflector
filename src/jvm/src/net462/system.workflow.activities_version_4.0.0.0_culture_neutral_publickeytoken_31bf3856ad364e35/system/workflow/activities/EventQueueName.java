@@ -361,10 +361,9 @@ public class EventQueueName extends NetObject  {
         java.lang.Object retObjectInterfaceType = null;
         try {
             retObjectInterfaceType = classInstance.Get("InterfaceType");
-            JCObject val = (JCObject)retObjectInterfaceType;
-            return new NetType(val);
+            return new NetType(retObjectInterfaceType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInterfaceType != null ? retObjectInterfaceType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInterfaceType != null ? retObjectInterfaceType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

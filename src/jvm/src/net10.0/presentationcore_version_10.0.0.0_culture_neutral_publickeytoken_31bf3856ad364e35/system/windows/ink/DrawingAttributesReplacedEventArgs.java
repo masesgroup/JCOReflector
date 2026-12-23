@@ -202,10 +202,9 @@ public class DrawingAttributesReplacedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectNewDrawingAttributes = null;
         try {
             retObjectNewDrawingAttributes = classInstance.Get("NewDrawingAttributes");
-            JCObject val = (JCObject)retObjectNewDrawingAttributes;
-            return new DrawingAttributes(val);
+            return new DrawingAttributes(retObjectNewDrawingAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewDrawingAttributes != null ? retObjectNewDrawingAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewDrawingAttributes != null ? retObjectNewDrawingAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -224,10 +223,9 @@ public class DrawingAttributesReplacedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectPreviousDrawingAttributes = null;
         try {
             retObjectPreviousDrawingAttributes = classInstance.Get("PreviousDrawingAttributes");
-            JCObject val = (JCObject)retObjectPreviousDrawingAttributes;
-            return new DrawingAttributes(val);
+            return new DrawingAttributes(retObjectPreviousDrawingAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreviousDrawingAttributes != null ? retObjectPreviousDrawingAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreviousDrawingAttributes != null ? retObjectPreviousDrawingAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

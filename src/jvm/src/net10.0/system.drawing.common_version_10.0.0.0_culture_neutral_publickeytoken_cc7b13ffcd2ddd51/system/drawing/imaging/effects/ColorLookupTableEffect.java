@@ -212,10 +212,9 @@ public class ColorLookupTableEffect extends system.drawing.imaging.effects.Effec
         java.lang.Object retObjectAlphaLookupTable = null;
         try {
             retObjectAlphaLookupTable = classInstance.Get("AlphaLookupTable");
-            JCObject val = (JCObject)retObjectAlphaLookupTable;
-            return new ReadOnlyMemory_1(val);
+            return new ReadOnlyMemory_1(retObjectAlphaLookupTable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAlphaLookupTable != null ? retObjectAlphaLookupTable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAlphaLookupTable != null ? retObjectAlphaLookupTable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -243,10 +242,9 @@ public class ColorLookupTableEffect extends system.drawing.imaging.effects.Effec
         java.lang.Object retObjectBlueLookupTable = null;
         try {
             retObjectBlueLookupTable = classInstance.Get("BlueLookupTable");
-            JCObject val = (JCObject)retObjectBlueLookupTable;
-            return new ReadOnlyMemory_1(val);
+            return new ReadOnlyMemory_1(retObjectBlueLookupTable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBlueLookupTable != null ? retObjectBlueLookupTable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBlueLookupTable != null ? retObjectBlueLookupTable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -274,10 +272,9 @@ public class ColorLookupTableEffect extends system.drawing.imaging.effects.Effec
         java.lang.Object retObjectGreenLookupTable = null;
         try {
             retObjectGreenLookupTable = classInstance.Get("GreenLookupTable");
-            JCObject val = (JCObject)retObjectGreenLookupTable;
-            return new ReadOnlyMemory_1(val);
+            return new ReadOnlyMemory_1(retObjectGreenLookupTable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGreenLookupTable != null ? retObjectGreenLookupTable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGreenLookupTable != null ? retObjectGreenLookupTable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -305,10 +302,9 @@ public class ColorLookupTableEffect extends system.drawing.imaging.effects.Effec
         java.lang.Object retObjectRedLookupTable = null;
         try {
             retObjectRedLookupTable = classInstance.Get("RedLookupTable");
-            JCObject val = (JCObject)retObjectRedLookupTable;
-            return new ReadOnlyMemory_1(val);
+            return new ReadOnlyMemory_1(retObjectRedLookupTable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRedLookupTable != null ? retObjectRedLookupTable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRedLookupTable != null ? retObjectRedLookupTable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

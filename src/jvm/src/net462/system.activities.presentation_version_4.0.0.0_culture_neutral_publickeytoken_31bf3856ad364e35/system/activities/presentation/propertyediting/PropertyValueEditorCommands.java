@@ -179,10 +179,9 @@ public class PropertyValueEditorCommands extends NetObject  {
         java.lang.Object retObjectAbortTransaction = null;
         try {
             retObjectAbortTransaction = classType.Get("AbortTransaction");
-            JCObject val = (JCObject)retObjectAbortTransaction;
-            return new RoutedCommand(val);
+            return new RoutedCommand(retObjectAbortTransaction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAbortTransaction != null ? retObjectAbortTransaction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAbortTransaction != null ? retObjectAbortTransaction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -208,10 +207,9 @@ public class PropertyValueEditorCommands extends NetObject  {
         java.lang.Object retObjectBeginTransaction = null;
         try {
             retObjectBeginTransaction = classType.Get("BeginTransaction");
-            JCObject val = (JCObject)retObjectBeginTransaction;
-            return new RoutedCommand(val);
+            return new RoutedCommand(retObjectBeginTransaction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginTransaction != null ? retObjectBeginTransaction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginTransaction != null ? retObjectBeginTransaction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -237,10 +235,9 @@ public class PropertyValueEditorCommands extends NetObject  {
         java.lang.Object retObjectCommitTransaction = null;
         try {
             retObjectCommitTransaction = classType.Get("CommitTransaction");
-            JCObject val = (JCObject)retObjectCommitTransaction;
-            return new RoutedCommand(val);
+            return new RoutedCommand(retObjectCommitTransaction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCommitTransaction != null ? retObjectCommitTransaction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCommitTransaction != null ? retObjectCommitTransaction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -266,10 +263,9 @@ public class PropertyValueEditorCommands extends NetObject  {
         java.lang.Object retObjectFinishEditing = null;
         try {
             retObjectFinishEditing = classType.Get("FinishEditing");
-            JCObject val = (JCObject)retObjectFinishEditing;
-            return new RoutedCommand(val);
+            return new RoutedCommand(retObjectFinishEditing);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFinishEditing != null ? retObjectFinishEditing.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFinishEditing != null ? retObjectFinishEditing.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -295,10 +291,9 @@ public class PropertyValueEditorCommands extends NetObject  {
         java.lang.Object retObjectShowDialogEditor = null;
         try {
             retObjectShowDialogEditor = classType.Get("ShowDialogEditor");
-            JCObject val = (JCObject)retObjectShowDialogEditor;
-            return new RoutedCommand(val);
+            return new RoutedCommand(retObjectShowDialogEditor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShowDialogEditor != null ? retObjectShowDialogEditor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShowDialogEditor != null ? retObjectShowDialogEditor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -324,10 +319,9 @@ public class PropertyValueEditorCommands extends NetObject  {
         java.lang.Object retObjectShowExtendedPinnedEditor = null;
         try {
             retObjectShowExtendedPinnedEditor = classType.Get("ShowExtendedPinnedEditor");
-            JCObject val = (JCObject)retObjectShowExtendedPinnedEditor;
-            return new RoutedCommand(val);
+            return new RoutedCommand(retObjectShowExtendedPinnedEditor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShowExtendedPinnedEditor != null ? retObjectShowExtendedPinnedEditor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShowExtendedPinnedEditor != null ? retObjectShowExtendedPinnedEditor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -353,10 +347,9 @@ public class PropertyValueEditorCommands extends NetObject  {
         java.lang.Object retObjectShowExtendedPopupEditor = null;
         try {
             retObjectShowExtendedPopupEditor = classType.Get("ShowExtendedPopupEditor");
-            JCObject val = (JCObject)retObjectShowExtendedPopupEditor;
-            return new RoutedCommand(val);
+            return new RoutedCommand(retObjectShowExtendedPopupEditor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShowExtendedPopupEditor != null ? retObjectShowExtendedPopupEditor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShowExtendedPopupEditor != null ? retObjectShowExtendedPopupEditor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -382,10 +375,9 @@ public class PropertyValueEditorCommands extends NetObject  {
         java.lang.Object retObjectShowInlineEditor = null;
         try {
             retObjectShowInlineEditor = classType.Get("ShowInlineEditor");
-            JCObject val = (JCObject)retObjectShowInlineEditor;
-            return new RoutedCommand(val);
+            return new RoutedCommand(retObjectShowInlineEditor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShowInlineEditor != null ? retObjectShowInlineEditor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShowInlineEditor != null ? retObjectShowInlineEditor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

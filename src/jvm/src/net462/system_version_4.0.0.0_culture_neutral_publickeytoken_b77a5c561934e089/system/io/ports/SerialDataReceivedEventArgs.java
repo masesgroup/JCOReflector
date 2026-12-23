@@ -175,10 +175,9 @@ public class SerialDataReceivedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectEventType = null;
         try {
             retObjectEventType = classInstance.Get("EventType");
-            JCObject val = (JCObject)retObjectEventType;
-            return new SerialData(val);
+            return new SerialData(retObjectEventType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEventType != null ? retObjectEventType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEventType != null ? retObjectEventType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

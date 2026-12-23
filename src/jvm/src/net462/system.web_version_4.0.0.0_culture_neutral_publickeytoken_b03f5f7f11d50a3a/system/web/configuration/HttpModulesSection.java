@@ -204,10 +204,9 @@ public class HttpModulesSection extends system.configuration.ConfigurationSectio
         java.lang.Object retObjectModules = null;
         try {
             retObjectModules = classInstance.Get("Modules");
-            JCObject val = (JCObject)retObjectModules;
-            return new HttpModuleActionCollection(val);
+            return new HttpModuleActionCollection(retObjectModules);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectModules != null ? retObjectModules.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectModules != null ? retObjectModules.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

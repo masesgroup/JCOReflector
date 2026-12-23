@@ -199,10 +199,9 @@ public class EnumType extends system.data.metadata.edm.SimpleType  {
         java.lang.Object retObjectUnderlyingType = null;
         try {
             retObjectUnderlyingType = classInstance.Get("UnderlyingType");
-            JCObject val = (JCObject)retObjectUnderlyingType;
-            return new PrimitiveType(val);
+            return new PrimitiveType(retObjectUnderlyingType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnderlyingType != null ? retObjectUnderlyingType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnderlyingType != null ? retObjectUnderlyingType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -221,10 +220,9 @@ public class EnumType extends system.data.metadata.edm.SimpleType  {
         java.lang.Object retObjectMembers = null;
         try {
             retObjectMembers = classInstance.Get("Members");
-            JCObject val = (JCObject)retObjectMembers;
-            return new ReadOnlyMetadataCollection_1(val);
+            return new ReadOnlyMetadataCollection_1(retObjectMembers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMembers != null ? retObjectMembers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMembers != null ? retObjectMembers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

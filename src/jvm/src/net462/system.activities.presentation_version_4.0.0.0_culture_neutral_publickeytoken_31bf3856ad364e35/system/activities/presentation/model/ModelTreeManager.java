@@ -212,10 +212,9 @@ public class ModelTreeManager extends NetObject  {
         java.lang.Object retObjectCreateModelItem = null;
         try {
             retObjectCreateModelItem = classInstance.Invoke("CreateModelItem", parent == null ? null : parent.getJCOInstance(), instance == null ? null : instance.getJCOInstance());
-            JCObject objCreateModelItem = (JCObject)retObjectCreateModelItem;
-            return new ModelItem(objCreateModelItem);
+            return new ModelItem(retObjectCreateModelItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateModelItem != null ? retObjectCreateModelItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateModelItem != null ? retObjectCreateModelItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -243,10 +242,9 @@ public class ModelTreeManager extends NetObject  {
         java.lang.Object retObjectGetModelItem = null;
         try {
             retObjectGetModelItem = classInstance.Invoke("GetModelItem", instance == null ? null : instance.getJCOInstance(), shouldExpandModelTree);
-            JCObject objGetModelItem = (JCObject)retObjectGetModelItem;
-            return new ModelItem(objGetModelItem);
+            return new ModelItem(retObjectGetModelItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetModelItem != null ? retObjectGetModelItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetModelItem != null ? retObjectGetModelItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -297,10 +295,9 @@ public class ModelTreeManager extends NetObject  {
         java.lang.Object retObjectRoot = null;
         try {
             retObjectRoot = classInstance.Get("Root");
-            JCObject val = (JCObject)retObjectRoot;
-            return new ModelItem(val);
+            return new ModelItem(retObjectRoot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRoot != null ? retObjectRoot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRoot != null ? retObjectRoot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

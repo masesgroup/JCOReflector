@@ -239,10 +239,9 @@ public class ExclusiveHandle extends system.activities.Handle  {
         java.lang.Object retObjectRegisteredBookmarkScopes = null;
         try {
             retObjectRegisteredBookmarkScopes = classInstance.Get("RegisteredBookmarkScopes");
-            JCObject val = (JCObject)retObjectRegisteredBookmarkScopes;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectRegisteredBookmarkScopes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegisteredBookmarkScopes != null ? retObjectRegisteredBookmarkScopes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegisteredBookmarkScopes != null ? retObjectRegisteredBookmarkScopes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

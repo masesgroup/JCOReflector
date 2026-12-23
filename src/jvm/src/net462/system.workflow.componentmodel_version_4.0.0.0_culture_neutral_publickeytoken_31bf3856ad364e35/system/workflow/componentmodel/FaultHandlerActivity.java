@@ -297,10 +297,9 @@ public class FaultHandlerActivity extends system.workflow.componentmodel.Composi
         java.lang.Object retObjectFault = null;
         try {
             retObjectFault = classInstance.Get("Fault");
-            JCObject val = (JCObject)retObjectFault;
-            return new NetException(val);
+            return new NetException(retObjectFault);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFault != null ? retObjectFault.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFault != null ? retObjectFault.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -330,10 +329,9 @@ public class FaultHandlerActivity extends system.workflow.componentmodel.Composi
         java.lang.Object retObjectFaultType = null;
         try {
             retObjectFaultType = classInstance.Get("FaultType");
-            JCObject val = (JCObject)retObjectFaultType;
-            return new NetType(val);
+            return new NetType(retObjectFaultType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFaultType != null ? retObjectFaultType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFaultType != null ? retObjectFaultType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

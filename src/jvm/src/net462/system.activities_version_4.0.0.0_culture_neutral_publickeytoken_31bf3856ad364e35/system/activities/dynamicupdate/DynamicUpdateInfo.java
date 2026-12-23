@@ -177,10 +177,9 @@ public class DynamicUpdateInfo extends NetObject  {
         java.lang.Object retObjectGetOriginalDefinition = null;
         try {
             retObjectGetOriginalDefinition = classType.Invoke("GetOriginalDefinition", instance == null ? null : instance.getJCOInstance());
-            JCObject objGetOriginalDefinition = (JCObject)retObjectGetOriginalDefinition;
-            return new Activity(objGetOriginalDefinition);
+            return new Activity(retObjectGetOriginalDefinition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetOriginalDefinition != null ? retObjectGetOriginalDefinition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetOriginalDefinition != null ? retObjectGetOriginalDefinition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -206,10 +205,9 @@ public class DynamicUpdateInfo extends NetObject  {
         java.lang.Object retObjectGetOriginalActivityBuilder = null;
         try {
             retObjectGetOriginalActivityBuilder = classType.Invoke("GetOriginalActivityBuilder", instance == null ? null : instance.getJCOInstance());
-            JCObject objGetOriginalActivityBuilder = (JCObject)retObjectGetOriginalActivityBuilder;
-            return new ActivityBuilder(objGetOriginalActivityBuilder);
+            return new ActivityBuilder(retObjectGetOriginalActivityBuilder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetOriginalActivityBuilder != null ? retObjectGetOriginalActivityBuilder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetOriginalActivityBuilder != null ? retObjectGetOriginalActivityBuilder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -235,10 +233,9 @@ public class DynamicUpdateInfo extends NetObject  {
         java.lang.Object retObjectGetMapItem = null;
         try {
             retObjectGetMapItem = classType.Invoke("GetMapItem", instance == null ? null : instance.getJCOInstance());
-            JCObject objGetMapItem = (JCObject)retObjectGetMapItem;
-            return new DynamicUpdateMapItem(objGetMapItem);
+            return new DynamicUpdateMapItem(retObjectGetMapItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMapItem != null ? retObjectGetMapItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMapItem != null ? retObjectGetMapItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -275,10 +275,9 @@ public class FileSystemWatcher extends system.componentmodel.Component  {
         java.lang.Object retObjectWaitForChanged = null;
         try {
             retObjectWaitForChanged = classInstance.Invoke("WaitForChanged", changeType == null ? null : changeType.getJCOInstance(), timeout);
-            JCObject objWaitForChanged = (JCObject)retObjectWaitForChanged;
-            return new WaitForChangedResult(objWaitForChanged);
+            return new WaitForChangedResult(retObjectWaitForChanged);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitForChanged != null ? retObjectWaitForChanged.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitForChanged != null ? retObjectWaitForChanged.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -317,10 +316,9 @@ public class FileSystemWatcher extends system.componentmodel.Component  {
         java.lang.Object retObjectWaitForChanged = null;
         try {
             retObjectWaitForChanged = classInstance.Invoke("WaitForChanged", changeType == null ? null : changeType.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance());
-            JCObject objWaitForChanged = (JCObject)retObjectWaitForChanged;
-            return new WaitForChangedResult(objWaitForChanged);
+            return new WaitForChangedResult(retObjectWaitForChanged);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitForChanged != null ? retObjectWaitForChanged.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitForChanged != null ? retObjectWaitForChanged.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -359,10 +357,9 @@ public class FileSystemWatcher extends system.componentmodel.Component  {
         java.lang.Object retObjectWaitForChanged = null;
         try {
             retObjectWaitForChanged = classInstance.Invoke("WaitForChanged", changeType == null ? null : changeType.getJCOInstance());
-            JCObject objWaitForChanged = (JCObject)retObjectWaitForChanged;
-            return new WaitForChangedResult(objWaitForChanged);
+            return new WaitForChangedResult(retObjectWaitForChanged);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitForChanged != null ? retObjectWaitForChanged.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitForChanged != null ? retObjectWaitForChanged.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -618,10 +615,9 @@ public class FileSystemWatcher extends system.componentmodel.Component  {
         java.lang.Object retObjectFilters = null;
         try {
             retObjectFilters = classInstance.Get("Filters");
-            JCObject val = (JCObject)retObjectFilters;
-            return new Collection_1(val);
+            return new Collection_1(retObjectFilters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFilters != null ? retObjectFilters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFilters != null ? retObjectFilters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -640,10 +636,9 @@ public class FileSystemWatcher extends system.componentmodel.Component  {
         java.lang.Object retObjectSynchronizingObject = null;
         try {
             retObjectSynchronizingObject = classInstance.Get("SynchronizingObject");
-            JCObject val = (JCObject)retObjectSynchronizingObject;
-            return new ISynchronizeInvokeImplementation(val);
+            return new ISynchronizeInvokeImplementation(retObjectSynchronizingObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSynchronizingObject != null ? retObjectSynchronizingObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSynchronizingObject != null ? retObjectSynchronizingObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -679,10 +674,9 @@ public class FileSystemWatcher extends system.componentmodel.Component  {
         java.lang.Object retObjectNotifyFilter = null;
         try {
             retObjectNotifyFilter = classInstance.Get("NotifyFilter");
-            JCObject val = (JCObject)retObjectNotifyFilter;
-            return new NotifyFilters(val);
+            return new NotifyFilters(retObjectNotifyFilter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNotifyFilter != null ? retObjectNotifyFilter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNotifyFilter != null ? retObjectNotifyFilter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

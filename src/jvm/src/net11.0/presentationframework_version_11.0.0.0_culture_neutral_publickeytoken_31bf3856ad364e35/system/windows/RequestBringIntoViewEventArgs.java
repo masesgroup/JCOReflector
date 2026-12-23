@@ -176,10 +176,9 @@ public class RequestBringIntoViewEventArgs extends system.windows.RoutedEventArg
         java.lang.Object retObjectTargetObject = null;
         try {
             retObjectTargetObject = classInstance.Get("TargetObject");
-            JCObject val = (JCObject)retObjectTargetObject;
-            return new DependencyObject(val);
+            return new DependencyObject(retObjectTargetObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTargetObject != null ? retObjectTargetObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTargetObject != null ? retObjectTargetObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -198,10 +197,9 @@ public class RequestBringIntoViewEventArgs extends system.windows.RoutedEventArg
         java.lang.Object retObjectTargetRect = null;
         try {
             retObjectTargetRect = classInstance.Get("TargetRect");
-            JCObject val = (JCObject)retObjectTargetRect;
-            return new Rect(val);
+            return new Rect(retObjectTargetRect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTargetRect != null ? retObjectTargetRect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTargetRect != null ? retObjectTargetRect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

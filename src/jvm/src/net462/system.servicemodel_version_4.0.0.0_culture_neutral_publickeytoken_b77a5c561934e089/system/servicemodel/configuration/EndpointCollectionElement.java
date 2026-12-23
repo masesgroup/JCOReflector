@@ -196,10 +196,9 @@ public class EndpointCollectionElement extends system.configuration.Configuratio
         java.lang.Object retObjectConfiguredEndpoints = null;
         try {
             retObjectConfiguredEndpoints = classInstance.Get("ConfiguredEndpoints");
-            JCObject val = (JCObject)retObjectConfiguredEndpoints;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectConfiguredEndpoints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConfiguredEndpoints != null ? retObjectConfiguredEndpoints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConfiguredEndpoints != null ? retObjectConfiguredEndpoints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -253,10 +252,9 @@ public class EndpointCollectionElement extends system.configuration.Configuratio
         java.lang.Object retObjectEndpointType = null;
         try {
             retObjectEndpointType = classInstance.Get("EndpointType");
-            JCObject val = (JCObject)retObjectEndpointType;
-            return new NetType(val);
+            return new NetType(retObjectEndpointType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndpointType != null ? retObjectEndpointType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndpointType != null ? retObjectEndpointType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

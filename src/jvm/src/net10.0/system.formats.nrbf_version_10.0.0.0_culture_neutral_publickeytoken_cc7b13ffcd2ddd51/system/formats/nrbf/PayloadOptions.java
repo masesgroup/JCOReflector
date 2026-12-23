@@ -224,10 +224,9 @@ public class PayloadOptions extends NetObject  {
         java.lang.Object retObjectTypeNameParseOptions = null;
         try {
             retObjectTypeNameParseOptions = classInstance.Get("TypeNameParseOptions");
-            JCObject val = (JCObject)retObjectTypeNameParseOptions;
-            return new TypeNameParseOptions(val);
+            return new TypeNameParseOptions(retObjectTypeNameParseOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTypeNameParseOptions != null ? retObjectTypeNameParseOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTypeNameParseOptions != null ? retObjectTypeNameParseOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -355,10 +355,9 @@ public class ReplicationConnection extends NetObject implements AutoCloseable {
         java.lang.Object retObjectFindByName = null;
         try {
             retObjectFindByName = classType.Invoke("FindByName", context == null ? null : context.getJCOInstance(), name);
-            JCObject objFindByName = (JCObject)retObjectFindByName;
-            return new ReplicationConnection(objFindByName);
+            return new ReplicationConnection(retObjectFindByName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindByName != null ? retObjectFindByName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindByName != null ? retObjectFindByName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -390,10 +389,9 @@ public class ReplicationConnection extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetDirectoryEntry = null;
         try {
             retObjectGetDirectoryEntry = classInstance.Invoke("GetDirectoryEntry");
-            JCObject objGetDirectoryEntry = (JCObject)retObjectGetDirectoryEntry;
-            return new DirectoryEntry(objGetDirectoryEntry);
+            return new DirectoryEntry(retObjectGetDirectoryEntry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDirectoryEntry != null ? retObjectGetDirectoryEntry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDirectoryEntry != null ? retObjectGetDirectoryEntry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -914,10 +912,9 @@ public class ReplicationConnection extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReplicationSchedule = null;
         try {
             retObjectReplicationSchedule = classInstance.Get("ReplicationSchedule");
-            JCObject val = (JCObject)retObjectReplicationSchedule;
-            return new ActiveDirectorySchedule(val);
+            return new ActiveDirectorySchedule(retObjectReplicationSchedule);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReplicationSchedule != null ? retObjectReplicationSchedule.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReplicationSchedule != null ? retObjectReplicationSchedule.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -990,10 +987,9 @@ public class ReplicationConnection extends NetObject implements AutoCloseable {
         java.lang.Object retObjectTransportType = null;
         try {
             retObjectTransportType = classInstance.Get("TransportType");
-            JCObject val = (JCObject)retObjectTransportType;
-            return new ActiveDirectoryTransportType(val);
+            return new ActiveDirectoryTransportType(retObjectTransportType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransportType != null ? retObjectTransportType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransportType != null ? retObjectTransportType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1031,10 +1027,9 @@ public class ReplicationConnection extends NetObject implements AutoCloseable {
         java.lang.Object retObjectChangeNotificationStatus = null;
         try {
             retObjectChangeNotificationStatus = classInstance.Get("ChangeNotificationStatus");
-            JCObject val = (JCObject)retObjectChangeNotificationStatus;
-            return new NotificationStatus(val);
+            return new NotificationStatus(retObjectChangeNotificationStatus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChangeNotificationStatus != null ? retObjectChangeNotificationStatus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChangeNotificationStatus != null ? retObjectChangeNotificationStatus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1106,10 +1101,9 @@ public class ReplicationConnection extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReplicationSpan = null;
         try {
             retObjectReplicationSpan = classInstance.Get("ReplicationSpan");
-            JCObject val = (JCObject)retObjectReplicationSpan;
-            return new ReplicationSpan(val);
+            return new ReplicationSpan(retObjectReplicationSpan);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReplicationSpan != null ? retObjectReplicationSpan.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReplicationSpan != null ? retObjectReplicationSpan.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

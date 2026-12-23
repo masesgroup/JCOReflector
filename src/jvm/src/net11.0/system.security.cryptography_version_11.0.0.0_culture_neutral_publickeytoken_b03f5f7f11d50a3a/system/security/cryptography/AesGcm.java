@@ -448,10 +448,9 @@ public class AesGcm extends NetObject implements AutoCloseable {
         java.lang.Object retObjectTagSizeInBytes = null;
         try {
             retObjectTagSizeInBytes = classInstance.Get("TagSizeInBytes");
-            JCObject val = (JCObject)retObjectTagSizeInBytes;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectTagSizeInBytes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTagSizeInBytes != null ? retObjectTagSizeInBytes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTagSizeInBytes != null ? retObjectTagSizeInBytes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -470,10 +469,9 @@ public class AesGcm extends NetObject implements AutoCloseable {
         java.lang.Object retObjectNonceByteSizes = null;
         try {
             retObjectNonceByteSizes = classType.Get("NonceByteSizes");
-            JCObject val = (JCObject)retObjectNonceByteSizes;
-            return new KeySizes(val);
+            return new KeySizes(retObjectNonceByteSizes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNonceByteSizes != null ? retObjectNonceByteSizes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNonceByteSizes != null ? retObjectNonceByteSizes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -492,10 +490,9 @@ public class AesGcm extends NetObject implements AutoCloseable {
         java.lang.Object retObjectTagByteSizes = null;
         try {
             retObjectTagByteSizes = classType.Get("TagByteSizes");
-            JCObject val = (JCObject)retObjectTagByteSizes;
-            return new KeySizes(val);
+            return new KeySizes(retObjectTagByteSizes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTagByteSizes != null ? retObjectTagByteSizes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTagByteSizes != null ? retObjectTagByteSizes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

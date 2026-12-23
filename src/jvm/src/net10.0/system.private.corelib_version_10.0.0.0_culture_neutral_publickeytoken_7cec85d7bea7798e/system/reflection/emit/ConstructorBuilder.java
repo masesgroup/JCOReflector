@@ -173,10 +173,9 @@ public class ConstructorBuilder extends system.reflection.ConstructorInfo  {
         java.lang.Object retObjectGetILGenerator = null;
         try {
             retObjectGetILGenerator = classInstance.Invoke("GetILGenerator");
-            JCObject objGetILGenerator = (JCObject)retObjectGetILGenerator;
-            return new ILGenerator(objGetILGenerator);
+            return new ILGenerator(retObjectGetILGenerator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetILGenerator != null ? retObjectGetILGenerator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetILGenerator != null ? retObjectGetILGenerator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -196,10 +195,9 @@ public class ConstructorBuilder extends system.reflection.ConstructorInfo  {
         java.lang.Object retObjectGetILGenerator = null;
         try {
             retObjectGetILGenerator = classInstance.Invoke("GetILGenerator", streamSize);
-            JCObject objGetILGenerator = (JCObject)retObjectGetILGenerator;
-            return new ILGenerator(objGetILGenerator);
+            return new ILGenerator(retObjectGetILGenerator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetILGenerator != null ? retObjectGetILGenerator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetILGenerator != null ? retObjectGetILGenerator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -221,10 +219,9 @@ public class ConstructorBuilder extends system.reflection.ConstructorInfo  {
         java.lang.Object retObjectDefineParameter = null;
         try {
             retObjectDefineParameter = classInstance.Invoke("DefineParameter", iSequence, attributes == null ? null : attributes.getJCOInstance(), strParamName);
-            JCObject objDefineParameter = (JCObject)retObjectDefineParameter;
-            return new ParameterBuilder(objDefineParameter);
+            return new ParameterBuilder(retObjectDefineParameter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineParameter != null ? retObjectDefineParameter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineParameter != null ? retObjectDefineParameter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

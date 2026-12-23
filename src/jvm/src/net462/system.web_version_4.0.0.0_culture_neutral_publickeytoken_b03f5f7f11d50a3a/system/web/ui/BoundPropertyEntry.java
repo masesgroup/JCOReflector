@@ -365,10 +365,9 @@ public class BoundPropertyEntry extends system.web.ui.PropertyEntry  {
         java.lang.Object retObjectParsedExpressionData = null;
         try {
             retObjectParsedExpressionData = classInstance.Get("ParsedExpressionData");
-            JCObject val = (JCObject)retObjectParsedExpressionData;
-            return new NetObject(val);
+            return new NetObject(retObjectParsedExpressionData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParsedExpressionData != null ? retObjectParsedExpressionData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParsedExpressionData != null ? retObjectParsedExpressionData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -594,10 +593,9 @@ public class BoundPropertyEntry extends system.web.ui.PropertyEntry  {
         java.lang.Object retObjectControlType = null;
         try {
             retObjectControlType = classInstance.Get("ControlType");
-            JCObject val = (JCObject)retObjectControlType;
-            return new NetType(val);
+            return new NetType(retObjectControlType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectControlType != null ? retObjectControlType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectControlType != null ? retObjectControlType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -633,10 +631,9 @@ public class BoundPropertyEntry extends system.web.ui.PropertyEntry  {
         java.lang.Object retObjectExpressionBuilder = null;
         try {
             retObjectExpressionBuilder = classInstance.Get("ExpressionBuilder");
-            JCObject val = (JCObject)retObjectExpressionBuilder;
-            return new ExpressionBuilder(val);
+            return new ExpressionBuilder(retObjectExpressionBuilder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpressionBuilder != null ? retObjectExpressionBuilder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpressionBuilder != null ? retObjectExpressionBuilder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

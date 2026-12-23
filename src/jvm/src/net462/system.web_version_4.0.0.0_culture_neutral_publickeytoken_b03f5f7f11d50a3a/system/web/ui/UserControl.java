@@ -479,10 +479,9 @@ public class UserControl extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectCache = null;
         try {
             retObjectCache = classInstance.Get("Cache");
-            JCObject val = (JCObject)retObjectCache;
-            return new Cache(val);
+            return new Cache(retObjectCache);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCache != null ? retObjectCache.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCache != null ? retObjectCache.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -501,10 +500,9 @@ public class UserControl extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectApplication = null;
         try {
             retObjectApplication = classInstance.Get("Application");
-            JCObject val = (JCObject)retObjectApplication;
-            return new HttpApplicationState(val);
+            return new HttpApplicationState(retObjectApplication);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectApplication != null ? retObjectApplication.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectApplication != null ? retObjectApplication.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -534,10 +532,9 @@ public class UserControl extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectRequest = null;
         try {
             retObjectRequest = classInstance.Get("Request");
-            JCObject val = (JCObject)retObjectRequest;
-            return new HttpRequest(val);
+            return new HttpRequest(retObjectRequest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRequest != null ? retObjectRequest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRequest != null ? retObjectRequest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -567,10 +564,9 @@ public class UserControl extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectResponse = null;
         try {
             retObjectResponse = classInstance.Get("Response");
-            JCObject val = (JCObject)retObjectResponse;
-            return new HttpResponse(val);
+            return new HttpResponse(retObjectResponse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResponse != null ? retObjectResponse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResponse != null ? retObjectResponse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -589,10 +585,9 @@ public class UserControl extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectServer = null;
         try {
             retObjectServer = classInstance.Get("Server");
-            JCObject val = (JCObject)retObjectServer;
-            return new HttpServerUtility(val);
+            return new HttpServerUtility(retObjectServer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServer != null ? retObjectServer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServer != null ? retObjectServer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -618,10 +613,9 @@ public class UserControl extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectSession = null;
         try {
             retObjectSession = classInstance.Get("Session");
-            JCObject val = (JCObject)retObjectSession;
-            return new HttpSessionState(val);
+            return new HttpSessionState(retObjectSession);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSession != null ? retObjectSession.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSession != null ? retObjectSession.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -648,10 +642,9 @@ public class UserControl extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectTrace = null;
         try {
             retObjectTrace = classInstance.Get("Trace");
-            JCObject val = (JCObject)retObjectTrace;
-            return new TraceContext(val);
+            return new TraceContext(retObjectTrace);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrace != null ? retObjectTrace.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrace != null ? retObjectTrace.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -670,10 +663,9 @@ public class UserControl extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectAttributes = null;
         try {
             retObjectAttributes = classInstance.Get("Attributes");
-            JCObject val = (JCObject)retObjectAttributes;
-            return new AttributeCollection(val);
+            return new AttributeCollection(retObjectAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -692,10 +684,9 @@ public class UserControl extends system.web.ui.TemplateControl  {
         java.lang.Object retObjectCachePolicy = null;
         try {
             retObjectCachePolicy = classInstance.Get("CachePolicy");
-            JCObject val = (JCObject)retObjectCachePolicy;
-            return new ControlCachePolicy(val);
+            return new ControlCachePolicy(retObjectCachePolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCachePolicy != null ? retObjectCachePolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCachePolicy != null ? retObjectCachePolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

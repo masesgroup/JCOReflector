@@ -277,10 +277,9 @@ public class EncryptedPackageEnvelope extends NetObject implements AutoCloseable
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", envelopeStream == null ? null : envelopeStream.getJCOInstance(), publishLicense == null ? null : publishLicense.getJCOInstance(), cryptoProvider == null ? null : cryptoProvider.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new EncryptedPackageEnvelope(objCreate);
+            return new EncryptedPackageEnvelope(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -320,10 +319,9 @@ public class EncryptedPackageEnvelope extends NetObject implements AutoCloseable
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", envelopeFileName, publishLicense == null ? null : publishLicense.getJCOInstance(), cryptoProvider == null ? null : cryptoProvider.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new EncryptedPackageEnvelope(objCreate);
+            return new EncryptedPackageEnvelope(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -364,10 +362,9 @@ public class EncryptedPackageEnvelope extends NetObject implements AutoCloseable
         java.lang.Object retObjectCreateFromPackage = null;
         try {
             retObjectCreateFromPackage = classType.Invoke("CreateFromPackage", envelopeStream == null ? null : envelopeStream.getJCOInstance(), packageStream == null ? null : packageStream.getJCOInstance(), publishLicense == null ? null : publishLicense.getJCOInstance(), cryptoProvider == null ? null : cryptoProvider.getJCOInstance());
-            JCObject objCreateFromPackage = (JCObject)retObjectCreateFromPackage;
-            return new EncryptedPackageEnvelope(objCreateFromPackage);
+            return new EncryptedPackageEnvelope(retObjectCreateFromPackage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromPackage != null ? retObjectCreateFromPackage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromPackage != null ? retObjectCreateFromPackage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -408,10 +405,9 @@ public class EncryptedPackageEnvelope extends NetObject implements AutoCloseable
         java.lang.Object retObjectCreateFromPackage = null;
         try {
             retObjectCreateFromPackage = classType.Invoke("CreateFromPackage", envelopeFileName, packageStream == null ? null : packageStream.getJCOInstance(), publishLicense == null ? null : publishLicense.getJCOInstance(), cryptoProvider == null ? null : cryptoProvider.getJCOInstance());
-            JCObject objCreateFromPackage = (JCObject)retObjectCreateFromPackage;
-            return new EncryptedPackageEnvelope(objCreateFromPackage);
+            return new EncryptedPackageEnvelope(retObjectCreateFromPackage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromPackage != null ? retObjectCreateFromPackage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromPackage != null ? retObjectCreateFromPackage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -445,10 +441,9 @@ public class EncryptedPackageEnvelope extends NetObject implements AutoCloseable
         java.lang.Object retObjectOpen = null;
         try {
             retObjectOpen = classType.Invoke("Open", envelopeStream == null ? null : envelopeStream.getJCOInstance());
-            JCObject objOpen = (JCObject)retObjectOpen;
-            return new EncryptedPackageEnvelope(objOpen);
+            return new EncryptedPackageEnvelope(retObjectOpen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -483,10 +478,9 @@ public class EncryptedPackageEnvelope extends NetObject implements AutoCloseable
         java.lang.Object retObjectOpen = null;
         try {
             retObjectOpen = classType.Invoke("Open", envelopeFileName, access == null ? null : access.getJCOInstance(), sharing == null ? null : sharing.getJCOInstance());
-            JCObject objOpen = (JCObject)retObjectOpen;
-            return new EncryptedPackageEnvelope(objOpen);
+            return new EncryptedPackageEnvelope(retObjectOpen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -519,10 +513,9 @@ public class EncryptedPackageEnvelope extends NetObject implements AutoCloseable
         java.lang.Object retObjectOpen = null;
         try {
             retObjectOpen = classType.Invoke("Open", envelopeFileName, access == null ? null : access.getJCOInstance());
-            JCObject objOpen = (JCObject)retObjectOpen;
-            return new EncryptedPackageEnvelope(objOpen);
+            return new EncryptedPackageEnvelope(retObjectOpen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -554,10 +547,9 @@ public class EncryptedPackageEnvelope extends NetObject implements AutoCloseable
         java.lang.Object retObjectOpen = null;
         try {
             retObjectOpen = classType.Invoke("Open", envelopeFileName);
-            JCObject objOpen = (JCObject)retObjectOpen;
-            return new EncryptedPackageEnvelope(objOpen);
+            return new EncryptedPackageEnvelope(retObjectOpen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -597,10 +589,9 @@ public class EncryptedPackageEnvelope extends NetObject implements AutoCloseable
         java.lang.Object retObjectGetPackage = null;
         try {
             retObjectGetPackage = classInstance.Invoke("GetPackage");
-            JCObject objGetPackage = (JCObject)retObjectGetPackage;
-            return new Package(objGetPackage);
+            return new Package(retObjectGetPackage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPackage != null ? retObjectGetPackage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPackage != null ? retObjectGetPackage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -740,10 +731,9 @@ public class EncryptedPackageEnvelope extends NetObject implements AutoCloseable
         java.lang.Object retObjectFileOpenAccess = null;
         try {
             retObjectFileOpenAccess = classInstance.Get("FileOpenAccess");
-            JCObject val = (JCObject)retObjectFileOpenAccess;
-            return new FileAccess(val);
+            return new FileAccess(retObjectFileOpenAccess);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFileOpenAccess != null ? retObjectFileOpenAccess.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFileOpenAccess != null ? retObjectFileOpenAccess.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -770,10 +760,9 @@ public class EncryptedPackageEnvelope extends NetObject implements AutoCloseable
         java.lang.Object retObjectPackageProperties = null;
         try {
             retObjectPackageProperties = classInstance.Get("PackageProperties");
-            JCObject val = (JCObject)retObjectPackageProperties;
-            return new PackageProperties(val);
+            return new PackageProperties(retObjectPackageProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPackageProperties != null ? retObjectPackageProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPackageProperties != null ? retObjectPackageProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -800,10 +789,9 @@ public class EncryptedPackageEnvelope extends NetObject implements AutoCloseable
         java.lang.Object retObjectRightsManagementInformation = null;
         try {
             retObjectRightsManagementInformation = classInstance.Get("RightsManagementInformation");
-            JCObject val = (JCObject)retObjectRightsManagementInformation;
-            return new RightsManagementInformation(val);
+            return new RightsManagementInformation(retObjectRightsManagementInformation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRightsManagementInformation != null ? retObjectRightsManagementInformation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRightsManagementInformation != null ? retObjectRightsManagementInformation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -830,10 +818,9 @@ public class EncryptedPackageEnvelope extends NetObject implements AutoCloseable
         java.lang.Object retObjectStorageInfo = null;
         try {
             retObjectStorageInfo = classInstance.Get("StorageInfo");
-            JCObject val = (JCObject)retObjectStorageInfo;
-            return new StorageInfo(val);
+            return new StorageInfo(retObjectStorageInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStorageInfo != null ? retObjectStorageInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStorageInfo != null ? retObjectStorageInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

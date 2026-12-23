@@ -430,10 +430,9 @@ public class FixedPage extends system.windows.FrameworkElement  {
         java.lang.Object retObjectGetNavigateUri = null;
         try {
             retObjectGetNavigateUri = classType.Invoke("GetNavigateUri", element == null ? null : element.getJCOInstance());
-            JCObject objGetNavigateUri = (JCObject)retObjectGetNavigateUri;
-            return new Uri(objGetNavigateUri);
+            return new Uri(retObjectGetNavigateUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNavigateUri != null ? retObjectGetNavigateUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNavigateUri != null ? retObjectGetNavigateUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -620,10 +619,9 @@ public class FixedPage extends system.windows.FrameworkElement  {
         java.lang.Object retObjectPrintTicket = null;
         try {
             retObjectPrintTicket = classInstance.Get("PrintTicket");
-            JCObject val = (JCObject)retObjectPrintTicket;
-            return new NetObject(val);
+            return new NetObject(retObjectPrintTicket);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrintTicket != null ? retObjectPrintTicket.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrintTicket != null ? retObjectPrintTicket.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -674,10 +672,9 @@ public class FixedPage extends system.windows.FrameworkElement  {
         java.lang.Object retObjectChildren = null;
         try {
             retObjectChildren = classInstance.Get("Children");
-            JCObject val = (JCObject)retObjectChildren;
-            return new UIElementCollection(val);
+            return new UIElementCollection(retObjectChildren);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChildren != null ? retObjectChildren.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChildren != null ? retObjectChildren.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -704,10 +701,9 @@ public class FixedPage extends system.windows.FrameworkElement  {
         java.lang.Object retObjectBackground = null;
         try {
             retObjectBackground = classInstance.Get("Background");
-            JCObject val = (JCObject)retObjectBackground;
-            return new Brush(val);
+            return new Brush(retObjectBackground);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBackground != null ? retObjectBackground.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBackground != null ? retObjectBackground.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -759,10 +755,9 @@ public class FixedPage extends system.windows.FrameworkElement  {
         java.lang.Object retObjectBleedBox = null;
         try {
             retObjectBleedBox = classInstance.Get("BleedBox");
-            JCObject val = (JCObject)retObjectBleedBox;
-            return new Rect(val);
+            return new Rect(retObjectBleedBox);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBleedBox != null ? retObjectBleedBox.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBleedBox != null ? retObjectBleedBox.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -814,10 +809,9 @@ public class FixedPage extends system.windows.FrameworkElement  {
         java.lang.Object retObjectContentBox = null;
         try {
             retObjectContentBox = classInstance.Get("ContentBox");
-            JCObject val = (JCObject)retObjectContentBox;
-            return new Rect(val);
+            return new Rect(retObjectContentBox);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContentBox != null ? retObjectContentBox.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContentBox != null ? retObjectContentBox.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

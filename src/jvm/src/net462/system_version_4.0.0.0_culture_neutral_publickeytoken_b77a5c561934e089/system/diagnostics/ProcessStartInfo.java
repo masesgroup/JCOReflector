@@ -497,10 +497,9 @@ public class ProcessStartInfo extends NetObject  {
         java.lang.Object retObjectEnvironment = null;
         try {
             retObjectEnvironment = classInstance.Get("Environment");
-            JCObject val = (JCObject)retObjectEnvironment;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectEnvironment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnvironment != null ? retObjectEnvironment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnvironment != null ? retObjectEnvironment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -529,10 +528,9 @@ public class ProcessStartInfo extends NetObject  {
         java.lang.Object retObjectEnvironmentVariables = null;
         try {
             retObjectEnvironmentVariables = classInstance.Get("EnvironmentVariables");
-            JCObject val = (JCObject)retObjectEnvironmentVariables;
-            return new StringDictionary(val);
+            return new StringDictionary(retObjectEnvironmentVariables);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnvironmentVariables != null ? retObjectEnvironmentVariables.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnvironmentVariables != null ? retObjectEnvironmentVariables.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -551,10 +549,9 @@ public class ProcessStartInfo extends NetObject  {
         java.lang.Object retObjectWindowStyle = null;
         try {
             retObjectWindowStyle = classInstance.Get("WindowStyle");
-            JCObject val = (JCObject)retObjectWindowStyle;
-            return new ProcessWindowStyle(val);
+            return new ProcessWindowStyle(retObjectWindowStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWindowStyle != null ? retObjectWindowStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWindowStyle != null ? retObjectWindowStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -604,10 +601,9 @@ public class ProcessStartInfo extends NetObject  {
         java.lang.Object retObjectPassword = null;
         try {
             retObjectPassword = classInstance.Get("Password");
-            JCObject val = (JCObject)retObjectPassword;
-            return new SecureString(val);
+            return new SecureString(retObjectPassword);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPassword != null ? retObjectPassword.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPassword != null ? retObjectPassword.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -950,10 +946,9 @@ public class ProcessStartInfo extends NetObject  {
         java.lang.Object retObjectStandardErrorEncoding = null;
         try {
             retObjectStandardErrorEncoding = classInstance.Get("StandardErrorEncoding");
-            JCObject val = (JCObject)retObjectStandardErrorEncoding;
-            return new Encoding(val);
+            return new Encoding(retObjectStandardErrorEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStandardErrorEncoding != null ? retObjectStandardErrorEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStandardErrorEncoding != null ? retObjectStandardErrorEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -989,10 +984,9 @@ public class ProcessStartInfo extends NetObject  {
         java.lang.Object retObjectStandardOutputEncoding = null;
         try {
             retObjectStandardOutputEncoding = classInstance.Get("StandardOutputEncoding");
-            JCObject val = (JCObject)retObjectStandardOutputEncoding;
-            return new Encoding(val);
+            return new Encoding(retObjectStandardOutputEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStandardOutputEncoding != null ? retObjectStandardOutputEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStandardOutputEncoding != null ? retObjectStandardOutputEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

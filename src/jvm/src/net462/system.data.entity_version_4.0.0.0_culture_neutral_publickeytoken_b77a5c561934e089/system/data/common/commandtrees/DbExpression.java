@@ -187,10 +187,9 @@ public class DbExpression extends NetObject  {
         java.lang.Object retObjectFromBinary = null;
         try {
             retObjectFromBinary = classType.Invoke("FromBinary", (java.lang.Object)value);
-            JCObject objFromBinary = (JCObject)retObjectFromBinary;
-            return new DbExpression(objFromBinary);
+            return new DbExpression(retObjectFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromBinary != null ? retObjectFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromBinary != null ? retObjectFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -218,10 +217,9 @@ public class DbExpression extends NetObject  {
         java.lang.Object retObjectFromBinary = null;
         try {
             retObjectFromBinary = classType.Invoke("FromBinary", (java.lang.Object)dupParam0.getJCRefOut());
-            JCObject objFromBinary = (JCObject)retObjectFromBinary;
-            return new DbExpression(objFromBinary);
+            return new DbExpression(retObjectFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromBinary != null ? retObjectFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromBinary != null ? retObjectFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -249,10 +247,9 @@ public class DbExpression extends NetObject  {
         java.lang.Object retObjectFromBoolean = null;
         try {
             retObjectFromBoolean = classType.Invoke("FromBoolean", value == null ? null : value.getJCOInstance());
-            JCObject objFromBoolean = (JCObject)retObjectFromBoolean;
-            return new DbExpression(objFromBoolean);
+            return new DbExpression(retObjectFromBoolean);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromBoolean != null ? retObjectFromBoolean.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromBoolean != null ? retObjectFromBoolean.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -280,10 +277,9 @@ public class DbExpression extends NetObject  {
         java.lang.Object retObjectFromByte = null;
         try {
             retObjectFromByte = classType.Invoke("FromByte", value == null ? null : value.getJCOInstance());
-            JCObject objFromByte = (JCObject)retObjectFromByte;
-            return new DbExpression(objFromByte);
+            return new DbExpression(retObjectFromByte);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromByte != null ? retObjectFromByte.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromByte != null ? retObjectFromByte.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -311,10 +307,9 @@ public class DbExpression extends NetObject  {
         java.lang.Object retObjectFromDateTime = null;
         try {
             retObjectFromDateTime = classType.Invoke("FromDateTime", value == null ? null : value.getJCOInstance());
-            JCObject objFromDateTime = (JCObject)retObjectFromDateTime;
-            return new DbExpression(objFromDateTime);
+            return new DbExpression(retObjectFromDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromDateTime != null ? retObjectFromDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromDateTime != null ? retObjectFromDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -342,10 +337,9 @@ public class DbExpression extends NetObject  {
         java.lang.Object retObjectFromDateTimeOffset = null;
         try {
             retObjectFromDateTimeOffset = classType.Invoke("FromDateTimeOffset", value == null ? null : value.getJCOInstance());
-            JCObject objFromDateTimeOffset = (JCObject)retObjectFromDateTimeOffset;
-            return new DbExpression(objFromDateTimeOffset);
+            return new DbExpression(retObjectFromDateTimeOffset);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromDateTimeOffset != null ? retObjectFromDateTimeOffset.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromDateTimeOffset != null ? retObjectFromDateTimeOffset.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -373,10 +367,9 @@ public class DbExpression extends NetObject  {
         java.lang.Object retObjectFromDecimal = null;
         try {
             retObjectFromDecimal = classType.Invoke("FromDecimal", value == null ? null : value.getJCOInstance());
-            JCObject objFromDecimal = (JCObject)retObjectFromDecimal;
-            return new DbExpression(objFromDecimal);
+            return new DbExpression(retObjectFromDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromDecimal != null ? retObjectFromDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromDecimal != null ? retObjectFromDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -404,10 +397,9 @@ public class DbExpression extends NetObject  {
         java.lang.Object retObjectFromDouble = null;
         try {
             retObjectFromDouble = classType.Invoke("FromDouble", value == null ? null : value.getJCOInstance());
-            JCObject objFromDouble = (JCObject)retObjectFromDouble;
-            return new DbExpression(objFromDouble);
+            return new DbExpression(retObjectFromDouble);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromDouble != null ? retObjectFromDouble.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromDouble != null ? retObjectFromDouble.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -435,10 +427,9 @@ public class DbExpression extends NetObject  {
         java.lang.Object retObjectFromGeography = null;
         try {
             retObjectFromGeography = classType.Invoke("FromGeography", value == null ? null : value.getJCOInstance());
-            JCObject objFromGeography = (JCObject)retObjectFromGeography;
-            return new DbExpression(objFromGeography);
+            return new DbExpression(retObjectFromGeography);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromGeography != null ? retObjectFromGeography.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromGeography != null ? retObjectFromGeography.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -466,10 +457,9 @@ public class DbExpression extends NetObject  {
         java.lang.Object retObjectFromGeometry = null;
         try {
             retObjectFromGeometry = classType.Invoke("FromGeometry", value == null ? null : value.getJCOInstance());
-            JCObject objFromGeometry = (JCObject)retObjectFromGeometry;
-            return new DbExpression(objFromGeometry);
+            return new DbExpression(retObjectFromGeometry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromGeometry != null ? retObjectFromGeometry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromGeometry != null ? retObjectFromGeometry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -497,10 +487,9 @@ public class DbExpression extends NetObject  {
         java.lang.Object retObjectFromGuid = null;
         try {
             retObjectFromGuid = classType.Invoke("FromGuid", value == null ? null : value.getJCOInstance());
-            JCObject objFromGuid = (JCObject)retObjectFromGuid;
-            return new DbExpression(objFromGuid);
+            return new DbExpression(retObjectFromGuid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromGuid != null ? retObjectFromGuid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromGuid != null ? retObjectFromGuid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -528,10 +517,9 @@ public class DbExpression extends NetObject  {
         java.lang.Object retObjectFromInt16 = null;
         try {
             retObjectFromInt16 = classType.Invoke("FromInt16", value == null ? null : value.getJCOInstance());
-            JCObject objFromInt16 = (JCObject)retObjectFromInt16;
-            return new DbExpression(objFromInt16);
+            return new DbExpression(retObjectFromInt16);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromInt16 != null ? retObjectFromInt16.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromInt16 != null ? retObjectFromInt16.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -559,10 +547,9 @@ public class DbExpression extends NetObject  {
         java.lang.Object retObjectFromInt32 = null;
         try {
             retObjectFromInt32 = classType.Invoke("FromInt32", value == null ? null : value.getJCOInstance());
-            JCObject objFromInt32 = (JCObject)retObjectFromInt32;
-            return new DbExpression(objFromInt32);
+            return new DbExpression(retObjectFromInt32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromInt32 != null ? retObjectFromInt32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromInt32 != null ? retObjectFromInt32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -590,10 +577,9 @@ public class DbExpression extends NetObject  {
         java.lang.Object retObjectFromInt64 = null;
         try {
             retObjectFromInt64 = classType.Invoke("FromInt64", value == null ? null : value.getJCOInstance());
-            JCObject objFromInt64 = (JCObject)retObjectFromInt64;
-            return new DbExpression(objFromInt64);
+            return new DbExpression(retObjectFromInt64);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromInt64 != null ? retObjectFromInt64.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromInt64 != null ? retObjectFromInt64.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -621,10 +607,9 @@ public class DbExpression extends NetObject  {
         java.lang.Object retObjectFromSingle = null;
         try {
             retObjectFromSingle = classType.Invoke("FromSingle", value == null ? null : value.getJCOInstance());
-            JCObject objFromSingle = (JCObject)retObjectFromSingle;
-            return new DbExpression(objFromSingle);
+            return new DbExpression(retObjectFromSingle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromSingle != null ? retObjectFromSingle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromSingle != null ? retObjectFromSingle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -652,10 +637,9 @@ public class DbExpression extends NetObject  {
         java.lang.Object retObjectFromString = null;
         try {
             retObjectFromString = classType.Invoke("FromString", value);
-            JCObject objFromString = (JCObject)retObjectFromString;
-            return new DbExpression(objFromString);
+            return new DbExpression(retObjectFromString);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromString != null ? retObjectFromString.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromString != null ? retObjectFromString.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -695,10 +679,9 @@ public class DbExpression extends NetObject  {
         java.lang.Object retObjectExpressionKind = null;
         try {
             retObjectExpressionKind = classInstance.Get("ExpressionKind");
-            JCObject val = (JCObject)retObjectExpressionKind;
-            return new DbExpressionKind(val);
+            return new DbExpressionKind(retObjectExpressionKind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpressionKind != null ? retObjectExpressionKind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpressionKind != null ? retObjectExpressionKind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -717,10 +700,9 @@ public class DbExpression extends NetObject  {
         java.lang.Object retObjectResultType = null;
         try {
             retObjectResultType = classInstance.Get("ResultType");
-            JCObject val = (JCObject)retObjectResultType;
-            return new TypeUsage(val);
+            return new TypeUsage(retObjectResultType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResultType != null ? retObjectResultType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResultType != null ? retObjectResultType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

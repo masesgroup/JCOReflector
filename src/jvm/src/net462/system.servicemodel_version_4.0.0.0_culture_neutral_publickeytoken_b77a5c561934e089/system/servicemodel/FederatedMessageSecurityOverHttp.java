@@ -393,10 +393,9 @@ public class FederatedMessageSecurityOverHttp extends NetObject  {
         java.lang.Object retObjectClaimTypeRequirements = null;
         try {
             retObjectClaimTypeRequirements = classInstance.Get("ClaimTypeRequirements");
-            JCObject val = (JCObject)retObjectClaimTypeRequirements;
-            return new Collection_1(val);
+            return new Collection_1(retObjectClaimTypeRequirements);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClaimTypeRequirements != null ? retObjectClaimTypeRequirements.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClaimTypeRequirements != null ? retObjectClaimTypeRequirements.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -415,10 +414,9 @@ public class FederatedMessageSecurityOverHttp extends NetObject  {
         java.lang.Object retObjectTokenRequestParameters = null;
         try {
             retObjectTokenRequestParameters = classInstance.Get("TokenRequestParameters");
-            JCObject val = (JCObject)retObjectTokenRequestParameters;
-            return new Collection_1(val);
+            return new Collection_1(retObjectTokenRequestParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTokenRequestParameters != null ? retObjectTokenRequestParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTokenRequestParameters != null ? retObjectTokenRequestParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -437,10 +435,9 @@ public class FederatedMessageSecurityOverHttp extends NetObject  {
         java.lang.Object retObjectIssuedKeyType = null;
         try {
             retObjectIssuedKeyType = classInstance.Get("IssuedKeyType");
-            JCObject val = (JCObject)retObjectIssuedKeyType;
-            return new SecurityKeyType(val);
+            return new SecurityKeyType(retObjectIssuedKeyType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIssuedKeyType != null ? retObjectIssuedKeyType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIssuedKeyType != null ? retObjectIssuedKeyType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -487,10 +484,9 @@ public class FederatedMessageSecurityOverHttp extends NetObject  {
         java.lang.Object retObjectIssuerBinding = null;
         try {
             retObjectIssuerBinding = classInstance.Get("IssuerBinding");
-            JCObject val = (JCObject)retObjectIssuerBinding;
-            return new system.servicemodel.channels.Binding(val);
+            return new system.servicemodel.channels.Binding(retObjectIssuerBinding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIssuerBinding != null ? retObjectIssuerBinding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIssuerBinding != null ? retObjectIssuerBinding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -526,10 +522,9 @@ public class FederatedMessageSecurityOverHttp extends NetObject  {
         java.lang.Object retObjectIssuerAddress = null;
         try {
             retObjectIssuerAddress = classInstance.Get("IssuerAddress");
-            JCObject val = (JCObject)retObjectIssuerAddress;
-            return new EndpointAddress(val);
+            return new EndpointAddress(retObjectIssuerAddress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIssuerAddress != null ? retObjectIssuerAddress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIssuerAddress != null ? retObjectIssuerAddress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -565,10 +560,9 @@ public class FederatedMessageSecurityOverHttp extends NetObject  {
         java.lang.Object retObjectIssuerMetadataAddress = null;
         try {
             retObjectIssuerMetadataAddress = classInstance.Get("IssuerMetadataAddress");
-            JCObject val = (JCObject)retObjectIssuerMetadataAddress;
-            return new EndpointAddress(val);
+            return new EndpointAddress(retObjectIssuerMetadataAddress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIssuerMetadataAddress != null ? retObjectIssuerMetadataAddress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIssuerMetadataAddress != null ? retObjectIssuerMetadataAddress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -604,10 +598,9 @@ public class FederatedMessageSecurityOverHttp extends NetObject  {
         java.lang.Object retObjectAlgorithmSuite = null;
         try {
             retObjectAlgorithmSuite = classInstance.Get("AlgorithmSuite");
-            JCObject val = (JCObject)retObjectAlgorithmSuite;
-            return new SecurityAlgorithmSuite(val);
+            return new SecurityAlgorithmSuite(retObjectAlgorithmSuite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAlgorithmSuite != null ? retObjectAlgorithmSuite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAlgorithmSuite != null ? retObjectAlgorithmSuite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

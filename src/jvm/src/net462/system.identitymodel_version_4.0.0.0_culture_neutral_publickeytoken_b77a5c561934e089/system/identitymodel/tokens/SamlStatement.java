@@ -178,10 +178,9 @@ public class SamlStatement extends NetObject  {
         java.lang.Object retObjectCreatePolicy = null;
         try {
             retObjectCreatePolicy = classInstance.Invoke("CreatePolicy", issuer == null ? null : issuer.getJCOInstance(), samlAuthenticator == null ? null : samlAuthenticator.getJCOInstance());
-            JCObject objCreatePolicy = (JCObject)retObjectCreatePolicy;
-            return new IAuthorizationPolicyImplementation(objCreatePolicy);
+            return new IAuthorizationPolicyImplementation(retObjectCreatePolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreatePolicy != null ? retObjectCreatePolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreatePolicy != null ? retObjectCreatePolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

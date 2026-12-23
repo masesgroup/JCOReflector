@@ -245,10 +245,9 @@ public class NetHttpBindingElement extends system.servicemodel.configuration.Htt
         java.lang.Object retObjectSecurity = null;
         try {
             retObjectSecurity = classInstance.Get("Security");
-            JCObject val = (JCObject)retObjectSecurity;
-            return new BasicHttpSecurityElement(val);
+            return new BasicHttpSecurityElement(retObjectSecurity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurity != null ? retObjectSecurity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurity != null ? retObjectSecurity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -284,10 +283,9 @@ public class NetHttpBindingElement extends system.servicemodel.configuration.Htt
         java.lang.Object retObjectWebSocketSettings = null;
         try {
             retObjectWebSocketSettings = classInstance.Get("WebSocketSettings");
-            JCObject val = (JCObject)retObjectWebSocketSettings;
-            return new NetHttpWebSocketTransportSettingsElement(val);
+            return new NetHttpWebSocketTransportSettingsElement(retObjectWebSocketSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWebSocketSettings != null ? retObjectWebSocketSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWebSocketSettings != null ? retObjectWebSocketSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -358,10 +356,9 @@ public class NetHttpBindingElement extends system.servicemodel.configuration.Htt
         java.lang.Object retObjectReliableSession = null;
         try {
             retObjectReliableSession = classInstance.Get("ReliableSession");
-            JCObject val = (JCObject)retObjectReliableSession;
-            return new StandardBindingOptionalReliableSessionElement(val);
+            return new StandardBindingOptionalReliableSessionElement(retObjectReliableSession);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReliableSession != null ? retObjectReliableSession.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReliableSession != null ? retObjectReliableSession.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -397,10 +394,9 @@ public class NetHttpBindingElement extends system.servicemodel.configuration.Htt
         java.lang.Object retObjectMessageEncoding = null;
         try {
             retObjectMessageEncoding = classInstance.Get("MessageEncoding");
-            JCObject val = (JCObject)retObjectMessageEncoding;
-            return new NetHttpMessageEncoding(val);
+            return new NetHttpMessageEncoding(retObjectMessageEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMessageEncoding != null ? retObjectMessageEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMessageEncoding != null ? retObjectMessageEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

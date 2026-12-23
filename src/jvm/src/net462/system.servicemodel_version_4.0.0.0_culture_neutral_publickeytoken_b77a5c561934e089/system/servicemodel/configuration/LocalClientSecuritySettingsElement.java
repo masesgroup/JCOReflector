@@ -625,10 +625,9 @@ public class LocalClientSecuritySettingsElement extends system.servicemodel.conf
         java.lang.Object retObjectMaxClockSkew = null;
         try {
             retObjectMaxClockSkew = classInstance.Get("MaxClockSkew");
-            JCObject val = (JCObject)retObjectMaxClockSkew;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectMaxClockSkew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaxClockSkew != null ? retObjectMaxClockSkew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaxClockSkew != null ? retObjectMaxClockSkew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -699,10 +698,9 @@ public class LocalClientSecuritySettingsElement extends system.servicemodel.conf
         java.lang.Object retObjectMaxCookieCachingTime = null;
         try {
             retObjectMaxCookieCachingTime = classInstance.Get("MaxCookieCachingTime");
-            JCObject val = (JCObject)retObjectMaxCookieCachingTime;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectMaxCookieCachingTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaxCookieCachingTime != null ? retObjectMaxCookieCachingTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaxCookieCachingTime != null ? retObjectMaxCookieCachingTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -773,10 +771,9 @@ public class LocalClientSecuritySettingsElement extends system.servicemodel.conf
         java.lang.Object retObjectReplayWindow = null;
         try {
             retObjectReplayWindow = classInstance.Get("ReplayWindow");
-            JCObject val = (JCObject)retObjectReplayWindow;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectReplayWindow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReplayWindow != null ? retObjectReplayWindow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReplayWindow != null ? retObjectReplayWindow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -847,10 +844,9 @@ public class LocalClientSecuritySettingsElement extends system.servicemodel.conf
         java.lang.Object retObjectSessionKeyRenewalInterval = null;
         try {
             retObjectSessionKeyRenewalInterval = classInstance.Get("SessionKeyRenewalInterval");
-            JCObject val = (JCObject)retObjectSessionKeyRenewalInterval;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectSessionKeyRenewalInterval);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSessionKeyRenewalInterval != null ? retObjectSessionKeyRenewalInterval.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSessionKeyRenewalInterval != null ? retObjectSessionKeyRenewalInterval.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -921,10 +917,9 @@ public class LocalClientSecuritySettingsElement extends system.servicemodel.conf
         java.lang.Object retObjectSessionKeyRolloverInterval = null;
         try {
             retObjectSessionKeyRolloverInterval = classInstance.Get("SessionKeyRolloverInterval");
-            JCObject val = (JCObject)retObjectSessionKeyRolloverInterval;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectSessionKeyRolloverInterval);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSessionKeyRolloverInterval != null ? retObjectSessionKeyRolloverInterval.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSessionKeyRolloverInterval != null ? retObjectSessionKeyRolloverInterval.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -995,10 +990,9 @@ public class LocalClientSecuritySettingsElement extends system.servicemodel.conf
         java.lang.Object retObjectTimestampValidityDuration = null;
         try {
             retObjectTimestampValidityDuration = classInstance.Get("TimestampValidityDuration");
-            JCObject val = (JCObject)retObjectTimestampValidityDuration;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectTimestampValidityDuration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTimestampValidityDuration != null ? retObjectTimestampValidityDuration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTimestampValidityDuration != null ? retObjectTimestampValidityDuration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

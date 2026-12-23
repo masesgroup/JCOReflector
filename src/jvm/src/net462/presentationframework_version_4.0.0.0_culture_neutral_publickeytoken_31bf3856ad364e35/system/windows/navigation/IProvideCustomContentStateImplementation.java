@@ -157,10 +157,9 @@ public class IProvideCustomContentStateImplementation extends NetObject implemen
         java.lang.Object retObjectGetContentState = null;
         try {
             retObjectGetContentState = classInstance.Invoke("GetContentState");
-            JCObject objGetContentState = (JCObject)retObjectGetContentState;
-            return new CustomContentState(objGetContentState);
+            return new CustomContentState(retObjectGetContentState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetContentState != null ? retObjectGetContentState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetContentState != null ? retObjectGetContentState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

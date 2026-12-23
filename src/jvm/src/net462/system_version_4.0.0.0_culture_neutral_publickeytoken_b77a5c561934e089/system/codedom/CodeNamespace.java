@@ -215,10 +215,9 @@ public class CodeNamespace extends system.codedom.CodeObject  {
         java.lang.Object retObjectComments = null;
         try {
             retObjectComments = classInstance.Get("Comments");
-            JCObject val = (JCObject)retObjectComments;
-            return new CodeCommentStatementCollection(val);
+            return new CodeCommentStatementCollection(retObjectComments);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectComments != null ? retObjectComments.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectComments != null ? retObjectComments.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -237,10 +236,9 @@ public class CodeNamespace extends system.codedom.CodeObject  {
         java.lang.Object retObjectImports = null;
         try {
             retObjectImports = classInstance.Get("Imports");
-            JCObject val = (JCObject)retObjectImports;
-            return new CodeNamespaceImportCollection(val);
+            return new CodeNamespaceImportCollection(retObjectImports);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImports != null ? retObjectImports.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImports != null ? retObjectImports.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -259,10 +257,9 @@ public class CodeNamespace extends system.codedom.CodeObject  {
         java.lang.Object retObjectTypes = null;
         try {
             retObjectTypes = classInstance.Get("Types");
-            JCObject val = (JCObject)retObjectTypes;
-            return new CodeTypeDeclarationCollection(val);
+            return new CodeTypeDeclarationCollection(retObjectTypes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTypes != null ? retObjectTypes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTypes != null ? retObjectTypes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

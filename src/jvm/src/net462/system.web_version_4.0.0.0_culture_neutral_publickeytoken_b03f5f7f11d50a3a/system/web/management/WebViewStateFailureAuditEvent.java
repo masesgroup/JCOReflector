@@ -175,10 +175,9 @@ public class WebViewStateFailureAuditEvent extends system.web.management.WebFail
         java.lang.Object retObjectViewStateException = null;
         try {
             retObjectViewStateException = classInstance.Get("ViewStateException");
-            JCObject val = (JCObject)retObjectViewStateException;
-            return new ViewStateException(val);
+            return new ViewStateException(retObjectViewStateException);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectViewStateException != null ? retObjectViewStateException.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectViewStateException != null ? retObjectViewStateException.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

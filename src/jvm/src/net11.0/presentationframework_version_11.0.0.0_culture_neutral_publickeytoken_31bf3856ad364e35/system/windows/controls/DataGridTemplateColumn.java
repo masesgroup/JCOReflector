@@ -205,10 +205,9 @@ public class DataGridTemplateColumn extends system.windows.controls.DataGridColu
         java.lang.Object retObjectCellEditingTemplateSelector = null;
         try {
             retObjectCellEditingTemplateSelector = classInstance.Get("CellEditingTemplateSelector");
-            JCObject val = (JCObject)retObjectCellEditingTemplateSelector;
-            return new DataTemplateSelector(val);
+            return new DataTemplateSelector(retObjectCellEditingTemplateSelector);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCellEditingTemplateSelector != null ? retObjectCellEditingTemplateSelector.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCellEditingTemplateSelector != null ? retObjectCellEditingTemplateSelector.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -261,10 +260,9 @@ public class DataGridTemplateColumn extends system.windows.controls.DataGridColu
         java.lang.Object retObjectCellTemplateSelector = null;
         try {
             retObjectCellTemplateSelector = classInstance.Get("CellTemplateSelector");
-            JCObject val = (JCObject)retObjectCellTemplateSelector;
-            return new DataTemplateSelector(val);
+            return new DataTemplateSelector(retObjectCellTemplateSelector);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCellTemplateSelector != null ? retObjectCellTemplateSelector.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCellTemplateSelector != null ? retObjectCellTemplateSelector.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -317,10 +315,9 @@ public class DataGridTemplateColumn extends system.windows.controls.DataGridColu
         java.lang.Object retObjectCellEditingTemplate = null;
         try {
             retObjectCellEditingTemplate = classInstance.Get("CellEditingTemplate");
-            JCObject val = (JCObject)retObjectCellEditingTemplate;
-            return new DataTemplate(val);
+            return new DataTemplate(retObjectCellEditingTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCellEditingTemplate != null ? retObjectCellEditingTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCellEditingTemplate != null ? retObjectCellEditingTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -373,10 +370,9 @@ public class DataGridTemplateColumn extends system.windows.controls.DataGridColu
         java.lang.Object retObjectCellTemplate = null;
         try {
             retObjectCellTemplate = classInstance.Get("CellTemplate");
-            JCObject val = (JCObject)retObjectCellTemplate;
-            return new DataTemplate(val);
+            return new DataTemplate(retObjectCellTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCellTemplate != null ? retObjectCellTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCellTemplate != null ? retObjectCellTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

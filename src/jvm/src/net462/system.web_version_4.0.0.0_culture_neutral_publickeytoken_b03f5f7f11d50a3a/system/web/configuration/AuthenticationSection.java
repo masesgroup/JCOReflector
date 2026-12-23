@@ -206,10 +206,9 @@ public class AuthenticationSection extends system.configuration.ConfigurationSec
         java.lang.Object retObjectMode = null;
         try {
             retObjectMode = classInstance.Get("Mode");
-            JCObject val = (JCObject)retObjectMode;
-            return new AuthenticationMode(val);
+            return new AuthenticationMode(retObjectMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMode != null ? retObjectMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMode != null ? retObjectMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -270,10 +269,9 @@ public class AuthenticationSection extends system.configuration.ConfigurationSec
         java.lang.Object retObjectForms = null;
         try {
             retObjectForms = classInstance.Get("Forms");
-            JCObject val = (JCObject)retObjectForms;
-            return new FormsAuthenticationConfiguration(val);
+            return new FormsAuthenticationConfiguration(retObjectForms);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForms != null ? retObjectForms.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForms != null ? retObjectForms.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -305,10 +303,9 @@ public class AuthenticationSection extends system.configuration.ConfigurationSec
         java.lang.Object retObjectPassport = null;
         try {
             retObjectPassport = classInstance.Get("Passport");
-            JCObject val = (JCObject)retObjectPassport;
-            return new PassportAuthentication(val);
+            return new PassportAuthentication(retObjectPassport);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPassport != null ? retObjectPassport.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPassport != null ? retObjectPassport.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

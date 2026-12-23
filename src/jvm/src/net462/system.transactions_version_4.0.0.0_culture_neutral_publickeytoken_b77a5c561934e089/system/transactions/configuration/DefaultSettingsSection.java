@@ -281,10 +281,9 @@ public class DefaultSettingsSection extends system.configuration.ConfigurationSe
         java.lang.Object retObjectTimeout = null;
         try {
             retObjectTimeout = classInstance.Get("Timeout");
-            JCObject val = (JCObject)retObjectTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTimeout != null ? retObjectTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTimeout != null ? retObjectTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

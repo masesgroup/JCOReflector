@@ -204,10 +204,9 @@ public class Ports extends NetObject  {
         java.lang.Object retObjectOpenSerialPort = null;
         try {
             retObjectOpenSerialPort = classInstance.Invoke("OpenSerialPort", portName);
-            JCObject objOpenSerialPort = (JCObject)retObjectOpenSerialPort;
-            return new SerialPort(objOpenSerialPort);
+            return new SerialPort(retObjectOpenSerialPort);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenSerialPort != null ? retObjectOpenSerialPort.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenSerialPort != null ? retObjectOpenSerialPort.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -246,10 +245,9 @@ public class Ports extends NetObject  {
         java.lang.Object retObjectOpenSerialPort = null;
         try {
             retObjectOpenSerialPort = classInstance.Invoke("OpenSerialPort", portName, baudRate);
-            JCObject objOpenSerialPort = (JCObject)retObjectOpenSerialPort;
-            return new SerialPort(objOpenSerialPort);
+            return new SerialPort(retObjectOpenSerialPort);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenSerialPort != null ? retObjectOpenSerialPort.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenSerialPort != null ? retObjectOpenSerialPort.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -289,10 +287,9 @@ public class Ports extends NetObject  {
         java.lang.Object retObjectOpenSerialPort = null;
         try {
             retObjectOpenSerialPort = classInstance.Invoke("OpenSerialPort", portName, baudRate, parity == null ? null : parity.getJCOInstance());
-            JCObject objOpenSerialPort = (JCObject)retObjectOpenSerialPort;
-            return new SerialPort(objOpenSerialPort);
+            return new SerialPort(retObjectOpenSerialPort);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenSerialPort != null ? retObjectOpenSerialPort.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenSerialPort != null ? retObjectOpenSerialPort.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -333,10 +330,9 @@ public class Ports extends NetObject  {
         java.lang.Object retObjectOpenSerialPort = null;
         try {
             retObjectOpenSerialPort = classInstance.Invoke("OpenSerialPort", portName, baudRate, parity == null ? null : parity.getJCOInstance(), dataBits);
-            JCObject objOpenSerialPort = (JCObject)retObjectOpenSerialPort;
-            return new SerialPort(objOpenSerialPort);
+            return new SerialPort(retObjectOpenSerialPort);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenSerialPort != null ? retObjectOpenSerialPort.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenSerialPort != null ? retObjectOpenSerialPort.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -378,10 +374,9 @@ public class Ports extends NetObject  {
         java.lang.Object retObjectOpenSerialPort = null;
         try {
             retObjectOpenSerialPort = classInstance.Invoke("OpenSerialPort", portName, baudRate, parity == null ? null : parity.getJCOInstance(), dataBits, stopBits == null ? null : stopBits.getJCOInstance());
-            JCObject objOpenSerialPort = (JCObject)retObjectOpenSerialPort;
-            return new SerialPort(objOpenSerialPort);
+            return new SerialPort(retObjectOpenSerialPort);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenSerialPort != null ? retObjectOpenSerialPort.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenSerialPort != null ? retObjectOpenSerialPort.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -416,10 +411,9 @@ public class Ports extends NetObject  {
         java.lang.Object retObjectSerialPortNames = null;
         try {
             retObjectSerialPortNames = classInstance.Get("SerialPortNames");
-            JCObject val = (JCObject)retObjectSerialPortNames;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectSerialPortNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSerialPortNames != null ? retObjectSerialPortNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSerialPortNames != null ? retObjectSerialPortNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

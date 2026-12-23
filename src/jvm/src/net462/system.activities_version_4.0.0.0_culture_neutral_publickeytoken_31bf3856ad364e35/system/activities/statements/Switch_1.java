@@ -274,10 +274,9 @@ public class Switch_1<T extends IJCOBridgeReflected> extends system.activities.N
         java.lang.Object retObjectDefault = null;
         try {
             retObjectDefault = classInstance.Get("Default");
-            JCObject val = (JCObject)retObjectDefault;
-            return new Activity(val);
+            return new Activity(retObjectDefault);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -313,10 +312,9 @@ public class Switch_1<T extends IJCOBridgeReflected> extends system.activities.N
         java.lang.Object retObjectExpression = null;
         try {
             retObjectExpression = classInstance.Get("Expression");
-            JCObject val = (JCObject)retObjectExpression;
-            return new InArgument_1(val);
+            return new InArgument_1(retObjectExpression);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpression != null ? retObjectExpression.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpression != null ? retObjectExpression.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -354,10 +352,9 @@ public class Switch_1<T extends IJCOBridgeReflected> extends system.activities.N
         java.lang.Object retObjectCases = null;
         try {
             retObjectCases = classInstance.Get("Cases");
-            JCObject val = (JCObject)retObjectCases;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectCases);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCases != null ? retObjectCases.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCases != null ? retObjectCases.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

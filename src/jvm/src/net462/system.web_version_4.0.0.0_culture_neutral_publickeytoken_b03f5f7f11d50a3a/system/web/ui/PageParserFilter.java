@@ -334,10 +334,9 @@ public class PageParserFilter extends NetObject  {
         java.lang.Object retObjectGetNoCompileUserControlType = null;
         try {
             retObjectGetNoCompileUserControlType = classInstance.Invoke("GetNoCompileUserControlType");
-            JCObject objGetNoCompileUserControlType = (JCObject)retObjectGetNoCompileUserControlType;
-            return new NetType(objGetNoCompileUserControlType);
+            return new NetType(retObjectGetNoCompileUserControlType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNoCompileUserControlType != null ? retObjectGetNoCompileUserControlType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNoCompileUserControlType != null ? retObjectGetNoCompileUserControlType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -357,10 +356,9 @@ public class PageParserFilter extends NetObject  {
         java.lang.Object retObjectGetCompilationMode = null;
         try {
             retObjectGetCompilationMode = classInstance.Invoke("GetCompilationMode", current == null ? null : current.getJCOInstance());
-            JCObject objGetCompilationMode = (JCObject)retObjectGetCompilationMode;
-            return new CompilationMode(objGetCompilationMode);
+            return new CompilationMode(retObjectGetCompilationMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCompilationMode != null ? retObjectGetCompilationMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCompilationMode != null ? retObjectGetCompilationMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

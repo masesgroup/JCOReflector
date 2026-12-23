@@ -321,10 +321,9 @@ public class StringSegmentComparer extends NetObject  {
         java.lang.Object retObjectOrdinal = null;
         try {
             retObjectOrdinal = classType.Get("Ordinal");
-            JCObject val = (JCObject)retObjectOrdinal;
-            return new StringSegmentComparer(val);
+            return new StringSegmentComparer(retObjectOrdinal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOrdinal != null ? retObjectOrdinal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrdinal != null ? retObjectOrdinal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -343,10 +342,9 @@ public class StringSegmentComparer extends NetObject  {
         java.lang.Object retObjectOrdinalIgnoreCase = null;
         try {
             retObjectOrdinalIgnoreCase = classType.Get("OrdinalIgnoreCase");
-            JCObject val = (JCObject)retObjectOrdinalIgnoreCase;
-            return new StringSegmentComparer(val);
+            return new StringSegmentComparer(retObjectOrdinalIgnoreCase);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOrdinalIgnoreCase != null ? retObjectOrdinalIgnoreCase.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrdinalIgnoreCase != null ? retObjectOrdinalIgnoreCase.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

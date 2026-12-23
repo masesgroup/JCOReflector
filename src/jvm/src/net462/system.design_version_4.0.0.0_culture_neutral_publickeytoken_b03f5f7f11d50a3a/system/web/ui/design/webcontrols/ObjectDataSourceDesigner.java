@@ -234,10 +234,9 @@ public class ObjectDataSourceDesigner extends system.web.ui.design.DataSourceDes
         java.lang.Object retObjectGetView = null;
         try {
             retObjectGetView = classInstance.Invoke("GetView", viewName);
-            JCObject objGetView = (JCObject)retObjectGetView;
-            return new DesignerDataSourceView(objGetView);
+            return new DesignerDataSourceView(retObjectGetView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetView != null ? retObjectGetView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetView != null ? retObjectGetView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

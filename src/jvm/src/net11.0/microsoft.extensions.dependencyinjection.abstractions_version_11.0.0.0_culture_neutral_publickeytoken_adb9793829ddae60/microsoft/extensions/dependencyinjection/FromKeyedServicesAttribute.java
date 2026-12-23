@@ -204,10 +204,9 @@ public class FromKeyedServicesAttribute extends system.Attribute  {
         java.lang.Object retObjectLookupMode = null;
         try {
             retObjectLookupMode = classInstance.Get("LookupMode");
-            JCObject val = (JCObject)retObjectLookupMode;
-            return new ServiceKeyLookupMode(val);
+            return new ServiceKeyLookupMode(retObjectLookupMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLookupMode != null ? retObjectLookupMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLookupMode != null ? retObjectLookupMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -226,10 +225,9 @@ public class FromKeyedServicesAttribute extends system.Attribute  {
         java.lang.Object retObjectKey = null;
         try {
             retObjectKey = classInstance.Get("Key");
-            JCObject val = (JCObject)retObjectKey;
-            return new NetObject(val);
+            return new NetObject(retObjectKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKey != null ? retObjectKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKey != null ? retObjectKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

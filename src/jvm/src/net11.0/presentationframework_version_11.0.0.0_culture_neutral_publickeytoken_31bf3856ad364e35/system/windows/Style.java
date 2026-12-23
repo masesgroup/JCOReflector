@@ -446,10 +446,9 @@ public class Style extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectTargetType = null;
         try {
             retObjectTargetType = classInstance.Get("TargetType");
-            JCObject val = (JCObject)retObjectTargetType;
-            return new NetType(val);
+            return new NetType(retObjectTargetType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTargetType != null ? retObjectTargetType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTargetType != null ? retObjectTargetType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -503,10 +502,9 @@ public class Style extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectResources = null;
         try {
             retObjectResources = classInstance.Get("Resources");
-            JCObject val = (JCObject)retObjectResources;
-            return new ResourceDictionary(val);
+            return new ResourceDictionary(retObjectResources);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResources != null ? retObjectResources.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResources != null ? retObjectResources.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -557,10 +555,9 @@ public class Style extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectSetters = null;
         try {
             retObjectSetters = classInstance.Get("Setters");
-            JCObject val = (JCObject)retObjectSetters;
-            return new SetterBaseCollection(val);
+            return new SetterBaseCollection(retObjectSetters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSetters != null ? retObjectSetters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSetters != null ? retObjectSetters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -584,10 +581,9 @@ public class Style extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectBasedOn = null;
         try {
             retObjectBasedOn = classInstance.Get("BasedOn");
-            JCObject val = (JCObject)retObjectBasedOn;
-            return new Style(val);
+            return new Style(retObjectBasedOn);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBasedOn != null ? retObjectBasedOn.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBasedOn != null ? retObjectBasedOn.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -641,10 +637,9 @@ public class Style extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectTriggers = null;
         try {
             retObjectTriggers = classInstance.Get("Triggers");
-            JCObject val = (JCObject)retObjectTriggers;
-            return new TriggerCollection(val);
+            return new TriggerCollection(retObjectTriggers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTriggers != null ? retObjectTriggers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTriggers != null ? retObjectTriggers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

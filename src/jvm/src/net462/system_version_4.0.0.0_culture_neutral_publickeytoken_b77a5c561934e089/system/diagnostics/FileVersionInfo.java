@@ -181,10 +181,9 @@ public class FileVersionInfo extends NetObject  {
         java.lang.Object retObjectGetVersionInfo = null;
         try {
             retObjectGetVersionInfo = classType.Invoke("GetVersionInfo", fileName);
-            JCObject objGetVersionInfo = (JCObject)retObjectGetVersionInfo;
-            return new FileVersionInfo(objGetVersionInfo);
+            return new FileVersionInfo(retObjectGetVersionInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetVersionInfo != null ? retObjectGetVersionInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetVersionInfo != null ? retObjectGetVersionInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

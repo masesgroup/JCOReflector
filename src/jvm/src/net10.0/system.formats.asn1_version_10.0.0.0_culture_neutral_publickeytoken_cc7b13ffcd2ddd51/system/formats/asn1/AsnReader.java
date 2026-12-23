@@ -560,10 +560,9 @@ public class AsnReader extends NetObject  {
         java.lang.Object retObjectReadNamedBitList = null;
         try {
             retObjectReadNamedBitList = classInstance.Invoke("ReadNamedBitList", expectedTag == null ? null : expectedTag.getJCOInstance());
-            JCObject objReadNamedBitList = (JCObject)retObjectReadNamedBitList;
-            return new BitArray(objReadNamedBitList);
+            return new BitArray(retObjectReadNamedBitList);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadNamedBitList != null ? retObjectReadNamedBitList.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadNamedBitList != null ? retObjectReadNamedBitList.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -596,10 +595,9 @@ public class AsnReader extends NetObject  {
         java.lang.Object retObjectReadGeneralizedTime = null;
         try {
             retObjectReadGeneralizedTime = classInstance.Invoke("ReadGeneralizedTime", expectedTag == null ? null : expectedTag.getJCOInstance());
-            JCObject objReadGeneralizedTime = (JCObject)retObjectReadGeneralizedTime;
-            return new DateTimeOffset(objReadGeneralizedTime);
+            return new DateTimeOffset(retObjectReadGeneralizedTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadGeneralizedTime != null ? retObjectReadGeneralizedTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadGeneralizedTime != null ? retObjectReadGeneralizedTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -631,10 +629,9 @@ public class AsnReader extends NetObject  {
         java.lang.Object retObjectReadUtcTime = null;
         try {
             retObjectReadUtcTime = classInstance.Invoke("ReadUtcTime", twoDigitYearMax, expectedTag == null ? null : expectedTag.getJCOInstance());
-            JCObject objReadUtcTime = (JCObject)retObjectReadUtcTime;
-            return new DateTimeOffset(objReadUtcTime);
+            return new DateTimeOffset(retObjectReadUtcTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadUtcTime != null ? retObjectReadUtcTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadUtcTime != null ? retObjectReadUtcTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -665,10 +662,9 @@ public class AsnReader extends NetObject  {
         java.lang.Object retObjectReadUtcTime = null;
         try {
             retObjectReadUtcTime = classInstance.Invoke("ReadUtcTime", expectedTag == null ? null : expectedTag.getJCOInstance());
-            JCObject objReadUtcTime = (JCObject)retObjectReadUtcTime;
-            return new DateTimeOffset(objReadUtcTime);
+            return new DateTimeOffset(retObjectReadUtcTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadUtcTime != null ? retObjectReadUtcTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadUtcTime != null ? retObjectReadUtcTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -699,10 +695,9 @@ public class AsnReader extends NetObject  {
         java.lang.Object retObjectReadEnumeratedValue = null;
         try {
             retObjectReadEnumeratedValue = classInstance.Invoke("ReadEnumeratedValue", enumType == null ? null : enumType.getJCOInstance(), expectedTag == null ? null : expectedTag.getJCOInstance());
-            JCObject objReadEnumeratedValue = (JCObject)retObjectReadEnumeratedValue;
-            return new Enum(objReadEnumeratedValue);
+            return new Enum(retObjectReadEnumeratedValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadEnumeratedValue != null ? retObjectReadEnumeratedValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadEnumeratedValue != null ? retObjectReadEnumeratedValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -733,10 +728,9 @@ public class AsnReader extends NetObject  {
         java.lang.Object retObjectReadNamedBitListValue = null;
         try {
             retObjectReadNamedBitListValue = classInstance.Invoke("ReadNamedBitListValue", flagsEnumType == null ? null : flagsEnumType.getJCOInstance(), expectedTag == null ? null : expectedTag.getJCOInstance());
-            JCObject objReadNamedBitListValue = (JCObject)retObjectReadNamedBitListValue;
-            return new Enum(objReadNamedBitListValue);
+            return new Enum(retObjectReadNamedBitListValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadNamedBitListValue != null ? retObjectReadNamedBitListValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadNamedBitListValue != null ? retObjectReadNamedBitListValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -762,10 +756,9 @@ public class AsnReader extends NetObject  {
         java.lang.Object retObjectPeekTag = null;
         try {
             retObjectPeekTag = classInstance.Invoke("PeekTag");
-            JCObject objPeekTag = (JCObject)retObjectPeekTag;
-            return new Asn1Tag(objPeekTag);
+            return new Asn1Tag(retObjectPeekTag);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPeekTag != null ? retObjectPeekTag.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPeekTag != null ? retObjectPeekTag.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -793,10 +786,9 @@ public class AsnReader extends NetObject  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new AsnReader(objClone);
+            return new AsnReader(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -826,10 +818,9 @@ public class AsnReader extends NetObject  {
         java.lang.Object retObjectReadSequence = null;
         try {
             retObjectReadSequence = classInstance.Invoke("ReadSequence", expectedTag == null ? null : expectedTag.getJCOInstance());
-            JCObject objReadSequence = (JCObject)retObjectReadSequence;
-            return new AsnReader(objReadSequence);
+            return new AsnReader(retObjectReadSequence);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadSequence != null ? retObjectReadSequence.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadSequence != null ? retObjectReadSequence.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -860,10 +851,9 @@ public class AsnReader extends NetObject  {
         java.lang.Object retObjectReadSetOf = null;
         try {
             retObjectReadSetOf = classInstance.Invoke("ReadSetOf", skipSortOrderValidation, expectedTag == null ? null : expectedTag.getJCOInstance());
-            JCObject objReadSetOf = (JCObject)retObjectReadSetOf;
-            return new AsnReader(objReadSetOf);
+            return new AsnReader(retObjectReadSetOf);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadSetOf != null ? retObjectReadSetOf.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadSetOf != null ? retObjectReadSetOf.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -893,10 +883,9 @@ public class AsnReader extends NetObject  {
         java.lang.Object retObjectReadSetOf = null;
         try {
             retObjectReadSetOf = classInstance.Invoke("ReadSetOf", expectedTag == null ? null : expectedTag.getJCOInstance());
-            JCObject objReadSetOf = (JCObject)retObjectReadSetOf;
-            return new AsnReader(objReadSetOf);
+            return new AsnReader(retObjectReadSetOf);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadSetOf != null ? retObjectReadSetOf.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadSetOf != null ? retObjectReadSetOf.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -928,10 +917,9 @@ public class AsnReader extends NetObject  {
         java.lang.Object retObjectReadInteger = null;
         try {
             retObjectReadInteger = classInstance.Invoke("ReadInteger", expectedTag == null ? null : expectedTag.getJCOInstance());
-            JCObject objReadInteger = (JCObject)retObjectReadInteger;
-            return new BigInteger(objReadInteger);
+            return new BigInteger(retObjectReadInteger);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadInteger != null ? retObjectReadInteger.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadInteger != null ? retObjectReadInteger.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -958,10 +946,9 @@ public class AsnReader extends NetObject  {
         java.lang.Object retObjectPeekContentBytes = null;
         try {
             retObjectPeekContentBytes = classInstance.Invoke("PeekContentBytes");
-            JCObject objPeekContentBytes = (JCObject)retObjectPeekContentBytes;
-            return new ReadOnlyMemory_1(objPeekContentBytes);
+            return new ReadOnlyMemory_1(retObjectPeekContentBytes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPeekContentBytes != null ? retObjectPeekContentBytes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPeekContentBytes != null ? retObjectPeekContentBytes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -988,10 +975,9 @@ public class AsnReader extends NetObject  {
         java.lang.Object retObjectPeekEncodedValue = null;
         try {
             retObjectPeekEncodedValue = classInstance.Invoke("PeekEncodedValue");
-            JCObject objPeekEncodedValue = (JCObject)retObjectPeekEncodedValue;
-            return new ReadOnlyMemory_1(objPeekEncodedValue);
+            return new ReadOnlyMemory_1(retObjectPeekEncodedValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPeekEncodedValue != null ? retObjectPeekEncodedValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPeekEncodedValue != null ? retObjectPeekEncodedValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1018,10 +1004,9 @@ public class AsnReader extends NetObject  {
         java.lang.Object retObjectReadEncodedValue = null;
         try {
             retObjectReadEncodedValue = classInstance.Invoke("ReadEncodedValue");
-            JCObject objReadEncodedValue = (JCObject)retObjectReadEncodedValue;
-            return new ReadOnlyMemory_1(objReadEncodedValue);
+            return new ReadOnlyMemory_1(retObjectReadEncodedValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadEncodedValue != null ? retObjectReadEncodedValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadEncodedValue != null ? retObjectReadEncodedValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1050,10 +1035,9 @@ public class AsnReader extends NetObject  {
         java.lang.Object retObjectReadEnumeratedBytes = null;
         try {
             retObjectReadEnumeratedBytes = classInstance.Invoke("ReadEnumeratedBytes", expectedTag == null ? null : expectedTag.getJCOInstance());
-            JCObject objReadEnumeratedBytes = (JCObject)retObjectReadEnumeratedBytes;
-            return new ReadOnlyMemory_1(objReadEnumeratedBytes);
+            return new ReadOnlyMemory_1(retObjectReadEnumeratedBytes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadEnumeratedBytes != null ? retObjectReadEnumeratedBytes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadEnumeratedBytes != null ? retObjectReadEnumeratedBytes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1082,10 +1066,9 @@ public class AsnReader extends NetObject  {
         java.lang.Object retObjectReadIntegerBytes = null;
         try {
             retObjectReadIntegerBytes = classInstance.Invoke("ReadIntegerBytes", expectedTag == null ? null : expectedTag.getJCOInstance());
-            JCObject objReadIntegerBytes = (JCObject)retObjectReadIntegerBytes;
-            return new ReadOnlyMemory_1(objReadIntegerBytes);
+            return new ReadOnlyMemory_1(retObjectReadIntegerBytes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadIntegerBytes != null ? retObjectReadIntegerBytes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadIntegerBytes != null ? retObjectReadIntegerBytes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1248,10 +1231,9 @@ public class AsnReader extends NetObject  {
         java.lang.Object retObjectRuleSet = null;
         try {
             retObjectRuleSet = classInstance.Get("RuleSet");
-            JCObject val = (JCObject)retObjectRuleSet;
-            return new AsnEncodingRules(val);
+            return new AsnEncodingRules(retObjectRuleSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRuleSet != null ? retObjectRuleSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRuleSet != null ? retObjectRuleSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

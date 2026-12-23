@@ -269,10 +269,9 @@ public class DpiChangedEventArgs extends system.componentmodel.CancelEventArgs  
         java.lang.Object retObjectSuggestedRectangle = null;
         try {
             retObjectSuggestedRectangle = classInstance.Get("SuggestedRectangle");
-            JCObject val = (JCObject)retObjectSuggestedRectangle;
-            return new Rectangle(val);
+            return new Rectangle(retObjectSuggestedRectangle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSuggestedRectangle != null ? retObjectSuggestedRectangle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSuggestedRectangle != null ? retObjectSuggestedRectangle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

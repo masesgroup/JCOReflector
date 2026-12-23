@@ -192,10 +192,9 @@ public class PointHitTestParameters extends system.windows.media.HitTestParamete
         java.lang.Object retObjectHitPoint = null;
         try {
             retObjectHitPoint = classInstance.Get("HitPoint");
-            JCObject val = (JCObject)retObjectHitPoint;
-            return new Point(val);
+            return new Point(retObjectHitPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHitPoint != null ? retObjectHitPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHitPoint != null ? retObjectHitPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

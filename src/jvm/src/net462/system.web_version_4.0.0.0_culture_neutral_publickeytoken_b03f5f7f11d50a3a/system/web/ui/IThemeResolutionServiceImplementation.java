@@ -157,10 +157,9 @@ public class IThemeResolutionServiceImplementation extends NetObject implements 
         java.lang.Object retObjectGetStylesheetThemeProvider = null;
         try {
             retObjectGetStylesheetThemeProvider = classInstance.Invoke("GetStylesheetThemeProvider");
-            JCObject objGetStylesheetThemeProvider = (JCObject)retObjectGetStylesheetThemeProvider;
-            return new ThemeProvider(objGetStylesheetThemeProvider);
+            return new ThemeProvider(retObjectGetStylesheetThemeProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStylesheetThemeProvider != null ? retObjectGetStylesheetThemeProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStylesheetThemeProvider != null ? retObjectGetStylesheetThemeProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -179,10 +178,9 @@ public class IThemeResolutionServiceImplementation extends NetObject implements 
         java.lang.Object retObjectGetThemeProvider = null;
         try {
             retObjectGetThemeProvider = classInstance.Invoke("GetThemeProvider");
-            JCObject objGetThemeProvider = (JCObject)retObjectGetThemeProvider;
-            return new ThemeProvider(objGetThemeProvider);
+            return new ThemeProvider(retObjectGetThemeProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetThemeProvider != null ? retObjectGetThemeProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetThemeProvider != null ? retObjectGetThemeProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

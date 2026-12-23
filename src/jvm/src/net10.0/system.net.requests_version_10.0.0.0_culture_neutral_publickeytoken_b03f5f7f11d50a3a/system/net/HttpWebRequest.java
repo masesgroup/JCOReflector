@@ -208,10 +208,9 @@ public class HttpWebRequest extends system.net.WebRequest  {
         java.lang.Object retObjectBeginGetRequestStream = null;
         try {
             retObjectBeginGetRequestStream = classInstance.Invoke("BeginGetRequestStream", callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginGetRequestStream = (JCObject)retObjectBeginGetRequestStream;
-            return new IAsyncResultImplementation(objBeginGetRequestStream);
+            return new IAsyncResultImplementation(retObjectBeginGetRequestStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginGetRequestStream != null ? retObjectBeginGetRequestStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginGetRequestStream != null ? retObjectBeginGetRequestStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -245,10 +244,9 @@ public class HttpWebRequest extends system.net.WebRequest  {
         java.lang.Object retObjectBeginGetResponse = null;
         try {
             retObjectBeginGetResponse = classInstance.Invoke("BeginGetResponse", callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginGetResponse = (JCObject)retObjectBeginGetResponse;
-            return new IAsyncResultImplementation(objBeginGetResponse);
+            return new IAsyncResultImplementation(retObjectBeginGetResponse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginGetResponse != null ? retObjectBeginGetResponse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginGetResponse != null ? retObjectBeginGetResponse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -277,10 +275,9 @@ public class HttpWebRequest extends system.net.WebRequest  {
         java.lang.Object retObjectEndGetRequestStream = null;
         try {
             retObjectEndGetRequestStream = classInstance.Invoke("EndGetRequestStream", asyncResult == null ? null : asyncResult.getJCOInstance(), context.getJCRefOut());
-            JCObject objEndGetRequestStream = (JCObject)retObjectEndGetRequestStream;
-            return new Stream(objEndGetRequestStream);
+            return new Stream(retObjectEndGetRequestStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndGetRequestStream != null ? retObjectEndGetRequestStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndGetRequestStream != null ? retObjectEndGetRequestStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -316,10 +313,9 @@ public class HttpWebRequest extends system.net.WebRequest  {
         java.lang.Object retObjectEndGetRequestStream = null;
         try {
             retObjectEndGetRequestStream = classInstance.Invoke("EndGetRequestStream", asyncResult == null ? null : asyncResult.getJCOInstance());
-            JCObject objEndGetRequestStream = (JCObject)retObjectEndGetRequestStream;
-            return new Stream(objEndGetRequestStream);
+            return new Stream(retObjectEndGetRequestStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndGetRequestStream != null ? retObjectEndGetRequestStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndGetRequestStream != null ? retObjectEndGetRequestStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -356,10 +352,9 @@ public class HttpWebRequest extends system.net.WebRequest  {
         java.lang.Object retObjectGetRequestStream = null;
         try {
             retObjectGetRequestStream = classInstance.Invoke("GetRequestStream");
-            JCObject objGetRequestStream = (JCObject)retObjectGetRequestStream;
-            return new Stream(objGetRequestStream);
+            return new Stream(retObjectGetRequestStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRequestStream != null ? retObjectGetRequestStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRequestStream != null ? retObjectGetRequestStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -387,10 +382,9 @@ public class HttpWebRequest extends system.net.WebRequest  {
         java.lang.Object retObjectGetRequestStream = null;
         try {
             retObjectGetRequestStream = classInstance.Invoke("GetRequestStream", context.getJCRefOut());
-            JCObject objGetRequestStream = (JCObject)retObjectGetRequestStream;
-            return new Stream(objGetRequestStream);
+            return new Stream(retObjectGetRequestStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRequestStream != null ? retObjectGetRequestStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRequestStream != null ? retObjectGetRequestStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -426,10 +420,9 @@ public class HttpWebRequest extends system.net.WebRequest  {
         java.lang.Object retObjectEndGetResponse = null;
         try {
             retObjectEndGetResponse = classInstance.Invoke("EndGetResponse", asyncResult == null ? null : asyncResult.getJCOInstance());
-            JCObject objEndGetResponse = (JCObject)retObjectEndGetResponse;
-            return new WebResponse(objEndGetResponse);
+            return new WebResponse(retObjectEndGetResponse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndGetResponse != null ? retObjectEndGetResponse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndGetResponse != null ? retObjectEndGetResponse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -461,10 +454,9 @@ public class HttpWebRequest extends system.net.WebRequest  {
         java.lang.Object retObjectGetResponse = null;
         try {
             retObjectGetResponse = classInstance.Invoke("GetResponse");
-            JCObject objGetResponse = (JCObject)retObjectGetResponse;
-            return new WebResponse(objGetResponse);
+            return new WebResponse(retObjectGetResponse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetResponse != null ? retObjectGetResponse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetResponse != null ? retObjectGetResponse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1523,10 +1515,9 @@ public class HttpWebRequest extends system.net.WebRequest  {
         java.lang.Object retObjectDate = null;
         try {
             retObjectDate = classInstance.Get("Date");
-            JCObject val = (JCObject)retObjectDate;
-            return new DateTime(val);
+            return new DateTime(retObjectDate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDate != null ? retObjectDate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDate != null ? retObjectDate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1585,10 +1576,9 @@ public class HttpWebRequest extends system.net.WebRequest  {
         java.lang.Object retObjectIfModifiedSince = null;
         try {
             retObjectIfModifiedSince = classInstance.Get("IfModifiedSince");
-            JCObject val = (JCObject)retObjectIfModifiedSince;
-            return new DateTime(val);
+            return new DateTime(retObjectIfModifiedSince);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIfModifiedSince != null ? retObjectIfModifiedSince.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIfModifiedSince != null ? retObjectIfModifiedSince.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1636,10 +1626,9 @@ public class HttpWebRequest extends system.net.WebRequest  {
         java.lang.Object retObjectDefaultCachePolicy = null;
         try {
             retObjectDefaultCachePolicy = classType.Get("DefaultCachePolicy");
-            JCObject val = (JCObject)retObjectDefaultCachePolicy;
-            return new RequestCachePolicy(val);
+            return new RequestCachePolicy(retObjectDefaultCachePolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultCachePolicy != null ? retObjectDefaultCachePolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultCachePolicy != null ? retObjectDefaultCachePolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1675,10 +1664,9 @@ public class HttpWebRequest extends system.net.WebRequest  {
         java.lang.Object retObjectCookieContainer = null;
         try {
             retObjectCookieContainer = classInstance.Get("CookieContainer");
-            JCObject val = (JCObject)retObjectCookieContainer;
-            return new CookieContainer(val);
+            return new CookieContainer(retObjectCookieContainer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCookieContainer != null ? retObjectCookieContainer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCookieContainer != null ? retObjectCookieContainer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1714,10 +1702,9 @@ public class HttpWebRequest extends system.net.WebRequest  {
         java.lang.Object retObjectAutomaticDecompression = null;
         try {
             retObjectAutomaticDecompression = classInstance.Get("AutomaticDecompression");
-            JCObject val = (JCObject)retObjectAutomaticDecompression;
-            return new DecompressionMethods(val);
+            return new DecompressionMethods(retObjectAutomaticDecompression);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutomaticDecompression != null ? retObjectAutomaticDecompression.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutomaticDecompression != null ? retObjectAutomaticDecompression.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1855,10 +1842,9 @@ public class HttpWebRequest extends system.net.WebRequest  {
         java.lang.Object retObjectServicePoint = null;
         try {
             retObjectServicePoint = classInstance.Get("ServicePoint");
-            JCObject val = (JCObject)retObjectServicePoint;
-            return new ServicePoint(val);
+            return new ServicePoint(retObjectServicePoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServicePoint != null ? retObjectServicePoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServicePoint != null ? retObjectServicePoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1877,10 +1863,9 @@ public class HttpWebRequest extends system.net.WebRequest  {
         java.lang.Object retObjectClientCertificates = null;
         try {
             retObjectClientCertificates = classInstance.Get("ClientCertificates");
-            JCObject val = (JCObject)retObjectClientCertificates;
-            return new X509CertificateCollection(val);
+            return new X509CertificateCollection(retObjectClientCertificates);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientCertificates != null ? retObjectClientCertificates.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientCertificates != null ? retObjectClientCertificates.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2363,10 +2348,9 @@ public class HttpWebRequest extends system.net.WebRequest  {
         java.lang.Object retObjectAddress = null;
         try {
             retObjectAddress = classInstance.Get("Address");
-            JCObject val = (JCObject)retObjectAddress;
-            return new Uri(val);
+            return new Uri(retObjectAddress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddress != null ? retObjectAddress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddress != null ? retObjectAddress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2385,10 +2369,9 @@ public class HttpWebRequest extends system.net.WebRequest  {
         java.lang.Object retObjectProtocolVersion = null;
         try {
             retObjectProtocolVersion = classInstance.Get("ProtocolVersion");
-            JCObject val = (JCObject)retObjectProtocolVersion;
-            return new Version(val);
+            return new Version(retObjectProtocolVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProtocolVersion != null ? retObjectProtocolVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProtocolVersion != null ? retObjectProtocolVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

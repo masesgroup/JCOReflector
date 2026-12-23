@@ -205,10 +205,9 @@ public class ContactPerson extends NetObject  {
         java.lang.Object retObjectEmailAddresses = null;
         try {
             retObjectEmailAddresses = classInstance.Get("EmailAddresses");
-            JCObject val = (JCObject)retObjectEmailAddresses;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectEmailAddresses);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEmailAddresses != null ? retObjectEmailAddresses.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEmailAddresses != null ? retObjectEmailAddresses.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -227,10 +226,9 @@ public class ContactPerson extends NetObject  {
         java.lang.Object retObjectTelephoneNumbers = null;
         try {
             retObjectTelephoneNumbers = classInstance.Get("TelephoneNumbers");
-            JCObject val = (JCObject)retObjectTelephoneNumbers;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectTelephoneNumbers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTelephoneNumbers != null ? retObjectTelephoneNumbers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTelephoneNumbers != null ? retObjectTelephoneNumbers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -249,10 +247,9 @@ public class ContactPerson extends NetObject  {
         java.lang.Object retObjectType = null;
         try {
             retObjectType = classInstance.Get("Type");
-            JCObject val = (JCObject)retObjectType;
-            return new ContactType(val);
+            return new ContactType(retObjectType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectType != null ? retObjectType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectType != null ? retObjectType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

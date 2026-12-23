@@ -289,10 +289,9 @@ public class ListBox extends system.windows.controls.primitives.Selector  {
         java.lang.Object retObjectSelectedItems = null;
         try {
             retObjectSelectedItems = classInstance.Get("SelectedItems");
-            JCObject val = (JCObject)retObjectSelectedItems;
-            return new IListImplementation(val);
+            return new IListImplementation(retObjectSelectedItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectedItems != null ? retObjectSelectedItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectedItems != null ? retObjectSelectedItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -319,10 +318,9 @@ public class ListBox extends system.windows.controls.primitives.Selector  {
         java.lang.Object retObjectSelectionMode = null;
         try {
             retObjectSelectionMode = classInstance.Get("SelectionMode");
-            JCObject val = (JCObject)retObjectSelectionMode;
-            return new SelectionMode(val);
+            return new SelectionMode(retObjectSelectionMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectionMode != null ? retObjectSelectionMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectionMode != null ? retObjectSelectionMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

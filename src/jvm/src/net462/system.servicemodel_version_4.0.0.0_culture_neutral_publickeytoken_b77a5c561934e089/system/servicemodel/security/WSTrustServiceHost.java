@@ -239,10 +239,9 @@ public class WSTrustServiceHost extends system.servicemodel.ServiceHost  {
         java.lang.Object retObjectSecurityTokenServiceConfiguration = null;
         try {
             retObjectSecurityTokenServiceConfiguration = classInstance.Get("SecurityTokenServiceConfiguration");
-            JCObject val = (JCObject)retObjectSecurityTokenServiceConfiguration;
-            return new SecurityTokenServiceConfiguration(val);
+            return new SecurityTokenServiceConfiguration(retObjectSecurityTokenServiceConfiguration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurityTokenServiceConfiguration != null ? retObjectSecurityTokenServiceConfiguration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurityTokenServiceConfiguration != null ? retObjectSecurityTokenServiceConfiguration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -261,10 +260,9 @@ public class WSTrustServiceHost extends system.servicemodel.ServiceHost  {
         java.lang.Object retObjectServiceContract = null;
         try {
             retObjectServiceContract = classInstance.Get("ServiceContract");
-            JCObject val = (JCObject)retObjectServiceContract;
-            return new WSTrustServiceContract(val);
+            return new WSTrustServiceContract(retObjectServiceContract);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServiceContract != null ? retObjectServiceContract.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServiceContract != null ? retObjectServiceContract.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

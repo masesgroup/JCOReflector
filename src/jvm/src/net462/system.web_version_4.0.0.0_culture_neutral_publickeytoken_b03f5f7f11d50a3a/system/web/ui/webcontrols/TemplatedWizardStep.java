@@ -189,10 +189,9 @@ public class TemplatedWizardStep extends system.web.ui.webcontrols.WizardStepBas
         java.lang.Object retObjectContentTemplateContainer = null;
         try {
             retObjectContentTemplateContainer = classInstance.Get("ContentTemplateContainer");
-            JCObject val = (JCObject)retObjectContentTemplateContainer;
-            return new Control(val);
+            return new Control(retObjectContentTemplateContainer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContentTemplateContainer != null ? retObjectContentTemplateContainer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContentTemplateContainer != null ? retObjectContentTemplateContainer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -228,10 +227,9 @@ public class TemplatedWizardStep extends system.web.ui.webcontrols.WizardStepBas
         java.lang.Object retObjectCustomNavigationTemplateContainer = null;
         try {
             retObjectCustomNavigationTemplateContainer = classInstance.Get("CustomNavigationTemplateContainer");
-            JCObject val = (JCObject)retObjectCustomNavigationTemplateContainer;
-            return new Control(val);
+            return new Control(retObjectCustomNavigationTemplateContainer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCustomNavigationTemplateContainer != null ? retObjectCustomNavigationTemplateContainer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCustomNavigationTemplateContainer != null ? retObjectCustomNavigationTemplateContainer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -267,10 +265,9 @@ public class TemplatedWizardStep extends system.web.ui.webcontrols.WizardStepBas
         java.lang.Object retObjectContentTemplate = null;
         try {
             retObjectContentTemplate = classInstance.Get("ContentTemplate");
-            JCObject val = (JCObject)retObjectContentTemplate;
-            return new ITemplateImplementation(val);
+            return new ITemplateImplementation(retObjectContentTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContentTemplate != null ? retObjectContentTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContentTemplate != null ? retObjectContentTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -314,10 +311,9 @@ public class TemplatedWizardStep extends system.web.ui.webcontrols.WizardStepBas
         java.lang.Object retObjectCustomNavigationTemplate = null;
         try {
             retObjectCustomNavigationTemplate = classInstance.Get("CustomNavigationTemplate");
-            JCObject val = (JCObject)retObjectCustomNavigationTemplate;
-            return new ITemplateImplementation(val);
+            return new ITemplateImplementation(retObjectCustomNavigationTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCustomNavigationTemplate != null ? retObjectCustomNavigationTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCustomNavigationTemplate != null ? retObjectCustomNavigationTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

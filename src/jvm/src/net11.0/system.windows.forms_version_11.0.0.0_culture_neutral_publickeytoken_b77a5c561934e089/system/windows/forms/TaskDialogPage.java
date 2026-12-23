@@ -575,10 +575,9 @@ public class TaskDialogPage extends NetObject  {
         java.lang.Object retObjectBoundDialog = null;
         try {
             retObjectBoundDialog = classInstance.Get("BoundDialog");
-            JCObject val = (JCObject)retObjectBoundDialog;
-            return new TaskDialog(val);
+            return new TaskDialog(retObjectBoundDialog);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBoundDialog != null ? retObjectBoundDialog.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBoundDialog != null ? retObjectBoundDialog.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -614,10 +613,9 @@ public class TaskDialogPage extends NetObject  {
         java.lang.Object retObjectDefaultButton = null;
         try {
             retObjectDefaultButton = classInstance.Get("DefaultButton");
-            JCObject val = (JCObject)retObjectDefaultButton;
-            return new TaskDialogButton(val);
+            return new TaskDialogButton(retObjectDefaultButton);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultButton != null ? retObjectDefaultButton.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultButton != null ? retObjectDefaultButton.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -653,10 +651,9 @@ public class TaskDialogPage extends NetObject  {
         java.lang.Object retObjectButtons = null;
         try {
             retObjectButtons = classInstance.Get("Buttons");
-            JCObject val = (JCObject)retObjectButtons;
-            return new TaskDialogButtonCollection(val);
+            return new TaskDialogButtonCollection(retObjectButtons);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectButtons != null ? retObjectButtons.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectButtons != null ? retObjectButtons.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -700,10 +697,9 @@ public class TaskDialogPage extends NetObject  {
         java.lang.Object retObjectExpander = null;
         try {
             retObjectExpander = classInstance.Get("Expander");
-            JCObject val = (JCObject)retObjectExpander;
-            return new TaskDialogExpander(val);
+            return new TaskDialogExpander(retObjectExpander);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpander != null ? retObjectExpander.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpander != null ? retObjectExpander.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -747,10 +743,9 @@ public class TaskDialogPage extends NetObject  {
         java.lang.Object retObjectFootnote = null;
         try {
             retObjectFootnote = classInstance.Get("Footnote");
-            JCObject val = (JCObject)retObjectFootnote;
-            return new TaskDialogFootnote(val);
+            return new TaskDialogFootnote(retObjectFootnote);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFootnote != null ? retObjectFootnote.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFootnote != null ? retObjectFootnote.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -794,10 +789,9 @@ public class TaskDialogPage extends NetObject  {
         java.lang.Object retObjectIcon = null;
         try {
             retObjectIcon = classInstance.Get("Icon");
-            JCObject val = (JCObject)retObjectIcon;
-            return new TaskDialogIcon(val);
+            return new TaskDialogIcon(retObjectIcon);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIcon != null ? retObjectIcon.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIcon != null ? retObjectIcon.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -841,10 +835,9 @@ public class TaskDialogPage extends NetObject  {
         java.lang.Object retObjectProgressBar = null;
         try {
             retObjectProgressBar = classInstance.Get("ProgressBar");
-            JCObject val = (JCObject)retObjectProgressBar;
-            return new TaskDialogProgressBar(val);
+            return new TaskDialogProgressBar(retObjectProgressBar);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProgressBar != null ? retObjectProgressBar.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProgressBar != null ? retObjectProgressBar.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -888,10 +881,9 @@ public class TaskDialogPage extends NetObject  {
         java.lang.Object retObjectRadioButtons = null;
         try {
             retObjectRadioButtons = classInstance.Get("RadioButtons");
-            JCObject val = (JCObject)retObjectRadioButtons;
-            return new TaskDialogRadioButtonCollection(val);
+            return new TaskDialogRadioButtonCollection(retObjectRadioButtons);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRadioButtons != null ? retObjectRadioButtons.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRadioButtons != null ? retObjectRadioButtons.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -935,10 +927,9 @@ public class TaskDialogPage extends NetObject  {
         java.lang.Object retObjectVerification = null;
         try {
             retObjectVerification = classInstance.Get("Verification");
-            JCObject val = (JCObject)retObjectVerification;
-            return new TaskDialogVerificationCheckBox(val);
+            return new TaskDialogVerificationCheckBox(retObjectVerification);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerification != null ? retObjectVerification.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerification != null ? retObjectVerification.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

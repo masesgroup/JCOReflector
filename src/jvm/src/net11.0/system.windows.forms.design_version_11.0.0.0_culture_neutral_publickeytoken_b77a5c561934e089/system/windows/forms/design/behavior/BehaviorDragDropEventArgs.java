@@ -193,10 +193,9 @@ public class BehaviorDragDropEventArgs extends system.EventArgs  {
         java.lang.Object retObjectDragComponents = null;
         try {
             retObjectDragComponents = classInstance.Get("DragComponents");
-            JCObject val = (JCObject)retObjectDragComponents;
-            return new ICollectionImplementation(val);
+            return new ICollectionImplementation(retObjectDragComponents);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDragComponents != null ? retObjectDragComponents.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDragComponents != null ? retObjectDragComponents.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

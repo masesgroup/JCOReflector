@@ -222,10 +222,9 @@ public class UserControlControlBuilder extends system.web.ui.ControlBuilder  {
         java.lang.Object retObjectBuildObject = null;
         try {
             retObjectBuildObject = classInstance.Invoke("BuildObject");
-            JCObject objBuildObject = (JCObject)retObjectBuildObject;
-            return new NetObject(objBuildObject);
+            return new NetObject(retObjectBuildObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildObject != null ? retObjectBuildObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildObject != null ? retObjectBuildObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

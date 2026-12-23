@@ -175,10 +175,9 @@ public class AdornerHitTestResult extends system.windows.media.PointHitTestResul
         java.lang.Object retObjectAdorner = null;
         try {
             retObjectAdorner = classInstance.Get("Adorner");
-            JCObject val = (JCObject)retObjectAdorner;
-            return new Adorner(val);
+            return new Adorner(retObjectAdorner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdorner != null ? retObjectAdorner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdorner != null ? retObjectAdorner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -433,10 +433,9 @@ public class MLDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectMLDsa44 = null;
         try {
             retObjectMLDsa44 = classType.Get("MLDsa44");
-            JCObject val = (JCObject)retObjectMLDsa44;
-            return new MLDsaAlgorithm(val);
+            return new MLDsaAlgorithm(retObjectMLDsa44);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMLDsa44 != null ? retObjectMLDsa44.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMLDsa44 != null ? retObjectMLDsa44.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -455,10 +454,9 @@ public class MLDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectMLDsa65 = null;
         try {
             retObjectMLDsa65 = classType.Get("MLDsa65");
-            JCObject val = (JCObject)retObjectMLDsa65;
-            return new MLDsaAlgorithm(val);
+            return new MLDsaAlgorithm(retObjectMLDsa65);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMLDsa65 != null ? retObjectMLDsa65.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMLDsa65 != null ? retObjectMLDsa65.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -477,10 +475,9 @@ public class MLDsaAlgorithm extends NetObject  {
         java.lang.Object retObjectMLDsa87 = null;
         try {
             retObjectMLDsa87 = classType.Get("MLDsa87");
-            JCObject val = (JCObject)retObjectMLDsa87;
-            return new MLDsaAlgorithm(val);
+            return new MLDsaAlgorithm(retObjectMLDsa87);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMLDsa87 != null ? retObjectMLDsa87.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMLDsa87 != null ? retObjectMLDsa87.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

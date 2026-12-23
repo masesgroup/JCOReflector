@@ -173,10 +173,9 @@ public class HttpTaskAsyncHandler extends NetObject  {
         java.lang.Object retObjectProcessRequestAsync = null;
         try {
             retObjectProcessRequestAsync = classInstance.Invoke("ProcessRequestAsync", context == null ? null : context.getJCOInstance());
-            JCObject objProcessRequestAsync = (JCObject)retObjectProcessRequestAsync;
-            return new Task(objProcessRequestAsync);
+            return new Task(retObjectProcessRequestAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProcessRequestAsync != null ? retObjectProcessRequestAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProcessRequestAsync != null ? retObjectProcessRequestAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

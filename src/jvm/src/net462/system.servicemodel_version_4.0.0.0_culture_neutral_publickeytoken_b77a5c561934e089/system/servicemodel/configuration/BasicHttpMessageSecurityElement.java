@@ -209,10 +209,9 @@ public class BasicHttpMessageSecurityElement extends system.servicemodel.configu
         java.lang.Object retObjectClientCredentialType = null;
         try {
             retObjectClientCredentialType = classInstance.Get("ClientCredentialType");
-            JCObject val = (JCObject)retObjectClientCredentialType;
-            return new BasicHttpMessageCredentialType(val);
+            return new BasicHttpMessageCredentialType(retObjectClientCredentialType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientCredentialType != null ? retObjectClientCredentialType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientCredentialType != null ? retObjectClientCredentialType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -283,10 +282,9 @@ public class BasicHttpMessageSecurityElement extends system.servicemodel.configu
         java.lang.Object retObjectAlgorithmSuite = null;
         try {
             retObjectAlgorithmSuite = classInstance.Get("AlgorithmSuite");
-            JCObject val = (JCObject)retObjectAlgorithmSuite;
-            return new SecurityAlgorithmSuite(val);
+            return new SecurityAlgorithmSuite(retObjectAlgorithmSuite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAlgorithmSuite != null ? retObjectAlgorithmSuite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAlgorithmSuite != null ? retObjectAlgorithmSuite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

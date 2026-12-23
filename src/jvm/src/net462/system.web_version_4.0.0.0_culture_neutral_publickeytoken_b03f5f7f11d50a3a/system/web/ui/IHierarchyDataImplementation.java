@@ -160,10 +160,9 @@ public class IHierarchyDataImplementation extends NetObject implements IHierarch
         java.lang.Object retObjectGetChildren = null;
         try {
             retObjectGetChildren = classInstance.Invoke("GetChildren");
-            JCObject objGetChildren = (JCObject)retObjectGetChildren;
-            return new IHierarchicalEnumerableImplementation(objGetChildren);
+            return new IHierarchicalEnumerableImplementation(retObjectGetChildren);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetChildren != null ? retObjectGetChildren.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetChildren != null ? retObjectGetChildren.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -182,10 +181,9 @@ public class IHierarchyDataImplementation extends NetObject implements IHierarch
         java.lang.Object retObjectGetParent = null;
         try {
             retObjectGetParent = classInstance.Invoke("GetParent");
-            JCObject objGetParent = (JCObject)retObjectGetParent;
-            return new IHierarchyDataImplementation(objGetParent);
+            return new IHierarchyDataImplementation(retObjectGetParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetParent != null ? retObjectGetParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetParent != null ? retObjectGetParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -229,10 +227,9 @@ public class IHierarchyDataImplementation extends NetObject implements IHierarch
         java.lang.Object retObjectItem = null;
         try {
             retObjectItem = classInstance.Get("Item");
-            JCObject val = (JCObject)retObjectItem;
-            return new NetObject(val);
+            return new NetObject(retObjectItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItem != null ? retObjectItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItem != null ? retObjectItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

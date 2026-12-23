@@ -180,10 +180,9 @@ public class IWebSocketCloseDetailsImplementation extends NetObject implements I
         java.lang.Object retObjectInputCloseStatus = null;
         try {
             retObjectInputCloseStatus = classInstance.Get("InputCloseStatus");
-            JCObject val = (JCObject)retObjectInputCloseStatus;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectInputCloseStatus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInputCloseStatus != null ? retObjectInputCloseStatus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInputCloseStatus != null ? retObjectInputCloseStatus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

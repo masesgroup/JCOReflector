@@ -752,10 +752,9 @@ public class SqlMembershipProvider extends system.web.security.MembershipProvide
         java.lang.Object retObjectCreateUser = null;
         try {
             retObjectCreateUser = classInstance.Invoke("CreateUser", username, password, email, passwordQuestion, passwordAnswer, isApproved, providerUserKey == null ? null : providerUserKey.getJCOInstance(), status.getJCRefOut());
-            JCObject objCreateUser = (JCObject)retObjectCreateUser;
-            return new MembershipUser(objCreateUser);
+            return new MembershipUser(retObjectCreateUser);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateUser != null ? retObjectCreateUser.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateUser != null ? retObjectCreateUser.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -813,10 +812,9 @@ public class SqlMembershipProvider extends system.web.security.MembershipProvide
         java.lang.Object retObjectGetUser = null;
         try {
             retObjectGetUser = classInstance.Invoke("GetUser", providerUserKey == null ? null : providerUserKey.getJCOInstance(), userIsOnline);
-            JCObject objGetUser = (JCObject)retObjectGetUser;
-            return new MembershipUser(objGetUser);
+            return new MembershipUser(retObjectGetUser);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUser != null ? retObjectGetUser.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUser != null ? retObjectGetUser.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -875,10 +873,9 @@ public class SqlMembershipProvider extends system.web.security.MembershipProvide
         java.lang.Object retObjectGetUser = null;
         try {
             retObjectGetUser = classInstance.Invoke("GetUser", username, userIsOnline);
-            JCObject objGetUser = (JCObject)retObjectGetUser;
-            return new MembershipUser(objGetUser);
+            return new MembershipUser(retObjectGetUser);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUser != null ? retObjectGetUser.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUser != null ? retObjectGetUser.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -940,10 +937,9 @@ public class SqlMembershipProvider extends system.web.security.MembershipProvide
         java.lang.Object retObjectFindUsersByEmail = null;
         try {
             retObjectFindUsersByEmail = classInstance.Invoke("FindUsersByEmail", emailToMatch, pageIndex, pageSize, totalRecords.getJCRefOut());
-            JCObject objFindUsersByEmail = (JCObject)retObjectFindUsersByEmail;
-            return new MembershipUserCollection(objFindUsersByEmail);
+            return new MembershipUserCollection(retObjectFindUsersByEmail);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindUsersByEmail != null ? retObjectFindUsersByEmail.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindUsersByEmail != null ? retObjectFindUsersByEmail.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1005,10 +1001,9 @@ public class SqlMembershipProvider extends system.web.security.MembershipProvide
         java.lang.Object retObjectFindUsersByName = null;
         try {
             retObjectFindUsersByName = classInstance.Invoke("FindUsersByName", usernameToMatch, pageIndex, pageSize, totalRecords.getJCRefOut());
-            JCObject objFindUsersByName = (JCObject)retObjectFindUsersByName;
-            return new MembershipUserCollection(objFindUsersByName);
+            return new MembershipUserCollection(retObjectFindUsersByName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindUsersByName != null ? retObjectFindUsersByName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindUsersByName != null ? retObjectFindUsersByName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1068,10 +1063,9 @@ public class SqlMembershipProvider extends system.web.security.MembershipProvide
         java.lang.Object retObjectGetAllUsers = null;
         try {
             retObjectGetAllUsers = classInstance.Invoke("GetAllUsers", pageIndex, pageSize, totalRecords.getJCRefOut());
-            JCObject objGetAllUsers = (JCObject)retObjectGetAllUsers;
-            return new MembershipUserCollection(objGetAllUsers);
+            return new MembershipUserCollection(retObjectGetAllUsers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAllUsers != null ? retObjectGetAllUsers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAllUsers != null ? retObjectGetAllUsers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

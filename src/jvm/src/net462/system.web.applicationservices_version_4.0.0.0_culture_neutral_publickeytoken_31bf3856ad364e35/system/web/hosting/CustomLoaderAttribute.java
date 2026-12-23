@@ -192,10 +192,9 @@ public class CustomLoaderAttribute extends system.Attribute  {
         java.lang.Object retObjectCustomLoaderType = null;
         try {
             retObjectCustomLoaderType = classInstance.Get("CustomLoaderType");
-            JCObject val = (JCObject)retObjectCustomLoaderType;
-            return new NetType(val);
+            return new NetType(retObjectCustomLoaderType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCustomLoaderType != null ? retObjectCustomLoaderType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCustomLoaderType != null ? retObjectCustomLoaderType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

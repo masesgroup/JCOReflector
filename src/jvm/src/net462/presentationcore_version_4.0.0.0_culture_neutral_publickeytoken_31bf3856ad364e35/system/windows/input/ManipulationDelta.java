@@ -258,10 +258,9 @@ public class ManipulationDelta extends NetObject  {
         java.lang.Object retObjectExpansion = null;
         try {
             retObjectExpansion = classInstance.Get("Expansion");
-            JCObject val = (JCObject)retObjectExpansion;
-            return new Vector(val);
+            return new Vector(retObjectExpansion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpansion != null ? retObjectExpansion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpansion != null ? retObjectExpansion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -297,10 +296,9 @@ public class ManipulationDelta extends NetObject  {
         java.lang.Object retObjectScale = null;
         try {
             retObjectScale = classInstance.Get("Scale");
-            JCObject val = (JCObject)retObjectScale;
-            return new Vector(val);
+            return new Vector(retObjectScale);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScale != null ? retObjectScale.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScale != null ? retObjectScale.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -336,10 +334,9 @@ public class ManipulationDelta extends NetObject  {
         java.lang.Object retObjectTranslation = null;
         try {
             retObjectTranslation = classInstance.Get("Translation");
-            JCObject val = (JCObject)retObjectTranslation;
-            return new Vector(val);
+            return new Vector(retObjectTranslation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTranslation != null ? retObjectTranslation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTranslation != null ? retObjectTranslation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

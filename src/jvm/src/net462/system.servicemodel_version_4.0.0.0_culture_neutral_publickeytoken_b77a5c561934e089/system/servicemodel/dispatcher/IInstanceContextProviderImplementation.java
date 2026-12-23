@@ -185,10 +185,9 @@ public class IInstanceContextProviderImplementation extends NetObject implements
         java.lang.Object retObjectGetExistingInstanceContext = null;
         try {
             retObjectGetExistingInstanceContext = classInstance.Invoke("GetExistingInstanceContext", message == null ? null : message.getJCOInstance(), channel == null ? null : channel.getJCOInstance());
-            JCObject objGetExistingInstanceContext = (JCObject)retObjectGetExistingInstanceContext;
-            return new InstanceContext(objGetExistingInstanceContext);
+            return new InstanceContext(retObjectGetExistingInstanceContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetExistingInstanceContext != null ? retObjectGetExistingInstanceContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetExistingInstanceContext != null ? retObjectGetExistingInstanceContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -226,10 +226,9 @@ public class AppDomainManager extends system.MarshalByRefObject  {
         java.lang.Object retObjectCreateDomain = null;
         try {
             retObjectCreateDomain = classInstance.Invoke("CreateDomain", friendlyName, securityInfo == null ? null : securityInfo.getJCOInstance(), appDomainInfo == null ? null : appDomainInfo.getJCOInstance());
-            JCObject objCreateDomain = (JCObject)retObjectCreateDomain;
-            return new AppDomain(objCreateDomain);
+            return new AppDomain(retObjectCreateDomain);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDomain != null ? retObjectCreateDomain.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDomain != null ? retObjectCreateDomain.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -269,10 +268,9 @@ public class AppDomainManager extends system.MarshalByRefObject  {
         java.lang.Object retObjectInitializationFlags = null;
         try {
             retObjectInitializationFlags = classInstance.Get("InitializationFlags");
-            JCObject val = (JCObject)retObjectInitializationFlags;
-            return new AppDomainManagerInitializationOptions(val);
+            return new AppDomainManagerInitializationOptions(retObjectInitializationFlags);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInitializationFlags != null ? retObjectInitializationFlags.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInitializationFlags != null ? retObjectInitializationFlags.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -320,10 +318,9 @@ public class AppDomainManager extends system.MarshalByRefObject  {
         java.lang.Object retObjectEntryAssembly = null;
         try {
             retObjectEntryAssembly = classInstance.Get("EntryAssembly");
-            JCObject val = (JCObject)retObjectEntryAssembly;
-            return new Assembly(val);
+            return new Assembly(retObjectEntryAssembly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEntryAssembly != null ? retObjectEntryAssembly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEntryAssembly != null ? retObjectEntryAssembly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -342,10 +339,9 @@ public class AppDomainManager extends system.MarshalByRefObject  {
         java.lang.Object retObjectApplicationActivator = null;
         try {
             retObjectApplicationActivator = classInstance.Get("ApplicationActivator");
-            JCObject val = (JCObject)retObjectApplicationActivator;
-            return new ApplicationActivator(val);
+            return new ApplicationActivator(retObjectApplicationActivator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectApplicationActivator != null ? retObjectApplicationActivator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectApplicationActivator != null ? retObjectApplicationActivator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -364,10 +360,9 @@ public class AppDomainManager extends system.MarshalByRefObject  {
         java.lang.Object retObjectHostSecurityManager = null;
         try {
             retObjectHostSecurityManager = classInstance.Get("HostSecurityManager");
-            JCObject val = (JCObject)retObjectHostSecurityManager;
-            return new HostSecurityManager(val);
+            return new HostSecurityManager(retObjectHostSecurityManager);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHostSecurityManager != null ? retObjectHostSecurityManager.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHostSecurityManager != null ? retObjectHostSecurityManager.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -386,10 +381,9 @@ public class AppDomainManager extends system.MarshalByRefObject  {
         java.lang.Object retObjectHostExecutionContextManager = null;
         try {
             retObjectHostExecutionContextManager = classInstance.Get("HostExecutionContextManager");
-            JCObject val = (JCObject)retObjectHostExecutionContextManager;
-            return new HostExecutionContextManager(val);
+            return new HostExecutionContextManager(retObjectHostExecutionContextManager);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHostExecutionContextManager != null ? retObjectHostExecutionContextManager.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHostExecutionContextManager != null ? retObjectHostExecutionContextManager.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

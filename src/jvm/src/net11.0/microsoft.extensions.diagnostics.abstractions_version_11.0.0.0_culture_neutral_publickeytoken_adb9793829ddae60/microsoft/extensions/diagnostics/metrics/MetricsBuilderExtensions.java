@@ -184,10 +184,9 @@ public class MetricsBuilderExtensions extends NetObject  {
         java.lang.Object retObjectAddListener = null;
         try {
             retObjectAddListener = classType.Invoke("AddListener", builder == null ? null : builder.getJCOInstance(), listener == null ? null : listener.getJCOInstance());
-            JCObject objAddListener = (JCObject)retObjectAddListener;
-            return new IMetricsBuilderImplementation(objAddListener);
+            return new IMetricsBuilderImplementation(retObjectAddListener);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddListener != null ? retObjectAddListener.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddListener != null ? retObjectAddListener.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -217,10 +216,9 @@ public class MetricsBuilderExtensions extends NetObject  {
         java.lang.Object retObjectAddListener = null;
         try {
             retObjectAddListener = classType.Invoke("AddListener", builder == null ? null : builder.getJCOInstance());
-            JCObject objAddListener = (JCObject)retObjectAddListener;
-            return new IMetricsBuilderImplementation(objAddListener);
+            return new IMetricsBuilderImplementation(retObjectAddListener);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddListener != null ? retObjectAddListener.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddListener != null ? retObjectAddListener.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -247,10 +245,9 @@ public class MetricsBuilderExtensions extends NetObject  {
         java.lang.Object retObjectClearListeners = null;
         try {
             retObjectClearListeners = classType.Invoke("ClearListeners", builder == null ? null : builder.getJCOInstance());
-            JCObject objClearListeners = (JCObject)retObjectClearListeners;
-            return new IMetricsBuilderImplementation(objClearListeners);
+            return new IMetricsBuilderImplementation(retObjectClearListeners);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClearListeners != null ? retObjectClearListeners.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClearListeners != null ? retObjectClearListeners.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -276,10 +273,9 @@ public class MetricsBuilderExtensions extends NetObject  {
         java.lang.Object retObjectDisableMetrics = null;
         try {
             retObjectDisableMetrics = classType.Invoke("DisableMetrics", builder == null ? null : builder.getJCOInstance(), meterName, instrumentName, listenerName, scopes == null ? null : scopes.getJCOInstance());
-            JCObject objDisableMetrics = (JCObject)retObjectDisableMetrics;
-            return new IMetricsBuilderImplementation(objDisableMetrics);
+            return new IMetricsBuilderImplementation(retObjectDisableMetrics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisableMetrics != null ? retObjectDisableMetrics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisableMetrics != null ? retObjectDisableMetrics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -302,10 +298,9 @@ public class MetricsBuilderExtensions extends NetObject  {
         java.lang.Object retObjectDisableMetrics = null;
         try {
             retObjectDisableMetrics = classType.Invoke("DisableMetrics", builder == null ? null : builder.getJCOInstance(), meterName);
-            JCObject objDisableMetrics = (JCObject)retObjectDisableMetrics;
-            return new IMetricsBuilderImplementation(objDisableMetrics);
+            return new IMetricsBuilderImplementation(retObjectDisableMetrics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisableMetrics != null ? retObjectDisableMetrics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisableMetrics != null ? retObjectDisableMetrics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -331,10 +326,9 @@ public class MetricsBuilderExtensions extends NetObject  {
         java.lang.Object retObjectEnableMetrics = null;
         try {
             retObjectEnableMetrics = classType.Invoke("EnableMetrics", builder == null ? null : builder.getJCOInstance(), meterName, instrumentName, listenerName, scopes == null ? null : scopes.getJCOInstance());
-            JCObject objEnableMetrics = (JCObject)retObjectEnableMetrics;
-            return new IMetricsBuilderImplementation(objEnableMetrics);
+            return new IMetricsBuilderImplementation(retObjectEnableMetrics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnableMetrics != null ? retObjectEnableMetrics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnableMetrics != null ? retObjectEnableMetrics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -357,10 +351,9 @@ public class MetricsBuilderExtensions extends NetObject  {
         java.lang.Object retObjectEnableMetrics = null;
         try {
             retObjectEnableMetrics = classType.Invoke("EnableMetrics", builder == null ? null : builder.getJCOInstance(), meterName);
-            JCObject objEnableMetrics = (JCObject)retObjectEnableMetrics;
-            return new IMetricsBuilderImplementation(objEnableMetrics);
+            return new IMetricsBuilderImplementation(retObjectEnableMetrics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnableMetrics != null ? retObjectEnableMetrics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnableMetrics != null ? retObjectEnableMetrics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,10 +382,9 @@ public class MetricsBuilderExtensions extends NetObject  {
         java.lang.Object retObjectDisableMetrics = null;
         try {
             retObjectDisableMetrics = classType.Invoke("DisableMetrics", options == null ? null : options.getJCOInstance(), meterName, instrumentName, listenerName, scopes == null ? null : scopes.getJCOInstance());
-            JCObject objDisableMetrics = (JCObject)retObjectDisableMetrics;
-            return new MetricsOptions(objDisableMetrics);
+            return new MetricsOptions(retObjectDisableMetrics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisableMetrics != null ? retObjectDisableMetrics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisableMetrics != null ? retObjectDisableMetrics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -417,10 +409,9 @@ public class MetricsBuilderExtensions extends NetObject  {
         java.lang.Object retObjectDisableMetrics = null;
         try {
             retObjectDisableMetrics = classType.Invoke("DisableMetrics", options == null ? null : options.getJCOInstance(), meterName);
-            JCObject objDisableMetrics = (JCObject)retObjectDisableMetrics;
-            return new MetricsOptions(objDisableMetrics);
+            return new MetricsOptions(retObjectDisableMetrics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisableMetrics != null ? retObjectDisableMetrics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisableMetrics != null ? retObjectDisableMetrics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -449,10 +440,9 @@ public class MetricsBuilderExtensions extends NetObject  {
         java.lang.Object retObjectEnableMetrics = null;
         try {
             retObjectEnableMetrics = classType.Invoke("EnableMetrics", options == null ? null : options.getJCOInstance(), meterName, instrumentName, listenerName, scopes == null ? null : scopes.getJCOInstance());
-            JCObject objEnableMetrics = (JCObject)retObjectEnableMetrics;
-            return new MetricsOptions(objEnableMetrics);
+            return new MetricsOptions(retObjectEnableMetrics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnableMetrics != null ? retObjectEnableMetrics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnableMetrics != null ? retObjectEnableMetrics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -477,10 +467,9 @@ public class MetricsBuilderExtensions extends NetObject  {
         java.lang.Object retObjectEnableMetrics = null;
         try {
             retObjectEnableMetrics = classType.Invoke("EnableMetrics", options == null ? null : options.getJCOInstance(), meterName);
-            JCObject objEnableMetrics = (JCObject)retObjectEnableMetrics;
-            return new MetricsOptions(objEnableMetrics);
+            return new MetricsOptions(retObjectEnableMetrics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnableMetrics != null ? retObjectEnableMetrics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnableMetrics != null ? retObjectEnableMetrics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

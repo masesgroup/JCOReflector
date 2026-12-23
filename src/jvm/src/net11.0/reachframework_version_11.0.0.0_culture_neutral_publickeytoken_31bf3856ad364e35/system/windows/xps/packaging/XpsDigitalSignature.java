@@ -218,10 +218,9 @@ public class XpsDigitalSignature extends NetObject  {
         java.lang.Object retObjectVerify = null;
         try {
             retObjectVerify = classInstance.Invoke("Verify");
-            JCObject objVerify = (JCObject)retObjectVerify;
-            return new VerifyResult(objVerify);
+            return new VerifyResult(retObjectVerify);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerify != null ? retObjectVerify.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerify != null ? retObjectVerify.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -260,10 +259,9 @@ public class XpsDigitalSignature extends NetObject  {
         java.lang.Object retObjectVerify = null;
         try {
             retObjectVerify = classInstance.Invoke("Verify", certificate == null ? null : certificate.getJCOInstance());
-            JCObject objVerify = (JCObject)retObjectVerify;
-            return new VerifyResult(objVerify);
+            return new VerifyResult(retObjectVerify);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerify != null ? retObjectVerify.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerify != null ? retObjectVerify.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -303,10 +301,9 @@ public class XpsDigitalSignature extends NetObject  {
         java.lang.Object retObjectVerifyCertificate = null;
         try {
             retObjectVerifyCertificate = classInstance.Invoke("VerifyCertificate");
-            JCObject objVerifyCertificate = (JCObject)retObjectVerifyCertificate;
-            return new X509ChainStatusFlags(objVerifyCertificate);
+            return new X509ChainStatusFlags(retObjectVerifyCertificate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerifyCertificate != null ? retObjectVerifyCertificate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerifyCertificate != null ? retObjectVerifyCertificate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -336,10 +333,9 @@ public class XpsDigitalSignature extends NetObject  {
         java.lang.Object retObjectVerifyCertificate = null;
         try {
             retObjectVerifyCertificate = classType.Invoke("VerifyCertificate", certificate == null ? null : certificate.getJCOInstance());
-            JCObject objVerifyCertificate = (JCObject)retObjectVerifyCertificate;
-            return new X509ChainStatusFlags(objVerifyCertificate);
+            return new X509ChainStatusFlags(retObjectVerifyCertificate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerifyCertificate != null ? retObjectVerifyCertificate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerifyCertificate != null ? retObjectVerifyCertificate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -547,10 +543,9 @@ public class XpsDigitalSignature extends NetObject  {
         java.lang.Object retObjectSigningTime = null;
         try {
             retObjectSigningTime = classInstance.Get("SigningTime");
-            JCObject val = (JCObject)retObjectSigningTime;
-            return new DateTime(val);
+            return new DateTime(retObjectSigningTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSigningTime != null ? retObjectSigningTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSigningTime != null ? retObjectSigningTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -594,10 +589,9 @@ public class XpsDigitalSignature extends NetObject  {
         java.lang.Object retObjectId = null;
         try {
             retObjectId = classInstance.Get("Id");
-            JCObject val = (JCObject)retObjectId;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectId != null ? retObjectId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectId != null ? retObjectId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -637,10 +631,9 @@ public class XpsDigitalSignature extends NetObject  {
         java.lang.Object retObjectSignerCertificate = null;
         try {
             retObjectSignerCertificate = classInstance.Get("SignerCertificate");
-            JCObject val = (JCObject)retObjectSignerCertificate;
-            return new X509Certificate(val);
+            return new X509Certificate(retObjectSignerCertificate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSignerCertificate != null ? retObjectSignerCertificate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSignerCertificate != null ? retObjectSignerCertificate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -708,10 +701,9 @@ public class XpsDigitalSignature extends NetObject  {
         java.lang.Object retObjectSignedDocumentSequence = null;
         try {
             retObjectSignedDocumentSequence = classInstance.Get("SignedDocumentSequence");
-            JCObject val = (JCObject)retObjectSignedDocumentSequence;
-            return new IXpsFixedDocumentSequenceReaderImplementation(val);
+            return new IXpsFixedDocumentSequenceReaderImplementation(retObjectSignedDocumentSequence);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSignedDocumentSequence != null ? retObjectSignedDocumentSequence.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSignedDocumentSequence != null ? retObjectSignedDocumentSequence.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

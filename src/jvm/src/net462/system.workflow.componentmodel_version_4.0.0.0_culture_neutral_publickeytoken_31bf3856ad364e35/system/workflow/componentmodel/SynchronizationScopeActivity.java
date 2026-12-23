@@ -251,10 +251,9 @@ public class SynchronizationScopeActivity extends system.workflow.componentmodel
         java.lang.Object retObjectSynchronizationHandles = null;
         try {
             retObjectSynchronizationHandles = classInstance.Get("SynchronizationHandles");
-            JCObject val = (JCObject)retObjectSynchronizationHandles;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectSynchronizationHandles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSynchronizationHandles != null ? retObjectSynchronizationHandles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSynchronizationHandles != null ? retObjectSynchronizationHandles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

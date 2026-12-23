@@ -270,10 +270,9 @@ public class XamlDeferLoadAttribute extends system.Attribute  {
         java.lang.Object retObjectContentType = null;
         try {
             retObjectContentType = classInstance.Get("ContentType");
-            JCObject val = (JCObject)retObjectContentType;
-            return new NetType(val);
+            return new NetType(retObjectContentType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContentType != null ? retObjectContentType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContentType != null ? retObjectContentType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -309,10 +308,9 @@ public class XamlDeferLoadAttribute extends system.Attribute  {
         java.lang.Object retObjectLoaderType = null;
         try {
             retObjectLoaderType = classInstance.Get("LoaderType");
-            JCObject val = (JCObject)retObjectLoaderType;
-            return new NetType(val);
+            return new NetType(retObjectLoaderType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoaderType != null ? retObjectLoaderType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoaderType != null ? retObjectLoaderType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

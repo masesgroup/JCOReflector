@@ -413,10 +413,9 @@ public class HttpCachePolicy extends NetObject  {
         java.lang.Object retObjectGetExpires = null;
         try {
             retObjectGetExpires = classInstance.Invoke("GetExpires");
-            JCObject objGetExpires = (JCObject)retObjectGetExpires;
-            return new DateTime(objGetExpires);
+            return new DateTime(retObjectGetExpires);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetExpires != null ? retObjectGetExpires.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetExpires != null ? retObjectGetExpires.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -435,10 +434,9 @@ public class HttpCachePolicy extends NetObject  {
         java.lang.Object retObjectGetUtcLastModified = null;
         try {
             retObjectGetUtcLastModified = classInstance.Invoke("GetUtcLastModified");
-            JCObject objGetUtcLastModified = (JCObject)retObjectGetUtcLastModified;
-            return new DateTime(objGetUtcLastModified);
+            return new DateTime(retObjectGetUtcLastModified);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUtcLastModified != null ? retObjectGetUtcLastModified.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUtcLastModified != null ? retObjectGetUtcLastModified.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -520,10 +518,9 @@ public class HttpCachePolicy extends NetObject  {
         java.lang.Object retObjectGetMaxAge = null;
         try {
             retObjectGetMaxAge = classInstance.Invoke("GetMaxAge");
-            JCObject objGetMaxAge = (JCObject)retObjectGetMaxAge;
-            return new TimeSpan(objGetMaxAge);
+            return new TimeSpan(retObjectGetMaxAge);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMaxAge != null ? retObjectGetMaxAge.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMaxAge != null ? retObjectGetMaxAge.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -542,10 +539,9 @@ public class HttpCachePolicy extends NetObject  {
         java.lang.Object retObjectGetProxyMaxAge = null;
         try {
             retObjectGetProxyMaxAge = classInstance.Invoke("GetProxyMaxAge");
-            JCObject objGetProxyMaxAge = (JCObject)retObjectGetProxyMaxAge;
-            return new TimeSpan(objGetProxyMaxAge);
+            return new TimeSpan(retObjectGetProxyMaxAge);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetProxyMaxAge != null ? retObjectGetProxyMaxAge.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetProxyMaxAge != null ? retObjectGetProxyMaxAge.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -564,10 +560,9 @@ public class HttpCachePolicy extends NetObject  {
         java.lang.Object retObjectGetCacheability = null;
         try {
             retObjectGetCacheability = classInstance.Invoke("GetCacheability");
-            JCObject objGetCacheability = (JCObject)retObjectGetCacheability;
-            return new HttpCacheability(objGetCacheability);
+            return new HttpCacheability(retObjectGetCacheability);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCacheability != null ? retObjectGetCacheability.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCacheability != null ? retObjectGetCacheability.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -586,10 +581,9 @@ public class HttpCachePolicy extends NetObject  {
         java.lang.Object retObjectGetRevalidation = null;
         try {
             retObjectGetRevalidation = classInstance.Invoke("GetRevalidation");
-            JCObject objGetRevalidation = (JCObject)retObjectGetRevalidation;
-            return new HttpCacheRevalidation(objGetRevalidation);
+            return new HttpCacheRevalidation(retObjectGetRevalidation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRevalidation != null ? retObjectGetRevalidation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRevalidation != null ? retObjectGetRevalidation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1012,10 +1006,9 @@ public class HttpCachePolicy extends NetObject  {
         java.lang.Object retObjectUtcTimestampCreated = null;
         try {
             retObjectUtcTimestampCreated = classInstance.Get("UtcTimestampCreated");
-            JCObject val = (JCObject)retObjectUtcTimestampCreated;
-            return new DateTime(val);
+            return new DateTime(retObjectUtcTimestampCreated);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUtcTimestampCreated != null ? retObjectUtcTimestampCreated.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUtcTimestampCreated != null ? retObjectUtcTimestampCreated.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1051,10 +1044,9 @@ public class HttpCachePolicy extends NetObject  {
         java.lang.Object retObjectVaryByContentEncodings = null;
         try {
             retObjectVaryByContentEncodings = classInstance.Get("VaryByContentEncodings");
-            JCObject val = (JCObject)retObjectVaryByContentEncodings;
-            return new HttpCacheVaryByContentEncodings(val);
+            return new HttpCacheVaryByContentEncodings(retObjectVaryByContentEncodings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVaryByContentEncodings != null ? retObjectVaryByContentEncodings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVaryByContentEncodings != null ? retObjectVaryByContentEncodings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1073,10 +1065,9 @@ public class HttpCachePolicy extends NetObject  {
         java.lang.Object retObjectVaryByHeaders = null;
         try {
             retObjectVaryByHeaders = classInstance.Get("VaryByHeaders");
-            JCObject val = (JCObject)retObjectVaryByHeaders;
-            return new HttpCacheVaryByHeaders(val);
+            return new HttpCacheVaryByHeaders(retObjectVaryByHeaders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVaryByHeaders != null ? retObjectVaryByHeaders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVaryByHeaders != null ? retObjectVaryByHeaders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1095,10 +1086,9 @@ public class HttpCachePolicy extends NetObject  {
         java.lang.Object retObjectVaryByParams = null;
         try {
             retObjectVaryByParams = classInstance.Get("VaryByParams");
-            JCObject val = (JCObject)retObjectVaryByParams;
-            return new HttpCacheVaryByParams(val);
+            return new HttpCacheVaryByParams(retObjectVaryByParams);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVaryByParams != null ? retObjectVaryByParams.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVaryByParams != null ? retObjectVaryByParams.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

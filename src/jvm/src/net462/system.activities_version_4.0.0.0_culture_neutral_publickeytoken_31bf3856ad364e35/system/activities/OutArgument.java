@@ -182,10 +182,9 @@ public class OutArgument extends system.activities.Argument  {
         java.lang.Object retObjectCreateReference = null;
         try {
             retObjectCreateReference = classType.Invoke("CreateReference", argumentToReference == null ? null : argumentToReference.getJCOInstance(), referencedArgumentName);
-            JCObject objCreateReference = (JCObject)retObjectCreateReference;
-            return new OutArgument(objCreateReference);
+            return new OutArgument(retObjectCreateReference);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateReference != null ? retObjectCreateReference.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateReference != null ? retObjectCreateReference.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +215,9 @@ public class OutArgument extends system.activities.Argument  {
         java.lang.Object retObjectCreateReference = null;
         try {
             retObjectCreateReference = classType.Invoke("CreateReference", argumentToReference == null ? null : argumentToReference.getJCOInstance(), referencedArgumentName);
-            JCObject objCreateReference = (JCObject)retObjectCreateReference;
-            return new OutArgument(objCreateReference);
+            return new OutArgument(retObjectCreateReference);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateReference != null ? retObjectCreateReference.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateReference != null ? retObjectCreateReference.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

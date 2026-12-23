@@ -280,10 +280,9 @@ public class TypeName extends NetObject  {
         java.lang.Object retObjectGetGenericArguments = null;
         try {
             retObjectGetGenericArguments = classInstance.Invoke("GetGenericArguments");
-            JCObject objGetGenericArguments = (JCObject)retObjectGetGenericArguments;
-            return new ImmutableArray_1(objGetGenericArguments);
+            return new ImmutableArray_1(retObjectGetGenericArguments);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetGenericArguments != null ? retObjectGetGenericArguments.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetGenericArguments != null ? retObjectGetGenericArguments.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -310,10 +309,9 @@ public class TypeName extends NetObject  {
         java.lang.Object retObjectGetElementType = null;
         try {
             retObjectGetElementType = classInstance.Invoke("GetElementType");
-            JCObject objGetElementType = (JCObject)retObjectGetElementType;
-            return new TypeName(objGetElementType);
+            return new TypeName(retObjectGetElementType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetElementType != null ? retObjectGetElementType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetElementType != null ? retObjectGetElementType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -340,10 +338,9 @@ public class TypeName extends NetObject  {
         java.lang.Object retObjectGetGenericTypeDefinition = null;
         try {
             retObjectGetGenericTypeDefinition = classInstance.Invoke("GetGenericTypeDefinition");
-            JCObject objGetGenericTypeDefinition = (JCObject)retObjectGetGenericTypeDefinition;
-            return new TypeName(objGetGenericTypeDefinition);
+            return new TypeName(retObjectGetGenericTypeDefinition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetGenericTypeDefinition != null ? retObjectGetGenericTypeDefinition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetGenericTypeDefinition != null ? retObjectGetGenericTypeDefinition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -372,10 +369,9 @@ public class TypeName extends NetObject  {
         java.lang.Object retObjectMakeArrayTypeName = null;
         try {
             retObjectMakeArrayTypeName = classInstance.Invoke("MakeArrayTypeName", rank);
-            JCObject objMakeArrayTypeName = (JCObject)retObjectMakeArrayTypeName;
-            return new TypeName(objMakeArrayTypeName);
+            return new TypeName(retObjectMakeArrayTypeName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMakeArrayTypeName != null ? retObjectMakeArrayTypeName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMakeArrayTypeName != null ? retObjectMakeArrayTypeName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -394,10 +390,9 @@ public class TypeName extends NetObject  {
         java.lang.Object retObjectMakeByRefTypeName = null;
         try {
             retObjectMakeByRefTypeName = classInstance.Invoke("MakeByRefTypeName");
-            JCObject objMakeByRefTypeName = (JCObject)retObjectMakeByRefTypeName;
-            return new TypeName(objMakeByRefTypeName);
+            return new TypeName(retObjectMakeByRefTypeName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMakeByRefTypeName != null ? retObjectMakeByRefTypeName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMakeByRefTypeName != null ? retObjectMakeByRefTypeName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -424,10 +419,9 @@ public class TypeName extends NetObject  {
         java.lang.Object retObjectMakeGenericTypeName = null;
         try {
             retObjectMakeGenericTypeName = classInstance.Invoke("MakeGenericTypeName", typeArguments == null ? null : typeArguments.getJCOInstance());
-            JCObject objMakeGenericTypeName = (JCObject)retObjectMakeGenericTypeName;
-            return new TypeName(objMakeGenericTypeName);
+            return new TypeName(retObjectMakeGenericTypeName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMakeGenericTypeName != null ? retObjectMakeGenericTypeName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMakeGenericTypeName != null ? retObjectMakeGenericTypeName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -446,10 +440,9 @@ public class TypeName extends NetObject  {
         java.lang.Object retObjectMakePointerTypeName = null;
         try {
             retObjectMakePointerTypeName = classInstance.Invoke("MakePointerTypeName");
-            JCObject objMakePointerTypeName = (JCObject)retObjectMakePointerTypeName;
-            return new TypeName(objMakePointerTypeName);
+            return new TypeName(retObjectMakePointerTypeName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMakePointerTypeName != null ? retObjectMakePointerTypeName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMakePointerTypeName != null ? retObjectMakePointerTypeName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -468,10 +461,9 @@ public class TypeName extends NetObject  {
         java.lang.Object retObjectMakeSZArrayTypeName = null;
         try {
             retObjectMakeSZArrayTypeName = classInstance.Invoke("MakeSZArrayTypeName");
-            JCObject objMakeSZArrayTypeName = (JCObject)retObjectMakeSZArrayTypeName;
-            return new TypeName(objMakeSZArrayTypeName);
+            return new TypeName(retObjectMakeSZArrayTypeName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMakeSZArrayTypeName != null ? retObjectMakeSZArrayTypeName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMakeSZArrayTypeName != null ? retObjectMakeSZArrayTypeName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -498,10 +490,9 @@ public class TypeName extends NetObject  {
         java.lang.Object retObjectWithAssemblyName = null;
         try {
             retObjectWithAssemblyName = classInstance.Invoke("WithAssemblyName", assemblyName == null ? null : assemblyName.getJCOInstance());
-            JCObject objWithAssemblyName = (JCObject)retObjectWithAssemblyName;
-            return new TypeName(objWithAssemblyName);
+            return new TypeName(retObjectWithAssemblyName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWithAssemblyName != null ? retObjectWithAssemblyName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWithAssemblyName != null ? retObjectWithAssemblyName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -724,10 +715,9 @@ public class TypeName extends NetObject  {
         java.lang.Object retObjectAssemblyName = null;
         try {
             retObjectAssemblyName = classInstance.Get("AssemblyName");
-            JCObject val = (JCObject)retObjectAssemblyName;
-            return new AssemblyNameInfo(val);
+            return new AssemblyNameInfo(retObjectAssemblyName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAssemblyName != null ? retObjectAssemblyName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAssemblyName != null ? retObjectAssemblyName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -754,10 +744,9 @@ public class TypeName extends NetObject  {
         java.lang.Object retObjectDeclaringType = null;
         try {
             retObjectDeclaringType = classInstance.Get("DeclaringType");
-            JCObject val = (JCObject)retObjectDeclaringType;
-            return new TypeName(val);
+            return new TypeName(retObjectDeclaringType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeclaringType != null ? retObjectDeclaringType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeclaringType != null ? retObjectDeclaringType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

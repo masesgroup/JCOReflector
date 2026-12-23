@@ -203,10 +203,9 @@ public class SqlCredential extends NetObject  {
         java.lang.Object retObjectPassword = null;
         try {
             retObjectPassword = classInstance.Get("Password");
-            JCObject val = (JCObject)retObjectPassword;
-            return new SecureString(val);
+            return new SecureString(retObjectPassword);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPassword != null ? retObjectPassword.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPassword != null ? retObjectPassword.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

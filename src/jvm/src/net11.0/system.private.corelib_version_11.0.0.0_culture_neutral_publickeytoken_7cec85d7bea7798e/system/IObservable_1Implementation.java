@@ -161,10 +161,9 @@ public class IObservable_1Implementation<T extends IJCOBridgeReflected> extends 
         java.lang.Object retObjectSubscribe = null;
         try {
             retObjectSubscribe = classInstance.Invoke("Subscribe", observer == null ? null : observer.getJCOInstance());
-            JCObject objSubscribe = (JCObject)retObjectSubscribe;
-            return new IDisposableImplementation(objSubscribe);
+            return new IDisposableImplementation(retObjectSubscribe);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubscribe != null ? retObjectSubscribe.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubscribe != null ? retObjectSubscribe.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

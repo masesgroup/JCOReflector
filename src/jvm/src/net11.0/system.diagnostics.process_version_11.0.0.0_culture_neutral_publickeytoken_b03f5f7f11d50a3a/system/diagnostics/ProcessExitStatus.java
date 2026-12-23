@@ -262,10 +262,9 @@ public class ProcessExitStatus extends NetObject  {
         java.lang.Object retObjectSignal = null;
         try {
             retObjectSignal = classInstance.Get("Signal");
-            JCObject val = (JCObject)retObjectSignal;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectSignal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSignal != null ? retObjectSignal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSignal != null ? retObjectSignal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

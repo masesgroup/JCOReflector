@@ -171,10 +171,9 @@ public class RelationshipEndMember extends system.data.metadata.edm.EdmMember  {
         java.lang.Object retObjectGetEntityType = null;
         try {
             retObjectGetEntityType = classInstance.Invoke("GetEntityType");
-            JCObject objGetEntityType = (JCObject)retObjectGetEntityType;
-            return new EntityType(objGetEntityType);
+            return new EntityType(retObjectGetEntityType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEntityType != null ? retObjectGetEntityType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEntityType != null ? retObjectGetEntityType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -197,10 +196,9 @@ public class RelationshipEndMember extends system.data.metadata.edm.EdmMember  {
         java.lang.Object retObjectDeleteBehavior = null;
         try {
             retObjectDeleteBehavior = classInstance.Get("DeleteBehavior");
-            JCObject val = (JCObject)retObjectDeleteBehavior;
-            return new OperationAction(val);
+            return new OperationAction(retObjectDeleteBehavior);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeleteBehavior != null ? retObjectDeleteBehavior.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeleteBehavior != null ? retObjectDeleteBehavior.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -242,10 +240,9 @@ public class RelationshipEndMember extends system.data.metadata.edm.EdmMember  {
         java.lang.Object retObjectRelationshipMultiplicity = null;
         try {
             retObjectRelationshipMultiplicity = classInstance.Get("RelationshipMultiplicity");
-            JCObject val = (JCObject)retObjectRelationshipMultiplicity;
-            return new RelationshipMultiplicity(val);
+            return new RelationshipMultiplicity(retObjectRelationshipMultiplicity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRelationshipMultiplicity != null ? retObjectRelationshipMultiplicity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRelationshipMultiplicity != null ? retObjectRelationshipMultiplicity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

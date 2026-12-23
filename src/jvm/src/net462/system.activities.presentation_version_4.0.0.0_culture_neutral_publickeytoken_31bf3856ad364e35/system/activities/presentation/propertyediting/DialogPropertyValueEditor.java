@@ -226,10 +226,9 @@ public class DialogPropertyValueEditor extends system.activities.presentation.pr
         java.lang.Object retObjectDialogEditorTemplate = null;
         try {
             retObjectDialogEditorTemplate = classInstance.Get("DialogEditorTemplate");
-            JCObject val = (JCObject)retObjectDialogEditorTemplate;
-            return new DataTemplate(val);
+            return new DataTemplate(retObjectDialogEditorTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDialogEditorTemplate != null ? retObjectDialogEditorTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDialogEditorTemplate != null ? retObjectDialogEditorTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

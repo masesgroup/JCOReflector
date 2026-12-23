@@ -183,10 +183,9 @@ public class SectionInformation extends NetObject  {
         java.lang.Object retObjectGetParentSection = null;
         try {
             retObjectGetParentSection = classInstance.Invoke("GetParentSection");
-            JCObject objGetParentSection = (JCObject)retObjectGetParentSection;
-            return new ConfigurationSection(objGetParentSection);
+            return new ConfigurationSection(retObjectGetParentSection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetParentSection != null ? retObjectGetParentSection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetParentSection != null ? retObjectGetParentSection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -802,10 +801,9 @@ public class SectionInformation extends NetObject  {
         java.lang.Object retObjectAllowDefinition = null;
         try {
             retObjectAllowDefinition = classInstance.Get("AllowDefinition");
-            JCObject val = (JCObject)retObjectAllowDefinition;
-            return new ConfigurationAllowDefinition(val);
+            return new ConfigurationAllowDefinition(retObjectAllowDefinition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAllowDefinition != null ? retObjectAllowDefinition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAllowDefinition != null ? retObjectAllowDefinition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -852,10 +850,9 @@ public class SectionInformation extends NetObject  {
         java.lang.Object retObjectAllowExeDefinition = null;
         try {
             retObjectAllowExeDefinition = classInstance.Get("AllowExeDefinition");
-            JCObject val = (JCObject)retObjectAllowExeDefinition;
-            return new ConfigurationAllowExeDefinition(val);
+            return new ConfigurationAllowExeDefinition(retObjectAllowExeDefinition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAllowExeDefinition != null ? retObjectAllowExeDefinition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAllowExeDefinition != null ? retObjectAllowExeDefinition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -902,10 +899,9 @@ public class SectionInformation extends NetObject  {
         java.lang.Object retObjectOverrideMode = null;
         try {
             retObjectOverrideMode = classInstance.Get("OverrideMode");
-            JCObject val = (JCObject)retObjectOverrideMode;
-            return new OverrideMode(val);
+            return new OverrideMode(retObjectOverrideMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOverrideMode != null ? retObjectOverrideMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOverrideMode != null ? retObjectOverrideMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -948,10 +944,9 @@ public class SectionInformation extends NetObject  {
         java.lang.Object retObjectOverrideModeDefault = null;
         try {
             retObjectOverrideModeDefault = classInstance.Get("OverrideModeDefault");
-            JCObject val = (JCObject)retObjectOverrideModeDefault;
-            return new OverrideMode(val);
+            return new OverrideMode(retObjectOverrideModeDefault);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOverrideModeDefault != null ? retObjectOverrideModeDefault.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOverrideModeDefault != null ? retObjectOverrideModeDefault.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -998,10 +993,9 @@ public class SectionInformation extends NetObject  {
         java.lang.Object retObjectOverrideModeEffective = null;
         try {
             retObjectOverrideModeEffective = classInstance.Get("OverrideModeEffective");
-            JCObject val = (JCObject)retObjectOverrideModeEffective;
-            return new OverrideMode(val);
+            return new OverrideMode(retObjectOverrideModeEffective);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOverrideModeEffective != null ? retObjectOverrideModeEffective.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOverrideModeEffective != null ? retObjectOverrideModeEffective.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1031,10 +1025,9 @@ public class SectionInformation extends NetObject  {
         java.lang.Object retObjectProtectionProvider = null;
         try {
             retObjectProtectionProvider = classInstance.Get("ProtectionProvider");
-            JCObject val = (JCObject)retObjectProtectionProvider;
-            return new ProtectedConfigurationProvider(val);
+            return new ProtectedConfigurationProvider(retObjectProtectionProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProtectionProvider != null ? retObjectProtectionProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProtectionProvider != null ? retObjectProtectionProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

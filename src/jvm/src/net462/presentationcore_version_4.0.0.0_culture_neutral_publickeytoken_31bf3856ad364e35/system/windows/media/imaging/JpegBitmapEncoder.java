@@ -347,10 +347,9 @@ public class JpegBitmapEncoder extends system.windows.media.imaging.BitmapEncode
         java.lang.Object retObjectRotation = null;
         try {
             retObjectRotation = classInstance.Get("Rotation");
-            JCObject val = (JCObject)retObjectRotation;
-            return new Rotation(val);
+            return new Rotation(retObjectRotation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRotation != null ? retObjectRotation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRotation != null ? retObjectRotation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

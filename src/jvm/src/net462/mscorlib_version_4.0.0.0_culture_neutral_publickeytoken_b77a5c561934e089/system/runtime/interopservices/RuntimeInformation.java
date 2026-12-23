@@ -204,10 +204,9 @@ public class RuntimeInformation extends NetObject  {
         java.lang.Object retObjectOSArchitecture = null;
         try {
             retObjectOSArchitecture = classType.Get("OSArchitecture");
-            JCObject val = (JCObject)retObjectOSArchitecture;
-            return new Architecture(val);
+            return new Architecture(retObjectOSArchitecture);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOSArchitecture != null ? retObjectOSArchitecture.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOSArchitecture != null ? retObjectOSArchitecture.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -228,10 +227,9 @@ public class RuntimeInformation extends NetObject  {
         java.lang.Object retObjectProcessArchitecture = null;
         try {
             retObjectProcessArchitecture = classType.Get("ProcessArchitecture");
-            JCObject val = (JCObject)retObjectProcessArchitecture;
-            return new Architecture(val);
+            return new Architecture(retObjectProcessArchitecture);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProcessArchitecture != null ? retObjectProcessArchitecture.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProcessArchitecture != null ? retObjectProcessArchitecture.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

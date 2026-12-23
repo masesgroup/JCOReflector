@@ -209,10 +209,9 @@ public class EntityDescriptor extends system.identitymodel.metadata.MetadataBase
         java.lang.Object retObjectContacts = null;
         try {
             retObjectContacts = classInstance.Get("Contacts");
-            JCObject val = (JCObject)retObjectContacts;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectContacts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContacts != null ? retObjectContacts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContacts != null ? retObjectContacts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -231,10 +230,9 @@ public class EntityDescriptor extends system.identitymodel.metadata.MetadataBase
         java.lang.Object retObjectRoleDescriptors = null;
         try {
             retObjectRoleDescriptors = classInstance.Get("RoleDescriptors");
-            JCObject val = (JCObject)retObjectRoleDescriptors;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectRoleDescriptors);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRoleDescriptors != null ? retObjectRoleDescriptors.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRoleDescriptors != null ? retObjectRoleDescriptors.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -253,10 +251,9 @@ public class EntityDescriptor extends system.identitymodel.metadata.MetadataBase
         java.lang.Object retObjectEntityId = null;
         try {
             retObjectEntityId = classInstance.Get("EntityId");
-            JCObject val = (JCObject)retObjectEntityId;
-            return new EntityId(val);
+            return new EntityId(retObjectEntityId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEntityId != null ? retObjectEntityId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEntityId != null ? retObjectEntityId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -292,10 +289,9 @@ public class EntityDescriptor extends system.identitymodel.metadata.MetadataBase
         java.lang.Object retObjectOrganization = null;
         try {
             retObjectOrganization = classInstance.Get("Organization");
-            JCObject val = (JCObject)retObjectOrganization;
-            return new Organization(val);
+            return new Organization(retObjectOrganization);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOrganization != null ? retObjectOrganization.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrganization != null ? retObjectOrganization.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

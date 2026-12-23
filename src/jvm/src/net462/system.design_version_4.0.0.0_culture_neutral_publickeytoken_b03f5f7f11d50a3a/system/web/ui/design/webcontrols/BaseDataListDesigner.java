@@ -189,10 +189,9 @@ public class BaseDataListDesigner extends system.web.ui.design.TemplatedControlD
         java.lang.Object retObjectGetResolvedSelectedDataSource = null;
         try {
             retObjectGetResolvedSelectedDataSource = classInstance.Invoke("GetResolvedSelectedDataSource");
-            JCObject objGetResolvedSelectedDataSource = (JCObject)retObjectGetResolvedSelectedDataSource;
-            return new IEnumerableImplementation(objGetResolvedSelectedDataSource);
+            return new IEnumerableImplementation(retObjectGetResolvedSelectedDataSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetResolvedSelectedDataSource != null ? retObjectGetResolvedSelectedDataSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetResolvedSelectedDataSource != null ? retObjectGetResolvedSelectedDataSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -224,10 +223,9 @@ public class BaseDataListDesigner extends system.web.ui.design.TemplatedControlD
         java.lang.Object retObjectGetTemplateContainerDataSource = null;
         try {
             retObjectGetTemplateContainerDataSource = classInstance.Invoke("GetTemplateContainerDataSource", templateName);
-            JCObject objGetTemplateContainerDataSource = (JCObject)retObjectGetTemplateContainerDataSource;
-            return new IEnumerableImplementation(objGetTemplateContainerDataSource);
+            return new IEnumerableImplementation(retObjectGetTemplateContainerDataSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTemplateContainerDataSource != null ? retObjectGetTemplateContainerDataSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTemplateContainerDataSource != null ? retObjectGetTemplateContainerDataSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -254,10 +252,9 @@ public class BaseDataListDesigner extends system.web.ui.design.TemplatedControlD
         java.lang.Object retObjectGetSelectedDataSource = null;
         try {
             retObjectGetSelectedDataSource = classInstance.Invoke("GetSelectedDataSource");
-            JCObject objGetSelectedDataSource = (JCObject)retObjectGetSelectedDataSource;
-            return new NetObject(objGetSelectedDataSource);
+            return new NetObject(retObjectGetSelectedDataSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSelectedDataSource != null ? retObjectGetSelectedDataSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSelectedDataSource != null ? retObjectGetSelectedDataSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -612,10 +609,9 @@ public class BaseDataListDesigner extends system.web.ui.design.TemplatedControlD
         java.lang.Object retObjectDesignerView = null;
         try {
             retObjectDesignerView = classInstance.Get("DesignerView");
-            JCObject val = (JCObject)retObjectDesignerView;
-            return new DesignerDataSourceView(val);
+            return new DesignerDataSourceView(retObjectDesignerView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesignerView != null ? retObjectDesignerView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesignerView != null ? retObjectDesignerView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -634,10 +630,9 @@ public class BaseDataListDesigner extends system.web.ui.design.TemplatedControlD
         java.lang.Object retObjectDataSourceDesigner = null;
         try {
             retObjectDataSourceDesigner = classInstance.Get("DataSourceDesigner");
-            JCObject val = (JCObject)retObjectDataSourceDesigner;
-            return new IDataSourceDesignerImplementation(val);
+            return new IDataSourceDesignerImplementation(retObjectDataSourceDesigner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataSourceDesigner != null ? retObjectDataSourceDesigner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataSourceDesigner != null ? retObjectDataSourceDesigner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

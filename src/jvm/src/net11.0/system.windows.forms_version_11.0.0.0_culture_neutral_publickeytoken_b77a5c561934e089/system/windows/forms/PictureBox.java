@@ -607,10 +607,9 @@ public class PictureBox extends system.windows.forms.Control  {
         java.lang.Object retObjectErrorImage = null;
         try {
             retObjectErrorImage = classInstance.Get("ErrorImage");
-            JCObject val = (JCObject)retObjectErrorImage;
-            return new Image(val);
+            return new Image(retObjectErrorImage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectErrorImage != null ? retObjectErrorImage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectErrorImage != null ? retObjectErrorImage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -658,10 +657,9 @@ public class PictureBox extends system.windows.forms.Control  {
         java.lang.Object retObjectImage = null;
         try {
             retObjectImage = classInstance.Get("Image");
-            JCObject val = (JCObject)retObjectImage;
-            return new Image(val);
+            return new Image(retObjectImage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImage != null ? retObjectImage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImage != null ? retObjectImage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -725,10 +723,9 @@ public class PictureBox extends system.windows.forms.Control  {
         java.lang.Object retObjectInitialImage = null;
         try {
             retObjectInitialImage = classInstance.Get("InitialImage");
-            JCObject val = (JCObject)retObjectInitialImage;
-            return new Image(val);
+            return new Image(retObjectInitialImage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInitialImage != null ? retObjectInitialImage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInitialImage != null ? retObjectInitialImage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -836,10 +833,9 @@ public class PictureBox extends system.windows.forms.Control  {
         java.lang.Object retObjectBorderStyle = null;
         try {
             retObjectBorderStyle = classInstance.Get("BorderStyle");
-            JCObject val = (JCObject)retObjectBorderStyle;
-            return new BorderStyle(val);
+            return new BorderStyle(retObjectBorderStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBorderStyle != null ? retObjectBorderStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBorderStyle != null ? retObjectBorderStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -900,10 +896,9 @@ public class PictureBox extends system.windows.forms.Control  {
         java.lang.Object retObjectImeMode = null;
         try {
             retObjectImeMode = classInstance.Get("ImeMode");
-            JCObject val = (JCObject)retObjectImeMode;
-            return new ImeMode(val);
+            return new ImeMode(retObjectImeMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImeMode != null ? retObjectImeMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImeMode != null ? retObjectImeMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -950,10 +945,9 @@ public class PictureBox extends system.windows.forms.Control  {
         java.lang.Object retObjectSizeMode = null;
         try {
             retObjectSizeMode = classInstance.Get("SizeMode");
-            JCObject val = (JCObject)retObjectSizeMode;
-            return new PictureBoxSizeMode(val);
+            return new PictureBoxSizeMode(retObjectSizeMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSizeMode != null ? retObjectSizeMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSizeMode != null ? retObjectSizeMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

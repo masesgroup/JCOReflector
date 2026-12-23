@@ -158,10 +158,9 @@ public class IFileReaderServiceImplementation extends NetObject implements IFile
         java.lang.Object retObjectOpenFileFromSource = null;
         try {
             retObjectOpenFileFromSource = classInstance.Invoke("OpenFileFromSource", relativePath);
-            JCObject objOpenFileFromSource = (JCObject)retObjectOpenFileFromSource;
-            return new Stream(objOpenFileFromSource);
+            return new Stream(retObjectOpenFileFromSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenFileFromSource != null ? retObjectOpenFileFromSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenFileFromSource != null ? retObjectOpenFileFromSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

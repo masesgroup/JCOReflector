@@ -171,10 +171,9 @@ public class IXpsFixedPageReaderImplementation extends NetObject implements IXps
         java.lang.Object retObjectGetColorContext = null;
         try {
             retObjectGetColorContext = classInstance.Invoke("GetColorContext", uri == null ? null : uri.getJCOInstance());
-            JCObject objGetColorContext = (JCObject)retObjectGetColorContext;
-            return new XpsColorContext(objGetColorContext);
+            return new XpsColorContext(retObjectGetColorContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetColorContext != null ? retObjectGetColorContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetColorContext != null ? retObjectGetColorContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -194,10 +193,9 @@ public class IXpsFixedPageReaderImplementation extends NetObject implements IXps
         java.lang.Object retObjectGetFont = null;
         try {
             retObjectGetFont = classInstance.Invoke("GetFont", uri == null ? null : uri.getJCOInstance());
-            JCObject objGetFont = (JCObject)retObjectGetFont;
-            return new XpsFont(objGetFont);
+            return new XpsFont(retObjectGetFont);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFont != null ? retObjectGetFont.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFont != null ? retObjectGetFont.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -217,10 +215,9 @@ public class IXpsFixedPageReaderImplementation extends NetObject implements IXps
         java.lang.Object retObjectGetImage = null;
         try {
             retObjectGetImage = classInstance.Invoke("GetImage", uri == null ? null : uri.getJCOInstance());
-            JCObject objGetImage = (JCObject)retObjectGetImage;
-            return new XpsImage(objGetImage);
+            return new XpsImage(retObjectGetImage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetImage != null ? retObjectGetImage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetImage != null ? retObjectGetImage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -240,10 +237,9 @@ public class IXpsFixedPageReaderImplementation extends NetObject implements IXps
         java.lang.Object retObjectGetResource = null;
         try {
             retObjectGetResource = classInstance.Invoke("GetResource", resourceUri == null ? null : resourceUri.getJCOInstance());
-            JCObject objGetResource = (JCObject)retObjectGetResource;
-            return new XpsResource(objGetResource);
+            return new XpsResource(retObjectGetResource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetResource != null ? retObjectGetResource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetResource != null ? retObjectGetResource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -263,10 +259,9 @@ public class IXpsFixedPageReaderImplementation extends NetObject implements IXps
         java.lang.Object retObjectGetResourceDictionary = null;
         try {
             retObjectGetResourceDictionary = classInstance.Invoke("GetResourceDictionary", uri == null ? null : uri.getJCOInstance());
-            JCObject objGetResourceDictionary = (JCObject)retObjectGetResourceDictionary;
-            return new XpsResourceDictionary(objGetResourceDictionary);
+            return new XpsResourceDictionary(retObjectGetResourceDictionary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetResourceDictionary != null ? retObjectGetResourceDictionary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetResourceDictionary != null ? retObjectGetResourceDictionary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -285,10 +280,9 @@ public class IXpsFixedPageReaderImplementation extends NetObject implements IXps
         java.lang.Object retObjectAddStoryFragment = null;
         try {
             retObjectAddStoryFragment = classInstance.Invoke("AddStoryFragment");
-            JCObject objAddStoryFragment = (JCObject)retObjectAddStoryFragment;
-            return new XpsStructure(objAddStoryFragment);
+            return new XpsStructure(retObjectAddStoryFragment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddStoryFragment != null ? retObjectAddStoryFragment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddStoryFragment != null ? retObjectAddStoryFragment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -358,10 +352,9 @@ public class IXpsFixedPageReaderImplementation extends NetObject implements IXps
         java.lang.Object retObjectColorContexts = null;
         try {
             retObjectColorContexts = classInstance.Get("ColorContexts");
-            JCObject val = (JCObject)retObjectColorContexts;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectColorContexts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColorContexts != null ? retObjectColorContexts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColorContexts != null ? retObjectColorContexts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -380,10 +373,9 @@ public class IXpsFixedPageReaderImplementation extends NetObject implements IXps
         java.lang.Object retObjectFonts = null;
         try {
             retObjectFonts = classInstance.Get("Fonts");
-            JCObject val = (JCObject)retObjectFonts;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectFonts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFonts != null ? retObjectFonts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFonts != null ? retObjectFonts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -402,10 +394,9 @@ public class IXpsFixedPageReaderImplementation extends NetObject implements IXps
         java.lang.Object retObjectImages = null;
         try {
             retObjectImages = classInstance.Get("Images");
-            JCObject val = (JCObject)retObjectImages;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectImages);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImages != null ? retObjectImages.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImages != null ? retObjectImages.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -424,10 +415,9 @@ public class IXpsFixedPageReaderImplementation extends NetObject implements IXps
         java.lang.Object retObjectResourceDictionaries = null;
         try {
             retObjectResourceDictionaries = classInstance.Get("ResourceDictionaries");
-            JCObject val = (JCObject)retObjectResourceDictionaries;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectResourceDictionaries);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResourceDictionaries != null ? retObjectResourceDictionaries.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResourceDictionaries != null ? retObjectResourceDictionaries.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -446,10 +436,9 @@ public class IXpsFixedPageReaderImplementation extends NetObject implements IXps
         java.lang.Object retObjectPrintTicket = null;
         try {
             retObjectPrintTicket = classInstance.Get("PrintTicket");
-            JCObject val = (JCObject)retObjectPrintTicket;
-            return new PrintTicket(val);
+            return new PrintTicket(retObjectPrintTicket);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrintTicket != null ? retObjectPrintTicket.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrintTicket != null ? retObjectPrintTicket.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -468,10 +457,9 @@ public class IXpsFixedPageReaderImplementation extends NetObject implements IXps
         java.lang.Object retObjectUri = null;
         try {
             retObjectUri = classInstance.Get("Uri");
-            JCObject val = (JCObject)retObjectUri;
-            return new Uri(val);
+            return new Uri(retObjectUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUri != null ? retObjectUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUri != null ? retObjectUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -490,10 +478,9 @@ public class IXpsFixedPageReaderImplementation extends NetObject implements IXps
         java.lang.Object retObjectStoryFragment = null;
         try {
             retObjectStoryFragment = classInstance.Get("StoryFragment");
-            JCObject val = (JCObject)retObjectStoryFragment;
-            return new XpsStructure(val);
+            return new XpsStructure(retObjectStoryFragment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStoryFragment != null ? retObjectStoryFragment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStoryFragment != null ? retObjectStoryFragment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -512,10 +499,9 @@ public class IXpsFixedPageReaderImplementation extends NetObject implements IXps
         java.lang.Object retObjectThumbnail = null;
         try {
             retObjectThumbnail = classInstance.Get("Thumbnail");
-            JCObject val = (JCObject)retObjectThumbnail;
-            return new XpsThumbnail(val);
+            return new XpsThumbnail(retObjectThumbnail);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectThumbnail != null ? retObjectThumbnail.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThumbnail != null ? retObjectThumbnail.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -534,10 +520,9 @@ public class IXpsFixedPageReaderImplementation extends NetObject implements IXps
         java.lang.Object retObjectXmlReader = null;
         try {
             retObjectXmlReader = classInstance.Get("XmlReader");
-            JCObject val = (JCObject)retObjectXmlReader;
-            return new XmlReader(val);
+            return new XmlReader(retObjectXmlReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXmlReader != null ? retObjectXmlReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXmlReader != null ? retObjectXmlReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

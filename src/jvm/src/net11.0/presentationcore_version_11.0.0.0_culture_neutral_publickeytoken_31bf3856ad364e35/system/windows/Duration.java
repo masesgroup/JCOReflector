@@ -299,10 +299,9 @@ public class Duration extends system.ValueType  {
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", duration == null ? null : duration.getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new Duration(objAdd);
+            return new Duration(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -322,10 +321,9 @@ public class Duration extends system.ValueType  {
         java.lang.Object retObjectPlus = null;
         try {
             retObjectPlus = classType.Invoke("Plus", duration == null ? null : duration.getJCOInstance());
-            JCObject objPlus = (JCObject)retObjectPlus;
-            return new Duration(objPlus);
+            return new Duration(retObjectPlus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPlus != null ? retObjectPlus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPlus != null ? retObjectPlus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -352,10 +350,9 @@ public class Duration extends system.ValueType  {
         java.lang.Object retObjectSubtract = null;
         try {
             retObjectSubtract = classInstance.Invoke("Subtract", duration == null ? null : duration.getJCOInstance());
-            JCObject objSubtract = (JCObject)retObjectSubtract;
-            return new Duration(objSubtract);
+            return new Duration(retObjectSubtract);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubtract != null ? retObjectSubtract.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubtract != null ? retObjectSubtract.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -407,10 +404,9 @@ public class Duration extends system.ValueType  {
         java.lang.Object retObjectTimeSpan = null;
         try {
             retObjectTimeSpan = classInstance.Get("TimeSpan");
-            JCObject val = (JCObject)retObjectTimeSpan;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectTimeSpan);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTimeSpan != null ? retObjectTimeSpan.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTimeSpan != null ? retObjectTimeSpan.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -429,10 +425,9 @@ public class Duration extends system.ValueType  {
         java.lang.Object retObjectAutomatic = null;
         try {
             retObjectAutomatic = classType.Get("Automatic");
-            JCObject val = (JCObject)retObjectAutomatic;
-            return new Duration(val);
+            return new Duration(retObjectAutomatic);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutomatic != null ? retObjectAutomatic.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutomatic != null ? retObjectAutomatic.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -451,10 +446,9 @@ public class Duration extends system.ValueType  {
         java.lang.Object retObjectForever = null;
         try {
             retObjectForever = classType.Get("Forever");
-            JCObject val = (JCObject)retObjectForever;
-            return new Duration(val);
+            return new Duration(retObjectForever);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForever != null ? retObjectForever.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForever != null ? retObjectForever.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

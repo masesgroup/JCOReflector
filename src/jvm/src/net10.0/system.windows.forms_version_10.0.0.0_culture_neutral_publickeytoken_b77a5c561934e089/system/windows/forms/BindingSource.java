@@ -556,10 +556,9 @@ public class BindingSource extends system.componentmodel.Component  {
         java.lang.Object retObjectGetItemProperties = null;
         try {
             retObjectGetItemProperties = classInstance.Invoke("GetItemProperties", (java.lang.Object)toObjectFromArray(listAccessors));
-            JCObject objGetItemProperties = (JCObject)retObjectGetItemProperties;
-            return new PropertyDescriptorCollection(objGetItemProperties);
+            return new PropertyDescriptorCollection(retObjectGetItemProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetItemProperties != null ? retObjectGetItemProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetItemProperties != null ? retObjectGetItemProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -586,10 +585,9 @@ public class BindingSource extends system.componentmodel.Component  {
         java.lang.Object retObjectAddNew = null;
         try {
             retObjectAddNew = classInstance.Invoke("AddNew");
-            JCObject objAddNew = (JCObject)retObjectAddNew;
-            return new NetObject(objAddNew);
+            return new NetObject(retObjectAddNew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddNew != null ? retObjectAddNew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddNew != null ? retObjectAddNew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -658,10 +656,9 @@ public class BindingSource extends system.componentmodel.Component  {
         java.lang.Object retObjectGetRelatedCurrencyManager = null;
         try {
             retObjectGetRelatedCurrencyManager = classInstance.Invoke("GetRelatedCurrencyManager", dataMember);
-            JCObject objGetRelatedCurrencyManager = (JCObject)retObjectGetRelatedCurrencyManager;
-            return new CurrencyManager(objGetRelatedCurrencyManager);
+            return new CurrencyManager(retObjectGetRelatedCurrencyManager);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRelatedCurrencyManager != null ? retObjectGetRelatedCurrencyManager.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRelatedCurrencyManager != null ? retObjectGetRelatedCurrencyManager.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1867,10 +1864,9 @@ public class BindingSource extends system.componentmodel.Component  {
         java.lang.Object retObjectList = null;
         try {
             retObjectList = classInstance.Get("List");
-            JCObject val = (JCObject)retObjectList;
-            return new IListImplementation(val);
+            return new IListImplementation(retObjectList);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectList != null ? retObjectList.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectList != null ? retObjectList.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1900,10 +1896,9 @@ public class BindingSource extends system.componentmodel.Component  {
         java.lang.Object retObjectSortDescriptions = null;
         try {
             retObjectSortDescriptions = classInstance.Get("SortDescriptions");
-            JCObject val = (JCObject)retObjectSortDescriptions;
-            return new ListSortDescriptionCollection(val);
+            return new ListSortDescriptionCollection(retObjectSortDescriptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSortDescriptions != null ? retObjectSortDescriptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSortDescriptions != null ? retObjectSortDescriptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1933,10 +1928,9 @@ public class BindingSource extends system.componentmodel.Component  {
         java.lang.Object retObjectSortDirection = null;
         try {
             retObjectSortDirection = classInstance.Get("SortDirection");
-            JCObject val = (JCObject)retObjectSortDirection;
-            return new ListSortDirection(val);
+            return new ListSortDirection(retObjectSortDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSortDirection != null ? retObjectSortDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSortDirection != null ? retObjectSortDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1966,10 +1960,9 @@ public class BindingSource extends system.componentmodel.Component  {
         java.lang.Object retObjectSortProperty = null;
         try {
             retObjectSortProperty = classInstance.Get("SortProperty");
-            JCObject val = (JCObject)retObjectSortProperty;
-            return new PropertyDescriptor(val);
+            return new PropertyDescriptor(retObjectSortProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSortProperty != null ? retObjectSortProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSortProperty != null ? retObjectSortProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1988,10 +1981,9 @@ public class BindingSource extends system.componentmodel.Component  {
         java.lang.Object retObjectCurrent = null;
         try {
             retObjectCurrent = classInstance.Get("Current");
-            JCObject val = (JCObject)retObjectCurrent;
-            return new NetObject(val);
+            return new NetObject(retObjectCurrent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrent != null ? retObjectCurrent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrent != null ? retObjectCurrent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2010,10 +2002,9 @@ public class BindingSource extends system.componentmodel.Component  {
         java.lang.Object retObjectDataSource = null;
         try {
             retObjectDataSource = classInstance.Get("DataSource");
-            JCObject val = (JCObject)retObjectDataSource;
-            return new NetObject(val);
+            return new NetObject(retObjectDataSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataSource != null ? retObjectDataSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataSource != null ? retObjectDataSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2077,10 +2068,9 @@ public class BindingSource extends system.componentmodel.Component  {
         java.lang.Object retObjectSyncRoot = null;
         try {
             retObjectSyncRoot = classInstance.Get("SyncRoot");
-            JCObject val = (JCObject)retObjectSyncRoot;
-            return new NetObject(val);
+            return new NetObject(retObjectSyncRoot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSyncRoot != null ? retObjectSyncRoot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSyncRoot != null ? retObjectSyncRoot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2245,10 +2235,9 @@ public class BindingSource extends system.componentmodel.Component  {
         java.lang.Object retObjectCurrencyManager = null;
         try {
             retObjectCurrencyManager = classInstance.Get("CurrencyManager");
-            JCObject val = (JCObject)retObjectCurrencyManager;
-            return new CurrencyManager(val);
+            return new CurrencyManager(retObjectCurrencyManager);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrencyManager != null ? retObjectCurrencyManager.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrencyManager != null ? retObjectCurrencyManager.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

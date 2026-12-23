@@ -202,10 +202,9 @@ public class AuthenticationManager extends NetObject  {
         java.lang.Object retObjectAuthenticate = null;
         try {
             retObjectAuthenticate = classType.Invoke("Authenticate", challenge, request == null ? null : request.getJCOInstance(), credentials == null ? null : credentials.getJCOInstance());
-            JCObject objAuthenticate = (JCObject)retObjectAuthenticate;
-            return new Authorization(objAuthenticate);
+            return new Authorization(retObjectAuthenticate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthenticate != null ? retObjectAuthenticate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthenticate != null ? retObjectAuthenticate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -247,10 +246,9 @@ public class AuthenticationManager extends NetObject  {
         java.lang.Object retObjectPreAuthenticate = null;
         try {
             retObjectPreAuthenticate = classType.Invoke("PreAuthenticate", request == null ? null : request.getJCOInstance(), credentials == null ? null : credentials.getJCOInstance());
-            JCObject objPreAuthenticate = (JCObject)retObjectPreAuthenticate;
-            return new Authorization(objPreAuthenticate);
+            return new Authorization(retObjectPreAuthenticate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreAuthenticate != null ? retObjectPreAuthenticate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreAuthenticate != null ? retObjectPreAuthenticate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -408,10 +406,9 @@ public class AuthenticationManager extends NetObject  {
         java.lang.Object retObjectRegisteredModules = null;
         try {
             retObjectRegisteredModules = classType.Get("RegisteredModules");
-            JCObject val = (JCObject)retObjectRegisteredModules;
-            return new IEnumeratorImplementation(val);
+            return new IEnumeratorImplementation(retObjectRegisteredModules);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegisteredModules != null ? retObjectRegisteredModules.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegisteredModules != null ? retObjectRegisteredModules.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -451,10 +448,9 @@ public class AuthenticationManager extends NetObject  {
         java.lang.Object retObjectCustomTargetNameDictionary = null;
         try {
             retObjectCustomTargetNameDictionary = classType.Get("CustomTargetNameDictionary");
-            JCObject val = (JCObject)retObjectCustomTargetNameDictionary;
-            return new StringDictionary(val);
+            return new StringDictionary(retObjectCustomTargetNameDictionary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCustomTargetNameDictionary != null ? retObjectCustomTargetNameDictionary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCustomTargetNameDictionary != null ? retObjectCustomTargetNameDictionary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -494,10 +490,9 @@ public class AuthenticationManager extends NetObject  {
         java.lang.Object retObjectCredentialPolicy = null;
         try {
             retObjectCredentialPolicy = classType.Get("CredentialPolicy");
-            JCObject val = (JCObject)retObjectCredentialPolicy;
-            return new ICredentialPolicyImplementation(val);
+            return new ICredentialPolicyImplementation(retObjectCredentialPolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCredentialPolicy != null ? retObjectCredentialPolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCredentialPolicy != null ? retObjectCredentialPolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

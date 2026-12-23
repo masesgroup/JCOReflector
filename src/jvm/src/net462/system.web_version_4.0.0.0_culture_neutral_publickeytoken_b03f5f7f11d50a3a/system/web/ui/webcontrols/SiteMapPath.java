@@ -579,10 +579,9 @@ public class SiteMapPath extends system.web.ui.webcontrols.CompositeControl  {
         java.lang.Object retObjectProvider = null;
         try {
             retObjectProvider = classInstance.Get("Provider");
-            JCObject val = (JCObject)retObjectProvider;
-            return new SiteMapProvider(val);
+            return new SiteMapProvider(retObjectProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProvider != null ? retObjectProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProvider != null ? retObjectProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -618,10 +617,9 @@ public class SiteMapPath extends system.web.ui.webcontrols.CompositeControl  {
         java.lang.Object retObjectCurrentNodeTemplate = null;
         try {
             retObjectCurrentNodeTemplate = classInstance.Get("CurrentNodeTemplate");
-            JCObject val = (JCObject)retObjectCurrentNodeTemplate;
-            return new ITemplateImplementation(val);
+            return new ITemplateImplementation(retObjectCurrentNodeTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentNodeTemplate != null ? retObjectCurrentNodeTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentNodeTemplate != null ? retObjectCurrentNodeTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -657,10 +655,9 @@ public class SiteMapPath extends system.web.ui.webcontrols.CompositeControl  {
         java.lang.Object retObjectNodeTemplate = null;
         try {
             retObjectNodeTemplate = classInstance.Get("NodeTemplate");
-            JCObject val = (JCObject)retObjectNodeTemplate;
-            return new ITemplateImplementation(val);
+            return new ITemplateImplementation(retObjectNodeTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNodeTemplate != null ? retObjectNodeTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNodeTemplate != null ? retObjectNodeTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -696,10 +693,9 @@ public class SiteMapPath extends system.web.ui.webcontrols.CompositeControl  {
         java.lang.Object retObjectPathSeparatorTemplate = null;
         try {
             retObjectPathSeparatorTemplate = classInstance.Get("PathSeparatorTemplate");
-            JCObject val = (JCObject)retObjectPathSeparatorTemplate;
-            return new ITemplateImplementation(val);
+            return new ITemplateImplementation(retObjectPathSeparatorTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPathSeparatorTemplate != null ? retObjectPathSeparatorTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPathSeparatorTemplate != null ? retObjectPathSeparatorTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -735,10 +731,9 @@ public class SiteMapPath extends system.web.ui.webcontrols.CompositeControl  {
         java.lang.Object retObjectRootNodeTemplate = null;
         try {
             retObjectRootNodeTemplate = classInstance.Get("RootNodeTemplate");
-            JCObject val = (JCObject)retObjectRootNodeTemplate;
-            return new ITemplateImplementation(val);
+            return new ITemplateImplementation(retObjectRootNodeTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRootNodeTemplate != null ? retObjectRootNodeTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRootNodeTemplate != null ? retObjectRootNodeTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -783,10 +778,9 @@ public class SiteMapPath extends system.web.ui.webcontrols.CompositeControl  {
         java.lang.Object retObjectPathDirection = null;
         try {
             retObjectPathDirection = classInstance.Get("PathDirection");
-            JCObject val = (JCObject)retObjectPathDirection;
-            return new PathDirection(val);
+            return new PathDirection(retObjectPathDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPathDirection != null ? retObjectPathDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPathDirection != null ? retObjectPathDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -831,10 +825,9 @@ public class SiteMapPath extends system.web.ui.webcontrols.CompositeControl  {
         java.lang.Object retObjectCurrentNodeStyle = null;
         try {
             retObjectCurrentNodeStyle = classInstance.Get("CurrentNodeStyle");
-            JCObject val = (JCObject)retObjectCurrentNodeStyle;
-            return new Style(val);
+            return new Style(retObjectCurrentNodeStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentNodeStyle != null ? retObjectCurrentNodeStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentNodeStyle != null ? retObjectCurrentNodeStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -854,10 +847,9 @@ public class SiteMapPath extends system.web.ui.webcontrols.CompositeControl  {
         java.lang.Object retObjectNodeStyle = null;
         try {
             retObjectNodeStyle = classInstance.Get("NodeStyle");
-            JCObject val = (JCObject)retObjectNodeStyle;
-            return new Style(val);
+            return new Style(retObjectNodeStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNodeStyle != null ? retObjectNodeStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNodeStyle != null ? retObjectNodeStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -877,10 +869,9 @@ public class SiteMapPath extends system.web.ui.webcontrols.CompositeControl  {
         java.lang.Object retObjectPathSeparatorStyle = null;
         try {
             retObjectPathSeparatorStyle = classInstance.Get("PathSeparatorStyle");
-            JCObject val = (JCObject)retObjectPathSeparatorStyle;
-            return new Style(val);
+            return new Style(retObjectPathSeparatorStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPathSeparatorStyle != null ? retObjectPathSeparatorStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPathSeparatorStyle != null ? retObjectPathSeparatorStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -900,10 +891,9 @@ public class SiteMapPath extends system.web.ui.webcontrols.CompositeControl  {
         java.lang.Object retObjectRootNodeStyle = null;
         try {
             retObjectRootNodeStyle = classInstance.Get("RootNodeStyle");
-            JCObject val = (JCObject)retObjectRootNodeStyle;
-            return new Style(val);
+            return new Style(retObjectRootNodeStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRootNodeStyle != null ? retObjectRootNodeStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRootNodeStyle != null ? retObjectRootNodeStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

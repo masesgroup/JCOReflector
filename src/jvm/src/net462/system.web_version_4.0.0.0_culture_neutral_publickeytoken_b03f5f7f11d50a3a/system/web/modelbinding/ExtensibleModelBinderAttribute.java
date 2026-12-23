@@ -229,10 +229,9 @@ public class ExtensibleModelBinderAttribute extends system.Attribute  {
         java.lang.Object retObjectBinderType = null;
         try {
             retObjectBinderType = classInstance.Get("BinderType");
-            JCObject val = (JCObject)retObjectBinderType;
-            return new NetType(val);
+            return new NetType(retObjectBinderType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBinderType != null ? retObjectBinderType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBinderType != null ? retObjectBinderType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

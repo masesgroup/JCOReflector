@@ -352,10 +352,9 @@ public class PageExecutionContext extends NetObject  {
         java.lang.Object retObjectTextWriter = null;
         try {
             retObjectTextWriter = classInstance.Get("TextWriter");
-            JCObject val = (JCObject)retObjectTextWriter;
-            return new TextWriter(val);
+            return new TextWriter(retObjectTextWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextWriter != null ? retObjectTextWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextWriter != null ? retObjectTextWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

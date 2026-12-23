@@ -177,10 +177,9 @@ public class ExportedType extends system.ValueType  {
         java.lang.Object retObjectGetCustomAttributes = null;
         try {
             retObjectGetCustomAttributes = classInstance.Invoke("GetCustomAttributes");
-            JCObject objGetCustomAttributes = (JCObject)retObjectGetCustomAttributes;
-            return new CustomAttributeHandleCollection(objGetCustomAttributes);
+            return new CustomAttributeHandleCollection(retObjectGetCustomAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCustomAttributes != null ? retObjectGetCustomAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCustomAttributes != null ? retObjectGetCustomAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -229,10 +228,9 @@ public class ExportedType extends system.ValueType  {
         java.lang.Object retObjectImplementation = null;
         try {
             retObjectImplementation = classInstance.Get("Implementation");
-            JCObject val = (JCObject)retObjectImplementation;
-            return new EntityHandle(val);
+            return new EntityHandle(retObjectImplementation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImplementation != null ? retObjectImplementation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImplementation != null ? retObjectImplementation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -254,10 +252,9 @@ public class ExportedType extends system.ValueType  {
         java.lang.Object retObjectNamespaceDefinition = null;
         try {
             retObjectNamespaceDefinition = classInstance.Get("NamespaceDefinition");
-            JCObject val = (JCObject)retObjectNamespaceDefinition;
-            return new NamespaceDefinitionHandle(val);
+            return new NamespaceDefinitionHandle(retObjectNamespaceDefinition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNamespaceDefinition != null ? retObjectNamespaceDefinition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNamespaceDefinition != null ? retObjectNamespaceDefinition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -279,10 +276,9 @@ public class ExportedType extends system.ValueType  {
         java.lang.Object retObjectName = null;
         try {
             retObjectName = classInstance.Get("Name");
-            JCObject val = (JCObject)retObjectName;
-            return new StringHandle(val);
+            return new StringHandle(retObjectName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectName != null ? retObjectName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectName != null ? retObjectName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -304,10 +300,9 @@ public class ExportedType extends system.ValueType  {
         java.lang.Object retObjectNamespace = null;
         try {
             retObjectNamespace = classInstance.Get("Namespace");
-            JCObject val = (JCObject)retObjectNamespace;
-            return new StringHandle(val);
+            return new StringHandle(retObjectNamespace);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNamespace != null ? retObjectNamespace.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNamespace != null ? retObjectNamespace.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -330,10 +325,9 @@ public class ExportedType extends system.ValueType  {
         java.lang.Object retObjectAttributes = null;
         try {
             retObjectAttributes = classInstance.Get("Attributes");
-            JCObject val = (JCObject)retObjectAttributes;
-            return new TypeAttributes(val);
+            return new TypeAttributes(retObjectAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

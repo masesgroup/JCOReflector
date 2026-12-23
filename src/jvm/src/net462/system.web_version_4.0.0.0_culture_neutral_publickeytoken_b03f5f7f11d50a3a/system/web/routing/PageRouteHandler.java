@@ -282,10 +282,9 @@ public class PageRouteHandler extends NetObject  {
         java.lang.Object retObjectGetHttpHandler = null;
         try {
             retObjectGetHttpHandler = classInstance.Invoke("GetHttpHandler", requestContext == null ? null : requestContext.getJCOInstance());
-            JCObject objGetHttpHandler = (JCObject)retObjectGetHttpHandler;
-            return new IHttpHandlerImplementation(objGetHttpHandler);
+            return new IHttpHandlerImplementation(retObjectGetHttpHandler);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetHttpHandler != null ? retObjectGetHttpHandler.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetHttpHandler != null ? retObjectGetHttpHandler.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -176,10 +176,9 @@ public class TemplatedControlDesigner extends system.web.ui.design.ControlDesign
         java.lang.Object retObjectGetTemplateContainerDataSource = null;
         try {
             retObjectGetTemplateContainerDataSource = classInstance.Invoke("GetTemplateContainerDataSource", templateName);
-            JCObject objGetTemplateContainerDataSource = (JCObject)retObjectGetTemplateContainerDataSource;
-            return new IEnumerableImplementation(objGetTemplateContainerDataSource);
+            return new IEnumerableImplementation(retObjectGetTemplateContainerDataSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTemplateContainerDataSource != null ? retObjectGetTemplateContainerDataSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTemplateContainerDataSource != null ? retObjectGetTemplateContainerDataSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -245,10 +244,9 @@ public class TemplatedControlDesigner extends system.web.ui.design.ControlDesign
         java.lang.Object retObjectGetTemplatePropertyParentType = null;
         try {
             retObjectGetTemplatePropertyParentType = classInstance.Invoke("GetTemplatePropertyParentType", templateName);
-            JCObject objGetTemplatePropertyParentType = (JCObject)retObjectGetTemplatePropertyParentType;
-            return new NetType(objGetTemplatePropertyParentType);
+            return new NetType(retObjectGetTemplatePropertyParentType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTemplatePropertyParentType != null ? retObjectGetTemplatePropertyParentType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTemplatePropertyParentType != null ? retObjectGetTemplatePropertyParentType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -540,10 +538,9 @@ public class TemplatedControlDesigner extends system.web.ui.design.ControlDesign
         java.lang.Object retObjectActiveTemplateEditingFrame = null;
         try {
             retObjectActiveTemplateEditingFrame = classInstance.Get("ActiveTemplateEditingFrame");
-            JCObject val = (JCObject)retObjectActiveTemplateEditingFrame;
-            return new ITemplateEditingFrameImplementation(val);
+            return new ITemplateEditingFrameImplementation(retObjectActiveTemplateEditingFrame);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActiveTemplateEditingFrame != null ? retObjectActiveTemplateEditingFrame.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActiveTemplateEditingFrame != null ? retObjectActiveTemplateEditingFrame.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

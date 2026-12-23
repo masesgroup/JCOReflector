@@ -44,7 +44,6 @@ import system.drawing.imaging.ColorMap;
 import system.drawing.Color;
 import system.drawing.imaging.ColorMatrix;
 import system.drawing.imaging.ColorMatrixFlag;
-import system.Single;
 import system.drawing.imaging.ColorChannelFlag;
 import system.drawing.drawing2d.WrapMode;
 
@@ -210,10 +209,9 @@ public class ImageAttributes extends NetObject implements AutoCloseable {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -933,7 +931,7 @@ public class ImageAttributes extends NetObject implements AutoCloseable {
     /**
      * Invokes the .NET member SetGamma.
      *
-     * @param gamma the argument of type {@code Single}
+     * @param gamma the argument of type {@code float}
      * @param type the argument of type {@code ColorAdjustType}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -946,11 +944,11 @@ public class ImageAttributes extends NetObject implements AutoCloseable {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Imaging.ImageAttributes.SetGamma" target="_top">.NET documentation</a>
      */
-    public void SetGamma(Single gamma, ColorAdjustType type) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.NotSupportedException, system.IndexOutOfRangeException, system.FormatException {
+    public void SetGamma(float gamma, ColorAdjustType type) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.NotSupportedException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("SetGamma", gamma == null ? null : gamma.getJCOInstance(), type == null ? null : type.getJCOInstance());
+            classInstance.Invoke("SetGamma", gamma, type == null ? null : type.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -959,7 +957,7 @@ public class ImageAttributes extends NetObject implements AutoCloseable {
     /**
      * Invokes the .NET member SetGamma.
      *
-     * @param gamma the argument of type {@code Single}
+     * @param gamma the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentException if the .NET member raises it
      * @throws system.ObjectDisposedException if the .NET member raises it
@@ -970,11 +968,11 @@ public class ImageAttributes extends NetObject implements AutoCloseable {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Imaging.ImageAttributes.SetGamma" target="_top">.NET documentation</a>
      */
-    public void SetGamma(Single gamma) throws Throwable, system.ArgumentException, system.ObjectDisposedException, system.InvalidOperationException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.IndexOutOfRangeException, system.FormatException {
+    public void SetGamma(float gamma) throws Throwable, system.ArgumentException, system.ObjectDisposedException, system.InvalidOperationException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("SetGamma", gamma == null ? null : gamma.getJCOInstance());
+            classInstance.Invoke("SetGamma", gamma);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1190,7 +1188,7 @@ public class ImageAttributes extends NetObject implements AutoCloseable {
     /**
      * Invokes the .NET member SetThreshold.
      *
-     * @param threshold the argument of type {@code Single}
+     * @param threshold the argument of type {@code float}
      * @param type the argument of type {@code ColorAdjustType}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -1203,11 +1201,11 @@ public class ImageAttributes extends NetObject implements AutoCloseable {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Imaging.ImageAttributes.SetThreshold" target="_top">.NET documentation</a>
      */
-    public void SetThreshold(Single threshold, ColorAdjustType type) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.NotSupportedException, system.IndexOutOfRangeException, system.FormatException {
+    public void SetThreshold(float threshold, ColorAdjustType type) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.NotSupportedException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("SetThreshold", threshold == null ? null : threshold.getJCOInstance(), type == null ? null : type.getJCOInstance());
+            classInstance.Invoke("SetThreshold", threshold, type == null ? null : type.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1216,7 +1214,7 @@ public class ImageAttributes extends NetObject implements AutoCloseable {
     /**
      * Invokes the .NET member SetThreshold.
      *
-     * @param threshold the argument of type {@code Single}
+     * @param threshold the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentException if the .NET member raises it
      * @throws system.ObjectDisposedException if the .NET member raises it
@@ -1227,11 +1225,11 @@ public class ImageAttributes extends NetObject implements AutoCloseable {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Imaging.ImageAttributes.SetThreshold" target="_top">.NET documentation</a>
      */
-    public void SetThreshold(Single threshold) throws Throwable, system.ArgumentException, system.ObjectDisposedException, system.InvalidOperationException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.IndexOutOfRangeException, system.FormatException {
+    public void SetThreshold(float threshold) throws Throwable, system.ArgumentException, system.ObjectDisposedException, system.InvalidOperationException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("SetThreshold", threshold == null ? null : threshold.getJCOInstance());
+            classInstance.Invoke("SetThreshold", threshold);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

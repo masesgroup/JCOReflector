@@ -547,10 +547,9 @@ public class ArgumentOutOfRangeException extends system.ArgumentException {
         java.lang.Object retObjectActualValue = null;
         try {
             retObjectActualValue = classInstance.Get("ActualValue");
-            JCObject val = (JCObject)retObjectActualValue;
-            return new NetObject(val);
+            return new NetObject(retObjectActualValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActualValue != null ? retObjectActualValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActualValue != null ? retObjectActualValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

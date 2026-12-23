@@ -264,10 +264,9 @@ public class TextCompositionEventArgs extends system.windows.input.InputEventArg
         java.lang.Object retObjectTextComposition = null;
         try {
             retObjectTextComposition = classInstance.Get("TextComposition");
-            JCObject val = (JCObject)retObjectTextComposition;
-            return new TextComposition(val);
+            return new TextComposition(retObjectTextComposition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextComposition != null ? retObjectTextComposition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextComposition != null ? retObjectTextComposition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

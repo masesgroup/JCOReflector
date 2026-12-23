@@ -222,10 +222,9 @@ public class AxisAngleRotation3D extends system.windows.media.media3d.Rotation3D
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new AxisAngleRotation3D(objClone);
+            return new AxisAngleRotation3D(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -254,10 +253,9 @@ public class AxisAngleRotation3D extends system.windows.media.media3d.Rotation3D
         java.lang.Object retObjectCloneCurrentValue = null;
         try {
             retObjectCloneCurrentValue = classInstance.Invoke("CloneCurrentValue");
-            JCObject objCloneCurrentValue = (JCObject)retObjectCloneCurrentValue;
-            return new AxisAngleRotation3D(objCloneCurrentValue);
+            return new AxisAngleRotation3D(retObjectCloneCurrentValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -369,10 +367,9 @@ public class AxisAngleRotation3D extends system.windows.media.media3d.Rotation3D
         java.lang.Object retObjectAxis = null;
         try {
             retObjectAxis = classInstance.Get("Axis");
-            JCObject val = (JCObject)retObjectAxis;
-            return new Vector3D(val);
+            return new Vector3D(retObjectAxis);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAxis != null ? retObjectAxis.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAxis != null ? retObjectAxis.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

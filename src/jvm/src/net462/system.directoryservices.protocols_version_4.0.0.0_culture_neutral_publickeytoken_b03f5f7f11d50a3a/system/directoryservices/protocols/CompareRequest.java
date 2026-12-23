@@ -313,10 +313,9 @@ public class CompareRequest extends system.directoryservices.protocols.Directory
         java.lang.Object retObjectAssertion = null;
         try {
             retObjectAssertion = classInstance.Get("Assertion");
-            JCObject val = (JCObject)retObjectAssertion;
-            return new DirectoryAttribute(val);
+            return new DirectoryAttribute(retObjectAssertion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAssertion != null ? retObjectAssertion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAssertion != null ? retObjectAssertion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

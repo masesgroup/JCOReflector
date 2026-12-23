@@ -309,10 +309,9 @@ public class ParseRecorder extends NetObject  {
         java.lang.Object retObjectRecorderFactories = null;
         try {
             retObjectRecorderFactories = classType.Get("RecorderFactories");
-            JCObject val = (JCObject)retObjectRecorderFactories;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectRecorderFactories);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRecorderFactories != null ? retObjectRecorderFactories.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRecorderFactories != null ? retObjectRecorderFactories.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

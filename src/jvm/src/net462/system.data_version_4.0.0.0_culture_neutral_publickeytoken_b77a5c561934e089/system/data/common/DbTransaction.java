@@ -235,10 +235,9 @@ public class DbTransaction extends system.MarshalByRefObject implements AutoClos
         java.lang.Object retObjectConnection = null;
         try {
             retObjectConnection = classInstance.Get("Connection");
-            JCObject val = (JCObject)retObjectConnection;
-            return new DbConnection(val);
+            return new DbConnection(retObjectConnection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnection != null ? retObjectConnection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnection != null ? retObjectConnection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -257,10 +256,9 @@ public class DbTransaction extends system.MarshalByRefObject implements AutoClos
         java.lang.Object retObjectIsolationLevel = null;
         try {
             retObjectIsolationLevel = classInstance.Get("IsolationLevel");
-            JCObject val = (JCObject)retObjectIsolationLevel;
-            return new IsolationLevel(val);
+            return new IsolationLevel(retObjectIsolationLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIsolationLevel != null ? retObjectIsolationLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsolationLevel != null ? retObjectIsolationLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

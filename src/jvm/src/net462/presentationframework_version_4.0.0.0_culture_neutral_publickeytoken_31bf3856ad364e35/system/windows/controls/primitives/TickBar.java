@@ -795,10 +795,9 @@ public class TickBar extends system.windows.FrameworkElement  {
         java.lang.Object retObjectPlacement = null;
         try {
             retObjectPlacement = classInstance.Get("Placement");
-            JCObject val = (JCObject)retObjectPlacement;
-            return new TickBarPlacement(val);
+            return new TickBarPlacement(retObjectPlacement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPlacement != null ? retObjectPlacement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPlacement != null ? retObjectPlacement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -850,10 +849,9 @@ public class TickBar extends system.windows.FrameworkElement  {
         java.lang.Object retObjectFill = null;
         try {
             retObjectFill = classInstance.Get("Fill");
-            JCObject val = (JCObject)retObjectFill;
-            return new Brush(val);
+            return new Brush(retObjectFill);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFill != null ? retObjectFill.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFill != null ? retObjectFill.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -905,10 +903,9 @@ public class TickBar extends system.windows.FrameworkElement  {
         java.lang.Object retObjectTicks = null;
         try {
             retObjectTicks = classInstance.Get("Ticks");
-            JCObject val = (JCObject)retObjectTicks;
-            return new DoubleCollection(val);
+            return new DoubleCollection(retObjectTicks);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTicks != null ? retObjectTicks.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTicks != null ? retObjectTicks.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

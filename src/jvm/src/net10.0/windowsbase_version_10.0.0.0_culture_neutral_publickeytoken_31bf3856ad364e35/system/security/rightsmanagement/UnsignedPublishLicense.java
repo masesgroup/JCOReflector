@@ -252,10 +252,9 @@ public class UnsignedPublishLicense extends NetObject  {
         java.lang.Object retObjectSign = null;
         try {
             retObjectSign = classInstance.Invoke("Sign", secureEnvironment == null ? null : secureEnvironment.getJCOInstance(), authorUseLicense.getJCRefOut());
-            JCObject objSign = (JCObject)retObjectSign;
-            return new PublishLicense(objSign);
+            return new PublishLicense(retObjectSign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSign != null ? retObjectSign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSign != null ? retObjectSign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -278,10 +277,9 @@ public class UnsignedPublishLicense extends NetObject  {
         java.lang.Object retObjectGrants = null;
         try {
             retObjectGrants = classInstance.Get("Grants");
-            JCObject val = (JCObject)retObjectGrants;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectGrants);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGrants != null ? retObjectGrants.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGrants != null ? retObjectGrants.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -306,10 +304,9 @@ public class UnsignedPublishLicense extends NetObject  {
         java.lang.Object retObjectLocalizedNameDescriptionDictionary = null;
         try {
             retObjectLocalizedNameDescriptionDictionary = classInstance.Get("LocalizedNameDescriptionDictionary");
-            JCObject val = (JCObject)retObjectLocalizedNameDescriptionDictionary;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectLocalizedNameDescriptionDictionary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocalizedNameDescriptionDictionary != null ? retObjectLocalizedNameDescriptionDictionary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocalizedNameDescriptionDictionary != null ? retObjectLocalizedNameDescriptionDictionary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -328,10 +325,9 @@ public class UnsignedPublishLicense extends NetObject  {
         java.lang.Object retObjectContentId = null;
         try {
             retObjectContentId = classInstance.Get("ContentId");
-            JCObject val = (JCObject)retObjectContentId;
-            return new Guid(val);
+            return new Guid(retObjectContentId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContentId != null ? retObjectContentId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContentId != null ? retObjectContentId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -367,10 +363,9 @@ public class UnsignedPublishLicense extends NetObject  {
         java.lang.Object retObjectOwner = null;
         try {
             retObjectOwner = classInstance.Get("Owner");
-            JCObject val = (JCObject)retObjectOwner;
-            return new ContentUser(val);
+            return new ContentUser(retObjectOwner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOwner != null ? retObjectOwner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOwner != null ? retObjectOwner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -444,10 +439,9 @@ public class UnsignedPublishLicense extends NetObject  {
         java.lang.Object retObjectReferralInfoUri = null;
         try {
             retObjectReferralInfoUri = classInstance.Get("ReferralInfoUri");
-            JCObject val = (JCObject)retObjectReferralInfoUri;
-            return new Uri(val);
+            return new Uri(retObjectReferralInfoUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReferralInfoUri != null ? retObjectReferralInfoUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReferralInfoUri != null ? retObjectReferralInfoUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

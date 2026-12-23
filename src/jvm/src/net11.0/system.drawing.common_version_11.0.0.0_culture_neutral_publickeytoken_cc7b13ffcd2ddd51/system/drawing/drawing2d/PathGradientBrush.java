@@ -45,7 +45,6 @@ import system.drawing.Point;
 import system.drawing.PointF;
 import system.drawing.drawing2d.Matrix;
 import system.drawing.drawing2d.MatrixOrder;
-import system.Single;
 import system.drawing.Color;
 import system.drawing.drawing2d.Blend;
 import system.drawing.drawing2d.ColorBlend;
@@ -327,10 +326,9 @@ public class PathGradientBrush extends system.drawing.Brush  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -417,7 +415,7 @@ public class PathGradientBrush extends system.drawing.Brush  {
     /**
      * Invokes the .NET member RotateTransform.
      *
-     * @param angle the argument of type {@code Single}
+     * @param angle the argument of type {@code float}
      * @param order the argument of type {@code MatrixOrder}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -432,11 +430,11 @@ public class PathGradientBrush extends system.drawing.Brush  {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.PathGradientBrush.RotateTransform" target="_top">.NET documentation</a>
      */
-    public void RotateTransform(Single angle, MatrixOrder order) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
+    public void RotateTransform(float angle, MatrixOrder order) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("RotateTransform", angle == null ? null : angle.getJCOInstance(), order == null ? null : order.getJCOInstance());
+            classInstance.Invoke("RotateTransform", angle, order == null ? null : order.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -445,7 +443,7 @@ public class PathGradientBrush extends system.drawing.Brush  {
     /**
      * Invokes the .NET member RotateTransform.
      *
-     * @param angle the argument of type {@code Single}
+     * @param angle the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -457,11 +455,11 @@ public class PathGradientBrush extends system.drawing.Brush  {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.PathGradientBrush.RotateTransform" target="_top">.NET documentation</a>
      */
-    public void RotateTransform(Single angle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.NotSupportedException, system.IndexOutOfRangeException, system.FormatException {
+    public void RotateTransform(float angle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.NotSupportedException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("RotateTransform", angle == null ? null : angle.getJCOInstance());
+            classInstance.Invoke("RotateTransform", angle);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -470,8 +468,8 @@ public class PathGradientBrush extends system.drawing.Brush  {
     /**
      * Invokes the .NET member ScaleTransform.
      *
-     * @param sx the argument of type {@code Single}
-     * @param sy the argument of type {@code Single}
+     * @param sx the argument of type {@code float}
+     * @param sy the argument of type {@code float}
      * @param order the argument of type {@code MatrixOrder}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -486,11 +484,11 @@ public class PathGradientBrush extends system.drawing.Brush  {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.PathGradientBrush.ScaleTransform" target="_top">.NET documentation</a>
      */
-    public void ScaleTransform(Single sx, Single sy, MatrixOrder order) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
+    public void ScaleTransform(float sx, float sy, MatrixOrder order) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("ScaleTransform", sx == null ? null : sx.getJCOInstance(), sy == null ? null : sy.getJCOInstance(), order == null ? null : order.getJCOInstance());
+            classInstance.Invoke("ScaleTransform", sx, sy, order == null ? null : order.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -499,8 +497,8 @@ public class PathGradientBrush extends system.drawing.Brush  {
     /**
      * Invokes the .NET member ScaleTransform.
      *
-     * @param sx the argument of type {@code Single}
-     * @param sy the argument of type {@code Single}
+     * @param sx the argument of type {@code float}
+     * @param sy the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -512,11 +510,11 @@ public class PathGradientBrush extends system.drawing.Brush  {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.PathGradientBrush.ScaleTransform" target="_top">.NET documentation</a>
      */
-    public void ScaleTransform(Single sx, Single sy) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.NotSupportedException, system.IndexOutOfRangeException, system.FormatException {
+    public void ScaleTransform(float sx, float sy) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.NotSupportedException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("ScaleTransform", sx == null ? null : sx.getJCOInstance(), sy == null ? null : sy.getJCOInstance());
+            classInstance.Invoke("ScaleTransform", sx, sy);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -525,8 +523,8 @@ public class PathGradientBrush extends system.drawing.Brush  {
     /**
      * Invokes the .NET member SetBlendTriangularShape.
      *
-     * @param focus the argument of type {@code Single}
-     * @param scale the argument of type {@code Single}
+     * @param focus the argument of type {@code float}
+     * @param scale the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -540,11 +538,11 @@ public class PathGradientBrush extends system.drawing.Brush  {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.PathGradientBrush.SetBlendTriangularShape" target="_top">.NET documentation</a>
      */
-    public void SetBlendTriangularShape(Single focus, Single scale) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
+    public void SetBlendTriangularShape(float focus, float scale) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("SetBlendTriangularShape", focus == null ? null : focus.getJCOInstance(), scale == null ? null : scale.getJCOInstance());
+            classInstance.Invoke("SetBlendTriangularShape", focus, scale);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -553,7 +551,7 @@ public class PathGradientBrush extends system.drawing.Brush  {
     /**
      * Invokes the .NET member SetBlendTriangularShape.
      *
-     * @param focus the argument of type {@code Single}
+     * @param focus the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -565,11 +563,11 @@ public class PathGradientBrush extends system.drawing.Brush  {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.PathGradientBrush.SetBlendTriangularShape" target="_top">.NET documentation</a>
      */
-    public void SetBlendTriangularShape(Single focus) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.NotSupportedException, system.IndexOutOfRangeException, system.FormatException {
+    public void SetBlendTriangularShape(float focus) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.NotSupportedException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("SetBlendTriangularShape", focus == null ? null : focus.getJCOInstance());
+            classInstance.Invoke("SetBlendTriangularShape", focus);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -578,8 +576,8 @@ public class PathGradientBrush extends system.drawing.Brush  {
     /**
      * Invokes the .NET member SetSigmaBellShape.
      *
-     * @param focus the argument of type {@code Single}
-     * @param scale the argument of type {@code Single}
+     * @param focus the argument of type {@code float}
+     * @param scale the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -593,11 +591,11 @@ public class PathGradientBrush extends system.drawing.Brush  {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.PathGradientBrush.SetSigmaBellShape" target="_top">.NET documentation</a>
      */
-    public void SetSigmaBellShape(Single focus, Single scale) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
+    public void SetSigmaBellShape(float focus, float scale) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("SetSigmaBellShape", focus == null ? null : focus.getJCOInstance(), scale == null ? null : scale.getJCOInstance());
+            classInstance.Invoke("SetSigmaBellShape", focus, scale);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -606,7 +604,7 @@ public class PathGradientBrush extends system.drawing.Brush  {
     /**
      * Invokes the .NET member SetSigmaBellShape.
      *
-     * @param focus the argument of type {@code Single}
+     * @param focus the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -618,11 +616,11 @@ public class PathGradientBrush extends system.drawing.Brush  {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.PathGradientBrush.SetSigmaBellShape" target="_top">.NET documentation</a>
      */
-    public void SetSigmaBellShape(Single focus) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.NotSupportedException, system.IndexOutOfRangeException, system.FormatException {
+    public void SetSigmaBellShape(float focus) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.NotSupportedException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("SetSigmaBellShape", focus == null ? null : focus.getJCOInstance());
+            classInstance.Invoke("SetSigmaBellShape", focus);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -631,8 +629,8 @@ public class PathGradientBrush extends system.drawing.Brush  {
     /**
      * Invokes the .NET member TranslateTransform.
      *
-     * @param dx the argument of type {@code Single}
-     * @param dy the argument of type {@code Single}
+     * @param dx the argument of type {@code float}
+     * @param dy the argument of type {@code float}
      * @param order the argument of type {@code MatrixOrder}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -647,11 +645,11 @@ public class PathGradientBrush extends system.drawing.Brush  {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.PathGradientBrush.TranslateTransform" target="_top">.NET documentation</a>
      */
-    public void TranslateTransform(Single dx, Single dy, MatrixOrder order) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
+    public void TranslateTransform(float dx, float dy, MatrixOrder order) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("TranslateTransform", dx == null ? null : dx.getJCOInstance(), dy == null ? null : dy.getJCOInstance(), order == null ? null : order.getJCOInstance());
+            classInstance.Invoke("TranslateTransform", dx, dy, order == null ? null : order.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -660,8 +658,8 @@ public class PathGradientBrush extends system.drawing.Brush  {
     /**
      * Invokes the .NET member TranslateTransform.
      *
-     * @param dx the argument of type {@code Single}
-     * @param dy the argument of type {@code Single}
+     * @param dx the argument of type {@code float}
+     * @param dy the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -673,11 +671,11 @@ public class PathGradientBrush extends system.drawing.Brush  {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.PathGradientBrush.TranslateTransform" target="_top">.NET documentation</a>
      */
-    public void TranslateTransform(Single dx, Single dy) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.NotSupportedException, system.IndexOutOfRangeException, system.FormatException {
+    public void TranslateTransform(float dx, float dy) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.NotSupportedException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("TranslateTransform", dx == null ? null : dx.getJCOInstance(), dy == null ? null : dy.getJCOInstance());
+            classInstance.Invoke("TranslateTransform", dx, dy);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -710,10 +708,9 @@ public class PathGradientBrush extends system.drawing.Brush  {
         java.lang.Object retObjectCenterColor = null;
         try {
             retObjectCenterColor = classInstance.Get("CenterColor");
-            JCObject val = (JCObject)retObjectCenterColor;
-            return new Color(val);
+            return new Color(retObjectCenterColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCenterColor != null ? retObjectCenterColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCenterColor != null ? retObjectCenterColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -833,10 +830,9 @@ public class PathGradientBrush extends system.drawing.Brush  {
         java.lang.Object retObjectBlend = null;
         try {
             retObjectBlend = classInstance.Get("Blend");
-            JCObject val = (JCObject)retObjectBlend;
-            return new Blend(val);
+            return new Blend(retObjectBlend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBlend != null ? retObjectBlend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBlend != null ? retObjectBlend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -891,10 +887,9 @@ public class PathGradientBrush extends system.drawing.Brush  {
         java.lang.Object retObjectInterpolationColors = null;
         try {
             retObjectInterpolationColors = classInstance.Get("InterpolationColors");
-            JCObject val = (JCObject)retObjectInterpolationColors;
-            return new ColorBlend(val);
+            return new ColorBlend(retObjectInterpolationColors);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInterpolationColors != null ? retObjectInterpolationColors.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInterpolationColors != null ? retObjectInterpolationColors.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -947,10 +942,9 @@ public class PathGradientBrush extends system.drawing.Brush  {
         java.lang.Object retObjectTransform = null;
         try {
             retObjectTransform = classInstance.Get("Transform");
-            JCObject val = (JCObject)retObjectTransform;
-            return new Matrix(val);
+            return new Matrix(retObjectTransform);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1005,10 +999,9 @@ public class PathGradientBrush extends system.drawing.Brush  {
         java.lang.Object retObjectWrapMode = null;
         try {
             retObjectWrapMode = classInstance.Get("WrapMode");
-            JCObject val = (JCObject)retObjectWrapMode;
-            return new WrapMode(val);
+            return new WrapMode(retObjectWrapMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWrapMode != null ? retObjectWrapMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWrapMode != null ? retObjectWrapMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1065,10 +1058,9 @@ public class PathGradientBrush extends system.drawing.Brush  {
         java.lang.Object retObjectCenterPoint = null;
         try {
             retObjectCenterPoint = classInstance.Get("CenterPoint");
-            JCObject val = (JCObject)retObjectCenterPoint;
-            return new PointF(val);
+            return new PointF(retObjectCenterPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCenterPoint != null ? retObjectCenterPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCenterPoint != null ? retObjectCenterPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1124,10 +1116,9 @@ public class PathGradientBrush extends system.drawing.Brush  {
         java.lang.Object retObjectFocusScales = null;
         try {
             retObjectFocusScales = classInstance.Get("FocusScales");
-            JCObject val = (JCObject)retObjectFocusScales;
-            return new PointF(val);
+            return new PointF(retObjectFocusScales);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFocusScales != null ? retObjectFocusScales.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFocusScales != null ? retObjectFocusScales.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1183,10 +1174,9 @@ public class PathGradientBrush extends system.drawing.Brush  {
         java.lang.Object retObjectRectangle = null;
         try {
             retObjectRectangle = classInstance.Get("Rectangle");
-            JCObject val = (JCObject)retObjectRectangle;
-            return new RectangleF(val);
+            return new RectangleF(retObjectRectangle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRectangle != null ? retObjectRectangle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRectangle != null ? retObjectRectangle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

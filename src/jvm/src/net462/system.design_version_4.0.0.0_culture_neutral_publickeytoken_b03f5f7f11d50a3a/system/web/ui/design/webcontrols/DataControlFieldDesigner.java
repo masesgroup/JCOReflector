@@ -216,10 +216,9 @@ public class DataControlFieldDesigner extends NetObject  {
         java.lang.Object retObjectCreateField = null;
         try {
             retObjectCreateField = classInstance.Invoke("CreateField");
-            JCObject objCreateField = (JCObject)retObjectCreateField;
-            return new DataControlField(objCreateField);
+            return new DataControlField(retObjectCreateField);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateField != null ? retObjectCreateField.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateField != null ? retObjectCreateField.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -239,10 +238,9 @@ public class DataControlFieldDesigner extends NetObject  {
         java.lang.Object retObjectCreateField = null;
         try {
             retObjectCreateField = classInstance.Invoke("CreateField", fieldSchema == null ? null : fieldSchema.getJCOInstance());
-            JCObject objCreateField = (JCObject)retObjectCreateField;
-            return new DataControlField(objCreateField);
+            return new DataControlField(retObjectCreateField);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateField != null ? retObjectCreateField.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateField != null ? retObjectCreateField.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -263,10 +261,9 @@ public class DataControlFieldDesigner extends NetObject  {
         java.lang.Object retObjectCreateTemplateField = null;
         try {
             retObjectCreateTemplateField = classInstance.Invoke("CreateTemplateField", dataControlField == null ? null : dataControlField.getJCOInstance(), dataBoundControl == null ? null : dataBoundControl.getJCOInstance());
-            JCObject objCreateTemplateField = (JCObject)retObjectCreateTemplateField;
-            return new TemplateField(objCreateTemplateField);
+            return new TemplateField(retObjectCreateTemplateField);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateTemplateField != null ? retObjectCreateTemplateField.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateTemplateField != null ? retObjectCreateTemplateField.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -186,10 +186,9 @@ public class ChangeToken extends NetObject  {
         java.lang.Object retObjectOnChange = null;
         try {
             retObjectOnChange = classType.Invoke("OnChange", changeTokenProducer, changeTokenConsumer);
-            JCObject objOnChange = (JCObject)retObjectOnChange;
-            return new IDisposableImplementation(objOnChange);
+            return new IDisposableImplementation(retObjectOnChange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOnChange != null ? retObjectOnChange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOnChange != null ? retObjectOnChange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -218,10 +217,9 @@ public class ChangeToken extends NetObject  {
         java.lang.Object retObjectOnChange = null;
         try {
             retObjectOnChange = classType.Invoke("OnChange", changeTokenProducer, changeTokenConsumer);
-            JCObject objOnChange = (JCObject)retObjectOnChange;
-            return new IDisposableImplementation(objOnChange);
+            return new IDisposableImplementation(retObjectOnChange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOnChange != null ? retObjectOnChange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOnChange != null ? retObjectOnChange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -252,10 +250,9 @@ public class ChangeToken extends NetObject  {
         java.lang.Object retObjectOnChange = null;
         try {
             retObjectOnChange = classType.Invoke("OnChange", changeTokenProducer, changeTokenConsumer, state == null ? null : ((IJCOBridgeReflected)state).getJCOInstance());
-            JCObject objOnChange = (JCObject)retObjectOnChange;
-            return new IDisposableImplementation(objOnChange);
+            return new IDisposableImplementation(retObjectOnChange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOnChange != null ? retObjectOnChange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOnChange != null ? retObjectOnChange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -286,10 +283,9 @@ public class ChangeToken extends NetObject  {
         java.lang.Object retObjectOnChange = null;
         try {
             retObjectOnChange = classType.Invoke("OnChange", changeTokenProducer, changeTokenConsumer, state == null ? null : ((IJCOBridgeReflected)state).getJCOInstance());
-            JCObject objOnChange = (JCObject)retObjectOnChange;
-            return new IDisposableImplementation(objOnChange);
+            return new IDisposableImplementation(retObjectOnChange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOnChange != null ? retObjectOnChange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOnChange != null ? retObjectOnChange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

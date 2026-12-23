@@ -713,10 +713,9 @@ public class FormsAuthenticationConfiguration extends system.configuration.Confi
         java.lang.Object retObjectTimeout = null;
         try {
             retObjectTimeout = classInstance.Get("Timeout");
-            JCObject val = (JCObject)retObjectTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTimeout != null ? retObjectTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTimeout != null ? retObjectTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -777,10 +776,9 @@ public class FormsAuthenticationConfiguration extends system.configuration.Confi
         java.lang.Object retObjectCredentials = null;
         try {
             retObjectCredentials = classInstance.Get("Credentials");
-            JCObject val = (JCObject)retObjectCredentials;
-            return new FormsAuthenticationCredentials(val);
+            return new FormsAuthenticationCredentials(retObjectCredentials);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCredentials != null ? retObjectCredentials.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCredentials != null ? retObjectCredentials.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -812,10 +810,9 @@ public class FormsAuthenticationConfiguration extends system.configuration.Confi
         java.lang.Object retObjectProtection = null;
         try {
             retObjectProtection = classInstance.Get("Protection");
-            JCObject val = (JCObject)retObjectProtection;
-            return new FormsProtectionEnum(val);
+            return new FormsProtectionEnum(retObjectProtection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProtection != null ? retObjectProtection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProtection != null ? retObjectProtection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -876,10 +873,9 @@ public class FormsAuthenticationConfiguration extends system.configuration.Confi
         java.lang.Object retObjectTicketCompatibilityMode = null;
         try {
             retObjectTicketCompatibilityMode = classInstance.Get("TicketCompatibilityMode");
-            JCObject val = (JCObject)retObjectTicketCompatibilityMode;
-            return new TicketCompatibilityMode(val);
+            return new TicketCompatibilityMode(retObjectTicketCompatibilityMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTicketCompatibilityMode != null ? retObjectTicketCompatibilityMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTicketCompatibilityMode != null ? retObjectTicketCompatibilityMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -940,10 +936,9 @@ public class FormsAuthenticationConfiguration extends system.configuration.Confi
         java.lang.Object retObjectCookieless = null;
         try {
             retObjectCookieless = classInstance.Get("Cookieless");
-            JCObject val = (JCObject)retObjectCookieless;
-            return new HttpCookieMode(val);
+            return new HttpCookieMode(retObjectCookieless);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCookieless != null ? retObjectCookieless.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCookieless != null ? retObjectCookieless.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1004,10 +999,9 @@ public class FormsAuthenticationConfiguration extends system.configuration.Confi
         java.lang.Object retObjectCookieSameSite = null;
         try {
             retObjectCookieSameSite = classInstance.Get("CookieSameSite");
-            JCObject val = (JCObject)retObjectCookieSameSite;
-            return new SameSiteMode(val);
+            return new SameSiteMode(retObjectCookieSameSite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCookieSameSite != null ? retObjectCookieSameSite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCookieSameSite != null ? retObjectCookieSameSite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

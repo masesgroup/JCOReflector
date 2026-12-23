@@ -260,10 +260,9 @@ public class VisualTreeChangeEventArgs extends system.EventArgs  {
         java.lang.Object retObjectChild = null;
         try {
             retObjectChild = classInstance.Get("Child");
-            JCObject val = (JCObject)retObjectChild;
-            return new DependencyObject(val);
+            return new DependencyObject(retObjectChild);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChild != null ? retObjectChild.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChild != null ? retObjectChild.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -299,10 +298,9 @@ public class VisualTreeChangeEventArgs extends system.EventArgs  {
         java.lang.Object retObjectParent = null;
         try {
             retObjectParent = classInstance.Get("Parent");
-            JCObject val = (JCObject)retObjectParent;
-            return new DependencyObject(val);
+            return new DependencyObject(retObjectParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -338,10 +336,9 @@ public class VisualTreeChangeEventArgs extends system.EventArgs  {
         java.lang.Object retObjectChangeType = null;
         try {
             retObjectChangeType = classInstance.Get("ChangeType");
-            JCObject val = (JCObject)retObjectChangeType;
-            return new VisualTreeChangeType(val);
+            return new VisualTreeChangeType(retObjectChangeType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChangeType != null ? retObjectChangeType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChangeType != null ? retObjectChangeType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -221,10 +221,9 @@ public class SchemaReference extends system.web.services.discovery.DiscoveryRefe
         java.lang.Object retObjectReadDocument = null;
         try {
             retObjectReadDocument = classInstance.Invoke("ReadDocument", stream == null ? null : stream.getJCOInstance());
-            JCObject objReadDocument = (JCObject)retObjectReadDocument;
-            return new NetObject(objReadDocument);
+            return new NetObject(retObjectReadDocument);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadDocument != null ? retObjectReadDocument.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadDocument != null ? retObjectReadDocument.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -376,10 +375,9 @@ public class SchemaReference extends system.web.services.discovery.DiscoveryRefe
         java.lang.Object retObjectSchema = null;
         try {
             retObjectSchema = classInstance.Get("Schema");
-            JCObject val = (JCObject)retObjectSchema;
-            return new XmlSchema(val);
+            return new XmlSchema(retObjectSchema);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSchema != null ? retObjectSchema.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSchema != null ? retObjectSchema.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

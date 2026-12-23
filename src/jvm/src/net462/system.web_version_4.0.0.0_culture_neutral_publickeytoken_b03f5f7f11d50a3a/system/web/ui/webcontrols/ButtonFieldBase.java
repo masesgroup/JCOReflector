@@ -294,10 +294,9 @@ public class ButtonFieldBase extends system.web.ui.webcontrols.DataControlField 
         java.lang.Object retObjectButtonType = null;
         try {
             retObjectButtonType = classInstance.Get("ButtonType");
-            JCObject val = (JCObject)retObjectButtonType;
-            return new ButtonType(val);
+            return new ButtonType(retObjectButtonType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectButtonType != null ? retObjectButtonType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectButtonType != null ? retObjectButtonType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -194,10 +194,9 @@ public class DesignerDataParameter extends NetObject  {
         java.lang.Object retObjectDataType = null;
         try {
             retObjectDataType = classInstance.Get("DataType");
-            JCObject val = (JCObject)retObjectDataType;
-            return new DbType(val);
+            return new DbType(retObjectDataType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataType != null ? retObjectDataType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataType != null ? retObjectDataType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +215,9 @@ public class DesignerDataParameter extends NetObject  {
         java.lang.Object retObjectDirection = null;
         try {
             retObjectDirection = classInstance.Get("Direction");
-            JCObject val = (JCObject)retObjectDirection;
-            return new ParameterDirection(val);
+            return new ParameterDirection(retObjectDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDirection != null ? retObjectDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDirection != null ? retObjectDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

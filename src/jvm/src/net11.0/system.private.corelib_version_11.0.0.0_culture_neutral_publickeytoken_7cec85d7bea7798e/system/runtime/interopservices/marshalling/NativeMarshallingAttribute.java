@@ -191,10 +191,9 @@ public class NativeMarshallingAttribute extends system.Attribute  {
         java.lang.Object retObjectNativeType = null;
         try {
             retObjectNativeType = classInstance.Get("NativeType");
-            JCObject val = (JCObject)retObjectNativeType;
-            return new NetType(val);
+            return new NetType(retObjectNativeType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNativeType != null ? retObjectNativeType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNativeType != null ? retObjectNativeType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

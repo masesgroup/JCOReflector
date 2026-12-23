@@ -209,10 +209,9 @@ public class EntityRecordInfo extends system.data.common.DataRecordInfo  {
         java.lang.Object retObjectEntityKey = null;
         try {
             retObjectEntityKey = classInstance.Get("EntityKey");
-            JCObject val = (JCObject)retObjectEntityKey;
-            return new EntityKey(val);
+            return new EntityKey(retObjectEntityKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEntityKey != null ? retObjectEntityKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEntityKey != null ? retObjectEntityKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

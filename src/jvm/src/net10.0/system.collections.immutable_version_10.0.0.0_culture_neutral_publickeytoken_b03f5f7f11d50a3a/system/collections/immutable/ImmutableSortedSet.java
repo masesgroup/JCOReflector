@@ -173,10 +173,9 @@ public class ImmutableSortedSet extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create");
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new ImmutableSortedSet_1(objCreate);
+            return new ImmutableSortedSet_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -204,10 +203,9 @@ public class ImmutableSortedSet extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", comparer == null ? null : comparer.getJCOInstance(), item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new ImmutableSortedSet_1(objCreate);
+            return new ImmutableSortedSet_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -239,10 +237,9 @@ public class ImmutableSortedSet extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", comparer == null ? null : comparer.getJCOInstance(), items == null ? null : toObjectFromArray(items));
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new ImmutableSortedSet_1(objCreate);
+            return new ImmutableSortedSet_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -269,10 +266,9 @@ public class ImmutableSortedSet extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", comparer == null ? null : comparer.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new ImmutableSortedSet_1(objCreate);
+            return new ImmutableSortedSet_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -299,10 +295,9 @@ public class ImmutableSortedSet extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new ImmutableSortedSet_1(objCreate);
+            return new ImmutableSortedSet_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -333,10 +328,9 @@ public class ImmutableSortedSet extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", items == null ? null : toObjectFromArray(items));
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new ImmutableSortedSet_1(objCreate);
+            return new ImmutableSortedSet_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -364,10 +358,9 @@ public class ImmutableSortedSet extends NetObject  {
         java.lang.Object retObjectCreateRange = null;
         try {
             retObjectCreateRange = classType.Invoke("CreateRange", comparer == null ? null : comparer.getJCOInstance(), items == null ? null : items.getJCOInstance());
-            JCObject objCreateRange = (JCObject)retObjectCreateRange;
-            return new ImmutableSortedSet_1(objCreateRange);
+            return new ImmutableSortedSet_1(retObjectCreateRange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -395,10 +388,9 @@ public class ImmutableSortedSet extends NetObject  {
         java.lang.Object retObjectCreateRange = null;
         try {
             retObjectCreateRange = classType.Invoke("CreateRange", items == null ? null : items.getJCOInstance());
-            JCObject objCreateRange = (JCObject)retObjectCreateRange;
-            return new ImmutableSortedSet_1(objCreateRange);
+            return new ImmutableSortedSet_1(retObjectCreateRange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -426,10 +418,9 @@ public class ImmutableSortedSet extends NetObject  {
         java.lang.Object retObjectToImmutableSortedSet = null;
         try {
             retObjectToImmutableSortedSet = classType.Invoke("ToImmutableSortedSet", source == null ? null : source.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance());
-            JCObject objToImmutableSortedSet = (JCObject)retObjectToImmutableSortedSet;
-            return new ImmutableSortedSet_1(objToImmutableSortedSet);
+            return new ImmutableSortedSet_1(retObjectToImmutableSortedSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToImmutableSortedSet != null ? retObjectToImmutableSortedSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToImmutableSortedSet != null ? retObjectToImmutableSortedSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -458,10 +449,9 @@ public class ImmutableSortedSet extends NetObject  {
         java.lang.Object retObjectToImmutableSortedSet = null;
         try {
             retObjectToImmutableSortedSet = classType.Invoke("ToImmutableSortedSet", source == null ? null : source.getJCOInstance());
-            JCObject objToImmutableSortedSet = (JCObject)retObjectToImmutableSortedSet;
-            return new ImmutableSortedSet_1(objToImmutableSortedSet);
+            return new ImmutableSortedSet_1(retObjectToImmutableSortedSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToImmutableSortedSet != null ? retObjectToImmutableSortedSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToImmutableSortedSet != null ? retObjectToImmutableSortedSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

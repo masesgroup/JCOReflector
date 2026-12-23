@@ -857,10 +857,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectGetNamespacesInScope = null;
         try {
             retObjectGetNamespacesInScope = classInstance.Invoke("GetNamespacesInScope", scope == null ? null : scope.getJCOInstance());
-            JCObject objGetNamespacesInScope = (JCObject)retObjectGetNamespacesInScope;
-            return new IDictionary_2Implementation(objGetNamespacesInScope);
+            return new IDictionary_2Implementation(retObjectGetNamespacesInScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNamespacesInScope != null ? retObjectGetNamespacesInScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNamespacesInScope != null ? retObjectGetNamespacesInScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -885,10 +884,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectEvaluate = null;
         try {
             retObjectEvaluate = classInstance.Invoke("Evaluate", xpath, resolver == null ? null : resolver.getJCOInstance());
-            JCObject objEvaluate = (JCObject)retObjectEvaluate;
-            return new NetObject(objEvaluate);
+            return new NetObject(retObjectEvaluate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEvaluate != null ? retObjectEvaluate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEvaluate != null ? retObjectEvaluate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -910,10 +908,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectEvaluate = null;
         try {
             retObjectEvaluate = classInstance.Invoke("Evaluate", xpath);
-            JCObject objEvaluate = (JCObject)retObjectEvaluate;
-            return new NetObject(objEvaluate);
+            return new NetObject(retObjectEvaluate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEvaluate != null ? retObjectEvaluate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEvaluate != null ? retObjectEvaluate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -944,10 +941,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectEvaluate = null;
         try {
             retObjectEvaluate = classInstance.Invoke("Evaluate", expr == null ? null : expr.getJCOInstance(), context == null ? null : context.getJCOInstance());
-            JCObject objEvaluate = (JCObject)retObjectEvaluate;
-            return new NetObject(objEvaluate);
+            return new NetObject(retObjectEvaluate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEvaluate != null ? retObjectEvaluate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEvaluate != null ? retObjectEvaluate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -977,10 +973,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectEvaluate = null;
         try {
             retObjectEvaluate = classInstance.Invoke("Evaluate", expr == null ? null : expr.getJCOInstance());
-            JCObject objEvaluate = (JCObject)retObjectEvaluate;
-            return new NetObject(objEvaluate);
+            return new NetObject(retObjectEvaluate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEvaluate != null ? retObjectEvaluate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEvaluate != null ? retObjectEvaluate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1001,10 +996,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectValueAs = null;
         try {
             retObjectValueAs = classInstance.Invoke("ValueAs", returnType == null ? null : returnType.getJCOInstance(), nsResolver == null ? null : nsResolver.getJCOInstance());
-            JCObject objValueAs = (JCObject)retObjectValueAs;
-            return new NetObject(objValueAs);
+            return new NetObject(retObjectValueAs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValueAs != null ? retObjectValueAs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValueAs != null ? retObjectValueAs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1124,10 +1118,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectComparePosition = null;
         try {
             retObjectComparePosition = classInstance.Invoke("ComparePosition", nav == null ? null : nav.getJCOInstance());
-            JCObject objComparePosition = (JCObject)retObjectComparePosition;
-            return new XmlNodeOrder(objComparePosition);
+            return new XmlNodeOrder(retObjectComparePosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectComparePosition != null ? retObjectComparePosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectComparePosition != null ? retObjectComparePosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1155,10 +1148,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectReadSubtree = null;
         try {
             retObjectReadSubtree = classInstance.Invoke("ReadSubtree");
-            JCObject objReadSubtree = (JCObject)retObjectReadSubtree;
-            return new XmlReader(objReadSubtree);
+            return new XmlReader(retObjectReadSubtree);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadSubtree != null ? retObjectReadSubtree.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadSubtree != null ? retObjectReadSubtree.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1186,10 +1178,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectAppendChild = null;
         try {
             retObjectAppendChild = classInstance.Invoke("AppendChild");
-            JCObject objAppendChild = (JCObject)retObjectAppendChild;
-            return new XmlWriter(objAppendChild);
+            return new XmlWriter(retObjectAppendChild);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAppendChild != null ? retObjectAppendChild.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAppendChild != null ? retObjectAppendChild.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1217,10 +1208,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectCreateAttributes = null;
         try {
             retObjectCreateAttributes = classInstance.Invoke("CreateAttributes");
-            JCObject objCreateAttributes = (JCObject)retObjectCreateAttributes;
-            return new XmlWriter(objCreateAttributes);
+            return new XmlWriter(retObjectCreateAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateAttributes != null ? retObjectCreateAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateAttributes != null ? retObjectCreateAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1248,10 +1238,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectInsertAfter = null;
         try {
             retObjectInsertAfter = classInstance.Invoke("InsertAfter");
-            JCObject objInsertAfter = (JCObject)retObjectInsertAfter;
-            return new XmlWriter(objInsertAfter);
+            return new XmlWriter(retObjectInsertAfter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInsertAfter != null ? retObjectInsertAfter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInsertAfter != null ? retObjectInsertAfter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1279,10 +1268,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectInsertBefore = null;
         try {
             retObjectInsertBefore = classInstance.Invoke("InsertBefore");
-            JCObject objInsertBefore = (JCObject)retObjectInsertBefore;
-            return new XmlWriter(objInsertBefore);
+            return new XmlWriter(retObjectInsertBefore);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInsertBefore != null ? retObjectInsertBefore.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInsertBefore != null ? retObjectInsertBefore.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1310,10 +1298,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectPrependChild = null;
         try {
             retObjectPrependChild = classInstance.Invoke("PrependChild");
-            JCObject objPrependChild = (JCObject)retObjectPrependChild;
-            return new XmlWriter(objPrependChild);
+            return new XmlWriter(retObjectPrependChild);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrependChild != null ? retObjectPrependChild.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrependChild != null ? retObjectPrependChild.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1342,10 +1329,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectReplaceRange = null;
         try {
             retObjectReplaceRange = classInstance.Invoke("ReplaceRange", lastSiblingToReplace == null ? null : lastSiblingToReplace.getJCOInstance());
-            JCObject objReplaceRange = (JCObject)retObjectReplaceRange;
-            return new XmlWriter(objReplaceRange);
+            return new XmlWriter(retObjectReplaceRange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReplaceRange != null ? retObjectReplaceRange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReplaceRange != null ? retObjectReplaceRange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1367,10 +1353,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectCompile = null;
         try {
             retObjectCompile = classInstance.Invoke("Compile", xpath);
-            JCObject objCompile = (JCObject)retObjectCompile;
-            return new XPathExpression(objCompile);
+            return new XPathExpression(retObjectCompile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompile != null ? retObjectCompile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompile != null ? retObjectCompile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1389,10 +1374,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new XPathNavigator(objClone);
+            return new XPathNavigator(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1411,10 +1395,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectCreateNavigator = null;
         try {
             retObjectCreateNavigator = classInstance.Invoke("CreateNavigator");
-            JCObject objCreateNavigator = (JCObject)retObjectCreateNavigator;
-            return new XPathNavigator(objCreateNavigator);
+            return new XPathNavigator(retObjectCreateNavigator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateNavigator != null ? retObjectCreateNavigator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateNavigator != null ? retObjectCreateNavigator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1439,10 +1422,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectSelectSingleNode = null;
         try {
             retObjectSelectSingleNode = classInstance.Invoke("SelectSingleNode", xpath, resolver == null ? null : resolver.getJCOInstance());
-            JCObject objSelectSingleNode = (JCObject)retObjectSelectSingleNode;
-            return new XPathNavigator(objSelectSingleNode);
+            return new XPathNavigator(retObjectSelectSingleNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectSingleNode != null ? retObjectSelectSingleNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectSingleNode != null ? retObjectSelectSingleNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1464,10 +1446,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectSelectSingleNode = null;
         try {
             retObjectSelectSingleNode = classInstance.Invoke("SelectSingleNode", xpath);
-            JCObject objSelectSingleNode = (JCObject)retObjectSelectSingleNode;
-            return new XPathNavigator(objSelectSingleNode);
+            return new XPathNavigator(retObjectSelectSingleNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectSingleNode != null ? retObjectSelectSingleNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectSingleNode != null ? retObjectSelectSingleNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1493,10 +1474,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectSelectSingleNode = null;
         try {
             retObjectSelectSingleNode = classInstance.Invoke("SelectSingleNode", expression == null ? null : expression.getJCOInstance());
-            JCObject objSelectSingleNode = (JCObject)retObjectSelectSingleNode;
-            return new XPathNavigator(objSelectSingleNode);
+            return new XPathNavigator(retObjectSelectSingleNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectSingleNode != null ? retObjectSelectSingleNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectSingleNode != null ? retObjectSelectSingleNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1521,10 +1501,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectSelect = null;
         try {
             retObjectSelect = classInstance.Invoke("Select", xpath, resolver == null ? null : resolver.getJCOInstance());
-            JCObject objSelect = (JCObject)retObjectSelect;
-            return new XPathNodeIterator(objSelect);
+            return new XPathNodeIterator(retObjectSelect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelect != null ? retObjectSelect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelect != null ? retObjectSelect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1546,10 +1525,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectSelect = null;
         try {
             retObjectSelect = classInstance.Invoke("Select", xpath);
-            JCObject objSelect = (JCObject)retObjectSelect;
-            return new XPathNodeIterator(objSelect);
+            return new XPathNodeIterator(retObjectSelect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelect != null ? retObjectSelect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelect != null ? retObjectSelect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1576,10 +1554,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectSelect = null;
         try {
             retObjectSelect = classInstance.Invoke("Select", expr == null ? null : expr.getJCOInstance());
-            JCObject objSelect = (JCObject)retObjectSelect;
-            return new XPathNodeIterator(objSelect);
+            return new XPathNodeIterator(retObjectSelect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelect != null ? retObjectSelect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelect != null ? retObjectSelect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1604,10 +1581,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectSelectAncestors = null;
         try {
             retObjectSelectAncestors = classInstance.Invoke("SelectAncestors", name, namespaceURI, matchSelf);
-            JCObject objSelectAncestors = (JCObject)retObjectSelectAncestors;
-            return new XPathNodeIterator(objSelectAncestors);
+            return new XPathNodeIterator(retObjectSelectAncestors);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectAncestors != null ? retObjectSelectAncestors.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectAncestors != null ? retObjectSelectAncestors.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1628,10 +1604,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectSelectAncestors = null;
         try {
             retObjectSelectAncestors = classInstance.Invoke("SelectAncestors", type == null ? null : type.getJCOInstance(), matchSelf);
-            JCObject objSelectAncestors = (JCObject)retObjectSelectAncestors;
-            return new XPathNodeIterator(objSelectAncestors);
+            return new XPathNodeIterator(retObjectSelectAncestors);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectAncestors != null ? retObjectSelectAncestors.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectAncestors != null ? retObjectSelectAncestors.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1655,10 +1630,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectSelectChildren = null;
         try {
             retObjectSelectChildren = classInstance.Invoke("SelectChildren", name, namespaceURI);
-            JCObject objSelectChildren = (JCObject)retObjectSelectChildren;
-            return new XPathNodeIterator(objSelectChildren);
+            return new XPathNodeIterator(retObjectSelectChildren);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectChildren != null ? retObjectSelectChildren.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectChildren != null ? retObjectSelectChildren.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1678,10 +1652,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectSelectChildren = null;
         try {
             retObjectSelectChildren = classInstance.Invoke("SelectChildren", type == null ? null : type.getJCOInstance());
-            JCObject objSelectChildren = (JCObject)retObjectSelectChildren;
-            return new XPathNodeIterator(objSelectChildren);
+            return new XPathNodeIterator(retObjectSelectChildren);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectChildren != null ? retObjectSelectChildren.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectChildren != null ? retObjectSelectChildren.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1706,10 +1679,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectSelectDescendants = null;
         try {
             retObjectSelectDescendants = classInstance.Invoke("SelectDescendants", name, namespaceURI, matchSelf);
-            JCObject objSelectDescendants = (JCObject)retObjectSelectDescendants;
-            return new XPathNodeIterator(objSelectDescendants);
+            return new XPathNodeIterator(retObjectSelectDescendants);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectDescendants != null ? retObjectSelectDescendants.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectDescendants != null ? retObjectSelectDescendants.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1730,10 +1702,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectSelectDescendants = null;
         try {
             retObjectSelectDescendants = classInstance.Invoke("SelectDescendants", type == null ? null : type.getJCOInstance(), matchSelf);
-            JCObject objSelectDescendants = (JCObject)retObjectSelectDescendants;
-            return new XPathNodeIterator(objSelectDescendants);
+            return new XPathNodeIterator(retObjectSelectDescendants);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectDescendants != null ? retObjectSelectDescendants.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectDescendants != null ? retObjectSelectDescendants.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2526,10 +2497,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectNavigatorComparer = null;
         try {
             retObjectNavigatorComparer = classType.Get("NavigatorComparer");
-            JCObject val = (JCObject)retObjectNavigatorComparer;
-            return new IEqualityComparerImplementation(val);
+            return new IEqualityComparerImplementation(retObjectNavigatorComparer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNavigatorComparer != null ? retObjectNavigatorComparer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNavigatorComparer != null ? retObjectNavigatorComparer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2548,10 +2518,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectUnderlyingObject = null;
         try {
             retObjectUnderlyingObject = classInstance.Get("UnderlyingObject");
-            JCObject val = (JCObject)retObjectUnderlyingObject;
-            return new NetObject(val);
+            return new NetObject(retObjectUnderlyingObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnderlyingObject != null ? retObjectUnderlyingObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnderlyingObject != null ? retObjectUnderlyingObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2820,10 +2789,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectSchemaInfo = null;
         try {
             retObjectSchemaInfo = classInstance.Get("SchemaInfo");
-            JCObject val = (JCObject)retObjectSchemaInfo;
-            return new IXmlSchemaInfoImplementation(val);
+            return new IXmlSchemaInfoImplementation(retObjectSchemaInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSchemaInfo != null ? retObjectSchemaInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSchemaInfo != null ? retObjectSchemaInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2842,10 +2810,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectNameTable = null;
         try {
             retObjectNameTable = classInstance.Get("NameTable");
-            JCObject val = (JCObject)retObjectNameTable;
-            return new XmlNameTable(val);
+            return new XmlNameTable(retObjectNameTable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNameTable != null ? retObjectNameTable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNameTable != null ? retObjectNameTable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2864,10 +2831,9 @@ public class XPathNavigator extends system.xml.xpath.XPathItem  {
         java.lang.Object retObjectNodeType = null;
         try {
             retObjectNodeType = classInstance.Get("NodeType");
-            JCObject val = (JCObject)retObjectNodeType;
-            return new XPathNodeType(val);
+            return new XPathNodeType(retObjectNodeType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNodeType != null ? retObjectNodeType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNodeType != null ? retObjectNodeType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

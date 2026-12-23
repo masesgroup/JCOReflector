@@ -320,10 +320,9 @@ public class WebSocketReceiveResult extends NetObject  {
         java.lang.Object retObjectMessageType = null;
         try {
             retObjectMessageType = classInstance.Get("MessageType");
-            JCObject val = (JCObject)retObjectMessageType;
-            return new WebSocketMessageType(val);
+            return new WebSocketMessageType(retObjectMessageType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMessageType != null ? retObjectMessageType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMessageType != null ? retObjectMessageType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -359,10 +358,9 @@ public class WebSocketReceiveResult extends NetObject  {
         java.lang.Object retObjectCloseStatus = null;
         try {
             retObjectCloseStatus = classInstance.Get("CloseStatus");
-            JCObject val = (JCObject)retObjectCloseStatus;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectCloseStatus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloseStatus != null ? retObjectCloseStatus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloseStatus != null ? retObjectCloseStatus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

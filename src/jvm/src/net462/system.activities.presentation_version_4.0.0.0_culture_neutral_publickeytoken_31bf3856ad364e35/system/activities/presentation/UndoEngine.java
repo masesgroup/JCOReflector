@@ -236,10 +236,9 @@ public class UndoEngine extends NetObject  {
         java.lang.Object retObjectGetRedoActions = null;
         try {
             retObjectGetRedoActions = classInstance.Invoke("GetRedoActions");
-            JCObject objGetRedoActions = (JCObject)retObjectGetRedoActions;
-            return new IEnumerable_1Implementation(objGetRedoActions);
+            return new IEnumerable_1Implementation(retObjectGetRedoActions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRedoActions != null ? retObjectGetRedoActions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRedoActions != null ? retObjectGetRedoActions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -258,10 +257,9 @@ public class UndoEngine extends NetObject  {
         java.lang.Object retObjectGetUndoActions = null;
         try {
             retObjectGetUndoActions = classInstance.Invoke("GetUndoActions");
-            JCObject objGetUndoActions = (JCObject)retObjectGetUndoActions;
-            return new IEnumerable_1Implementation(objGetUndoActions);
+            return new IEnumerable_1Implementation(retObjectGetUndoActions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUndoActions != null ? retObjectGetUndoActions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUndoActions != null ? retObjectGetUndoActions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

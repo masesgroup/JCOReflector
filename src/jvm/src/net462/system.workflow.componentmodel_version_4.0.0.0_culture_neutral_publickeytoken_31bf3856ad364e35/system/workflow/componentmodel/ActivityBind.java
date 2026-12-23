@@ -238,10 +238,9 @@ public class ActivityBind extends system.workflow.componentmodel.serialization.M
         java.lang.Object retObjectGetRuntimeValue = null;
         try {
             retObjectGetRuntimeValue = classInstance.Invoke("GetRuntimeValue", activity == null ? null : activity.getJCOInstance());
-            JCObject objGetRuntimeValue = (JCObject)retObjectGetRuntimeValue;
-            return new NetObject(objGetRuntimeValue);
+            return new NetObject(retObjectGetRuntimeValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRuntimeValue != null ? retObjectGetRuntimeValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRuntimeValue != null ? retObjectGetRuntimeValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -277,10 +276,9 @@ public class ActivityBind extends system.workflow.componentmodel.serialization.M
         java.lang.Object retObjectGetRuntimeValue = null;
         try {
             retObjectGetRuntimeValue = classInstance.Invoke("GetRuntimeValue", activity == null ? null : activity.getJCOInstance(), targetType == null ? null : targetType.getJCOInstance());
-            JCObject objGetRuntimeValue = (JCObject)retObjectGetRuntimeValue;
-            return new NetObject(objGetRuntimeValue);
+            return new NetObject(retObjectGetRuntimeValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRuntimeValue != null ? retObjectGetRuntimeValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRuntimeValue != null ? retObjectGetRuntimeValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -300,10 +298,9 @@ public class ActivityBind extends system.workflow.componentmodel.serialization.M
         java.lang.Object retObjectProvideValue = null;
         try {
             retObjectProvideValue = classInstance.Invoke("ProvideValue", provider == null ? null : provider.getJCOInstance());
-            JCObject objProvideValue = (JCObject)retObjectProvideValue;
-            return new NetObject(objProvideValue);
+            return new NetObject(retObjectProvideValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProvideValue != null ? retObjectProvideValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProvideValue != null ? retObjectProvideValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -367,10 +364,9 @@ public class ActivityBind extends system.workflow.componentmodel.serialization.M
         java.lang.Object retObjectUserData = null;
         try {
             retObjectUserData = classInstance.Get("UserData");
-            JCObject val = (JCObject)retObjectUserData;
-            return new IDictionaryImplementation(val);
+            return new IDictionaryImplementation(retObjectUserData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUserData != null ? retObjectUserData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUserData != null ? retObjectUserData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

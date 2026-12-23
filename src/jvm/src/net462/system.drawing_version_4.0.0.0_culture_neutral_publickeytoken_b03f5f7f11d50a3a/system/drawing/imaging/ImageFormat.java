@@ -192,10 +192,9 @@ public class ImageFormat extends NetObject  {
         java.lang.Object retObjectBmp = null;
         try {
             retObjectBmp = classType.Get("Bmp");
-            JCObject val = (JCObject)retObjectBmp;
-            return new ImageFormat(val);
+            return new ImageFormat(retObjectBmp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBmp != null ? retObjectBmp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBmp != null ? retObjectBmp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -214,10 +213,9 @@ public class ImageFormat extends NetObject  {
         java.lang.Object retObjectEmf = null;
         try {
             retObjectEmf = classType.Get("Emf");
-            JCObject val = (JCObject)retObjectEmf;
-            return new ImageFormat(val);
+            return new ImageFormat(retObjectEmf);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEmf != null ? retObjectEmf.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEmf != null ? retObjectEmf.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -236,10 +234,9 @@ public class ImageFormat extends NetObject  {
         java.lang.Object retObjectExif = null;
         try {
             retObjectExif = classType.Get("Exif");
-            JCObject val = (JCObject)retObjectExif;
-            return new ImageFormat(val);
+            return new ImageFormat(retObjectExif);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExif != null ? retObjectExif.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExif != null ? retObjectExif.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -258,10 +255,9 @@ public class ImageFormat extends NetObject  {
         java.lang.Object retObjectGif = null;
         try {
             retObjectGif = classType.Get("Gif");
-            JCObject val = (JCObject)retObjectGif;
-            return new ImageFormat(val);
+            return new ImageFormat(retObjectGif);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGif != null ? retObjectGif.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGif != null ? retObjectGif.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -280,10 +276,9 @@ public class ImageFormat extends NetObject  {
         java.lang.Object retObjectIcon = null;
         try {
             retObjectIcon = classType.Get("Icon");
-            JCObject val = (JCObject)retObjectIcon;
-            return new ImageFormat(val);
+            return new ImageFormat(retObjectIcon);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIcon != null ? retObjectIcon.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIcon != null ? retObjectIcon.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -302,10 +297,9 @@ public class ImageFormat extends NetObject  {
         java.lang.Object retObjectJpeg = null;
         try {
             retObjectJpeg = classType.Get("Jpeg");
-            JCObject val = (JCObject)retObjectJpeg;
-            return new ImageFormat(val);
+            return new ImageFormat(retObjectJpeg);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectJpeg != null ? retObjectJpeg.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectJpeg != null ? retObjectJpeg.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -324,10 +318,9 @@ public class ImageFormat extends NetObject  {
         java.lang.Object retObjectMemoryBmp = null;
         try {
             retObjectMemoryBmp = classType.Get("MemoryBmp");
-            JCObject val = (JCObject)retObjectMemoryBmp;
-            return new ImageFormat(val);
+            return new ImageFormat(retObjectMemoryBmp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMemoryBmp != null ? retObjectMemoryBmp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMemoryBmp != null ? retObjectMemoryBmp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -346,10 +339,9 @@ public class ImageFormat extends NetObject  {
         java.lang.Object retObjectPng = null;
         try {
             retObjectPng = classType.Get("Png");
-            JCObject val = (JCObject)retObjectPng;
-            return new ImageFormat(val);
+            return new ImageFormat(retObjectPng);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPng != null ? retObjectPng.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPng != null ? retObjectPng.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -368,10 +360,9 @@ public class ImageFormat extends NetObject  {
         java.lang.Object retObjectTiff = null;
         try {
             retObjectTiff = classType.Get("Tiff");
-            JCObject val = (JCObject)retObjectTiff;
-            return new ImageFormat(val);
+            return new ImageFormat(retObjectTiff);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTiff != null ? retObjectTiff.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTiff != null ? retObjectTiff.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -390,10 +381,9 @@ public class ImageFormat extends NetObject  {
         java.lang.Object retObjectWmf = null;
         try {
             retObjectWmf = classType.Get("Wmf");
-            JCObject val = (JCObject)retObjectWmf;
-            return new ImageFormat(val);
+            return new ImageFormat(retObjectWmf);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWmf != null ? retObjectWmf.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWmf != null ? retObjectWmf.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -412,10 +402,9 @@ public class ImageFormat extends NetObject  {
         java.lang.Object retObjectGuid = null;
         try {
             retObjectGuid = classInstance.Get("Guid");
-            JCObject val = (JCObject)retObjectGuid;
-            return new Guid(val);
+            return new Guid(retObjectGuid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGuid != null ? retObjectGuid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGuid != null ? retObjectGuid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

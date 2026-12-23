@@ -207,10 +207,9 @@ public class CodeGroup extends NetObject  {
         java.lang.Object retObjectCopy = null;
         try {
             retObjectCopy = classInstance.Invoke("Copy");
-            JCObject objCopy = (JCObject)retObjectCopy;
-            return new CodeGroup(objCopy);
+            return new CodeGroup(retObjectCopy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCopy != null ? retObjectCopy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCopy != null ? retObjectCopy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -230,10 +229,9 @@ public class CodeGroup extends NetObject  {
         java.lang.Object retObjectResolveMatchingCodeGroups = null;
         try {
             retObjectResolveMatchingCodeGroups = classInstance.Invoke("ResolveMatchingCodeGroups", evidence == null ? null : evidence.getJCOInstance());
-            JCObject objResolveMatchingCodeGroups = (JCObject)retObjectResolveMatchingCodeGroups;
-            return new CodeGroup(objResolveMatchingCodeGroups);
+            return new CodeGroup(retObjectResolveMatchingCodeGroups);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveMatchingCodeGroups != null ? retObjectResolveMatchingCodeGroups.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveMatchingCodeGroups != null ? retObjectResolveMatchingCodeGroups.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -253,10 +251,9 @@ public class CodeGroup extends NetObject  {
         java.lang.Object retObjectResolve = null;
         try {
             retObjectResolve = classInstance.Invoke("Resolve", evidence == null ? null : evidence.getJCOInstance());
-            JCObject objResolve = (JCObject)retObjectResolve;
-            return new PolicyStatement(objResolve);
+            return new PolicyStatement(retObjectResolve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -288,10 +285,9 @@ public class CodeGroup extends NetObject  {
         java.lang.Object retObjectToXml = null;
         try {
             retObjectToXml = classInstance.Invoke("ToXml");
-            JCObject objToXml = (JCObject)retObjectToXml;
-            return new SecurityElement(objToXml);
+            return new SecurityElement(retObjectToXml);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToXml != null ? retObjectToXml.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToXml != null ? retObjectToXml.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -322,10 +318,9 @@ public class CodeGroup extends NetObject  {
         java.lang.Object retObjectToXml = null;
         try {
             retObjectToXml = classInstance.Invoke("ToXml", level == null ? null : level.getJCOInstance());
-            JCObject objToXml = (JCObject)retObjectToXml;
-            return new SecurityElement(objToXml);
+            return new SecurityElement(retObjectToXml);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToXml != null ? retObjectToXml.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToXml != null ? retObjectToXml.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -453,10 +448,9 @@ public class CodeGroup extends NetObject  {
         java.lang.Object retObjectChildren = null;
         try {
             retObjectChildren = classInstance.Get("Children");
-            JCObject val = (JCObject)retObjectChildren;
-            return new IListImplementation(val);
+            return new IListImplementation(retObjectChildren);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChildren != null ? retObjectChildren.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChildren != null ? retObjectChildren.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -510,10 +504,9 @@ public class CodeGroup extends NetObject  {
         java.lang.Object retObjectMembershipCondition = null;
         try {
             retObjectMembershipCondition = classInstance.Get("MembershipCondition");
-            JCObject val = (JCObject)retObjectMembershipCondition;
-            return new IMembershipConditionImplementation(val);
+            return new IMembershipConditionImplementation(retObjectMembershipCondition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMembershipCondition != null ? retObjectMembershipCondition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMembershipCondition != null ? retObjectMembershipCondition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -563,10 +556,9 @@ public class CodeGroup extends NetObject  {
         java.lang.Object retObjectPolicyStatement = null;
         try {
             retObjectPolicyStatement = classInstance.Get("PolicyStatement");
-            JCObject val = (JCObject)retObjectPolicyStatement;
-            return new PolicyStatement(val);
+            return new PolicyStatement(retObjectPolicyStatement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPolicyStatement != null ? retObjectPolicyStatement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPolicyStatement != null ? retObjectPolicyStatement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

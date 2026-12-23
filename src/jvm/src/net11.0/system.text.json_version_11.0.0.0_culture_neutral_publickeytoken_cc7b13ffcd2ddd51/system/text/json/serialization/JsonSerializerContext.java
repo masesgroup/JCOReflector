@@ -170,10 +170,9 @@ public class JsonSerializerContext extends NetObject  {
         java.lang.Object retObjectGetTypeInfo = null;
         try {
             retObjectGetTypeInfo = classInstance.Invoke("GetTypeInfo", type == null ? null : type.getJCOInstance());
-            JCObject objGetTypeInfo = (JCObject)retObjectGetTypeInfo;
-            return new JsonTypeInfo(objGetTypeInfo);
+            return new JsonTypeInfo(retObjectGetTypeInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTypeInfo != null ? retObjectGetTypeInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTypeInfo != null ? retObjectGetTypeInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +215,9 @@ public class JsonSerializerContext extends NetObject  {
         java.lang.Object retObjectOptions = null;
         try {
             retObjectOptions = classInstance.Get("Options");
-            JCObject val = (JCObject)retObjectOptions;
-            return new JsonSerializerOptions(val);
+            return new JsonSerializerOptions(retObjectOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOptions != null ? retObjectOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOptions != null ? retObjectOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

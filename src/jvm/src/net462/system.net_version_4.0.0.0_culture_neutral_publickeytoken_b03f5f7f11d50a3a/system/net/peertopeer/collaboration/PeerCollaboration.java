@@ -199,10 +199,9 @@ public class PeerCollaboration extends NetObject  {
         java.lang.Object retObjectGetLocalRegisteredApplications = null;
         try {
             retObjectGetLocalRegisteredApplications = classType.Invoke("GetLocalRegisteredApplications");
-            JCObject objGetLocalRegisteredApplications = (JCObject)retObjectGetLocalRegisteredApplications;
-            return new PeerApplicationCollection(objGetLocalRegisteredApplications);
+            return new PeerApplicationCollection(retObjectGetLocalRegisteredApplications);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLocalRegisteredApplications != null ? retObjectGetLocalRegisteredApplications.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLocalRegisteredApplications != null ? retObjectGetLocalRegisteredApplications.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -243,10 +242,9 @@ public class PeerCollaboration extends NetObject  {
         java.lang.Object retObjectGetLocalRegisteredApplications = null;
         try {
             retObjectGetLocalRegisteredApplications = classType.Invoke("GetLocalRegisteredApplications", type == null ? null : type.getJCOInstance());
-            JCObject objGetLocalRegisteredApplications = (JCObject)retObjectGetLocalRegisteredApplications;
-            return new PeerApplicationCollection(objGetLocalRegisteredApplications);
+            return new PeerApplicationCollection(retObjectGetLocalRegisteredApplications);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLocalRegisteredApplications != null ? retObjectGetLocalRegisteredApplications.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLocalRegisteredApplications != null ? retObjectGetLocalRegisteredApplications.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -286,10 +284,9 @@ public class PeerCollaboration extends NetObject  {
         java.lang.Object retObjectGetPeersNearMe = null;
         try {
             retObjectGetPeersNearMe = classType.Invoke("GetPeersNearMe");
-            JCObject objGetPeersNearMe = (JCObject)retObjectGetPeersNearMe;
-            return new PeerNearMeCollection(objGetPeersNearMe);
+            return new PeerNearMeCollection(retObjectGetPeersNearMe);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPeersNearMe != null ? retObjectGetPeersNearMe.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPeersNearMe != null ? retObjectGetPeersNearMe.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -328,10 +325,9 @@ public class PeerCollaboration extends NetObject  {
         java.lang.Object retObjectGetLocalSetObjects = null;
         try {
             retObjectGetLocalSetObjects = classType.Invoke("GetLocalSetObjects");
-            JCObject objGetLocalSetObjects = (JCObject)retObjectGetLocalSetObjects;
-            return new PeerObjectCollection(objGetLocalSetObjects);
+            return new PeerObjectCollection(retObjectGetLocalSetObjects);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLocalSetObjects != null ? retObjectGetLocalSetObjects.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLocalSetObjects != null ? retObjectGetLocalSetObjects.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -581,10 +577,9 @@ public class PeerCollaboration extends NetObject  {
         java.lang.Object retObjectSynchronizingObject = null;
         try {
             retObjectSynchronizingObject = classType.Get("SynchronizingObject");
-            JCObject val = (JCObject)retObjectSynchronizingObject;
-            return new ISynchronizeInvokeImplementation(val);
+            return new ISynchronizeInvokeImplementation(retObjectSynchronizingObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSynchronizingObject != null ? retObjectSynchronizingObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSynchronizingObject != null ? retObjectSynchronizingObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -635,10 +630,9 @@ public class PeerCollaboration extends NetObject  {
         java.lang.Object retObjectContactManager = null;
         try {
             retObjectContactManager = classType.Get("ContactManager");
-            JCObject val = (JCObject)retObjectContactManager;
-            return new ContactManager(val);
+            return new ContactManager(retObjectContactManager);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContactManager != null ? retObjectContactManager.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContactManager != null ? retObjectContactManager.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -681,10 +675,9 @@ public class PeerCollaboration extends NetObject  {
         java.lang.Object retObjectApplicationLaunchInfo = null;
         try {
             retObjectApplicationLaunchInfo = classType.Get("ApplicationLaunchInfo");
-            JCObject val = (JCObject)retObjectApplicationLaunchInfo;
-            return new PeerApplicationLaunchInfo(val);
+            return new PeerApplicationLaunchInfo(retObjectApplicationLaunchInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectApplicationLaunchInfo != null ? retObjectApplicationLaunchInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectApplicationLaunchInfo != null ? retObjectApplicationLaunchInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -723,10 +716,9 @@ public class PeerCollaboration extends NetObject  {
         java.lang.Object retObjectLocalPresenceInfo = null;
         try {
             retObjectLocalPresenceInfo = classType.Get("LocalPresenceInfo");
-            JCObject val = (JCObject)retObjectLocalPresenceInfo;
-            return new PeerPresenceInfo(val);
+            return new PeerPresenceInfo(retObjectLocalPresenceInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocalPresenceInfo != null ? retObjectLocalPresenceInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocalPresenceInfo != null ? retObjectLocalPresenceInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -802,10 +794,9 @@ public class PeerCollaboration extends NetObject  {
         java.lang.Object retObjectSignInScope = null;
         try {
             retObjectSignInScope = classType.Get("SignInScope");
-            JCObject val = (JCObject)retObjectSignInScope;
-            return new PeerScope(val);
+            return new PeerScope(retObjectSignInScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSignInScope != null ? retObjectSignInScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSignInScope != null ? retObjectSignInScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

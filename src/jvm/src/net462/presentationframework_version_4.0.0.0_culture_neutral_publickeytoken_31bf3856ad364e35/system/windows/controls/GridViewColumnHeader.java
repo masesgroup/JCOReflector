@@ -226,10 +226,9 @@ public class GridViewColumnHeader extends system.windows.controls.primitives.But
         java.lang.Object retObjectColumn = null;
         try {
             retObjectColumn = classInstance.Get("Column");
-            JCObject val = (JCObject)retObjectColumn;
-            return new GridViewColumn(val);
+            return new GridViewColumn(retObjectColumn);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColumn != null ? retObjectColumn.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColumn != null ? retObjectColumn.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -256,10 +255,9 @@ public class GridViewColumnHeader extends system.windows.controls.primitives.But
         java.lang.Object retObjectRole = null;
         try {
             retObjectRole = classInstance.Get("Role");
-            JCObject val = (JCObject)retObjectRole;
-            return new GridViewColumnHeaderRole(val);
+            return new GridViewColumnHeaderRole(retObjectRole);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRole != null ? retObjectRole.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRole != null ? retObjectRole.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

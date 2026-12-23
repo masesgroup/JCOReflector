@@ -386,10 +386,9 @@ public class RectangleGeometry extends system.windows.media.Geometry  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new RectangleGeometry(objClone);
+            return new RectangleGeometry(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -418,10 +417,9 @@ public class RectangleGeometry extends system.windows.media.Geometry  {
         java.lang.Object retObjectCloneCurrentValue = null;
         try {
             retObjectCloneCurrentValue = classInstance.Invoke("CloneCurrentValue");
-            JCObject objCloneCurrentValue = (JCObject)retObjectCloneCurrentValue;
-            return new RectangleGeometry(objCloneCurrentValue);
+            return new RectangleGeometry(retObjectCloneCurrentValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -614,10 +612,9 @@ public class RectangleGeometry extends system.windows.media.Geometry  {
         java.lang.Object retObjectRect = null;
         try {
             retObjectRect = classInstance.Get("Rect");
-            JCObject val = (JCObject)retObjectRect;
-            return new Rect(val);
+            return new Rect(retObjectRect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRect != null ? retObjectRect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRect != null ? retObjectRect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

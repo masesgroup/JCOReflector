@@ -223,10 +223,9 @@ public class CorHeader extends NetObject  {
         java.lang.Object retObjectFlags = null;
         try {
             retObjectFlags = classInstance.Get("Flags");
-            JCObject val = (JCObject)retObjectFlags;
-            return new CorFlags(val);
+            return new CorFlags(retObjectFlags);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlags != null ? retObjectFlags.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlags != null ? retObjectFlags.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -245,10 +244,9 @@ public class CorHeader extends NetObject  {
         java.lang.Object retObjectCodeManagerTableDirectory = null;
         try {
             retObjectCodeManagerTableDirectory = classInstance.Get("CodeManagerTableDirectory");
-            JCObject val = (JCObject)retObjectCodeManagerTableDirectory;
-            return new DirectoryEntry(val);
+            return new DirectoryEntry(retObjectCodeManagerTableDirectory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCodeManagerTableDirectory != null ? retObjectCodeManagerTableDirectory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCodeManagerTableDirectory != null ? retObjectCodeManagerTableDirectory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -267,10 +265,9 @@ public class CorHeader extends NetObject  {
         java.lang.Object retObjectExportAddressTableJumpsDirectory = null;
         try {
             retObjectExportAddressTableJumpsDirectory = classInstance.Get("ExportAddressTableJumpsDirectory");
-            JCObject val = (JCObject)retObjectExportAddressTableJumpsDirectory;
-            return new DirectoryEntry(val);
+            return new DirectoryEntry(retObjectExportAddressTableJumpsDirectory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExportAddressTableJumpsDirectory != null ? retObjectExportAddressTableJumpsDirectory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExportAddressTableJumpsDirectory != null ? retObjectExportAddressTableJumpsDirectory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -289,10 +286,9 @@ public class CorHeader extends NetObject  {
         java.lang.Object retObjectManagedNativeHeaderDirectory = null;
         try {
             retObjectManagedNativeHeaderDirectory = classInstance.Get("ManagedNativeHeaderDirectory");
-            JCObject val = (JCObject)retObjectManagedNativeHeaderDirectory;
-            return new DirectoryEntry(val);
+            return new DirectoryEntry(retObjectManagedNativeHeaderDirectory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectManagedNativeHeaderDirectory != null ? retObjectManagedNativeHeaderDirectory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectManagedNativeHeaderDirectory != null ? retObjectManagedNativeHeaderDirectory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -311,10 +307,9 @@ public class CorHeader extends NetObject  {
         java.lang.Object retObjectMetadataDirectory = null;
         try {
             retObjectMetadataDirectory = classInstance.Get("MetadataDirectory");
-            JCObject val = (JCObject)retObjectMetadataDirectory;
-            return new DirectoryEntry(val);
+            return new DirectoryEntry(retObjectMetadataDirectory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMetadataDirectory != null ? retObjectMetadataDirectory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMetadataDirectory != null ? retObjectMetadataDirectory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -333,10 +328,9 @@ public class CorHeader extends NetObject  {
         java.lang.Object retObjectResourcesDirectory = null;
         try {
             retObjectResourcesDirectory = classInstance.Get("ResourcesDirectory");
-            JCObject val = (JCObject)retObjectResourcesDirectory;
-            return new DirectoryEntry(val);
+            return new DirectoryEntry(retObjectResourcesDirectory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResourcesDirectory != null ? retObjectResourcesDirectory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResourcesDirectory != null ? retObjectResourcesDirectory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -355,10 +349,9 @@ public class CorHeader extends NetObject  {
         java.lang.Object retObjectStrongNameSignatureDirectory = null;
         try {
             retObjectStrongNameSignatureDirectory = classInstance.Get("StrongNameSignatureDirectory");
-            JCObject val = (JCObject)retObjectStrongNameSignatureDirectory;
-            return new DirectoryEntry(val);
+            return new DirectoryEntry(retObjectStrongNameSignatureDirectory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStrongNameSignatureDirectory != null ? retObjectStrongNameSignatureDirectory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStrongNameSignatureDirectory != null ? retObjectStrongNameSignatureDirectory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -377,10 +370,9 @@ public class CorHeader extends NetObject  {
         java.lang.Object retObjectVtableFixupsDirectory = null;
         try {
             retObjectVtableFixupsDirectory = classInstance.Get("VtableFixupsDirectory");
-            JCObject val = (JCObject)retObjectVtableFixupsDirectory;
-            return new DirectoryEntry(val);
+            return new DirectoryEntry(retObjectVtableFixupsDirectory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVtableFixupsDirectory != null ? retObjectVtableFixupsDirectory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVtableFixupsDirectory != null ? retObjectVtableFixupsDirectory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -399,10 +391,9 @@ public class CorHeader extends NetObject  {
         java.lang.Object retObjectMajorRuntimeVersion = null;
         try {
             retObjectMajorRuntimeVersion = classInstance.Get("MajorRuntimeVersion");
-            JCObject val = (JCObject)retObjectMajorRuntimeVersion;
-            return new UInt16(val);
+            return new UInt16(retObjectMajorRuntimeVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMajorRuntimeVersion != null ? retObjectMajorRuntimeVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMajorRuntimeVersion != null ? retObjectMajorRuntimeVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -421,10 +412,9 @@ public class CorHeader extends NetObject  {
         java.lang.Object retObjectMinorRuntimeVersion = null;
         try {
             retObjectMinorRuntimeVersion = classInstance.Get("MinorRuntimeVersion");
-            JCObject val = (JCObject)retObjectMinorRuntimeVersion;
-            return new UInt16(val);
+            return new UInt16(retObjectMinorRuntimeVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinorRuntimeVersion != null ? retObjectMinorRuntimeVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinorRuntimeVersion != null ? retObjectMinorRuntimeVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

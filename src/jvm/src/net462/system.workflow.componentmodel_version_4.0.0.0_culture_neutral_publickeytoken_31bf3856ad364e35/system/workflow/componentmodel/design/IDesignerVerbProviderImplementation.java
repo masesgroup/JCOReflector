@@ -159,10 +159,9 @@ public class IDesignerVerbProviderImplementation extends NetObject implements ID
         java.lang.Object retObjectGetVerbs = null;
         try {
             retObjectGetVerbs = classInstance.Invoke("GetVerbs", activityDesigner == null ? null : activityDesigner.getJCOInstance());
-            JCObject objGetVerbs = (JCObject)retObjectGetVerbs;
-            return new ActivityDesignerVerbCollection(objGetVerbs);
+            return new ActivityDesignerVerbCollection(retObjectGetVerbs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetVerbs != null ? retObjectGetVerbs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetVerbs != null ? retObjectGetVerbs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

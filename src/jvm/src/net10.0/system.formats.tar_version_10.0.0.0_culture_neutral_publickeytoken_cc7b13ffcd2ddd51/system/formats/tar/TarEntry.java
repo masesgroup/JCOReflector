@@ -190,10 +190,9 @@ public class TarEntry extends NetObject  {
         java.lang.Object retObjectExtractToFileAsync = null;
         try {
             retObjectExtractToFileAsync = classInstance.Invoke("ExtractToFileAsync", destinationFileName, overwrite, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objExtractToFileAsync = (JCObject)retObjectExtractToFileAsync;
-            return new Task(objExtractToFileAsync);
+            return new Task(retObjectExtractToFileAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtractToFileAsync != null ? retObjectExtractToFileAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtractToFileAsync != null ? retObjectExtractToFileAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -515,10 +514,9 @@ public class TarEntry extends NetObject  {
         java.lang.Object retObjectModificationTime = null;
         try {
             retObjectModificationTime = classInstance.Get("ModificationTime");
-            JCObject val = (JCObject)retObjectModificationTime;
-            return new DateTimeOffset(val);
+            return new DateTimeOffset(retObjectModificationTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectModificationTime != null ? retObjectModificationTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectModificationTime != null ? retObjectModificationTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -565,10 +563,9 @@ public class TarEntry extends NetObject  {
         java.lang.Object retObjectFormat = null;
         try {
             retObjectFormat = classInstance.Get("Format");
-            JCObject val = (JCObject)retObjectFormat;
-            return new TarEntryFormat(val);
+            return new TarEntryFormat(retObjectFormat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFormat != null ? retObjectFormat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFormat != null ? retObjectFormat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -587,10 +584,9 @@ public class TarEntry extends NetObject  {
         java.lang.Object retObjectEntryType = null;
         try {
             retObjectEntryType = classInstance.Get("EntryType");
-            JCObject val = (JCObject)retObjectEntryType;
-            return new TarEntryType(val);
+            return new TarEntryType(retObjectEntryType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEntryType != null ? retObjectEntryType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEntryType != null ? retObjectEntryType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -609,10 +605,9 @@ public class TarEntry extends NetObject  {
         java.lang.Object retObjectDataStream = null;
         try {
             retObjectDataStream = classInstance.Get("DataStream");
-            JCObject val = (JCObject)retObjectDataStream;
-            return new Stream(val);
+            return new Stream(retObjectDataStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataStream != null ? retObjectDataStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataStream != null ? retObjectDataStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -658,10 +653,9 @@ public class TarEntry extends NetObject  {
         java.lang.Object retObjectMode = null;
         try {
             retObjectMode = classInstance.Get("Mode");
-            JCObject val = (JCObject)retObjectMode;
-            return new UnixFileMode(val);
+            return new UnixFileMode(retObjectMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMode != null ? retObjectMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMode != null ? retObjectMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

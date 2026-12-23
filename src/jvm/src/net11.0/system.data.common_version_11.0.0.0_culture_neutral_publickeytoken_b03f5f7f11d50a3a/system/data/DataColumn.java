@@ -844,10 +844,9 @@ public class DataColumn extends system.componentmodel.MarshalByValueComponent  {
         java.lang.Object retObjectDateTimeMode = null;
         try {
             retObjectDateTimeMode = classInstance.Get("DateTimeMode");
-            JCObject val = (JCObject)retObjectDateTimeMode;
-            return new DataSetDateTime(val);
+            return new DataSetDateTime(retObjectDateTimeMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDateTimeMode != null ? retObjectDateTimeMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDateTimeMode != null ? retObjectDateTimeMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -891,10 +890,9 @@ public class DataColumn extends system.componentmodel.MarshalByValueComponent  {
         java.lang.Object retObjectTable = null;
         try {
             retObjectTable = classInstance.Get("Table");
-            JCObject val = (JCObject)retObjectTable;
-            return new DataTable(val);
+            return new DataTable(retObjectTable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTable != null ? retObjectTable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTable != null ? retObjectTable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -913,10 +911,9 @@ public class DataColumn extends system.componentmodel.MarshalByValueComponent  {
         java.lang.Object retObjectColumnMapping = null;
         try {
             retObjectColumnMapping = classInstance.Get("ColumnMapping");
-            JCObject val = (JCObject)retObjectColumnMapping;
-            return new MappingType(val);
+            return new MappingType(retObjectColumnMapping);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColumnMapping != null ? retObjectColumnMapping.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColumnMapping != null ? retObjectColumnMapping.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -972,10 +969,9 @@ public class DataColumn extends system.componentmodel.MarshalByValueComponent  {
         java.lang.Object retObjectExtendedProperties = null;
         try {
             retObjectExtendedProperties = classInstance.Get("ExtendedProperties");
-            JCObject val = (JCObject)retObjectExtendedProperties;
-            return new PropertyCollection(val);
+            return new PropertyCollection(retObjectExtendedProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtendedProperties != null ? retObjectExtendedProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtendedProperties != null ? retObjectExtendedProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1013,10 +1009,9 @@ public class DataColumn extends system.componentmodel.MarshalByValueComponent  {
         java.lang.Object retObjectDefaultValue = null;
         try {
             retObjectDefaultValue = classInstance.Get("DefaultValue");
-            JCObject val = (JCObject)retObjectDefaultValue;
-            return new NetObject(val);
+            return new NetObject(retObjectDefaultValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultValue != null ? retObjectDefaultValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultValue != null ? retObjectDefaultValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1332,10 +1327,9 @@ public class DataColumn extends system.componentmodel.MarshalByValueComponent  {
         java.lang.Object retObjectDataType = null;
         try {
             retObjectDataType = classInstance.Get("DataType");
-            JCObject val = (JCObject)retObjectDataType;
-            return new NetType(val);
+            return new NetType(retObjectDataType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataType != null ? retObjectDataType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataType != null ? retObjectDataType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

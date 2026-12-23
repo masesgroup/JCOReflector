@@ -637,10 +637,9 @@ public class TextPointer extends system.windows.documents.ContentPosition  {
         java.lang.Object retObjectGetAdjacentElement = null;
         try {
             retObjectGetAdjacentElement = classInstance.Invoke("GetAdjacentElement", direction == null ? null : direction.getJCOInstance());
-            JCObject objGetAdjacentElement = (JCObject)retObjectGetAdjacentElement;
-            return new DependencyObject(objGetAdjacentElement);
+            return new DependencyObject(retObjectGetAdjacentElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAdjacentElement != null ? retObjectGetAdjacentElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAdjacentElement != null ? retObjectGetAdjacentElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -660,10 +659,9 @@ public class TextPointer extends system.windows.documents.ContentPosition  {
         java.lang.Object retObjectGetInsertionPosition = null;
         try {
             retObjectGetInsertionPosition = classInstance.Invoke("GetInsertionPosition", direction == null ? null : direction.getJCOInstance());
-            JCObject objGetInsertionPosition = (JCObject)retObjectGetInsertionPosition;
-            return new TextPointer(objGetInsertionPosition);
+            return new TextPointer(retObjectGetInsertionPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetInsertionPosition != null ? retObjectGetInsertionPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetInsertionPosition != null ? retObjectGetInsertionPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -690,10 +688,9 @@ public class TextPointer extends system.windows.documents.ContentPosition  {
         java.lang.Object retObjectGetLineStartPosition = null;
         try {
             retObjectGetLineStartPosition = classInstance.Invoke("GetLineStartPosition", count);
-            JCObject objGetLineStartPosition = (JCObject)retObjectGetLineStartPosition;
-            return new TextPointer(objGetLineStartPosition);
+            return new TextPointer(retObjectGetLineStartPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLineStartPosition != null ? retObjectGetLineStartPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLineStartPosition != null ? retObjectGetLineStartPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -727,10 +724,9 @@ public class TextPointer extends system.windows.documents.ContentPosition  {
         java.lang.Object retObjectGetLineStartPosition = null;
         try {
             retObjectGetLineStartPosition = classInstance.Invoke("GetLineStartPosition", count, actualCount.getJCRefOut());
-            JCObject objGetLineStartPosition = (JCObject)retObjectGetLineStartPosition;
-            return new TextPointer(objGetLineStartPosition);
+            return new TextPointer(retObjectGetLineStartPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLineStartPosition != null ? retObjectGetLineStartPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLineStartPosition != null ? retObjectGetLineStartPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -750,10 +746,9 @@ public class TextPointer extends system.windows.documents.ContentPosition  {
         java.lang.Object retObjectGetNextContextPosition = null;
         try {
             retObjectGetNextContextPosition = classInstance.Invoke("GetNextContextPosition", direction == null ? null : direction.getJCOInstance());
-            JCObject objGetNextContextPosition = (JCObject)retObjectGetNextContextPosition;
-            return new TextPointer(objGetNextContextPosition);
+            return new TextPointer(retObjectGetNextContextPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNextContextPosition != null ? retObjectGetNextContextPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNextContextPosition != null ? retObjectGetNextContextPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -773,10 +768,9 @@ public class TextPointer extends system.windows.documents.ContentPosition  {
         java.lang.Object retObjectGetNextInsertionPosition = null;
         try {
             retObjectGetNextInsertionPosition = classInstance.Invoke("GetNextInsertionPosition", direction == null ? null : direction.getJCOInstance());
-            JCObject objGetNextInsertionPosition = (JCObject)retObjectGetNextInsertionPosition;
-            return new TextPointer(objGetNextInsertionPosition);
+            return new TextPointer(retObjectGetNextInsertionPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNextInsertionPosition != null ? retObjectGetNextInsertionPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNextInsertionPosition != null ? retObjectGetNextInsertionPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -798,10 +792,9 @@ public class TextPointer extends system.windows.documents.ContentPosition  {
         java.lang.Object retObjectGetPositionAtOffset = null;
         try {
             retObjectGetPositionAtOffset = classInstance.Invoke("GetPositionAtOffset", offset);
-            JCObject objGetPositionAtOffset = (JCObject)retObjectGetPositionAtOffset;
-            return new TextPointer(objGetPositionAtOffset);
+            return new TextPointer(retObjectGetPositionAtOffset);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPositionAtOffset != null ? retObjectGetPositionAtOffset.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPositionAtOffset != null ? retObjectGetPositionAtOffset.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -828,10 +821,9 @@ public class TextPointer extends system.windows.documents.ContentPosition  {
         java.lang.Object retObjectGetPositionAtOffset = null;
         try {
             retObjectGetPositionAtOffset = classInstance.Invoke("GetPositionAtOffset", offset, direction == null ? null : direction.getJCOInstance());
-            JCObject objGetPositionAtOffset = (JCObject)retObjectGetPositionAtOffset;
-            return new TextPointer(objGetPositionAtOffset);
+            return new TextPointer(retObjectGetPositionAtOffset);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPositionAtOffset != null ? retObjectGetPositionAtOffset.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPositionAtOffset != null ? retObjectGetPositionAtOffset.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -863,10 +855,9 @@ public class TextPointer extends system.windows.documents.ContentPosition  {
         java.lang.Object retObjectInsertLineBreak = null;
         try {
             retObjectInsertLineBreak = classInstance.Invoke("InsertLineBreak");
-            JCObject objInsertLineBreak = (JCObject)retObjectInsertLineBreak;
-            return new TextPointer(objInsertLineBreak);
+            return new TextPointer(retObjectInsertLineBreak);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInsertLineBreak != null ? retObjectInsertLineBreak.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInsertLineBreak != null ? retObjectInsertLineBreak.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -898,10 +889,9 @@ public class TextPointer extends system.windows.documents.ContentPosition  {
         java.lang.Object retObjectInsertParagraphBreak = null;
         try {
             retObjectInsertParagraphBreak = classInstance.Invoke("InsertParagraphBreak");
-            JCObject objInsertParagraphBreak = (JCObject)retObjectInsertParagraphBreak;
-            return new TextPointer(objInsertParagraphBreak);
+            return new TextPointer(retObjectInsertParagraphBreak);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInsertParagraphBreak != null ? retObjectInsertParagraphBreak.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInsertParagraphBreak != null ? retObjectInsertParagraphBreak.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -938,10 +928,9 @@ public class TextPointer extends system.windows.documents.ContentPosition  {
         java.lang.Object retObjectGetPointerContext = null;
         try {
             retObjectGetPointerContext = classInstance.Invoke("GetPointerContext", direction == null ? null : direction.getJCOInstance());
-            JCObject objGetPointerContext = (JCObject)retObjectGetPointerContext;
-            return new TextPointerContext(objGetPointerContext);
+            return new TextPointerContext(retObjectGetPointerContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPointerContext != null ? retObjectGetPointerContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPointerContext != null ? retObjectGetPointerContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -978,10 +967,9 @@ public class TextPointer extends system.windows.documents.ContentPosition  {
         java.lang.Object retObjectGetCharacterRect = null;
         try {
             retObjectGetCharacterRect = classInstance.Invoke("GetCharacterRect", direction == null ? null : direction.getJCOInstance());
-            JCObject objGetCharacterRect = (JCObject)retObjectGetCharacterRect;
-            return new Rect(objGetCharacterRect);
+            return new Rect(retObjectGetCharacterRect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCharacterRect != null ? retObjectGetCharacterRect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCharacterRect != null ? retObjectGetCharacterRect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1127,10 +1115,9 @@ public class TextPointer extends system.windows.documents.ContentPosition  {
         java.lang.Object retObjectParent = null;
         try {
             retObjectParent = classInstance.Get("Parent");
-            JCObject val = (JCObject)retObjectParent;
-            return new DependencyObject(val);
+            return new DependencyObject(retObjectParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1149,10 +1136,9 @@ public class TextPointer extends system.windows.documents.ContentPosition  {
         java.lang.Object retObjectLogicalDirection = null;
         try {
             retObjectLogicalDirection = classInstance.Get("LogicalDirection");
-            JCObject val = (JCObject)retObjectLogicalDirection;
-            return new LogicalDirection(val);
+            return new LogicalDirection(retObjectLogicalDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLogicalDirection != null ? retObjectLogicalDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLogicalDirection != null ? retObjectLogicalDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1181,10 +1167,9 @@ public class TextPointer extends system.windows.documents.ContentPosition  {
         java.lang.Object retObjectParagraph = null;
         try {
             retObjectParagraph = classInstance.Get("Paragraph");
-            JCObject val = (JCObject)retObjectParagraph;
-            return new Paragraph(val);
+            return new Paragraph(retObjectParagraph);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParagraph != null ? retObjectParagraph.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParagraph != null ? retObjectParagraph.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1210,10 +1195,9 @@ public class TextPointer extends system.windows.documents.ContentPosition  {
         java.lang.Object retObjectDocumentEnd = null;
         try {
             retObjectDocumentEnd = classInstance.Get("DocumentEnd");
-            JCObject val = (JCObject)retObjectDocumentEnd;
-            return new TextPointer(val);
+            return new TextPointer(retObjectDocumentEnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDocumentEnd != null ? retObjectDocumentEnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDocumentEnd != null ? retObjectDocumentEnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1239,10 +1223,9 @@ public class TextPointer extends system.windows.documents.ContentPosition  {
         java.lang.Object retObjectDocumentStart = null;
         try {
             retObjectDocumentStart = classInstance.Get("DocumentStart");
-            JCObject val = (JCObject)retObjectDocumentStart;
-            return new TextPointer(val);
+            return new TextPointer(retObjectDocumentStart);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDocumentStart != null ? retObjectDocumentStart.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDocumentStart != null ? retObjectDocumentStart.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

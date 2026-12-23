@@ -692,10 +692,9 @@ public class ProfilePropertySettings extends system.configuration.ConfigurationE
         java.lang.Object retObjectSerializeAs = null;
         try {
             retObjectSerializeAs = classInstance.Get("SerializeAs");
-            JCObject val = (JCObject)retObjectSerializeAs;
-            return new SerializationMode(val);
+            return new SerializationMode(retObjectSerializeAs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSerializeAs != null ? retObjectSerializeAs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSerializeAs != null ? retObjectSerializeAs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

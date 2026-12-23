@@ -191,10 +191,9 @@ public class FunctionExpression extends microsoft.jscript.AST  {
         java.lang.Object retObjectJScriptFunctionExpression = null;
         try {
             retObjectJScriptFunctionExpression = classType.Invoke("JScriptFunctionExpression", handle == null ? null : handle.getJCOInstance(), name, method_name, formal_params, toObjectFromArray(fields), must_save_stack_locals, hasArgumentsObject, text, engine == null ? null : engine.getJCOInstance());
-            JCObject objJScriptFunctionExpression = (JCObject)retObjectJScriptFunctionExpression;
-            return new FunctionObject(objJScriptFunctionExpression);
+            return new FunctionObject(retObjectJScriptFunctionExpression);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectJScriptFunctionExpression != null ? retObjectJScriptFunctionExpression.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectJScriptFunctionExpression != null ? retObjectJScriptFunctionExpression.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -230,10 +229,9 @@ public class FunctionExpression extends microsoft.jscript.AST  {
         java.lang.Object retObjectJScriptFunctionExpression = null;
         try {
             retObjectJScriptFunctionExpression = classType.Invoke("JScriptFunctionExpression", dupParam0 == null ? null : dupParam0.getJCOInstance(), dupParam1, dupParam2, dupParam3.getJCRefOut(), toObjectFromArray(dupParam4), dupParam5, dupParam6, dupParam7, dupParam8 == null ? null : dupParam8.getJCOInstance());
-            JCObject objJScriptFunctionExpression = (JCObject)retObjectJScriptFunctionExpression;
-            return new FunctionObject(objJScriptFunctionExpression);
+            return new FunctionObject(retObjectJScriptFunctionExpression);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectJScriptFunctionExpression != null ? retObjectJScriptFunctionExpression.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectJScriptFunctionExpression != null ? retObjectJScriptFunctionExpression.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

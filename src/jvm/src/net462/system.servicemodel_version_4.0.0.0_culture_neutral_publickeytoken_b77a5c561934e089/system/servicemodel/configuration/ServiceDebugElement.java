@@ -756,10 +756,9 @@ public class ServiceDebugElement extends system.servicemodel.configuration.Behav
         java.lang.Object retObjectHttpHelpPageUrl = null;
         try {
             retObjectHttpHelpPageUrl = classInstance.Get("HttpHelpPageUrl");
-            JCObject val = (JCObject)retObjectHttpHelpPageUrl;
-            return new Uri(val);
+            return new Uri(retObjectHttpHelpPageUrl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHttpHelpPageUrl != null ? retObjectHttpHelpPageUrl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHttpHelpPageUrl != null ? retObjectHttpHelpPageUrl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -830,10 +829,9 @@ public class ServiceDebugElement extends system.servicemodel.configuration.Behav
         java.lang.Object retObjectHttpsHelpPageUrl = null;
         try {
             retObjectHttpsHelpPageUrl = classInstance.Get("HttpsHelpPageUrl");
-            JCObject val = (JCObject)retObjectHttpsHelpPageUrl;
-            return new Uri(val);
+            return new Uri(retObjectHttpsHelpPageUrl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHttpsHelpPageUrl != null ? retObjectHttpsHelpPageUrl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHttpsHelpPageUrl != null ? retObjectHttpsHelpPageUrl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

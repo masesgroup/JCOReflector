@@ -178,10 +178,9 @@ public class TypeReference extends system.ValueType  {
         java.lang.Object retObjectResolutionScope = null;
         try {
             retObjectResolutionScope = classInstance.Get("ResolutionScope");
-            JCObject val = (JCObject)retObjectResolutionScope;
-            return new EntityHandle(val);
+            return new EntityHandle(retObjectResolutionScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolutionScope != null ? retObjectResolutionScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolutionScope != null ? retObjectResolutionScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -203,10 +202,9 @@ public class TypeReference extends system.ValueType  {
         java.lang.Object retObjectName = null;
         try {
             retObjectName = classInstance.Get("Name");
-            JCObject val = (JCObject)retObjectName;
-            return new StringHandle(val);
+            return new StringHandle(retObjectName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectName != null ? retObjectName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectName != null ? retObjectName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -228,10 +226,9 @@ public class TypeReference extends system.ValueType  {
         java.lang.Object retObjectNamespace = null;
         try {
             retObjectNamespace = classInstance.Get("Namespace");
-            JCObject val = (JCObject)retObjectNamespace;
-            return new StringHandle(val);
+            return new StringHandle(retObjectNamespace);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNamespace != null ? retObjectNamespace.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNamespace != null ? retObjectNamespace.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -319,10 +319,9 @@ public class LocalIdKeyIdentifierClause extends system.identitymodel.tokens.Secu
         java.lang.Object retObjectOwnerType = null;
         try {
             retObjectOwnerType = classInstance.Get("OwnerType");
-            JCObject val = (JCObject)retObjectOwnerType;
-            return new NetType(val);
+            return new NetType(retObjectOwnerType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOwnerType != null ? retObjectOwnerType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOwnerType != null ? retObjectOwnerType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

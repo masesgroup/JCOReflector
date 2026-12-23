@@ -181,10 +181,9 @@ public class Variable extends system.activities.LocationReference  {
         java.lang.Object retObjectGetLocation = null;
         try {
             retObjectGetLocation = classInstance.Invoke("GetLocation", context == null ? null : context.getJCOInstance());
-            JCObject objGetLocation = (JCObject)retObjectGetLocation;
-            return new Location(objGetLocation);
+            return new Location(retObjectGetLocation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLocation != null ? retObjectGetLocation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLocation != null ? retObjectGetLocation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -220,10 +219,9 @@ public class Variable extends system.activities.LocationReference  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", name, type == null ? null : type.getJCOInstance(), modifiers == null ? null : modifiers.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new Variable(objCreate);
+            return new Variable(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -251,10 +249,9 @@ public class Variable extends system.activities.LocationReference  {
         java.lang.Object retObjectGet = null;
         try {
             retObjectGet = classInstance.Invoke("Get", context == null ? null : context.getJCOInstance());
-            JCObject objGet = (JCObject)retObjectGet;
-            return new NetObject(objGet);
+            return new NetObject(retObjectGet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -303,10 +300,9 @@ public class Variable extends system.activities.LocationReference  {
         java.lang.Object retObjectDefault = null;
         try {
             retObjectDefault = classInstance.Get("Default");
-            JCObject val = (JCObject)retObjectDefault;
-            return new ActivityWithResult(val);
+            return new ActivityWithResult(retObjectDefault);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -342,10 +338,9 @@ public class Variable extends system.activities.LocationReference  {
         java.lang.Object retObjectModifiers = null;
         try {
             retObjectModifiers = classInstance.Get("Modifiers");
-            JCObject val = (JCObject)retObjectModifiers;
-            return new VariableModifiers(val);
+            return new VariableModifiers(retObjectModifiers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectModifiers != null ? retObjectModifiers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectModifiers != null ? retObjectModifiers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

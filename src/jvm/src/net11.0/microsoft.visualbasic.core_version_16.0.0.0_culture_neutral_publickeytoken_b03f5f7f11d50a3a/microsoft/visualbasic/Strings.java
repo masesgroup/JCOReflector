@@ -40,7 +40,6 @@ import java.util.ArrayList;
 // Import section
 import microsoft.visualbasic.CompareMethod;
 import system.SByte;
-import system.Single;
 import system.DateTime;
 import system.Decimal;
 import system.UInt16;
@@ -1116,17 +1115,17 @@ public class Strings extends NetObject  {
     /**
      * Invokes the .NET member Len.
      *
-     * @param Expression the argument of type {@code Single}
+     * @param Expression the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/Microsoft.VisualBasic.Strings.Len" target="_top">.NET documentation</a>
      */
-    public static int Len(Single Expression) throws Throwable {
+    public static int Len(float Expression) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectLen = null;
         try {
-            retObjectLen = classType.Invoke("Len", Expression == null ? null : Expression.getJCOInstance());
+            retObjectLen = classType.Invoke("Len", Expression);
             return (int)retObjectLen;
         } catch (java.lang.ClassCastException cce) {
             boolean reportLenError = true;
@@ -1597,10 +1596,9 @@ public class Strings extends NetObject  {
         java.lang.Object retObjectStrDup = null;
         try {
             retObjectStrDup = classType.Invoke("StrDup", Number, Character == null ? null : Character.getJCOInstance());
-            JCObject objStrDup = (JCObject)retObjectStrDup;
-            return new NetObject(objStrDup);
+            return new NetObject(retObjectStrDup);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStrDup != null ? retObjectStrDup.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStrDup != null ? retObjectStrDup.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

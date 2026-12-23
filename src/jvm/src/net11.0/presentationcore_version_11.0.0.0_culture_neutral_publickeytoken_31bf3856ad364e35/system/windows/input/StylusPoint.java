@@ -39,7 +39,6 @@ import java.util.ArrayList;
 
 // Import section
 import system.ValueType;
-import system.Single;
 import system.windows.input.StylusPointDescription;
 import system.windows.input.StylusPoint;
 import system.windows.input.StylusPointProperty;
@@ -162,7 +161,7 @@ public class StylusPoint extends system.ValueType  {
      *
      * @param x the argument of type {@code double}
      * @param y the argument of type {@code double}
-     * @param pressureFactor the argument of type {@code Single}
+     * @param pressureFactor the argument of type {@code float}
      * @param stylusPointDescription the argument of type {@code StylusPointDescription}
      * @param additionalValues the argument of type {@code int[]}
      * @throws Throwable if the .NET constructor fails
@@ -176,11 +175,11 @@ public class StylusPoint extends system.ValueType  {
      * @throws system.ObjectDisposedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Input.StylusPoint.-ctor" target="_top">.NET documentation</a>
      */
-    public StylusPoint(double x, double y, Single pressureFactor, StylusPointDescription stylusPointDescription, int[] additionalValues) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.NotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.InvalidOperationException, system.ObjectDisposedException {
+    public StylusPoint(double x, double y, float pressureFactor, StylusPointDescription stylusPointDescription, int[] additionalValues) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.NotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.InvalidOperationException, system.ObjectDisposedException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(x, y, pressureFactor == null ? null : pressureFactor.getJCOInstance(), stylusPointDescription == null ? null : stylusPointDescription.getJCOInstance(), additionalValues));
+            setJCOInstance((JCObject)classType.NewObject(x, y, pressureFactor, stylusPointDescription == null ? null : stylusPointDescription.getJCOInstance(), additionalValues));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -191,7 +190,7 @@ public class StylusPoint extends system.ValueType  {
      *
      * @param x the argument of type {@code double}
      * @param y the argument of type {@code double}
-     * @param pressureFactor the argument of type {@code Single}
+     * @param pressureFactor the argument of type {@code float}
      * @throws Throwable if the .NET constructor fails
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -203,11 +202,11 @@ public class StylusPoint extends system.ValueType  {
      * @throws system.ObjectDisposedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Input.StylusPoint.-ctor" target="_top">.NET documentation</a>
      */
-    public StylusPoint(double x, double y, Single pressureFactor) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.NotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.InvalidOperationException, system.ObjectDisposedException {
+    public StylusPoint(double x, double y, float pressureFactor) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.NotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.InvalidOperationException, system.ObjectDisposedException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(x, y, pressureFactor == null ? null : pressureFactor.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(x, y, pressureFactor));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -401,10 +400,9 @@ public class StylusPoint extends system.ValueType  {
         java.lang.Object retObjectToPoint = null;
         try {
             retObjectToPoint = classInstance.Invoke("ToPoint");
-            JCObject objToPoint = (JCObject)retObjectToPoint;
-            return new Point(objToPoint);
+            return new Point(retObjectToPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToPoint != null ? retObjectToPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToPoint != null ? retObjectToPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -589,16 +587,41 @@ public class StylusPoint extends system.ValueType  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Input.StylusPoint.PressureFactor" target="_top">.NET documentation</a>
      */
-    public Single getPressureFactor() throws Throwable {
+    public float getPressureFactor() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectPressureFactor = null;
         try {
             retObjectPressureFactor = classInstance.Get("PressureFactor");
-            JCObject val = (JCObject)retObjectPressureFactor;
-            return new Single(val);
+            return (float)retObjectPressureFactor;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPressureFactor != null ? retObjectPressureFactor.getClass() : "null"), cce);
+            boolean reportPressureFactorError = true;
+            java.lang.String retObjectPressureFactor_ToString = retObjectPressureFactor == null ? "null" : retObjectPressureFactor.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectPressureFactor != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectPressureFactorClass = retObjectPressureFactor.getClass();
+                    // java.lang.reflect.Method retObjectPressureFactorMethod = retObjectPressureFactorClass.getMethod("floatValue");
+                    // return (float)retObjectPressureFactorMethod.invoke(retObjectPressureFactor);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectPressureFactorNumber = java.text.NumberFormat.getInstance().parse(retObjectPressureFactor_ToString);
+                    return retObjectPressureFactorNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportPressureFactorError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectPressureFactor != null ? retObjectPressureFactor.getClass() : "null", retObjectPressureFactor_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportPressureFactorError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -619,11 +642,11 @@ public class StylusPoint extends system.ValueType  {
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Input.StylusPoint.PressureFactor" target="_top">.NET documentation</a>
      */
-    public void setPressureFactor(Single PressureFactor) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.NotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ObjectDisposedException, system.InvalidOperationException {
+    public void setPressureFactor(float PressureFactor) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.NotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ObjectDisposedException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Set("PressureFactor", PressureFactor == null ? null : PressureFactor.getJCOInstance());
+            classInstance.Set("PressureFactor", PressureFactor);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -642,10 +665,9 @@ public class StylusPoint extends system.ValueType  {
         java.lang.Object retObjectDescription = null;
         try {
             retObjectDescription = classInstance.Get("Description");
-            JCObject val = (JCObject)retObjectDescription;
-            return new StylusPointDescription(val);
+            return new StylusPointDescription(retObjectDescription);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDescription != null ? retObjectDescription.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDescription != null ? retObjectDescription.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -46,7 +46,6 @@ import system.drawing.RectangleF;
 import system.drawing.imaging.ImageAttributes;
 import system.drawing.drawing2d.Matrix;
 import system.drawing.drawing2d.MatrixOrder;
-import system.Single;
 
 
 /**
@@ -406,10 +405,9 @@ public class TextureBrush extends system.drawing.Brush  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -496,7 +494,7 @@ public class TextureBrush extends system.drawing.Brush  {
     /**
      * Invokes the .NET member RotateTransform.
      *
-     * @param angle the argument of type {@code Single}
+     * @param angle the argument of type {@code float}
      * @param order the argument of type {@code MatrixOrder}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -511,11 +509,11 @@ public class TextureBrush extends system.drawing.Brush  {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.TextureBrush.RotateTransform" target="_top">.NET documentation</a>
      */
-    public void RotateTransform(Single angle, MatrixOrder order) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
+    public void RotateTransform(float angle, MatrixOrder order) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("RotateTransform", angle == null ? null : angle.getJCOInstance(), order == null ? null : order.getJCOInstance());
+            classInstance.Invoke("RotateTransform", angle, order == null ? null : order.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -524,7 +522,7 @@ public class TextureBrush extends system.drawing.Brush  {
     /**
      * Invokes the .NET member RotateTransform.
      *
-     * @param angle the argument of type {@code Single}
+     * @param angle the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -536,11 +534,11 @@ public class TextureBrush extends system.drawing.Brush  {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.TextureBrush.RotateTransform" target="_top">.NET documentation</a>
      */
-    public void RotateTransform(Single angle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.NotSupportedException, system.IndexOutOfRangeException, system.FormatException {
+    public void RotateTransform(float angle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.NotSupportedException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("RotateTransform", angle == null ? null : angle.getJCOInstance());
+            classInstance.Invoke("RotateTransform", angle);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -549,8 +547,8 @@ public class TextureBrush extends system.drawing.Brush  {
     /**
      * Invokes the .NET member ScaleTransform.
      *
-     * @param sx the argument of type {@code Single}
-     * @param sy the argument of type {@code Single}
+     * @param sx the argument of type {@code float}
+     * @param sy the argument of type {@code float}
      * @param order the argument of type {@code MatrixOrder}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -565,11 +563,11 @@ public class TextureBrush extends system.drawing.Brush  {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.TextureBrush.ScaleTransform" target="_top">.NET documentation</a>
      */
-    public void ScaleTransform(Single sx, Single sy, MatrixOrder order) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
+    public void ScaleTransform(float sx, float sy, MatrixOrder order) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("ScaleTransform", sx == null ? null : sx.getJCOInstance(), sy == null ? null : sy.getJCOInstance(), order == null ? null : order.getJCOInstance());
+            classInstance.Invoke("ScaleTransform", sx, sy, order == null ? null : order.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -578,8 +576,8 @@ public class TextureBrush extends system.drawing.Brush  {
     /**
      * Invokes the .NET member ScaleTransform.
      *
-     * @param sx the argument of type {@code Single}
-     * @param sy the argument of type {@code Single}
+     * @param sx the argument of type {@code float}
+     * @param sy the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -591,11 +589,11 @@ public class TextureBrush extends system.drawing.Brush  {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.TextureBrush.ScaleTransform" target="_top">.NET documentation</a>
      */
-    public void ScaleTransform(Single sx, Single sy) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.NotSupportedException, system.IndexOutOfRangeException, system.FormatException {
+    public void ScaleTransform(float sx, float sy) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.NotSupportedException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("ScaleTransform", sx == null ? null : sx.getJCOInstance(), sy == null ? null : sy.getJCOInstance());
+            classInstance.Invoke("ScaleTransform", sx, sy);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -604,8 +602,8 @@ public class TextureBrush extends system.drawing.Brush  {
     /**
      * Invokes the .NET member TranslateTransform.
      *
-     * @param dx the argument of type {@code Single}
-     * @param dy the argument of type {@code Single}
+     * @param dx the argument of type {@code float}
+     * @param dy the argument of type {@code float}
      * @param order the argument of type {@code MatrixOrder}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -620,11 +618,11 @@ public class TextureBrush extends system.drawing.Brush  {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.TextureBrush.TranslateTransform" target="_top">.NET documentation</a>
      */
-    public void TranslateTransform(Single dx, Single dy, MatrixOrder order) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
+    public void TranslateTransform(float dx, float dy, MatrixOrder order) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("TranslateTransform", dx == null ? null : dx.getJCOInstance(), dy == null ? null : dy.getJCOInstance(), order == null ? null : order.getJCOInstance());
+            classInstance.Invoke("TranslateTransform", dx, dy, order == null ? null : order.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -633,8 +631,8 @@ public class TextureBrush extends system.drawing.Brush  {
     /**
      * Invokes the .NET member TranslateTransform.
      *
-     * @param dx the argument of type {@code Single}
-     * @param dy the argument of type {@code Single}
+     * @param dx the argument of type {@code float}
+     * @param dy the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -646,11 +644,11 @@ public class TextureBrush extends system.drawing.Brush  {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.TextureBrush.TranslateTransform" target="_top">.NET documentation</a>
      */
-    public void TranslateTransform(Single dx, Single dy) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.NotSupportedException, system.IndexOutOfRangeException, system.FormatException {
+    public void TranslateTransform(float dx, float dy) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.NotSupportedException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("TranslateTransform", dx == null ? null : dx.getJCOInstance(), dy == null ? null : dy.getJCOInstance());
+            classInstance.Invoke("TranslateTransform", dx, dy);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -681,10 +679,9 @@ public class TextureBrush extends system.drawing.Brush  {
         java.lang.Object retObjectTransform = null;
         try {
             retObjectTransform = classInstance.Get("Transform");
-            JCObject val = (JCObject)retObjectTransform;
-            return new Matrix(val);
+            return new Matrix(retObjectTransform);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -739,10 +736,9 @@ public class TextureBrush extends system.drawing.Brush  {
         java.lang.Object retObjectWrapMode = null;
         try {
             retObjectWrapMode = classInstance.Get("WrapMode");
-            JCObject val = (JCObject)retObjectWrapMode;
-            return new WrapMode(val);
+            return new WrapMode(retObjectWrapMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWrapMode != null ? retObjectWrapMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWrapMode != null ? retObjectWrapMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -799,10 +795,9 @@ public class TextureBrush extends system.drawing.Brush  {
         java.lang.Object retObjectImage = null;
         try {
             retObjectImage = classInstance.Get("Image");
-            JCObject val = (JCObject)retObjectImage;
-            return new Image(val);
+            return new Image(retObjectImage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImage != null ? retObjectImage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImage != null ? retObjectImage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -470,10 +470,9 @@ public class RsaEncryptionCookieTransform extends system.identitymodel.CookieTra
         java.lang.Object retObjectEncryptionKey = null;
         try {
             retObjectEncryptionKey = classInstance.Get("EncryptionKey");
-            JCObject val = (JCObject)retObjectEncryptionKey;
-            return new RSA(val);
+            return new RSA(retObjectEncryptionKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEncryptionKey != null ? retObjectEncryptionKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncryptionKey != null ? retObjectEncryptionKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

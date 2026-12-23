@@ -472,10 +472,9 @@ public class Shake128 extends NetObject implements AutoCloseable {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new Shake128(objClone);
+            return new Shake128(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -508,10 +507,9 @@ public class Shake128 extends NetObject implements AutoCloseable {
         java.lang.Object retObjectHashDataAsync = null;
         try {
             retObjectHashDataAsync = classType.Invoke("HashDataAsync", source == null ? null : source.getJCOInstance(), destination == null ? null : destination.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objHashDataAsync = (JCObject)retObjectHashDataAsync;
-            return new ValueTask(objHashDataAsync);
+            return new ValueTask(retObjectHashDataAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHashDataAsync != null ? retObjectHashDataAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHashDataAsync != null ? retObjectHashDataAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -545,10 +543,9 @@ public class Shake128 extends NetObject implements AutoCloseable {
         java.lang.Object retObjectHashDataAsync = null;
         try {
             retObjectHashDataAsync = classType.Invoke("HashDataAsync", source == null ? null : source.getJCOInstance(), outputLength, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objHashDataAsync = (JCObject)retObjectHashDataAsync;
-            return new ValueTask_1(objHashDataAsync);
+            return new ValueTask_1(retObjectHashDataAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHashDataAsync != null ? retObjectHashDataAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHashDataAsync != null ? retObjectHashDataAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

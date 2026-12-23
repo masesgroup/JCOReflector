@@ -206,10 +206,9 @@ public class ContainerControlDesigner extends system.web.ui.design.ControlDesign
         java.lang.Object retObjectGetDesignTimeCssAttributes = null;
         try {
             retObjectGetDesignTimeCssAttributes = classInstance.Invoke("GetDesignTimeCssAttributes");
-            JCObject objGetDesignTimeCssAttributes = (JCObject)retObjectGetDesignTimeCssAttributes;
-            return new IDictionaryImplementation(objGetDesignTimeCssAttributes);
+            return new IDictionaryImplementation(retObjectGetDesignTimeCssAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDesignTimeCssAttributes != null ? retObjectGetDesignTimeCssAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDesignTimeCssAttributes != null ? retObjectGetDesignTimeCssAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -352,10 +351,9 @@ public class ContainerControlDesigner extends system.web.ui.design.ControlDesign
         java.lang.Object retObjectFrameStyle = null;
         try {
             retObjectFrameStyle = classInstance.Get("FrameStyle");
-            JCObject val = (JCObject)retObjectFrameStyle;
-            return new Style(val);
+            return new Style(retObjectFrameStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFrameStyle != null ? retObjectFrameStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFrameStyle != null ? retObjectFrameStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

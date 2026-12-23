@@ -45,7 +45,6 @@ import system.Decimal;
 import microsoft.jscript.vsa.IJSVsaEngine;
 import microsoft.jscript.vsa.IJSVsaEngineImplementation;
 import system.SByte;
-import system.Single;
 import system.UInt32;
 
 
@@ -191,10 +190,9 @@ public class DebugConvert extends NetObject  {
         java.lang.Object retObjectGetManagedCharObject = null;
         try {
             retObjectGetManagedCharObject = classInstance.Invoke("GetManagedCharObject", i == null ? null : i.getJCOInstance());
-            JCObject objGetManagedCharObject = (JCObject)retObjectGetManagedCharObject;
-            return new NetObject(objGetManagedCharObject);
+            return new NetObject(retObjectGetManagedCharObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetManagedCharObject != null ? retObjectGetManagedCharObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetManagedCharObject != null ? retObjectGetManagedCharObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -214,10 +212,9 @@ public class DebugConvert extends NetObject  {
         java.lang.Object retObjectGetManagedInt64Object = null;
         try {
             retObjectGetManagedInt64Object = classInstance.Invoke("GetManagedInt64Object", i);
-            JCObject objGetManagedInt64Object = (JCObject)retObjectGetManagedInt64Object;
-            return new NetObject(objGetManagedInt64Object);
+            return new NetObject(retObjectGetManagedInt64Object);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetManagedInt64Object != null ? retObjectGetManagedInt64Object.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetManagedInt64Object != null ? retObjectGetManagedInt64Object.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -237,10 +234,9 @@ public class DebugConvert extends NetObject  {
         java.lang.Object retObjectGetManagedObject = null;
         try {
             retObjectGetManagedObject = classInstance.Invoke("GetManagedObject", value == null ? null : value.getJCOInstance());
-            JCObject objGetManagedObject = (JCObject)retObjectGetManagedObject;
-            return new NetObject(objGetManagedObject);
+            return new NetObject(retObjectGetManagedObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetManagedObject != null ? retObjectGetManagedObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetManagedObject != null ? retObjectGetManagedObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -260,10 +256,9 @@ public class DebugConvert extends NetObject  {
         java.lang.Object retObjectGetManagedUInt64Object = null;
         try {
             retObjectGetManagedUInt64Object = classInstance.Invoke("GetManagedUInt64Object", i == null ? null : i.getJCOInstance());
-            JCObject objGetManagedUInt64Object = (JCObject)retObjectGetManagedUInt64Object;
-            return new NetObject(objGetManagedUInt64Object);
+            return new NetObject(retObjectGetManagedUInt64Object);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetManagedUInt64Object != null ? retObjectGetManagedUInt64Object.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetManagedUInt64Object != null ? retObjectGetManagedUInt64Object.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -299,10 +294,9 @@ public class DebugConvert extends NetObject  {
         java.lang.Object retObjectToPrimitive = null;
         try {
             retObjectToPrimitive = classInstance.Invoke("ToPrimitive", value == null ? null : value.getJCOInstance(), typeCode == null ? null : typeCode.getJCOInstance(), truncationPermitted);
-            JCObject objToPrimitive = (JCObject)retObjectToPrimitive;
-            return new NetObject(objToPrimitive);
+            return new NetObject(retObjectToPrimitive);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToPrimitive != null ? retObjectToPrimitive.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToPrimitive != null ? retObjectToPrimitive.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -625,7 +619,7 @@ public class DebugConvert extends NetObject  {
     /**
      * Invokes the .NET member SingleToString.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -640,12 +634,12 @@ public class DebugConvert extends NetObject  {
      * @throws system.OutOfMemoryException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/Microsoft.JScript.DebugConvert.SingleToString" target="_top">.NET documentation</a>
      */
-    public java.lang.String SingleToString(Single value) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.ArgumentOutOfRangeException, system.NullReferenceException, system.FormatException, system.OverflowException, system.OutOfMemoryException {
+    public java.lang.String SingleToString(float value) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.ArgumentOutOfRangeException, system.NullReferenceException, system.FormatException, system.OverflowException, system.OutOfMemoryException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectSingleToString = null;
         try {
-            retObjectSingleToString = classInstance.Invoke("SingleToString", value == null ? null : value.getJCOInstance());
+            retObjectSingleToString = classInstance.Invoke("SingleToString", value);
             return (java.lang.String)retObjectSingleToString;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into java.lang.String", retObjectSingleToString != null ? retObjectSingleToString.getClass() : "null"), cce);

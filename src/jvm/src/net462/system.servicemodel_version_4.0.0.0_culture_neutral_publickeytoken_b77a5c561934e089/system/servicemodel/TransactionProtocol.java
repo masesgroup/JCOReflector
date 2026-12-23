@@ -172,10 +172,9 @@ public class TransactionProtocol extends NetObject  {
         java.lang.Object retObjectDefault = null;
         try {
             retObjectDefault = classType.Get("Default");
-            JCObject val = (JCObject)retObjectDefault;
-            return new TransactionProtocol(val);
+            return new TransactionProtocol(retObjectDefault);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -194,10 +193,9 @@ public class TransactionProtocol extends NetObject  {
         java.lang.Object retObjectOleTransactions = null;
         try {
             retObjectOleTransactions = classType.Get("OleTransactions");
-            JCObject val = (JCObject)retObjectOleTransactions;
-            return new TransactionProtocol(val);
+            return new TransactionProtocol(retObjectOleTransactions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOleTransactions != null ? retObjectOleTransactions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOleTransactions != null ? retObjectOleTransactions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +214,9 @@ public class TransactionProtocol extends NetObject  {
         java.lang.Object retObjectWSAtomicTransaction11 = null;
         try {
             retObjectWSAtomicTransaction11 = classType.Get("WSAtomicTransaction11");
-            JCObject val = (JCObject)retObjectWSAtomicTransaction11;
-            return new TransactionProtocol(val);
+            return new TransactionProtocol(retObjectWSAtomicTransaction11);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWSAtomicTransaction11 != null ? retObjectWSAtomicTransaction11.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWSAtomicTransaction11 != null ? retObjectWSAtomicTransaction11.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -238,10 +235,9 @@ public class TransactionProtocol extends NetObject  {
         java.lang.Object retObjectWSAtomicTransactionOctober2004 = null;
         try {
             retObjectWSAtomicTransactionOctober2004 = classType.Get("WSAtomicTransactionOctober2004");
-            JCObject val = (JCObject)retObjectWSAtomicTransactionOctober2004;
-            return new TransactionProtocol(val);
+            return new TransactionProtocol(retObjectWSAtomicTransactionOctober2004);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWSAtomicTransactionOctober2004 != null ? retObjectWSAtomicTransactionOctober2004.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWSAtomicTransactionOctober2004 != null ? retObjectWSAtomicTransactionOctober2004.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

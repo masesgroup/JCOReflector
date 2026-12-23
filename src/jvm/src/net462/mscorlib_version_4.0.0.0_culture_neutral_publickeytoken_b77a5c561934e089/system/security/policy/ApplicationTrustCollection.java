@@ -252,10 +252,9 @@ public class ApplicationTrustCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectFind = null;
         try {
             retObjectFind = classInstance.Invoke("Find", applicationIdentity == null ? null : applicationIdentity.getJCOInstance(), versionMatch == null ? null : versionMatch.getJCOInstance());
-            JCObject objFind = (JCObject)retObjectFind;
-            return new ApplicationTrustCollection(objFind);
+            return new ApplicationTrustCollection(retObjectFind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -588,10 +587,9 @@ public class ApplicationTrustCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectSyncRoot = null;
         try {
             retObjectSyncRoot = classInstance.Get("SyncRoot");
-            JCObject val = (JCObject)retObjectSyncRoot;
-            return new NetObject(val);
+            return new NetObject(retObjectSyncRoot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSyncRoot != null ? retObjectSyncRoot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSyncRoot != null ? retObjectSyncRoot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

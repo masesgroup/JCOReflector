@@ -173,10 +173,9 @@ public class PolicyConversionContext extends NetObject  {
         java.lang.Object retObjectGetBindingAssertions = null;
         try {
             retObjectGetBindingAssertions = classInstance.Invoke("GetBindingAssertions");
-            JCObject objGetBindingAssertions = (JCObject)retObjectGetBindingAssertions;
-            return new PolicyAssertionCollection(objGetBindingAssertions);
+            return new PolicyAssertionCollection(retObjectGetBindingAssertions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBindingAssertions != null ? retObjectGetBindingAssertions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBindingAssertions != null ? retObjectGetBindingAssertions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -196,10 +195,9 @@ public class PolicyConversionContext extends NetObject  {
         java.lang.Object retObjectGetFaultBindingAssertions = null;
         try {
             retObjectGetFaultBindingAssertions = classInstance.Invoke("GetFaultBindingAssertions", fault == null ? null : fault.getJCOInstance());
-            JCObject objGetFaultBindingAssertions = (JCObject)retObjectGetFaultBindingAssertions;
-            return new PolicyAssertionCollection(objGetFaultBindingAssertions);
+            return new PolicyAssertionCollection(retObjectGetFaultBindingAssertions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFaultBindingAssertions != null ? retObjectGetFaultBindingAssertions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFaultBindingAssertions != null ? retObjectGetFaultBindingAssertions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -219,10 +217,9 @@ public class PolicyConversionContext extends NetObject  {
         java.lang.Object retObjectGetMessageBindingAssertions = null;
         try {
             retObjectGetMessageBindingAssertions = classInstance.Invoke("GetMessageBindingAssertions", message == null ? null : message.getJCOInstance());
-            JCObject objGetMessageBindingAssertions = (JCObject)retObjectGetMessageBindingAssertions;
-            return new PolicyAssertionCollection(objGetMessageBindingAssertions);
+            return new PolicyAssertionCollection(retObjectGetMessageBindingAssertions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMessageBindingAssertions != null ? retObjectGetMessageBindingAssertions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMessageBindingAssertions != null ? retObjectGetMessageBindingAssertions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -242,10 +239,9 @@ public class PolicyConversionContext extends NetObject  {
         java.lang.Object retObjectGetOperationBindingAssertions = null;
         try {
             retObjectGetOperationBindingAssertions = classInstance.Invoke("GetOperationBindingAssertions", operation == null ? null : operation.getJCOInstance());
-            JCObject objGetOperationBindingAssertions = (JCObject)retObjectGetOperationBindingAssertions;
-            return new PolicyAssertionCollection(objGetOperationBindingAssertions);
+            return new PolicyAssertionCollection(retObjectGetOperationBindingAssertions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetOperationBindingAssertions != null ? retObjectGetOperationBindingAssertions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetOperationBindingAssertions != null ? retObjectGetOperationBindingAssertions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -268,10 +264,9 @@ public class PolicyConversionContext extends NetObject  {
         java.lang.Object retObjectBindingElements = null;
         try {
             retObjectBindingElements = classInstance.Get("BindingElements");
-            JCObject val = (JCObject)retObjectBindingElements;
-            return new BindingElementCollection(val);
+            return new BindingElementCollection(retObjectBindingElements);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBindingElements != null ? retObjectBindingElements.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBindingElements != null ? retObjectBindingElements.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -290,10 +285,9 @@ public class PolicyConversionContext extends NetObject  {
         java.lang.Object retObjectContract = null;
         try {
             retObjectContract = classInstance.Get("Contract");
-            JCObject val = (JCObject)retObjectContract;
-            return new ContractDescription(val);
+            return new ContractDescription(retObjectContract);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContract != null ? retObjectContract.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContract != null ? retObjectContract.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

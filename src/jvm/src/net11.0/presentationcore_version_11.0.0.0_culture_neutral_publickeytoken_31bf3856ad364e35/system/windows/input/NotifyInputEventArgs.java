@@ -176,10 +176,9 @@ public class NotifyInputEventArgs extends system.EventArgs  {
         java.lang.Object retObjectInputManager = null;
         try {
             retObjectInputManager = classInstance.Get("InputManager");
-            JCObject val = (JCObject)retObjectInputManager;
-            return new InputManager(val);
+            return new InputManager(retObjectInputManager);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInputManager != null ? retObjectInputManager.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInputManager != null ? retObjectInputManager.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -198,10 +197,9 @@ public class NotifyInputEventArgs extends system.EventArgs  {
         java.lang.Object retObjectStagingItem = null;
         try {
             retObjectStagingItem = classInstance.Get("StagingItem");
-            JCObject val = (JCObject)retObjectStagingItem;
-            return new StagingAreaInputItem(val);
+            return new StagingAreaInputItem(retObjectStagingItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStagingItem != null ? retObjectStagingItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStagingItem != null ? retObjectStagingItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

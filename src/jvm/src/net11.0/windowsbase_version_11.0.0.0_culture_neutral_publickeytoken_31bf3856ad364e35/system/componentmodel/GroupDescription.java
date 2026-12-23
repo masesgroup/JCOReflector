@@ -241,10 +241,9 @@ public class GroupDescription extends NetObject  {
         java.lang.Object retObjectGroupNameFromItem = null;
         try {
             retObjectGroupNameFromItem = classInstance.Invoke("GroupNameFromItem", item == null ? null : item.getJCOInstance(), level, culture == null ? null : culture.getJCOInstance());
-            JCObject objGroupNameFromItem = (JCObject)retObjectGroupNameFromItem;
-            return new NetObject(objGroupNameFromItem);
+            return new NetObject(retObjectGroupNameFromItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGroupNameFromItem != null ? retObjectGroupNameFromItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupNameFromItem != null ? retObjectGroupNameFromItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -267,10 +266,9 @@ public class GroupDescription extends NetObject  {
         java.lang.Object retObjectCustomSort = null;
         try {
             retObjectCustomSort = classInstance.Get("CustomSort");
-            JCObject val = (JCObject)retObjectCustomSort;
-            return new IComparerImplementation(val);
+            return new IComparerImplementation(retObjectCustomSort);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCustomSort != null ? retObjectCustomSort.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCustomSort != null ? retObjectCustomSort.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -318,10 +316,9 @@ public class GroupDescription extends NetObject  {
         java.lang.Object retObjectGroupNames = null;
         try {
             retObjectGroupNames = classInstance.Get("GroupNames");
-            JCObject val = (JCObject)retObjectGroupNames;
-            return new ObservableCollection_1(val);
+            return new ObservableCollection_1(retObjectGroupNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGroupNames != null ? retObjectGroupNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupNames != null ? retObjectGroupNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -352,10 +349,9 @@ public class GroupDescription extends NetObject  {
         java.lang.Object retObjectSortDescriptions = null;
         try {
             retObjectSortDescriptions = classInstance.Get("SortDescriptions");
-            JCObject val = (JCObject)retObjectSortDescriptions;
-            return new SortDescriptionCollection(val);
+            return new SortDescriptionCollection(retObjectSortDescriptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSortDescriptions != null ? retObjectSortDescriptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSortDescriptions != null ? retObjectSortDescriptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

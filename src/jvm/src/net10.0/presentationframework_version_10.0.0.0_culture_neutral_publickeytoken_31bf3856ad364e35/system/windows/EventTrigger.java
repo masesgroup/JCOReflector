@@ -320,10 +320,9 @@ public class EventTrigger extends system.windows.TriggerBase  {
         java.lang.Object retObjectRoutedEvent = null;
         try {
             retObjectRoutedEvent = classInstance.Get("RoutedEvent");
-            JCObject val = (JCObject)retObjectRoutedEvent;
-            return new RoutedEvent(val);
+            return new RoutedEvent(retObjectRoutedEvent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRoutedEvent != null ? retObjectRoutedEvent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRoutedEvent != null ? retObjectRoutedEvent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -368,10 +367,9 @@ public class EventTrigger extends system.windows.TriggerBase  {
         java.lang.Object retObjectActions = null;
         try {
             retObjectActions = classInstance.Get("Actions");
-            JCObject val = (JCObject)retObjectActions;
-            return new TriggerActionCollection(val);
+            return new TriggerActionCollection(retObjectActions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActions != null ? retObjectActions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActions != null ? retObjectActions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

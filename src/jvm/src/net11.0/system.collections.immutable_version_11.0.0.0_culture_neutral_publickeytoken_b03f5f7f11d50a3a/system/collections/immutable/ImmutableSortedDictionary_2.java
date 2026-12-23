@@ -332,10 +332,9 @@ public class ImmutableSortedDictionary_2<TKey extends IJCOBridgeReflected, TValu
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", key == null ? null : ((IJCOBridgeReflected)key).getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new ImmutableSortedDictionary_2(objAdd);
+            return new ImmutableSortedDictionary_2(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -362,10 +361,9 @@ public class ImmutableSortedDictionary_2<TKey extends IJCOBridgeReflected, TValu
         java.lang.Object retObjectAddRange = null;
         try {
             retObjectAddRange = classInstance.Invoke("AddRange", items == null ? null : items.getJCOInstance());
-            JCObject objAddRange = (JCObject)retObjectAddRange;
-            return new ImmutableSortedDictionary_2(objAddRange);
+            return new ImmutableSortedDictionary_2(retObjectAddRange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddRange != null ? retObjectAddRange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddRange != null ? retObjectAddRange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -390,10 +388,9 @@ public class ImmutableSortedDictionary_2<TKey extends IJCOBridgeReflected, TValu
         java.lang.Object retObjectClear = null;
         try {
             retObjectClear = classInstance.Invoke("Clear");
-            JCObject objClear = (JCObject)retObjectClear;
-            return new ImmutableSortedDictionary_2(objClear);
+            return new ImmutableSortedDictionary_2(retObjectClear);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClear != null ? retObjectClear.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClear != null ? retObjectClear.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -420,10 +417,9 @@ public class ImmutableSortedDictionary_2<TKey extends IJCOBridgeReflected, TValu
         java.lang.Object retObjectRemove = null;
         try {
             retObjectRemove = classInstance.Invoke("Remove", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
-            JCObject objRemove = (JCObject)retObjectRemove;
-            return new ImmutableSortedDictionary_2(objRemove);
+            return new ImmutableSortedDictionary_2(retObjectRemove);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemove != null ? retObjectRemove.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemove != null ? retObjectRemove.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -450,10 +446,9 @@ public class ImmutableSortedDictionary_2<TKey extends IJCOBridgeReflected, TValu
         java.lang.Object retObjectRemoveRange = null;
         try {
             retObjectRemoveRange = classInstance.Invoke("RemoveRange", keys == null ? null : keys.getJCOInstance());
-            JCObject objRemoveRange = (JCObject)retObjectRemoveRange;
-            return new ImmutableSortedDictionary_2(objRemoveRange);
+            return new ImmutableSortedDictionary_2(retObjectRemoveRange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveRange != null ? retObjectRemoveRange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveRange != null ? retObjectRemoveRange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -481,10 +476,9 @@ public class ImmutableSortedDictionary_2<TKey extends IJCOBridgeReflected, TValu
         java.lang.Object retObjectSetItem = null;
         try {
             retObjectSetItem = classInstance.Invoke("SetItem", key == null ? null : ((IJCOBridgeReflected)key).getJCOInstance(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
-            JCObject objSetItem = (JCObject)retObjectSetItem;
-            return new ImmutableSortedDictionary_2(objSetItem);
+            return new ImmutableSortedDictionary_2(retObjectSetItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSetItem != null ? retObjectSetItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSetItem != null ? retObjectSetItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -511,10 +505,9 @@ public class ImmutableSortedDictionary_2<TKey extends IJCOBridgeReflected, TValu
         java.lang.Object retObjectSetItems = null;
         try {
             retObjectSetItems = classInstance.Invoke("SetItems", items == null ? null : items.getJCOInstance());
-            JCObject objSetItems = (JCObject)retObjectSetItems;
-            return new ImmutableSortedDictionary_2(objSetItems);
+            return new ImmutableSortedDictionary_2(retObjectSetItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSetItems != null ? retObjectSetItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSetItems != null ? retObjectSetItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -543,10 +536,9 @@ public class ImmutableSortedDictionary_2<TKey extends IJCOBridgeReflected, TValu
         java.lang.Object retObjectWithComparers = null;
         try {
             retObjectWithComparers = classInstance.Invoke("WithComparers", keyComparer == null ? null : keyComparer.getJCOInstance(), valueComparer == null ? null : valueComparer.getJCOInstance());
-            JCObject objWithComparers = (JCObject)retObjectWithComparers;
-            return new ImmutableSortedDictionary_2(objWithComparers);
+            return new ImmutableSortedDictionary_2(retObjectWithComparers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWithComparers != null ? retObjectWithComparers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWithComparers != null ? retObjectWithComparers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -572,10 +564,9 @@ public class ImmutableSortedDictionary_2<TKey extends IJCOBridgeReflected, TValu
         java.lang.Object retObjectWithComparers = null;
         try {
             retObjectWithComparers = classInstance.Invoke("WithComparers", keyComparer == null ? null : keyComparer.getJCOInstance());
-            JCObject objWithComparers = (JCObject)retObjectWithComparers;
-            return new ImmutableSortedDictionary_2(objWithComparers);
+            return new ImmutableSortedDictionary_2(retObjectWithComparers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWithComparers != null ? retObjectWithComparers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWithComparers != null ? retObjectWithComparers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -603,13 +594,12 @@ public class ImmutableSortedDictionary_2<TKey extends IJCOBridgeReflected, TValu
         java.lang.Object retObjectValueRef = null;
         try {
             retObjectValueRef = classInstance.Invoke("ValueRef", key == null ? null : ((IJCOBridgeReflected)key).getJCOInstance());
-            JCObject objValueRef = (JCObject)retObjectValueRef;
             // "new TValue(...)" is never legal Java when
             // TValue is a class-level generic parameter (erasure);
             // build it reflectively instead, via the Class<T> captured at construction time.
-            return this.<TValue>instantiateGenericArgument(1, objValueRef);
+            return this.<TValue>instantiateGenericArgument(1, retObjectValueRef);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValueRef != null ? retObjectValueRef.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValueRef != null ? retObjectValueRef.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -755,10 +745,9 @@ public class ImmutableSortedDictionary_2<TKey extends IJCOBridgeReflected, TValu
         java.lang.Object retObjectKeyComparer = null;
         try {
             retObjectKeyComparer = classInstance.Get("KeyComparer");
-            JCObject val = (JCObject)retObjectKeyComparer;
-            return new IComparer_1Implementation(val);
+            return new IComparer_1Implementation(retObjectKeyComparer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyComparer != null ? retObjectKeyComparer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyComparer != null ? retObjectKeyComparer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -782,10 +771,9 @@ public class ImmutableSortedDictionary_2<TKey extends IJCOBridgeReflected, TValu
         java.lang.Object retObjectKeys = null;
         try {
             retObjectKeys = classInstance.Get("Keys");
-            JCObject val = (JCObject)retObjectKeys;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectKeys);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeys != null ? retObjectKeys.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeys != null ? retObjectKeys.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -809,10 +797,9 @@ public class ImmutableSortedDictionary_2<TKey extends IJCOBridgeReflected, TValu
         java.lang.Object retObjectValues = null;
         try {
             retObjectValues = classInstance.Get("Values");
-            JCObject val = (JCObject)retObjectValues;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectValues);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValues != null ? retObjectValues.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValues != null ? retObjectValues.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -831,10 +818,9 @@ public class ImmutableSortedDictionary_2<TKey extends IJCOBridgeReflected, TValu
         java.lang.Object retObjectValueComparer = null;
         try {
             retObjectValueComparer = classInstance.Get("ValueComparer");
-            JCObject val = (JCObject)retObjectValueComparer;
-            return new IEqualityComparer_1Implementation(val);
+            return new IEqualityComparer_1Implementation(retObjectValueComparer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValueComparer != null ? retObjectValueComparer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValueComparer != null ? retObjectValueComparer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -249,10 +249,9 @@ public class PeriodicTimer extends NetObject implements AutoCloseable {
         java.lang.Object retObjectWaitForNextTickAsync = null;
         try {
             retObjectWaitForNextTickAsync = classInstance.Invoke("WaitForNextTickAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objWaitForNextTickAsync = (JCObject)retObjectWaitForNextTickAsync;
-            return new ValueTask_1(objWaitForNextTickAsync);
+            return new ValueTask_1(retObjectWaitForNextTickAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitForNextTickAsync != null ? retObjectWaitForNextTickAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitForNextTickAsync != null ? retObjectWaitForNextTickAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -315,10 +314,9 @@ public class PeriodicTimer extends NetObject implements AutoCloseable {
         java.lang.Object retObjectPeriod = null;
         try {
             retObjectPeriod = classInstance.Get("Period");
-            JCObject val = (JCObject)retObjectPeriod;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectPeriod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPeriod != null ? retObjectPeriod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPeriod != null ? retObjectPeriod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

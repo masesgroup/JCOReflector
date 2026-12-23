@@ -172,10 +172,9 @@ public class ProductCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectItem = null;
         try {
             retObjectItem = classInstance.Invoke("Item", index);
-            JCObject objItem = (JCObject)retObjectItem;
-            return new Product(objItem);
+            return new Product(retObjectItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItem != null ? retObjectItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItem != null ? retObjectItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -203,10 +202,9 @@ public class ProductCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectProduct = null;
         try {
             retObjectProduct = classInstance.Invoke("Product", productCode);
-            JCObject objProduct = (JCObject)retObjectProduct;
-            return new Product(objProduct);
+            return new Product(retObjectProduct);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProduct != null ? retObjectProduct.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProduct != null ? retObjectProduct.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

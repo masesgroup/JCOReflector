@@ -40,7 +40,6 @@ import java.util.ArrayList;
 // Import section
 import system.data.IDataRecord;
 import system.data.IDataRecordImplementation;
-import system.Single;
 import system.data.common.DbDataReader;
 import system.data.common.DbDataRecord;
 import system.data.IDataReader;
@@ -772,16 +771,41 @@ public class IExtendedDataRecordImplementation extends NetObject implements IExt
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Data.IExtendedDataRecord.GetFloat" target="_top">.NET documentation</a>
      */
-    public Single GetFloat(int i) throws Throwable {
+    public float GetFloat(int i) throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectGetFloat = null;
         try {
             retObjectGetFloat = classInstance.Invoke("GetFloat", i);
-            JCObject objGetFloat = (JCObject)retObjectGetFloat;
-            return new Single(objGetFloat);
+            return (float)retObjectGetFloat;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFloat != null ? retObjectGetFloat.getClass() : "null"), cce);
+            boolean reportGetFloatError = true;
+            java.lang.String retObjectGetFloat_ToString = retObjectGetFloat == null ? "null" : retObjectGetFloat.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectGetFloat != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectGetFloatClass = retObjectGetFloat.getClass();
+                    // java.lang.reflect.Method retObjectGetFloatMethod = retObjectGetFloatClass.getMethod("floatValue");
+                    // return (float)retObjectGetFloatMethod.invoke(retObjectGetFloat);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectGetFloatNumber = java.text.NumberFormat.getInstance().parse(retObjectGetFloat_ToString);
+                    return retObjectGetFloatNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportGetFloatError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectGetFloat != null ? retObjectGetFloat.getClass() : "null", retObjectGetFloat_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportGetFloatError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -801,10 +825,9 @@ public class IExtendedDataRecordImplementation extends NetObject implements IExt
         java.lang.Object retObjectGetDataReader = null;
         try {
             retObjectGetDataReader = classInstance.Invoke("GetDataReader", i);
-            JCObject objGetDataReader = (JCObject)retObjectGetDataReader;
-            return new DbDataReader(objGetDataReader);
+            return new DbDataReader(retObjectGetDataReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDataReader != null ? retObjectGetDataReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDataReader != null ? retObjectGetDataReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -824,10 +847,9 @@ public class IExtendedDataRecordImplementation extends NetObject implements IExt
         java.lang.Object retObjectGetDataRecord = null;
         try {
             retObjectGetDataRecord = classInstance.Invoke("GetDataRecord", i);
-            JCObject objGetDataRecord = (JCObject)retObjectGetDataRecord;
-            return new DbDataRecord(objGetDataRecord);
+            return new DbDataRecord(retObjectGetDataRecord);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDataRecord != null ? retObjectGetDataRecord.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDataRecord != null ? retObjectGetDataRecord.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -847,10 +869,9 @@ public class IExtendedDataRecordImplementation extends NetObject implements IExt
         java.lang.Object retObjectGetData = null;
         try {
             retObjectGetData = classInstance.Invoke("GetData", i);
-            JCObject objGetData = (JCObject)retObjectGetData;
-            return new IDataReaderImplementation(objGetData);
+            return new IDataReaderImplementation(retObjectGetData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetData != null ? retObjectGetData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetData != null ? retObjectGetData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -870,10 +891,9 @@ public class IExtendedDataRecordImplementation extends NetObject implements IExt
         java.lang.Object retObjectGetDateTime = null;
         try {
             retObjectGetDateTime = classInstance.Invoke("GetDateTime", i);
-            JCObject objGetDateTime = (JCObject)retObjectGetDateTime;
-            return new DateTime(objGetDateTime);
+            return new DateTime(retObjectGetDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDateTime != null ? retObjectGetDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDateTime != null ? retObjectGetDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -893,10 +913,9 @@ public class IExtendedDataRecordImplementation extends NetObject implements IExt
         java.lang.Object retObjectGetDecimal = null;
         try {
             retObjectGetDecimal = classInstance.Invoke("GetDecimal", i);
-            JCObject objGetDecimal = (JCObject)retObjectGetDecimal;
-            return new Decimal(objGetDecimal);
+            return new Decimal(retObjectGetDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDecimal != null ? retObjectGetDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDecimal != null ? retObjectGetDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -916,10 +935,9 @@ public class IExtendedDataRecordImplementation extends NetObject implements IExt
         java.lang.Object retObjectGetGuid = null;
         try {
             retObjectGetGuid = classInstance.Invoke("GetGuid", i);
-            JCObject objGetGuid = (JCObject)retObjectGetGuid;
-            return new Guid(objGetGuid);
+            return new Guid(retObjectGetGuid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetGuid != null ? retObjectGetGuid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetGuid != null ? retObjectGetGuid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -939,10 +957,9 @@ public class IExtendedDataRecordImplementation extends NetObject implements IExt
         java.lang.Object retObjectGetValue = null;
         try {
             retObjectGetValue = classInstance.Invoke("GetValue", i);
-            JCObject objGetValue = (JCObject)retObjectGetValue;
-            return new NetObject(objGetValue);
+            return new NetObject(retObjectGetValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValue != null ? retObjectGetValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValue != null ? retObjectGetValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1028,10 +1045,9 @@ public class IExtendedDataRecordImplementation extends NetObject implements IExt
         java.lang.Object retObjectGetFieldType = null;
         try {
             retObjectGetFieldType = classInstance.Invoke("GetFieldType", i);
-            JCObject objGetFieldType = (JCObject)retObjectGetFieldType;
-            return new NetType(objGetFieldType);
+            return new NetType(retObjectGetFieldType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFieldType != null ? retObjectGetFieldType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFieldType != null ? retObjectGetFieldType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1101,10 +1117,9 @@ public class IExtendedDataRecordImplementation extends NetObject implements IExt
         java.lang.Object retObjectDataRecordInfo = null;
         try {
             retObjectDataRecordInfo = classInstance.Get("DataRecordInfo");
-            JCObject val = (JCObject)retObjectDataRecordInfo;
-            return new DataRecordInfo(val);
+            return new DataRecordInfo(retObjectDataRecordInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataRecordInfo != null ? retObjectDataRecordInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataRecordInfo != null ? retObjectDataRecordInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -936,10 +936,9 @@ public class TaiwanCalendar extends system.globalization.Calendar  {
         java.lang.Object retObjectAddMonths = null;
         try {
             retObjectAddMonths = classInstance.Invoke("AddMonths", time == null ? null : time.getJCOInstance(), months);
-            JCObject objAddMonths = (JCObject)retObjectAddMonths;
-            return new DateTime(objAddMonths);
+            return new DateTime(retObjectAddMonths);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddMonths != null ? retObjectAddMonths.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddMonths != null ? retObjectAddMonths.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -971,10 +970,9 @@ public class TaiwanCalendar extends system.globalization.Calendar  {
         java.lang.Object retObjectAddYears = null;
         try {
             retObjectAddYears = classInstance.Invoke("AddYears", time == null ? null : time.getJCOInstance(), years);
-            JCObject objAddYears = (JCObject)retObjectAddYears;
-            return new DateTime(objAddYears);
+            return new DateTime(retObjectAddYears);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddYears != null ? retObjectAddYears.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddYears != null ? retObjectAddYears.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1009,10 +1007,9 @@ public class TaiwanCalendar extends system.globalization.Calendar  {
         java.lang.Object retObjectToDateTime = null;
         try {
             retObjectToDateTime = classInstance.Invoke("ToDateTime", year, month, day, hour, minute, second, millisecond, era);
-            JCObject objToDateTime = (JCObject)retObjectToDateTime;
-            return new DateTime(objToDateTime);
+            return new DateTime(retObjectToDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1040,10 +1037,9 @@ public class TaiwanCalendar extends system.globalization.Calendar  {
         java.lang.Object retObjectGetDayOfWeek = null;
         try {
             retObjectGetDayOfWeek = classInstance.Invoke("GetDayOfWeek", time == null ? null : time.getJCOInstance());
-            JCObject objGetDayOfWeek = (JCObject)retObjectGetDayOfWeek;
-            return new DayOfWeek(objGetDayOfWeek);
+            return new DayOfWeek(retObjectGetDayOfWeek);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDayOfWeek != null ? retObjectGetDayOfWeek.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDayOfWeek != null ? retObjectGetDayOfWeek.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

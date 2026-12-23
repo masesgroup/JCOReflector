@@ -267,10 +267,9 @@ public class Saml2AuthenticationContext extends NetObject  {
         java.lang.Object retObjectAuthenticatingAuthorities = null;
         try {
             retObjectAuthenticatingAuthorities = classInstance.Get("AuthenticatingAuthorities");
-            JCObject val = (JCObject)retObjectAuthenticatingAuthorities;
-            return new Collection_1(val);
+            return new Collection_1(retObjectAuthenticatingAuthorities);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthenticatingAuthorities != null ? retObjectAuthenticatingAuthorities.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthenticatingAuthorities != null ? retObjectAuthenticatingAuthorities.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -289,10 +288,9 @@ public class Saml2AuthenticationContext extends NetObject  {
         java.lang.Object retObjectClassReference = null;
         try {
             retObjectClassReference = classInstance.Get("ClassReference");
-            JCObject val = (JCObject)retObjectClassReference;
-            return new Uri(val);
+            return new Uri(retObjectClassReference);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClassReference != null ? retObjectClassReference.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClassReference != null ? retObjectClassReference.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -343,10 +341,9 @@ public class Saml2AuthenticationContext extends NetObject  {
         java.lang.Object retObjectDeclarationReference = null;
         try {
             retObjectDeclarationReference = classInstance.Get("DeclarationReference");
-            JCObject val = (JCObject)retObjectDeclarationReference;
-            return new Uri(val);
+            return new Uri(retObjectDeclarationReference);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeclarationReference != null ? retObjectDeclarationReference.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeclarationReference != null ? retObjectDeclarationReference.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

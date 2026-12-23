@@ -201,10 +201,9 @@ public class SerializationSectionGroup extends system.configuration.Configuratio
         java.lang.Object retObjectGetSectionGroup = null;
         try {
             retObjectGetSectionGroup = classType.Invoke("GetSectionGroup", config == null ? null : config.getJCOInstance());
-            JCObject objGetSectionGroup = (JCObject)retObjectGetSectionGroup;
-            return new SerializationSectionGroup(objGetSectionGroup);
+            return new SerializationSectionGroup(retObjectGetSectionGroup);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSectionGroup != null ? retObjectGetSectionGroup.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSectionGroup != null ? retObjectGetSectionGroup.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -240,10 +239,9 @@ public class SerializationSectionGroup extends system.configuration.Configuratio
         java.lang.Object retObjectDataContractSerializer = null;
         try {
             retObjectDataContractSerializer = classInstance.Get("DataContractSerializer");
-            JCObject val = (JCObject)retObjectDataContractSerializer;
-            return new DataContractSerializerSection(val);
+            return new DataContractSerializerSection(retObjectDataContractSerializer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataContractSerializer != null ? retObjectDataContractSerializer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataContractSerializer != null ? retObjectDataContractSerializer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -275,10 +273,9 @@ public class SerializationSectionGroup extends system.configuration.Configuratio
         java.lang.Object retObjectNetDataContractSerializer = null;
         try {
             retObjectNetDataContractSerializer = classInstance.Get("NetDataContractSerializer");
-            JCObject val = (JCObject)retObjectNetDataContractSerializer;
-            return new NetDataContractSerializerSection(val);
+            return new NetDataContractSerializerSection(retObjectNetDataContractSerializer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNetDataContractSerializer != null ? retObjectNetDataContractSerializer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNetDataContractSerializer != null ? retObjectNetDataContractSerializer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

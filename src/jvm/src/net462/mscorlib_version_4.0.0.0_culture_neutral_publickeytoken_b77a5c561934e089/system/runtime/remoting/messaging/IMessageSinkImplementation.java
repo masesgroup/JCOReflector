@@ -163,10 +163,9 @@ public class IMessageSinkImplementation extends NetObject implements IMessageSin
         java.lang.Object retObjectSyncProcessMessage = null;
         try {
             retObjectSyncProcessMessage = classInstance.Invoke("SyncProcessMessage", msg == null ? null : msg.getJCOInstance());
-            JCObject objSyncProcessMessage = (JCObject)retObjectSyncProcessMessage;
-            return new IMessageImplementation(objSyncProcessMessage);
+            return new IMessageImplementation(retObjectSyncProcessMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSyncProcessMessage != null ? retObjectSyncProcessMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSyncProcessMessage != null ? retObjectSyncProcessMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -187,10 +186,9 @@ public class IMessageSinkImplementation extends NetObject implements IMessageSin
         java.lang.Object retObjectAsyncProcessMessage = null;
         try {
             retObjectAsyncProcessMessage = classInstance.Invoke("AsyncProcessMessage", msg == null ? null : msg.getJCOInstance(), replySink == null ? null : replySink.getJCOInstance());
-            JCObject objAsyncProcessMessage = (JCObject)retObjectAsyncProcessMessage;
-            return new IMessageCtrlImplementation(objAsyncProcessMessage);
+            return new IMessageCtrlImplementation(retObjectAsyncProcessMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsyncProcessMessage != null ? retObjectAsyncProcessMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsyncProcessMessage != null ? retObjectAsyncProcessMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -213,10 +211,9 @@ public class IMessageSinkImplementation extends NetObject implements IMessageSin
         java.lang.Object retObjectNextSink = null;
         try {
             retObjectNextSink = classInstance.Get("NextSink");
-            JCObject val = (JCObject)retObjectNextSink;
-            return new IMessageSinkImplementation(val);
+            return new IMessageSinkImplementation(retObjectNextSink);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNextSink != null ? retObjectNextSink.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNextSink != null ? retObjectNextSink.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

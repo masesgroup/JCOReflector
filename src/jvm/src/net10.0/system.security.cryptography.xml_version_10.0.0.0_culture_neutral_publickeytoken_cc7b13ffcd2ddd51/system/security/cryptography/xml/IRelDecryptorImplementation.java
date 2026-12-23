@@ -162,10 +162,9 @@ public class IRelDecryptorImplementation extends NetObject implements IRelDecryp
         java.lang.Object retObjectDecrypt = null;
         try {
             retObjectDecrypt = classInstance.Invoke("Decrypt", encryptionMethod == null ? null : encryptionMethod.getJCOInstance(), keyInfo == null ? null : keyInfo.getJCOInstance(), toDecrypt == null ? null : toDecrypt.getJCOInstance());
-            JCObject objDecrypt = (JCObject)retObjectDecrypt;
-            return new Stream(objDecrypt);
+            return new Stream(retObjectDecrypt);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDecrypt != null ? retObjectDecrypt.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDecrypt != null ? retObjectDecrypt.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

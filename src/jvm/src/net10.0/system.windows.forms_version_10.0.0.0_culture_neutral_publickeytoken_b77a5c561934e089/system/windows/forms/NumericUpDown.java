@@ -464,10 +464,9 @@ public class NumericUpDown extends system.windows.forms.UpDownBase  {
         java.lang.Object retObjectIncrement = null;
         try {
             retObjectIncrement = classInstance.Get("Increment");
-            JCObject val = (JCObject)retObjectIncrement;
-            return new Decimal(val);
+            return new Decimal(retObjectIncrement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIncrement != null ? retObjectIncrement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIncrement != null ? retObjectIncrement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -513,10 +512,9 @@ public class NumericUpDown extends system.windows.forms.UpDownBase  {
         java.lang.Object retObjectMaximum = null;
         try {
             retObjectMaximum = classInstance.Get("Maximum");
-            JCObject val = (JCObject)retObjectMaximum;
-            return new Decimal(val);
+            return new Decimal(retObjectMaximum);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaximum != null ? retObjectMaximum.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaximum != null ? retObjectMaximum.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -561,10 +559,9 @@ public class NumericUpDown extends system.windows.forms.UpDownBase  {
         java.lang.Object retObjectMinimum = null;
         try {
             retObjectMinimum = classInstance.Get("Minimum");
-            JCObject val = (JCObject)retObjectMinimum;
-            return new Decimal(val);
+            return new Decimal(retObjectMinimum);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinimum != null ? retObjectMinimum.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinimum != null ? retObjectMinimum.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -609,10 +606,9 @@ public class NumericUpDown extends system.windows.forms.UpDownBase  {
         java.lang.Object retObjectValue = null;
         try {
             retObjectValue = classInstance.Get("Value");
-            JCObject val = (JCObject)retObjectValue;
-            return new Decimal(val);
+            return new Decimal(retObjectValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValue != null ? retObjectValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValue != null ? retObjectValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -657,10 +653,9 @@ public class NumericUpDown extends system.windows.forms.UpDownBase  {
         java.lang.Object retObjectAccelerations = null;
         try {
             retObjectAccelerations = classInstance.Get("Accelerations");
-            JCObject val = (JCObject)retObjectAccelerations;
-            return new NumericUpDownAccelerationCollection(val);
+            return new NumericUpDownAccelerationCollection(retObjectAccelerations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAccelerations != null ? retObjectAccelerations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAccelerations != null ? retObjectAccelerations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -687,10 +682,9 @@ public class NumericUpDown extends system.windows.forms.UpDownBase  {
         java.lang.Object retObjectPadding = null;
         try {
             retObjectPadding = classInstance.Get("Padding");
-            JCObject val = (JCObject)retObjectPadding;
-            return new Padding(val);
+            return new Padding(retObjectPadding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

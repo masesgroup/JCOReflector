@@ -170,10 +170,9 @@ public class DebugInfoGenerator extends NetObject  {
         java.lang.Object retObjectCreatePdbGenerator = null;
         try {
             retObjectCreatePdbGenerator = classType.Invoke("CreatePdbGenerator");
-            JCObject objCreatePdbGenerator = (JCObject)retObjectCreatePdbGenerator;
-            return new DebugInfoGenerator(objCreatePdbGenerator);
+            return new DebugInfoGenerator(retObjectCreatePdbGenerator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreatePdbGenerator != null ? retObjectCreatePdbGenerator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreatePdbGenerator != null ? retObjectCreatePdbGenerator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

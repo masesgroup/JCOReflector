@@ -310,10 +310,9 @@ public class SqlBinary extends system.ValueType  {
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classType.Invoke("Add", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new SqlBinary(objAdd);
+            return new SqlBinary(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -336,10 +335,9 @@ public class SqlBinary extends system.ValueType  {
         java.lang.Object retObjectConcat = null;
         try {
             retObjectConcat = classType.Invoke("Concat", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objConcat = (JCObject)retObjectConcat;
-            return new SqlBinary(objConcat);
+            return new SqlBinary(retObjectConcat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConcat != null ? retObjectConcat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConcat != null ? retObjectConcat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -362,10 +360,9 @@ public class SqlBinary extends system.ValueType  {
         java.lang.Object retObjectEquals = null;
         try {
             retObjectEquals = classType.Invoke("Equals", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objEquals = (JCObject)retObjectEquals;
-            return new SqlBoolean(objEquals);
+            return new SqlBoolean(retObjectEquals);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEquals != null ? retObjectEquals.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEquals != null ? retObjectEquals.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -388,10 +385,9 @@ public class SqlBinary extends system.ValueType  {
         java.lang.Object retObjectGreaterThan = null;
         try {
             retObjectGreaterThan = classType.Invoke("GreaterThan", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objGreaterThan = (JCObject)retObjectGreaterThan;
-            return new SqlBoolean(objGreaterThan);
+            return new SqlBoolean(retObjectGreaterThan);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGreaterThan != null ? retObjectGreaterThan.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGreaterThan != null ? retObjectGreaterThan.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -414,10 +410,9 @@ public class SqlBinary extends system.ValueType  {
         java.lang.Object retObjectGreaterThanOrEqual = null;
         try {
             retObjectGreaterThanOrEqual = classType.Invoke("GreaterThanOrEqual", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objGreaterThanOrEqual = (JCObject)retObjectGreaterThanOrEqual;
-            return new SqlBoolean(objGreaterThanOrEqual);
+            return new SqlBoolean(retObjectGreaterThanOrEqual);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGreaterThanOrEqual != null ? retObjectGreaterThanOrEqual.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGreaterThanOrEqual != null ? retObjectGreaterThanOrEqual.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -440,10 +435,9 @@ public class SqlBinary extends system.ValueType  {
         java.lang.Object retObjectLessThan = null;
         try {
             retObjectLessThan = classType.Invoke("LessThan", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objLessThan = (JCObject)retObjectLessThan;
-            return new SqlBoolean(objLessThan);
+            return new SqlBoolean(retObjectLessThan);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLessThan != null ? retObjectLessThan.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLessThan != null ? retObjectLessThan.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -466,10 +460,9 @@ public class SqlBinary extends system.ValueType  {
         java.lang.Object retObjectLessThanOrEqual = null;
         try {
             retObjectLessThanOrEqual = classType.Invoke("LessThanOrEqual", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objLessThanOrEqual = (JCObject)retObjectLessThanOrEqual;
-            return new SqlBoolean(objLessThanOrEqual);
+            return new SqlBoolean(retObjectLessThanOrEqual);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLessThanOrEqual != null ? retObjectLessThanOrEqual.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLessThanOrEqual != null ? retObjectLessThanOrEqual.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -492,10 +485,9 @@ public class SqlBinary extends system.ValueType  {
         java.lang.Object retObjectNotEquals = null;
         try {
             retObjectNotEquals = classType.Invoke("NotEquals", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objNotEquals = (JCObject)retObjectNotEquals;
-            return new SqlBoolean(objNotEquals);
+            return new SqlBoolean(retObjectNotEquals);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNotEquals != null ? retObjectNotEquals.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNotEquals != null ? retObjectNotEquals.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -516,10 +508,9 @@ public class SqlBinary extends system.ValueType  {
         java.lang.Object retObjectToSqlGuid = null;
         try {
             retObjectToSqlGuid = classInstance.Invoke("ToSqlGuid");
-            JCObject objToSqlGuid = (JCObject)retObjectToSqlGuid;
-            return new SqlGuid(objToSqlGuid);
+            return new SqlGuid(retObjectToSqlGuid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToSqlGuid != null ? retObjectToSqlGuid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToSqlGuid != null ? retObjectToSqlGuid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -539,10 +530,9 @@ public class SqlBinary extends system.ValueType  {
         java.lang.Object retObjectGetXsdType = null;
         try {
             retObjectGetXsdType = classType.Invoke("GetXsdType", schemaSet == null ? null : schemaSet.getJCOInstance());
-            JCObject objGetXsdType = (JCObject)retObjectGetXsdType;
-            return new XmlQualifiedName(objGetXsdType);
+            return new XmlQualifiedName(retObjectGetXsdType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetXsdType != null ? retObjectGetXsdType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetXsdType != null ? retObjectGetXsdType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

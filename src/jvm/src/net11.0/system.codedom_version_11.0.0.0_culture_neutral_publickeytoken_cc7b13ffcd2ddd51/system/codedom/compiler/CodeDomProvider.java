@@ -323,10 +323,9 @@ public class CodeDomProvider extends system.componentmodel.Component  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classInstance.Invoke("Parse", codeStream == null ? null : codeStream.getJCOInstance());
-            JCObject objParse = (JCObject)retObjectParse;
-            return new CodeCompileUnit(objParse);
+            return new CodeCompileUnit(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -357,10 +356,9 @@ public class CodeDomProvider extends system.componentmodel.Component  {
         java.lang.Object retObjectCreateProvider = null;
         try {
             retObjectCreateProvider = classType.Invoke("CreateProvider", language, providerOptions == null ? null : providerOptions.getJCOInstance());
-            JCObject objCreateProvider = (JCObject)retObjectCreateProvider;
-            return new CodeDomProvider(objCreateProvider);
+            return new CodeDomProvider(retObjectCreateProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateProvider != null ? retObjectCreateProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateProvider != null ? retObjectCreateProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -392,10 +390,9 @@ public class CodeDomProvider extends system.componentmodel.Component  {
         java.lang.Object retObjectCreateProvider = null;
         try {
             retObjectCreateProvider = classType.Invoke("CreateProvider", language);
-            JCObject objCreateProvider = (JCObject)retObjectCreateProvider;
-            return new CodeDomProvider(objCreateProvider);
+            return new CodeDomProvider(retObjectCreateProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateProvider != null ? retObjectCreateProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateProvider != null ? retObjectCreateProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -422,10 +419,9 @@ public class CodeDomProvider extends system.componentmodel.Component  {
         java.lang.Object retObjectGetCompilerInfo = null;
         try {
             retObjectGetCompilerInfo = classType.Invoke("GetCompilerInfo", language);
-            JCObject objGetCompilerInfo = (JCObject)retObjectGetCompilerInfo;
-            return new CompilerInfo(objGetCompilerInfo);
+            return new CompilerInfo(retObjectGetCompilerInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCompilerInfo != null ? retObjectGetCompilerInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCompilerInfo != null ? retObjectGetCompilerInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -491,10 +487,9 @@ public class CodeDomProvider extends system.componentmodel.Component  {
         java.lang.Object retObjectCompileAssemblyFromDom = null;
         try {
             retObjectCompileAssemblyFromDom = classInstance.Invoke("CompileAssemblyFromDom", options == null ? null : options.getJCOInstance(), toObjectFromArray(compilationUnits));
-            JCObject objCompileAssemblyFromDom = (JCObject)retObjectCompileAssemblyFromDom;
-            return new CompilerResults(objCompileAssemblyFromDom);
+            return new CompilerResults(retObjectCompileAssemblyFromDom);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompileAssemblyFromDom != null ? retObjectCompileAssemblyFromDom.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompileAssemblyFromDom != null ? retObjectCompileAssemblyFromDom.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -524,10 +519,9 @@ public class CodeDomProvider extends system.componentmodel.Component  {
         java.lang.Object retObjectCompileAssemblyFromFile = null;
         try {
             retObjectCompileAssemblyFromFile = classInstance.Invoke("CompileAssemblyFromFile", options == null ? null : options.getJCOInstance(), fileNames);
-            JCObject objCompileAssemblyFromFile = (JCObject)retObjectCompileAssemblyFromFile;
-            return new CompilerResults(objCompileAssemblyFromFile);
+            return new CompilerResults(retObjectCompileAssemblyFromFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompileAssemblyFromFile != null ? retObjectCompileAssemblyFromFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompileAssemblyFromFile != null ? retObjectCompileAssemblyFromFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -557,10 +551,9 @@ public class CodeDomProvider extends system.componentmodel.Component  {
         java.lang.Object retObjectCompileAssemblyFromFile = null;
         try {
             retObjectCompileAssemblyFromFile = classInstance.Invoke("CompileAssemblyFromFile", dupParam0 == null ? null : dupParam0.getJCOInstance(), dupParam1.getJCRefOut());
-            JCObject objCompileAssemblyFromFile = (JCObject)retObjectCompileAssemblyFromFile;
-            return new CompilerResults(objCompileAssemblyFromFile);
+            return new CompilerResults(retObjectCompileAssemblyFromFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompileAssemblyFromFile != null ? retObjectCompileAssemblyFromFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompileAssemblyFromFile != null ? retObjectCompileAssemblyFromFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -590,10 +583,9 @@ public class CodeDomProvider extends system.componentmodel.Component  {
         java.lang.Object retObjectCompileAssemblyFromSource = null;
         try {
             retObjectCompileAssemblyFromSource = classInstance.Invoke("CompileAssemblyFromSource", options == null ? null : options.getJCOInstance(), sources);
-            JCObject objCompileAssemblyFromSource = (JCObject)retObjectCompileAssemblyFromSource;
-            return new CompilerResults(objCompileAssemblyFromSource);
+            return new CompilerResults(retObjectCompileAssemblyFromSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompileAssemblyFromSource != null ? retObjectCompileAssemblyFromSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompileAssemblyFromSource != null ? retObjectCompileAssemblyFromSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -623,10 +615,9 @@ public class CodeDomProvider extends system.componentmodel.Component  {
         java.lang.Object retObjectCompileAssemblyFromSource = null;
         try {
             retObjectCompileAssemblyFromSource = classInstance.Invoke("CompileAssemblyFromSource", dupParam0 == null ? null : dupParam0.getJCOInstance(), dupParam1.getJCRefOut());
-            JCObject objCompileAssemblyFromSource = (JCObject)retObjectCompileAssemblyFromSource;
-            return new CompilerResults(objCompileAssemblyFromSource);
+            return new CompilerResults(retObjectCompileAssemblyFromSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompileAssemblyFromSource != null ? retObjectCompileAssemblyFromSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompileAssemblyFromSource != null ? retObjectCompileAssemblyFromSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -645,10 +636,9 @@ public class CodeDomProvider extends system.componentmodel.Component  {
         java.lang.Object retObjectCreateCompiler = null;
         try {
             retObjectCreateCompiler = classInstance.Invoke("CreateCompiler");
-            JCObject objCreateCompiler = (JCObject)retObjectCreateCompiler;
-            return new ICodeCompilerImplementation(objCreateCompiler);
+            return new ICodeCompilerImplementation(retObjectCreateCompiler);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateCompiler != null ? retObjectCreateCompiler.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateCompiler != null ? retObjectCreateCompiler.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -667,10 +657,9 @@ public class CodeDomProvider extends system.componentmodel.Component  {
         java.lang.Object retObjectCreateGenerator = null;
         try {
             retObjectCreateGenerator = classInstance.Invoke("CreateGenerator");
-            JCObject objCreateGenerator = (JCObject)retObjectCreateGenerator;
-            return new ICodeGeneratorImplementation(objCreateGenerator);
+            return new ICodeGeneratorImplementation(retObjectCreateGenerator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateGenerator != null ? retObjectCreateGenerator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateGenerator != null ? retObjectCreateGenerator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -690,10 +679,9 @@ public class CodeDomProvider extends system.componentmodel.Component  {
         java.lang.Object retObjectCreateGenerator = null;
         try {
             retObjectCreateGenerator = classInstance.Invoke("CreateGenerator", output == null ? null : output.getJCOInstance());
-            JCObject objCreateGenerator = (JCObject)retObjectCreateGenerator;
-            return new ICodeGeneratorImplementation(objCreateGenerator);
+            return new ICodeGeneratorImplementation(retObjectCreateGenerator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateGenerator != null ? retObjectCreateGenerator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateGenerator != null ? retObjectCreateGenerator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -713,10 +701,9 @@ public class CodeDomProvider extends system.componentmodel.Component  {
         java.lang.Object retObjectCreateGenerator = null;
         try {
             retObjectCreateGenerator = classInstance.Invoke("CreateGenerator", fileName);
-            JCObject objCreateGenerator = (JCObject)retObjectCreateGenerator;
-            return new ICodeGeneratorImplementation(objCreateGenerator);
+            return new ICodeGeneratorImplementation(retObjectCreateGenerator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateGenerator != null ? retObjectCreateGenerator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateGenerator != null ? retObjectCreateGenerator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -735,10 +722,9 @@ public class CodeDomProvider extends system.componentmodel.Component  {
         java.lang.Object retObjectCreateParser = null;
         try {
             retObjectCreateParser = classInstance.Invoke("CreateParser");
-            JCObject objCreateParser = (JCObject)retObjectCreateParser;
-            return new ICodeParserImplementation(objCreateParser);
+            return new ICodeParserImplementation(retObjectCreateParser);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateParser != null ? retObjectCreateParser.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateParser != null ? retObjectCreateParser.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -766,10 +752,9 @@ public class CodeDomProvider extends system.componentmodel.Component  {
         java.lang.Object retObjectGetConverter = null;
         try {
             retObjectGetConverter = classInstance.Invoke("GetConverter", type == null ? null : type.getJCOInstance());
-            JCObject objGetConverter = (JCObject)retObjectGetConverter;
-            return new TypeConverter(objGetConverter);
+            return new TypeConverter(retObjectGetConverter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetConverter != null ? retObjectGetConverter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetConverter != null ? retObjectGetConverter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1082,10 +1067,9 @@ public class CodeDomProvider extends system.componentmodel.Component  {
         java.lang.Object retObjectLanguageOptions = null;
         try {
             retObjectLanguageOptions = classInstance.Get("LanguageOptions");
-            JCObject val = (JCObject)retObjectLanguageOptions;
-            return new LanguageOptions(val);
+            return new LanguageOptions(retObjectLanguageOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLanguageOptions != null ? retObjectLanguageOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLanguageOptions != null ? retObjectLanguageOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -192,10 +192,9 @@ public class ContentsResizedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectNewRectangle = null;
         try {
             retObjectNewRectangle = classInstance.Get("NewRectangle");
-            JCObject val = (JCObject)retObjectNewRectangle;
-            return new Rectangle(val);
+            return new Rectangle(retObjectNewRectangle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewRectangle != null ? retObjectNewRectangle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewRectangle != null ? retObjectNewRectangle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

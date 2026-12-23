@@ -423,10 +423,9 @@ public class RemotingClientProxy extends system.componentmodel.Component  {
         java.lang.Object retObjectCookies = null;
         try {
             retObjectCookies = classInstance.Get("Cookies");
-            JCObject val = (JCObject)retObjectCookies;
-            return new NetObject(val);
+            return new NetObject(retObjectCookies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCookies != null ? retObjectCookies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCookies != null ? retObjectCookies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

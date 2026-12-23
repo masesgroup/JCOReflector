@@ -253,10 +253,9 @@ public class ViewRendering extends NetObject  {
         java.lang.Object retObjectRegions = null;
         try {
             retObjectRegions = classInstance.Get("Regions");
-            JCObject val = (JCObject)retObjectRegions;
-            return new DesignerRegionCollection(val);
+            return new DesignerRegionCollection(retObjectRegions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegions != null ? retObjectRegions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegions != null ? retObjectRegions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

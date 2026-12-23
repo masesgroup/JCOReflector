@@ -279,10 +279,9 @@ public class XmlReflectionImporter extends NetObject  {
         java.lang.Object retObjectImportMembersMapping = null;
         try {
             retObjectImportMembersMapping = classInstance.Invoke("ImportMembersMapping", elementName, ns, toObjectFromArray(members), hasWrapperElement, rpc, openModel, access == null ? null : access.getJCOInstance());
-            JCObject objImportMembersMapping = (JCObject)retObjectImportMembersMapping;
-            return new XmlMembersMapping(objImportMembersMapping);
+            return new XmlMembersMapping(retObjectImportMembersMapping);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportMembersMapping != null ? retObjectImportMembersMapping.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportMembersMapping != null ? retObjectImportMembersMapping.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -319,10 +318,9 @@ public class XmlReflectionImporter extends NetObject  {
         java.lang.Object retObjectImportMembersMapping = null;
         try {
             retObjectImportMembersMapping = classInstance.Invoke("ImportMembersMapping", elementName, ns, toObjectFromArray(members), hasWrapperElement, rpc, openModel);
-            JCObject objImportMembersMapping = (JCObject)retObjectImportMembersMapping;
-            return new XmlMembersMapping(objImportMembersMapping);
+            return new XmlMembersMapping(retObjectImportMembersMapping);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportMembersMapping != null ? retObjectImportMembersMapping.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportMembersMapping != null ? retObjectImportMembersMapping.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -358,10 +356,9 @@ public class XmlReflectionImporter extends NetObject  {
         java.lang.Object retObjectImportMembersMapping = null;
         try {
             retObjectImportMembersMapping = classInstance.Invoke("ImportMembersMapping", elementName, ns, toObjectFromArray(members), hasWrapperElement, rpc);
-            JCObject objImportMembersMapping = (JCObject)retObjectImportMembersMapping;
-            return new XmlMembersMapping(objImportMembersMapping);
+            return new XmlMembersMapping(retObjectImportMembersMapping);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportMembersMapping != null ? retObjectImportMembersMapping.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportMembersMapping != null ? retObjectImportMembersMapping.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -394,10 +391,9 @@ public class XmlReflectionImporter extends NetObject  {
         java.lang.Object retObjectImportMembersMapping = null;
         try {
             retObjectImportMembersMapping = classInstance.Invoke("ImportMembersMapping", elementName, ns, toObjectFromArray(members), hasWrapperElement);
-            JCObject objImportMembersMapping = (JCObject)retObjectImportMembersMapping;
-            return new XmlMembersMapping(objImportMembersMapping);
+            return new XmlMembersMapping(retObjectImportMembersMapping);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportMembersMapping != null ? retObjectImportMembersMapping.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportMembersMapping != null ? retObjectImportMembersMapping.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -428,10 +424,9 @@ public class XmlReflectionImporter extends NetObject  {
         java.lang.Object retObjectImportTypeMapping = null;
         try {
             retObjectImportTypeMapping = classInstance.Invoke("ImportTypeMapping", type == null ? null : type.getJCOInstance(), defaultNamespace);
-            JCObject objImportTypeMapping = (JCObject)retObjectImportTypeMapping;
-            return new XmlTypeMapping(objImportTypeMapping);
+            return new XmlTypeMapping(retObjectImportTypeMapping);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportTypeMapping != null ? retObjectImportTypeMapping.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportTypeMapping != null ? retObjectImportTypeMapping.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -468,10 +463,9 @@ public class XmlReflectionImporter extends NetObject  {
         java.lang.Object retObjectImportTypeMapping = null;
         try {
             retObjectImportTypeMapping = classInstance.Invoke("ImportTypeMapping", type == null ? null : type.getJCOInstance(), root == null ? null : root.getJCOInstance(), defaultNamespace);
-            JCObject objImportTypeMapping = (JCObject)retObjectImportTypeMapping;
-            return new XmlTypeMapping(objImportTypeMapping);
+            return new XmlTypeMapping(retObjectImportTypeMapping);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportTypeMapping != null ? retObjectImportTypeMapping.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportTypeMapping != null ? retObjectImportTypeMapping.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -502,10 +496,9 @@ public class XmlReflectionImporter extends NetObject  {
         java.lang.Object retObjectImportTypeMapping = null;
         try {
             retObjectImportTypeMapping = classInstance.Invoke("ImportTypeMapping", type == null ? null : type.getJCOInstance(), root == null ? null : root.getJCOInstance());
-            JCObject objImportTypeMapping = (JCObject)retObjectImportTypeMapping;
-            return new XmlTypeMapping(objImportTypeMapping);
+            return new XmlTypeMapping(retObjectImportTypeMapping);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportTypeMapping != null ? retObjectImportTypeMapping.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportTypeMapping != null ? retObjectImportTypeMapping.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -535,10 +528,9 @@ public class XmlReflectionImporter extends NetObject  {
         java.lang.Object retObjectImportTypeMapping = null;
         try {
             retObjectImportTypeMapping = classInstance.Invoke("ImportTypeMapping", type == null ? null : type.getJCOInstance());
-            JCObject objImportTypeMapping = (JCObject)retObjectImportTypeMapping;
-            return new XmlTypeMapping(objImportTypeMapping);
+            return new XmlTypeMapping(retObjectImportTypeMapping);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportTypeMapping != null ? retObjectImportTypeMapping.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportTypeMapping != null ? retObjectImportTypeMapping.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

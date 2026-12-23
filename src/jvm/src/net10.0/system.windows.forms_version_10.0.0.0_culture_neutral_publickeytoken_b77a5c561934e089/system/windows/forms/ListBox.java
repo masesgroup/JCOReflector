@@ -653,10 +653,9 @@ public class ListBox extends system.windows.forms.ListControl  {
         java.lang.Object retObjectGetItemRectangle = null;
         try {
             retObjectGetItemRectangle = classInstance.Invoke("GetItemRectangle", index);
-            JCObject objGetItemRectangle = (JCObject)retObjectGetItemRectangle;
-            return new Rectangle(objGetItemRectangle);
+            return new Rectangle(retObjectGetItemRectangle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetItemRectangle != null ? retObjectGetItemRectangle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetItemRectangle != null ? retObjectGetItemRectangle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1593,10 +1592,9 @@ public class ListBox extends system.windows.forms.ListControl  {
         java.lang.Object retObjectSelectedItem = null;
         try {
             retObjectSelectedItem = classInstance.Get("SelectedItem");
-            JCObject val = (JCObject)retObjectSelectedItem;
-            return new NetObject(val);
+            return new NetObject(retObjectSelectedItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectedItem != null ? retObjectSelectedItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectedItem != null ? retObjectSelectedItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1637,10 +1635,9 @@ public class ListBox extends system.windows.forms.ListControl  {
         java.lang.Object retObjectBorderStyle = null;
         try {
             retObjectBorderStyle = classInstance.Get("BorderStyle");
-            JCObject val = (JCObject)retObjectBorderStyle;
-            return new BorderStyle(val);
+            return new BorderStyle(retObjectBorderStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBorderStyle != null ? retObjectBorderStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBorderStyle != null ? retObjectBorderStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1693,10 +1690,9 @@ public class ListBox extends system.windows.forms.ListControl  {
         java.lang.Object retObjectDrawMode = null;
         try {
             retObjectDrawMode = classInstance.Get("DrawMode");
-            JCObject val = (JCObject)retObjectDrawMode;
-            return new DrawMode(val);
+            return new DrawMode(retObjectDrawMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDrawMode != null ? retObjectDrawMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDrawMode != null ? retObjectDrawMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1757,10 +1753,9 @@ public class ListBox extends system.windows.forms.ListControl  {
         java.lang.Object retObjectPadding = null;
         try {
             retObjectPadding = classInstance.Get("Padding");
-            JCObject val = (JCObject)retObjectPadding;
-            return new Padding(val);
+            return new Padding(retObjectPadding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1804,10 +1799,9 @@ public class ListBox extends system.windows.forms.ListControl  {
         java.lang.Object retObjectSelectionMode = null;
         try {
             retObjectSelectionMode = classInstance.Get("SelectionMode");
-            JCObject val = (JCObject)retObjectSelectionMode;
-            return new SelectionMode(val);
+            return new SelectionMode(retObjectSelectionMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectionMode != null ? retObjectSelectionMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectionMode != null ? retObjectSelectionMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

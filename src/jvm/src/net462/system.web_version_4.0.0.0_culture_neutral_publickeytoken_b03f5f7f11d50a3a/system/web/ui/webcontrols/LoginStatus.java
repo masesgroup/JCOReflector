@@ -473,10 +473,9 @@ public class LoginStatus extends system.web.ui.webcontrols.CompositeControl  {
         java.lang.Object retObjectLogoutAction = null;
         try {
             retObjectLogoutAction = classInstance.Get("LogoutAction");
-            JCObject val = (JCObject)retObjectLogoutAction;
-            return new LogoutAction(val);
+            return new LogoutAction(retObjectLogoutAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLogoutAction != null ? retObjectLogoutAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLogoutAction != null ? retObjectLogoutAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

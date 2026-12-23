@@ -226,10 +226,9 @@ public class RegisterResponseInfo extends NetObject  {
         java.lang.Object retObjectRegistrationId = null;
         try {
             retObjectRegistrationId = classInstance.Get("RegistrationId");
-            JCObject val = (JCObject)retObjectRegistrationId;
-            return new Guid(val);
+            return new Guid(retObjectRegistrationId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegistrationId != null ? retObjectRegistrationId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegistrationId != null ? retObjectRegistrationId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -265,10 +264,9 @@ public class RegisterResponseInfo extends NetObject  {
         java.lang.Object retObjectRegistrationLifetime = null;
         try {
             retObjectRegistrationLifetime = classInstance.Get("RegistrationLifetime");
-            JCObject val = (JCObject)retObjectRegistrationLifetime;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectRegistrationLifetime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegistrationLifetime != null ? retObjectRegistrationLifetime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegistrationLifetime != null ? retObjectRegistrationLifetime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

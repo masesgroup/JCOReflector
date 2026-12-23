@@ -108,8 +108,8 @@ public class LocalValueEnumerator extends NetObject implements Iterator<LocalVal
      *
      * @param instance the underlying bridge object: it must be a {@code JCObject}
      */
-    public LocalValueEnumerator(JCObject instance) {
-        classInstance = instance.iterator();
+    public LocalValueEnumerator(java.lang.Object instance) {
+        classInstance = ((JCObject) instance).iterator();
     }
 
     public String getJCOAssemblyName() {

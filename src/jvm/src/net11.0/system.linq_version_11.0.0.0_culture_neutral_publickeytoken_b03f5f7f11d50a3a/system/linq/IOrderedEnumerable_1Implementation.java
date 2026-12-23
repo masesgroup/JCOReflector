@@ -167,10 +167,9 @@ public class IOrderedEnumerable_1Implementation<TElement extends IJCOBridgeRefle
         java.lang.Object retObjectCreateOrderedEnumerable = null;
         try {
             retObjectCreateOrderedEnumerable = classInstance.Invoke("CreateOrderedEnumerable", keySelector, comparer == null ? null : comparer.getJCOInstance(), descending);
-            JCObject objCreateOrderedEnumerable = (JCObject)retObjectCreateOrderedEnumerable;
-            return new IOrderedEnumerable_1Implementation(objCreateOrderedEnumerable);
+            return new IOrderedEnumerable_1Implementation(retObjectCreateOrderedEnumerable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateOrderedEnumerable != null ? retObjectCreateOrderedEnumerable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateOrderedEnumerable != null ? retObjectCreateOrderedEnumerable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

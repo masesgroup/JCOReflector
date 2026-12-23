@@ -161,10 +161,9 @@ public class IDynamicPropertyTypeProviderImplementation extends NetObject implem
         java.lang.Object retObjectGetPropertyType = null;
         try {
             retObjectGetPropertyType = classInstance.Invoke("GetPropertyType", serviceProvider == null ? null : serviceProvider.getJCOInstance(), propertyName);
-            JCObject objGetPropertyType = (JCObject)retObjectGetPropertyType;
-            return new NetType(objGetPropertyType);
+            return new NetType(retObjectGetPropertyType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPropertyType != null ? retObjectGetPropertyType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPropertyType != null ? retObjectGetPropertyType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -185,10 +184,9 @@ public class IDynamicPropertyTypeProviderImplementation extends NetObject implem
         java.lang.Object retObjectGetAccessType = null;
         try {
             retObjectGetAccessType = classInstance.Invoke("GetAccessType", serviceProvider == null ? null : serviceProvider.getJCOInstance(), propertyName);
-            JCObject objGetAccessType = (JCObject)retObjectGetAccessType;
-            return new AccessTypes(objGetAccessType);
+            return new AccessTypes(retObjectGetAccessType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAccessType != null ? retObjectGetAccessType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAccessType != null ? retObjectGetAccessType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -202,10 +202,9 @@ public class ExceptionDetail extends NetObject  {
         java.lang.Object retObjectInnerException = null;
         try {
             retObjectInnerException = classInstance.Get("InnerException");
-            JCObject val = (JCObject)retObjectInnerException;
-            return new ExceptionDetail(val);
+            return new ExceptionDetail(retObjectInnerException);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInnerException != null ? retObjectInnerException.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInnerException != null ? retObjectInnerException.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

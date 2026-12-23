@@ -172,10 +172,9 @@ public class SystemSounds extends NetObject  {
         java.lang.Object retObjectAsterisk = null;
         try {
             retObjectAsterisk = classType.Get("Asterisk");
-            JCObject val = (JCObject)retObjectAsterisk;
-            return new SystemSound(val);
+            return new SystemSound(retObjectAsterisk);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsterisk != null ? retObjectAsterisk.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsterisk != null ? retObjectAsterisk.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -194,10 +193,9 @@ public class SystemSounds extends NetObject  {
         java.lang.Object retObjectBeep = null;
         try {
             retObjectBeep = classType.Get("Beep");
-            JCObject val = (JCObject)retObjectBeep;
-            return new SystemSound(val);
+            return new SystemSound(retObjectBeep);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeep != null ? retObjectBeep.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeep != null ? retObjectBeep.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +214,9 @@ public class SystemSounds extends NetObject  {
         java.lang.Object retObjectExclamation = null;
         try {
             retObjectExclamation = classType.Get("Exclamation");
-            JCObject val = (JCObject)retObjectExclamation;
-            return new SystemSound(val);
+            return new SystemSound(retObjectExclamation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExclamation != null ? retObjectExclamation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExclamation != null ? retObjectExclamation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -238,10 +235,9 @@ public class SystemSounds extends NetObject  {
         java.lang.Object retObjectHand = null;
         try {
             retObjectHand = classType.Get("Hand");
-            JCObject val = (JCObject)retObjectHand;
-            return new SystemSound(val);
+            return new SystemSound(retObjectHand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHand != null ? retObjectHand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHand != null ? retObjectHand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -260,10 +256,9 @@ public class SystemSounds extends NetObject  {
         java.lang.Object retObjectQuestion = null;
         try {
             retObjectQuestion = classType.Get("Question");
-            JCObject val = (JCObject)retObjectQuestion;
-            return new SystemSound(val);
+            return new SystemSound(retObjectQuestion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectQuestion != null ? retObjectQuestion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectQuestion != null ? retObjectQuestion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

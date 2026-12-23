@@ -363,10 +363,9 @@ public class ScrollEventArgs extends system.EventArgs  {
         java.lang.Object retObjectType = null;
         try {
             retObjectType = classInstance.Get("Type");
-            JCObject val = (JCObject)retObjectType;
-            return new ScrollEventType(val);
+            return new ScrollEventType(retObjectType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectType != null ? retObjectType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectType != null ? retObjectType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -385,10 +384,9 @@ public class ScrollEventArgs extends system.EventArgs  {
         java.lang.Object retObjectScrollOrientation = null;
         try {
             retObjectScrollOrientation = classInstance.Get("ScrollOrientation");
-            JCObject val = (JCObject)retObjectScrollOrientation;
-            return new ScrollOrientation(val);
+            return new ScrollOrientation(retObjectScrollOrientation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScrollOrientation != null ? retObjectScrollOrientation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScrollOrientation != null ? retObjectScrollOrientation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

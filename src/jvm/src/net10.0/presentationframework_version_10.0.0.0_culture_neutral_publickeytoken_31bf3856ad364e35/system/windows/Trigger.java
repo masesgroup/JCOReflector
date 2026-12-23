@@ -282,10 +282,9 @@ public class Trigger extends system.windows.TriggerBase  {
         java.lang.Object retObjectValue = null;
         try {
             retObjectValue = classInstance.Get("Value");
-            JCObject val = (JCObject)retObjectValue;
-            return new NetObject(val);
+            return new NetObject(retObjectValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValue != null ? retObjectValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValue != null ? retObjectValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,10 +388,9 @@ public class Trigger extends system.windows.TriggerBase  {
         java.lang.Object retObjectProperty = null;
         try {
             retObjectProperty = classInstance.Get("Property");
-            JCObject val = (JCObject)retObjectProperty;
-            return new DependencyProperty(val);
+            return new DependencyProperty(retObjectProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProperty != null ? retObjectProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProperty != null ? retObjectProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -443,10 +441,9 @@ public class Trigger extends system.windows.TriggerBase  {
         java.lang.Object retObjectSetters = null;
         try {
             retObjectSetters = classInstance.Get("Setters");
-            JCObject val = (JCObject)retObjectSetters;
-            return new SetterBaseCollection(val);
+            return new SetterBaseCollection(retObjectSetters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSetters != null ? retObjectSetters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSetters != null ? retObjectSetters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

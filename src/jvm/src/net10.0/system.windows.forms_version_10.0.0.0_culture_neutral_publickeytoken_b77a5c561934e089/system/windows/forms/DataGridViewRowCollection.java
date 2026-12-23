@@ -1172,10 +1172,9 @@ public class DataGridViewRowCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectGetRowState = null;
         try {
             retObjectGetRowState = classInstance.Invoke("GetRowState", rowIndex);
-            JCObject objGetRowState = (JCObject)retObjectGetRowState;
-            return new DataGridViewElementStates(objGetRowState);
+            return new DataGridViewElementStates(retObjectGetRowState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRowState != null ? retObjectGetRowState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRowState != null ? retObjectGetRowState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1199,10 +1198,9 @@ public class DataGridViewRowCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectSharedRow = null;
         try {
             retObjectSharedRow = classInstance.Invoke("SharedRow", rowIndex);
-            JCObject objSharedRow = (JCObject)retObjectSharedRow;
-            return new DataGridViewRow(objSharedRow);
+            return new DataGridViewRow(retObjectSharedRow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSharedRow != null ? retObjectSharedRow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSharedRow != null ? retObjectSharedRow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

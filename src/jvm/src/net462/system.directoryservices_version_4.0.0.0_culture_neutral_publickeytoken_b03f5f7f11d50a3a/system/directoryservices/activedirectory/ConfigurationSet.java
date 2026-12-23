@@ -195,10 +195,9 @@ public class ConfigurationSet extends NetObject  {
         java.lang.Object retObjectFindAdamInstance = null;
         try {
             retObjectFindAdamInstance = classInstance.Invoke("FindAdamInstance");
-            JCObject objFindAdamInstance = (JCObject)retObjectFindAdamInstance;
-            return new AdamInstance(objFindAdamInstance);
+            return new AdamInstance(retObjectFindAdamInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindAdamInstance != null ? retObjectFindAdamInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindAdamInstance != null ? retObjectFindAdamInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -235,10 +234,9 @@ public class ConfigurationSet extends NetObject  {
         java.lang.Object retObjectFindAdamInstance = null;
         try {
             retObjectFindAdamInstance = classInstance.Invoke("FindAdamInstance", partitionName);
-            JCObject objFindAdamInstance = (JCObject)retObjectFindAdamInstance;
-            return new AdamInstance(objFindAdamInstance);
+            return new AdamInstance(retObjectFindAdamInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindAdamInstance != null ? retObjectFindAdamInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindAdamInstance != null ? retObjectFindAdamInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -276,10 +274,9 @@ public class ConfigurationSet extends NetObject  {
         java.lang.Object retObjectFindAdamInstance = null;
         try {
             retObjectFindAdamInstance = classInstance.Invoke("FindAdamInstance", partitionName, siteName);
-            JCObject objFindAdamInstance = (JCObject)retObjectFindAdamInstance;
-            return new AdamInstance(objFindAdamInstance);
+            return new AdamInstance(retObjectFindAdamInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindAdamInstance != null ? retObjectFindAdamInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindAdamInstance != null ? retObjectFindAdamInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -315,10 +312,9 @@ public class ConfigurationSet extends NetObject  {
         java.lang.Object retObjectFindAllAdamInstances = null;
         try {
             retObjectFindAllAdamInstances = classInstance.Invoke("FindAllAdamInstances");
-            JCObject objFindAllAdamInstances = (JCObject)retObjectFindAllAdamInstances;
-            return new AdamInstanceCollection(objFindAllAdamInstances);
+            return new AdamInstanceCollection(retObjectFindAllAdamInstances);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindAllAdamInstances != null ? retObjectFindAllAdamInstances.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindAllAdamInstances != null ? retObjectFindAllAdamInstances.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -355,10 +351,9 @@ public class ConfigurationSet extends NetObject  {
         java.lang.Object retObjectFindAllAdamInstances = null;
         try {
             retObjectFindAllAdamInstances = classInstance.Invoke("FindAllAdamInstances", partitionName);
-            JCObject objFindAllAdamInstances = (JCObject)retObjectFindAllAdamInstances;
-            return new AdamInstanceCollection(objFindAllAdamInstances);
+            return new AdamInstanceCollection(retObjectFindAllAdamInstances);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindAllAdamInstances != null ? retObjectFindAllAdamInstances.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindAllAdamInstances != null ? retObjectFindAllAdamInstances.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -396,10 +391,9 @@ public class ConfigurationSet extends NetObject  {
         java.lang.Object retObjectFindAllAdamInstances = null;
         try {
             retObjectFindAllAdamInstances = classInstance.Invoke("FindAllAdamInstances", partitionName, siteName);
-            JCObject objFindAllAdamInstances = (JCObject)retObjectFindAllAdamInstances;
-            return new AdamInstanceCollection(objFindAllAdamInstances);
+            return new AdamInstanceCollection(retObjectFindAllAdamInstances);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindAllAdamInstances != null ? retObjectFindAllAdamInstances.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindAllAdamInstances != null ? retObjectFindAllAdamInstances.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -441,10 +435,9 @@ public class ConfigurationSet extends NetObject  {
         java.lang.Object retObjectGetConfigurationSet = null;
         try {
             retObjectGetConfigurationSet = classType.Invoke("GetConfigurationSet", context == null ? null : context.getJCOInstance());
-            JCObject objGetConfigurationSet = (JCObject)retObjectGetConfigurationSet;
-            return new ConfigurationSet(objGetConfigurationSet);
+            return new ConfigurationSet(retObjectGetConfigurationSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetConfigurationSet != null ? retObjectGetConfigurationSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetConfigurationSet != null ? retObjectGetConfigurationSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -478,10 +471,9 @@ public class ConfigurationSet extends NetObject  {
         java.lang.Object retObjectGetSecurityLevel = null;
         try {
             retObjectGetSecurityLevel = classInstance.Invoke("GetSecurityLevel");
-            JCObject objGetSecurityLevel = (JCObject)retObjectGetSecurityLevel;
-            return new ReplicationSecurityLevel(objGetSecurityLevel);
+            return new ReplicationSecurityLevel(retObjectGetSecurityLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSecurityLevel != null ? retObjectGetSecurityLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSecurityLevel != null ? retObjectGetSecurityLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -511,10 +503,9 @@ public class ConfigurationSet extends NetObject  {
         java.lang.Object retObjectGetDirectoryEntry = null;
         try {
             retObjectGetDirectoryEntry = classInstance.Invoke("GetDirectoryEntry");
-            JCObject objGetDirectoryEntry = (JCObject)retObjectGetDirectoryEntry;
-            return new DirectoryEntry(objGetDirectoryEntry);
+            return new DirectoryEntry(retObjectGetDirectoryEntry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDirectoryEntry != null ? retObjectGetDirectoryEntry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDirectoryEntry != null ? retObjectGetDirectoryEntry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -608,10 +599,9 @@ public class ConfigurationSet extends NetObject  {
         java.lang.Object retObjectSchema = null;
         try {
             retObjectSchema = classInstance.Get("Schema");
-            JCObject val = (JCObject)retObjectSchema;
-            return new ActiveDirectorySchema(val);
+            return new ActiveDirectorySchema(retObjectSchema);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSchema != null ? retObjectSchema.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSchema != null ? retObjectSchema.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -641,10 +631,9 @@ public class ConfigurationSet extends NetObject  {
         java.lang.Object retObjectNamingRoleOwner = null;
         try {
             retObjectNamingRoleOwner = classInstance.Get("NamingRoleOwner");
-            JCObject val = (JCObject)retObjectNamingRoleOwner;
-            return new AdamInstance(val);
+            return new AdamInstance(retObjectNamingRoleOwner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNamingRoleOwner != null ? retObjectNamingRoleOwner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNamingRoleOwner != null ? retObjectNamingRoleOwner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -674,10 +663,9 @@ public class ConfigurationSet extends NetObject  {
         java.lang.Object retObjectSchemaRoleOwner = null;
         try {
             retObjectSchemaRoleOwner = classInstance.Get("SchemaRoleOwner");
-            JCObject val = (JCObject)retObjectSchemaRoleOwner;
-            return new AdamInstance(val);
+            return new AdamInstance(retObjectSchemaRoleOwner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSchemaRoleOwner != null ? retObjectSchemaRoleOwner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSchemaRoleOwner != null ? retObjectSchemaRoleOwner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -710,10 +698,9 @@ public class ConfigurationSet extends NetObject  {
         java.lang.Object retObjectAdamInstances = null;
         try {
             retObjectAdamInstances = classInstance.Get("AdamInstances");
-            JCObject val = (JCObject)retObjectAdamInstances;
-            return new AdamInstanceCollection(val);
+            return new AdamInstanceCollection(retObjectAdamInstances);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdamInstances != null ? retObjectAdamInstances.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdamInstances != null ? retObjectAdamInstances.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -745,10 +732,9 @@ public class ConfigurationSet extends NetObject  {
         java.lang.Object retObjectApplicationPartitions = null;
         try {
             retObjectApplicationPartitions = classInstance.Get("ApplicationPartitions");
-            JCObject val = (JCObject)retObjectApplicationPartitions;
-            return new ApplicationPartitionCollection(val);
+            return new ApplicationPartitionCollection(retObjectApplicationPartitions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectApplicationPartitions != null ? retObjectApplicationPartitions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectApplicationPartitions != null ? retObjectApplicationPartitions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -778,10 +764,9 @@ public class ConfigurationSet extends NetObject  {
         java.lang.Object retObjectSites = null;
         try {
             retObjectSites = classInstance.Get("Sites");
-            JCObject val = (JCObject)retObjectSites;
-            return new ReadOnlySiteCollection(val);
+            return new ReadOnlySiteCollection(retObjectSites);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSites != null ? retObjectSites.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSites != null ? retObjectSites.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -181,10 +181,9 @@ public class TypeBinaryExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectUpdate = null;
         try {
             retObjectUpdate = classInstance.Invoke("Update", expression == null ? null : expression.getJCOInstance());
-            JCObject objUpdate = (JCObject)retObjectUpdate;
-            return new TypeBinaryExpression(objUpdate);
+            return new TypeBinaryExpression(retObjectUpdate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUpdate != null ? retObjectUpdate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUpdate != null ? retObjectUpdate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -207,10 +206,9 @@ public class TypeBinaryExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectExpression = null;
         try {
             retObjectExpression = classInstance.Get("Expression");
-            JCObject val = (JCObject)retObjectExpression;
-            return new Expression(val);
+            return new Expression(retObjectExpression);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpression != null ? retObjectExpression.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpression != null ? retObjectExpression.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -229,10 +227,9 @@ public class TypeBinaryExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectTypeOperand = null;
         try {
             retObjectTypeOperand = classInstance.Get("TypeOperand");
-            JCObject val = (JCObject)retObjectTypeOperand;
-            return new NetType(val);
+            return new NetType(retObjectTypeOperand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTypeOperand != null ? retObjectTypeOperand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTypeOperand != null ? retObjectTypeOperand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

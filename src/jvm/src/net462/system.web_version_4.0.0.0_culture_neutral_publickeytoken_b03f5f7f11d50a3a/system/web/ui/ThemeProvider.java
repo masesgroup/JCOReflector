@@ -215,10 +215,9 @@ public class ThemeProvider extends NetObject  {
         java.lang.Object retObjectGetSkinsForControl = null;
         try {
             retObjectGetSkinsForControl = classInstance.Invoke("GetSkinsForControl", type == null ? null : type.getJCOInstance());
-            JCObject objGetSkinsForControl = (JCObject)retObjectGetSkinsForControl;
-            return new ICollectionImplementation(objGetSkinsForControl);
+            return new ICollectionImplementation(retObjectGetSkinsForControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSkinsForControl != null ? retObjectGetSkinsForControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSkinsForControl != null ? retObjectGetSkinsForControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -238,10 +237,9 @@ public class ThemeProvider extends NetObject  {
         java.lang.Object retObjectGetSkinControlBuildersForControlType = null;
         try {
             retObjectGetSkinControlBuildersForControlType = classInstance.Invoke("GetSkinControlBuildersForControlType", type == null ? null : type.getJCOInstance());
-            JCObject objGetSkinControlBuildersForControlType = (JCObject)retObjectGetSkinControlBuildersForControlType;
-            return new IDictionaryImplementation(objGetSkinControlBuildersForControlType);
+            return new IDictionaryImplementation(retObjectGetSkinControlBuildersForControlType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSkinControlBuildersForControlType != null ? retObjectGetSkinControlBuildersForControlType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSkinControlBuildersForControlType != null ? retObjectGetSkinControlBuildersForControlType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -261,10 +259,9 @@ public class ThemeProvider extends NetObject  {
         java.lang.Object retObjectGetSkinBuilder = null;
         try {
             retObjectGetSkinBuilder = classInstance.Invoke("GetSkinBuilder", control == null ? null : control.getJCOInstance());
-            JCObject objGetSkinBuilder = (JCObject)retObjectGetSkinBuilder;
-            return new SkinBuilder(objGetSkinBuilder);
+            return new SkinBuilder(retObjectGetSkinBuilder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSkinBuilder != null ? retObjectGetSkinBuilder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSkinBuilder != null ? retObjectGetSkinBuilder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -334,10 +331,9 @@ public class ThemeProvider extends NetObject  {
         java.lang.Object retObjectCssFiles = null;
         try {
             retObjectCssFiles = classInstance.Get("CssFiles");
-            JCObject val = (JCObject)retObjectCssFiles;
-            return new ICollectionImplementation(val);
+            return new ICollectionImplementation(retObjectCssFiles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCssFiles != null ? retObjectCssFiles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCssFiles != null ? retObjectCssFiles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -356,10 +352,9 @@ public class ThemeProvider extends NetObject  {
         java.lang.Object retObjectDesignerHost = null;
         try {
             retObjectDesignerHost = classInstance.Get("DesignerHost");
-            JCObject val = (JCObject)retObjectDesignerHost;
-            return new IDesignerHostImplementation(val);
+            return new IDesignerHostImplementation(retObjectDesignerHost);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesignerHost != null ? retObjectDesignerHost.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesignerHost != null ? retObjectDesignerHost.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

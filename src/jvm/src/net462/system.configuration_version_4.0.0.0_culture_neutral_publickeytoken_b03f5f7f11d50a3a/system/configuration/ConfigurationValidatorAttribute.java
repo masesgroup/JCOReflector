@@ -213,10 +213,9 @@ public class ConfigurationValidatorAttribute extends system.Attribute  {
         java.lang.Object retObjectValidatorInstance = null;
         try {
             retObjectValidatorInstance = classInstance.Get("ValidatorInstance");
-            JCObject val = (JCObject)retObjectValidatorInstance;
-            return new ConfigurationValidatorBase(val);
+            return new ConfigurationValidatorBase(retObjectValidatorInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidatorInstance != null ? retObjectValidatorInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidatorInstance != null ? retObjectValidatorInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -235,10 +234,9 @@ public class ConfigurationValidatorAttribute extends system.Attribute  {
         java.lang.Object retObjectValidatorType = null;
         try {
             retObjectValidatorType = classInstance.Get("ValidatorType");
-            JCObject val = (JCObject)retObjectValidatorType;
-            return new NetType(val);
+            return new NetType(retObjectValidatorType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidatorType != null ? retObjectValidatorType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidatorType != null ? retObjectValidatorType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -324,10 +324,9 @@ public class DataGridColumnStyle extends system.componentmodel.Component  {
         java.lang.Object retObjectPropertyDescriptor = null;
         try {
             retObjectPropertyDescriptor = classInstance.Get("PropertyDescriptor");
-            JCObject val = (JCObject)retObjectPropertyDescriptor;
-            return new PropertyDescriptor(val);
+            return new PropertyDescriptor(retObjectPropertyDescriptor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPropertyDescriptor != null ? retObjectPropertyDescriptor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPropertyDescriptor != null ? retObjectPropertyDescriptor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -504,10 +503,9 @@ public class DataGridColumnStyle extends system.componentmodel.Component  {
         java.lang.Object retObjectHeaderAccessibleObject = null;
         try {
             retObjectHeaderAccessibleObject = classInstance.Get("HeaderAccessibleObject");
-            JCObject val = (JCObject)retObjectHeaderAccessibleObject;
-            return new AccessibleObject(val);
+            return new AccessibleObject(retObjectHeaderAccessibleObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaderAccessibleObject != null ? retObjectHeaderAccessibleObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaderAccessibleObject != null ? retObjectHeaderAccessibleObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -526,10 +524,9 @@ public class DataGridColumnStyle extends system.componentmodel.Component  {
         java.lang.Object retObjectDataGridTableStyle = null;
         try {
             retObjectDataGridTableStyle = classInstance.Get("DataGridTableStyle");
-            JCObject val = (JCObject)retObjectDataGridTableStyle;
-            return new DataGridTableStyle(val);
+            return new DataGridTableStyle(retObjectDataGridTableStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataGridTableStyle != null ? retObjectDataGridTableStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataGridTableStyle != null ? retObjectDataGridTableStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -548,10 +545,9 @@ public class DataGridColumnStyle extends system.componentmodel.Component  {
         java.lang.Object retObjectAlignment = null;
         try {
             retObjectAlignment = classInstance.Get("Alignment");
-            JCObject val = (JCObject)retObjectAlignment;
-            return new HorizontalAlignment(val);
+            return new HorizontalAlignment(retObjectAlignment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAlignment != null ? retObjectAlignment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAlignment != null ? retObjectAlignment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -222,10 +222,9 @@ public class PemFields extends system.ValueType  {
         java.lang.Object retObjectBase64Data = null;
         try {
             retObjectBase64Data = classInstance.Get("Base64Data");
-            JCObject val = (JCObject)retObjectBase64Data;
-            return new Range(val);
+            return new Range(retObjectBase64Data);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBase64Data != null ? retObjectBase64Data.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBase64Data != null ? retObjectBase64Data.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -244,10 +243,9 @@ public class PemFields extends system.ValueType  {
         java.lang.Object retObjectLabel = null;
         try {
             retObjectLabel = classInstance.Get("Label");
-            JCObject val = (JCObject)retObjectLabel;
-            return new Range(val);
+            return new Range(retObjectLabel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLabel != null ? retObjectLabel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLabel != null ? retObjectLabel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -266,10 +264,9 @@ public class PemFields extends system.ValueType  {
         java.lang.Object retObjectLocation = null;
         try {
             retObjectLocation = classInstance.Get("Location");
-            JCObject val = (JCObject)retObjectLocation;
-            return new Range(val);
+            return new Range(retObjectLocation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocation != null ? retObjectLocation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocation != null ? retObjectLocation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

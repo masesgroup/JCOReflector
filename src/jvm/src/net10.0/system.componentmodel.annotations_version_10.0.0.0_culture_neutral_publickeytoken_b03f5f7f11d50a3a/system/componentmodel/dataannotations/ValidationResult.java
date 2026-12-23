@@ -210,10 +210,9 @@ public class ValidationResult extends NetObject  {
         java.lang.Object retObjectMemberNames = null;
         try {
             retObjectMemberNames = classInstance.Get("MemberNames");
-            JCObject val = (JCObject)retObjectMemberNames;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectMemberNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMemberNames != null ? retObjectMemberNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMemberNames != null ? retObjectMemberNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

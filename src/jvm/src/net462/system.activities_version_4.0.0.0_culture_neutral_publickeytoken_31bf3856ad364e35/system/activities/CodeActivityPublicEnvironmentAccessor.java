@@ -247,10 +247,9 @@ public class CodeActivityPublicEnvironmentAccessor extends system.ValueType  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", metadata == null ? null : metadata.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new CodeActivityPublicEnvironmentAccessor(objCreate);
+            return new CodeActivityPublicEnvironmentAccessor(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -273,10 +272,9 @@ public class CodeActivityPublicEnvironmentAccessor extends system.ValueType  {
         java.lang.Object retObjectActivityMetadata = null;
         try {
             retObjectActivityMetadata = classInstance.Get("ActivityMetadata");
-            JCObject val = (JCObject)retObjectActivityMetadata;
-            return new CodeActivityMetadata(val);
+            return new CodeActivityMetadata(retObjectActivityMetadata);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivityMetadata != null ? retObjectActivityMetadata.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivityMetadata != null ? retObjectActivityMetadata.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

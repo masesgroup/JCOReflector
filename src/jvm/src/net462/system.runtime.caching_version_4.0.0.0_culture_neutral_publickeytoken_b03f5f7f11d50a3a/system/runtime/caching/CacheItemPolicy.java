@@ -192,10 +192,9 @@ public class CacheItemPolicy extends NetObject  {
         java.lang.Object retObjectChangeMonitors = null;
         try {
             retObjectChangeMonitors = classInstance.Get("ChangeMonitors");
-            JCObject val = (JCObject)retObjectChangeMonitors;
-            return new Collection_1(val);
+            return new Collection_1(retObjectChangeMonitors);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChangeMonitors != null ? retObjectChangeMonitors.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChangeMonitors != null ? retObjectChangeMonitors.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -214,10 +213,9 @@ public class CacheItemPolicy extends NetObject  {
         java.lang.Object retObjectAbsoluteExpiration = null;
         try {
             retObjectAbsoluteExpiration = classInstance.Get("AbsoluteExpiration");
-            JCObject val = (JCObject)retObjectAbsoluteExpiration;
-            return new DateTimeOffset(val);
+            return new DateTimeOffset(retObjectAbsoluteExpiration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAbsoluteExpiration != null ? retObjectAbsoluteExpiration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAbsoluteExpiration != null ? retObjectAbsoluteExpiration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -329,10 +327,9 @@ public class CacheItemPolicy extends NetObject  {
         java.lang.Object retObjectPriority = null;
         try {
             retObjectPriority = classInstance.Get("Priority");
-            JCObject val = (JCObject)retObjectPriority;
-            return new CacheItemPriority(val);
+            return new CacheItemPriority(retObjectPriority);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPriority != null ? retObjectPriority.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPriority != null ? retObjectPriority.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -368,10 +365,9 @@ public class CacheItemPolicy extends NetObject  {
         java.lang.Object retObjectSlidingExpiration = null;
         try {
             retObjectSlidingExpiration = classInstance.Get("SlidingExpiration");
-            JCObject val = (JCObject)retObjectSlidingExpiration;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectSlidingExpiration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSlidingExpiration != null ? retObjectSlidingExpiration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSlidingExpiration != null ? retObjectSlidingExpiration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

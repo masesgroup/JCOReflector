@@ -429,10 +429,9 @@ public class SecurityTokenHandlerCollection extends system.collections.objectmod
         java.lang.Object retObjectValidateToken = null;
         try {
             retObjectValidateToken = classInstance.Invoke("ValidateToken", token == null ? null : token.getJCOInstance());
-            JCObject objValidateToken = (JCObject)retObjectValidateToken;
-            return new ReadOnlyCollection_1(objValidateToken);
+            return new ReadOnlyCollection_1(retObjectValidateToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidateToken != null ? retObjectValidateToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidateToken != null ? retObjectValidateToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -463,10 +462,9 @@ public class SecurityTokenHandlerCollection extends system.collections.objectmod
         java.lang.Object retObjectReadKeyIdentifierClause = null;
         try {
             retObjectReadKeyIdentifierClause = classInstance.Invoke("ReadKeyIdentifierClause", reader == null ? null : reader.getJCOInstance());
-            JCObject objReadKeyIdentifierClause = (JCObject)retObjectReadKeyIdentifierClause;
-            return new SecurityKeyIdentifierClause(objReadKeyIdentifierClause);
+            return new SecurityKeyIdentifierClause(retObjectReadKeyIdentifierClause);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadKeyIdentifierClause != null ? retObjectReadKeyIdentifierClause.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadKeyIdentifierClause != null ? retObjectReadKeyIdentifierClause.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -497,10 +495,9 @@ public class SecurityTokenHandlerCollection extends system.collections.objectmod
         java.lang.Object retObjectCreateToken = null;
         try {
             retObjectCreateToken = classInstance.Invoke("CreateToken", tokenDescriptor == null ? null : tokenDescriptor.getJCOInstance());
-            JCObject objCreateToken = (JCObject)retObjectCreateToken;
-            return new SecurityToken(objCreateToken);
+            return new SecurityToken(retObjectCreateToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateToken != null ? retObjectCreateToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateToken != null ? retObjectCreateToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -533,10 +530,9 @@ public class SecurityTokenHandlerCollection extends system.collections.objectmod
         java.lang.Object retObjectReadToken = null;
         try {
             retObjectReadToken = classInstance.Invoke("ReadToken", tokenString);
-            JCObject objReadToken = (JCObject)retObjectReadToken;
-            return new SecurityToken(objReadToken);
+            return new SecurityToken(retObjectReadToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadToken != null ? retObjectReadToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadToken != null ? retObjectReadToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -567,10 +563,9 @@ public class SecurityTokenHandlerCollection extends system.collections.objectmod
         java.lang.Object retObjectReadToken = null;
         try {
             retObjectReadToken = classInstance.Invoke("ReadToken", reader == null ? null : reader.getJCOInstance());
-            JCObject objReadToken = (JCObject)retObjectReadToken;
-            return new SecurityToken(objReadToken);
+            return new SecurityToken(retObjectReadToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadToken != null ? retObjectReadToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadToken != null ? retObjectReadToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -596,10 +591,9 @@ public class SecurityTokenHandlerCollection extends system.collections.objectmod
         java.lang.Object retObjectCreateDefaultSecurityTokenHandlerCollection = null;
         try {
             retObjectCreateDefaultSecurityTokenHandlerCollection = classType.Invoke("CreateDefaultSecurityTokenHandlerCollection");
-            JCObject objCreateDefaultSecurityTokenHandlerCollection = (JCObject)retObjectCreateDefaultSecurityTokenHandlerCollection;
-            return new SecurityTokenHandlerCollection(objCreateDefaultSecurityTokenHandlerCollection);
+            return new SecurityTokenHandlerCollection(retObjectCreateDefaultSecurityTokenHandlerCollection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDefaultSecurityTokenHandlerCollection != null ? retObjectCreateDefaultSecurityTokenHandlerCollection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDefaultSecurityTokenHandlerCollection != null ? retObjectCreateDefaultSecurityTokenHandlerCollection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -627,10 +621,9 @@ public class SecurityTokenHandlerCollection extends system.collections.objectmod
         java.lang.Object retObjectCreateDefaultSecurityTokenHandlerCollection = null;
         try {
             retObjectCreateDefaultSecurityTokenHandlerCollection = classType.Invoke("CreateDefaultSecurityTokenHandlerCollection", configuration == null ? null : configuration.getJCOInstance());
-            JCObject objCreateDefaultSecurityTokenHandlerCollection = (JCObject)retObjectCreateDefaultSecurityTokenHandlerCollection;
-            return new SecurityTokenHandlerCollection(objCreateDefaultSecurityTokenHandlerCollection);
+            return new SecurityTokenHandlerCollection(retObjectCreateDefaultSecurityTokenHandlerCollection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDefaultSecurityTokenHandlerCollection != null ? retObjectCreateDefaultSecurityTokenHandlerCollection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDefaultSecurityTokenHandlerCollection != null ? retObjectCreateDefaultSecurityTokenHandlerCollection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -774,10 +767,9 @@ public class SecurityTokenHandlerCollection extends system.collections.objectmod
         java.lang.Object retObjectTokenTypeIdentifiers = null;
         try {
             retObjectTokenTypeIdentifiers = classInstance.Get("TokenTypeIdentifiers");
-            JCObject val = (JCObject)retObjectTokenTypeIdentifiers;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectTokenTypeIdentifiers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTokenTypeIdentifiers != null ? retObjectTokenTypeIdentifiers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTokenTypeIdentifiers != null ? retObjectTokenTypeIdentifiers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -797,10 +789,9 @@ public class SecurityTokenHandlerCollection extends system.collections.objectmod
         java.lang.Object retObjectTokenTypes = null;
         try {
             retObjectTokenTypes = classInstance.Get("TokenTypes");
-            JCObject val = (JCObject)retObjectTokenTypes;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectTokenTypes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTokenTypes != null ? retObjectTokenTypes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTokenTypes != null ? retObjectTokenTypes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -819,10 +810,9 @@ public class SecurityTokenHandlerCollection extends system.collections.objectmod
         java.lang.Object retObjectConfiguration = null;
         try {
             retObjectConfiguration = classInstance.Get("Configuration");
-            JCObject val = (JCObject)retObjectConfiguration;
-            return new SecurityTokenHandlerConfiguration(val);
+            return new SecurityTokenHandlerConfiguration(retObjectConfiguration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConfiguration != null ? retObjectConfiguration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConfiguration != null ? retObjectConfiguration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

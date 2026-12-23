@@ -176,10 +176,9 @@ public class RelationshipType extends system.data.metadata.edm.EntityTypeBase  {
         java.lang.Object retObjectRelationshipEndMembers = null;
         try {
             retObjectRelationshipEndMembers = classInstance.Get("RelationshipEndMembers");
-            JCObject val = (JCObject)retObjectRelationshipEndMembers;
-            return new ReadOnlyMetadataCollection_1(val);
+            return new ReadOnlyMetadataCollection_1(retObjectRelationshipEndMembers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRelationshipEndMembers != null ? retObjectRelationshipEndMembers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRelationshipEndMembers != null ? retObjectRelationshipEndMembers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

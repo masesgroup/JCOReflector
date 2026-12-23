@@ -288,10 +288,9 @@ public class XsdDataContractExporter extends NetObject  {
         java.lang.Object retObjectGetSchemaType = null;
         try {
             retObjectGetSchemaType = classInstance.Invoke("GetSchemaType", type == null ? null : type.getJCOInstance());
-            JCObject objGetSchemaType = (JCObject)retObjectGetSchemaType;
-            return new XmlSchemaType(objGetSchemaType);
+            return new XmlSchemaType(retObjectGetSchemaType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSchemaType != null ? retObjectGetSchemaType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSchemaType != null ? retObjectGetSchemaType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -321,10 +320,9 @@ public class XsdDataContractExporter extends NetObject  {
         java.lang.Object retObjectGetRootElementName = null;
         try {
             retObjectGetRootElementName = classInstance.Invoke("GetRootElementName", type == null ? null : type.getJCOInstance());
-            JCObject objGetRootElementName = (JCObject)retObjectGetRootElementName;
-            return new XmlQualifiedName(objGetRootElementName);
+            return new XmlQualifiedName(retObjectGetRootElementName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRootElementName != null ? retObjectGetRootElementName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRootElementName != null ? retObjectGetRootElementName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -354,10 +352,9 @@ public class XsdDataContractExporter extends NetObject  {
         java.lang.Object retObjectGetSchemaTypeName = null;
         try {
             retObjectGetSchemaTypeName = classInstance.Invoke("GetSchemaTypeName", type == null ? null : type.getJCOInstance());
-            JCObject objGetSchemaTypeName = (JCObject)retObjectGetSchemaTypeName;
-            return new XmlQualifiedName(objGetSchemaTypeName);
+            return new XmlQualifiedName(retObjectGetSchemaTypeName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSchemaTypeName != null ? retObjectGetSchemaTypeName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSchemaTypeName != null ? retObjectGetSchemaTypeName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -452,10 +449,9 @@ public class XsdDataContractExporter extends NetObject  {
         java.lang.Object retObjectOptions = null;
         try {
             retObjectOptions = classInstance.Get("Options");
-            JCObject val = (JCObject)retObjectOptions;
-            return new ExportOptions(val);
+            return new ExportOptions(retObjectOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOptions != null ? retObjectOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOptions != null ? retObjectOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -505,10 +501,9 @@ public class XsdDataContractExporter extends NetObject  {
         java.lang.Object retObjectSchemas = null;
         try {
             retObjectSchemas = classInstance.Get("Schemas");
-            JCObject val = (JCObject)retObjectSchemas;
-            return new XmlSchemaSet(val);
+            return new XmlSchemaSet(retObjectSchemas);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSchemas != null ? retObjectSchemas.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSchemas != null ? retObjectSchemas.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

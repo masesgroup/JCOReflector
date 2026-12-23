@@ -197,10 +197,9 @@ public class TreeNodeMouseClickEventArgs extends system.windows.forms.MouseEvent
         java.lang.Object retObjectNode = null;
         try {
             retObjectNode = classInstance.Get("Node");
-            JCObject val = (JCObject)retObjectNode;
-            return new TreeNode(val);
+            return new TreeNode(retObjectNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNode != null ? retObjectNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNode != null ? retObjectNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

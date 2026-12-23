@@ -178,10 +178,9 @@ public class WorkflowQueueInfo extends NetObject  {
         java.lang.Object retObjectItems = null;
         try {
             retObjectItems = classInstance.Get("Items");
-            JCObject val = (JCObject)retObjectItems;
-            return new ICollectionImplementation(val);
+            return new ICollectionImplementation(retObjectItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItems != null ? retObjectItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItems != null ? retObjectItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -200,10 +199,9 @@ public class WorkflowQueueInfo extends NetObject  {
         java.lang.Object retObjectSubscribedActivityNames = null;
         try {
             retObjectSubscribedActivityNames = classInstance.Get("SubscribedActivityNames");
-            JCObject val = (JCObject)retObjectSubscribedActivityNames;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectSubscribedActivityNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubscribedActivityNames != null ? retObjectSubscribedActivityNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubscribedActivityNames != null ? retObjectSubscribedActivityNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -222,10 +220,9 @@ public class WorkflowQueueInfo extends NetObject  {
         java.lang.Object retObjectQueueName = null;
         try {
             retObjectQueueName = classInstance.Get("QueueName");
-            JCObject val = (JCObject)retObjectQueueName;
-            return new IComparableImplementation(val);
+            return new IComparableImplementation(retObjectQueueName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectQueueName != null ? retObjectQueueName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectQueueName != null ? retObjectQueueName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

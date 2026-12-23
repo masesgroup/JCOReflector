@@ -158,10 +158,9 @@ public class IDesignerOptionServiceImplementation extends NetObject implements I
         java.lang.Object retObjectGetOptionValue = null;
         try {
             retObjectGetOptionValue = classInstance.Invoke("GetOptionValue", pageName, valueName);
-            JCObject objGetOptionValue = (JCObject)retObjectGetOptionValue;
-            return new NetObject(objGetOptionValue);
+            return new NetObject(retObjectGetOptionValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetOptionValue != null ? retObjectGetOptionValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetOptionValue != null ? retObjectGetOptionValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

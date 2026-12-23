@@ -191,10 +191,9 @@ public class DefaultInterfaceAttribute extends system.Attribute  {
         java.lang.Object retObjectDefaultInterface = null;
         try {
             retObjectDefaultInterface = classInstance.Get("DefaultInterface");
-            JCObject val = (JCObject)retObjectDefaultInterface;
-            return new NetType(val);
+            return new NetType(retObjectDefaultInterface);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultInterface != null ? retObjectDefaultInterface.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultInterface != null ? retObjectDefaultInterface.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

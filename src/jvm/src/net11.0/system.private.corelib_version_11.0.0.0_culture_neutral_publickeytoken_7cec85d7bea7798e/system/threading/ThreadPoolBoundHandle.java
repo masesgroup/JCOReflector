@@ -187,10 +187,9 @@ public class ThreadPoolBoundHandle extends NetObject implements AutoCloseable {
         java.lang.Object retObjectBindHandle = null;
         try {
             retObjectBindHandle = classType.Invoke("BindHandle", handle == null ? null : handle.getJCOInstance());
-            JCObject objBindHandle = (JCObject)retObjectBindHandle;
-            return new ThreadPoolBoundHandle(objBindHandle);
+            return new ThreadPoolBoundHandle(retObjectBindHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBindHandle != null ? retObjectBindHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBindHandle != null ? retObjectBindHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -245,10 +244,9 @@ public class ThreadPoolBoundHandle extends NetObject implements AutoCloseable {
         java.lang.Object retObjectHandle = null;
         try {
             retObjectHandle = classInstance.Get("Handle");
-            JCObject val = (JCObject)retObjectHandle;
-            return new SafeHandle(val);
+            return new SafeHandle(retObjectHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHandle != null ? retObjectHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHandle != null ? retObjectHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -239,10 +239,9 @@ public class ToolStripPanelRow extends system.componentmodel.Component  {
         java.lang.Object retObjectBounds = null;
         try {
             retObjectBounds = classInstance.Get("Bounds");
-            JCObject val = (JCObject)retObjectBounds;
-            return new Rectangle(val);
+            return new Rectangle(retObjectBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBounds != null ? retObjectBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBounds != null ? retObjectBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -269,10 +268,9 @@ public class ToolStripPanelRow extends system.componentmodel.Component  {
         java.lang.Object retObjectDisplayRectangle = null;
         try {
             retObjectDisplayRectangle = classInstance.Get("DisplayRectangle");
-            JCObject val = (JCObject)retObjectDisplayRectangle;
-            return new Rectangle(val);
+            return new Rectangle(retObjectDisplayRectangle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisplayRectangle != null ? retObjectDisplayRectangle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisplayRectangle != null ? retObjectDisplayRectangle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -328,10 +326,9 @@ public class ToolStripPanelRow extends system.componentmodel.Component  {
         java.lang.Object retObjectLayoutEngine = null;
         try {
             retObjectLayoutEngine = classInstance.Get("LayoutEngine");
-            JCObject val = (JCObject)retObjectLayoutEngine;
-            return new LayoutEngine(val);
+            return new LayoutEngine(retObjectLayoutEngine);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLayoutEngine != null ? retObjectLayoutEngine.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLayoutEngine != null ? retObjectLayoutEngine.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -350,10 +347,9 @@ public class ToolStripPanelRow extends system.componentmodel.Component  {
         java.lang.Object retObjectOrientation = null;
         try {
             retObjectOrientation = classInstance.Get("Orientation");
-            JCObject val = (JCObject)retObjectOrientation;
-            return new Orientation(val);
+            return new Orientation(retObjectOrientation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOrientation != null ? retObjectOrientation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrientation != null ? retObjectOrientation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -372,10 +368,9 @@ public class ToolStripPanelRow extends system.componentmodel.Component  {
         java.lang.Object retObjectMargin = null;
         try {
             retObjectMargin = classInstance.Get("Margin");
-            JCObject val = (JCObject)retObjectMargin;
-            return new Padding(val);
+            return new Padding(retObjectMargin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMargin != null ? retObjectMargin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMargin != null ? retObjectMargin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -411,10 +406,9 @@ public class ToolStripPanelRow extends system.componentmodel.Component  {
         java.lang.Object retObjectPadding = null;
         try {
             retObjectPadding = classInstance.Get("Padding");
-            JCObject val = (JCObject)retObjectPadding;
-            return new Padding(val);
+            return new Padding(retObjectPadding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -450,10 +444,9 @@ public class ToolStripPanelRow extends system.componentmodel.Component  {
         java.lang.Object retObjectToolStripPanel = null;
         try {
             retObjectToolStripPanel = classInstance.Get("ToolStripPanel");
-            JCObject val = (JCObject)retObjectToolStripPanel;
-            return new ToolStripPanel(val);
+            return new ToolStripPanel(retObjectToolStripPanel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToolStripPanel != null ? retObjectToolStripPanel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToolStripPanel != null ? retObjectToolStripPanel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

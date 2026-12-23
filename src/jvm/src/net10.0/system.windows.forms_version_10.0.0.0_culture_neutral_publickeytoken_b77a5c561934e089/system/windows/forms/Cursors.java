@@ -180,10 +180,9 @@ public class Cursors extends NetObject  {
         java.lang.Object retObjectAppStarting = null;
         try {
             retObjectAppStarting = classType.Get("AppStarting");
-            JCObject val = (JCObject)retObjectAppStarting;
-            return new Cursor(val);
+            return new Cursor(retObjectAppStarting);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAppStarting != null ? retObjectAppStarting.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAppStarting != null ? retObjectAppStarting.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -210,10 +209,9 @@ public class Cursors extends NetObject  {
         java.lang.Object retObjectArrow = null;
         try {
             retObjectArrow = classType.Get("Arrow");
-            JCObject val = (JCObject)retObjectArrow;
-            return new Cursor(val);
+            return new Cursor(retObjectArrow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectArrow != null ? retObjectArrow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectArrow != null ? retObjectArrow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -240,10 +238,9 @@ public class Cursors extends NetObject  {
         java.lang.Object retObjectCross = null;
         try {
             retObjectCross = classType.Get("Cross");
-            JCObject val = (JCObject)retObjectCross;
-            return new Cursor(val);
+            return new Cursor(retObjectCross);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCross != null ? retObjectCross.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCross != null ? retObjectCross.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -270,10 +267,9 @@ public class Cursors extends NetObject  {
         java.lang.Object retObjectDefault = null;
         try {
             retObjectDefault = classType.Get("Default");
-            JCObject val = (JCObject)retObjectDefault;
-            return new Cursor(val);
+            return new Cursor(retObjectDefault);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -300,10 +296,9 @@ public class Cursors extends NetObject  {
         java.lang.Object retObjectHand = null;
         try {
             retObjectHand = classType.Get("Hand");
-            JCObject val = (JCObject)retObjectHand;
-            return new Cursor(val);
+            return new Cursor(retObjectHand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHand != null ? retObjectHand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHand != null ? retObjectHand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -330,10 +325,9 @@ public class Cursors extends NetObject  {
         java.lang.Object retObjectHelp = null;
         try {
             retObjectHelp = classType.Get("Help");
-            JCObject val = (JCObject)retObjectHelp;
-            return new Cursor(val);
+            return new Cursor(retObjectHelp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHelp != null ? retObjectHelp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHelp != null ? retObjectHelp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -360,10 +354,9 @@ public class Cursors extends NetObject  {
         java.lang.Object retObjectHSplit = null;
         try {
             retObjectHSplit = classType.Get("HSplit");
-            JCObject val = (JCObject)retObjectHSplit;
-            return new Cursor(val);
+            return new Cursor(retObjectHSplit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHSplit != null ? retObjectHSplit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHSplit != null ? retObjectHSplit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -390,10 +383,9 @@ public class Cursors extends NetObject  {
         java.lang.Object retObjectIBeam = null;
         try {
             retObjectIBeam = classType.Get("IBeam");
-            JCObject val = (JCObject)retObjectIBeam;
-            return new Cursor(val);
+            return new Cursor(retObjectIBeam);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIBeam != null ? retObjectIBeam.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIBeam != null ? retObjectIBeam.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -420,10 +412,9 @@ public class Cursors extends NetObject  {
         java.lang.Object retObjectNo = null;
         try {
             retObjectNo = classType.Get("No");
-            JCObject val = (JCObject)retObjectNo;
-            return new Cursor(val);
+            return new Cursor(retObjectNo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNo != null ? retObjectNo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNo != null ? retObjectNo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -450,10 +441,9 @@ public class Cursors extends NetObject  {
         java.lang.Object retObjectNoMove2D = null;
         try {
             retObjectNoMove2D = classType.Get("NoMove2D");
-            JCObject val = (JCObject)retObjectNoMove2D;
-            return new Cursor(val);
+            return new Cursor(retObjectNoMove2D);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNoMove2D != null ? retObjectNoMove2D.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNoMove2D != null ? retObjectNoMove2D.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -480,10 +470,9 @@ public class Cursors extends NetObject  {
         java.lang.Object retObjectNoMoveHoriz = null;
         try {
             retObjectNoMoveHoriz = classType.Get("NoMoveHoriz");
-            JCObject val = (JCObject)retObjectNoMoveHoriz;
-            return new Cursor(val);
+            return new Cursor(retObjectNoMoveHoriz);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNoMoveHoriz != null ? retObjectNoMoveHoriz.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNoMoveHoriz != null ? retObjectNoMoveHoriz.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -510,10 +499,9 @@ public class Cursors extends NetObject  {
         java.lang.Object retObjectNoMoveVert = null;
         try {
             retObjectNoMoveVert = classType.Get("NoMoveVert");
-            JCObject val = (JCObject)retObjectNoMoveVert;
-            return new Cursor(val);
+            return new Cursor(retObjectNoMoveVert);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNoMoveVert != null ? retObjectNoMoveVert.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNoMoveVert != null ? retObjectNoMoveVert.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -540,10 +528,9 @@ public class Cursors extends NetObject  {
         java.lang.Object retObjectPanEast = null;
         try {
             retObjectPanEast = classType.Get("PanEast");
-            JCObject val = (JCObject)retObjectPanEast;
-            return new Cursor(val);
+            return new Cursor(retObjectPanEast);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPanEast != null ? retObjectPanEast.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPanEast != null ? retObjectPanEast.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -570,10 +557,9 @@ public class Cursors extends NetObject  {
         java.lang.Object retObjectPanNE = null;
         try {
             retObjectPanNE = classType.Get("PanNE");
-            JCObject val = (JCObject)retObjectPanNE;
-            return new Cursor(val);
+            return new Cursor(retObjectPanNE);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPanNE != null ? retObjectPanNE.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPanNE != null ? retObjectPanNE.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -600,10 +586,9 @@ public class Cursors extends NetObject  {
         java.lang.Object retObjectPanNorth = null;
         try {
             retObjectPanNorth = classType.Get("PanNorth");
-            JCObject val = (JCObject)retObjectPanNorth;
-            return new Cursor(val);
+            return new Cursor(retObjectPanNorth);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPanNorth != null ? retObjectPanNorth.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPanNorth != null ? retObjectPanNorth.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -630,10 +615,9 @@ public class Cursors extends NetObject  {
         java.lang.Object retObjectPanNW = null;
         try {
             retObjectPanNW = classType.Get("PanNW");
-            JCObject val = (JCObject)retObjectPanNW;
-            return new Cursor(val);
+            return new Cursor(retObjectPanNW);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPanNW != null ? retObjectPanNW.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPanNW != null ? retObjectPanNW.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -660,10 +644,9 @@ public class Cursors extends NetObject  {
         java.lang.Object retObjectPanSE = null;
         try {
             retObjectPanSE = classType.Get("PanSE");
-            JCObject val = (JCObject)retObjectPanSE;
-            return new Cursor(val);
+            return new Cursor(retObjectPanSE);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPanSE != null ? retObjectPanSE.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPanSE != null ? retObjectPanSE.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -690,10 +673,9 @@ public class Cursors extends NetObject  {
         java.lang.Object retObjectPanSouth = null;
         try {
             retObjectPanSouth = classType.Get("PanSouth");
-            JCObject val = (JCObject)retObjectPanSouth;
-            return new Cursor(val);
+            return new Cursor(retObjectPanSouth);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPanSouth != null ? retObjectPanSouth.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPanSouth != null ? retObjectPanSouth.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -720,10 +702,9 @@ public class Cursors extends NetObject  {
         java.lang.Object retObjectPanSW = null;
         try {
             retObjectPanSW = classType.Get("PanSW");
-            JCObject val = (JCObject)retObjectPanSW;
-            return new Cursor(val);
+            return new Cursor(retObjectPanSW);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPanSW != null ? retObjectPanSW.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPanSW != null ? retObjectPanSW.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -750,10 +731,9 @@ public class Cursors extends NetObject  {
         java.lang.Object retObjectPanWest = null;
         try {
             retObjectPanWest = classType.Get("PanWest");
-            JCObject val = (JCObject)retObjectPanWest;
-            return new Cursor(val);
+            return new Cursor(retObjectPanWest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPanWest != null ? retObjectPanWest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPanWest != null ? retObjectPanWest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -780,10 +760,9 @@ public class Cursors extends NetObject  {
         java.lang.Object retObjectSizeAll = null;
         try {
             retObjectSizeAll = classType.Get("SizeAll");
-            JCObject val = (JCObject)retObjectSizeAll;
-            return new Cursor(val);
+            return new Cursor(retObjectSizeAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSizeAll != null ? retObjectSizeAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSizeAll != null ? retObjectSizeAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -810,10 +789,9 @@ public class Cursors extends NetObject  {
         java.lang.Object retObjectSizeNESW = null;
         try {
             retObjectSizeNESW = classType.Get("SizeNESW");
-            JCObject val = (JCObject)retObjectSizeNESW;
-            return new Cursor(val);
+            return new Cursor(retObjectSizeNESW);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSizeNESW != null ? retObjectSizeNESW.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSizeNESW != null ? retObjectSizeNESW.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -840,10 +818,9 @@ public class Cursors extends NetObject  {
         java.lang.Object retObjectSizeNS = null;
         try {
             retObjectSizeNS = classType.Get("SizeNS");
-            JCObject val = (JCObject)retObjectSizeNS;
-            return new Cursor(val);
+            return new Cursor(retObjectSizeNS);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSizeNS != null ? retObjectSizeNS.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSizeNS != null ? retObjectSizeNS.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -870,10 +847,9 @@ public class Cursors extends NetObject  {
         java.lang.Object retObjectSizeNWSE = null;
         try {
             retObjectSizeNWSE = classType.Get("SizeNWSE");
-            JCObject val = (JCObject)retObjectSizeNWSE;
-            return new Cursor(val);
+            return new Cursor(retObjectSizeNWSE);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSizeNWSE != null ? retObjectSizeNWSE.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSizeNWSE != null ? retObjectSizeNWSE.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -900,10 +876,9 @@ public class Cursors extends NetObject  {
         java.lang.Object retObjectSizeWE = null;
         try {
             retObjectSizeWE = classType.Get("SizeWE");
-            JCObject val = (JCObject)retObjectSizeWE;
-            return new Cursor(val);
+            return new Cursor(retObjectSizeWE);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSizeWE != null ? retObjectSizeWE.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSizeWE != null ? retObjectSizeWE.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -930,10 +905,9 @@ public class Cursors extends NetObject  {
         java.lang.Object retObjectUpArrow = null;
         try {
             retObjectUpArrow = classType.Get("UpArrow");
-            JCObject val = (JCObject)retObjectUpArrow;
-            return new Cursor(val);
+            return new Cursor(retObjectUpArrow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUpArrow != null ? retObjectUpArrow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUpArrow != null ? retObjectUpArrow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -960,10 +934,9 @@ public class Cursors extends NetObject  {
         java.lang.Object retObjectVSplit = null;
         try {
             retObjectVSplit = classType.Get("VSplit");
-            JCObject val = (JCObject)retObjectVSplit;
-            return new Cursor(val);
+            return new Cursor(retObjectVSplit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVSplit != null ? retObjectVSplit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVSplit != null ? retObjectVSplit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -990,10 +963,9 @@ public class Cursors extends NetObject  {
         java.lang.Object retObjectWaitCursor = null;
         try {
             retObjectWaitCursor = classType.Get("WaitCursor");
-            JCObject val = (JCObject)retObjectWaitCursor;
-            return new Cursor(val);
+            return new Cursor(retObjectWaitCursor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitCursor != null ? retObjectWaitCursor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitCursor != null ? retObjectWaitCursor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -2301,10 +2301,9 @@ public class CompareInfo extends NetObject  {
         java.lang.Object retObjectGetCompareInfo = null;
         try {
             retObjectGetCompareInfo = classType.Invoke("GetCompareInfo", culture, assembly == null ? null : assembly.getJCOInstance());
-            JCObject objGetCompareInfo = (JCObject)retObjectGetCompareInfo;
-            return new CompareInfo(objGetCompareInfo);
+            return new CompareInfo(retObjectGetCompareInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCompareInfo != null ? retObjectGetCompareInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCompareInfo != null ? retObjectGetCompareInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2338,10 +2337,9 @@ public class CompareInfo extends NetObject  {
         java.lang.Object retObjectGetCompareInfo = null;
         try {
             retObjectGetCompareInfo = classType.Invoke("GetCompareInfo", culture);
-            JCObject objGetCompareInfo = (JCObject)retObjectGetCompareInfo;
-            return new CompareInfo(objGetCompareInfo);
+            return new CompareInfo(retObjectGetCompareInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCompareInfo != null ? retObjectGetCompareInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCompareInfo != null ? retObjectGetCompareInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2375,10 +2373,9 @@ public class CompareInfo extends NetObject  {
         java.lang.Object retObjectGetCompareInfo = null;
         try {
             retObjectGetCompareInfo = classType.Invoke("GetCompareInfo", name, assembly == null ? null : assembly.getJCOInstance());
-            JCObject objGetCompareInfo = (JCObject)retObjectGetCompareInfo;
-            return new CompareInfo(objGetCompareInfo);
+            return new CompareInfo(retObjectGetCompareInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCompareInfo != null ? retObjectGetCompareInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCompareInfo != null ? retObjectGetCompareInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2412,10 +2409,9 @@ public class CompareInfo extends NetObject  {
         java.lang.Object retObjectGetCompareInfo = null;
         try {
             retObjectGetCompareInfo = classType.Invoke("GetCompareInfo", name);
-            JCObject objGetCompareInfo = (JCObject)retObjectGetCompareInfo;
-            return new CompareInfo(objGetCompareInfo);
+            return new CompareInfo(retObjectGetCompareInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCompareInfo != null ? retObjectGetCompareInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCompareInfo != null ? retObjectGetCompareInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2444,10 +2440,9 @@ public class CompareInfo extends NetObject  {
         java.lang.Object retObjectGetSortKey = null;
         try {
             retObjectGetSortKey = classInstance.Invoke("GetSortKey", source, options == null ? null : options.getJCOInstance());
-            JCObject objGetSortKey = (JCObject)retObjectGetSortKey;
-            return new SortKey(objGetSortKey);
+            return new SortKey(retObjectGetSortKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSortKey != null ? retObjectGetSortKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSortKey != null ? retObjectGetSortKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2475,10 +2470,9 @@ public class CompareInfo extends NetObject  {
         java.lang.Object retObjectGetSortKey = null;
         try {
             retObjectGetSortKey = classInstance.Invoke("GetSortKey", source);
-            JCObject objGetSortKey = (JCObject)retObjectGetSortKey;
-            return new SortKey(objGetSortKey);
+            return new SortKey(retObjectGetSortKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSortKey != null ? retObjectGetSortKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSortKey != null ? retObjectGetSortKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2583,10 +2577,9 @@ public class CompareInfo extends NetObject  {
         java.lang.Object retObjectVersion = null;
         try {
             retObjectVersion = classInstance.Get("Version");
-            JCObject val = (JCObject)retObjectVersion;
-            return new SortVersion(val);
+            return new SortVersion(retObjectVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVersion != null ? retObjectVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVersion != null ? retObjectVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

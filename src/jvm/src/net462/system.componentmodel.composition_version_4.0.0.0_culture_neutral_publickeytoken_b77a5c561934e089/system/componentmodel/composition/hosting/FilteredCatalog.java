@@ -209,10 +209,9 @@ public class FilteredCatalog extends system.componentmodel.composition.primitive
         java.lang.Object retObjectGetExports = null;
         try {
             retObjectGetExports = classInstance.Invoke("GetExports", definition == null ? null : definition.getJCOInstance());
-            JCObject objGetExports = (JCObject)retObjectGetExports;
-            return new IEnumerable_1Implementation(objGetExports);
+            return new IEnumerable_1Implementation(retObjectGetExports);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetExports != null ? retObjectGetExports.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetExports != null ? retObjectGetExports.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -236,10 +235,9 @@ public class FilteredCatalog extends system.componentmodel.composition.primitive
         java.lang.Object retObjectIncludeDependencies = null;
         try {
             retObjectIncludeDependencies = classInstance.Invoke("IncludeDependencies");
-            JCObject objIncludeDependencies = (JCObject)retObjectIncludeDependencies;
-            return new FilteredCatalog(objIncludeDependencies);
+            return new FilteredCatalog(retObjectIncludeDependencies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIncludeDependencies != null ? retObjectIncludeDependencies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIncludeDependencies != null ? retObjectIncludeDependencies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -266,10 +264,9 @@ public class FilteredCatalog extends system.componentmodel.composition.primitive
         java.lang.Object retObjectIncludeDependencies = null;
         try {
             retObjectIncludeDependencies = classInstance.Invoke("IncludeDependencies", importFilter);
-            JCObject objIncludeDependencies = (JCObject)retObjectIncludeDependencies;
-            return new FilteredCatalog(objIncludeDependencies);
+            return new FilteredCatalog(retObjectIncludeDependencies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIncludeDependencies != null ? retObjectIncludeDependencies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIncludeDependencies != null ? retObjectIncludeDependencies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -293,10 +290,9 @@ public class FilteredCatalog extends system.componentmodel.composition.primitive
         java.lang.Object retObjectIncludeDependents = null;
         try {
             retObjectIncludeDependents = classInstance.Invoke("IncludeDependents");
-            JCObject objIncludeDependents = (JCObject)retObjectIncludeDependents;
-            return new FilteredCatalog(objIncludeDependents);
+            return new FilteredCatalog(retObjectIncludeDependents);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIncludeDependents != null ? retObjectIncludeDependents.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIncludeDependents != null ? retObjectIncludeDependents.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -323,10 +319,9 @@ public class FilteredCatalog extends system.componentmodel.composition.primitive
         java.lang.Object retObjectIncludeDependents = null;
         try {
             retObjectIncludeDependents = classInstance.Invoke("IncludeDependents", importFilter);
-            JCObject objIncludeDependents = (JCObject)retObjectIncludeDependents;
-            return new FilteredCatalog(objIncludeDependents);
+            return new FilteredCatalog(retObjectIncludeDependents);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIncludeDependents != null ? retObjectIncludeDependents.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIncludeDependents != null ? retObjectIncludeDependents.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -354,10 +349,9 @@ public class FilteredCatalog extends system.componentmodel.composition.primitive
         java.lang.Object retObjectComplement = null;
         try {
             retObjectComplement = classInstance.Get("Complement");
-            JCObject val = (JCObject)retObjectComplement;
-            return new FilteredCatalog(val);
+            return new FilteredCatalog(retObjectComplement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectComplement != null ? retObjectComplement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectComplement != null ? retObjectComplement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

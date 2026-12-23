@@ -210,10 +210,9 @@ public class ExtenderProvidedPropertyAttribute extends system.Attribute  {
         java.lang.Object retObjectProvider = null;
         try {
             retObjectProvider = classInstance.Get("Provider");
-            JCObject val = (JCObject)retObjectProvider;
-            return new IExtenderProviderImplementation(val);
+            return new IExtenderProviderImplementation(retObjectProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProvider != null ? retObjectProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProvider != null ? retObjectProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -232,10 +231,9 @@ public class ExtenderProvidedPropertyAttribute extends system.Attribute  {
         java.lang.Object retObjectExtenderProperty = null;
         try {
             retObjectExtenderProperty = classInstance.Get("ExtenderProperty");
-            JCObject val = (JCObject)retObjectExtenderProperty;
-            return new PropertyDescriptor(val);
+            return new PropertyDescriptor(retObjectExtenderProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtenderProperty != null ? retObjectExtenderProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtenderProperty != null ? retObjectExtenderProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -254,10 +252,9 @@ public class ExtenderProvidedPropertyAttribute extends system.Attribute  {
         java.lang.Object retObjectReceiverType = null;
         try {
             retObjectReceiverType = classInstance.Get("ReceiverType");
-            JCObject val = (JCObject)retObjectReceiverType;
-            return new NetType(val);
+            return new NetType(retObjectReceiverType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReceiverType != null ? retObjectReceiverType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReceiverType != null ? retObjectReceiverType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -214,10 +214,9 @@ public class Range extends system.ValueType  {
         java.lang.Object retObjectEndAt = null;
         try {
             retObjectEndAt = classType.Invoke("EndAt", end == null ? null : end.getJCOInstance());
-            JCObject objEndAt = (JCObject)retObjectEndAt;
-            return new Range(objEndAt);
+            return new Range(retObjectEndAt);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndAt != null ? retObjectEndAt.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndAt != null ? retObjectEndAt.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -237,10 +236,9 @@ public class Range extends system.ValueType  {
         java.lang.Object retObjectStartAt = null;
         try {
             retObjectStartAt = classType.Invoke("StartAt", start == null ? null : start.getJCOInstance());
-            JCObject objStartAt = (JCObject)retObjectStartAt;
-            return new Range(objStartAt);
+            return new Range(retObjectStartAt);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartAt != null ? retObjectStartAt.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartAt != null ? retObjectStartAt.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -269,10 +267,9 @@ public class Range extends system.ValueType  {
         java.lang.Object retObjectGetOffsetAndLength = null;
         try {
             retObjectGetOffsetAndLength = classInstance.Invoke("GetOffsetAndLength", length);
-            JCObject objGetOffsetAndLength = (JCObject)retObjectGetOffsetAndLength;
-            return new ValueTuple_2(objGetOffsetAndLength);
+            return new ValueTuple_2(retObjectGetOffsetAndLength);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetOffsetAndLength != null ? retObjectGetOffsetAndLength.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetOffsetAndLength != null ? retObjectGetOffsetAndLength.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -295,10 +292,9 @@ public class Range extends system.ValueType  {
         java.lang.Object retObjectEnd = null;
         try {
             retObjectEnd = classInstance.Get("End");
-            JCObject val = (JCObject)retObjectEnd;
-            return new Index(val);
+            return new Index(retObjectEnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnd != null ? retObjectEnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnd != null ? retObjectEnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -317,10 +313,9 @@ public class Range extends system.ValueType  {
         java.lang.Object retObjectStart = null;
         try {
             retObjectStart = classInstance.Get("Start");
-            JCObject val = (JCObject)retObjectStart;
-            return new Index(val);
+            return new Index(retObjectStart);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStart != null ? retObjectStart.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStart != null ? retObjectStart.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -339,10 +334,9 @@ public class Range extends system.ValueType  {
         java.lang.Object retObjectAll = null;
         try {
             retObjectAll = classType.Get("All");
-            JCObject val = (JCObject)retObjectAll;
-            return new Range(val);
+            return new Range(retObjectAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAll != null ? retObjectAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAll != null ? retObjectAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

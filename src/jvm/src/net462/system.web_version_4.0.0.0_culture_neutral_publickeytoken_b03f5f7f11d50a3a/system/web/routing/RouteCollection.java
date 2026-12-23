@@ -229,10 +229,9 @@ public class RouteCollection extends system.collections.objectmodel.Collection_1
         java.lang.Object retObjectGetReadLock = null;
         try {
             retObjectGetReadLock = classInstance.Invoke("GetReadLock");
-            JCObject objGetReadLock = (JCObject)retObjectGetReadLock;
-            return new IDisposableImplementation(objGetReadLock);
+            return new IDisposableImplementation(retObjectGetReadLock);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetReadLock != null ? retObjectGetReadLock.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetReadLock != null ? retObjectGetReadLock.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -267,10 +266,9 @@ public class RouteCollection extends system.collections.objectmodel.Collection_1
         java.lang.Object retObjectGetWriteLock = null;
         try {
             retObjectGetWriteLock = classInstance.Invoke("GetWriteLock");
-            JCObject objGetWriteLock = (JCObject)retObjectGetWriteLock;
-            return new IDisposableImplementation(objGetWriteLock);
+            return new IDisposableImplementation(retObjectGetWriteLock);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetWriteLock != null ? retObjectGetWriteLock.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetWriteLock != null ? retObjectGetWriteLock.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -306,10 +304,9 @@ public class RouteCollection extends system.collections.objectmodel.Collection_1
         java.lang.Object retObjectMapPageRoute = null;
         try {
             retObjectMapPageRoute = classInstance.Invoke("MapPageRoute", routeName, routeUrl, physicalFile);
-            JCObject objMapPageRoute = (JCObject)retObjectMapPageRoute;
-            return new Route(objMapPageRoute);
+            return new Route(retObjectMapPageRoute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMapPageRoute != null ? retObjectMapPageRoute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMapPageRoute != null ? retObjectMapPageRoute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -346,10 +343,9 @@ public class RouteCollection extends system.collections.objectmodel.Collection_1
         java.lang.Object retObjectMapPageRoute = null;
         try {
             retObjectMapPageRoute = classInstance.Invoke("MapPageRoute", routeName, routeUrl, physicalFile, checkPhysicalUrlAccess);
-            JCObject objMapPageRoute = (JCObject)retObjectMapPageRoute;
-            return new Route(objMapPageRoute);
+            return new Route(retObjectMapPageRoute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMapPageRoute != null ? retObjectMapPageRoute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMapPageRoute != null ? retObjectMapPageRoute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -387,10 +383,9 @@ public class RouteCollection extends system.collections.objectmodel.Collection_1
         java.lang.Object retObjectMapPageRoute = null;
         try {
             retObjectMapPageRoute = classInstance.Invoke("MapPageRoute", routeName, routeUrl, physicalFile, checkPhysicalUrlAccess, defaults == null ? null : defaults.getJCOInstance());
-            JCObject objMapPageRoute = (JCObject)retObjectMapPageRoute;
-            return new Route(objMapPageRoute);
+            return new Route(retObjectMapPageRoute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMapPageRoute != null ? retObjectMapPageRoute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMapPageRoute != null ? retObjectMapPageRoute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -429,10 +424,9 @@ public class RouteCollection extends system.collections.objectmodel.Collection_1
         java.lang.Object retObjectMapPageRoute = null;
         try {
             retObjectMapPageRoute = classInstance.Invoke("MapPageRoute", routeName, routeUrl, physicalFile, checkPhysicalUrlAccess, defaults == null ? null : defaults.getJCOInstance(), constraints == null ? null : constraints.getJCOInstance());
-            JCObject objMapPageRoute = (JCObject)retObjectMapPageRoute;
-            return new Route(objMapPageRoute);
+            return new Route(retObjectMapPageRoute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMapPageRoute != null ? retObjectMapPageRoute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMapPageRoute != null ? retObjectMapPageRoute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -476,10 +470,9 @@ public class RouteCollection extends system.collections.objectmodel.Collection_1
         java.lang.Object retObjectMapPageRoute = null;
         try {
             retObjectMapPageRoute = classInstance.Invoke("MapPageRoute", routeName, routeUrl, physicalFile, checkPhysicalUrlAccess, defaults == null ? null : defaults.getJCOInstance(), constraints == null ? null : constraints.getJCOInstance(), dataTokens == null ? null : dataTokens.getJCOInstance());
-            JCObject objMapPageRoute = (JCObject)retObjectMapPageRoute;
-            return new Route(objMapPageRoute);
+            return new Route(retObjectMapPageRoute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMapPageRoute != null ? retObjectMapPageRoute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMapPageRoute != null ? retObjectMapPageRoute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -519,10 +512,9 @@ public class RouteCollection extends system.collections.objectmodel.Collection_1
         java.lang.Object retObjectGetRouteData = null;
         try {
             retObjectGetRouteData = classInstance.Invoke("GetRouteData", httpContext == null ? null : httpContext.getJCOInstance());
-            JCObject objGetRouteData = (JCObject)retObjectGetRouteData;
-            return new RouteData(objGetRouteData);
+            return new RouteData(retObjectGetRouteData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRouteData != null ? retObjectGetRouteData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRouteData != null ? retObjectGetRouteData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -564,10 +556,9 @@ public class RouteCollection extends system.collections.objectmodel.Collection_1
         java.lang.Object retObjectGetVirtualPath = null;
         try {
             retObjectGetVirtualPath = classInstance.Invoke("GetVirtualPath", requestContext == null ? null : requestContext.getJCOInstance(), name, values == null ? null : values.getJCOInstance());
-            JCObject objGetVirtualPath = (JCObject)retObjectGetVirtualPath;
-            return new VirtualPathData(objGetVirtualPath);
+            return new VirtualPathData(retObjectGetVirtualPath);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetVirtualPath != null ? retObjectGetVirtualPath.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetVirtualPath != null ? retObjectGetVirtualPath.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -608,10 +599,9 @@ public class RouteCollection extends system.collections.objectmodel.Collection_1
         java.lang.Object retObjectGetVirtualPath = null;
         try {
             retObjectGetVirtualPath = classInstance.Invoke("GetVirtualPath", requestContext == null ? null : requestContext.getJCOInstance(), values == null ? null : values.getJCOInstance());
-            JCObject objGetVirtualPath = (JCObject)retObjectGetVirtualPath;
-            return new VirtualPathData(objGetVirtualPath);
+            return new VirtualPathData(retObjectGetVirtualPath);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetVirtualPath != null ? retObjectGetVirtualPath.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetVirtualPath != null ? retObjectGetVirtualPath.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -230,10 +230,9 @@ public class TrackingProfileSerializer extends NetObject  {
         java.lang.Object retObjectDeserialize = null;
         try {
             retObjectDeserialize = classInstance.Invoke("Deserialize", reader == null ? null : reader.getJCOInstance());
-            JCObject objDeserialize = (JCObject)retObjectDeserialize;
-            return new TrackingProfile(objDeserialize);
+            return new TrackingProfile(retObjectDeserialize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeserialize != null ? retObjectDeserialize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeserialize != null ? retObjectDeserialize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -284,10 +283,9 @@ public class TrackingProfileSerializer extends NetObject  {
         java.lang.Object retObjectSchema = null;
         try {
             retObjectSchema = classInstance.Get("Schema");
-            JCObject val = (JCObject)retObjectSchema;
-            return new XmlSchema(val);
+            return new XmlSchema(retObjectSchema);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSchema != null ? retObjectSchema.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSchema != null ? retObjectSchema.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

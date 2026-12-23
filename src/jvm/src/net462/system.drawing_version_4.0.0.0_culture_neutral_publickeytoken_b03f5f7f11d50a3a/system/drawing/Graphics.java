@@ -39,7 +39,6 @@ import java.util.ArrayList;
 
 // Import section
 import system.MarshalByRefObject;
-import system.Single;
 import system.drawing.Point;
 import system.drawing.PointF;
 import system.drawing.Rectangle;
@@ -261,8 +260,8 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
     /**
      * Invokes the .NET member IsVisible.
      *
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -276,12 +275,12 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.IsVisible" target="_top">.NET documentation</a>
      */
-    public boolean IsVisible(Single x, Single y) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
+    public boolean IsVisible(float x, float y) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectIsVisible = null;
         try {
-            retObjectIsVisible = classInstance.Invoke("IsVisible", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
+            retObjectIsVisible = classInstance.Invoke("IsVisible", x, y);
             return (boolean)retObjectIsVisible;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectIsVisible != null ? retObjectIsVisible.getClass() : "null"), cce);
@@ -293,10 +292,10 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
     /**
      * Invokes the .NET member IsVisible.
      *
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
-     * @param width the argument of type {@code Single}
-     * @param height the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
+     * @param width the argument of type {@code float}
+     * @param height the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -310,12 +309,12 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.IsVisible" target="_top">.NET documentation</a>
      */
-    public boolean IsVisible(Single x, Single y, Single width, Single height) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
+    public boolean IsVisible(float x, float y, float width, float height) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectIsVisible = null;
         try {
-            retObjectIsVisible = classInstance.Invoke("IsVisible", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance(), width == null ? null : width.getJCOInstance(), height == null ? null : height.getJCOInstance());
+            retObjectIsVisible = classInstance.Invoke("IsVisible", x, y, width, height);
             return (boolean)retObjectIsVisible;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectIsVisible != null ? retObjectIsVisible.getClass() : "null"), cce);
@@ -481,10 +480,9 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
         java.lang.Object retObjectGetNearestColor = null;
         try {
             retObjectGetNearestColor = classInstance.Invoke("GetNearestColor", color == null ? null : color.getJCOInstance());
-            JCObject objGetNearestColor = (JCObject)retObjectGetNearestColor;
-            return new Color(objGetNearestColor);
+            return new Color(retObjectGetNearestColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNearestColor != null ? retObjectGetNearestColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNearestColor != null ? retObjectGetNearestColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -512,10 +510,9 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
         java.lang.Object retObjectBeginContainer = null;
         try {
             retObjectBeginContainer = classInstance.Invoke("BeginContainer");
-            JCObject objBeginContainer = (JCObject)retObjectBeginContainer;
-            return new GraphicsContainer(objBeginContainer);
+            return new GraphicsContainer(retObjectBeginContainer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginContainer != null ? retObjectBeginContainer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginContainer != null ? retObjectBeginContainer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -546,10 +543,9 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
         java.lang.Object retObjectBeginContainer = null;
         try {
             retObjectBeginContainer = classInstance.Invoke("BeginContainer", dstrect == null ? null : dstrect.getJCOInstance(), srcrect == null ? null : srcrect.getJCOInstance(), unit == null ? null : unit.getJCOInstance());
-            JCObject objBeginContainer = (JCObject)retObjectBeginContainer;
-            return new GraphicsContainer(objBeginContainer);
+            return new GraphicsContainer(retObjectBeginContainer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginContainer != null ? retObjectBeginContainer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginContainer != null ? retObjectBeginContainer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -580,10 +576,9 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
         java.lang.Object retObjectBeginContainer = null;
         try {
             retObjectBeginContainer = classInstance.Invoke("BeginContainer", dstrect == null ? null : dstrect.getJCOInstance(), srcrect == null ? null : srcrect.getJCOInstance(), unit == null ? null : unit.getJCOInstance());
-            JCObject objBeginContainer = (JCObject)retObjectBeginContainer;
-            return new GraphicsContainer(objBeginContainer);
+            return new GraphicsContainer(retObjectBeginContainer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginContainer != null ? retObjectBeginContainer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginContainer != null ? retObjectBeginContainer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -611,10 +606,9 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
         java.lang.Object retObjectSave = null;
         try {
             retObjectSave = classInstance.Invoke("Save");
-            JCObject objSave = (JCObject)retObjectSave;
-            return new GraphicsState(objSave);
+            return new GraphicsState(retObjectSave);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSave != null ? retObjectSave.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSave != null ? retObjectSave.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -646,10 +640,9 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
         java.lang.Object retObjectFromImage = null;
         try {
             retObjectFromImage = classType.Invoke("FromImage", image == null ? null : image.getJCOInstance());
-            JCObject objFromImage = (JCObject)retObjectFromImage;
-            return new Graphics(objFromImage);
+            return new Graphics(retObjectFromImage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromImage != null ? retObjectFromImage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromImage != null ? retObjectFromImage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -721,10 +714,9 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
         java.lang.Object retObjectMeasureString = null;
         try {
             retObjectMeasureString = classInstance.Invoke("MeasureString", text, font == null ? null : font.getJCOInstance());
-            JCObject objMeasureString = (JCObject)retObjectMeasureString;
-            return new SizeF(objMeasureString);
+            return new SizeF(retObjectMeasureString);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMeasureString != null ? retObjectMeasureString.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMeasureString != null ? retObjectMeasureString.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -754,10 +746,9 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
         java.lang.Object retObjectMeasureString = null;
         try {
             retObjectMeasureString = classInstance.Invoke("MeasureString", text, font == null ? null : font.getJCOInstance(), width);
-            JCObject objMeasureString = (JCObject)retObjectMeasureString;
-            return new SizeF(objMeasureString);
+            return new SizeF(retObjectMeasureString);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMeasureString != null ? retObjectMeasureString.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMeasureString != null ? retObjectMeasureString.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -789,10 +780,9 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
         java.lang.Object retObjectMeasureString = null;
         try {
             retObjectMeasureString = classInstance.Invoke("MeasureString", text, font == null ? null : font.getJCOInstance(), width, format == null ? null : format.getJCOInstance());
-            JCObject objMeasureString = (JCObject)retObjectMeasureString;
-            return new SizeF(objMeasureString);
+            return new SizeF(retObjectMeasureString);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMeasureString != null ? retObjectMeasureString.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMeasureString != null ? retObjectMeasureString.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -826,10 +816,9 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
         java.lang.Object retObjectMeasureString = null;
         try {
             retObjectMeasureString = classInstance.Invoke("MeasureString", text, font == null ? null : font.getJCOInstance(), origin == null ? null : origin.getJCOInstance(), stringFormat == null ? null : stringFormat.getJCOInstance());
-            JCObject objMeasureString = (JCObject)retObjectMeasureString;
-            return new SizeF(objMeasureString);
+            return new SizeF(retObjectMeasureString);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMeasureString != null ? retObjectMeasureString.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMeasureString != null ? retObjectMeasureString.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -860,10 +849,9 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
         java.lang.Object retObjectMeasureString = null;
         try {
             retObjectMeasureString = classInstance.Invoke("MeasureString", text, font == null ? null : font.getJCOInstance(), layoutArea == null ? null : layoutArea.getJCOInstance());
-            JCObject objMeasureString = (JCObject)retObjectMeasureString;
-            return new SizeF(objMeasureString);
+            return new SizeF(retObjectMeasureString);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMeasureString != null ? retObjectMeasureString.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMeasureString != null ? retObjectMeasureString.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -897,10 +885,9 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
         java.lang.Object retObjectMeasureString = null;
         try {
             retObjectMeasureString = classInstance.Invoke("MeasureString", text, font == null ? null : font.getJCOInstance(), layoutArea == null ? null : layoutArea.getJCOInstance(), stringFormat == null ? null : stringFormat.getJCOInstance());
-            JCObject objMeasureString = (JCObject)retObjectMeasureString;
-            return new SizeF(objMeasureString);
+            return new SizeF(retObjectMeasureString);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMeasureString != null ? retObjectMeasureString.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMeasureString != null ? retObjectMeasureString.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -936,10 +923,9 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
         java.lang.Object retObjectMeasureString = null;
         try {
             retObjectMeasureString = classInstance.Invoke("MeasureString", text, font == null ? null : font.getJCOInstance(), layoutArea == null ? null : layoutArea.getJCOInstance(), stringFormat == null ? null : stringFormat.getJCOInstance(), charactersFitted.getJCRefOut(), linesFilled.getJCRefOut());
-            JCObject objMeasureString = (JCObject)retObjectMeasureString;
-            return new SizeF(objMeasureString);
+            return new SizeF(retObjectMeasureString);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMeasureString != null ? retObjectMeasureString.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMeasureString != null ? retObjectMeasureString.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -967,10 +953,9 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
         java.lang.Object retObjectGetContextInfo = null;
         try {
             retObjectGetContextInfo = classInstance.Invoke("GetContextInfo");
-            JCObject objGetContextInfo = (JCObject)retObjectGetContextInfo;
-            return new NetObject(objGetContextInfo);
+            return new NetObject(retObjectGetContextInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetContextInfo != null ? retObjectGetContextInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetContextInfo != null ? retObjectGetContextInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1263,12 +1248,12 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * Invokes the .NET member DrawArc.
      *
      * @param pen the argument of type {@code Pen}
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
-     * @param width the argument of type {@code Single}
-     * @param height the argument of type {@code Single}
-     * @param startAngle the argument of type {@code Single}
-     * @param sweepAngle the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
+     * @param width the argument of type {@code float}
+     * @param height the argument of type {@code float}
+     * @param startAngle the argument of type {@code float}
+     * @param sweepAngle the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -1281,11 +1266,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.DrawArc" target="_top">.NET documentation</a>
      */
-    public void DrawArc(Pen pen, Single x, Single y, Single width, Single height, Single startAngle, Single sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
+    public void DrawArc(Pen pen, float x, float y, float width, float height, float startAngle, float sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("DrawArc", pen == null ? null : pen.getJCOInstance(), x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance(), width == null ? null : width.getJCOInstance(), height == null ? null : height.getJCOInstance(), startAngle == null ? null : startAngle.getJCOInstance(), sweepAngle == null ? null : sweepAngle.getJCOInstance());
+            classInstance.Invoke("DrawArc", pen == null ? null : pen.getJCOInstance(), x, y, width, height, startAngle, sweepAngle);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1296,8 +1281,8 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      *
      * @param pen the argument of type {@code Pen}
      * @param rect the argument of type {@code Rectangle}
-     * @param startAngle the argument of type {@code Single}
-     * @param sweepAngle the argument of type {@code Single}
+     * @param startAngle the argument of type {@code float}
+     * @param sweepAngle the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -1309,11 +1294,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.DrawArc" target="_top">.NET documentation</a>
      */
-    public void DrawArc(Pen pen, Rectangle rect, Single startAngle, Single sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.FormatException {
+    public void DrawArc(Pen pen, Rectangle rect, float startAngle, float sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("DrawArc", pen == null ? null : pen.getJCOInstance(), rect == null ? null : rect.getJCOInstance(), startAngle == null ? null : startAngle.getJCOInstance(), sweepAngle == null ? null : sweepAngle.getJCOInstance());
+            classInstance.Invoke("DrawArc", pen == null ? null : pen.getJCOInstance(), rect == null ? null : rect.getJCOInstance(), startAngle, sweepAngle);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1324,8 +1309,8 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      *
      * @param pen the argument of type {@code Pen}
      * @param rect the argument of type {@code RectangleF}
-     * @param startAngle the argument of type {@code Single}
-     * @param sweepAngle the argument of type {@code Single}
+     * @param startAngle the argument of type {@code float}
+     * @param sweepAngle the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -1337,11 +1322,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.DrawArc" target="_top">.NET documentation</a>
      */
-    public void DrawArc(Pen pen, RectangleF rect, Single startAngle, Single sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.FormatException {
+    public void DrawArc(Pen pen, RectangleF rect, float startAngle, float sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("DrawArc", pen == null ? null : pen.getJCOInstance(), rect == null ? null : rect.getJCOInstance(), startAngle == null ? null : startAngle.getJCOInstance(), sweepAngle == null ? null : sweepAngle.getJCOInstance());
+            classInstance.Invoke("DrawArc", pen == null ? null : pen.getJCOInstance(), rect == null ? null : rect.getJCOInstance(), startAngle, sweepAngle);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1351,14 +1336,14 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * Invokes the .NET member DrawBezier.
      *
      * @param pen the argument of type {@code Pen}
-     * @param x1 the argument of type {@code Single}
-     * @param y1 the argument of type {@code Single}
-     * @param x2 the argument of type {@code Single}
-     * @param y2 the argument of type {@code Single}
-     * @param x3 the argument of type {@code Single}
-     * @param y3 the argument of type {@code Single}
-     * @param x4 the argument of type {@code Single}
-     * @param y4 the argument of type {@code Single}
+     * @param x1 the argument of type {@code float}
+     * @param y1 the argument of type {@code float}
+     * @param x2 the argument of type {@code float}
+     * @param y2 the argument of type {@code float}
+     * @param x3 the argument of type {@code float}
+     * @param y3 the argument of type {@code float}
+     * @param x4 the argument of type {@code float}
+     * @param y4 the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -1371,11 +1356,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.DrawBezier" target="_top">.NET documentation</a>
      */
-    public void DrawBezier(Pen pen, Single x1, Single y1, Single x2, Single y2, Single x3, Single y3, Single x4, Single y4) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
+    public void DrawBezier(Pen pen, float x1, float y1, float x2, float y2, float x3, float y3, float x4, float y4) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("DrawBezier", pen == null ? null : pen.getJCOInstance(), x1 == null ? null : x1.getJCOInstance(), y1 == null ? null : y1.getJCOInstance(), x2 == null ? null : x2.getJCOInstance(), y2 == null ? null : y2.getJCOInstance(), x3 == null ? null : x3.getJCOInstance(), y3 == null ? null : y3.getJCOInstance(), x4 == null ? null : x4.getJCOInstance(), y4 == null ? null : y4.getJCOInstance());
+            classInstance.Invoke("DrawBezier", pen == null ? null : pen.getJCOInstance(), x1, y1, x2, y2, x3, y3, x4, y4);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1528,7 +1513,7 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      *
      * @param pen the argument of type {@code Pen}
      * @param points the argument of type {@code Point[]}
-     * @param tension the argument of type {@code Single}
+     * @param tension the argument of type {@code float}
      * @param fillmode the argument of type {@code FillMode}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -1543,11 +1528,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.ObjectDisposedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.DrawClosedCurve" target="_top">.NET documentation</a>
      */
-    public void DrawClosedCurve(Pen pen, Point[] points, Single tension, FillMode fillmode) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException {
+    public void DrawClosedCurve(Pen pen, Point[] points, float tension, FillMode fillmode) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("DrawClosedCurve", pen == null ? null : pen.getJCOInstance(), toObjectFromArray(points), tension == null ? null : tension.getJCOInstance(), fillmode == null ? null : fillmode.getJCOInstance());
+            classInstance.Invoke("DrawClosedCurve", pen == null ? null : pen.getJCOInstance(), toObjectFromArray(points), tension, fillmode == null ? null : fillmode.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1586,7 +1571,7 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      *
      * @param pen the argument of type {@code Pen}
      * @param points the argument of type {@code PointF[]}
-     * @param tension the argument of type {@code Single}
+     * @param tension the argument of type {@code float}
      * @param fillmode the argument of type {@code FillMode}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -1601,11 +1586,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.ObjectDisposedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.DrawClosedCurve" target="_top">.NET documentation</a>
      */
-    public void DrawClosedCurve(Pen pen, PointF[] points, Single tension, FillMode fillmode) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException {
+    public void DrawClosedCurve(Pen pen, PointF[] points, float tension, FillMode fillmode) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("DrawClosedCurve", pen == null ? null : pen.getJCOInstance(), toObjectFromArray(points), tension == null ? null : tension.getJCOInstance(), fillmode == null ? null : fillmode.getJCOInstance());
+            classInstance.Invoke("DrawClosedCurve", pen == null ? null : pen.getJCOInstance(), toObjectFromArray(points), tension, fillmode == null ? null : fillmode.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1646,7 +1631,7 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @param points the argument of type {@code Point[]}
      * @param offset the argument of type {@code int}
      * @param numberOfSegments the argument of type {@code int}
-     * @param tension the argument of type {@code Single}
+     * @param tension the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -1660,11 +1645,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.ObjectDisposedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.DrawCurve" target="_top">.NET documentation</a>
      */
-    public void DrawCurve(Pen pen, Point[] points, int offset, int numberOfSegments, Single tension) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException {
+    public void DrawCurve(Pen pen, Point[] points, int offset, int numberOfSegments, float tension) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("DrawCurve", pen == null ? null : pen.getJCOInstance(), toObjectFromArray(points), offset, numberOfSegments, tension == null ? null : tension.getJCOInstance());
+            classInstance.Invoke("DrawCurve", pen == null ? null : pen.getJCOInstance(), toObjectFromArray(points), offset, numberOfSegments, tension);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1675,7 +1660,7 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      *
      * @param pen the argument of type {@code Pen}
      * @param points the argument of type {@code Point[]}
-     * @param tension the argument of type {@code Single}
+     * @param tension the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -1689,11 +1674,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.ObjectDisposedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.DrawCurve" target="_top">.NET documentation</a>
      */
-    public void DrawCurve(Pen pen, Point[] points, Single tension) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException {
+    public void DrawCurve(Pen pen, Point[] points, float tension) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("DrawCurve", pen == null ? null : pen.getJCOInstance(), toObjectFromArray(points), tension == null ? null : tension.getJCOInstance());
+            classInstance.Invoke("DrawCurve", pen == null ? null : pen.getJCOInstance(), toObjectFromArray(points), tension);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1763,7 +1748,7 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @param points the argument of type {@code PointF[]}
      * @param offset the argument of type {@code int}
      * @param numberOfSegments the argument of type {@code int}
-     * @param tension the argument of type {@code Single}
+     * @param tension the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -1777,11 +1762,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.ObjectDisposedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.DrawCurve" target="_top">.NET documentation</a>
      */
-    public void DrawCurve(Pen pen, PointF[] points, int offset, int numberOfSegments, Single tension) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException {
+    public void DrawCurve(Pen pen, PointF[] points, int offset, int numberOfSegments, float tension) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("DrawCurve", pen == null ? null : pen.getJCOInstance(), toObjectFromArray(points), offset, numberOfSegments, tension == null ? null : tension.getJCOInstance());
+            classInstance.Invoke("DrawCurve", pen == null ? null : pen.getJCOInstance(), toObjectFromArray(points), offset, numberOfSegments, tension);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1792,7 +1777,7 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      *
      * @param pen the argument of type {@code Pen}
      * @param points the argument of type {@code PointF[]}
-     * @param tension the argument of type {@code Single}
+     * @param tension the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -1806,11 +1791,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.ObjectDisposedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.DrawCurve" target="_top">.NET documentation</a>
      */
-    public void DrawCurve(Pen pen, PointF[] points, Single tension) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException {
+    public void DrawCurve(Pen pen, PointF[] points, float tension) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("DrawCurve", pen == null ? null : pen.getJCOInstance(), toObjectFromArray(points), tension == null ? null : tension.getJCOInstance());
+            classInstance.Invoke("DrawCurve", pen == null ? null : pen.getJCOInstance(), toObjectFromArray(points), tension);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1850,10 +1835,10 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * Invokes the .NET member DrawEllipse.
      *
      * @param pen the argument of type {@code Pen}
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
-     * @param width the argument of type {@code Single}
-     * @param height the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
+     * @param width the argument of type {@code float}
+     * @param height the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -1866,11 +1851,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.DrawEllipse" target="_top">.NET documentation</a>
      */
-    public void DrawEllipse(Pen pen, Single x, Single y, Single width, Single height) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
+    public void DrawEllipse(Pen pen, float x, float y, float width, float height) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("DrawEllipse", pen == null ? null : pen.getJCOInstance(), x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance(), width == null ? null : width.getJCOInstance(), height == null ? null : height.getJCOInstance());
+            classInstance.Invoke("DrawEllipse", pen == null ? null : pen.getJCOInstance(), x, y, width, height);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2135,8 +2120,8 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * Invokes the .NET member DrawImage.
      *
      * @param image the argument of type {@code Image}
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -2148,11 +2133,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.DrawImage" target="_top">.NET documentation</a>
      */
-    public void DrawImage(Image image, Single x, Single y) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.FormatException {
+    public void DrawImage(Image image, float x, float y) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("DrawImage", image == null ? null : image.getJCOInstance(), x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
+            classInstance.Invoke("DrawImage", image == null ? null : image.getJCOInstance(), x, y);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2162,10 +2147,10 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * Invokes the .NET member DrawImage.
      *
      * @param image the argument of type {@code Image}
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
-     * @param width the argument of type {@code Single}
-     * @param height the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
+     * @param width the argument of type {@code float}
+     * @param height the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -2177,11 +2162,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.DrawImage" target="_top">.NET documentation</a>
      */
-    public void DrawImage(Image image, Single x, Single y, Single width, Single height) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.FormatException {
+    public void DrawImage(Image image, float x, float y, float width, float height) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("DrawImage", image == null ? null : image.getJCOInstance(), x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance(), width == null ? null : width.getJCOInstance(), height == null ? null : height.getJCOInstance());
+            classInstance.Invoke("DrawImage", image == null ? null : image.getJCOInstance(), x, y, width, height);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2191,8 +2176,8 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * Invokes the .NET member DrawImage.
      *
      * @param image the argument of type {@code Image}
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
      * @param srcRect the argument of type {@code RectangleF}
      * @param srcUnit the argument of type {@code GraphicsUnit}
      * @throws Throwable if the call fails in the bridge or in the CLR
@@ -2206,11 +2191,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.DrawImage" target="_top">.NET documentation</a>
      */
-    public void DrawImage(Image image, Single x, Single y, RectangleF srcRect, GraphicsUnit srcUnit) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.FormatException {
+    public void DrawImage(Image image, float x, float y, RectangleF srcRect, GraphicsUnit srcUnit) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("DrawImage", image == null ? null : image.getJCOInstance(), x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance(), srcRect == null ? null : srcRect.getJCOInstance(), srcUnit == null ? null : srcUnit.getJCOInstance());
+            classInstance.Invoke("DrawImage", image == null ? null : image.getJCOInstance(), x, y, srcRect == null ? null : srcRect.getJCOInstance(), srcUnit == null ? null : srcUnit.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2551,10 +2536,10 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      *
      * @param image the argument of type {@code Image}
      * @param destRect the argument of type {@code Rectangle}
-     * @param srcX the argument of type {@code Single}
-     * @param srcY the argument of type {@code Single}
-     * @param srcWidth the argument of type {@code Single}
-     * @param srcHeight the argument of type {@code Single}
+     * @param srcX the argument of type {@code float}
+     * @param srcY the argument of type {@code float}
+     * @param srcWidth the argument of type {@code float}
+     * @param srcHeight the argument of type {@code float}
      * @param srcUnit the argument of type {@code GraphicsUnit}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -2564,11 +2549,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.DrawImage" target="_top">.NET documentation</a>
      */
-    public void DrawImage(Image image, Rectangle destRect, Single srcX, Single srcY, Single srcWidth, Single srcHeight, GraphicsUnit srcUnit) throws Throwable, system.ArgumentNullException, system.resources.MissingManifestResourceException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.IndexOutOfRangeException {
+    public void DrawImage(Image image, Rectangle destRect, float srcX, float srcY, float srcWidth, float srcHeight, GraphicsUnit srcUnit) throws Throwable, system.ArgumentNullException, system.resources.MissingManifestResourceException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("DrawImage", image == null ? null : image.getJCOInstance(), destRect == null ? null : destRect.getJCOInstance(), srcX == null ? null : srcX.getJCOInstance(), srcY == null ? null : srcY.getJCOInstance(), srcWidth == null ? null : srcWidth.getJCOInstance(), srcHeight == null ? null : srcHeight.getJCOInstance(), srcUnit == null ? null : srcUnit.getJCOInstance());
+            classInstance.Invoke("DrawImage", image == null ? null : image.getJCOInstance(), destRect == null ? null : destRect.getJCOInstance(), srcX, srcY, srcWidth, srcHeight, srcUnit == null ? null : srcUnit.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2579,10 +2564,10 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      *
      * @param image the argument of type {@code Image}
      * @param destRect the argument of type {@code Rectangle}
-     * @param srcX the argument of type {@code Single}
-     * @param srcY the argument of type {@code Single}
-     * @param srcWidth the argument of type {@code Single}
-     * @param srcHeight the argument of type {@code Single}
+     * @param srcX the argument of type {@code float}
+     * @param srcY the argument of type {@code float}
+     * @param srcWidth the argument of type {@code float}
+     * @param srcHeight the argument of type {@code float}
      * @param srcUnit the argument of type {@code GraphicsUnit}
      * @param imageAttrs the argument of type {@code ImageAttributes}
      * @throws Throwable if the call fails in the bridge or in the CLR
@@ -2595,11 +2580,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.DrawImage" target="_top">.NET documentation</a>
      */
-    public void DrawImage(Image image, Rectangle destRect, Single srcX, Single srcY, Single srcWidth, Single srcHeight, GraphicsUnit srcUnit, ImageAttributes imageAttrs) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.IndexOutOfRangeException {
+    public void DrawImage(Image image, Rectangle destRect, float srcX, float srcY, float srcWidth, float srcHeight, GraphicsUnit srcUnit, ImageAttributes imageAttrs) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("DrawImage", image == null ? null : image.getJCOInstance(), destRect == null ? null : destRect.getJCOInstance(), srcX == null ? null : srcX.getJCOInstance(), srcY == null ? null : srcY.getJCOInstance(), srcWidth == null ? null : srcWidth.getJCOInstance(), srcHeight == null ? null : srcHeight.getJCOInstance(), srcUnit == null ? null : srcUnit.getJCOInstance(), imageAttrs == null ? null : imageAttrs.getJCOInstance());
+            classInstance.Invoke("DrawImage", image == null ? null : image.getJCOInstance(), destRect == null ? null : destRect.getJCOInstance(), srcX, srcY, srcWidth, srcHeight, srcUnit == null ? null : srcUnit.getJCOInstance(), imageAttrs == null ? null : imageAttrs.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2856,10 +2841,10 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * Invokes the .NET member DrawLine.
      *
      * @param pen the argument of type {@code Pen}
-     * @param x1 the argument of type {@code Single}
-     * @param y1 the argument of type {@code Single}
-     * @param x2 the argument of type {@code Single}
-     * @param y2 the argument of type {@code Single}
+     * @param x1 the argument of type {@code float}
+     * @param y1 the argument of type {@code float}
+     * @param x2 the argument of type {@code float}
+     * @param y2 the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -2872,11 +2857,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.DrawLine" target="_top">.NET documentation</a>
      */
-    public void DrawLine(Pen pen, Single x1, Single y1, Single x2, Single y2) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
+    public void DrawLine(Pen pen, float x1, float y1, float x2, float y2) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("DrawLine", pen == null ? null : pen.getJCOInstance(), x1 == null ? null : x1.getJCOInstance(), y1 == null ? null : y1.getJCOInstance(), x2 == null ? null : x2.getJCOInstance(), y2 == null ? null : y2.getJCOInstance());
+            classInstance.Invoke("DrawLine", pen == null ? null : pen.getJCOInstance(), x1, y1, x2, y2);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3055,12 +3040,12 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * Invokes the .NET member DrawPie.
      *
      * @param pen the argument of type {@code Pen}
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
-     * @param width the argument of type {@code Single}
-     * @param height the argument of type {@code Single}
-     * @param startAngle the argument of type {@code Single}
-     * @param sweepAngle the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
+     * @param width the argument of type {@code float}
+     * @param height the argument of type {@code float}
+     * @param startAngle the argument of type {@code float}
+     * @param sweepAngle the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -3073,11 +3058,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.DrawPie" target="_top">.NET documentation</a>
      */
-    public void DrawPie(Pen pen, Single x, Single y, Single width, Single height, Single startAngle, Single sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
+    public void DrawPie(Pen pen, float x, float y, float width, float height, float startAngle, float sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("DrawPie", pen == null ? null : pen.getJCOInstance(), x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance(), width == null ? null : width.getJCOInstance(), height == null ? null : height.getJCOInstance(), startAngle == null ? null : startAngle.getJCOInstance(), sweepAngle == null ? null : sweepAngle.getJCOInstance());
+            classInstance.Invoke("DrawPie", pen == null ? null : pen.getJCOInstance(), x, y, width, height, startAngle, sweepAngle);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3088,8 +3073,8 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      *
      * @param pen the argument of type {@code Pen}
      * @param rect the argument of type {@code Rectangle}
-     * @param startAngle the argument of type {@code Single}
-     * @param sweepAngle the argument of type {@code Single}
+     * @param startAngle the argument of type {@code float}
+     * @param sweepAngle the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -3101,11 +3086,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.DrawPie" target="_top">.NET documentation</a>
      */
-    public void DrawPie(Pen pen, Rectangle rect, Single startAngle, Single sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.FormatException {
+    public void DrawPie(Pen pen, Rectangle rect, float startAngle, float sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("DrawPie", pen == null ? null : pen.getJCOInstance(), rect == null ? null : rect.getJCOInstance(), startAngle == null ? null : startAngle.getJCOInstance(), sweepAngle == null ? null : sweepAngle.getJCOInstance());
+            classInstance.Invoke("DrawPie", pen == null ? null : pen.getJCOInstance(), rect == null ? null : rect.getJCOInstance(), startAngle, sweepAngle);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3116,8 +3101,8 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      *
      * @param pen the argument of type {@code Pen}
      * @param rect the argument of type {@code RectangleF}
-     * @param startAngle the argument of type {@code Single}
-     * @param sweepAngle the argument of type {@code Single}
+     * @param startAngle the argument of type {@code float}
+     * @param sweepAngle the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -3129,11 +3114,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.DrawPie" target="_top">.NET documentation</a>
      */
-    public void DrawPie(Pen pen, RectangleF rect, Single startAngle, Single sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.FormatException {
+    public void DrawPie(Pen pen, RectangleF rect, float startAngle, float sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("DrawPie", pen == null ? null : pen.getJCOInstance(), rect == null ? null : rect.getJCOInstance(), startAngle == null ? null : startAngle.getJCOInstance(), sweepAngle == null ? null : sweepAngle.getJCOInstance());
+            classInstance.Invoke("DrawPie", pen == null ? null : pen.getJCOInstance(), rect == null ? null : rect.getJCOInstance(), startAngle, sweepAngle);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3229,10 +3214,10 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * Invokes the .NET member DrawRectangle.
      *
      * @param pen the argument of type {@code Pen}
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
-     * @param width the argument of type {@code Single}
-     * @param height the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
+     * @param width the argument of type {@code float}
+     * @param height the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -3245,11 +3230,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.DrawRectangle" target="_top">.NET documentation</a>
      */
-    public void DrawRectangle(Pen pen, Single x, Single y, Single width, Single height) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
+    public void DrawRectangle(Pen pen, float x, float y, float width, float height) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("DrawRectangle", pen == null ? null : pen.getJCOInstance(), x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance(), width == null ? null : width.getJCOInstance(), height == null ? null : height.getJCOInstance());
+            classInstance.Invoke("DrawRectangle", pen == null ? null : pen.getJCOInstance(), x, y, width, height);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3343,8 +3328,8 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @param s the argument of type {@code java.lang.String}
      * @param font the argument of type {@code Font}
      * @param brush the argument of type {@code Brush}
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -3356,11 +3341,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.DrawString" target="_top">.NET documentation</a>
      */
-    public void DrawString(java.lang.String s, Font font, Brush brush, Single x, Single y) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.FormatException {
+    public void DrawString(java.lang.String s, Font font, Brush brush, float x, float y) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("DrawString", s, font == null ? null : font.getJCOInstance(), brush == null ? null : brush.getJCOInstance(), x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
+            classInstance.Invoke("DrawString", s, font == null ? null : font.getJCOInstance(), brush == null ? null : brush.getJCOInstance(), x, y);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3372,8 +3357,8 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @param s the argument of type {@code java.lang.String}
      * @param font the argument of type {@code Font}
      * @param brush the argument of type {@code Brush}
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
      * @param format the argument of type {@code StringFormat}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -3386,11 +3371,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.DrawString" target="_top">.NET documentation</a>
      */
-    public void DrawString(java.lang.String s, Font font, Brush brush, Single x, Single y, StringFormat format) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.FormatException {
+    public void DrawString(java.lang.String s, Font font, Brush brush, float x, float y, StringFormat format) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("DrawString", s, font == null ? null : font.getJCOInstance(), brush == null ? null : brush.getJCOInstance(), x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance(), format == null ? null : format.getJCOInstance());
+            classInstance.Invoke("DrawString", s, font == null ? null : font.getJCOInstance(), brush == null ? null : brush.getJCOInstance(), x, y, format == null ? null : format.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3657,7 +3642,7 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @param brush the argument of type {@code Brush}
      * @param points the argument of type {@code Point[]}
      * @param fillmode the argument of type {@code FillMode}
-     * @param tension the argument of type {@code Single}
+     * @param tension the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -3671,11 +3656,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.ObjectDisposedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.FillClosedCurve" target="_top">.NET documentation</a>
      */
-    public void FillClosedCurve(Brush brush, Point[] points, FillMode fillmode, Single tension) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException {
+    public void FillClosedCurve(Brush brush, Point[] points, FillMode fillmode, float tension) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("FillClosedCurve", brush == null ? null : brush.getJCOInstance(), toObjectFromArray(points), fillmode == null ? null : fillmode.getJCOInstance(), tension == null ? null : tension.getJCOInstance());
+            classInstance.Invoke("FillClosedCurve", brush == null ? null : brush.getJCOInstance(), toObjectFromArray(points), fillmode == null ? null : fillmode.getJCOInstance(), tension);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3743,7 +3728,7 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @param brush the argument of type {@code Brush}
      * @param points the argument of type {@code PointF[]}
      * @param fillmode the argument of type {@code FillMode}
-     * @param tension the argument of type {@code Single}
+     * @param tension the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -3757,11 +3742,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.ObjectDisposedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.FillClosedCurve" target="_top">.NET documentation</a>
      */
-    public void FillClosedCurve(Brush brush, PointF[] points, FillMode fillmode, Single tension) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException {
+    public void FillClosedCurve(Brush brush, PointF[] points, FillMode fillmode, float tension) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("FillClosedCurve", brush == null ? null : brush.getJCOInstance(), toObjectFromArray(points), fillmode == null ? null : fillmode.getJCOInstance(), tension == null ? null : tension.getJCOInstance());
+            classInstance.Invoke("FillClosedCurve", brush == null ? null : brush.getJCOInstance(), toObjectFromArray(points), fillmode == null ? null : fillmode.getJCOInstance(), tension);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3801,10 +3786,10 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * Invokes the .NET member FillEllipse.
      *
      * @param brush the argument of type {@code Brush}
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
-     * @param width the argument of type {@code Single}
-     * @param height the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
+     * @param width the argument of type {@code float}
+     * @param height the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -3817,11 +3802,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.FillEllipse" target="_top">.NET documentation</a>
      */
-    public void FillEllipse(Brush brush, Single x, Single y, Single width, Single height) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
+    public void FillEllipse(Brush brush, float x, float y, float width, float height) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("FillEllipse", brush == null ? null : brush.getJCOInstance(), x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance(), width == null ? null : width.getJCOInstance(), height == null ? null : height.getJCOInstance());
+            classInstance.Invoke("FillEllipse", brush == null ? null : brush.getJCOInstance(), x, y, width, height);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3942,12 +3927,12 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * Invokes the .NET member FillPie.
      *
      * @param brush the argument of type {@code Brush}
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
-     * @param width the argument of type {@code Single}
-     * @param height the argument of type {@code Single}
-     * @param startAngle the argument of type {@code Single}
-     * @param sweepAngle the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
+     * @param width the argument of type {@code float}
+     * @param height the argument of type {@code float}
+     * @param startAngle the argument of type {@code float}
+     * @param sweepAngle the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -3960,11 +3945,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.FillPie" target="_top">.NET documentation</a>
      */
-    public void FillPie(Brush brush, Single x, Single y, Single width, Single height, Single startAngle, Single sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
+    public void FillPie(Brush brush, float x, float y, float width, float height, float startAngle, float sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("FillPie", brush == null ? null : brush.getJCOInstance(), x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance(), width == null ? null : width.getJCOInstance(), height == null ? null : height.getJCOInstance(), startAngle == null ? null : startAngle.getJCOInstance(), sweepAngle == null ? null : sweepAngle.getJCOInstance());
+            classInstance.Invoke("FillPie", brush == null ? null : brush.getJCOInstance(), x, y, width, height, startAngle, sweepAngle);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3975,8 +3960,8 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      *
      * @param brush the argument of type {@code Brush}
      * @param rect the argument of type {@code Rectangle}
-     * @param startAngle the argument of type {@code Single}
-     * @param sweepAngle the argument of type {@code Single}
+     * @param startAngle the argument of type {@code float}
+     * @param sweepAngle the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -3988,11 +3973,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.FillPie" target="_top">.NET documentation</a>
      */
-    public void FillPie(Brush brush, Rectangle rect, Single startAngle, Single sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.FormatException {
+    public void FillPie(Brush brush, Rectangle rect, float startAngle, float sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("FillPie", brush == null ? null : brush.getJCOInstance(), rect == null ? null : rect.getJCOInstance(), startAngle == null ? null : startAngle.getJCOInstance(), sweepAngle == null ? null : sweepAngle.getJCOInstance());
+            classInstance.Invoke("FillPie", brush == null ? null : brush.getJCOInstance(), rect == null ? null : rect.getJCOInstance(), startAngle, sweepAngle);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4144,10 +4129,10 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * Invokes the .NET member FillRectangle.
      *
      * @param brush the argument of type {@code Brush}
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
-     * @param width the argument of type {@code Single}
-     * @param height the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
+     * @param width the argument of type {@code float}
+     * @param height the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -4160,11 +4145,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.FillRectangle" target="_top">.NET documentation</a>
      */
-    public void FillRectangle(Brush brush, Single x, Single y, Single width, Single height) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
+    public void FillRectangle(Brush brush, float x, float y, float width, float height) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("FillRectangle", brush == null ? null : brush.getJCOInstance(), x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance(), width == null ? null : width.getJCOInstance(), height == null ? null : height.getJCOInstance());
+            classInstance.Invoke("FillRectangle", brush == null ? null : brush.getJCOInstance(), x, y, width, height);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4607,7 +4592,7 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
     /**
      * Invokes the .NET member RotateTransform.
      *
-     * @param angle the argument of type {@code Single}
+     * @param angle the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -4620,11 +4605,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.RotateTransform" target="_top">.NET documentation</a>
      */
-    public void RotateTransform(Single angle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
+    public void RotateTransform(float angle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("RotateTransform", angle == null ? null : angle.getJCOInstance());
+            classInstance.Invoke("RotateTransform", angle);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4633,7 +4618,7 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
     /**
      * Invokes the .NET member RotateTransform.
      *
-     * @param angle the argument of type {@code Single}
+     * @param angle the argument of type {@code float}
      * @param order the argument of type {@code MatrixOrder}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -4649,11 +4634,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.RotateTransform" target="_top">.NET documentation</a>
      */
-    public void RotateTransform(Single angle, MatrixOrder order) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void RotateTransform(float angle, MatrixOrder order) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("RotateTransform", angle == null ? null : angle.getJCOInstance(), order == null ? null : order.getJCOInstance());
+            classInstance.Invoke("RotateTransform", angle, order == null ? null : order.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4662,8 +4647,8 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
     /**
      * Invokes the .NET member ScaleTransform.
      *
-     * @param sx the argument of type {@code Single}
-     * @param sy the argument of type {@code Single}
+     * @param sx the argument of type {@code float}
+     * @param sy the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -4676,11 +4661,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.ScaleTransform" target="_top">.NET documentation</a>
      */
-    public void ScaleTransform(Single sx, Single sy) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
+    public void ScaleTransform(float sx, float sy) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("ScaleTransform", sx == null ? null : sx.getJCOInstance(), sy == null ? null : sy.getJCOInstance());
+            classInstance.Invoke("ScaleTransform", sx, sy);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4689,8 +4674,8 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
     /**
      * Invokes the .NET member ScaleTransform.
      *
-     * @param sx the argument of type {@code Single}
-     * @param sy the argument of type {@code Single}
+     * @param sx the argument of type {@code float}
+     * @param sy the argument of type {@code float}
      * @param order the argument of type {@code MatrixOrder}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -4706,11 +4691,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.ScaleTransform" target="_top">.NET documentation</a>
      */
-    public void ScaleTransform(Single sx, Single sy, MatrixOrder order) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void ScaleTransform(float sx, float sy, MatrixOrder order) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("ScaleTransform", sx == null ? null : sx.getJCOInstance(), sy == null ? null : sy.getJCOInstance(), order == null ? null : order.getJCOInstance());
+            classInstance.Invoke("ScaleTransform", sx, sy, order == null ? null : order.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5059,8 +5044,8 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
     /**
      * Invokes the .NET member TranslateClip.
      *
-     * @param dx the argument of type {@code Single}
-     * @param dy the argument of type {@code Single}
+     * @param dx the argument of type {@code float}
+     * @param dy the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -5075,11 +5060,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.TranslateClip" target="_top">.NET documentation</a>
      */
-    public void TranslateClip(Single dx, Single dy) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void TranslateClip(float dx, float dy) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("TranslateClip", dx == null ? null : dx.getJCOInstance(), dy == null ? null : dy.getJCOInstance());
+            classInstance.Invoke("TranslateClip", dx, dy);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5088,8 +5073,8 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
     /**
      * Invokes the .NET member TranslateTransform.
      *
-     * @param dx the argument of type {@code Single}
-     * @param dy the argument of type {@code Single}
+     * @param dx the argument of type {@code float}
+     * @param dy the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -5102,11 +5087,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.TranslateTransform" target="_top">.NET documentation</a>
      */
-    public void TranslateTransform(Single dx, Single dy) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
+    public void TranslateTransform(float dx, float dy) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("TranslateTransform", dx == null ? null : dx.getJCOInstance(), dy == null ? null : dy.getJCOInstance());
+            classInstance.Invoke("TranslateTransform", dx, dy);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5115,8 +5100,8 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
     /**
      * Invokes the .NET member TranslateTransform.
      *
-     * @param dx the argument of type {@code Single}
-     * @param dy the argument of type {@code Single}
+     * @param dx the argument of type {@code float}
+     * @param dy the argument of type {@code float}
      * @param order the argument of type {@code MatrixOrder}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -5132,11 +5117,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.TranslateTransform" target="_top">.NET documentation</a>
      */
-    public void TranslateTransform(Single dx, Single dy, MatrixOrder order) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void TranslateTransform(float dx, float dy, MatrixOrder order) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("TranslateTransform", dx == null ? null : dx.getJCOInstance(), dy == null ? null : dy.getJCOInstance(), order == null ? null : order.getJCOInstance());
+            classInstance.Invoke("TranslateTransform", dx, dy, order == null ? null : order.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5327,16 +5312,41 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.DpiX" target="_top">.NET documentation</a>
      */
-    public Single getDpiX() throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public float getDpiX() throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectDpiX = null;
         try {
             retObjectDpiX = classInstance.Get("DpiX");
-            JCObject val = (JCObject)retObjectDpiX;
-            return new Single(val);
+            return (float)retObjectDpiX;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDpiX != null ? retObjectDpiX.getClass() : "null"), cce);
+            boolean reportDpiXError = true;
+            java.lang.String retObjectDpiX_ToString = retObjectDpiX == null ? "null" : retObjectDpiX.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectDpiX != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectDpiXClass = retObjectDpiX.getClass();
+                    // java.lang.reflect.Method retObjectDpiXMethod = retObjectDpiXClass.getMethod("floatValue");
+                    // return (float)retObjectDpiXMethod.invoke(retObjectDpiX);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectDpiXNumber = java.text.NumberFormat.getInstance().parse(retObjectDpiX_ToString);
+                    return retObjectDpiXNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportDpiXError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectDpiX != null ? retObjectDpiX.getClass() : "null", retObjectDpiX_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportDpiXError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5360,16 +5370,41 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.DpiY" target="_top">.NET documentation</a>
      */
-    public Single getDpiY() throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public float getDpiY() throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectDpiY = null;
         try {
             retObjectDpiY = classInstance.Get("DpiY");
-            JCObject val = (JCObject)retObjectDpiY;
-            return new Single(val);
+            return (float)retObjectDpiY;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDpiY != null ? retObjectDpiY.getClass() : "null"), cce);
+            boolean reportDpiYError = true;
+            java.lang.String retObjectDpiY_ToString = retObjectDpiY == null ? "null" : retObjectDpiY.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectDpiY != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectDpiYClass = retObjectDpiY.getClass();
+                    // java.lang.reflect.Method retObjectDpiYMethod = retObjectDpiYClass.getMethod("floatValue");
+                    // return (float)retObjectDpiYMethod.invoke(retObjectDpiY);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectDpiYNumber = java.text.NumberFormat.getInstance().parse(retObjectDpiY_ToString);
+                    return retObjectDpiYNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportDpiYError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectDpiY != null ? retObjectDpiY.getClass() : "null", retObjectDpiY_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportDpiYError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5393,16 +5428,41 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.PageScale" target="_top">.NET documentation</a>
      */
-    public Single getPageScale() throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public float getPageScale() throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectPageScale = null;
         try {
             retObjectPageScale = classInstance.Get("PageScale");
-            JCObject val = (JCObject)retObjectPageScale;
-            return new Single(val);
+            return (float)retObjectPageScale;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPageScale != null ? retObjectPageScale.getClass() : "null"), cce);
+            boolean reportPageScaleError = true;
+            java.lang.String retObjectPageScale_ToString = retObjectPageScale == null ? "null" : retObjectPageScale.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectPageScale != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectPageScaleClass = retObjectPageScale.getClass();
+                    // java.lang.reflect.Method retObjectPageScaleMethod = retObjectPageScaleClass.getMethod("floatValue");
+                    // return (float)retObjectPageScaleMethod.invoke(retObjectPageScale);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectPageScaleNumber = java.text.NumberFormat.getInstance().parse(retObjectPageScale_ToString);
+                    return retObjectPageScaleNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportPageScaleError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectPageScale != null ? retObjectPageScale.getClass() : "null", retObjectPageScale_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportPageScaleError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5426,11 +5486,11 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Graphics.PageScale" target="_top">.NET documentation</a>
      */
-    public void setPageScale(Single PageScale) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void setPageScale(float PageScale) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Set("PageScale", PageScale == null ? null : PageScale.getJCOInstance());
+            classInstance.Set("PageScale", PageScale);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5460,10 +5520,9 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
         java.lang.Object retObjectCompositingMode = null;
         try {
             retObjectCompositingMode = classInstance.Get("CompositingMode");
-            JCObject val = (JCObject)retObjectCompositingMode;
-            return new CompositingMode(val);
+            return new CompositingMode(retObjectCompositingMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompositingMode != null ? retObjectCompositingMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompositingMode != null ? retObjectCompositingMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5525,10 +5584,9 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
         java.lang.Object retObjectCompositingQuality = null;
         try {
             retObjectCompositingQuality = classInstance.Get("CompositingQuality");
-            JCObject val = (JCObject)retObjectCompositingQuality;
-            return new CompositingQuality(val);
+            return new CompositingQuality(retObjectCompositingQuality);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompositingQuality != null ? retObjectCompositingQuality.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompositingQuality != null ? retObjectCompositingQuality.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5590,10 +5648,9 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
         java.lang.Object retObjectInterpolationMode = null;
         try {
             retObjectInterpolationMode = classInstance.Get("InterpolationMode");
-            JCObject val = (JCObject)retObjectInterpolationMode;
-            return new InterpolationMode(val);
+            return new InterpolationMode(retObjectInterpolationMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInterpolationMode != null ? retObjectInterpolationMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInterpolationMode != null ? retObjectInterpolationMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5653,10 +5710,9 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
         java.lang.Object retObjectTransform = null;
         try {
             retObjectTransform = classInstance.Get("Transform");
-            JCObject val = (JCObject)retObjectTransform;
-            return new Matrix(val);
+            return new Matrix(retObjectTransform);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5714,10 +5770,9 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
         java.lang.Object retObjectPixelOffsetMode = null;
         try {
             retObjectPixelOffsetMode = classInstance.Get("PixelOffsetMode");
-            JCObject val = (JCObject)retObjectPixelOffsetMode;
-            return new PixelOffsetMode(val);
+            return new PixelOffsetMode(retObjectPixelOffsetMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPixelOffsetMode != null ? retObjectPixelOffsetMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPixelOffsetMode != null ? retObjectPixelOffsetMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5779,10 +5834,9 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
         java.lang.Object retObjectSmoothingMode = null;
         try {
             retObjectSmoothingMode = classInstance.Get("SmoothingMode");
-            JCObject val = (JCObject)retObjectSmoothingMode;
-            return new SmoothingMode(val);
+            return new SmoothingMode(retObjectSmoothingMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSmoothingMode != null ? retObjectSmoothingMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSmoothingMode != null ? retObjectSmoothingMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5844,10 +5898,9 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
         java.lang.Object retObjectPageUnit = null;
         try {
             retObjectPageUnit = classInstance.Get("PageUnit");
-            JCObject val = (JCObject)retObjectPageUnit;
-            return new GraphicsUnit(val);
+            return new GraphicsUnit(retObjectPageUnit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPageUnit != null ? retObjectPageUnit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPageUnit != null ? retObjectPageUnit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5909,10 +5962,9 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
         java.lang.Object retObjectRenderingOrigin = null;
         try {
             retObjectRenderingOrigin = classInstance.Get("RenderingOrigin");
-            JCObject val = (JCObject)retObjectRenderingOrigin;
-            return new Point(val);
+            return new Point(retObjectRenderingOrigin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRenderingOrigin != null ? retObjectRenderingOrigin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRenderingOrigin != null ? retObjectRenderingOrigin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5970,10 +6022,9 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
         java.lang.Object retObjectClipBounds = null;
         try {
             retObjectClipBounds = classInstance.Get("ClipBounds");
-            JCObject val = (JCObject)retObjectClipBounds;
-            return new RectangleF(val);
+            return new RectangleF(retObjectClipBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClipBounds != null ? retObjectClipBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClipBounds != null ? retObjectClipBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -6009,10 +6060,9 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
         java.lang.Object retObjectVisibleClipBounds = null;
         try {
             retObjectVisibleClipBounds = classInstance.Get("VisibleClipBounds");
-            JCObject val = (JCObject)retObjectVisibleClipBounds;
-            return new RectangleF(val);
+            return new RectangleF(retObjectVisibleClipBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVisibleClipBounds != null ? retObjectVisibleClipBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVisibleClipBounds != null ? retObjectVisibleClipBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -6040,10 +6090,9 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
         java.lang.Object retObjectClip = null;
         try {
             retObjectClip = classInstance.Get("Clip");
-            JCObject val = (JCObject)retObjectClip;
-            return new Region(val);
+            return new Region(retObjectClip);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClip != null ? retObjectClip.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClip != null ? retObjectClip.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -6099,10 +6148,9 @@ public class Graphics extends system.MarshalByRefObject implements AutoCloseable
         java.lang.Object retObjectTextRenderingHint = null;
         try {
             retObjectTextRenderingHint = classInstance.Get("TextRenderingHint");
-            JCObject val = (JCObject)retObjectTextRenderingHint;
-            return new TextRenderingHint(val);
+            return new TextRenderingHint(retObjectTextRenderingHint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextRenderingHint != null ? retObjectTextRenderingHint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextRenderingHint != null ? retObjectTextRenderingHint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

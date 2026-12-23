@@ -193,10 +193,9 @@ public class ToolboxComponentsCreatingEventArgs extends system.EventArgs  {
         java.lang.Object retObjectDesignerHost = null;
         try {
             retObjectDesignerHost = classInstance.Get("DesignerHost");
-            JCObject val = (JCObject)retObjectDesignerHost;
-            return new IDesignerHostImplementation(val);
+            return new IDesignerHostImplementation(retObjectDesignerHost);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesignerHost != null ? retObjectDesignerHost.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesignerHost != null ? retObjectDesignerHost.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

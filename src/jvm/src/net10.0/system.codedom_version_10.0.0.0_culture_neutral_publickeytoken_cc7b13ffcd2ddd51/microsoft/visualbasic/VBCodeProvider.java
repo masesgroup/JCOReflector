@@ -219,10 +219,9 @@ public class VBCodeProvider extends system.codedom.compiler.CodeDomProvider  {
         java.lang.Object retObjectCreateCompiler = null;
         try {
             retObjectCreateCompiler = classInstance.Invoke("CreateCompiler");
-            JCObject objCreateCompiler = (JCObject)retObjectCreateCompiler;
-            return new ICodeCompilerImplementation(objCreateCompiler);
+            return new ICodeCompilerImplementation(retObjectCreateCompiler);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateCompiler != null ? retObjectCreateCompiler.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateCompiler != null ? retObjectCreateCompiler.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -241,10 +240,9 @@ public class VBCodeProvider extends system.codedom.compiler.CodeDomProvider  {
         java.lang.Object retObjectCreateGenerator = null;
         try {
             retObjectCreateGenerator = classInstance.Invoke("CreateGenerator");
-            JCObject objCreateGenerator = (JCObject)retObjectCreateGenerator;
-            return new ICodeGeneratorImplementation(objCreateGenerator);
+            return new ICodeGeneratorImplementation(retObjectCreateGenerator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateGenerator != null ? retObjectCreateGenerator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateGenerator != null ? retObjectCreateGenerator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -271,10 +269,9 @@ public class VBCodeProvider extends system.codedom.compiler.CodeDomProvider  {
         java.lang.Object retObjectGetConverter = null;
         try {
             retObjectGetConverter = classInstance.Invoke("GetConverter", type == null ? null : type.getJCOInstance());
-            JCObject objGetConverter = (JCObject)retObjectGetConverter;
-            return new TypeConverter(objGetConverter);
+            return new TypeConverter(retObjectGetConverter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetConverter != null ? retObjectGetConverter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetConverter != null ? retObjectGetConverter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

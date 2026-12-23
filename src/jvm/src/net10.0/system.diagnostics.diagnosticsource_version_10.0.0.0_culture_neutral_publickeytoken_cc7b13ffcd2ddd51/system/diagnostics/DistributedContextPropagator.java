@@ -173,10 +173,9 @@ public class DistributedContextPropagator extends NetObject  {
         java.lang.Object retObjectCreateDefaultPropagator = null;
         try {
             retObjectCreateDefaultPropagator = classType.Invoke("CreateDefaultPropagator");
-            JCObject objCreateDefaultPropagator = (JCObject)retObjectCreateDefaultPropagator;
-            return new DistributedContextPropagator(objCreateDefaultPropagator);
+            return new DistributedContextPropagator(retObjectCreateDefaultPropagator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDefaultPropagator != null ? retObjectCreateDefaultPropagator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDefaultPropagator != null ? retObjectCreateDefaultPropagator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -195,10 +194,9 @@ public class DistributedContextPropagator extends NetObject  {
         java.lang.Object retObjectCreateNoOutputPropagator = null;
         try {
             retObjectCreateNoOutputPropagator = classType.Invoke("CreateNoOutputPropagator");
-            JCObject objCreateNoOutputPropagator = (JCObject)retObjectCreateNoOutputPropagator;
-            return new DistributedContextPropagator(objCreateNoOutputPropagator);
+            return new DistributedContextPropagator(retObjectCreateNoOutputPropagator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateNoOutputPropagator != null ? retObjectCreateNoOutputPropagator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateNoOutputPropagator != null ? retObjectCreateNoOutputPropagator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -217,10 +215,9 @@ public class DistributedContextPropagator extends NetObject  {
         java.lang.Object retObjectCreatePassThroughPropagator = null;
         try {
             retObjectCreatePassThroughPropagator = classType.Invoke("CreatePassThroughPropagator");
-            JCObject objCreatePassThroughPropagator = (JCObject)retObjectCreatePassThroughPropagator;
-            return new DistributedContextPropagator(objCreatePassThroughPropagator);
+            return new DistributedContextPropagator(retObjectCreatePassThroughPropagator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreatePassThroughPropagator != null ? retObjectCreatePassThroughPropagator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreatePassThroughPropagator != null ? retObjectCreatePassThroughPropagator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -239,10 +236,9 @@ public class DistributedContextPropagator extends NetObject  {
         java.lang.Object retObjectCreatePreW3CPropagator = null;
         try {
             retObjectCreatePreW3CPropagator = classType.Invoke("CreatePreW3CPropagator");
-            JCObject objCreatePreW3CPropagator = (JCObject)retObjectCreatePreW3CPropagator;
-            return new DistributedContextPropagator(objCreatePreW3CPropagator);
+            return new DistributedContextPropagator(retObjectCreatePreW3CPropagator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreatePreW3CPropagator != null ? retObjectCreatePreW3CPropagator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreatePreW3CPropagator != null ? retObjectCreatePreW3CPropagator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -261,10 +257,9 @@ public class DistributedContextPropagator extends NetObject  {
         java.lang.Object retObjectCreateW3CPropagator = null;
         try {
             retObjectCreateW3CPropagator = classType.Invoke("CreateW3CPropagator");
-            JCObject objCreateW3CPropagator = (JCObject)retObjectCreateW3CPropagator;
-            return new DistributedContextPropagator(objCreateW3CPropagator);
+            return new DistributedContextPropagator(retObjectCreateW3CPropagator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateW3CPropagator != null ? retObjectCreateW3CPropagator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateW3CPropagator != null ? retObjectCreateW3CPropagator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -287,10 +282,9 @@ public class DistributedContextPropagator extends NetObject  {
         java.lang.Object retObjectFields = null;
         try {
             retObjectFields = classInstance.Get("Fields");
-            JCObject val = (JCObject)retObjectFields;
-            return new IReadOnlyCollection_1Implementation(val);
+            return new IReadOnlyCollection_1Implementation(retObjectFields);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFields != null ? retObjectFields.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFields != null ? retObjectFields.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -309,10 +303,9 @@ public class DistributedContextPropagator extends NetObject  {
         java.lang.Object retObjectCurrent = null;
         try {
             retObjectCurrent = classType.Get("Current");
-            JCObject val = (JCObject)retObjectCurrent;
-            return new DistributedContextPropagator(val);
+            return new DistributedContextPropagator(retObjectCurrent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrent != null ? retObjectCurrent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrent != null ? retObjectCurrent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

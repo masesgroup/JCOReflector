@@ -372,10 +372,9 @@ public class XpsDocument extends system.windows.xps.packaging.XpsPartBase implem
         java.lang.Object retObjectGetFixedDocumentSequence = null;
         try {
             retObjectGetFixedDocumentSequence = classInstance.Invoke("GetFixedDocumentSequence");
-            JCObject objGetFixedDocumentSequence = (JCObject)retObjectGetFixedDocumentSequence;
-            return new FixedDocumentSequence(objGetFixedDocumentSequence);
+            return new FixedDocumentSequence(retObjectGetFixedDocumentSequence);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFixedDocumentSequence != null ? retObjectGetFixedDocumentSequence.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFixedDocumentSequence != null ? retObjectGetFixedDocumentSequence.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -415,10 +414,9 @@ public class XpsDocument extends system.windows.xps.packaging.XpsPartBase implem
         java.lang.Object retObjectAddFixedDocumentSequence = null;
         try {
             retObjectAddFixedDocumentSequence = classInstance.Invoke("AddFixedDocumentSequence");
-            JCObject objAddFixedDocumentSequence = (JCObject)retObjectAddFixedDocumentSequence;
-            return new IXpsFixedDocumentSequenceWriterImplementation(objAddFixedDocumentSequence);
+            return new IXpsFixedDocumentSequenceWriterImplementation(retObjectAddFixedDocumentSequence);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddFixedDocumentSequence != null ? retObjectAddFixedDocumentSequence.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddFixedDocumentSequence != null ? retObjectAddFixedDocumentSequence.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -463,10 +461,9 @@ public class XpsDocument extends system.windows.xps.packaging.XpsPartBase implem
         java.lang.Object retObjectSignDigitally = null;
         try {
             retObjectSignDigitally = classInstance.Invoke("SignDigitally", certificate == null ? null : certificate.getJCOInstance(), embedCertificate, restrictions == null ? null : restrictions.getJCOInstance(), id == null ? null : id.getJCOInstance(), testIsSignable);
-            JCObject objSignDigitally = (JCObject)retObjectSignDigitally;
-            return new XpsDigitalSignature(objSignDigitally);
+            return new XpsDigitalSignature(retObjectSignDigitally);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSignDigitally != null ? retObjectSignDigitally.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSignDigitally != null ? retObjectSignDigitally.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -510,10 +507,9 @@ public class XpsDocument extends system.windows.xps.packaging.XpsPartBase implem
         java.lang.Object retObjectSignDigitally = null;
         try {
             retObjectSignDigitally = classInstance.Invoke("SignDigitally", certificate == null ? null : certificate.getJCOInstance(), embedCertificate, restrictions == null ? null : restrictions.getJCOInstance(), id == null ? null : id.getJCOInstance());
-            JCObject objSignDigitally = (JCObject)retObjectSignDigitally;
-            return new XpsDigitalSignature(objSignDigitally);
+            return new XpsDigitalSignature(retObjectSignDigitally);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSignDigitally != null ? retObjectSignDigitally.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSignDigitally != null ? retObjectSignDigitally.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -555,10 +551,9 @@ public class XpsDocument extends system.windows.xps.packaging.XpsPartBase implem
         java.lang.Object retObjectSignDigitally = null;
         try {
             retObjectSignDigitally = classInstance.Invoke("SignDigitally", certificate == null ? null : certificate.getJCOInstance(), embedCertificate, restrictions == null ? null : restrictions.getJCOInstance());
-            JCObject objSignDigitally = (JCObject)retObjectSignDigitally;
-            return new XpsDigitalSignature(objSignDigitally);
+            return new XpsDigitalSignature(retObjectSignDigitally);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSignDigitally != null ? retObjectSignDigitally.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSignDigitally != null ? retObjectSignDigitally.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -595,10 +590,9 @@ public class XpsDocument extends system.windows.xps.packaging.XpsPartBase implem
         java.lang.Object retObjectAddThumbnail = null;
         try {
             retObjectAddThumbnail = classInstance.Invoke("AddThumbnail", imageType == null ? null : imageType.getJCOInstance());
-            JCObject objAddThumbnail = (JCObject)retObjectAddThumbnail;
-            return new XpsThumbnail(objAddThumbnail);
+            return new XpsThumbnail(retObjectAddThumbnail);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddThumbnail != null ? retObjectAddThumbnail.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddThumbnail != null ? retObjectAddThumbnail.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -627,10 +621,9 @@ public class XpsDocument extends system.windows.xps.packaging.XpsPartBase implem
         java.lang.Object retObjectCreateXpsDocumentWriter = null;
         try {
             retObjectCreateXpsDocumentWriter = classType.Invoke("CreateXpsDocumentWriter", xpsDocument == null ? null : xpsDocument.getJCOInstance());
-            JCObject objCreateXpsDocumentWriter = (JCObject)retObjectCreateXpsDocumentWriter;
-            return new XpsDocumentWriter(objCreateXpsDocumentWriter);
+            return new XpsDocumentWriter(retObjectCreateXpsDocumentWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateXpsDocumentWriter != null ? retObjectCreateXpsDocumentWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateXpsDocumentWriter != null ? retObjectCreateXpsDocumentWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -860,10 +853,9 @@ public class XpsDocument extends system.windows.xps.packaging.XpsPartBase implem
         java.lang.Object retObjectSignatures = null;
         try {
             retObjectSignatures = classInstance.Get("Signatures");
-            JCObject val = (JCObject)retObjectSignatures;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectSignatures);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSignatures != null ? retObjectSignatures.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSignatures != null ? retObjectSignatures.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -896,10 +888,9 @@ public class XpsDocument extends system.windows.xps.packaging.XpsPartBase implem
         java.lang.Object retObjectCoreDocumentProperties = null;
         try {
             retObjectCoreDocumentProperties = classInstance.Get("CoreDocumentProperties");
-            JCObject val = (JCObject)retObjectCoreDocumentProperties;
-            return new PackageProperties(val);
+            return new PackageProperties(retObjectCoreDocumentProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCoreDocumentProperties != null ? retObjectCoreDocumentProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCoreDocumentProperties != null ? retObjectCoreDocumentProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -934,10 +925,9 @@ public class XpsDocument extends system.windows.xps.packaging.XpsPartBase implem
         java.lang.Object retObjectFixedDocumentSequenceReader = null;
         try {
             retObjectFixedDocumentSequenceReader = classInstance.Get("FixedDocumentSequenceReader");
-            JCObject val = (JCObject)retObjectFixedDocumentSequenceReader;
-            return new IXpsFixedDocumentSequenceReaderImplementation(val);
+            return new IXpsFixedDocumentSequenceReaderImplementation(retObjectFixedDocumentSequenceReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFixedDocumentSequenceReader != null ? retObjectFixedDocumentSequenceReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFixedDocumentSequenceReader != null ? retObjectFixedDocumentSequenceReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -971,10 +961,9 @@ public class XpsDocument extends system.windows.xps.packaging.XpsPartBase implem
         java.lang.Object retObjectThumbnail = null;
         try {
             retObjectThumbnail = classInstance.Get("Thumbnail");
-            JCObject val = (JCObject)retObjectThumbnail;
-            return new XpsThumbnail(val);
+            return new XpsThumbnail(retObjectThumbnail);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectThumbnail != null ? retObjectThumbnail.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThumbnail != null ? retObjectThumbnail.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

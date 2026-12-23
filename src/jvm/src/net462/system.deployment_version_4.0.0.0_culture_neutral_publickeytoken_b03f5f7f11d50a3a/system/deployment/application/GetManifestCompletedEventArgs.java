@@ -220,10 +220,9 @@ public class GetManifestCompletedEventArgs extends system.componentmodel.AsyncCo
         java.lang.Object retObjectActivationContext = null;
         try {
             retObjectActivationContext = classInstance.Get("ActivationContext");
-            JCObject val = (JCObject)retObjectActivationContext;
-            return new ActivationContext(val);
+            return new ActivationContext(retObjectActivationContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivationContext != null ? retObjectActivationContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivationContext != null ? retObjectActivationContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -252,10 +251,9 @@ public class GetManifestCompletedEventArgs extends system.componentmodel.AsyncCo
         java.lang.Object retObjectApplicationIdentity = null;
         try {
             retObjectApplicationIdentity = classInstance.Get("ApplicationIdentity");
-            JCObject val = (JCObject)retObjectApplicationIdentity;
-            return new ApplicationIdentity(val);
+            return new ApplicationIdentity(retObjectApplicationIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectApplicationIdentity != null ? retObjectApplicationIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectApplicationIdentity != null ? retObjectApplicationIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -367,10 +365,9 @@ public class GetManifestCompletedEventArgs extends system.componentmodel.AsyncCo
         java.lang.Object retObjectSupportUri = null;
         try {
             retObjectSupportUri = classInstance.Get("SupportUri");
-            JCObject val = (JCObject)retObjectSupportUri;
-            return new Uri(val);
+            return new Uri(retObjectSupportUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSupportUri != null ? retObjectSupportUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSupportUri != null ? retObjectSupportUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -399,10 +396,9 @@ public class GetManifestCompletedEventArgs extends system.componentmodel.AsyncCo
         java.lang.Object retObjectVersion = null;
         try {
             retObjectVersion = classInstance.Get("Version");
-            JCObject val = (JCObject)retObjectVersion;
-            return new Version(val);
+            return new Version(retObjectVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVersion != null ? retObjectVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVersion != null ? retObjectVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -436,10 +432,9 @@ public class GetManifestCompletedEventArgs extends system.componentmodel.AsyncCo
         java.lang.Object retObjectApplicationManifest = null;
         try {
             retObjectApplicationManifest = classInstance.Get("ApplicationManifest");
-            JCObject val = (JCObject)retObjectApplicationManifest;
-            return new XmlReader(val);
+            return new XmlReader(retObjectApplicationManifest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectApplicationManifest != null ? retObjectApplicationManifest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectApplicationManifest != null ? retObjectApplicationManifest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -473,10 +468,9 @@ public class GetManifestCompletedEventArgs extends system.componentmodel.AsyncCo
         java.lang.Object retObjectDeploymentManifest = null;
         try {
             retObjectDeploymentManifest = classInstance.Get("DeploymentManifest");
-            JCObject val = (JCObject)retObjectDeploymentManifest;
-            return new XmlReader(val);
+            return new XmlReader(retObjectDeploymentManifest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeploymentManifest != null ? retObjectDeploymentManifest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeploymentManifest != null ? retObjectDeploymentManifest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

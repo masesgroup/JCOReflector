@@ -448,10 +448,9 @@ public class StringPrototype extends microsoft.jscript.StringObject  {
         java.lang.Object retObjectsplit = null;
         try {
             retObjectsplit = classType.Invoke("split", thisob == null ? null : thisob.getJCOInstance(), engine == null ? null : engine.getJCOInstance(), separator == null ? null : separator.getJCOInstance(), limit == null ? null : limit.getJCOInstance());
-            JCObject objsplit = (JCObject)retObjectsplit;
-            return new ArrayObject(objsplit);
+            return new ArrayObject(retObjectsplit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectsplit != null ? retObjectsplit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectsplit != null ? retObjectsplit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -486,10 +485,9 @@ public class StringPrototype extends microsoft.jscript.StringObject  {
         java.lang.Object retObjectcharCodeAt = null;
         try {
             retObjectcharCodeAt = classType.Invoke("charCodeAt", thisob == null ? null : thisob.getJCOInstance(), pos);
-            JCObject objcharCodeAt = (JCObject)retObjectcharCodeAt;
-            return new NetObject(objcharCodeAt);
+            return new NetObject(retObjectcharCodeAt);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectcharCodeAt != null ? retObjectcharCodeAt.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectcharCodeAt != null ? retObjectcharCodeAt.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -527,10 +525,9 @@ public class StringPrototype extends microsoft.jscript.StringObject  {
         java.lang.Object retObjectmatch = null;
         try {
             retObjectmatch = classType.Invoke("match", thisob == null ? null : thisob.getJCOInstance(), engine == null ? null : engine.getJCOInstance(), regExp == null ? null : regExp.getJCOInstance());
-            JCObject objmatch = (JCObject)retObjectmatch;
-            return new NetObject(objmatch);
+            return new NetObject(retObjectmatch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectmatch != null ? retObjectmatch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectmatch != null ? retObjectmatch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -551,10 +548,9 @@ public class StringPrototype extends microsoft.jscript.StringObject  {
         java.lang.Object retObjectvalueOf = null;
         try {
             retObjectvalueOf = classType.Invoke("valueOf", thisob == null ? null : thisob.getJCOInstance());
-            JCObject objvalueOf = (JCObject)retObjectvalueOf;
-            return new NetObject(objvalueOf);
+            return new NetObject(retObjectvalueOf);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectvalueOf != null ? retObjectvalueOf.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectvalueOf != null ? retObjectvalueOf.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1426,10 +1422,9 @@ public class StringPrototype extends microsoft.jscript.StringObject  {
         java.lang.Object retObjectconstructor = null;
         try {
             retObjectconstructor = classType.Get("constructor");
-            JCObject val = (JCObject)retObjectconstructor;
-            return new StringConstructor(val);
+            return new StringConstructor(retObjectconstructor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectconstructor != null ? retObjectconstructor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectconstructor != null ? retObjectconstructor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

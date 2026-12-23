@@ -306,10 +306,9 @@ public class ErrorResponseException extends system.directoryservices.protocols.D
         java.lang.Object retObjectResponse = null;
         try {
             retObjectResponse = classInstance.Get("Response");
-            JCObject val = (JCObject)retObjectResponse;
-            return new DsmlErrorResponse(val);
+            return new DsmlErrorResponse(retObjectResponse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResponse != null ? retObjectResponse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResponse != null ? retObjectResponse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

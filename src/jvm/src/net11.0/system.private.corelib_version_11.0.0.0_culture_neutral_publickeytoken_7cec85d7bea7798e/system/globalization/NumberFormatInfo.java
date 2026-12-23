@@ -194,10 +194,9 @@ public class NumberFormatInfo extends NetObject  {
         java.lang.Object retObjectGetInstance = null;
         try {
             retObjectGetInstance = classType.Invoke("GetInstance", formatProvider == null ? null : formatProvider.getJCOInstance());
-            JCObject objGetInstance = (JCObject)retObjectGetInstance;
-            return new NumberFormatInfo(objGetInstance);
+            return new NumberFormatInfo(retObjectGetInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetInstance != null ? retObjectGetInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetInstance != null ? retObjectGetInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -224,10 +223,9 @@ public class NumberFormatInfo extends NetObject  {
         java.lang.Object retObjectReadOnly = null;
         try {
             retObjectReadOnly = classType.Invoke("ReadOnly", nfi == null ? null : nfi.getJCOInstance());
-            JCObject objReadOnly = (JCObject)retObjectReadOnly;
-            return new NumberFormatInfo(objReadOnly);
+            return new NumberFormatInfo(retObjectReadOnly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadOnly != null ? retObjectReadOnly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadOnly != null ? retObjectReadOnly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -251,10 +249,9 @@ public class NumberFormatInfo extends NetObject  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -274,10 +271,9 @@ public class NumberFormatInfo extends NetObject  {
         java.lang.Object retObjectGetFormat = null;
         try {
             retObjectGetFormat = classInstance.Invoke("GetFormat", formatType == null ? null : formatType.getJCOInstance());
-            JCObject objGetFormat = (JCObject)retObjectGetFormat;
-            return new NetObject(objGetFormat);
+            return new NetObject(retObjectGetFormat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFormat != null ? retObjectGetFormat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFormat != null ? retObjectGetFormat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1076,10 +1072,9 @@ public class NumberFormatInfo extends NetObject  {
         java.lang.Object retObjectDigitSubstitution = null;
         try {
             retObjectDigitSubstitution = classInstance.Get("DigitSubstitution");
-            JCObject val = (JCObject)retObjectDigitSubstitution;
-            return new DigitShapes(val);
+            return new DigitShapes(retObjectDigitSubstitution);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDigitSubstitution != null ? retObjectDigitSubstitution.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDigitSubstitution != null ? retObjectDigitSubstitution.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1135,10 +1130,9 @@ public class NumberFormatInfo extends NetObject  {
         java.lang.Object retObjectCurrentInfo = null;
         try {
             retObjectCurrentInfo = classType.Get("CurrentInfo");
-            JCObject val = (JCObject)retObjectCurrentInfo;
-            return new NumberFormatInfo(val);
+            return new NumberFormatInfo(retObjectCurrentInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentInfo != null ? retObjectCurrentInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentInfo != null ? retObjectCurrentInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1166,10 +1160,9 @@ public class NumberFormatInfo extends NetObject  {
         java.lang.Object retObjectInvariantInfo = null;
         try {
             retObjectInvariantInfo = classType.Get("InvariantInfo");
-            JCObject val = (JCObject)retObjectInvariantInfo;
-            return new NumberFormatInfo(val);
+            return new NumberFormatInfo(retObjectInvariantInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvariantInfo != null ? retObjectInvariantInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvariantInfo != null ? retObjectInvariantInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

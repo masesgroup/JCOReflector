@@ -359,10 +359,9 @@ public class ToolStripStatusLabel extends system.windows.forms.ToolStripLabel  {
         java.lang.Object retObjectGetPreferredSize = null;
         try {
             retObjectGetPreferredSize = classInstance.Invoke("GetPreferredSize", constrainingSize == null ? null : constrainingSize.getJCOInstance());
-            JCObject objGetPreferredSize = (JCObject)retObjectGetPreferredSize;
-            return new Size(objGetPreferredSize);
+            return new Size(retObjectGetPreferredSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPreferredSize != null ? retObjectGetPreferredSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPreferredSize != null ? retObjectGetPreferredSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -423,10 +422,9 @@ public class ToolStripStatusLabel extends system.windows.forms.ToolStripLabel  {
         java.lang.Object retObjectLiveSetting = null;
         try {
             retObjectLiveSetting = classInstance.Get("LiveSetting");
-            JCObject val = (JCObject)retObjectLiveSetting;
-            return new AutomationLiveSetting(val);
+            return new AutomationLiveSetting(retObjectLiveSetting);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLiveSetting != null ? retObjectLiveSetting.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLiveSetting != null ? retObjectLiveSetting.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -477,10 +475,9 @@ public class ToolStripStatusLabel extends system.windows.forms.ToolStripLabel  {
         java.lang.Object retObjectBorderStyle = null;
         try {
             retObjectBorderStyle = classInstance.Get("BorderStyle");
-            JCObject val = (JCObject)retObjectBorderStyle;
-            return new Border3DStyle(val);
+            return new Border3DStyle(retObjectBorderStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBorderStyle != null ? retObjectBorderStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBorderStyle != null ? retObjectBorderStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -535,10 +532,9 @@ public class ToolStripStatusLabel extends system.windows.forms.ToolStripLabel  {
         java.lang.Object retObjectAlignment = null;
         try {
             retObjectAlignment = classInstance.Get("Alignment");
-            JCObject val = (JCObject)retObjectAlignment;
-            return new ToolStripItemAlignment(val);
+            return new ToolStripItemAlignment(retObjectAlignment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAlignment != null ? retObjectAlignment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAlignment != null ? retObjectAlignment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -590,10 +586,9 @@ public class ToolStripStatusLabel extends system.windows.forms.ToolStripLabel  {
         java.lang.Object retObjectBorderSides = null;
         try {
             retObjectBorderSides = classInstance.Get("BorderSides");
-            JCObject val = (JCObject)retObjectBorderSides;
-            return new ToolStripStatusLabelBorderSides(val);
+            return new ToolStripStatusLabelBorderSides(retObjectBorderSides);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBorderSides != null ? retObjectBorderSides.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBorderSides != null ? retObjectBorderSides.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

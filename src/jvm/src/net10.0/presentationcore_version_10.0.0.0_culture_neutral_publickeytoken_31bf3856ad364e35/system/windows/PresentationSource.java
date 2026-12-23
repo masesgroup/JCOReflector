@@ -183,10 +183,9 @@ public class PresentationSource extends system.windows.threading.DispatcherObjec
         java.lang.Object retObjectFromDependencyObject = null;
         try {
             retObjectFromDependencyObject = classType.Invoke("FromDependencyObject", dependencyObject == null ? null : dependencyObject.getJCOInstance());
-            JCObject objFromDependencyObject = (JCObject)retObjectFromDependencyObject;
-            return new PresentationSource(objFromDependencyObject);
+            return new PresentationSource(retObjectFromDependencyObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromDependencyObject != null ? retObjectFromDependencyObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromDependencyObject != null ? retObjectFromDependencyObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -212,10 +211,9 @@ public class PresentationSource extends system.windows.threading.DispatcherObjec
         java.lang.Object retObjectFromVisual = null;
         try {
             retObjectFromVisual = classType.Invoke("FromVisual", visual == null ? null : visual.getJCOInstance());
-            JCObject objFromVisual = (JCObject)retObjectFromVisual;
-            return new PresentationSource(objFromVisual);
+            return new PresentationSource(retObjectFromVisual);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromVisual != null ? retObjectFromVisual.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromVisual != null ? retObjectFromVisual.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -320,10 +318,9 @@ public class PresentationSource extends system.windows.threading.DispatcherObjec
         java.lang.Object retObjectCurrentSources = null;
         try {
             retObjectCurrentSources = classType.Get("CurrentSources");
-            JCObject val = (JCObject)retObjectCurrentSources;
-            return new IEnumerableImplementation(val);
+            return new IEnumerableImplementation(retObjectCurrentSources);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentSources != null ? retObjectCurrentSources.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentSources != null ? retObjectCurrentSources.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -342,10 +339,9 @@ public class PresentationSource extends system.windows.threading.DispatcherObjec
         java.lang.Object retObjectCompositionTarget = null;
         try {
             retObjectCompositionTarget = classInstance.Get("CompositionTarget");
-            JCObject val = (JCObject)retObjectCompositionTarget;
-            return new CompositionTarget(val);
+            return new CompositionTarget(retObjectCompositionTarget);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompositionTarget != null ? retObjectCompositionTarget.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompositionTarget != null ? retObjectCompositionTarget.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -364,10 +360,9 @@ public class PresentationSource extends system.windows.threading.DispatcherObjec
         java.lang.Object retObjectRootVisual = null;
         try {
             retObjectRootVisual = classInstance.Get("RootVisual");
-            JCObject val = (JCObject)retObjectRootVisual;
-            return new Visual(val);
+            return new Visual(retObjectRootVisual);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRootVisual != null ? retObjectRootVisual.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRootVisual != null ? retObjectRootVisual.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

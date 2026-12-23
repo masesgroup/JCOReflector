@@ -186,10 +186,9 @@ public class PeerTransportSecuritySettings extends NetObject  {
         java.lang.Object retObjectCredentialType = null;
         try {
             retObjectCredentialType = classInstance.Get("CredentialType");
-            JCObject val = (JCObject)retObjectCredentialType;
-            return new PeerTransportCredentialType(val);
+            return new PeerTransportCredentialType(retObjectCredentialType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCredentialType != null ? retObjectCredentialType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCredentialType != null ? retObjectCredentialType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

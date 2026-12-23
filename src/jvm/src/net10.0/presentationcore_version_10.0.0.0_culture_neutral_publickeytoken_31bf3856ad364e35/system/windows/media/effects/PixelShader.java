@@ -206,10 +206,9 @@ public class PixelShader extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new PixelShader(objClone);
+            return new PixelShader(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -238,10 +237,9 @@ public class PixelShader extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectCloneCurrentValue = null;
         try {
             retObjectCloneCurrentValue = classInstance.Invoke("CloneCurrentValue");
-            JCObject objCloneCurrentValue = (JCObject)retObjectCloneCurrentValue;
-            return new PixelShader(objCloneCurrentValue);
+            return new PixelShader(retObjectCloneCurrentValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -302,10 +300,9 @@ public class PixelShader extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectUriSource = null;
         try {
             retObjectUriSource = classInstance.Get("UriSource");
-            JCObject val = (JCObject)retObjectUriSource;
-            return new Uri(val);
+            return new Uri(retObjectUriSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUriSource != null ? retObjectUriSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUriSource != null ? retObjectUriSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -358,10 +355,9 @@ public class PixelShader extends system.windows.media.animation.Animatable  {
         java.lang.Object retObjectShaderRenderMode = null;
         try {
             retObjectShaderRenderMode = classInstance.Get("ShaderRenderMode");
-            JCObject val = (JCObject)retObjectShaderRenderMode;
-            return new ShaderRenderMode(val);
+            return new ShaderRenderMode(retObjectShaderRenderMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShaderRenderMode != null ? retObjectShaderRenderMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShaderRenderMode != null ? retObjectShaderRenderMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

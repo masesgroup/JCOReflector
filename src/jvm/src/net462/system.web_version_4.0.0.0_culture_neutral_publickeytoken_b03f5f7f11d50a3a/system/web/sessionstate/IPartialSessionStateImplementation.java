@@ -162,10 +162,9 @@ public class IPartialSessionStateImplementation extends NetObject implements IPa
         java.lang.Object retObjectPartialSessionStateKeys = null;
         try {
             retObjectPartialSessionStateKeys = classInstance.Get("PartialSessionStateKeys");
-            JCObject val = (JCObject)retObjectPartialSessionStateKeys;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectPartialSessionStateKeys);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPartialSessionStateKeys != null ? retObjectPartialSessionStateKeys.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPartialSessionStateKeys != null ? retObjectPartialSessionStateKeys.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

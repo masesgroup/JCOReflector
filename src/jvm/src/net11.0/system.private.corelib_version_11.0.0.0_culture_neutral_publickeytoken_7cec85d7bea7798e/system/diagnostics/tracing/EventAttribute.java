@@ -309,10 +309,9 @@ public class EventAttribute extends system.Attribute  {
         java.lang.Object retObjectActivityOptions = null;
         try {
             retObjectActivityOptions = classInstance.Get("ActivityOptions");
-            JCObject val = (JCObject)retObjectActivityOptions;
-            return new EventActivityOptions(val);
+            return new EventActivityOptions(retObjectActivityOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivityOptions != null ? retObjectActivityOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivityOptions != null ? retObjectActivityOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -348,10 +347,9 @@ public class EventAttribute extends system.Attribute  {
         java.lang.Object retObjectChannel = null;
         try {
             retObjectChannel = classInstance.Get("Channel");
-            JCObject val = (JCObject)retObjectChannel;
-            return new EventChannel(val);
+            return new EventChannel(retObjectChannel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChannel != null ? retObjectChannel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChannel != null ? retObjectChannel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -387,10 +385,9 @@ public class EventAttribute extends system.Attribute  {
         java.lang.Object retObjectKeywords = null;
         try {
             retObjectKeywords = classInstance.Get("Keywords");
-            JCObject val = (JCObject)retObjectKeywords;
-            return new EventKeywords(val);
+            return new EventKeywords(retObjectKeywords);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeywords != null ? retObjectKeywords.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeywords != null ? retObjectKeywords.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -426,10 +423,9 @@ public class EventAttribute extends system.Attribute  {
         java.lang.Object retObjectLevel = null;
         try {
             retObjectLevel = classInstance.Get("Level");
-            JCObject val = (JCObject)retObjectLevel;
-            return new EventLevel(val);
+            return new EventLevel(retObjectLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLevel != null ? retObjectLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLevel != null ? retObjectLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -465,10 +461,9 @@ public class EventAttribute extends system.Attribute  {
         java.lang.Object retObjectOpcode = null;
         try {
             retObjectOpcode = classInstance.Get("Opcode");
-            JCObject val = (JCObject)retObjectOpcode;
-            return new EventOpcode(val);
+            return new EventOpcode(retObjectOpcode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpcode != null ? retObjectOpcode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpcode != null ? retObjectOpcode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -504,10 +499,9 @@ public class EventAttribute extends system.Attribute  {
         java.lang.Object retObjectTags = null;
         try {
             retObjectTags = classInstance.Get("Tags");
-            JCObject val = (JCObject)retObjectTags;
-            return new EventTags(val);
+            return new EventTags(retObjectTags);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTags != null ? retObjectTags.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTags != null ? retObjectTags.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -543,10 +537,9 @@ public class EventAttribute extends system.Attribute  {
         java.lang.Object retObjectTask = null;
         try {
             retObjectTask = classInstance.Get("Task");
-            JCObject val = (JCObject)retObjectTask;
-            return new EventTask(val);
+            return new EventTask(retObjectTask);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTask != null ? retObjectTask.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTask != null ? retObjectTask.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

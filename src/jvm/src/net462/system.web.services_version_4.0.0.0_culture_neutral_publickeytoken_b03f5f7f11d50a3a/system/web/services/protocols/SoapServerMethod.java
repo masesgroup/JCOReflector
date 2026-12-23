@@ -294,10 +294,9 @@ public class SoapServerMethod extends NetObject  {
         java.lang.Object retObjectBindingUse = null;
         try {
             retObjectBindingUse = classInstance.Get("BindingUse");
-            JCObject val = (JCObject)retObjectBindingUse;
-            return new SoapBindingUse(val);
+            return new SoapBindingUse(retObjectBindingUse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBindingUse != null ? retObjectBindingUse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBindingUse != null ? retObjectBindingUse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -316,10 +315,9 @@ public class SoapServerMethod extends NetObject  {
         java.lang.Object retObjectMethodInfo = null;
         try {
             retObjectMethodInfo = classInstance.Get("MethodInfo");
-            JCObject val = (JCObject)retObjectMethodInfo;
-            return new LogicalMethodInfo(val);
+            return new LogicalMethodInfo(retObjectMethodInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMethodInfo != null ? retObjectMethodInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMethodInfo != null ? retObjectMethodInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -394,10 +392,9 @@ public class SoapServerMethod extends NetObject  {
         java.lang.Object retObjectParameterStyle = null;
         try {
             retObjectParameterStyle = classInstance.Get("ParameterStyle");
-            JCObject val = (JCObject)retObjectParameterStyle;
-            return new SoapParameterStyle(val);
+            return new SoapParameterStyle(retObjectParameterStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParameterStyle != null ? retObjectParameterStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParameterStyle != null ? retObjectParameterStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -416,10 +413,9 @@ public class SoapServerMethod extends NetObject  {
         java.lang.Object retObjectWsiClaims = null;
         try {
             retObjectWsiClaims = classInstance.Get("WsiClaims");
-            JCObject val = (JCObject)retObjectWsiClaims;
-            return new WsiProfiles(val);
+            return new WsiProfiles(retObjectWsiClaims);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWsiClaims != null ? retObjectWsiClaims.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWsiClaims != null ? retObjectWsiClaims.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -438,10 +434,9 @@ public class SoapServerMethod extends NetObject  {
         java.lang.Object retObjectInHeaderSerializer = null;
         try {
             retObjectInHeaderSerializer = classInstance.Get("InHeaderSerializer");
-            JCObject val = (JCObject)retObjectInHeaderSerializer;
-            return new XmlSerializer(val);
+            return new XmlSerializer(retObjectInHeaderSerializer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInHeaderSerializer != null ? retObjectInHeaderSerializer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInHeaderSerializer != null ? retObjectInHeaderSerializer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -460,10 +455,9 @@ public class SoapServerMethod extends NetObject  {
         java.lang.Object retObjectOutHeaderSerializer = null;
         try {
             retObjectOutHeaderSerializer = classInstance.Get("OutHeaderSerializer");
-            JCObject val = (JCObject)retObjectOutHeaderSerializer;
-            return new XmlSerializer(val);
+            return new XmlSerializer(retObjectOutHeaderSerializer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutHeaderSerializer != null ? retObjectOutHeaderSerializer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutHeaderSerializer != null ? retObjectOutHeaderSerializer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -482,10 +476,9 @@ public class SoapServerMethod extends NetObject  {
         java.lang.Object retObjectParameterSerializer = null;
         try {
             retObjectParameterSerializer = classInstance.Get("ParameterSerializer");
-            JCObject val = (JCObject)retObjectParameterSerializer;
-            return new XmlSerializer(val);
+            return new XmlSerializer(retObjectParameterSerializer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParameterSerializer != null ? retObjectParameterSerializer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParameterSerializer != null ? retObjectParameterSerializer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -504,10 +497,9 @@ public class SoapServerMethod extends NetObject  {
         java.lang.Object retObjectReturnSerializer = null;
         try {
             retObjectReturnSerializer = classInstance.Get("ReturnSerializer");
-            JCObject val = (JCObject)retObjectReturnSerializer;
-            return new XmlSerializer(val);
+            return new XmlSerializer(retObjectReturnSerializer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReturnSerializer != null ? retObjectReturnSerializer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReturnSerializer != null ? retObjectReturnSerializer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

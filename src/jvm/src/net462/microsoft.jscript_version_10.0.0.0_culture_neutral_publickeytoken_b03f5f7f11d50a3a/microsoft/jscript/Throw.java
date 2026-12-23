@@ -171,10 +171,9 @@ public class Throw extends microsoft.jscript.AST  {
         java.lang.Object retObjectJScriptThrow = null;
         try {
             retObjectJScriptThrow = classType.Invoke("JScriptThrow", value == null ? null : value.getJCOInstance());
-            JCObject objJScriptThrow = (JCObject)retObjectJScriptThrow;
-            return new NetException(objJScriptThrow);
+            return new NetException(retObjectJScriptThrow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectJScriptThrow != null ? retObjectJScriptThrow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectJScriptThrow != null ? retObjectJScriptThrow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

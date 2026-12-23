@@ -212,10 +212,9 @@ public class CustomPeerResolverService extends NetObject  {
         java.lang.Object retObjectRefresh = null;
         try {
             retObjectRefresh = classInstance.Invoke("Refresh", refreshInfo == null ? null : refreshInfo.getJCOInstance());
-            JCObject objRefresh = (JCObject)retObjectRefresh;
-            return new RefreshResponseInfo(objRefresh);
+            return new RefreshResponseInfo(retObjectRefresh);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRefresh != null ? retObjectRefresh.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRefresh != null ? retObjectRefresh.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -252,10 +251,9 @@ public class CustomPeerResolverService extends NetObject  {
         java.lang.Object retObjectRegister = null;
         try {
             retObjectRegister = classInstance.Invoke("Register", clientId == null ? null : clientId.getJCOInstance(), meshId, address == null ? null : address.getJCOInstance());
-            JCObject objRegister = (JCObject)retObjectRegister;
-            return new RegisterResponseInfo(objRegister);
+            return new RegisterResponseInfo(retObjectRegister);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegister != null ? retObjectRegister.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegister != null ? retObjectRegister.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -291,10 +289,9 @@ public class CustomPeerResolverService extends NetObject  {
         java.lang.Object retObjectRegister = null;
         try {
             retObjectRegister = classInstance.Invoke("Register", registerInfo == null ? null : registerInfo.getJCOInstance());
-            JCObject objRegister = (JCObject)retObjectRegister;
-            return new RegisterResponseInfo(objRegister);
+            return new RegisterResponseInfo(retObjectRegister);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegister != null ? retObjectRegister.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegister != null ? retObjectRegister.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -330,10 +327,9 @@ public class CustomPeerResolverService extends NetObject  {
         java.lang.Object retObjectUpdate = null;
         try {
             retObjectUpdate = classInstance.Invoke("Update", updateInfo == null ? null : updateInfo.getJCOInstance());
-            JCObject objUpdate = (JCObject)retObjectUpdate;
-            return new RegisterResponseInfo(objUpdate);
+            return new RegisterResponseInfo(retObjectUpdate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUpdate != null ? retObjectUpdate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUpdate != null ? retObjectUpdate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -368,10 +364,9 @@ public class CustomPeerResolverService extends NetObject  {
         java.lang.Object retObjectResolve = null;
         try {
             retObjectResolve = classInstance.Invoke("Resolve", resolveInfo == null ? null : resolveInfo.getJCOInstance());
-            JCObject objResolve = (JCObject)retObjectResolve;
-            return new ResolveResponseInfo(objResolve);
+            return new ResolveResponseInfo(retObjectResolve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -401,10 +396,9 @@ public class CustomPeerResolverService extends NetObject  {
         java.lang.Object retObjectGetServiceSettings = null;
         try {
             retObjectGetServiceSettings = classInstance.Invoke("GetServiceSettings");
-            JCObject objGetServiceSettings = (JCObject)retObjectGetServiceSettings;
-            return new ServiceSettingsResponseInfo(objGetServiceSettings);
+            return new ServiceSettingsResponseInfo(retObjectGetServiceSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetServiceSettings != null ? retObjectGetServiceSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetServiceSettings != null ? retObjectGetServiceSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -564,10 +558,9 @@ public class CustomPeerResolverService extends NetObject  {
         java.lang.Object retObjectCleanupInterval = null;
         try {
             retObjectCleanupInterval = classInstance.Get("CleanupInterval");
-            JCObject val = (JCObject)retObjectCleanupInterval;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectCleanupInterval);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCleanupInterval != null ? retObjectCleanupInterval.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCleanupInterval != null ? retObjectCleanupInterval.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -618,10 +611,9 @@ public class CustomPeerResolverService extends NetObject  {
         java.lang.Object retObjectRefreshInterval = null;
         try {
             retObjectRefreshInterval = classInstance.Get("RefreshInterval");
-            JCObject val = (JCObject)retObjectRefreshInterval;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectRefreshInterval);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRefreshInterval != null ? retObjectRefreshInterval.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRefreshInterval != null ? retObjectRefreshInterval.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

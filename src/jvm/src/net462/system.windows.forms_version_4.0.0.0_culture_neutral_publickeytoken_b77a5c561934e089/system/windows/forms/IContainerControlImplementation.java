@@ -183,10 +183,9 @@ public class IContainerControlImplementation extends NetObject implements IConta
         java.lang.Object retObjectActiveControl = null;
         try {
             retObjectActiveControl = classInstance.Get("ActiveControl");
-            JCObject val = (JCObject)retObjectActiveControl;
-            return new Control(val);
+            return new Control(retObjectActiveControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActiveControl != null ? retObjectActiveControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActiveControl != null ? retObjectActiveControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

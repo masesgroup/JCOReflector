@@ -555,10 +555,9 @@ public class DataSourceSelectArguments extends NetObject  {
         java.lang.Object retObjectEmpty = null;
         try {
             retObjectEmpty = classType.Get("Empty");
-            JCObject val = (JCObject)retObjectEmpty;
-            return new DataSourceSelectArguments(val);
+            return new DataSourceSelectArguments(retObjectEmpty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEmpty != null ? retObjectEmpty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEmpty != null ? retObjectEmpty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

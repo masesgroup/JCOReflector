@@ -174,10 +174,9 @@ public class ModelMetadataProvider extends NetObject  {
         java.lang.Object retObjectGetMetadataForProperties = null;
         try {
             retObjectGetMetadataForProperties = classInstance.Invoke("GetMetadataForProperties", container == null ? null : container.getJCOInstance(), containerType == null ? null : containerType.getJCOInstance());
-            JCObject objGetMetadataForProperties = (JCObject)retObjectGetMetadataForProperties;
-            return new IEnumerable_1Implementation(objGetMetadataForProperties);
+            return new IEnumerable_1Implementation(retObjectGetMetadataForProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMetadataForProperties != null ? retObjectGetMetadataForProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMetadataForProperties != null ? retObjectGetMetadataForProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -199,10 +198,9 @@ public class ModelMetadataProvider extends NetObject  {
         java.lang.Object retObjectGetMetadataForProperty = null;
         try {
             retObjectGetMetadataForProperty = classInstance.Invoke("GetMetadataForProperty", modelAccessor, containerType == null ? null : containerType.getJCOInstance(), propertyName);
-            JCObject objGetMetadataForProperty = (JCObject)retObjectGetMetadataForProperty;
-            return new ModelMetadata(objGetMetadataForProperty);
+            return new ModelMetadata(retObjectGetMetadataForProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMetadataForProperty != null ? retObjectGetMetadataForProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMetadataForProperty != null ? retObjectGetMetadataForProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -223,10 +221,9 @@ public class ModelMetadataProvider extends NetObject  {
         java.lang.Object retObjectGetMetadataForType = null;
         try {
             retObjectGetMetadataForType = classInstance.Invoke("GetMetadataForType", modelAccessor, modelType == null ? null : modelType.getJCOInstance());
-            JCObject objGetMetadataForType = (JCObject)retObjectGetMetadataForType;
-            return new ModelMetadata(objGetMetadataForType);
+            return new ModelMetadata(retObjectGetMetadataForType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMetadataForType != null ? retObjectGetMetadataForType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMetadataForType != null ? retObjectGetMetadataForType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

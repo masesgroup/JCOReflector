@@ -157,10 +157,9 @@ public class IWebEditableImplementation extends NetObject implements IWebEditabl
         java.lang.Object retObjectCreateEditorParts = null;
         try {
             retObjectCreateEditorParts = classInstance.Invoke("CreateEditorParts");
-            JCObject objCreateEditorParts = (JCObject)retObjectCreateEditorParts;
-            return new EditorPartCollection(objCreateEditorParts);
+            return new EditorPartCollection(retObjectCreateEditorParts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateEditorParts != null ? retObjectCreateEditorParts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateEditorParts != null ? retObjectCreateEditorParts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -183,10 +182,9 @@ public class IWebEditableImplementation extends NetObject implements IWebEditabl
         java.lang.Object retObjectWebBrowsableObject = null;
         try {
             retObjectWebBrowsableObject = classInstance.Get("WebBrowsableObject");
-            JCObject val = (JCObject)retObjectWebBrowsableObject;
-            return new NetObject(val);
+            return new NetObject(retObjectWebBrowsableObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWebBrowsableObject != null ? retObjectWebBrowsableObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWebBrowsableObject != null ? retObjectWebBrowsableObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

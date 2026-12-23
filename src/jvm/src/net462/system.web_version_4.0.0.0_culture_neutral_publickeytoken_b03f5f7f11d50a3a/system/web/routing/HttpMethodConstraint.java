@@ -216,10 +216,9 @@ public class HttpMethodConstraint extends NetObject  {
         java.lang.Object retObjectAllowedMethods = null;
         try {
             retObjectAllowedMethods = classInstance.Get("AllowedMethods");
-            JCObject val = (JCObject)retObjectAllowedMethods;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectAllowedMethods);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAllowedMethods != null ? retObjectAllowedMethods.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAllowedMethods != null ? retObjectAllowedMethods.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

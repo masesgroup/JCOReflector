@@ -282,10 +282,9 @@ public class CmsRecipient extends NetObject  {
         java.lang.Object retObjectRecipientIdentifierType = null;
         try {
             retObjectRecipientIdentifierType = classInstance.Get("RecipientIdentifierType");
-            JCObject val = (JCObject)retObjectRecipientIdentifierType;
-            return new SubjectIdentifierType(val);
+            return new SubjectIdentifierType(retObjectRecipientIdentifierType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRecipientIdentifierType != null ? retObjectRecipientIdentifierType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRecipientIdentifierType != null ? retObjectRecipientIdentifierType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -304,10 +303,9 @@ public class CmsRecipient extends NetObject  {
         java.lang.Object retObjectRSAEncryptionPadding = null;
         try {
             retObjectRSAEncryptionPadding = classInstance.Get("RSAEncryptionPadding");
-            JCObject val = (JCObject)retObjectRSAEncryptionPadding;
-            return new RSAEncryptionPadding(val);
+            return new RSAEncryptionPadding(retObjectRSAEncryptionPadding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRSAEncryptionPadding != null ? retObjectRSAEncryptionPadding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRSAEncryptionPadding != null ? retObjectRSAEncryptionPadding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -326,10 +324,9 @@ public class CmsRecipient extends NetObject  {
         java.lang.Object retObjectCertificate = null;
         try {
             retObjectCertificate = classInstance.Get("Certificate");
-            JCObject val = (JCObject)retObjectCertificate;
-            return new X509Certificate2(val);
+            return new X509Certificate2(retObjectCertificate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCertificate != null ? retObjectCertificate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCertificate != null ? retObjectCertificate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

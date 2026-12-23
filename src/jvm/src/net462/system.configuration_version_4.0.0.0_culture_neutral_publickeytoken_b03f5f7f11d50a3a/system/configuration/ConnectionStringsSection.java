@@ -204,10 +204,9 @@ public class ConnectionStringsSection extends system.configuration.Configuration
         java.lang.Object retObjectConnectionStrings = null;
         try {
             retObjectConnectionStrings = classInstance.Get("ConnectionStrings");
-            JCObject val = (JCObject)retObjectConnectionStrings;
-            return new ConnectionStringSettingsCollection(val);
+            return new ConnectionStringSettingsCollection(retObjectConnectionStrings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnectionStrings != null ? retObjectConnectionStrings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnectionStrings != null ? retObjectConnectionStrings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

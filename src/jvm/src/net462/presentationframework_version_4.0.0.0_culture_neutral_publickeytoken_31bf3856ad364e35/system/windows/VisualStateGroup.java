@@ -204,10 +204,9 @@ public class VisualStateGroup extends system.windows.DependencyObject  {
         java.lang.Object retObjectStates = null;
         try {
             retObjectStates = classInstance.Get("States");
-            JCObject val = (JCObject)retObjectStates;
-            return new IListImplementation(val);
+            return new IListImplementation(retObjectStates);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStates != null ? retObjectStates.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStates != null ? retObjectStates.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -230,10 +229,9 @@ public class VisualStateGroup extends system.windows.DependencyObject  {
         java.lang.Object retObjectTransitions = null;
         try {
             retObjectTransitions = classInstance.Get("Transitions");
-            JCObject val = (JCObject)retObjectTransitions;
-            return new IListImplementation(val);
+            return new IListImplementation(retObjectTransitions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransitions != null ? retObjectTransitions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransitions != null ? retObjectTransitions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -290,10 +288,9 @@ public class VisualStateGroup extends system.windows.DependencyObject  {
         java.lang.Object retObjectCurrentState = null;
         try {
             retObjectCurrentState = classInstance.Get("CurrentState");
-            JCObject val = (JCObject)retObjectCurrentState;
-            return new VisualState(val);
+            return new VisualState(retObjectCurrentState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentState != null ? retObjectCurrentState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentState != null ? retObjectCurrentState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

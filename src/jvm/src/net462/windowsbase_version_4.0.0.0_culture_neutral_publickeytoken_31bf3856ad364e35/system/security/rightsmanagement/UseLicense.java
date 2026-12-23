@@ -221,10 +221,9 @@ public class UseLicense extends NetObject  {
         java.lang.Object retObjectBind = null;
         try {
             retObjectBind = classInstance.Invoke("Bind", secureEnvironment == null ? null : secureEnvironment.getJCOInstance());
-            JCObject objBind = (JCObject)retObjectBind;
-            return new CryptoProvider(objBind);
+            return new CryptoProvider(retObjectBind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBind != null ? retObjectBind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBind != null ? retObjectBind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -252,10 +251,9 @@ public class UseLicense extends NetObject  {
         java.lang.Object retObjectApplicationData = null;
         try {
             retObjectApplicationData = classInstance.Get("ApplicationData");
-            JCObject val = (JCObject)retObjectApplicationData;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectApplicationData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectApplicationData != null ? retObjectApplicationData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectApplicationData != null ? retObjectApplicationData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -279,10 +277,9 @@ public class UseLicense extends NetObject  {
         java.lang.Object retObjectContentId = null;
         try {
             retObjectContentId = classInstance.Get("ContentId");
-            JCObject val = (JCObject)retObjectContentId;
-            return new Guid(val);
+            return new Guid(retObjectContentId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContentId != null ? retObjectContentId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContentId != null ? retObjectContentId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -306,10 +303,9 @@ public class UseLicense extends NetObject  {
         java.lang.Object retObjectOwner = null;
         try {
             retObjectOwner = classInstance.Get("Owner");
-            JCObject val = (JCObject)retObjectOwner;
-            return new ContentUser(val);
+            return new ContentUser(retObjectOwner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOwner != null ? retObjectOwner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOwner != null ? retObjectOwner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -279,10 +279,9 @@ public class ActivatorUtilities extends NetObject  {
         java.lang.Object retObjectCreateInstance = null;
         try {
             retObjectCreateInstance = classType.Invoke("CreateInstance", provider == null ? null : provider.getJCOInstance(), instanceType == null ? null : instanceType.getJCOInstance(), toObjectFromArray(parameters));
-            JCObject objCreateInstance = (JCObject)retObjectCreateInstance;
-            return new NetObject(objCreateInstance);
+            return new NetObject(retObjectCreateInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateInstance != null ? retObjectCreateInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateInstance != null ? retObjectCreateInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -323,10 +322,9 @@ public class ActivatorUtilities extends NetObject  {
         java.lang.Object retObjectGetServiceOrCreateInstance = null;
         try {
             retObjectGetServiceOrCreateInstance = classType.Invoke("GetServiceOrCreateInstance", provider == null ? null : provider.getJCOInstance(), type == null ? null : type.getJCOInstance());
-            JCObject objGetServiceOrCreateInstance = (JCObject)retObjectGetServiceOrCreateInstance;
-            return new NetObject(objGetServiceOrCreateInstance);
+            return new NetObject(retObjectGetServiceOrCreateInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetServiceOrCreateInstance != null ? retObjectGetServiceOrCreateInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetServiceOrCreateInstance != null ? retObjectGetServiceOrCreateInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

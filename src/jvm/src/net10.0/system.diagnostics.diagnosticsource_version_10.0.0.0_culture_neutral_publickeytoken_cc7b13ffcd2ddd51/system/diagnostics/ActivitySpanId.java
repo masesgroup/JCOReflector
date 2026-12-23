@@ -206,10 +206,9 @@ public class ActivitySpanId extends system.ValueType  {
         java.lang.Object retObjectCreateRandom = null;
         try {
             retObjectCreateRandom = classType.Invoke("CreateRandom");
-            JCObject objCreateRandom = (JCObject)retObjectCreateRandom;
-            return new ActivitySpanId(objCreateRandom);
+            return new ActivitySpanId(retObjectCreateRandom);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateRandom != null ? retObjectCreateRandom.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRandom != null ? retObjectCreateRandom.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

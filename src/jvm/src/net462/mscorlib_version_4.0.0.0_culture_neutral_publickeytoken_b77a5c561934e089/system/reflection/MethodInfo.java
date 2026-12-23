@@ -179,10 +179,9 @@ public class MethodInfo extends system.reflection.MethodBase  {
         java.lang.Object retObjectGetBaseDefinition = null;
         try {
             retObjectGetBaseDefinition = classInstance.Invoke("GetBaseDefinition");
-            JCObject objGetBaseDefinition = (JCObject)retObjectGetBaseDefinition;
-            return new MethodInfo(objGetBaseDefinition);
+            return new MethodInfo(retObjectGetBaseDefinition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBaseDefinition != null ? retObjectGetBaseDefinition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBaseDefinition != null ? retObjectGetBaseDefinition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -202,10 +201,9 @@ public class MethodInfo extends system.reflection.MethodBase  {
         java.lang.Object retObjectGetGenericMethodDefinition = null;
         try {
             retObjectGetGenericMethodDefinition = classInstance.Invoke("GetGenericMethodDefinition");
-            JCObject objGetGenericMethodDefinition = (JCObject)retObjectGetGenericMethodDefinition;
-            return new MethodInfo(objGetGenericMethodDefinition);
+            return new MethodInfo(retObjectGetGenericMethodDefinition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetGenericMethodDefinition != null ? retObjectGetGenericMethodDefinition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetGenericMethodDefinition != null ? retObjectGetGenericMethodDefinition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -226,10 +224,9 @@ public class MethodInfo extends system.reflection.MethodBase  {
         java.lang.Object retObjectMakeGenericMethod = null;
         try {
             retObjectMakeGenericMethod = classInstance.Invoke("MakeGenericMethod", (java.lang.Object)toObjectFromArray(typeArguments));
-            JCObject objMakeGenericMethod = (JCObject)retObjectMakeGenericMethod;
-            return new MethodInfo(objMakeGenericMethod);
+            return new MethodInfo(retObjectMakeGenericMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMakeGenericMethod != null ? retObjectMakeGenericMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMakeGenericMethod != null ? retObjectMakeGenericMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -397,10 +394,9 @@ public class MethodInfo extends system.reflection.MethodBase  {
         java.lang.Object retObjectReturnTypeCustomAttributes = null;
         try {
             retObjectReturnTypeCustomAttributes = classInstance.Get("ReturnTypeCustomAttributes");
-            JCObject val = (JCObject)retObjectReturnTypeCustomAttributes;
-            return new ICustomAttributeProviderImplementation(val);
+            return new ICustomAttributeProviderImplementation(retObjectReturnTypeCustomAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReturnTypeCustomAttributes != null ? retObjectReturnTypeCustomAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReturnTypeCustomAttributes != null ? retObjectReturnTypeCustomAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -420,10 +416,9 @@ public class MethodInfo extends system.reflection.MethodBase  {
         java.lang.Object retObjectReturnParameter = null;
         try {
             retObjectReturnParameter = classInstance.Get("ReturnParameter");
-            JCObject val = (JCObject)retObjectReturnParameter;
-            return new ParameterInfo(val);
+            return new ParameterInfo(retObjectReturnParameter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReturnParameter != null ? retObjectReturnParameter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReturnParameter != null ? retObjectReturnParameter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -443,10 +438,9 @@ public class MethodInfo extends system.reflection.MethodBase  {
         java.lang.Object retObjectReturnType = null;
         try {
             retObjectReturnType = classInstance.Get("ReturnType");
-            JCObject val = (JCObject)retObjectReturnType;
-            return new NetType(val);
+            return new NetType(retObjectReturnType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReturnType != null ? retObjectReturnType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReturnType != null ? retObjectReturnType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

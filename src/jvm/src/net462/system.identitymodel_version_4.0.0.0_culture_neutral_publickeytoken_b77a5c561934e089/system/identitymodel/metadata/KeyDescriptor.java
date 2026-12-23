@@ -207,10 +207,9 @@ public class KeyDescriptor extends NetObject  {
         java.lang.Object retObjectEncryptionMethods = null;
         try {
             retObjectEncryptionMethods = classInstance.Get("EncryptionMethods");
-            JCObject val = (JCObject)retObjectEncryptionMethods;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectEncryptionMethods);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEncryptionMethods != null ? retObjectEncryptionMethods.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncryptionMethods != null ? retObjectEncryptionMethods.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -229,10 +228,9 @@ public class KeyDescriptor extends NetObject  {
         java.lang.Object retObjectUse = null;
         try {
             retObjectUse = classInstance.Get("Use");
-            JCObject val = (JCObject)retObjectUse;
-            return new KeyType(val);
+            return new KeyType(retObjectUse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUse != null ? retObjectUse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUse != null ? retObjectUse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -268,10 +266,9 @@ public class KeyDescriptor extends NetObject  {
         java.lang.Object retObjectKeyInfo = null;
         try {
             retObjectKeyInfo = classInstance.Get("KeyInfo");
-            JCObject val = (JCObject)retObjectKeyInfo;
-            return new SecurityKeyIdentifier(val);
+            return new SecurityKeyIdentifier(retObjectKeyInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyInfo != null ? retObjectKeyInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyInfo != null ? retObjectKeyInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

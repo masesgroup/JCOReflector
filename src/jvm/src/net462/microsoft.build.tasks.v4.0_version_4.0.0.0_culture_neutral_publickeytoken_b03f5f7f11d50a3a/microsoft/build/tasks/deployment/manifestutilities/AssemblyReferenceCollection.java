@@ -173,10 +173,9 @@ public class AssemblyReferenceCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", assembly == null ? null : assembly.getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new AssemblyReference(objAdd);
+            return new AssemblyReference(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -202,10 +201,9 @@ public class AssemblyReferenceCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", path);
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new AssemblyReference(objAdd);
+            return new AssemblyReference(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -241,10 +239,9 @@ public class AssemblyReferenceCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectFind = null;
         try {
             retObjectFind = classInstance.Invoke("Find", identity == null ? null : identity.getJCOInstance());
-            JCObject objFind = (JCObject)retObjectFind;
-            return new AssemblyReference(objFind);
+            return new AssemblyReference(retObjectFind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -272,10 +269,9 @@ public class AssemblyReferenceCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectFind = null;
         try {
             retObjectFind = classInstance.Invoke("Find", name);
-            JCObject objFind = (JCObject)retObjectFind;
-            return new AssemblyReference(objFind);
+            return new AssemblyReference(retObjectFind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -303,10 +299,9 @@ public class AssemblyReferenceCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectFindTargetPath = null;
         try {
             retObjectFindTargetPath = classInstance.Invoke("FindTargetPath", targetPath);
-            JCObject objFindTargetPath = (JCObject)retObjectFindTargetPath;
-            return new AssemblyReference(objFindTargetPath);
+            return new AssemblyReference(retObjectFindTargetPath);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindTargetPath != null ? retObjectFindTargetPath.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindTargetPath != null ? retObjectFindTargetPath.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -159,10 +159,9 @@ public class IInstanceTableImplementation extends NetObject implements IInstance
         java.lang.Object retObjectGetActivity = null;
         try {
             retObjectGetActivity = classInstance.Invoke("GetActivity", instanceId, activityName);
-            JCObject objGetActivity = (JCObject)retObjectGetActivity;
-            return new Activity(objGetActivity);
+            return new Activity(retObjectGetActivity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetActivity != null ? retObjectGetActivity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetActivity != null ? retObjectGetActivity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

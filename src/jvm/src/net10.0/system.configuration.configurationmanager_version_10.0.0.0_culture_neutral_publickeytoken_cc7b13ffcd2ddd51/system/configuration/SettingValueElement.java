@@ -192,10 +192,9 @@ public class SettingValueElement extends system.configuration.ConfigurationEleme
         java.lang.Object retObjectValueXml = null;
         try {
             retObjectValueXml = classInstance.Get("ValueXml");
-            JCObject val = (JCObject)retObjectValueXml;
-            return new XmlNode(val);
+            return new XmlNode(retObjectValueXml);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValueXml != null ? retObjectValueXml.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValueXml != null ? retObjectValueXml.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

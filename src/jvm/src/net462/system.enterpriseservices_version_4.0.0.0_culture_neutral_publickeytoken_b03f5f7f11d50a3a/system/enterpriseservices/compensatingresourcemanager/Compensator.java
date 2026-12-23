@@ -363,10 +363,9 @@ public class Compensator extends system.enterpriseservices.ServicedComponent  {
         java.lang.Object retObjectClerk = null;
         try {
             retObjectClerk = classInstance.Get("Clerk");
-            JCObject val = (JCObject)retObjectClerk;
-            return new Clerk(val);
+            return new Clerk(retObjectClerk);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClerk != null ? retObjectClerk.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClerk != null ? retObjectClerk.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

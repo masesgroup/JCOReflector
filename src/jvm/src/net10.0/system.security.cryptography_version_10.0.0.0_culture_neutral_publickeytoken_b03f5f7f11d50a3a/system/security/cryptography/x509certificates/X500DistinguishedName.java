@@ -305,10 +305,9 @@ public class X500DistinguishedName extends system.security.cryptography.AsnEncod
         java.lang.Object retObjectEnumerateRelativeDistinguishedNames = null;
         try {
             retObjectEnumerateRelativeDistinguishedNames = classInstance.Invoke("EnumerateRelativeDistinguishedNames", reversed);
-            JCObject objEnumerateRelativeDistinguishedNames = (JCObject)retObjectEnumerateRelativeDistinguishedNames;
-            return new IEnumerable_1Implementation(objEnumerateRelativeDistinguishedNames);
+            return new IEnumerable_1Implementation(retObjectEnumerateRelativeDistinguishedNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnumerateRelativeDistinguishedNames != null ? retObjectEnumerateRelativeDistinguishedNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnumerateRelativeDistinguishedNames != null ? retObjectEnumerateRelativeDistinguishedNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

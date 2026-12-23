@@ -191,10 +191,9 @@ public class RightsManagementInformation extends NetObject  {
         java.lang.Object retObjectGetEmbeddedUseLicenses = null;
         try {
             retObjectGetEmbeddedUseLicenses = classInstance.Invoke("GetEmbeddedUseLicenses");
-            JCObject objGetEmbeddedUseLicenses = (JCObject)retObjectGetEmbeddedUseLicenses;
-            return new IDictionary_2Implementation(objGetEmbeddedUseLicenses);
+            return new IDictionary_2Implementation(retObjectGetEmbeddedUseLicenses);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEmbeddedUseLicenses != null ? retObjectGetEmbeddedUseLicenses.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEmbeddedUseLicenses != null ? retObjectGetEmbeddedUseLicenses.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -232,10 +231,9 @@ public class RightsManagementInformation extends NetObject  {
         java.lang.Object retObjectLoadPublishLicense = null;
         try {
             retObjectLoadPublishLicense = classInstance.Invoke("LoadPublishLicense");
-            JCObject objLoadPublishLicense = (JCObject)retObjectLoadPublishLicense;
-            return new PublishLicense(objLoadPublishLicense);
+            return new PublishLicense(retObjectLoadPublishLicense);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadPublishLicense != null ? retObjectLoadPublishLicense.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadPublishLicense != null ? retObjectLoadPublishLicense.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -270,10 +268,9 @@ public class RightsManagementInformation extends NetObject  {
         java.lang.Object retObjectLoadUseLicense = null;
         try {
             retObjectLoadUseLicense = classInstance.Invoke("LoadUseLicense", userKey == null ? null : userKey.getJCOInstance());
-            JCObject objLoadUseLicense = (JCObject)retObjectLoadUseLicense;
-            return new UseLicense(objLoadUseLicense);
+            return new UseLicense(retObjectLoadUseLicense);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadUseLicense != null ? retObjectLoadUseLicense.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadUseLicense != null ? retObjectLoadUseLicense.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -381,10 +378,9 @@ public class RightsManagementInformation extends NetObject  {
         java.lang.Object retObjectCryptoProvider = null;
         try {
             retObjectCryptoProvider = classInstance.Get("CryptoProvider");
-            JCObject val = (JCObject)retObjectCryptoProvider;
-            return new CryptoProvider(val);
+            return new CryptoProvider(retObjectCryptoProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCryptoProvider != null ? retObjectCryptoProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCryptoProvider != null ? retObjectCryptoProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

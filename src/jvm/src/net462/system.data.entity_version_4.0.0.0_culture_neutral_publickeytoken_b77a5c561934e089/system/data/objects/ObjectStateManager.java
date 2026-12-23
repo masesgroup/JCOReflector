@@ -296,10 +296,9 @@ public class ObjectStateManager extends NetObject  {
         java.lang.Object retObjectGetObjectStateEntries = null;
         try {
             retObjectGetObjectStateEntries = classInstance.Invoke("GetObjectStateEntries", state == null ? null : state.getJCOInstance());
-            JCObject objGetObjectStateEntries = (JCObject)retObjectGetObjectStateEntries;
-            return new IEnumerable_1Implementation(objGetObjectStateEntries);
+            return new IEnumerable_1Implementation(retObjectGetObjectStateEntries);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetObjectStateEntries != null ? retObjectGetObjectStateEntries.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetObjectStateEntries != null ? retObjectGetObjectStateEntries.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -328,10 +327,9 @@ public class ObjectStateManager extends NetObject  {
         java.lang.Object retObjectGetRelationshipManager = null;
         try {
             retObjectGetRelationshipManager = classInstance.Invoke("GetRelationshipManager", entity == null ? null : entity.getJCOInstance());
-            JCObject objGetRelationshipManager = (JCObject)retObjectGetRelationshipManager;
-            return new RelationshipManager(objGetRelationshipManager);
+            return new RelationshipManager(retObjectGetRelationshipManager);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRelationshipManager != null ? retObjectGetRelationshipManager.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRelationshipManager != null ? retObjectGetRelationshipManager.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -363,10 +361,9 @@ public class ObjectStateManager extends NetObject  {
         java.lang.Object retObjectChangeObjectState = null;
         try {
             retObjectChangeObjectState = classInstance.Invoke("ChangeObjectState", entity == null ? null : entity.getJCOInstance(), entityState == null ? null : entityState.getJCOInstance());
-            JCObject objChangeObjectState = (JCObject)retObjectChangeObjectState;
-            return new ObjectStateEntry(objChangeObjectState);
+            return new ObjectStateEntry(retObjectChangeObjectState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChangeObjectState != null ? retObjectChangeObjectState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChangeObjectState != null ? retObjectChangeObjectState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -403,10 +400,9 @@ public class ObjectStateManager extends NetObject  {
         java.lang.Object retObjectChangeRelationshipState = null;
         try {
             retObjectChangeRelationshipState = classInstance.Invoke("ChangeRelationshipState", sourceEntity == null ? null : sourceEntity.getJCOInstance(), targetEntity == null ? null : targetEntity.getJCOInstance(), navigationProperty, relationshipState == null ? null : relationshipState.getJCOInstance());
-            JCObject objChangeRelationshipState = (JCObject)retObjectChangeRelationshipState;
-            return new ObjectStateEntry(objChangeRelationshipState);
+            return new ObjectStateEntry(retObjectChangeRelationshipState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChangeRelationshipState != null ? retObjectChangeRelationshipState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChangeRelationshipState != null ? retObjectChangeRelationshipState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -444,10 +440,9 @@ public class ObjectStateManager extends NetObject  {
         java.lang.Object retObjectChangeRelationshipState = null;
         try {
             retObjectChangeRelationshipState = classInstance.Invoke("ChangeRelationshipState", sourceEntity == null ? null : sourceEntity.getJCOInstance(), targetEntity == null ? null : targetEntity.getJCOInstance(), relationshipName, targetRoleName, relationshipState == null ? null : relationshipState.getJCOInstance());
-            JCObject objChangeRelationshipState = (JCObject)retObjectChangeRelationshipState;
-            return new ObjectStateEntry(objChangeRelationshipState);
+            return new ObjectStateEntry(retObjectChangeRelationshipState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChangeRelationshipState != null ? retObjectChangeRelationshipState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChangeRelationshipState != null ? retObjectChangeRelationshipState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -485,10 +480,9 @@ public class ObjectStateManager extends NetObject  {
         java.lang.Object retObjectChangeRelationshipState = null;
         try {
             retObjectChangeRelationshipState = classInstance.Invoke("ChangeRelationshipState", sourceEntity == null ? null : ((IJCOBridgeReflected)sourceEntity).getJCOInstance(), targetEntity == null ? null : targetEntity.getJCOInstance(), navigationPropertySelector == null ? null : navigationPropertySelector.getJCOInstance(), relationshipState == null ? null : relationshipState.getJCOInstance());
-            JCObject objChangeRelationshipState = (JCObject)retObjectChangeRelationshipState;
-            return new ObjectStateEntry(objChangeRelationshipState);
+            return new ObjectStateEntry(retObjectChangeRelationshipState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChangeRelationshipState != null ? retObjectChangeRelationshipState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChangeRelationshipState != null ? retObjectChangeRelationshipState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -512,10 +506,9 @@ public class ObjectStateManager extends NetObject  {
         java.lang.Object retObjectGetObjectStateEntry = null;
         try {
             retObjectGetObjectStateEntry = classInstance.Invoke("GetObjectStateEntry", key == null ? null : key.getJCOInstance());
-            JCObject objGetObjectStateEntry = (JCObject)retObjectGetObjectStateEntry;
-            return new ObjectStateEntry(objGetObjectStateEntry);
+            return new ObjectStateEntry(retObjectGetObjectStateEntry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetObjectStateEntry != null ? retObjectGetObjectStateEntry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetObjectStateEntry != null ? retObjectGetObjectStateEntry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -545,10 +538,9 @@ public class ObjectStateManager extends NetObject  {
         java.lang.Object retObjectGetObjectStateEntry = null;
         try {
             retObjectGetObjectStateEntry = classInstance.Invoke("GetObjectStateEntry", entity == null ? null : entity.getJCOInstance());
-            JCObject objGetObjectStateEntry = (JCObject)retObjectGetObjectStateEntry;
-            return new ObjectStateEntry(objGetObjectStateEntry);
+            return new ObjectStateEntry(retObjectGetObjectStateEntry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetObjectStateEntry != null ? retObjectGetObjectStateEntry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetObjectStateEntry != null ? retObjectGetObjectStateEntry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -571,10 +563,9 @@ public class ObjectStateManager extends NetObject  {
         java.lang.Object retObjectMetadataWorkspace = null;
         try {
             retObjectMetadataWorkspace = classInstance.Get("MetadataWorkspace");
-            JCObject val = (JCObject)retObjectMetadataWorkspace;
-            return new MetadataWorkspace(val);
+            return new MetadataWorkspace(retObjectMetadataWorkspace);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMetadataWorkspace != null ? retObjectMetadataWorkspace.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMetadataWorkspace != null ? retObjectMetadataWorkspace.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

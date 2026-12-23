@@ -212,10 +212,9 @@ public class ExtendedProtectionPolicyElement extends system.configuration.Config
         java.lang.Object retObjectBuildPolicy = null;
         try {
             retObjectBuildPolicy = classInstance.Invoke("BuildPolicy");
-            JCObject objBuildPolicy = (JCObject)retObjectBuildPolicy;
-            return new ExtendedProtectionPolicy(objBuildPolicy);
+            return new ExtendedProtectionPolicy(retObjectBuildPolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildPolicy != null ? retObjectBuildPolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildPolicy != null ? retObjectBuildPolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -251,10 +250,9 @@ public class ExtendedProtectionPolicyElement extends system.configuration.Config
         java.lang.Object retObjectCustomServiceNames = null;
         try {
             retObjectCustomServiceNames = classInstance.Get("CustomServiceNames");
-            JCObject val = (JCObject)retObjectCustomServiceNames;
-            return new ServiceNameElementCollection(val);
+            return new ServiceNameElementCollection(retObjectCustomServiceNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCustomServiceNames != null ? retObjectCustomServiceNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCustomServiceNames != null ? retObjectCustomServiceNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -286,10 +284,9 @@ public class ExtendedProtectionPolicyElement extends system.configuration.Config
         java.lang.Object retObjectPolicyEnforcement = null;
         try {
             retObjectPolicyEnforcement = classInstance.Get("PolicyEnforcement");
-            JCObject val = (JCObject)retObjectPolicyEnforcement;
-            return new PolicyEnforcement(val);
+            return new PolicyEnforcement(retObjectPolicyEnforcement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPolicyEnforcement != null ? retObjectPolicyEnforcement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPolicyEnforcement != null ? retObjectPolicyEnforcement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -350,10 +347,9 @@ public class ExtendedProtectionPolicyElement extends system.configuration.Config
         java.lang.Object retObjectProtectionScenario = null;
         try {
             retObjectProtectionScenario = classInstance.Get("ProtectionScenario");
-            JCObject val = (JCObject)retObjectProtectionScenario;
-            return new ProtectionScenario(val);
+            return new ProtectionScenario(retObjectProtectionScenario);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProtectionScenario != null ? retObjectProtectionScenario.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProtectionScenario != null ? retObjectProtectionScenario.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

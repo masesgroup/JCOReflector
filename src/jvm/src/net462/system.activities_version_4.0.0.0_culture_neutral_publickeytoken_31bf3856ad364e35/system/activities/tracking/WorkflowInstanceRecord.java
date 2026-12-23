@@ -290,10 +290,9 @@ public class WorkflowInstanceRecord extends system.activities.tracking.TrackingR
         java.lang.Object retObjectWorkflowDefinitionIdentity = null;
         try {
             retObjectWorkflowDefinitionIdentity = classInstance.Get("WorkflowDefinitionIdentity");
-            JCObject val = (JCObject)retObjectWorkflowDefinitionIdentity;
-            return new WorkflowIdentity(val);
+            return new WorkflowIdentity(retObjectWorkflowDefinitionIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWorkflowDefinitionIdentity != null ? retObjectWorkflowDefinitionIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWorkflowDefinitionIdentity != null ? retObjectWorkflowDefinitionIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

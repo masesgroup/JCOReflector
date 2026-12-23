@@ -214,10 +214,9 @@ public class ReaderWriterLock extends system.runtime.constrainedexecution.Critic
         java.lang.Object retObjectReleaseLock = null;
         try {
             retObjectReleaseLock = classInstance.Invoke("ReleaseLock");
-            JCObject objReleaseLock = (JCObject)retObjectReleaseLock;
-            return new LockCookie(objReleaseLock);
+            return new LockCookie(retObjectReleaseLock);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReleaseLock != null ? retObjectReleaseLock.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReleaseLock != null ? retObjectReleaseLock.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -254,10 +253,9 @@ public class ReaderWriterLock extends system.runtime.constrainedexecution.Critic
         java.lang.Object retObjectUpgradeToWriterLock = null;
         try {
             retObjectUpgradeToWriterLock = classInstance.Invoke("UpgradeToWriterLock", millisecondsTimeout);
-            JCObject objUpgradeToWriterLock = (JCObject)retObjectUpgradeToWriterLock;
-            return new LockCookie(objUpgradeToWriterLock);
+            return new LockCookie(retObjectUpgradeToWriterLock);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUpgradeToWriterLock != null ? retObjectUpgradeToWriterLock.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUpgradeToWriterLock != null ? retObjectUpgradeToWriterLock.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -292,10 +290,9 @@ public class ReaderWriterLock extends system.runtime.constrainedexecution.Critic
         java.lang.Object retObjectUpgradeToWriterLock = null;
         try {
             retObjectUpgradeToWriterLock = classInstance.Invoke("UpgradeToWriterLock", timeout == null ? null : timeout.getJCOInstance());
-            JCObject objUpgradeToWriterLock = (JCObject)retObjectUpgradeToWriterLock;
-            return new LockCookie(objUpgradeToWriterLock);
+            return new LockCookie(retObjectUpgradeToWriterLock);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUpgradeToWriterLock != null ? retObjectUpgradeToWriterLock.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUpgradeToWriterLock != null ? retObjectUpgradeToWriterLock.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

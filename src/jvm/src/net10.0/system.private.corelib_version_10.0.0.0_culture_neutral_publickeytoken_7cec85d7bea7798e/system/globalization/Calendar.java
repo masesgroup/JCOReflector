@@ -1265,10 +1265,9 @@ public class Calendar extends NetObject  {
         java.lang.Object retObjectAddDays = null;
         try {
             retObjectAddDays = classInstance.Invoke("AddDays", time == null ? null : time.getJCOInstance(), days);
-            JCObject objAddDays = (JCObject)retObjectAddDays;
-            return new DateTime(objAddDays);
+            return new DateTime(retObjectAddDays);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddDays != null ? retObjectAddDays.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddDays != null ? retObjectAddDays.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1298,10 +1297,9 @@ public class Calendar extends NetObject  {
         java.lang.Object retObjectAddHours = null;
         try {
             retObjectAddHours = classInstance.Invoke("AddHours", time == null ? null : time.getJCOInstance(), hours);
-            JCObject objAddHours = (JCObject)retObjectAddHours;
-            return new DateTime(objAddHours);
+            return new DateTime(retObjectAddHours);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddHours != null ? retObjectAddHours.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddHours != null ? retObjectAddHours.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1331,10 +1329,9 @@ public class Calendar extends NetObject  {
         java.lang.Object retObjectAddMilliseconds = null;
         try {
             retObjectAddMilliseconds = classInstance.Invoke("AddMilliseconds", time == null ? null : time.getJCOInstance(), milliseconds);
-            JCObject objAddMilliseconds = (JCObject)retObjectAddMilliseconds;
-            return new DateTime(objAddMilliseconds);
+            return new DateTime(retObjectAddMilliseconds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddMilliseconds != null ? retObjectAddMilliseconds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddMilliseconds != null ? retObjectAddMilliseconds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1364,10 +1361,9 @@ public class Calendar extends NetObject  {
         java.lang.Object retObjectAddMinutes = null;
         try {
             retObjectAddMinutes = classInstance.Invoke("AddMinutes", time == null ? null : time.getJCOInstance(), minutes);
-            JCObject objAddMinutes = (JCObject)retObjectAddMinutes;
-            return new DateTime(objAddMinutes);
+            return new DateTime(retObjectAddMinutes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddMinutes != null ? retObjectAddMinutes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddMinutes != null ? retObjectAddMinutes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1388,10 +1384,9 @@ public class Calendar extends NetObject  {
         java.lang.Object retObjectAddMonths = null;
         try {
             retObjectAddMonths = classInstance.Invoke("AddMonths", time == null ? null : time.getJCOInstance(), months);
-            JCObject objAddMonths = (JCObject)retObjectAddMonths;
-            return new DateTime(objAddMonths);
+            return new DateTime(retObjectAddMonths);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddMonths != null ? retObjectAddMonths.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddMonths != null ? retObjectAddMonths.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1421,10 +1416,9 @@ public class Calendar extends NetObject  {
         java.lang.Object retObjectAddSeconds = null;
         try {
             retObjectAddSeconds = classInstance.Invoke("AddSeconds", time == null ? null : time.getJCOInstance(), seconds);
-            JCObject objAddSeconds = (JCObject)retObjectAddSeconds;
-            return new DateTime(objAddSeconds);
+            return new DateTime(retObjectAddSeconds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddSeconds != null ? retObjectAddSeconds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddSeconds != null ? retObjectAddSeconds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1455,10 +1449,9 @@ public class Calendar extends NetObject  {
         java.lang.Object retObjectAddWeeks = null;
         try {
             retObjectAddWeeks = classInstance.Invoke("AddWeeks", time == null ? null : time.getJCOInstance(), weeks);
-            JCObject objAddWeeks = (JCObject)retObjectAddWeeks;
-            return new DateTime(objAddWeeks);
+            return new DateTime(retObjectAddWeeks);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddWeeks != null ? retObjectAddWeeks.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddWeeks != null ? retObjectAddWeeks.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1479,10 +1472,9 @@ public class Calendar extends NetObject  {
         java.lang.Object retObjectAddYears = null;
         try {
             retObjectAddYears = classInstance.Invoke("AddYears", time == null ? null : time.getJCOInstance(), years);
-            JCObject objAddYears = (JCObject)retObjectAddYears;
-            return new DateTime(objAddYears);
+            return new DateTime(retObjectAddYears);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddYears != null ? retObjectAddYears.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddYears != null ? retObjectAddYears.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1509,10 +1501,9 @@ public class Calendar extends NetObject  {
         java.lang.Object retObjectToDateTime = null;
         try {
             retObjectToDateTime = classInstance.Invoke("ToDateTime", year, month, day, hour, minute, second, millisecond, era);
-            JCObject objToDateTime = (JCObject)retObjectToDateTime;
-            return new DateTime(objToDateTime);
+            return new DateTime(retObjectToDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1538,10 +1529,9 @@ public class Calendar extends NetObject  {
         java.lang.Object retObjectToDateTime = null;
         try {
             retObjectToDateTime = classInstance.Invoke("ToDateTime", year, month, day, hour, minute, second, millisecond);
-            JCObject objToDateTime = (JCObject)retObjectToDateTime;
-            return new DateTime(objToDateTime);
+            return new DateTime(retObjectToDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1561,10 +1551,9 @@ public class Calendar extends NetObject  {
         java.lang.Object retObjectGetDayOfWeek = null;
         try {
             retObjectGetDayOfWeek = classInstance.Invoke("GetDayOfWeek", time == null ? null : time.getJCOInstance());
-            JCObject objGetDayOfWeek = (JCObject)retObjectGetDayOfWeek;
-            return new DayOfWeek(objGetDayOfWeek);
+            return new DayOfWeek(retObjectGetDayOfWeek);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDayOfWeek != null ? retObjectGetDayOfWeek.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDayOfWeek != null ? retObjectGetDayOfWeek.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1593,10 +1582,9 @@ public class Calendar extends NetObject  {
         java.lang.Object retObjectReadOnly = null;
         try {
             retObjectReadOnly = classType.Invoke("ReadOnly", calendar == null ? null : calendar.getJCOInstance());
-            JCObject objReadOnly = (JCObject)retObjectReadOnly;
-            return new Calendar(objReadOnly);
+            return new Calendar(retObjectReadOnly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadOnly != null ? retObjectReadOnly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadOnly != null ? retObjectReadOnly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1620,10 +1608,9 @@ public class Calendar extends NetObject  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1770,10 +1757,9 @@ public class Calendar extends NetObject  {
         java.lang.Object retObjectMaxSupportedDateTime = null;
         try {
             retObjectMaxSupportedDateTime = classInstance.Get("MaxSupportedDateTime");
-            JCObject val = (JCObject)retObjectMaxSupportedDateTime;
-            return new DateTime(val);
+            return new DateTime(retObjectMaxSupportedDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaxSupportedDateTime != null ? retObjectMaxSupportedDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaxSupportedDateTime != null ? retObjectMaxSupportedDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1792,10 +1778,9 @@ public class Calendar extends NetObject  {
         java.lang.Object retObjectMinSupportedDateTime = null;
         try {
             retObjectMinSupportedDateTime = classInstance.Get("MinSupportedDateTime");
-            JCObject val = (JCObject)retObjectMinSupportedDateTime;
-            return new DateTime(val);
+            return new DateTime(retObjectMinSupportedDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinSupportedDateTime != null ? retObjectMinSupportedDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinSupportedDateTime != null ? retObjectMinSupportedDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1814,10 +1799,9 @@ public class Calendar extends NetObject  {
         java.lang.Object retObjectAlgorithmType = null;
         try {
             retObjectAlgorithmType = classInstance.Get("AlgorithmType");
-            JCObject val = (JCObject)retObjectAlgorithmType;
-            return new CalendarAlgorithmType(val);
+            return new CalendarAlgorithmType(retObjectAlgorithmType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAlgorithmType != null ? retObjectAlgorithmType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAlgorithmType != null ? retObjectAlgorithmType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

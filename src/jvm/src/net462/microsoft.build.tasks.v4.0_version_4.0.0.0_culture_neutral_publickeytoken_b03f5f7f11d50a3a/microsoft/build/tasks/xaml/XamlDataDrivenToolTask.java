@@ -417,10 +417,9 @@ public class XamlDataDrivenToolTask extends microsoft.build.utilities.ToolTask  
         java.lang.Object retObjectActiveToolSwitchesValues = null;
         try {
             retObjectActiveToolSwitchesValues = classInstance.Get("ActiveToolSwitchesValues");
-            JCObject val = (JCObject)retObjectActiveToolSwitchesValues;
-            return new Dictionary_2(val);
+            return new Dictionary_2(retObjectActiveToolSwitchesValues);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActiveToolSwitchesValues != null ? retObjectActiveToolSwitchesValues.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActiveToolSwitchesValues != null ? retObjectActiveToolSwitchesValues.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

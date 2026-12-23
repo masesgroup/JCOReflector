@@ -192,10 +192,9 @@ public class FrameDimension extends NetObject  {
         java.lang.Object retObjectPage = null;
         try {
             retObjectPage = classType.Get("Page");
-            JCObject val = (JCObject)retObjectPage;
-            return new FrameDimension(val);
+            return new FrameDimension(retObjectPage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPage != null ? retObjectPage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPage != null ? retObjectPage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -214,10 +213,9 @@ public class FrameDimension extends NetObject  {
         java.lang.Object retObjectResolution = null;
         try {
             retObjectResolution = classType.Get("Resolution");
-            JCObject val = (JCObject)retObjectResolution;
-            return new FrameDimension(val);
+            return new FrameDimension(retObjectResolution);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolution != null ? retObjectResolution.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolution != null ? retObjectResolution.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -236,10 +234,9 @@ public class FrameDimension extends NetObject  {
         java.lang.Object retObjectTime = null;
         try {
             retObjectTime = classType.Get("Time");
-            JCObject val = (JCObject)retObjectTime;
-            return new FrameDimension(val);
+            return new FrameDimension(retObjectTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTime != null ? retObjectTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTime != null ? retObjectTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -258,10 +255,9 @@ public class FrameDimension extends NetObject  {
         java.lang.Object retObjectGuid = null;
         try {
             retObjectGuid = classInstance.Get("Guid");
-            JCObject val = (JCObject)retObjectGuid;
-            return new Guid(val);
+            return new Guid(retObjectGuid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGuid != null ? retObjectGuid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGuid != null ? retObjectGuid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

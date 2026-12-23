@@ -224,10 +224,9 @@ public class ISecurityCapabilitiesImplementation extends NetObject implements IS
         java.lang.Object retObjectSupportedRequestProtectionLevel = null;
         try {
             retObjectSupportedRequestProtectionLevel = classInstance.Get("SupportedRequestProtectionLevel");
-            JCObject val = (JCObject)retObjectSupportedRequestProtectionLevel;
-            return new ProtectionLevel(val);
+            return new ProtectionLevel(retObjectSupportedRequestProtectionLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSupportedRequestProtectionLevel != null ? retObjectSupportedRequestProtectionLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSupportedRequestProtectionLevel != null ? retObjectSupportedRequestProtectionLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -246,10 +245,9 @@ public class ISecurityCapabilitiesImplementation extends NetObject implements IS
         java.lang.Object retObjectSupportedResponseProtectionLevel = null;
         try {
             retObjectSupportedResponseProtectionLevel = classInstance.Get("SupportedResponseProtectionLevel");
-            JCObject val = (JCObject)retObjectSupportedResponseProtectionLevel;
-            return new ProtectionLevel(val);
+            return new ProtectionLevel(retObjectSupportedResponseProtectionLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSupportedResponseProtectionLevel != null ? retObjectSupportedResponseProtectionLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSupportedResponseProtectionLevel != null ? retObjectSupportedResponseProtectionLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

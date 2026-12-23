@@ -250,10 +250,9 @@ public class EntityContainer extends system.data.metadata.edm.GlobalItem  {
         java.lang.Object retObjectGetEntitySetByName = null;
         try {
             retObjectGetEntitySetByName = classInstance.Invoke("GetEntitySetByName", name, ignoreCase);
-            JCObject objGetEntitySetByName = (JCObject)retObjectGetEntitySetByName;
-            return new EntitySet(objGetEntitySetByName);
+            return new EntitySet(retObjectGetEntitySetByName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEntitySetByName != null ? retObjectGetEntitySetByName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEntitySetByName != null ? retObjectGetEntitySetByName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -281,10 +280,9 @@ public class EntityContainer extends system.data.metadata.edm.GlobalItem  {
         java.lang.Object retObjectGetRelationshipSetByName = null;
         try {
             retObjectGetRelationshipSetByName = classInstance.Invoke("GetRelationshipSetByName", name, ignoreCase);
-            JCObject objGetRelationshipSetByName = (JCObject)retObjectGetRelationshipSetByName;
-            return new RelationshipSet(objGetRelationshipSetByName);
+            return new RelationshipSet(retObjectGetRelationshipSetByName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRelationshipSetByName != null ? retObjectGetRelationshipSetByName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRelationshipSetByName != null ? retObjectGetRelationshipSetByName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -307,10 +305,9 @@ public class EntityContainer extends system.data.metadata.edm.GlobalItem  {
         java.lang.Object retObjectFunctionImports = null;
         try {
             retObjectFunctionImports = classInstance.Get("FunctionImports");
-            JCObject val = (JCObject)retObjectFunctionImports;
-            return new ReadOnlyMetadataCollection_1(val);
+            return new ReadOnlyMetadataCollection_1(retObjectFunctionImports);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFunctionImports != null ? retObjectFunctionImports.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFunctionImports != null ? retObjectFunctionImports.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -329,10 +326,9 @@ public class EntityContainer extends system.data.metadata.edm.GlobalItem  {
         java.lang.Object retObjectBaseEntitySets = null;
         try {
             retObjectBaseEntitySets = classInstance.Get("BaseEntitySets");
-            JCObject val = (JCObject)retObjectBaseEntitySets;
-            return new ReadOnlyMetadataCollection_1(val);
+            return new ReadOnlyMetadataCollection_1(retObjectBaseEntitySets);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBaseEntitySets != null ? retObjectBaseEntitySets.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBaseEntitySets != null ? retObjectBaseEntitySets.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

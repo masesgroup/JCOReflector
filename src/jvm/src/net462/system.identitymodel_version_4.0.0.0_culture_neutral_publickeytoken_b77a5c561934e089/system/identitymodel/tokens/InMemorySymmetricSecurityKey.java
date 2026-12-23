@@ -796,10 +796,9 @@ public class InMemorySymmetricSecurityKey extends system.identitymodel.tokens.Sy
         java.lang.Object retObjectGetDecryptionTransform = null;
         try {
             retObjectGetDecryptionTransform = classInstance.Invoke("GetDecryptionTransform", algorithm, iv);
-            JCObject objGetDecryptionTransform = (JCObject)retObjectGetDecryptionTransform;
-            return new ICryptoTransformImplementation(objGetDecryptionTransform);
+            return new ICryptoTransformImplementation(retObjectGetDecryptionTransform);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDecryptionTransform != null ? retObjectGetDecryptionTransform.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDecryptionTransform != null ? retObjectGetDecryptionTransform.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -840,10 +839,9 @@ public class InMemorySymmetricSecurityKey extends system.identitymodel.tokens.Sy
         java.lang.Object retObjectGetDecryptionTransform = null;
         try {
             retObjectGetDecryptionTransform = classInstance.Invoke("GetDecryptionTransform", dupParam0, dupParam1.getJCRefOut());
-            JCObject objGetDecryptionTransform = (JCObject)retObjectGetDecryptionTransform;
-            return new ICryptoTransformImplementation(objGetDecryptionTransform);
+            return new ICryptoTransformImplementation(retObjectGetDecryptionTransform);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDecryptionTransform != null ? retObjectGetDecryptionTransform.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDecryptionTransform != null ? retObjectGetDecryptionTransform.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -884,10 +882,9 @@ public class InMemorySymmetricSecurityKey extends system.identitymodel.tokens.Sy
         java.lang.Object retObjectGetEncryptionTransform = null;
         try {
             retObjectGetEncryptionTransform = classInstance.Invoke("GetEncryptionTransform", algorithm, iv);
-            JCObject objGetEncryptionTransform = (JCObject)retObjectGetEncryptionTransform;
-            return new ICryptoTransformImplementation(objGetEncryptionTransform);
+            return new ICryptoTransformImplementation(retObjectGetEncryptionTransform);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEncryptionTransform != null ? retObjectGetEncryptionTransform.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEncryptionTransform != null ? retObjectGetEncryptionTransform.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -928,10 +925,9 @@ public class InMemorySymmetricSecurityKey extends system.identitymodel.tokens.Sy
         java.lang.Object retObjectGetEncryptionTransform = null;
         try {
             retObjectGetEncryptionTransform = classInstance.Invoke("GetEncryptionTransform", dupParam0, dupParam1.getJCRefOut());
-            JCObject objGetEncryptionTransform = (JCObject)retObjectGetEncryptionTransform;
-            return new ICryptoTransformImplementation(objGetEncryptionTransform);
+            return new ICryptoTransformImplementation(retObjectGetEncryptionTransform);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEncryptionTransform != null ? retObjectGetEncryptionTransform.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEncryptionTransform != null ? retObjectGetEncryptionTransform.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -971,10 +967,9 @@ public class InMemorySymmetricSecurityKey extends system.identitymodel.tokens.Sy
         java.lang.Object retObjectGetKeyedHashAlgorithm = null;
         try {
             retObjectGetKeyedHashAlgorithm = classInstance.Invoke("GetKeyedHashAlgorithm", algorithm);
-            JCObject objGetKeyedHashAlgorithm = (JCObject)retObjectGetKeyedHashAlgorithm;
-            return new KeyedHashAlgorithm(objGetKeyedHashAlgorithm);
+            return new KeyedHashAlgorithm(retObjectGetKeyedHashAlgorithm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetKeyedHashAlgorithm != null ? retObjectGetKeyedHashAlgorithm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetKeyedHashAlgorithm != null ? retObjectGetKeyedHashAlgorithm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1014,10 +1009,9 @@ public class InMemorySymmetricSecurityKey extends system.identitymodel.tokens.Sy
         java.lang.Object retObjectGetSymmetricAlgorithm = null;
         try {
             retObjectGetSymmetricAlgorithm = classInstance.Invoke("GetSymmetricAlgorithm", algorithm);
-            JCObject objGetSymmetricAlgorithm = (JCObject)retObjectGetSymmetricAlgorithm;
-            return new SymmetricAlgorithm(objGetSymmetricAlgorithm);
+            return new SymmetricAlgorithm(retObjectGetSymmetricAlgorithm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSymmetricAlgorithm != null ? retObjectGetSymmetricAlgorithm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSymmetricAlgorithm != null ? retObjectGetSymmetricAlgorithm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

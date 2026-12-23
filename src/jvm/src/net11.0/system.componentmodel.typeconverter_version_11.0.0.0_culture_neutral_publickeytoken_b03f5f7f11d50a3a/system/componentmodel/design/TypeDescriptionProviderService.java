@@ -169,10 +169,9 @@ public class TypeDescriptionProviderService extends NetObject  {
         java.lang.Object retObjectGetProvider = null;
         try {
             retObjectGetProvider = classInstance.Invoke("GetProvider", instance == null ? null : instance.getJCOInstance());
-            JCObject objGetProvider = (JCObject)retObjectGetProvider;
-            return new TypeDescriptionProvider(objGetProvider);
+            return new TypeDescriptionProvider(retObjectGetProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetProvider != null ? retObjectGetProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetProvider != null ? retObjectGetProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -192,10 +191,9 @@ public class TypeDescriptionProviderService extends NetObject  {
         java.lang.Object retObjectGetProvider = null;
         try {
             retObjectGetProvider = classInstance.Invoke("GetProvider", type == null ? null : type.getJCOInstance());
-            JCObject objGetProvider = (JCObject)retObjectGetProvider;
-            return new TypeDescriptionProvider(objGetProvider);
+            return new TypeDescriptionProvider(retObjectGetProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetProvider != null ? retObjectGetProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetProvider != null ? retObjectGetProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

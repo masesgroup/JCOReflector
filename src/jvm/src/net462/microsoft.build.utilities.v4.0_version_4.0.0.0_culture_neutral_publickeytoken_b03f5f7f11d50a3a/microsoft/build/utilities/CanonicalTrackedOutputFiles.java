@@ -964,10 +964,9 @@ public class CanonicalTrackedOutputFiles extends NetObject  {
         java.lang.Object retObjectDependencyTable = null;
         try {
             retObjectDependencyTable = classInstance.Get("DependencyTable");
-            JCObject val = (JCObject)retObjectDependencyTable;
-            return new Dictionary_2(val);
+            return new Dictionary_2(retObjectDependencyTable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDependencyTable != null ? retObjectDependencyTable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDependencyTable != null ? retObjectDependencyTable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

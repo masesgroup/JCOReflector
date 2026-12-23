@@ -194,10 +194,9 @@ public class NamespaceResolveEventArgs extends system.EventArgs  {
         java.lang.Object retObjectResolvedAssemblies = null;
         try {
             retObjectResolvedAssemblies = classInstance.Get("ResolvedAssemblies");
-            JCObject val = (JCObject)retObjectResolvedAssemblies;
-            return new Collection_1(val);
+            return new Collection_1(retObjectResolvedAssemblies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolvedAssemblies != null ? retObjectResolvedAssemblies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolvedAssemblies != null ? retObjectResolvedAssemblies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +215,9 @@ public class NamespaceResolveEventArgs extends system.EventArgs  {
         java.lang.Object retObjectRequestingAssembly = null;
         try {
             retObjectRequestingAssembly = classInstance.Get("RequestingAssembly");
-            JCObject val = (JCObject)retObjectRequestingAssembly;
-            return new Assembly(val);
+            return new Assembly(retObjectRequestingAssembly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRequestingAssembly != null ? retObjectRequestingAssembly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRequestingAssembly != null ? retObjectRequestingAssembly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

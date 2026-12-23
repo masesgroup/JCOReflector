@@ -987,10 +987,9 @@ public class XslCompiledTransform extends NetObject  {
         java.lang.Object retObjectOutputSettings = null;
         try {
             retObjectOutputSettings = classInstance.Get("OutputSettings");
-            JCObject val = (JCObject)retObjectOutputSettings;
-            return new XmlWriterSettings(val);
+            return new XmlWriterSettings(retObjectOutputSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutputSettings != null ? retObjectOutputSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutputSettings != null ? retObjectOutputSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

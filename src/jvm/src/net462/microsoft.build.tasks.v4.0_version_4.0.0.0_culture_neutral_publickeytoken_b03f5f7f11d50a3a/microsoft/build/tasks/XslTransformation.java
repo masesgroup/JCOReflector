@@ -238,10 +238,9 @@ public class XslTransformation extends microsoft.build.tasks.TaskExtension  {
         java.lang.Object retObjectXslCompiledDllPath = null;
         try {
             retObjectXslCompiledDllPath = classInstance.Get("XslCompiledDllPath");
-            JCObject val = (JCObject)retObjectXslCompiledDllPath;
-            return new ITaskItemImplementation(val);
+            return new ITaskItemImplementation(retObjectXslCompiledDllPath);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXslCompiledDllPath != null ? retObjectXslCompiledDllPath.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXslCompiledDllPath != null ? retObjectXslCompiledDllPath.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -277,10 +276,9 @@ public class XslTransformation extends microsoft.build.tasks.TaskExtension  {
         java.lang.Object retObjectXslInputPath = null;
         try {
             retObjectXslInputPath = classInstance.Get("XslInputPath");
-            JCObject val = (JCObject)retObjectXslInputPath;
-            return new ITaskItemImplementation(val);
+            return new ITaskItemImplementation(retObjectXslInputPath);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXslInputPath != null ? retObjectXslInputPath.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXslInputPath != null ? retObjectXslInputPath.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

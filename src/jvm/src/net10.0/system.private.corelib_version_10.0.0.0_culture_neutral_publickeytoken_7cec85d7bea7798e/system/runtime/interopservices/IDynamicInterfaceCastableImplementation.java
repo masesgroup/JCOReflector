@@ -181,10 +181,9 @@ public class IDynamicInterfaceCastableImplementation extends NetObject implement
         java.lang.Object retObjectGetInterfaceImplementation = null;
         try {
             retObjectGetInterfaceImplementation = classInstance.Invoke("GetInterfaceImplementation", interfaceType == null ? null : interfaceType.getJCOInstance());
-            JCObject objGetInterfaceImplementation = (JCObject)retObjectGetInterfaceImplementation;
-            return new RuntimeTypeHandle(objGetInterfaceImplementation);
+            return new RuntimeTypeHandle(retObjectGetInterfaceImplementation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetInterfaceImplementation != null ? retObjectGetInterfaceImplementation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetInterfaceImplementation != null ? retObjectGetInterfaceImplementation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

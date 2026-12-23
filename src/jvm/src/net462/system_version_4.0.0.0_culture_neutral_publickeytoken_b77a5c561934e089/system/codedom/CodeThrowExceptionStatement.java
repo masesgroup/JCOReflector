@@ -204,10 +204,9 @@ public class CodeThrowExceptionStatement extends system.codedom.CodeStatement  {
         java.lang.Object retObjectToThrow = null;
         try {
             retObjectToThrow = classInstance.Get("ToThrow");
-            JCObject val = (JCObject)retObjectToThrow;
-            return new CodeExpression(val);
+            return new CodeExpression(retObjectToThrow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToThrow != null ? retObjectToThrow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToThrow != null ? retObjectToThrow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

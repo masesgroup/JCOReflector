@@ -436,10 +436,9 @@ public class SamlAuthorityBinding extends NetObject  {
         java.lang.Object retObjectAuthorityKind = null;
         try {
             retObjectAuthorityKind = classInstance.Get("AuthorityKind");
-            JCObject val = (JCObject)retObjectAuthorityKind;
-            return new XmlQualifiedName(val);
+            return new XmlQualifiedName(retObjectAuthorityKind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthorityKind != null ? retObjectAuthorityKind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthorityKind != null ? retObjectAuthorityKind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

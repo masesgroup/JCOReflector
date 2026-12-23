@@ -271,10 +271,9 @@ public class NamedPipeTransportElement extends system.servicemodel.configuration
         java.lang.Object retObjectConnectionPoolSettings = null;
         try {
             retObjectConnectionPoolSettings = classInstance.Get("ConnectionPoolSettings");
-            JCObject val = (JCObject)retObjectConnectionPoolSettings;
-            return new NamedPipeConnectionPoolSettingsElement(val);
+            return new NamedPipeConnectionPoolSettingsElement(retObjectConnectionPoolSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnectionPoolSettings != null ? retObjectConnectionPoolSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnectionPoolSettings != null ? retObjectConnectionPoolSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -345,10 +344,9 @@ public class NamedPipeTransportElement extends system.servicemodel.configuration
         java.lang.Object retObjectPipeSettings = null;
         try {
             retObjectPipeSettings = classInstance.Get("PipeSettings");
-            JCObject val = (JCObject)retObjectPipeSettings;
-            return new NamedPipeSettingsElement(val);
+            return new NamedPipeSettingsElement(retObjectPipeSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPipeSettings != null ? retObjectPipeSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPipeSettings != null ? retObjectPipeSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

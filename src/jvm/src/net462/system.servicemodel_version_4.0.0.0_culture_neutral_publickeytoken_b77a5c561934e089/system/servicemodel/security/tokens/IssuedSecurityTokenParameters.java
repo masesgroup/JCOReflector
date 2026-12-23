@@ -263,10 +263,9 @@ public class IssuedSecurityTokenParameters extends system.servicemodel.security.
         java.lang.Object retObjectCreateRequestParameters = null;
         try {
             retObjectCreateRequestParameters = classInstance.Invoke("CreateRequestParameters", messageSecurityVersion == null ? null : messageSecurityVersion.getJCOInstance(), securityTokenSerializer == null ? null : securityTokenSerializer.getJCOInstance());
-            JCObject objCreateRequestParameters = (JCObject)retObjectCreateRequestParameters;
-            return new Collection_1(objCreateRequestParameters);
+            return new Collection_1(retObjectCreateRequestParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateRequestParameters != null ? retObjectCreateRequestParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRequestParameters != null ? retObjectCreateRequestParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -406,10 +405,9 @@ public class IssuedSecurityTokenParameters extends system.servicemodel.security.
         java.lang.Object retObjectClaimTypeRequirements = null;
         try {
             retObjectClaimTypeRequirements = classInstance.Get("ClaimTypeRequirements");
-            JCObject val = (JCObject)retObjectClaimTypeRequirements;
-            return new Collection_1(val);
+            return new Collection_1(retObjectClaimTypeRequirements);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClaimTypeRequirements != null ? retObjectClaimTypeRequirements.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClaimTypeRequirements != null ? retObjectClaimTypeRequirements.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -428,10 +426,9 @@ public class IssuedSecurityTokenParameters extends system.servicemodel.security.
         java.lang.Object retObjectAdditionalRequestParameters = null;
         try {
             retObjectAdditionalRequestParameters = classInstance.Get("AdditionalRequestParameters");
-            JCObject val = (JCObject)retObjectAdditionalRequestParameters;
-            return new Collection_1(val);
+            return new Collection_1(retObjectAdditionalRequestParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdditionalRequestParameters != null ? retObjectAdditionalRequestParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdditionalRequestParameters != null ? retObjectAdditionalRequestParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -450,10 +447,9 @@ public class IssuedSecurityTokenParameters extends system.servicemodel.security.
         java.lang.Object retObjectKeyType = null;
         try {
             retObjectKeyType = classInstance.Get("KeyType");
-            JCObject val = (JCObject)retObjectKeyType;
-            return new SecurityKeyType(val);
+            return new SecurityKeyType(retObjectKeyType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyType != null ? retObjectKeyType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyType != null ? retObjectKeyType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -506,10 +502,9 @@ public class IssuedSecurityTokenParameters extends system.servicemodel.security.
         java.lang.Object retObjectIssuerBinding = null;
         try {
             retObjectIssuerBinding = classInstance.Get("IssuerBinding");
-            JCObject val = (JCObject)retObjectIssuerBinding;
-            return new system.servicemodel.channels.Binding(val);
+            return new system.servicemodel.channels.Binding(retObjectIssuerBinding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIssuerBinding != null ? retObjectIssuerBinding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIssuerBinding != null ? retObjectIssuerBinding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -545,10 +540,9 @@ public class IssuedSecurityTokenParameters extends system.servicemodel.security.
         java.lang.Object retObjectIssuerAddress = null;
         try {
             retObjectIssuerAddress = classInstance.Get("IssuerAddress");
-            JCObject val = (JCObject)retObjectIssuerAddress;
-            return new EndpointAddress(val);
+            return new EndpointAddress(retObjectIssuerAddress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIssuerAddress != null ? retObjectIssuerAddress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIssuerAddress != null ? retObjectIssuerAddress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -584,10 +578,9 @@ public class IssuedSecurityTokenParameters extends system.servicemodel.security.
         java.lang.Object retObjectIssuerMetadataAddress = null;
         try {
             retObjectIssuerMetadataAddress = classInstance.Get("IssuerMetadataAddress");
-            JCObject val = (JCObject)retObjectIssuerMetadataAddress;
-            return new EndpointAddress(val);
+            return new EndpointAddress(retObjectIssuerMetadataAddress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIssuerMetadataAddress != null ? retObjectIssuerMetadataAddress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIssuerMetadataAddress != null ? retObjectIssuerMetadataAddress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -623,10 +616,9 @@ public class IssuedSecurityTokenParameters extends system.servicemodel.security.
         java.lang.Object retObjectDefaultMessageSecurityVersion = null;
         try {
             retObjectDefaultMessageSecurityVersion = classInstance.Get("DefaultMessageSecurityVersion");
-            JCObject val = (JCObject)retObjectDefaultMessageSecurityVersion;
-            return new MessageSecurityVersion(val);
+            return new MessageSecurityVersion(retObjectDefaultMessageSecurityVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultMessageSecurityVersion != null ? retObjectDefaultMessageSecurityVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultMessageSecurityVersion != null ? retObjectDefaultMessageSecurityVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -230,10 +230,9 @@ public class PEHeaderBuilder extends NetObject  {
         java.lang.Object retObjectCreateExecutableHeader = null;
         try {
             retObjectCreateExecutableHeader = classType.Invoke("CreateExecutableHeader");
-            JCObject objCreateExecutableHeader = (JCObject)retObjectCreateExecutableHeader;
-            return new PEHeaderBuilder(objCreateExecutableHeader);
+            return new PEHeaderBuilder(retObjectCreateExecutableHeader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateExecutableHeader != null ? retObjectCreateExecutableHeader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateExecutableHeader != null ? retObjectCreateExecutableHeader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -261,10 +260,9 @@ public class PEHeaderBuilder extends NetObject  {
         java.lang.Object retObjectCreateLibraryHeader = null;
         try {
             retObjectCreateLibraryHeader = classType.Invoke("CreateLibraryHeader");
-            JCObject objCreateLibraryHeader = (JCObject)retObjectCreateLibraryHeader;
-            return new PEHeaderBuilder(objCreateLibraryHeader);
+            return new PEHeaderBuilder(retObjectCreateLibraryHeader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateLibraryHeader != null ? retObjectCreateLibraryHeader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateLibraryHeader != null ? retObjectCreateLibraryHeader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -475,10 +473,9 @@ public class PEHeaderBuilder extends NetObject  {
         java.lang.Object retObjectImageCharacteristics = null;
         try {
             retObjectImageCharacteristics = classInstance.Get("ImageCharacteristics");
-            JCObject val = (JCObject)retObjectImageCharacteristics;
-            return new Characteristics(val);
+            return new Characteristics(retObjectImageCharacteristics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImageCharacteristics != null ? retObjectImageCharacteristics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImageCharacteristics != null ? retObjectImageCharacteristics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -497,10 +494,9 @@ public class PEHeaderBuilder extends NetObject  {
         java.lang.Object retObjectDllCharacteristics = null;
         try {
             retObjectDllCharacteristics = classInstance.Get("DllCharacteristics");
-            JCObject val = (JCObject)retObjectDllCharacteristics;
-            return new DllCharacteristics(val);
+            return new DllCharacteristics(retObjectDllCharacteristics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDllCharacteristics != null ? retObjectDllCharacteristics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDllCharacteristics != null ? retObjectDllCharacteristics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -519,10 +515,9 @@ public class PEHeaderBuilder extends NetObject  {
         java.lang.Object retObjectMachine = null;
         try {
             retObjectMachine = classInstance.Get("Machine");
-            JCObject val = (JCObject)retObjectMachine;
-            return new Machine(val);
+            return new Machine(retObjectMachine);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMachine != null ? retObjectMachine.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMachine != null ? retObjectMachine.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -541,10 +536,9 @@ public class PEHeaderBuilder extends NetObject  {
         java.lang.Object retObjectSubsystem = null;
         try {
             retObjectSubsystem = classInstance.Get("Subsystem");
-            JCObject val = (JCObject)retObjectSubsystem;
-            return new Subsystem(val);
+            return new Subsystem(retObjectSubsystem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubsystem != null ? retObjectSubsystem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubsystem != null ? retObjectSubsystem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -563,10 +557,9 @@ public class PEHeaderBuilder extends NetObject  {
         java.lang.Object retObjectMajorImageVersion = null;
         try {
             retObjectMajorImageVersion = classInstance.Get("MajorImageVersion");
-            JCObject val = (JCObject)retObjectMajorImageVersion;
-            return new UInt16(val);
+            return new UInt16(retObjectMajorImageVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMajorImageVersion != null ? retObjectMajorImageVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMajorImageVersion != null ? retObjectMajorImageVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -585,10 +578,9 @@ public class PEHeaderBuilder extends NetObject  {
         java.lang.Object retObjectMajorOperatingSystemVersion = null;
         try {
             retObjectMajorOperatingSystemVersion = classInstance.Get("MajorOperatingSystemVersion");
-            JCObject val = (JCObject)retObjectMajorOperatingSystemVersion;
-            return new UInt16(val);
+            return new UInt16(retObjectMajorOperatingSystemVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMajorOperatingSystemVersion != null ? retObjectMajorOperatingSystemVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMajorOperatingSystemVersion != null ? retObjectMajorOperatingSystemVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -607,10 +599,9 @@ public class PEHeaderBuilder extends NetObject  {
         java.lang.Object retObjectMajorSubsystemVersion = null;
         try {
             retObjectMajorSubsystemVersion = classInstance.Get("MajorSubsystemVersion");
-            JCObject val = (JCObject)retObjectMajorSubsystemVersion;
-            return new UInt16(val);
+            return new UInt16(retObjectMajorSubsystemVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMajorSubsystemVersion != null ? retObjectMajorSubsystemVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMajorSubsystemVersion != null ? retObjectMajorSubsystemVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -629,10 +620,9 @@ public class PEHeaderBuilder extends NetObject  {
         java.lang.Object retObjectMinorImageVersion = null;
         try {
             retObjectMinorImageVersion = classInstance.Get("MinorImageVersion");
-            JCObject val = (JCObject)retObjectMinorImageVersion;
-            return new UInt16(val);
+            return new UInt16(retObjectMinorImageVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinorImageVersion != null ? retObjectMinorImageVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinorImageVersion != null ? retObjectMinorImageVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -651,10 +641,9 @@ public class PEHeaderBuilder extends NetObject  {
         java.lang.Object retObjectMinorOperatingSystemVersion = null;
         try {
             retObjectMinorOperatingSystemVersion = classInstance.Get("MinorOperatingSystemVersion");
-            JCObject val = (JCObject)retObjectMinorOperatingSystemVersion;
-            return new UInt16(val);
+            return new UInt16(retObjectMinorOperatingSystemVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinorOperatingSystemVersion != null ? retObjectMinorOperatingSystemVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinorOperatingSystemVersion != null ? retObjectMinorOperatingSystemVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -673,10 +662,9 @@ public class PEHeaderBuilder extends NetObject  {
         java.lang.Object retObjectMinorSubsystemVersion = null;
         try {
             retObjectMinorSubsystemVersion = classInstance.Get("MinorSubsystemVersion");
-            JCObject val = (JCObject)retObjectMinorSubsystemVersion;
-            return new UInt16(val);
+            return new UInt16(retObjectMinorSubsystemVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinorSubsystemVersion != null ? retObjectMinorSubsystemVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinorSubsystemVersion != null ? retObjectMinorSubsystemVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -695,10 +683,9 @@ public class PEHeaderBuilder extends NetObject  {
         java.lang.Object retObjectImageBase = null;
         try {
             retObjectImageBase = classInstance.Get("ImageBase");
-            JCObject val = (JCObject)retObjectImageBase;
-            return new UInt64(val);
+            return new UInt64(retObjectImageBase);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImageBase != null ? retObjectImageBase.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImageBase != null ? retObjectImageBase.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -717,10 +704,9 @@ public class PEHeaderBuilder extends NetObject  {
         java.lang.Object retObjectSizeOfHeapCommit = null;
         try {
             retObjectSizeOfHeapCommit = classInstance.Get("SizeOfHeapCommit");
-            JCObject val = (JCObject)retObjectSizeOfHeapCommit;
-            return new UInt64(val);
+            return new UInt64(retObjectSizeOfHeapCommit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSizeOfHeapCommit != null ? retObjectSizeOfHeapCommit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSizeOfHeapCommit != null ? retObjectSizeOfHeapCommit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -739,10 +725,9 @@ public class PEHeaderBuilder extends NetObject  {
         java.lang.Object retObjectSizeOfHeapReserve = null;
         try {
             retObjectSizeOfHeapReserve = classInstance.Get("SizeOfHeapReserve");
-            JCObject val = (JCObject)retObjectSizeOfHeapReserve;
-            return new UInt64(val);
+            return new UInt64(retObjectSizeOfHeapReserve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSizeOfHeapReserve != null ? retObjectSizeOfHeapReserve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSizeOfHeapReserve != null ? retObjectSizeOfHeapReserve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -761,10 +746,9 @@ public class PEHeaderBuilder extends NetObject  {
         java.lang.Object retObjectSizeOfStackCommit = null;
         try {
             retObjectSizeOfStackCommit = classInstance.Get("SizeOfStackCommit");
-            JCObject val = (JCObject)retObjectSizeOfStackCommit;
-            return new UInt64(val);
+            return new UInt64(retObjectSizeOfStackCommit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSizeOfStackCommit != null ? retObjectSizeOfStackCommit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSizeOfStackCommit != null ? retObjectSizeOfStackCommit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -783,10 +767,9 @@ public class PEHeaderBuilder extends NetObject  {
         java.lang.Object retObjectSizeOfStackReserve = null;
         try {
             retObjectSizeOfStackReserve = classInstance.Get("SizeOfStackReserve");
-            JCObject val = (JCObject)retObjectSizeOfStackReserve;
-            return new UInt64(val);
+            return new UInt64(retObjectSizeOfStackReserve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSizeOfStackReserve != null ? retObjectSizeOfStackReserve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSizeOfStackReserve != null ? retObjectSizeOfStackReserve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

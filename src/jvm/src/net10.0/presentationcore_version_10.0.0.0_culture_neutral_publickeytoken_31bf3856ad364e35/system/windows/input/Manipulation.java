@@ -216,10 +216,9 @@ public class Manipulation extends NetObject  {
         java.lang.Object retObjectGetManipulationContainer = null;
         try {
             retObjectGetManipulationContainer = classType.Invoke("GetManipulationContainer", element == null ? null : element.getJCOInstance());
-            JCObject objGetManipulationContainer = (JCObject)retObjectGetManipulationContainer;
-            return new IInputElementImplementation(objGetManipulationContainer);
+            return new IInputElementImplementation(retObjectGetManipulationContainer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetManipulationContainer != null ? retObjectGetManipulationContainer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetManipulationContainer != null ? retObjectGetManipulationContainer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -248,10 +247,9 @@ public class Manipulation extends NetObject  {
         java.lang.Object retObjectGetManipulationMode = null;
         try {
             retObjectGetManipulationMode = classType.Invoke("GetManipulationMode", element == null ? null : element.getJCOInstance());
-            JCObject objGetManipulationMode = (JCObject)retObjectGetManipulationMode;
-            return new ManipulationModes(objGetManipulationMode);
+            return new ManipulationModes(retObjectGetManipulationMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetManipulationMode != null ? retObjectGetManipulationMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetManipulationMode != null ? retObjectGetManipulationMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -280,10 +278,9 @@ public class Manipulation extends NetObject  {
         java.lang.Object retObjectGetManipulationPivot = null;
         try {
             retObjectGetManipulationPivot = classType.Invoke("GetManipulationPivot", element == null ? null : element.getJCOInstance());
-            JCObject objGetManipulationPivot = (JCObject)retObjectGetManipulationPivot;
-            return new ManipulationPivot(objGetManipulationPivot);
+            return new ManipulationPivot(retObjectGetManipulationPivot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetManipulationPivot != null ? retObjectGetManipulationPivot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetManipulationPivot != null ? retObjectGetManipulationPivot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

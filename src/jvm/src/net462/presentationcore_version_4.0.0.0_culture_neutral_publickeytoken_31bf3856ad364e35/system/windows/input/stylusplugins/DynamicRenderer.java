@@ -231,10 +231,9 @@ public class DynamicRenderer extends system.windows.input.stylusplugins.StylusPl
         java.lang.Object retObjectDrawingAttributes = null;
         try {
             retObjectDrawingAttributes = classInstance.Get("DrawingAttributes");
-            JCObject val = (JCObject)retObjectDrawingAttributes;
-            return new DrawingAttributes(val);
+            return new DrawingAttributes(retObjectDrawingAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDrawingAttributes != null ? retObjectDrawingAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDrawingAttributes != null ? retObjectDrawingAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -286,10 +285,9 @@ public class DynamicRenderer extends system.windows.input.stylusplugins.StylusPl
         java.lang.Object retObjectRootVisual = null;
         try {
             retObjectRootVisual = classInstance.Get("RootVisual");
-            JCObject val = (JCObject)retObjectRootVisual;
-            return new Visual(val);
+            return new Visual(retObjectRootVisual);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRootVisual != null ? retObjectRootVisual.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRootVisual != null ? retObjectRootVisual.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

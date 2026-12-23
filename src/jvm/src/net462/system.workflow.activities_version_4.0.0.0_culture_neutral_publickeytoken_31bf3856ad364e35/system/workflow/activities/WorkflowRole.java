@@ -191,10 +191,9 @@ public class WorkflowRole extends NetObject  {
         java.lang.Object retObjectGetIdentities = null;
         try {
             retObjectGetIdentities = classInstance.Invoke("GetIdentities");
-            JCObject objGetIdentities = (JCObject)retObjectGetIdentities;
-            return new IList_1Implementation(objGetIdentities);
+            return new IList_1Implementation(retObjectGetIdentities);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetIdentities != null ? retObjectGetIdentities.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetIdentities != null ? retObjectGetIdentities.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

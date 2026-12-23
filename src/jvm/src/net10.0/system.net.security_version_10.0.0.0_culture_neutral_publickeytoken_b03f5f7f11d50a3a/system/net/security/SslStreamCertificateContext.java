@@ -191,10 +191,9 @@ public class SslStreamCertificateContext extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", target == null ? null : target.getJCOInstance(), additionalCertificates == null ? null : additionalCertificates.getJCOInstance(), offline, trust == null ? null : trust.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new SslStreamCertificateContext(objCreate);
+            return new SslStreamCertificateContext(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -227,10 +226,9 @@ public class SslStreamCertificateContext extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", target == null ? null : target.getJCOInstance(), additionalCertificates == null ? null : additionalCertificates.getJCOInstance(), offline);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new SslStreamCertificateContext(objCreate);
+            return new SslStreamCertificateContext(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -253,10 +251,9 @@ public class SslStreamCertificateContext extends NetObject  {
         java.lang.Object retObjectIntermediateCertificates = null;
         try {
             retObjectIntermediateCertificates = classInstance.Get("IntermediateCertificates");
-            JCObject val = (JCObject)retObjectIntermediateCertificates;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectIntermediateCertificates);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIntermediateCertificates != null ? retObjectIntermediateCertificates.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIntermediateCertificates != null ? retObjectIntermediateCertificates.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -275,10 +272,9 @@ public class SslStreamCertificateContext extends NetObject  {
         java.lang.Object retObjectTargetCertificate = null;
         try {
             retObjectTargetCertificate = classInstance.Get("TargetCertificate");
-            JCObject val = (JCObject)retObjectTargetCertificate;
-            return new X509Certificate2(val);
+            return new X509Certificate2(retObjectTargetCertificate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTargetCertificate != null ? retObjectTargetCertificate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTargetCertificate != null ? retObjectTargetCertificate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

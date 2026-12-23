@@ -195,10 +195,9 @@ public class ViewStateChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectParentModelItem = null;
         try {
             retObjectParentModelItem = classInstance.Get("ParentModelItem");
-            JCObject val = (JCObject)retObjectParentModelItem;
-            return new ModelItem(val);
+            return new ModelItem(retObjectParentModelItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParentModelItem != null ? retObjectParentModelItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParentModelItem != null ? retObjectParentModelItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -217,10 +216,9 @@ public class ViewStateChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectNewValue = null;
         try {
             retObjectNewValue = classInstance.Get("NewValue");
-            JCObject val = (JCObject)retObjectNewValue;
-            return new NetObject(val);
+            return new NetObject(retObjectNewValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewValue != null ? retObjectNewValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewValue != null ? retObjectNewValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -239,10 +237,9 @@ public class ViewStateChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectOldValue = null;
         try {
             retObjectOldValue = classInstance.Get("OldValue");
-            JCObject val = (JCObject)retObjectOldValue;
-            return new NetObject(val);
+            return new NetObject(retObjectOldValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOldValue != null ? retObjectOldValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOldValue != null ? retObjectOldValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

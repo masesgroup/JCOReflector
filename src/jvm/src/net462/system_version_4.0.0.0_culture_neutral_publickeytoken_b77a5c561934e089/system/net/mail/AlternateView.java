@@ -379,10 +379,9 @@ public class AlternateView extends system.net.mail.AttachmentBase  {
         java.lang.Object retObjectCreateAlternateViewFromString = null;
         try {
             retObjectCreateAlternateViewFromString = classType.Invoke("CreateAlternateViewFromString", content);
-            JCObject objCreateAlternateViewFromString = (JCObject)retObjectCreateAlternateViewFromString;
-            return new AlternateView(objCreateAlternateViewFromString);
+            return new AlternateView(retObjectCreateAlternateViewFromString);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateAlternateViewFromString != null ? retObjectCreateAlternateViewFromString.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateAlternateViewFromString != null ? retObjectCreateAlternateViewFromString.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -412,10 +411,9 @@ public class AlternateView extends system.net.mail.AttachmentBase  {
         java.lang.Object retObjectCreateAlternateViewFromString = null;
         try {
             retObjectCreateAlternateViewFromString = classType.Invoke("CreateAlternateViewFromString", content, contentType == null ? null : contentType.getJCOInstance());
-            JCObject objCreateAlternateViewFromString = (JCObject)retObjectCreateAlternateViewFromString;
-            return new AlternateView(objCreateAlternateViewFromString);
+            return new AlternateView(retObjectCreateAlternateViewFromString);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateAlternateViewFromString != null ? retObjectCreateAlternateViewFromString.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateAlternateViewFromString != null ? retObjectCreateAlternateViewFromString.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -449,10 +447,9 @@ public class AlternateView extends system.net.mail.AttachmentBase  {
         java.lang.Object retObjectCreateAlternateViewFromString = null;
         try {
             retObjectCreateAlternateViewFromString = classType.Invoke("CreateAlternateViewFromString", content, contentEncoding == null ? null : contentEncoding.getJCOInstance(), mediaType);
-            JCObject objCreateAlternateViewFromString = (JCObject)retObjectCreateAlternateViewFromString;
-            return new AlternateView(objCreateAlternateViewFromString);
+            return new AlternateView(retObjectCreateAlternateViewFromString);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateAlternateViewFromString != null ? retObjectCreateAlternateViewFromString.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateAlternateViewFromString != null ? retObjectCreateAlternateViewFromString.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -476,10 +473,9 @@ public class AlternateView extends system.net.mail.AttachmentBase  {
         java.lang.Object retObjectLinkedResources = null;
         try {
             retObjectLinkedResources = classInstance.Get("LinkedResources");
-            JCObject val = (JCObject)retObjectLinkedResources;
-            return new LinkedResourceCollection(val);
+            return new LinkedResourceCollection(retObjectLinkedResources);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLinkedResources != null ? retObjectLinkedResources.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLinkedResources != null ? retObjectLinkedResources.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -512,10 +508,9 @@ public class AlternateView extends system.net.mail.AttachmentBase  {
         java.lang.Object retObjectBaseUri = null;
         try {
             retObjectBaseUri = classInstance.Get("BaseUri");
-            JCObject val = (JCObject)retObjectBaseUri;
-            return new Uri(val);
+            return new Uri(retObjectBaseUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBaseUri != null ? retObjectBaseUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBaseUri != null ? retObjectBaseUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

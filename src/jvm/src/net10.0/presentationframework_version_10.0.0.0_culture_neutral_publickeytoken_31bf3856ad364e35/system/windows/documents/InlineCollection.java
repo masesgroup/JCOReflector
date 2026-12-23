@@ -232,10 +232,9 @@ public class InlineCollection extends system.windows.documents.TextElementCollec
         java.lang.Object retObjectFirstInline = null;
         try {
             retObjectFirstInline = classInstance.Get("FirstInline");
-            JCObject val = (JCObject)retObjectFirstInline;
-            return new Inline(val);
+            return new Inline(retObjectFirstInline);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFirstInline != null ? retObjectFirstInline.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFirstInline != null ? retObjectFirstInline.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -261,10 +260,9 @@ public class InlineCollection extends system.windows.documents.TextElementCollec
         java.lang.Object retObjectLastInline = null;
         try {
             retObjectLastInline = classInstance.Get("LastInline");
-            JCObject val = (JCObject)retObjectLastInline;
-            return new Inline(val);
+            return new Inline(retObjectLastInline);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLastInline != null ? retObjectLastInline.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLastInline != null ? retObjectLastInline.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

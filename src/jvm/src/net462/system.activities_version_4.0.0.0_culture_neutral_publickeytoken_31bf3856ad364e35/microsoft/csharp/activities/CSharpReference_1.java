@@ -212,10 +212,9 @@ public class CSharpReference_1<TResult extends IJCOBridgeReflected> extends syst
         java.lang.Object retObjectGetExpressionTree = null;
         try {
             retObjectGetExpressionTree = classInstance.Invoke("GetExpressionTree");
-            JCObject objGetExpressionTree = (JCObject)retObjectGetExpressionTree;
-            return new Expression(objGetExpressionTree);
+            return new Expression(retObjectGetExpressionTree);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetExpressionTree != null ? retObjectGetExpressionTree.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetExpressionTree != null ? retObjectGetExpressionTree.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -181,10 +181,9 @@ public class AspNetMemoryMonitor extends NetObject implements system.IObservable
         java.lang.Object retObjectSubscribe = null;
         try {
             retObjectSubscribe = classInstance.Invoke("Subscribe", observer == null ? null : observer.getJCOInstance());
-            JCObject objSubscribe = (JCObject)retObjectSubscribe;
-            return new IDisposableImplementation(objSubscribe);
+            return new IDisposableImplementation(retObjectSubscribe);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubscribe != null ? retObjectSubscribe.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubscribe != null ? retObjectSubscribe.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -297,10 +296,9 @@ public class AspNetMemoryMonitor extends NetObject implements system.IObservable
         java.lang.Object retObjectDefaultLowPhysicalMemoryObserver = null;
         try {
             retObjectDefaultLowPhysicalMemoryObserver = classInstance.Get("DefaultLowPhysicalMemoryObserver");
-            JCObject val = (JCObject)retObjectDefaultLowPhysicalMemoryObserver;
-            return new IObserver_1Implementation(val);
+            return new IObserver_1Implementation(retObjectDefaultLowPhysicalMemoryObserver);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultLowPhysicalMemoryObserver != null ? retObjectDefaultLowPhysicalMemoryObserver.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultLowPhysicalMemoryObserver != null ? retObjectDefaultLowPhysicalMemoryObserver.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -339,10 +337,9 @@ public class AspNetMemoryMonitor extends NetObject implements system.IObservable
         java.lang.Object retObjectDefaultRecycleLimitObserver = null;
         try {
             retObjectDefaultRecycleLimitObserver = classInstance.Get("DefaultRecycleLimitObserver");
-            JCObject val = (JCObject)retObjectDefaultRecycleLimitObserver;
-            return new IObserver_1Implementation(val);
+            return new IObserver_1Implementation(retObjectDefaultRecycleLimitObserver);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultRecycleLimitObserver != null ? retObjectDefaultRecycleLimitObserver.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultRecycleLimitObserver != null ? retObjectDefaultRecycleLimitObserver.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

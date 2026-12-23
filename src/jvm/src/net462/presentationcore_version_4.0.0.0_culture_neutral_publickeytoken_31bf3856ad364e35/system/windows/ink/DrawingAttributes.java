@@ -257,10 +257,9 @@ public class DrawingAttributes extends NetObject  {
         java.lang.Object retObjectGetPropertyData = null;
         try {
             retObjectGetPropertyData = classInstance.Invoke("GetPropertyData", propertyDataId == null ? null : propertyDataId.getJCOInstance());
-            JCObject objGetPropertyData = (JCObject)retObjectGetPropertyData;
-            return new NetObject(objGetPropertyData);
+            return new NetObject(retObjectGetPropertyData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPropertyData != null ? retObjectGetPropertyData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPropertyData != null ? retObjectGetPropertyData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -289,10 +288,9 @@ public class DrawingAttributes extends NetObject  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new DrawingAttributes(objClone);
+            return new DrawingAttributes(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -694,10 +692,9 @@ public class DrawingAttributes extends NetObject  {
         java.lang.Object retObjectStylusTip = null;
         try {
             retObjectStylusTip = classInstance.Get("StylusTip");
-            JCObject val = (JCObject)retObjectStylusTip;
-            return new StylusTip(val);
+            return new StylusTip(retObjectStylusTip);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStylusTip != null ? retObjectStylusTip.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStylusTip != null ? retObjectStylusTip.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -750,10 +747,9 @@ public class DrawingAttributes extends NetObject  {
         java.lang.Object retObjectColor = null;
         try {
             retObjectColor = classInstance.Get("Color");
-            JCObject val = (JCObject)retObjectColor;
-            return new Color(val);
+            return new Color(retObjectColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColor != null ? retObjectColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColor != null ? retObjectColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -806,10 +802,9 @@ public class DrawingAttributes extends NetObject  {
         java.lang.Object retObjectStylusTipTransform = null;
         try {
             retObjectStylusTipTransform = classInstance.Get("StylusTipTransform");
-            JCObject val = (JCObject)retObjectStylusTipTransform;
-            return new Matrix(val);
+            return new Matrix(retObjectStylusTipTransform);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStylusTipTransform != null ? retObjectStylusTipTransform.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStylusTipTransform != null ? retObjectStylusTipTransform.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

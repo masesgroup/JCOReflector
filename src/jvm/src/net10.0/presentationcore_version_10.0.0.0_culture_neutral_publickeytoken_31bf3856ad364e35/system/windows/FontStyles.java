@@ -172,10 +172,9 @@ public class FontStyles extends NetObject  {
         java.lang.Object retObjectItalic = null;
         try {
             retObjectItalic = classType.Get("Italic");
-            JCObject val = (JCObject)retObjectItalic;
-            return new FontStyle(val);
+            return new FontStyle(retObjectItalic);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItalic != null ? retObjectItalic.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItalic != null ? retObjectItalic.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -194,10 +193,9 @@ public class FontStyles extends NetObject  {
         java.lang.Object retObjectNormal = null;
         try {
             retObjectNormal = classType.Get("Normal");
-            JCObject val = (JCObject)retObjectNormal;
-            return new FontStyle(val);
+            return new FontStyle(retObjectNormal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNormal != null ? retObjectNormal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNormal != null ? retObjectNormal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +214,9 @@ public class FontStyles extends NetObject  {
         java.lang.Object retObjectOblique = null;
         try {
             retObjectOblique = classType.Get("Oblique");
-            JCObject val = (JCObject)retObjectOblique;
-            return new FontStyle(val);
+            return new FontStyle(retObjectOblique);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOblique != null ? retObjectOblique.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOblique != null ? retObjectOblique.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

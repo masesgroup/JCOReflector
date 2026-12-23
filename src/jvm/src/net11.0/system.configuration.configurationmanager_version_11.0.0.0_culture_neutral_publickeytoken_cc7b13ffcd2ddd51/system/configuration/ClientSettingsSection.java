@@ -206,10 +206,9 @@ public class ClientSettingsSection extends system.configuration.ConfigurationSec
         java.lang.Object retObjectSettings = null;
         try {
             retObjectSettings = classInstance.Get("Settings");
-            JCObject val = (JCObject)retObjectSettings;
-            return new SettingElementCollection(val);
+            return new SettingElementCollection(retObjectSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSettings != null ? retObjectSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSettings != null ? retObjectSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

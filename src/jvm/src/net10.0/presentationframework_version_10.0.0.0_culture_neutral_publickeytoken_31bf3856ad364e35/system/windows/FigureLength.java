@@ -401,10 +401,9 @@ public class FigureLength extends system.ValueType  {
         java.lang.Object retObjectFigureUnitType = null;
         try {
             retObjectFigureUnitType = classInstance.Get("FigureUnitType");
-            JCObject val = (JCObject)retObjectFigureUnitType;
-            return new FigureUnitType(val);
+            return new FigureUnitType(retObjectFigureUnitType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFigureUnitType != null ? retObjectFigureUnitType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFigureUnitType != null ? retObjectFigureUnitType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

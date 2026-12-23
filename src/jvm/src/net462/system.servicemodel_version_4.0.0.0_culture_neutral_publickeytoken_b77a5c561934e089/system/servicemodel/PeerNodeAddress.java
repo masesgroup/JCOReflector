@@ -207,10 +207,9 @@ public class PeerNodeAddress extends NetObject  {
         java.lang.Object retObjectIPAddresses = null;
         try {
             retObjectIPAddresses = classInstance.Get("IPAddresses");
-            JCObject val = (JCObject)retObjectIPAddresses;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectIPAddresses);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIPAddresses != null ? retObjectIPAddresses.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIPAddresses != null ? retObjectIPAddresses.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -229,10 +228,9 @@ public class PeerNodeAddress extends NetObject  {
         java.lang.Object retObjectEndpointAddress = null;
         try {
             retObjectEndpointAddress = classInstance.Get("EndpointAddress");
-            JCObject val = (JCObject)retObjectEndpointAddress;
-            return new EndpointAddress(val);
+            return new EndpointAddress(retObjectEndpointAddress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndpointAddress != null ? retObjectEndpointAddress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndpointAddress != null ? retObjectEndpointAddress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

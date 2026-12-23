@@ -272,10 +272,9 @@ public class Block extends system.windows.documents.TextElement  {
         java.lang.Object retObjectGetLineStackingStrategy = null;
         try {
             retObjectGetLineStackingStrategy = classType.Invoke("GetLineStackingStrategy", element == null ? null : element.getJCOInstance());
-            JCObject objGetLineStackingStrategy = (JCObject)retObjectGetLineStackingStrategy;
-            return new LineStackingStrategy(objGetLineStackingStrategy);
+            return new LineStackingStrategy(retObjectGetLineStackingStrategy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLineStackingStrategy != null ? retObjectGetLineStackingStrategy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLineStackingStrategy != null ? retObjectGetLineStackingStrategy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -303,10 +302,9 @@ public class Block extends system.windows.documents.TextElement  {
         java.lang.Object retObjectGetTextAlignment = null;
         try {
             retObjectGetTextAlignment = classType.Invoke("GetTextAlignment", element == null ? null : element.getJCOInstance());
-            JCObject objGetTextAlignment = (JCObject)retObjectGetTextAlignment;
-            return new TextAlignment(objGetTextAlignment);
+            return new TextAlignment(retObjectGetTextAlignment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTextAlignment != null ? retObjectGetTextAlignment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTextAlignment != null ? retObjectGetTextAlignment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -678,10 +676,9 @@ public class Block extends system.windows.documents.TextElement  {
         java.lang.Object retObjectNextBlock = null;
         try {
             retObjectNextBlock = classInstance.Get("NextBlock");
-            JCObject val = (JCObject)retObjectNextBlock;
-            return new Block(val);
+            return new Block(retObjectNextBlock);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNextBlock != null ? retObjectNextBlock.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNextBlock != null ? retObjectNextBlock.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -707,10 +704,9 @@ public class Block extends system.windows.documents.TextElement  {
         java.lang.Object retObjectPreviousBlock = null;
         try {
             retObjectPreviousBlock = classInstance.Get("PreviousBlock");
-            JCObject val = (JCObject)retObjectPreviousBlock;
-            return new Block(val);
+            return new Block(retObjectPreviousBlock);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreviousBlock != null ? retObjectPreviousBlock.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreviousBlock != null ? retObjectPreviousBlock.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -739,10 +735,9 @@ public class Block extends system.windows.documents.TextElement  {
         java.lang.Object retObjectSiblingBlocks = null;
         try {
             retObjectSiblingBlocks = classInstance.Get("SiblingBlocks");
-            JCObject val = (JCObject)retObjectSiblingBlocks;
-            return new BlockCollection(val);
+            return new BlockCollection(retObjectSiblingBlocks);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSiblingBlocks != null ? retObjectSiblingBlocks.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSiblingBlocks != null ? retObjectSiblingBlocks.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -769,10 +764,9 @@ public class Block extends system.windows.documents.TextElement  {
         java.lang.Object retObjectFlowDirection = null;
         try {
             retObjectFlowDirection = classInstance.Get("FlowDirection");
-            JCObject val = (JCObject)retObjectFlowDirection;
-            return new FlowDirection(val);
+            return new FlowDirection(retObjectFlowDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlowDirection != null ? retObjectFlowDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlowDirection != null ? retObjectFlowDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -824,10 +818,9 @@ public class Block extends system.windows.documents.TextElement  {
         java.lang.Object retObjectLineStackingStrategy = null;
         try {
             retObjectLineStackingStrategy = classInstance.Get("LineStackingStrategy");
-            JCObject val = (JCObject)retObjectLineStackingStrategy;
-            return new LineStackingStrategy(val);
+            return new LineStackingStrategy(retObjectLineStackingStrategy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLineStackingStrategy != null ? retObjectLineStackingStrategy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLineStackingStrategy != null ? retObjectLineStackingStrategy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -879,10 +872,9 @@ public class Block extends system.windows.documents.TextElement  {
         java.lang.Object retObjectBorderBrush = null;
         try {
             retObjectBorderBrush = classInstance.Get("BorderBrush");
-            JCObject val = (JCObject)retObjectBorderBrush;
-            return new Brush(val);
+            return new Brush(retObjectBorderBrush);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBorderBrush != null ? retObjectBorderBrush.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBorderBrush != null ? retObjectBorderBrush.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -934,10 +926,9 @@ public class Block extends system.windows.documents.TextElement  {
         java.lang.Object retObjectTextAlignment = null;
         try {
             retObjectTextAlignment = classInstance.Get("TextAlignment");
-            JCObject val = (JCObject)retObjectTextAlignment;
-            return new TextAlignment(val);
+            return new TextAlignment(retObjectTextAlignment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextAlignment != null ? retObjectTextAlignment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextAlignment != null ? retObjectTextAlignment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -989,10 +980,9 @@ public class Block extends system.windows.documents.TextElement  {
         java.lang.Object retObjectBorderThickness = null;
         try {
             retObjectBorderThickness = classInstance.Get("BorderThickness");
-            JCObject val = (JCObject)retObjectBorderThickness;
-            return new Thickness(val);
+            return new Thickness(retObjectBorderThickness);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBorderThickness != null ? retObjectBorderThickness.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBorderThickness != null ? retObjectBorderThickness.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1044,10 +1034,9 @@ public class Block extends system.windows.documents.TextElement  {
         java.lang.Object retObjectMargin = null;
         try {
             retObjectMargin = classInstance.Get("Margin");
-            JCObject val = (JCObject)retObjectMargin;
-            return new Thickness(val);
+            return new Thickness(retObjectMargin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMargin != null ? retObjectMargin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMargin != null ? retObjectMargin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1099,10 +1088,9 @@ public class Block extends system.windows.documents.TextElement  {
         java.lang.Object retObjectPadding = null;
         try {
             retObjectPadding = classInstance.Get("Padding");
-            JCObject val = (JCObject)retObjectPadding;
-            return new Thickness(val);
+            return new Thickness(retObjectPadding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1154,10 +1142,9 @@ public class Block extends system.windows.documents.TextElement  {
         java.lang.Object retObjectClearFloaters = null;
         try {
             retObjectClearFloaters = classInstance.Get("ClearFloaters");
-            JCObject val = (JCObject)retObjectClearFloaters;
-            return new WrapDirection(val);
+            return new WrapDirection(retObjectClearFloaters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClearFloaters != null ? retObjectClearFloaters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClearFloaters != null ? retObjectClearFloaters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

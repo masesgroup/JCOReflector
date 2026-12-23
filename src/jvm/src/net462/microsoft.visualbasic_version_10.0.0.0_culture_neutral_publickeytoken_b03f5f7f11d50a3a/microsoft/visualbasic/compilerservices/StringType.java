@@ -42,7 +42,6 @@ import microsoft.visualbasic.CompareMethod;
 import system.DateTime;
 import system.Decimal;
 import system.globalization.NumberFormatInfo;
-import system.Single;
 
 
 /**
@@ -666,7 +665,7 @@ public class StringType extends NetObject  {
     /**
      * Invokes the .NET member FromSingle.
      *
-     * @param Value the argument of type {@code Single}
+     * @param Value the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -677,12 +676,12 @@ public class StringType extends NetObject  {
      * @throws system.ArgumentOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/Microsoft.VisualBasic.CompilerServices.StringType.FromSingle" target="_top">.NET documentation</a>
      */
-    public static java.lang.String FromSingle(Single Value) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.ArgumentOutOfRangeException {
+    public static java.lang.String FromSingle(float Value) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.ArgumentOutOfRangeException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectFromSingle = null;
         try {
-            retObjectFromSingle = classType.Invoke("FromSingle", Value == null ? null : Value.getJCOInstance());
+            retObjectFromSingle = classType.Invoke("FromSingle", Value);
             return (java.lang.String)retObjectFromSingle;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into java.lang.String", retObjectFromSingle != null ? retObjectFromSingle.getClass() : "null"), cce);
@@ -694,7 +693,7 @@ public class StringType extends NetObject  {
     /**
      * Invokes the .NET member FromSingle.
      *
-     * @param Value the argument of type {@code Single}
+     * @param Value the argument of type {@code float}
      * @param NumberFormat the argument of type {@code NumberFormatInfo}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
@@ -707,12 +706,12 @@ public class StringType extends NetObject  {
      * @throws system.ArgumentOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/Microsoft.VisualBasic.CompilerServices.StringType.FromSingle" target="_top">.NET documentation</a>
      */
-    public static java.lang.String FromSingle(Single Value, NumberFormatInfo NumberFormat) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.globalization.CultureNotFoundException, system.ArgumentOutOfRangeException {
+    public static java.lang.String FromSingle(float Value, NumberFormatInfo NumberFormat) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.globalization.CultureNotFoundException, system.ArgumentOutOfRangeException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectFromSingle = null;
         try {
-            retObjectFromSingle = classType.Invoke("FromSingle", Value == null ? null : Value.getJCOInstance(), NumberFormat == null ? null : NumberFormat.getJCOInstance());
+            retObjectFromSingle = classType.Invoke("FromSingle", Value, NumberFormat == null ? null : NumberFormat.getJCOInstance());
             return (java.lang.String)retObjectFromSingle;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into java.lang.String", retObjectFromSingle != null ? retObjectFromSingle.getClass() : "null"), cce);

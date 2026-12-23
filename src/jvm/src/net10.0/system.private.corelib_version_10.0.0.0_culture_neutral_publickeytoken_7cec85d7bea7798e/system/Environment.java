@@ -181,10 +181,9 @@ public class Environment extends NetObject  {
         java.lang.Object retObjectGetEnvironmentVariables = null;
         try {
             retObjectGetEnvironmentVariables = classType.Invoke("GetEnvironmentVariables");
-            JCObject objGetEnvironmentVariables = (JCObject)retObjectGetEnvironmentVariables;
-            return new IDictionaryImplementation(objGetEnvironmentVariables);
+            return new IDictionaryImplementation(retObjectGetEnvironmentVariables);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEnvironmentVariables != null ? retObjectGetEnvironmentVariables.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEnvironmentVariables != null ? retObjectGetEnvironmentVariables.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -220,10 +219,9 @@ public class Environment extends NetObject  {
         java.lang.Object retObjectGetEnvironmentVariables = null;
         try {
             retObjectGetEnvironmentVariables = classType.Invoke("GetEnvironmentVariables", target == null ? null : target.getJCOInstance());
-            JCObject objGetEnvironmentVariables = (JCObject)retObjectGetEnvironmentVariables;
-            return new IDictionaryImplementation(objGetEnvironmentVariables);
+            return new IDictionaryImplementation(retObjectGetEnvironmentVariables);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEnvironmentVariables != null ? retObjectGetEnvironmentVariables.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEnvironmentVariables != null ? retObjectGetEnvironmentVariables.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1065,10 +1063,9 @@ public class Environment extends NetObject  {
         java.lang.Object retObjectOSVersion = null;
         try {
             retObjectOSVersion = classType.Get("OSVersion");
-            JCObject val = (JCObject)retObjectOSVersion;
-            return new OperatingSystem(val);
+            return new OperatingSystem(retObjectOSVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOSVersion != null ? retObjectOSVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOSVersion != null ? retObjectOSVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1405,10 +1402,9 @@ public class Environment extends NetObject  {
         java.lang.Object retObjectVersion = null;
         try {
             retObjectVersion = classType.Get("Version");
-            JCObject val = (JCObject)retObjectVersion;
-            return new Version(val);
+            return new Version(retObjectVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVersion != null ? retObjectVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVersion != null ? retObjectVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

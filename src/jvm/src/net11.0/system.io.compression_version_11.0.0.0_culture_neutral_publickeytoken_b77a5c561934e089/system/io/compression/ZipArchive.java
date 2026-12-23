@@ -315,10 +315,9 @@ public class ZipArchive extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateEntry = null;
         try {
             retObjectCreateEntry = classInstance.Invoke("CreateEntry", entryName, compressionLevel == null ? null : compressionLevel.getJCOInstance());
-            JCObject objCreateEntry = (JCObject)retObjectCreateEntry;
-            return new ZipArchiveEntry(objCreateEntry);
+            return new ZipArchiveEntry(retObjectCreateEntry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateEntry != null ? retObjectCreateEntry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateEntry != null ? retObjectCreateEntry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -353,10 +352,9 @@ public class ZipArchive extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateEntry = null;
         try {
             retObjectCreateEntry = classInstance.Invoke("CreateEntry", entryName);
-            JCObject objCreateEntry = (JCObject)retObjectCreateEntry;
-            return new ZipArchiveEntry(objCreateEntry);
+            return new ZipArchiveEntry(retObjectCreateEntry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateEntry != null ? retObjectCreateEntry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateEntry != null ? retObjectCreateEntry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -386,10 +384,9 @@ public class ZipArchive extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetEntry = null;
         try {
             retObjectGetEntry = classInstance.Invoke("GetEntry", entryName);
-            JCObject objGetEntry = (JCObject)retObjectGetEntry;
-            return new ZipArchiveEntry(objGetEntry);
+            return new ZipArchiveEntry(retObjectGetEntry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEntry != null ? retObjectGetEntry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEntry != null ? retObjectGetEntry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -426,10 +423,9 @@ public class ZipArchive extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateAsync = null;
         try {
             retObjectCreateAsync = classType.Invoke("CreateAsync", stream == null ? null : stream.getJCOInstance(), mode == null ? null : mode.getJCOInstance(), leaveOpen, entryNameEncoding == null ? null : entryNameEncoding.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objCreateAsync = (JCObject)retObjectCreateAsync;
-            return new Task_1(objCreateAsync);
+            return new Task_1(retObjectCreateAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateAsync != null ? retObjectCreateAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateAsync != null ? retObjectCreateAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -465,10 +461,9 @@ public class ZipArchive extends NetObject implements AutoCloseable {
         java.lang.Object retObjectDisposeAsync = null;
         try {
             retObjectDisposeAsync = classInstance.Invoke("DisposeAsync");
-            JCObject objDisposeAsync = (JCObject)retObjectDisposeAsync;
-            return new ValueTask(objDisposeAsync);
+            return new ValueTask(retObjectDisposeAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisposeAsync != null ? retObjectDisposeAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisposeAsync != null ? retObjectDisposeAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -546,10 +541,9 @@ public class ZipArchive extends NetObject implements AutoCloseable {
         java.lang.Object retObjectEntries = null;
         try {
             retObjectEntries = classInstance.Get("Entries");
-            JCObject val = (JCObject)retObjectEntries;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectEntries);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEntries != null ? retObjectEntries.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEntries != null ? retObjectEntries.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -568,10 +562,9 @@ public class ZipArchive extends NetObject implements AutoCloseable {
         java.lang.Object retObjectMode = null;
         try {
             retObjectMode = classInstance.Get("Mode");
-            JCObject val = (JCObject)retObjectMode;
-            return new ZipArchiveMode(val);
+            return new ZipArchiveMode(retObjectMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMode != null ? retObjectMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMode != null ? retObjectMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

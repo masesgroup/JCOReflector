@@ -179,10 +179,9 @@ public class PixelFormats extends NetObject  {
         java.lang.Object retObjectBgr101010 = null;
         try {
             retObjectBgr101010 = classType.Get("Bgr101010");
-            JCObject val = (JCObject)retObjectBgr101010;
-            return new PixelFormat(val);
+            return new PixelFormat(retObjectBgr101010);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBgr101010 != null ? retObjectBgr101010.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBgr101010 != null ? retObjectBgr101010.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -208,10 +207,9 @@ public class PixelFormats extends NetObject  {
         java.lang.Object retObjectBgr24 = null;
         try {
             retObjectBgr24 = classType.Get("Bgr24");
-            JCObject val = (JCObject)retObjectBgr24;
-            return new PixelFormat(val);
+            return new PixelFormat(retObjectBgr24);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBgr24 != null ? retObjectBgr24.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBgr24 != null ? retObjectBgr24.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -237,10 +235,9 @@ public class PixelFormats extends NetObject  {
         java.lang.Object retObjectBgr32 = null;
         try {
             retObjectBgr32 = classType.Get("Bgr32");
-            JCObject val = (JCObject)retObjectBgr32;
-            return new PixelFormat(val);
+            return new PixelFormat(retObjectBgr32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBgr32 != null ? retObjectBgr32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBgr32 != null ? retObjectBgr32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -266,10 +263,9 @@ public class PixelFormats extends NetObject  {
         java.lang.Object retObjectBgr555 = null;
         try {
             retObjectBgr555 = classType.Get("Bgr555");
-            JCObject val = (JCObject)retObjectBgr555;
-            return new PixelFormat(val);
+            return new PixelFormat(retObjectBgr555);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBgr555 != null ? retObjectBgr555.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBgr555 != null ? retObjectBgr555.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -295,10 +291,9 @@ public class PixelFormats extends NetObject  {
         java.lang.Object retObjectBgr565 = null;
         try {
             retObjectBgr565 = classType.Get("Bgr565");
-            JCObject val = (JCObject)retObjectBgr565;
-            return new PixelFormat(val);
+            return new PixelFormat(retObjectBgr565);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBgr565 != null ? retObjectBgr565.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBgr565 != null ? retObjectBgr565.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -324,10 +319,9 @@ public class PixelFormats extends NetObject  {
         java.lang.Object retObjectBgra32 = null;
         try {
             retObjectBgra32 = classType.Get("Bgra32");
-            JCObject val = (JCObject)retObjectBgra32;
-            return new PixelFormat(val);
+            return new PixelFormat(retObjectBgra32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBgra32 != null ? retObjectBgra32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBgra32 != null ? retObjectBgra32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -353,10 +347,9 @@ public class PixelFormats extends NetObject  {
         java.lang.Object retObjectBlackWhite = null;
         try {
             retObjectBlackWhite = classType.Get("BlackWhite");
-            JCObject val = (JCObject)retObjectBlackWhite;
-            return new PixelFormat(val);
+            return new PixelFormat(retObjectBlackWhite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBlackWhite != null ? retObjectBlackWhite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBlackWhite != null ? retObjectBlackWhite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -382,10 +375,9 @@ public class PixelFormats extends NetObject  {
         java.lang.Object retObjectCmyk32 = null;
         try {
             retObjectCmyk32 = classType.Get("Cmyk32");
-            JCObject val = (JCObject)retObjectCmyk32;
-            return new PixelFormat(val);
+            return new PixelFormat(retObjectCmyk32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCmyk32 != null ? retObjectCmyk32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCmyk32 != null ? retObjectCmyk32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -411,10 +403,9 @@ public class PixelFormats extends NetObject  {
         java.lang.Object retObjectDefault = null;
         try {
             retObjectDefault = classType.Get("Default");
-            JCObject val = (JCObject)retObjectDefault;
-            return new PixelFormat(val);
+            return new PixelFormat(retObjectDefault);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -440,10 +431,9 @@ public class PixelFormats extends NetObject  {
         java.lang.Object retObjectGray16 = null;
         try {
             retObjectGray16 = classType.Get("Gray16");
-            JCObject val = (JCObject)retObjectGray16;
-            return new PixelFormat(val);
+            return new PixelFormat(retObjectGray16);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGray16 != null ? retObjectGray16.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGray16 != null ? retObjectGray16.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -469,10 +459,9 @@ public class PixelFormats extends NetObject  {
         java.lang.Object retObjectGray2 = null;
         try {
             retObjectGray2 = classType.Get("Gray2");
-            JCObject val = (JCObject)retObjectGray2;
-            return new PixelFormat(val);
+            return new PixelFormat(retObjectGray2);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGray2 != null ? retObjectGray2.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGray2 != null ? retObjectGray2.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -498,10 +487,9 @@ public class PixelFormats extends NetObject  {
         java.lang.Object retObjectGray32Float = null;
         try {
             retObjectGray32Float = classType.Get("Gray32Float");
-            JCObject val = (JCObject)retObjectGray32Float;
-            return new PixelFormat(val);
+            return new PixelFormat(retObjectGray32Float);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGray32Float != null ? retObjectGray32Float.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGray32Float != null ? retObjectGray32Float.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -527,10 +515,9 @@ public class PixelFormats extends NetObject  {
         java.lang.Object retObjectGray4 = null;
         try {
             retObjectGray4 = classType.Get("Gray4");
-            JCObject val = (JCObject)retObjectGray4;
-            return new PixelFormat(val);
+            return new PixelFormat(retObjectGray4);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGray4 != null ? retObjectGray4.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGray4 != null ? retObjectGray4.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -556,10 +543,9 @@ public class PixelFormats extends NetObject  {
         java.lang.Object retObjectGray8 = null;
         try {
             retObjectGray8 = classType.Get("Gray8");
-            JCObject val = (JCObject)retObjectGray8;
-            return new PixelFormat(val);
+            return new PixelFormat(retObjectGray8);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGray8 != null ? retObjectGray8.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGray8 != null ? retObjectGray8.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -585,10 +571,9 @@ public class PixelFormats extends NetObject  {
         java.lang.Object retObjectIndexed1 = null;
         try {
             retObjectIndexed1 = classType.Get("Indexed1");
-            JCObject val = (JCObject)retObjectIndexed1;
-            return new PixelFormat(val);
+            return new PixelFormat(retObjectIndexed1);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIndexed1 != null ? retObjectIndexed1.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIndexed1 != null ? retObjectIndexed1.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -614,10 +599,9 @@ public class PixelFormats extends NetObject  {
         java.lang.Object retObjectIndexed2 = null;
         try {
             retObjectIndexed2 = classType.Get("Indexed2");
-            JCObject val = (JCObject)retObjectIndexed2;
-            return new PixelFormat(val);
+            return new PixelFormat(retObjectIndexed2);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIndexed2 != null ? retObjectIndexed2.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIndexed2 != null ? retObjectIndexed2.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -643,10 +627,9 @@ public class PixelFormats extends NetObject  {
         java.lang.Object retObjectIndexed4 = null;
         try {
             retObjectIndexed4 = classType.Get("Indexed4");
-            JCObject val = (JCObject)retObjectIndexed4;
-            return new PixelFormat(val);
+            return new PixelFormat(retObjectIndexed4);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIndexed4 != null ? retObjectIndexed4.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIndexed4 != null ? retObjectIndexed4.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -672,10 +655,9 @@ public class PixelFormats extends NetObject  {
         java.lang.Object retObjectIndexed8 = null;
         try {
             retObjectIndexed8 = classType.Get("Indexed8");
-            JCObject val = (JCObject)retObjectIndexed8;
-            return new PixelFormat(val);
+            return new PixelFormat(retObjectIndexed8);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIndexed8 != null ? retObjectIndexed8.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIndexed8 != null ? retObjectIndexed8.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -701,10 +683,9 @@ public class PixelFormats extends NetObject  {
         java.lang.Object retObjectPbgra32 = null;
         try {
             retObjectPbgra32 = classType.Get("Pbgra32");
-            JCObject val = (JCObject)retObjectPbgra32;
-            return new PixelFormat(val);
+            return new PixelFormat(retObjectPbgra32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPbgra32 != null ? retObjectPbgra32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPbgra32 != null ? retObjectPbgra32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -730,10 +711,9 @@ public class PixelFormats extends NetObject  {
         java.lang.Object retObjectPrgba128Float = null;
         try {
             retObjectPrgba128Float = classType.Get("Prgba128Float");
-            JCObject val = (JCObject)retObjectPrgba128Float;
-            return new PixelFormat(val);
+            return new PixelFormat(retObjectPrgba128Float);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrgba128Float != null ? retObjectPrgba128Float.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrgba128Float != null ? retObjectPrgba128Float.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -759,10 +739,9 @@ public class PixelFormats extends NetObject  {
         java.lang.Object retObjectPrgba64 = null;
         try {
             retObjectPrgba64 = classType.Get("Prgba64");
-            JCObject val = (JCObject)retObjectPrgba64;
-            return new PixelFormat(val);
+            return new PixelFormat(retObjectPrgba64);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrgba64 != null ? retObjectPrgba64.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrgba64 != null ? retObjectPrgba64.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -788,10 +767,9 @@ public class PixelFormats extends NetObject  {
         java.lang.Object retObjectRgb128Float = null;
         try {
             retObjectRgb128Float = classType.Get("Rgb128Float");
-            JCObject val = (JCObject)retObjectRgb128Float;
-            return new PixelFormat(val);
+            return new PixelFormat(retObjectRgb128Float);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRgb128Float != null ? retObjectRgb128Float.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRgb128Float != null ? retObjectRgb128Float.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -817,10 +795,9 @@ public class PixelFormats extends NetObject  {
         java.lang.Object retObjectRgb24 = null;
         try {
             retObjectRgb24 = classType.Get("Rgb24");
-            JCObject val = (JCObject)retObjectRgb24;
-            return new PixelFormat(val);
+            return new PixelFormat(retObjectRgb24);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRgb24 != null ? retObjectRgb24.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRgb24 != null ? retObjectRgb24.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -846,10 +823,9 @@ public class PixelFormats extends NetObject  {
         java.lang.Object retObjectRgb48 = null;
         try {
             retObjectRgb48 = classType.Get("Rgb48");
-            JCObject val = (JCObject)retObjectRgb48;
-            return new PixelFormat(val);
+            return new PixelFormat(retObjectRgb48);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRgb48 != null ? retObjectRgb48.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRgb48 != null ? retObjectRgb48.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -875,10 +851,9 @@ public class PixelFormats extends NetObject  {
         java.lang.Object retObjectRgba128Float = null;
         try {
             retObjectRgba128Float = classType.Get("Rgba128Float");
-            JCObject val = (JCObject)retObjectRgba128Float;
-            return new PixelFormat(val);
+            return new PixelFormat(retObjectRgba128Float);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRgba128Float != null ? retObjectRgba128Float.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRgba128Float != null ? retObjectRgba128Float.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -904,10 +879,9 @@ public class PixelFormats extends NetObject  {
         java.lang.Object retObjectRgba64 = null;
         try {
             retObjectRgba64 = classType.Get("Rgba64");
-            JCObject val = (JCObject)retObjectRgba64;
-            return new PixelFormat(val);
+            return new PixelFormat(retObjectRgba64);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRgba64 != null ? retObjectRgba64.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRgba64 != null ? retObjectRgba64.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

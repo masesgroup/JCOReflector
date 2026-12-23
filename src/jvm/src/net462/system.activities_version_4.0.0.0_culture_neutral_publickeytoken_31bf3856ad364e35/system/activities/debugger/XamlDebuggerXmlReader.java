@@ -277,10 +277,9 @@ public class XamlDebuggerXmlReader extends NetObject  {
         java.lang.Object retObjectGetEndColumn = null;
         try {
             retObjectGetEndColumn = classType.Invoke("GetEndColumn", instance == null ? null : instance.getJCOInstance());
-            JCObject objGetEndColumn = (JCObject)retObjectGetEndColumn;
-            return new NetObject(objGetEndColumn);
+            return new NetObject(retObjectGetEndColumn);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEndColumn != null ? retObjectGetEndColumn.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEndColumn != null ? retObjectGetEndColumn.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -306,10 +305,9 @@ public class XamlDebuggerXmlReader extends NetObject  {
         java.lang.Object retObjectGetEndLine = null;
         try {
             retObjectGetEndLine = classType.Invoke("GetEndLine", instance == null ? null : instance.getJCOInstance());
-            JCObject objGetEndLine = (JCObject)retObjectGetEndLine;
-            return new NetObject(objGetEndLine);
+            return new NetObject(retObjectGetEndLine);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEndLine != null ? retObjectGetEndLine.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEndLine != null ? retObjectGetEndLine.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -335,10 +333,9 @@ public class XamlDebuggerXmlReader extends NetObject  {
         java.lang.Object retObjectGetFileName = null;
         try {
             retObjectGetFileName = classType.Invoke("GetFileName", instance == null ? null : instance.getJCOInstance());
-            JCObject objGetFileName = (JCObject)retObjectGetFileName;
-            return new NetObject(objGetFileName);
+            return new NetObject(retObjectGetFileName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFileName != null ? retObjectGetFileName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFileName != null ? retObjectGetFileName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -364,10 +361,9 @@ public class XamlDebuggerXmlReader extends NetObject  {
         java.lang.Object retObjectGetStartColumn = null;
         try {
             retObjectGetStartColumn = classType.Invoke("GetStartColumn", instance == null ? null : instance.getJCOInstance());
-            JCObject objGetStartColumn = (JCObject)retObjectGetStartColumn;
-            return new NetObject(objGetStartColumn);
+            return new NetObject(retObjectGetStartColumn);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStartColumn != null ? retObjectGetStartColumn.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStartColumn != null ? retObjectGetStartColumn.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -393,10 +389,9 @@ public class XamlDebuggerXmlReader extends NetObject  {
         java.lang.Object retObjectGetStartLine = null;
         try {
             retObjectGetStartLine = classType.Invoke("GetStartLine", instance == null ? null : instance.getJCOInstance());
-            JCObject objGetStartLine = (JCObject)retObjectGetStartLine;
-            return new NetObject(objGetStartLine);
+            return new NetObject(retObjectGetStartLine);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStartLine != null ? retObjectGetStartLine.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStartLine != null ? retObjectGetStartLine.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

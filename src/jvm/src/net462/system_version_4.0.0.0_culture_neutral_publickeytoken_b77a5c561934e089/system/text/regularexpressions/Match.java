@@ -219,10 +219,9 @@ public class Match extends system.text.regularexpressions.Group  {
         java.lang.Object retObjectNextMatch = null;
         try {
             retObjectNextMatch = classInstance.Invoke("NextMatch");
-            JCObject objNextMatch = (JCObject)retObjectNextMatch;
-            return new Match(objNextMatch);
+            return new Match(retObjectNextMatch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNextMatch != null ? retObjectNextMatch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNextMatch != null ? retObjectNextMatch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -246,10 +245,9 @@ public class Match extends system.text.regularexpressions.Group  {
         java.lang.Object retObjectSynchronized = null;
         try {
             retObjectSynchronized = classType.Invoke("Synchronized", inner == null ? null : inner.getJCOInstance());
-            JCObject objSynchronized = (JCObject)retObjectSynchronized;
-            return new Match(objSynchronized);
+            return new Match(retObjectSynchronized);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSynchronized != null ? retObjectSynchronized.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSynchronized != null ? retObjectSynchronized.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -272,10 +270,9 @@ public class Match extends system.text.regularexpressions.Group  {
         java.lang.Object retObjectGroups = null;
         try {
             retObjectGroups = classInstance.Get("Groups");
-            JCObject val = (JCObject)retObjectGroups;
-            return new GroupCollection(val);
+            return new GroupCollection(retObjectGroups);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGroups != null ? retObjectGroups.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroups != null ? retObjectGroups.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -294,10 +291,9 @@ public class Match extends system.text.regularexpressions.Group  {
         java.lang.Object retObjectEmpty = null;
         try {
             retObjectEmpty = classType.Get("Empty");
-            JCObject val = (JCObject)retObjectEmpty;
-            return new Match(val);
+            return new Match(retObjectEmpty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEmpty != null ? retObjectEmpty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEmpty != null ? retObjectEmpty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

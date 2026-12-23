@@ -45,7 +45,6 @@ import system.drawing.Bitmap;
 import system.drawing.Rectangle;
 import system.io.Stream;
 import system.windows.forms.RichTextBoxStreamType;
-import system.Single;
 import system.drawing.Color;
 import system.drawing.Font;
 import system.drawing.Image;
@@ -917,10 +916,9 @@ public class RichTextBox extends system.windows.forms.TextBoxBase  {
         java.lang.Object retObjectGetPositionFromCharIndex = null;
         try {
             retObjectGetPositionFromCharIndex = classInstance.Invoke("GetPositionFromCharIndex", index);
-            JCObject objGetPositionFromCharIndex = (JCObject)retObjectGetPositionFromCharIndex;
-            return new Point(objGetPositionFromCharIndex);
+            return new Point(retObjectGetPositionFromCharIndex);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPositionFromCharIndex != null ? retObjectGetPositionFromCharIndex.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPositionFromCharIndex != null ? retObjectGetPositionFromCharIndex.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2136,16 +2134,41 @@ public class RichTextBox extends system.windows.forms.TextBoxBase  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Forms.RichTextBox.ZoomFactor" target="_top">.NET documentation</a>
      */
-    public Single getZoomFactor() throws Throwable {
+    public float getZoomFactor() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectZoomFactor = null;
         try {
             retObjectZoomFactor = classInstance.Get("ZoomFactor");
-            JCObject val = (JCObject)retObjectZoomFactor;
-            return new Single(val);
+            return (float)retObjectZoomFactor;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectZoomFactor != null ? retObjectZoomFactor.getClass() : "null"), cce);
+            boolean reportZoomFactorError = true;
+            java.lang.String retObjectZoomFactor_ToString = retObjectZoomFactor == null ? "null" : retObjectZoomFactor.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectZoomFactor != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectZoomFactorClass = retObjectZoomFactor.getClass();
+                    // java.lang.reflect.Method retObjectZoomFactorMethod = retObjectZoomFactorClass.getMethod("floatValue");
+                    // return (float)retObjectZoomFactorMethod.invoke(retObjectZoomFactor);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectZoomFactorNumber = java.text.NumberFormat.getInstance().parse(retObjectZoomFactor_ToString);
+                    return retObjectZoomFactorNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportZoomFactorError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectZoomFactor != null ? retObjectZoomFactor.getClass() : "null", retObjectZoomFactor_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportZoomFactorError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2169,11 +2192,11 @@ public class RichTextBox extends system.windows.forms.TextBoxBase  {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Forms.RichTextBox.ZoomFactor" target="_top">.NET documentation</a>
      */
-    public void setZoomFactor(Single ZoomFactor) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.InvalidOperationException, system.ArrayTypeMismatchException, system.NotSupportedException, system.ObjectDisposedException, system.RankException, system.IndexOutOfRangeException, system.FormatException {
+    public void setZoomFactor(float ZoomFactor) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.InvalidOperationException, system.ArrayTypeMismatchException, system.NotSupportedException, system.ObjectDisposedException, system.RankException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Set("ZoomFactor", ZoomFactor == null ? null : ZoomFactor.getJCOInstance());
+            classInstance.Set("ZoomFactor", ZoomFactor);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2202,10 +2225,9 @@ public class RichTextBox extends system.windows.forms.TextBoxBase  {
         java.lang.Object retObjectSelectionBackColor = null;
         try {
             retObjectSelectionBackColor = classInstance.Get("SelectionBackColor");
-            JCObject val = (JCObject)retObjectSelectionBackColor;
-            return new Color(val);
+            return new Color(retObjectSelectionBackColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectionBackColor != null ? retObjectSelectionBackColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectionBackColor != null ? retObjectSelectionBackColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2260,10 +2282,9 @@ public class RichTextBox extends system.windows.forms.TextBoxBase  {
         java.lang.Object retObjectSelectionColor = null;
         try {
             retObjectSelectionColor = classInstance.Get("SelectionColor");
-            JCObject val = (JCObject)retObjectSelectionColor;
-            return new Color(val);
+            return new Color(retObjectSelectionColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectionColor != null ? retObjectSelectionColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectionColor != null ? retObjectSelectionColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2325,10 +2346,9 @@ public class RichTextBox extends system.windows.forms.TextBoxBase  {
         java.lang.Object retObjectSelectionFont = null;
         try {
             retObjectSelectionFont = classInstance.Get("SelectionFont");
-            JCObject val = (JCObject)retObjectSelectionFont;
-            return new Font(val);
+            return new Font(retObjectSelectionFont);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectionFont != null ? retObjectSelectionFont.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectionFont != null ? retObjectSelectionFont.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2582,10 +2602,9 @@ public class RichTextBox extends system.windows.forms.TextBoxBase  {
         java.lang.Object retObjectSelectionAlignment = null;
         try {
             retObjectSelectionAlignment = classInstance.Get("SelectionAlignment");
-            JCObject val = (JCObject)retObjectSelectionAlignment;
-            return new HorizontalAlignment(val);
+            return new HorizontalAlignment(retObjectSelectionAlignment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectionAlignment != null ? retObjectSelectionAlignment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectionAlignment != null ? retObjectSelectionAlignment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2636,10 +2655,9 @@ public class RichTextBox extends system.windows.forms.TextBoxBase  {
         java.lang.Object retObjectLanguageOption = null;
         try {
             retObjectLanguageOption = classInstance.Get("LanguageOption");
-            JCObject val = (JCObject)retObjectLanguageOption;
-            return new RichTextBoxLanguageOptions(val);
+            return new RichTextBoxLanguageOptions(retObjectLanguageOption);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLanguageOption != null ? retObjectLanguageOption.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLanguageOption != null ? retObjectLanguageOption.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2675,10 +2693,9 @@ public class RichTextBox extends system.windows.forms.TextBoxBase  {
         java.lang.Object retObjectScrollBars = null;
         try {
             retObjectScrollBars = classInstance.Get("ScrollBars");
-            JCObject val = (JCObject)retObjectScrollBars;
-            return new RichTextBoxScrollBars(val);
+            return new RichTextBoxScrollBars(retObjectScrollBars);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScrollBars != null ? retObjectScrollBars.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScrollBars != null ? retObjectScrollBars.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2744,10 +2761,9 @@ public class RichTextBox extends system.windows.forms.TextBoxBase  {
         java.lang.Object retObjectSelectionType = null;
         try {
             retObjectSelectionType = classInstance.Get("SelectionType");
-            JCObject val = (JCObject)retObjectSelectionType;
-            return new RichTextBoxSelectionTypes(val);
+            return new RichTextBoxSelectionTypes(retObjectSelectionType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectionType != null ? retObjectSelectionType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectionType != null ? retObjectSelectionType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

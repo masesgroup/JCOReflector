@@ -252,10 +252,9 @@ public class ProfileGroupSettings extends system.configuration.ConfigurationElem
         java.lang.Object retObjectPropertySettings = null;
         try {
             retObjectPropertySettings = classInstance.Get("PropertySettings");
-            JCObject val = (JCObject)retObjectPropertySettings;
-            return new ProfilePropertySettingsCollection(val);
+            return new ProfilePropertySettingsCollection(retObjectPropertySettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPropertySettings != null ? retObjectPropertySettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPropertySettings != null ? retObjectPropertySettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

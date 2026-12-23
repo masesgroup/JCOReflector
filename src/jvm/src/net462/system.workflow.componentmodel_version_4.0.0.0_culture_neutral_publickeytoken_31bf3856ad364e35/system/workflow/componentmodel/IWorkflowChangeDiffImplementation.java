@@ -161,10 +161,9 @@ public class IWorkflowChangeDiffImplementation extends NetObject implements IWor
         java.lang.Object retObjectDiff = null;
         try {
             retObjectDiff = classInstance.Invoke("Diff", originalDefinition == null ? null : originalDefinition.getJCOInstance(), changedDefinition == null ? null : changedDefinition.getJCOInstance());
-            JCObject objDiff = (JCObject)retObjectDiff;
-            return new IList_1Implementation(objDiff);
+            return new IList_1Implementation(retObjectDiff);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDiff != null ? retObjectDiff.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDiff != null ? retObjectDiff.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

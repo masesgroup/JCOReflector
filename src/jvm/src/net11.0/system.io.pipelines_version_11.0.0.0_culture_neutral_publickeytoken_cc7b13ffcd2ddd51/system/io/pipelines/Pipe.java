@@ -241,10 +241,9 @@ public class Pipe extends NetObject  {
         java.lang.Object retObjectReader = null;
         try {
             retObjectReader = classInstance.Get("Reader");
-            JCObject val = (JCObject)retObjectReader;
-            return new PipeReader(val);
+            return new PipeReader(retObjectReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReader != null ? retObjectReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReader != null ? retObjectReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -263,10 +262,9 @@ public class Pipe extends NetObject  {
         java.lang.Object retObjectWriter = null;
         try {
             retObjectWriter = classInstance.Get("Writer");
-            JCObject val = (JCObject)retObjectWriter;
-            return new PipeWriter(val);
+            return new PipeWriter(retObjectWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriter != null ? retObjectWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriter != null ? retObjectWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

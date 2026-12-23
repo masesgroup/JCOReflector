@@ -758,10 +758,9 @@ public class ListControl extends system.web.ui.webcontrols.DataBoundControl  {
         java.lang.Object retObjectSelectedItem = null;
         try {
             retObjectSelectedItem = classInstance.Get("SelectedItem");
-            JCObject val = (JCObject)retObjectSelectedItem;
-            return new ListItem(val);
+            return new ListItem(retObjectSelectedItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectedItem != null ? retObjectSelectedItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectedItem != null ? retObjectSelectedItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -781,10 +780,9 @@ public class ListControl extends system.web.ui.webcontrols.DataBoundControl  {
         java.lang.Object retObjectItems = null;
         try {
             retObjectItems = classInstance.Get("Items");
-            JCObject val = (JCObject)retObjectItems;
-            return new ListItemCollection(val);
+            return new ListItemCollection(retObjectItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItems != null ? retObjectItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItems != null ? retObjectItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

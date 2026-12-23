@@ -181,10 +181,9 @@ public class ServiceCollectionHostedServiceExtensions extends NetObject  {
         java.lang.Object retObjectAddHostedService = null;
         try {
             retObjectAddHostedService = classType.Invoke("AddHostedService", services == null ? null : services.getJCOInstance(), implementationFactory);
-            JCObject objAddHostedService = (JCObject)retObjectAddHostedService;
-            return new IServiceCollectionImplementation(objAddHostedService);
+            return new IServiceCollectionImplementation(retObjectAddHostedService);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddHostedService != null ? retObjectAddHostedService.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddHostedService != null ? retObjectAddHostedService.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -213,10 +212,9 @@ public class ServiceCollectionHostedServiceExtensions extends NetObject  {
         java.lang.Object retObjectAddHostedService = null;
         try {
             retObjectAddHostedService = classType.Invoke("AddHostedService", services == null ? null : services.getJCOInstance());
-            JCObject objAddHostedService = (JCObject)retObjectAddHostedService;
-            return new IServiceCollectionImplementation(objAddHostedService);
+            return new IServiceCollectionImplementation(retObjectAddHostedService);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddHostedService != null ? retObjectAddHostedService.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddHostedService != null ? retObjectAddHostedService.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

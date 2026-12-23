@@ -173,10 +173,9 @@ public class IHostBuilderImplementation extends NetObject implements IHostBuilde
         java.lang.Object retObjectBuild = null;
         try {
             retObjectBuild = classInstance.Invoke("Build");
-            JCObject objBuild = (JCObject)retObjectBuild;
-            return new IHostImplementation(objBuild);
+            return new IHostImplementation(retObjectBuild);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuild != null ? retObjectBuild.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuild != null ? retObjectBuild.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -196,10 +195,9 @@ public class IHostBuilderImplementation extends NetObject implements IHostBuilde
         java.lang.Object retObjectConfigureAppConfiguration = null;
         try {
             retObjectConfigureAppConfiguration = classInstance.Invoke("ConfigureAppConfiguration", configureDelegate);
-            JCObject objConfigureAppConfiguration = (JCObject)retObjectConfigureAppConfiguration;
-            return new IHostBuilderImplementation(objConfigureAppConfiguration);
+            return new IHostBuilderImplementation(retObjectConfigureAppConfiguration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConfigureAppConfiguration != null ? retObjectConfigureAppConfiguration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConfigureAppConfiguration != null ? retObjectConfigureAppConfiguration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -220,10 +218,9 @@ public class IHostBuilderImplementation extends NetObject implements IHostBuilde
         java.lang.Object retObjectConfigureContainer = null;
         try {
             retObjectConfigureContainer = classInstance.Invoke("ConfigureContainer", configureDelegate);
-            JCObject objConfigureContainer = (JCObject)retObjectConfigureContainer;
-            return new IHostBuilderImplementation(objConfigureContainer);
+            return new IHostBuilderImplementation(retObjectConfigureContainer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConfigureContainer != null ? retObjectConfigureContainer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConfigureContainer != null ? retObjectConfigureContainer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -243,10 +240,9 @@ public class IHostBuilderImplementation extends NetObject implements IHostBuilde
         java.lang.Object retObjectConfigureHostConfiguration = null;
         try {
             retObjectConfigureHostConfiguration = classInstance.Invoke("ConfigureHostConfiguration", configureDelegate);
-            JCObject objConfigureHostConfiguration = (JCObject)retObjectConfigureHostConfiguration;
-            return new IHostBuilderImplementation(objConfigureHostConfiguration);
+            return new IHostBuilderImplementation(retObjectConfigureHostConfiguration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConfigureHostConfiguration != null ? retObjectConfigureHostConfiguration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConfigureHostConfiguration != null ? retObjectConfigureHostConfiguration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -266,10 +262,9 @@ public class IHostBuilderImplementation extends NetObject implements IHostBuilde
         java.lang.Object retObjectConfigureServices = null;
         try {
             retObjectConfigureServices = classInstance.Invoke("ConfigureServices", configureDelegate);
-            JCObject objConfigureServices = (JCObject)retObjectConfigureServices;
-            return new IHostBuilderImplementation(objConfigureServices);
+            return new IHostBuilderImplementation(retObjectConfigureServices);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConfigureServices != null ? retObjectConfigureServices.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConfigureServices != null ? retObjectConfigureServices.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -290,10 +285,9 @@ public class IHostBuilderImplementation extends NetObject implements IHostBuilde
         java.lang.Object retObjectUseServiceProviderFactory = null;
         try {
             retObjectUseServiceProviderFactory = classInstance.Invoke("UseServiceProviderFactory", factory == null ? null : factory.getJCOInstance());
-            JCObject objUseServiceProviderFactory = (JCObject)retObjectUseServiceProviderFactory;
-            return new IHostBuilderImplementation(objUseServiceProviderFactory);
+            return new IHostBuilderImplementation(retObjectUseServiceProviderFactory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUseServiceProviderFactory != null ? retObjectUseServiceProviderFactory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUseServiceProviderFactory != null ? retObjectUseServiceProviderFactory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -324,10 +318,9 @@ public class IHostBuilderImplementation extends NetObject implements IHostBuilde
         java.lang.Object retObjectUseServiceProviderFactory = null;
         try {
             retObjectUseServiceProviderFactory = classInstance.Invoke("UseServiceProviderFactory", factory);
-            JCObject objUseServiceProviderFactory = (JCObject)retObjectUseServiceProviderFactory;
-            return new IHostBuilderImplementation(objUseServiceProviderFactory);
+            return new IHostBuilderImplementation(retObjectUseServiceProviderFactory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUseServiceProviderFactory != null ? retObjectUseServiceProviderFactory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUseServiceProviderFactory != null ? retObjectUseServiceProviderFactory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -350,10 +343,9 @@ public class IHostBuilderImplementation extends NetObject implements IHostBuilde
         java.lang.Object retObjectProperties = null;
         try {
             retObjectProperties = classInstance.Get("Properties");
-            JCObject val = (JCObject)retObjectProperties;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

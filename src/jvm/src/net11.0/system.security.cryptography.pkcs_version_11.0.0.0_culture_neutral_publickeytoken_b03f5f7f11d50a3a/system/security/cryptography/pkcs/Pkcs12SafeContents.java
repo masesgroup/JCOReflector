@@ -204,10 +204,9 @@ public class Pkcs12SafeContents extends NetObject  {
         java.lang.Object retObjectGetBags = null;
         try {
             retObjectGetBags = classInstance.Invoke("GetBags");
-            JCObject objGetBags = (JCObject)retObjectGetBags;
-            return new IEnumerable_1Implementation(objGetBags);
+            return new IEnumerable_1Implementation(retObjectGetBags);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBags != null ? retObjectGetBags.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBags != null ? retObjectGetBags.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -238,10 +237,9 @@ public class Pkcs12SafeContents extends NetObject  {
         java.lang.Object retObjectAddCertificate = null;
         try {
             retObjectAddCertificate = classInstance.Invoke("AddCertificate", certificate == null ? null : certificate.getJCOInstance());
-            JCObject objAddCertificate = (JCObject)retObjectAddCertificate;
-            return new Pkcs12CertBag(objAddCertificate);
+            return new Pkcs12CertBag(retObjectAddCertificate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddCertificate != null ? retObjectAddCertificate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddCertificate != null ? retObjectAddCertificate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -272,10 +270,9 @@ public class Pkcs12SafeContents extends NetObject  {
         java.lang.Object retObjectAddKeyUnencrypted = null;
         try {
             retObjectAddKeyUnencrypted = classInstance.Invoke("AddKeyUnencrypted", key == null ? null : key.getJCOInstance());
-            JCObject objAddKeyUnencrypted = (JCObject)retObjectAddKeyUnencrypted;
-            return new Pkcs12KeyBag(objAddKeyUnencrypted);
+            return new Pkcs12KeyBag(retObjectAddKeyUnencrypted);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddKeyUnencrypted != null ? retObjectAddKeyUnencrypted.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddKeyUnencrypted != null ? retObjectAddKeyUnencrypted.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -306,10 +303,9 @@ public class Pkcs12SafeContents extends NetObject  {
         java.lang.Object retObjectAddNestedContents = null;
         try {
             retObjectAddNestedContents = classInstance.Invoke("AddNestedContents", safeContents == null ? null : safeContents.getJCOInstance());
-            JCObject objAddNestedContents = (JCObject)retObjectAddNestedContents;
-            return new Pkcs12SafeContentsBag(objAddNestedContents);
+            return new Pkcs12SafeContentsBag(retObjectAddNestedContents);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddNestedContents != null ? retObjectAddNestedContents.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddNestedContents != null ? retObjectAddNestedContents.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -341,10 +337,9 @@ public class Pkcs12SafeContents extends NetObject  {
         java.lang.Object retObjectAddSecret = null;
         try {
             retObjectAddSecret = classInstance.Invoke("AddSecret", secretType == null ? null : secretType.getJCOInstance(), secretValue == null ? null : secretValue.getJCOInstance());
-            JCObject objAddSecret = (JCObject)retObjectAddSecret;
-            return new Pkcs12SecretBag(objAddSecret);
+            return new Pkcs12SecretBag(retObjectAddSecret);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddSecret != null ? retObjectAddSecret.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddSecret != null ? retObjectAddSecret.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -378,10 +373,9 @@ public class Pkcs12SafeContents extends NetObject  {
         java.lang.Object retObjectAddShroudedKey = null;
         try {
             retObjectAddShroudedKey = classInstance.Invoke("AddShroudedKey", key == null ? null : key.getJCOInstance(), passwordBytes, pbeParameters == null ? null : pbeParameters.getJCOInstance());
-            JCObject objAddShroudedKey = (JCObject)retObjectAddShroudedKey;
-            return new Pkcs12ShroudedKeyBag(objAddShroudedKey);
+            return new Pkcs12ShroudedKeyBag(retObjectAddShroudedKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddShroudedKey != null ? retObjectAddShroudedKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddShroudedKey != null ? retObjectAddShroudedKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -415,10 +409,9 @@ public class Pkcs12SafeContents extends NetObject  {
         java.lang.Object retObjectAddShroudedKey = null;
         try {
             retObjectAddShroudedKey = classInstance.Invoke("AddShroudedKey", dupParam0 == null ? null : dupParam0.getJCOInstance(), dupParam1.getJCRefOut(), dupParam2 == null ? null : dupParam2.getJCOInstance());
-            JCObject objAddShroudedKey = (JCObject)retObjectAddShroudedKey;
-            return new Pkcs12ShroudedKeyBag(objAddShroudedKey);
+            return new Pkcs12ShroudedKeyBag(retObjectAddShroudedKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddShroudedKey != null ? retObjectAddShroudedKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddShroudedKey != null ? retObjectAddShroudedKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -452,10 +445,9 @@ public class Pkcs12SafeContents extends NetObject  {
         java.lang.Object retObjectAddShroudedKey = null;
         try {
             retObjectAddShroudedKey = classInstance.Invoke("AddShroudedKey", key == null ? null : key.getJCOInstance(), password, pbeParameters == null ? null : pbeParameters.getJCOInstance());
-            JCObject objAddShroudedKey = (JCObject)retObjectAddShroudedKey;
-            return new Pkcs12ShroudedKeyBag(objAddShroudedKey);
+            return new Pkcs12ShroudedKeyBag(retObjectAddShroudedKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddShroudedKey != null ? retObjectAddShroudedKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddShroudedKey != null ? retObjectAddShroudedKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -605,10 +597,9 @@ public class Pkcs12SafeContents extends NetObject  {
         java.lang.Object retObjectConfidentialityMode = null;
         try {
             retObjectConfidentialityMode = classInstance.Get("ConfidentialityMode");
-            JCObject val = (JCObject)retObjectConfidentialityMode;
-            return new Pkcs12ConfidentialityMode(val);
+            return new Pkcs12ConfidentialityMode(retObjectConfidentialityMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConfidentialityMode != null ? retObjectConfidentialityMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConfidentialityMode != null ? retObjectConfidentialityMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

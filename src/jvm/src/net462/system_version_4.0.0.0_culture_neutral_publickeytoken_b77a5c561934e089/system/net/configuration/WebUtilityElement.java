@@ -212,10 +212,9 @@ public class WebUtilityElement extends system.configuration.ConfigurationElement
         java.lang.Object retObjectUnicodeDecodingConformance = null;
         try {
             retObjectUnicodeDecodingConformance = classInstance.Get("UnicodeDecodingConformance");
-            JCObject val = (JCObject)retObjectUnicodeDecodingConformance;
-            return new UnicodeDecodingConformance(val);
+            return new UnicodeDecodingConformance(retObjectUnicodeDecodingConformance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnicodeDecodingConformance != null ? retObjectUnicodeDecodingConformance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnicodeDecodingConformance != null ? retObjectUnicodeDecodingConformance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -276,10 +275,9 @@ public class WebUtilityElement extends system.configuration.ConfigurationElement
         java.lang.Object retObjectUnicodeEncodingConformance = null;
         try {
             retObjectUnicodeEncodingConformance = classInstance.Get("UnicodeEncodingConformance");
-            JCObject val = (JCObject)retObjectUnicodeEncodingConformance;
-            return new UnicodeEncodingConformance(val);
+            return new UnicodeEncodingConformance(retObjectUnicodeEncodingConformance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnicodeEncodingConformance != null ? retObjectUnicodeEncodingConformance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnicodeEncodingConformance != null ? retObjectUnicodeEncodingConformance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -264,10 +264,9 @@ public class SecurityDescriptorFlagControl extends system.directoryservices.prot
         java.lang.Object retObjectSecurityMasks = null;
         try {
             retObjectSecurityMasks = classInstance.Get("SecurityMasks");
-            JCObject val = (JCObject)retObjectSecurityMasks;
-            return new SecurityMasks(val);
+            return new SecurityMasks(retObjectSecurityMasks);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurityMasks != null ? retObjectSecurityMasks.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurityMasks != null ? retObjectSecurityMasks.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

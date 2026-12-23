@@ -186,10 +186,9 @@ public class DirectoryObjectSecurity extends system.security.accesscontrol.Objec
         java.lang.Object retObjectAccessRuleFactory = null;
         try {
             retObjectAccessRuleFactory = classInstance.Invoke("AccessRuleFactory", identityReference == null ? null : identityReference.getJCOInstance(), accessMask, isInherited, inheritanceFlags == null ? null : inheritanceFlags.getJCOInstance(), propagationFlags == null ? null : propagationFlags.getJCOInstance(), type == null ? null : type.getJCOInstance(), objectType == null ? null : objectType.getJCOInstance(), inheritedObjectType == null ? null : inheritedObjectType.getJCOInstance());
-            JCObject objAccessRuleFactory = (JCObject)retObjectAccessRuleFactory;
-            return new AccessRule(objAccessRuleFactory);
+            return new AccessRule(retObjectAccessRuleFactory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAccessRuleFactory != null ? retObjectAccessRuleFactory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAccessRuleFactory != null ? retObjectAccessRuleFactory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -217,10 +216,9 @@ public class DirectoryObjectSecurity extends system.security.accesscontrol.Objec
         java.lang.Object retObjectAuditRuleFactory = null;
         try {
             retObjectAuditRuleFactory = classInstance.Invoke("AuditRuleFactory", identityReference == null ? null : identityReference.getJCOInstance(), accessMask, isInherited, inheritanceFlags == null ? null : inheritanceFlags.getJCOInstance(), propagationFlags == null ? null : propagationFlags.getJCOInstance(), flags == null ? null : flags.getJCOInstance(), objectType == null ? null : objectType.getJCOInstance(), inheritedObjectType == null ? null : inheritedObjectType.getJCOInstance());
-            JCObject objAuditRuleFactory = (JCObject)retObjectAuditRuleFactory;
-            return new AuditRule(objAuditRuleFactory);
+            return new AuditRule(retObjectAuditRuleFactory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuditRuleFactory != null ? retObjectAuditRuleFactory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuditRuleFactory != null ? retObjectAuditRuleFactory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -258,10 +256,9 @@ public class DirectoryObjectSecurity extends system.security.accesscontrol.Objec
         java.lang.Object retObjectGetAccessRules = null;
         try {
             retObjectGetAccessRules = classInstance.Invoke("GetAccessRules", includeExplicit, includeInherited, targetType == null ? null : targetType.getJCOInstance());
-            JCObject objGetAccessRules = (JCObject)retObjectGetAccessRules;
-            return new AuthorizationRuleCollection(objGetAccessRules);
+            return new AuthorizationRuleCollection(retObjectGetAccessRules);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAccessRules != null ? retObjectGetAccessRules.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAccessRules != null ? retObjectGetAccessRules.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -299,10 +296,9 @@ public class DirectoryObjectSecurity extends system.security.accesscontrol.Objec
         java.lang.Object retObjectGetAuditRules = null;
         try {
             retObjectGetAuditRules = classInstance.Invoke("GetAuditRules", includeExplicit, includeInherited, targetType == null ? null : targetType.getJCOInstance());
-            JCObject objGetAuditRules = (JCObject)retObjectGetAuditRules;
-            return new AuthorizationRuleCollection(objGetAuditRules);
+            return new AuthorizationRuleCollection(retObjectGetAuditRules);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAuditRules != null ? retObjectGetAuditRules.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAuditRules != null ? retObjectGetAuditRules.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

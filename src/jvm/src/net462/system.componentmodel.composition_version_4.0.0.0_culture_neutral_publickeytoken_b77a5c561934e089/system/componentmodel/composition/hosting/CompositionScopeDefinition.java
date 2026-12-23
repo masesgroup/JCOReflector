@@ -232,10 +232,9 @@ public class CompositionScopeDefinition extends system.componentmodel.compositio
         java.lang.Object retObjectGetExports = null;
         try {
             retObjectGetExports = classInstance.Invoke("GetExports", definition == null ? null : definition.getJCOInstance());
-            JCObject objGetExports = (JCObject)retObjectGetExports;
-            return new IEnumerable_1Implementation(objGetExports);
+            return new IEnumerable_1Implementation(retObjectGetExports);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetExports != null ? retObjectGetExports.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetExports != null ? retObjectGetExports.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -263,10 +262,9 @@ public class CompositionScopeDefinition extends system.componentmodel.compositio
         java.lang.Object retObjectChildren = null;
         try {
             retObjectChildren = classInstance.Get("Children");
-            JCObject val = (JCObject)retObjectChildren;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectChildren);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChildren != null ? retObjectChildren.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChildren != null ? retObjectChildren.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -290,10 +288,9 @@ public class CompositionScopeDefinition extends system.componentmodel.compositio
         java.lang.Object retObjectPublicSurface = null;
         try {
             retObjectPublicSurface = classInstance.Get("PublicSurface");
-            JCObject val = (JCObject)retObjectPublicSurface;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectPublicSurface);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPublicSurface != null ? retObjectPublicSurface.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPublicSurface != null ? retObjectPublicSurface.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

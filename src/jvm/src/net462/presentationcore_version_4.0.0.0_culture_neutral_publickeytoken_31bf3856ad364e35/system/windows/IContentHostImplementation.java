@@ -166,10 +166,9 @@ public class IContentHostImplementation extends NetObject implements IContentHos
         java.lang.Object retObjectGetRectangles = null;
         try {
             retObjectGetRectangles = classInstance.Invoke("GetRectangles", child == null ? null : child.getJCOInstance());
-            JCObject objGetRectangles = (JCObject)retObjectGetRectangles;
-            return new ReadOnlyCollection_1(objGetRectangles);
+            return new ReadOnlyCollection_1(retObjectGetRectangles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRectangles != null ? retObjectGetRectangles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRectangles != null ? retObjectGetRectangles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -189,10 +188,9 @@ public class IContentHostImplementation extends NetObject implements IContentHos
         java.lang.Object retObjectInputHitTest = null;
         try {
             retObjectInputHitTest = classInstance.Invoke("InputHitTest", point == null ? null : point.getJCOInstance());
-            JCObject objInputHitTest = (JCObject)retObjectInputHitTest;
-            return new IInputElementImplementation(objInputHitTest);
+            return new IInputElementImplementation(retObjectInputHitTest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInputHitTest != null ? retObjectInputHitTest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInputHitTest != null ? retObjectInputHitTest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -232,10 +230,9 @@ public class IContentHostImplementation extends NetObject implements IContentHos
         java.lang.Object retObjectHostedElements = null;
         try {
             retObjectHostedElements = classInstance.Get("HostedElements");
-            JCObject val = (JCObject)retObjectHostedElements;
-            return new IEnumerator_1Implementation(val);
+            return new IEnumerator_1Implementation(retObjectHostedElements);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHostedElements != null ? retObjectHostedElements.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHostedElements != null ? retObjectHostedElements.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

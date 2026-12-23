@@ -213,10 +213,9 @@ public class ConsoleCancelEventArgs extends system.EventArgs  {
         java.lang.Object retObjectSpecialKey = null;
         try {
             retObjectSpecialKey = classInstance.Get("SpecialKey");
-            JCObject val = (JCObject)retObjectSpecialKey;
-            return new ConsoleSpecialKey(val);
+            return new ConsoleSpecialKey(retObjectSpecialKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSpecialKey != null ? retObjectSpecialKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSpecialKey != null ? retObjectSpecialKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

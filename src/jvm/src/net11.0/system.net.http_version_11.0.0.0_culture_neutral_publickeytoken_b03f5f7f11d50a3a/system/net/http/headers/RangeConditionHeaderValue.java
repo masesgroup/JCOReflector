@@ -272,10 +272,9 @@ public class RangeConditionHeaderValue extends NetObject  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", input);
-            JCObject objParse = (JCObject)retObjectParse;
-            return new RangeConditionHeaderValue(objParse);
+            return new RangeConditionHeaderValue(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -311,10 +310,9 @@ public class RangeConditionHeaderValue extends NetObject  {
         java.lang.Object retObjectEntityTag = null;
         try {
             retObjectEntityTag = classInstance.Get("EntityTag");
-            JCObject val = (JCObject)retObjectEntityTag;
-            return new EntityTagHeaderValue(val);
+            return new EntityTagHeaderValue(retObjectEntityTag);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEntityTag != null ? retObjectEntityTag.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEntityTag != null ? retObjectEntityTag.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -333,10 +331,9 @@ public class RangeConditionHeaderValue extends NetObject  {
         java.lang.Object retObjectDate = null;
         try {
             retObjectDate = classInstance.Get("Date");
-            JCObject val = (JCObject)retObjectDate;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectDate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDate != null ? retObjectDate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDate != null ? retObjectDate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

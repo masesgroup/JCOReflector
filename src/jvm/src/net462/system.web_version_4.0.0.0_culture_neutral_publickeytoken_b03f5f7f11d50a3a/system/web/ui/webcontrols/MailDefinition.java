@@ -214,10 +214,9 @@ public class MailDefinition extends NetObject  {
         java.lang.Object retObjectCreateMailMessage = null;
         try {
             retObjectCreateMailMessage = classInstance.Invoke("CreateMailMessage", recipients, replacements == null ? null : replacements.getJCOInstance(), body, owner == null ? null : owner.getJCOInstance());
-            JCObject objCreateMailMessage = (JCObject)retObjectCreateMailMessage;
-            return new MailMessage(objCreateMailMessage);
+            return new MailMessage(retObjectCreateMailMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateMailMessage != null ? retObjectCreateMailMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMailMessage != null ? retObjectCreateMailMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -262,10 +261,9 @@ public class MailDefinition extends NetObject  {
         java.lang.Object retObjectCreateMailMessage = null;
         try {
             retObjectCreateMailMessage = classInstance.Invoke("CreateMailMessage", recipients, replacements == null ? null : replacements.getJCOInstance(), owner == null ? null : owner.getJCOInstance());
-            JCObject objCreateMailMessage = (JCObject)retObjectCreateMailMessage;
-            return new MailMessage(objCreateMailMessage);
+            return new MailMessage(retObjectCreateMailMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateMailMessage != null ? retObjectCreateMailMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMailMessage != null ? retObjectCreateMailMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -390,10 +388,9 @@ public class MailDefinition extends NetObject  {
         java.lang.Object retObjectPriority = null;
         try {
             retObjectPriority = classInstance.Get("Priority");
-            JCObject val = (JCObject)retObjectPriority;
-            return new MailPriority(val);
+            return new MailPriority(retObjectPriority);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPriority != null ? retObjectPriority.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPriority != null ? retObjectPriority.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -640,10 +637,9 @@ public class MailDefinition extends NetObject  {
         java.lang.Object retObjectEmbeddedObjects = null;
         try {
             retObjectEmbeddedObjects = classInstance.Get("EmbeddedObjects");
-            JCObject val = (JCObject)retObjectEmbeddedObjects;
-            return new EmbeddedMailObjectsCollection(val);
+            return new EmbeddedMailObjectsCollection(retObjectEmbeddedObjects);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEmbeddedObjects != null ? retObjectEmbeddedObjects.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEmbeddedObjects != null ? retObjectEmbeddedObjects.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

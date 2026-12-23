@@ -161,10 +161,9 @@ public class ISymbolBinderImplementation extends NetObject implements ISymbolBin
         java.lang.Object retObjectGetReader = null;
         try {
             retObjectGetReader = classInstance.Invoke("GetReader", importer, filename, searchPath);
-            JCObject objGetReader = (JCObject)retObjectGetReader;
-            return new ISymbolReaderImplementation(objGetReader);
+            return new ISymbolReaderImplementation(retObjectGetReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetReader != null ? retObjectGetReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetReader != null ? retObjectGetReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

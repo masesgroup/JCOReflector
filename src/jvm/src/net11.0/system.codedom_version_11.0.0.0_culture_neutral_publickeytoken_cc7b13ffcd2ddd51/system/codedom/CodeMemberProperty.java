@@ -276,10 +276,9 @@ public class CodeMemberProperty extends system.codedom.CodeTypeMember  {
         java.lang.Object retObjectParameters = null;
         try {
             retObjectParameters = classInstance.Get("Parameters");
-            JCObject val = (JCObject)retObjectParameters;
-            return new CodeParameterDeclarationExpressionCollection(val);
+            return new CodeParameterDeclarationExpressionCollection(retObjectParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParameters != null ? retObjectParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParameters != null ? retObjectParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -298,10 +297,9 @@ public class CodeMemberProperty extends system.codedom.CodeTypeMember  {
         java.lang.Object retObjectGetStatements = null;
         try {
             retObjectGetStatements = classInstance.Get("GetStatements");
-            JCObject val = (JCObject)retObjectGetStatements;
-            return new CodeStatementCollection(val);
+            return new CodeStatementCollection(retObjectGetStatements);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStatements != null ? retObjectGetStatements.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStatements != null ? retObjectGetStatements.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -320,10 +318,9 @@ public class CodeMemberProperty extends system.codedom.CodeTypeMember  {
         java.lang.Object retObjectSetStatements = null;
         try {
             retObjectSetStatements = classInstance.Get("SetStatements");
-            JCObject val = (JCObject)retObjectSetStatements;
-            return new CodeStatementCollection(val);
+            return new CodeStatementCollection(retObjectSetStatements);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSetStatements != null ? retObjectSetStatements.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSetStatements != null ? retObjectSetStatements.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -342,10 +339,9 @@ public class CodeMemberProperty extends system.codedom.CodeTypeMember  {
         java.lang.Object retObjectPrivateImplementationType = null;
         try {
             retObjectPrivateImplementationType = classInstance.Get("PrivateImplementationType");
-            JCObject val = (JCObject)retObjectPrivateImplementationType;
-            return new CodeTypeReference(val);
+            return new CodeTypeReference(retObjectPrivateImplementationType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrivateImplementationType != null ? retObjectPrivateImplementationType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrivateImplementationType != null ? retObjectPrivateImplementationType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,10 +385,9 @@ public class CodeMemberProperty extends system.codedom.CodeTypeMember  {
         java.lang.Object retObjectType = null;
         try {
             retObjectType = classInstance.Get("Type");
-            JCObject val = (JCObject)retObjectType;
-            return new CodeTypeReference(val);
+            return new CodeTypeReference(retObjectType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectType != null ? retObjectType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectType != null ? retObjectType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -428,10 +423,9 @@ public class CodeMemberProperty extends system.codedom.CodeTypeMember  {
         java.lang.Object retObjectImplementationTypes = null;
         try {
             retObjectImplementationTypes = classInstance.Get("ImplementationTypes");
-            JCObject val = (JCObject)retObjectImplementationTypes;
-            return new CodeTypeReferenceCollection(val);
+            return new CodeTypeReferenceCollection(retObjectImplementationTypes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImplementationTypes != null ? retObjectImplementationTypes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImplementationTypes != null ? retObjectImplementationTypes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -44,7 +44,6 @@ import system.drawing.Point;
 import system.drawing.PointF;
 import system.drawing.Pen;
 import system.drawing.Graphics;
-import system.Single;
 import system.drawing.RectangleF;
 import system.drawing.drawing2d.Matrix;
 import system.drawing.Rectangle;
@@ -408,8 +407,8 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
     /**
      * Invokes the .NET member IsOutlineVisible.
      *
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
      * @param pen the argument of type {@code Pen}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
@@ -424,12 +423,12 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.GraphicsPath.IsOutlineVisible" target="_top">.NET documentation</a>
      */
-    public boolean IsOutlineVisible(Single x, Single y, Pen pen) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
+    public boolean IsOutlineVisible(float x, float y, Pen pen) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectIsOutlineVisible = null;
         try {
-            retObjectIsOutlineVisible = classInstance.Invoke("IsOutlineVisible", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance(), pen == null ? null : pen.getJCOInstance());
+            retObjectIsOutlineVisible = classInstance.Invoke("IsOutlineVisible", x, y, pen == null ? null : pen.getJCOInstance());
             return (boolean)retObjectIsOutlineVisible;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectIsOutlineVisible != null ? retObjectIsOutlineVisible.getClass() : "null"), cce);
@@ -441,8 +440,8 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
     /**
      * Invokes the .NET member IsOutlineVisible.
      *
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
      * @param pen the argument of type {@code Pen}
      * @param graphics the argument of type {@code Graphics}
      * @return the value returned by the .NET member
@@ -458,12 +457,12 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.GraphicsPath.IsOutlineVisible" target="_top">.NET documentation</a>
      */
-    public boolean IsOutlineVisible(Single x, Single y, Pen pen, Graphics graphics) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
+    public boolean IsOutlineVisible(float x, float y, Pen pen, Graphics graphics) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectIsOutlineVisible = null;
         try {
-            retObjectIsOutlineVisible = classInstance.Invoke("IsOutlineVisible", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance(), pen == null ? null : pen.getJCOInstance(), graphics == null ? null : graphics.getJCOInstance());
+            retObjectIsOutlineVisible = classInstance.Invoke("IsOutlineVisible", x, y, pen == null ? null : pen.getJCOInstance(), graphics == null ? null : graphics.getJCOInstance());
             return (boolean)retObjectIsOutlineVisible;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectIsOutlineVisible != null ? retObjectIsOutlineVisible.getClass() : "null"), cce);
@@ -674,8 +673,8 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
     /**
      * Invokes the .NET member IsVisible.
      *
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -689,12 +688,12 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.GraphicsPath.IsVisible" target="_top">.NET documentation</a>
      */
-    public boolean IsVisible(Single x, Single y) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
+    public boolean IsVisible(float x, float y) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectIsVisible = null;
         try {
-            retObjectIsVisible = classInstance.Invoke("IsVisible", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
+            retObjectIsVisible = classInstance.Invoke("IsVisible", x, y);
             return (boolean)retObjectIsVisible;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectIsVisible != null ? retObjectIsVisible.getClass() : "null"), cce);
@@ -706,8 +705,8 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
     /**
      * Invokes the .NET member IsVisible.
      *
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
      * @param graphics the argument of type {@code Graphics}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
@@ -722,12 +721,12 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.GraphicsPath.IsVisible" target="_top">.NET documentation</a>
      */
-    public boolean IsVisible(Single x, Single y, Graphics graphics) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
+    public boolean IsVisible(float x, float y, Graphics graphics) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectIsVisible = null;
         try {
-            retObjectIsVisible = classInstance.Invoke("IsVisible", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance(), graphics == null ? null : graphics.getJCOInstance());
+            retObjectIsVisible = classInstance.Invoke("IsVisible", x, y, graphics == null ? null : graphics.getJCOInstance());
             return (boolean)retObjectIsVisible;
         } catch (java.lang.ClassCastException cce) {
             throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into boolean", retObjectIsVisible != null ? retObjectIsVisible.getClass() : "null"), cce);
@@ -890,10 +889,9 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
         java.lang.Object retObjectGetLastPoint = null;
         try {
             retObjectGetLastPoint = classInstance.Invoke("GetLastPoint");
-            JCObject objGetLastPoint = (JCObject)retObjectGetLastPoint;
-            return new PointF(objGetLastPoint);
+            return new PointF(retObjectGetLastPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLastPoint != null ? retObjectGetLastPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLastPoint != null ? retObjectGetLastPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -920,10 +918,9 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
         java.lang.Object retObjectGetBounds = null;
         try {
             retObjectGetBounds = classInstance.Invoke("GetBounds");
-            JCObject objGetBounds = (JCObject)retObjectGetBounds;
-            return new RectangleF(objGetBounds);
+            return new RectangleF(retObjectGetBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBounds != null ? retObjectGetBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBounds != null ? retObjectGetBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -952,10 +949,9 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
         java.lang.Object retObjectGetBounds = null;
         try {
             retObjectGetBounds = classInstance.Invoke("GetBounds", matrix == null ? null : matrix.getJCOInstance());
-            JCObject objGetBounds = (JCObject)retObjectGetBounds;
-            return new RectangleF(objGetBounds);
+            return new RectangleF(retObjectGetBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBounds != null ? retObjectGetBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBounds != null ? retObjectGetBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -987,10 +983,9 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
         java.lang.Object retObjectGetBounds = null;
         try {
             retObjectGetBounds = classInstance.Invoke("GetBounds", matrix == null ? null : matrix.getJCOInstance(), pen == null ? null : pen.getJCOInstance());
-            JCObject objGetBounds = (JCObject)retObjectGetBounds;
-            return new RectangleF(objGetBounds);
+            return new RectangleF(retObjectGetBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBounds != null ? retObjectGetBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBounds != null ? retObjectGetBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1020,10 +1015,9 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1036,8 +1030,8 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @param y the argument of type {@code int}
      * @param width the argument of type {@code int}
      * @param height the argument of type {@code int}
-     * @param startAngle the argument of type {@code Single}
-     * @param sweepAngle the argument of type {@code Single}
+     * @param startAngle the argument of type {@code float}
+     * @param sweepAngle the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -1052,11 +1046,11 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.GraphicsPath.AddArc" target="_top">.NET documentation</a>
      */
-    public void AddArc(int x, int y, int width, int height, Single startAngle, Single sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void AddArc(int x, int y, int width, int height, float startAngle, float sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("AddArc", x, y, width, height, startAngle == null ? null : startAngle.getJCOInstance(), sweepAngle == null ? null : sweepAngle.getJCOInstance());
+            classInstance.Invoke("AddArc", x, y, width, height, startAngle, sweepAngle);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1065,12 +1059,12 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
     /**
      * Invokes the .NET member AddArc.
      *
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
-     * @param width the argument of type {@code Single}
-     * @param height the argument of type {@code Single}
-     * @param startAngle the argument of type {@code Single}
-     * @param sweepAngle the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
+     * @param width the argument of type {@code float}
+     * @param height the argument of type {@code float}
+     * @param startAngle the argument of type {@code float}
+     * @param sweepAngle the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -1085,11 +1079,11 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.GraphicsPath.AddArc" target="_top">.NET documentation</a>
      */
-    public void AddArc(Single x, Single y, Single width, Single height, Single startAngle, Single sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void AddArc(float x, float y, float width, float height, float startAngle, float sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("AddArc", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance(), width == null ? null : width.getJCOInstance(), height == null ? null : height.getJCOInstance(), startAngle == null ? null : startAngle.getJCOInstance(), sweepAngle == null ? null : sweepAngle.getJCOInstance());
+            classInstance.Invoke("AddArc", x, y, width, height, startAngle, sweepAngle);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1099,8 +1093,8 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * Invokes the .NET member AddArc.
      *
      * @param rect the argument of type {@code Rectangle}
-     * @param startAngle the argument of type {@code Single}
-     * @param sweepAngle the argument of type {@code Single}
+     * @param startAngle the argument of type {@code float}
+     * @param sweepAngle the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -1113,11 +1107,11 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.GraphicsPath.AddArc" target="_top">.NET documentation</a>
      */
-    public void AddArc(Rectangle rect, Single startAngle, Single sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
+    public void AddArc(Rectangle rect, float startAngle, float sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("AddArc", rect == null ? null : rect.getJCOInstance(), startAngle == null ? null : startAngle.getJCOInstance(), sweepAngle == null ? null : sweepAngle.getJCOInstance());
+            classInstance.Invoke("AddArc", rect == null ? null : rect.getJCOInstance(), startAngle, sweepAngle);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1127,8 +1121,8 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * Invokes the .NET member AddArc.
      *
      * @param rect the argument of type {@code RectangleF}
-     * @param startAngle the argument of type {@code Single}
-     * @param sweepAngle the argument of type {@code Single}
+     * @param startAngle the argument of type {@code float}
+     * @param sweepAngle the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -1141,11 +1135,11 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.GraphicsPath.AddArc" target="_top">.NET documentation</a>
      */
-    public void AddArc(RectangleF rect, Single startAngle, Single sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
+    public void AddArc(RectangleF rect, float startAngle, float sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("AddArc", rect == null ? null : rect.getJCOInstance(), startAngle == null ? null : startAngle.getJCOInstance(), sweepAngle == null ? null : sweepAngle.getJCOInstance());
+            classInstance.Invoke("AddArc", rect == null ? null : rect.getJCOInstance(), startAngle, sweepAngle);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1189,14 +1183,14 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
     /**
      * Invokes the .NET member AddBezier.
      *
-     * @param x1 the argument of type {@code Single}
-     * @param y1 the argument of type {@code Single}
-     * @param x2 the argument of type {@code Single}
-     * @param y2 the argument of type {@code Single}
-     * @param x3 the argument of type {@code Single}
-     * @param y3 the argument of type {@code Single}
-     * @param x4 the argument of type {@code Single}
-     * @param y4 the argument of type {@code Single}
+     * @param x1 the argument of type {@code float}
+     * @param y1 the argument of type {@code float}
+     * @param x2 the argument of type {@code float}
+     * @param y2 the argument of type {@code float}
+     * @param x3 the argument of type {@code float}
+     * @param y3 the argument of type {@code float}
+     * @param x4 the argument of type {@code float}
+     * @param y4 the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -1211,11 +1205,11 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.GraphicsPath.AddBezier" target="_top">.NET documentation</a>
      */
-    public void AddBezier(Single x1, Single y1, Single x2, Single y2, Single x3, Single y3, Single x4, Single y4) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void AddBezier(float x1, float y1, float x2, float y2, float x3, float y3, float x4, float y4) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("AddBezier", x1 == null ? null : x1.getJCOInstance(), y1 == null ? null : y1.getJCOInstance(), x2 == null ? null : x2.getJCOInstance(), y2 == null ? null : y2.getJCOInstance(), x3 == null ? null : x3.getJCOInstance(), y3 == null ? null : y3.getJCOInstance(), x4 == null ? null : x4.getJCOInstance(), y4 == null ? null : y4.getJCOInstance());
+            classInstance.Invoke("AddBezier", x1, y1, x2, y2, x3, y3, x4, y4);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1370,7 +1364,7 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * Invokes the .NET member AddClosedCurve.
      *
      * @param points the argument of type {@code Point[]}
-     * @param tension the argument of type {@code Single}
+     * @param tension the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -1386,11 +1380,11 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.GraphicsPath.AddClosedCurve" target="_top">.NET documentation</a>
      */
-    public void AddClosedCurve(Point[] points, Single tension) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void AddClosedCurve(Point[] points, float tension) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("AddClosedCurve", toObjectFromArray(points), tension == null ? null : tension.getJCOInstance());
+            classInstance.Invoke("AddClosedCurve", toObjectFromArray(points), tension);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1429,7 +1423,7 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * Invokes the .NET member AddClosedCurve.
      *
      * @param points the argument of type {@code PointF[]}
-     * @param tension the argument of type {@code Single}
+     * @param tension the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -1445,11 +1439,11 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.GraphicsPath.AddClosedCurve" target="_top">.NET documentation</a>
      */
-    public void AddClosedCurve(PointF[] points, Single tension) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void AddClosedCurve(PointF[] points, float tension) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("AddClosedCurve", toObjectFromArray(points), tension == null ? null : tension.getJCOInstance());
+            classInstance.Invoke("AddClosedCurve", toObjectFromArray(points), tension);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1490,7 +1484,7 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @param points the argument of type {@code Point[]}
      * @param offset the argument of type {@code int}
      * @param numberOfSegments the argument of type {@code int}
-     * @param tension the argument of type {@code Single}
+     * @param tension the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -1506,11 +1500,11 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.GraphicsPath.AddCurve" target="_top">.NET documentation</a>
      */
-    public void AddCurve(Point[] points, int offset, int numberOfSegments, Single tension) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void AddCurve(Point[] points, int offset, int numberOfSegments, float tension) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("AddCurve", toObjectFromArray(points), offset, numberOfSegments, tension == null ? null : tension.getJCOInstance());
+            classInstance.Invoke("AddCurve", toObjectFromArray(points), offset, numberOfSegments, tension);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1520,7 +1514,7 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * Invokes the .NET member AddCurve.
      *
      * @param points the argument of type {@code Point[]}
-     * @param tension the argument of type {@code Single}
+     * @param tension the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -1536,11 +1530,11 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.GraphicsPath.AddCurve" target="_top">.NET documentation</a>
      */
-    public void AddCurve(Point[] points, Single tension) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void AddCurve(Point[] points, float tension) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("AddCurve", toObjectFromArray(points), tension == null ? null : tension.getJCOInstance());
+            classInstance.Invoke("AddCurve", toObjectFromArray(points), tension);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1581,7 +1575,7 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @param points the argument of type {@code PointF[]}
      * @param offset the argument of type {@code int}
      * @param numberOfSegments the argument of type {@code int}
-     * @param tension the argument of type {@code Single}
+     * @param tension the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -1597,11 +1591,11 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.GraphicsPath.AddCurve" target="_top">.NET documentation</a>
      */
-    public void AddCurve(PointF[] points, int offset, int numberOfSegments, Single tension) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void AddCurve(PointF[] points, int offset, int numberOfSegments, float tension) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("AddCurve", toObjectFromArray(points), offset, numberOfSegments, tension == null ? null : tension.getJCOInstance());
+            classInstance.Invoke("AddCurve", toObjectFromArray(points), offset, numberOfSegments, tension);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1611,7 +1605,7 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * Invokes the .NET member AddCurve.
      *
      * @param points the argument of type {@code PointF[]}
-     * @param tension the argument of type {@code Single}
+     * @param tension the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -1627,11 +1621,11 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.GraphicsPath.AddCurve" target="_top">.NET documentation</a>
      */
-    public void AddCurve(PointF[] points, Single tension) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void AddCurve(PointF[] points, float tension) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("AddCurve", toObjectFromArray(points), tension == null ? null : tension.getJCOInstance());
+            classInstance.Invoke("AddCurve", toObjectFromArray(points), tension);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1671,10 +1665,10 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
     /**
      * Invokes the .NET member AddEllipse.
      *
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
-     * @param width the argument of type {@code Single}
-     * @param height the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
+     * @param width the argument of type {@code float}
+     * @param height the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -1689,11 +1683,11 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.GraphicsPath.AddEllipse" target="_top">.NET documentation</a>
      */
-    public void AddEllipse(Single x, Single y, Single width, Single height) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void AddEllipse(float x, float y, float width, float height) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("AddEllipse", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance(), width == null ? null : width.getJCOInstance(), height == null ? null : height.getJCOInstance());
+            classInstance.Invoke("AddEllipse", x, y, width, height);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1785,10 +1779,10 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
     /**
      * Invokes the .NET member AddLine.
      *
-     * @param x1 the argument of type {@code Single}
-     * @param y1 the argument of type {@code Single}
-     * @param x2 the argument of type {@code Single}
-     * @param y2 the argument of type {@code Single}
+     * @param x1 the argument of type {@code float}
+     * @param y1 the argument of type {@code float}
+     * @param x2 the argument of type {@code float}
+     * @param y2 the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -1803,11 +1797,11 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.GraphicsPath.AddLine" target="_top">.NET documentation</a>
      */
-    public void AddLine(Single x1, Single y1, Single x2, Single y2) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void AddLine(float x1, float y1, float x2, float y2) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("AddLine", x1 == null ? null : x1.getJCOInstance(), y1 == null ? null : y1.getJCOInstance(), x2 == null ? null : x2.getJCOInstance(), y2 == null ? null : y2.getJCOInstance());
+            classInstance.Invoke("AddLine", x1, y1, x2, y2);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1961,8 +1955,8 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @param y the argument of type {@code int}
      * @param width the argument of type {@code int}
      * @param height the argument of type {@code int}
-     * @param startAngle the argument of type {@code Single}
-     * @param sweepAngle the argument of type {@code Single}
+     * @param startAngle the argument of type {@code float}
+     * @param sweepAngle the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -1977,11 +1971,11 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.GraphicsPath.AddPie" target="_top">.NET documentation</a>
      */
-    public void AddPie(int x, int y, int width, int height, Single startAngle, Single sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void AddPie(int x, int y, int width, int height, float startAngle, float sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("AddPie", x, y, width, height, startAngle == null ? null : startAngle.getJCOInstance(), sweepAngle == null ? null : sweepAngle.getJCOInstance());
+            classInstance.Invoke("AddPie", x, y, width, height, startAngle, sweepAngle);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1990,12 +1984,12 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
     /**
      * Invokes the .NET member AddPie.
      *
-     * @param x the argument of type {@code Single}
-     * @param y the argument of type {@code Single}
-     * @param width the argument of type {@code Single}
-     * @param height the argument of type {@code Single}
-     * @param startAngle the argument of type {@code Single}
-     * @param sweepAngle the argument of type {@code Single}
+     * @param x the argument of type {@code float}
+     * @param y the argument of type {@code float}
+     * @param width the argument of type {@code float}
+     * @param height the argument of type {@code float}
+     * @param startAngle the argument of type {@code float}
+     * @param sweepAngle the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -2010,11 +2004,11 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.GraphicsPath.AddPie" target="_top">.NET documentation</a>
      */
-    public void AddPie(Single x, Single y, Single width, Single height, Single startAngle, Single sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void AddPie(float x, float y, float width, float height, float startAngle, float sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("AddPie", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance(), width == null ? null : width.getJCOInstance(), height == null ? null : height.getJCOInstance(), startAngle == null ? null : startAngle.getJCOInstance(), sweepAngle == null ? null : sweepAngle.getJCOInstance());
+            classInstance.Invoke("AddPie", x, y, width, height, startAngle, sweepAngle);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2024,8 +2018,8 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * Invokes the .NET member AddPie.
      *
      * @param rect the argument of type {@code Rectangle}
-     * @param startAngle the argument of type {@code Single}
-     * @param sweepAngle the argument of type {@code Single}
+     * @param startAngle the argument of type {@code float}
+     * @param sweepAngle the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -2038,11 +2032,11 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.GraphicsPath.AddPie" target="_top">.NET documentation</a>
      */
-    public void AddPie(Rectangle rect, Single startAngle, Single sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
+    public void AddPie(Rectangle rect, float startAngle, float sweepAngle) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.NotImplementedException, system.globalization.CultureNotFoundException, system.IndexOutOfRangeException, system.ArgumentOutOfRangeException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("AddPie", rect == null ? null : rect.getJCOInstance(), startAngle == null ? null : startAngle.getJCOInstance(), sweepAngle == null ? null : sweepAngle.getJCOInstance());
+            classInstance.Invoke("AddPie", rect == null ? null : rect.getJCOInstance(), startAngle, sweepAngle);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2226,7 +2220,7 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @param s the argument of type {@code java.lang.String}
      * @param family the argument of type {@code FontFamily}
      * @param style the argument of type {@code int}
-     * @param emSize the argument of type {@code Single}
+     * @param emSize the argument of type {@code float}
      * @param origin the argument of type {@code Point}
      * @param format the argument of type {@code StringFormat}
      * @throws Throwable if the call fails in the bridge or in the CLR
@@ -2243,11 +2237,11 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.GraphicsPath.AddString" target="_top">.NET documentation</a>
      */
-    public void AddString(java.lang.String s, FontFamily family, int style, Single emSize, Point origin, StringFormat format) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void AddString(java.lang.String s, FontFamily family, int style, float emSize, Point origin, StringFormat format) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("AddString", s, family == null ? null : family.getJCOInstance(), style, emSize == null ? null : emSize.getJCOInstance(), origin == null ? null : origin.getJCOInstance(), format == null ? null : format.getJCOInstance());
+            classInstance.Invoke("AddString", s, family == null ? null : family.getJCOInstance(), style, emSize, origin == null ? null : origin.getJCOInstance(), format == null ? null : format.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2259,7 +2253,7 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @param s the argument of type {@code java.lang.String}
      * @param family the argument of type {@code FontFamily}
      * @param style the argument of type {@code int}
-     * @param emSize the argument of type {@code Single}
+     * @param emSize the argument of type {@code float}
      * @param origin the argument of type {@code PointF}
      * @param format the argument of type {@code StringFormat}
      * @throws Throwable if the call fails in the bridge or in the CLR
@@ -2276,11 +2270,11 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.GraphicsPath.AddString" target="_top">.NET documentation</a>
      */
-    public void AddString(java.lang.String s, FontFamily family, int style, Single emSize, PointF origin, StringFormat format) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void AddString(java.lang.String s, FontFamily family, int style, float emSize, PointF origin, StringFormat format) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("AddString", s, family == null ? null : family.getJCOInstance(), style, emSize == null ? null : emSize.getJCOInstance(), origin == null ? null : origin.getJCOInstance(), format == null ? null : format.getJCOInstance());
+            classInstance.Invoke("AddString", s, family == null ? null : family.getJCOInstance(), style, emSize, origin == null ? null : origin.getJCOInstance(), format == null ? null : format.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2292,7 +2286,7 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @param s the argument of type {@code java.lang.String}
      * @param family the argument of type {@code FontFamily}
      * @param style the argument of type {@code int}
-     * @param emSize the argument of type {@code Single}
+     * @param emSize the argument of type {@code float}
      * @param layoutRect the argument of type {@code Rectangle}
      * @param format the argument of type {@code StringFormat}
      * @throws Throwable if the call fails in the bridge or in the CLR
@@ -2309,11 +2303,11 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.GraphicsPath.AddString" target="_top">.NET documentation</a>
      */
-    public void AddString(java.lang.String s, FontFamily family, int style, Single emSize, Rectangle layoutRect, StringFormat format) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void AddString(java.lang.String s, FontFamily family, int style, float emSize, Rectangle layoutRect, StringFormat format) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("AddString", s, family == null ? null : family.getJCOInstance(), style, emSize == null ? null : emSize.getJCOInstance(), layoutRect == null ? null : layoutRect.getJCOInstance(), format == null ? null : format.getJCOInstance());
+            classInstance.Invoke("AddString", s, family == null ? null : family.getJCOInstance(), style, emSize, layoutRect == null ? null : layoutRect.getJCOInstance(), format == null ? null : format.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2325,7 +2319,7 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @param s the argument of type {@code java.lang.String}
      * @param family the argument of type {@code FontFamily}
      * @param style the argument of type {@code int}
-     * @param emSize the argument of type {@code Single}
+     * @param emSize the argument of type {@code float}
      * @param layoutRect the argument of type {@code RectangleF}
      * @param format the argument of type {@code StringFormat}
      * @throws Throwable if the call fails in the bridge or in the CLR
@@ -2342,11 +2336,11 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.GraphicsPath.AddString" target="_top">.NET documentation</a>
      */
-    public void AddString(java.lang.String s, FontFamily family, int style, Single emSize, RectangleF layoutRect, StringFormat format) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void AddString(java.lang.String s, FontFamily family, int style, float emSize, RectangleF layoutRect, StringFormat format) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("AddString", s, family == null ? null : family.getJCOInstance(), style, emSize == null ? null : emSize.getJCOInstance(), layoutRect == null ? null : layoutRect.getJCOInstance(), format == null ? null : format.getJCOInstance());
+            classInstance.Invoke("AddString", s, family == null ? null : family.getJCOInstance(), style, emSize, layoutRect == null ? null : layoutRect.getJCOInstance(), format == null ? null : format.getJCOInstance());
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2504,7 +2498,7 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * Invokes the .NET member Flatten.
      *
      * @param matrix the argument of type {@code Matrix}
-     * @param flatness the argument of type {@code Single}
+     * @param flatness the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -2519,11 +2513,11 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.GraphicsPath.Flatten" target="_top">.NET documentation</a>
      */
-    public void Flatten(Matrix matrix, Single flatness) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void Flatten(Matrix matrix, float flatness) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("Flatten", matrix == null ? null : matrix.getJCOInstance(), flatness == null ? null : flatness.getJCOInstance());
+            classInstance.Invoke("Flatten", matrix == null ? null : matrix.getJCOInstance(), flatness);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2757,7 +2751,7 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @param srcRect the argument of type {@code RectangleF}
      * @param matrix the argument of type {@code Matrix}
      * @param warpMode the argument of type {@code WarpMode}
-     * @param flatness the argument of type {@code Single}
+     * @param flatness the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -2773,11 +2767,11 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.GraphicsPath.Warp" target="_top">.NET documentation</a>
      */
-    public void Warp(PointF[] destPoints, RectangleF srcRect, Matrix matrix, WarpMode warpMode, Single flatness) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void Warp(PointF[] destPoints, RectangleF srcRect, Matrix matrix, WarpMode warpMode, float flatness) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.OutOfMemoryException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("Warp", toObjectFromArray(destPoints), srcRect == null ? null : srcRect.getJCOInstance(), matrix == null ? null : matrix.getJCOInstance(), warpMode == null ? null : warpMode.getJCOInstance(), flatness == null ? null : flatness.getJCOInstance());
+            classInstance.Invoke("Warp", toObjectFromArray(destPoints), srcRect == null ? null : srcRect.getJCOInstance(), matrix == null ? null : matrix.getJCOInstance(), warpMode == null ? null : warpMode.getJCOInstance(), flatness);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2841,7 +2835,7 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      *
      * @param pen the argument of type {@code Pen}
      * @param matrix the argument of type {@code Matrix}
-     * @param flatness the argument of type {@code Single}
+     * @param flatness the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
      * @throws system.ArgumentException if the .NET member raises it
@@ -2856,11 +2850,11 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
      * @throws system.IndexOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.GraphicsPath.Widen" target="_top">.NET documentation</a>
      */
-    public void Widen(Pen pen, Matrix matrix, Single flatness) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
+    public void Widen(Pen pen, Matrix matrix, float flatness) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotImplementedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.resources.MissingManifestResourceException, system.ObjectDisposedException, system.IndexOutOfRangeException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("Widen", pen == null ? null : pen.getJCOInstance(), matrix == null ? null : matrix.getJCOInstance(), flatness == null ? null : flatness.getJCOInstance());
+            classInstance.Invoke("Widen", pen == null ? null : pen.getJCOInstance(), matrix == null ? null : matrix.getJCOInstance(), flatness);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3004,10 +2998,9 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
         java.lang.Object retObjectFillMode = null;
         try {
             retObjectFillMode = classInstance.Get("FillMode");
-            JCObject val = (JCObject)retObjectFillMode;
-            return new FillMode(val);
+            return new FillMode(retObjectFillMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFillMode != null ? retObjectFillMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFillMode != null ? retObjectFillMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3072,10 +3065,9 @@ public class GraphicsPath extends system.MarshalByRefObject implements AutoClose
         java.lang.Object retObjectPathData = null;
         try {
             retObjectPathData = classInstance.Get("PathData");
-            JCObject val = (JCObject)retObjectPathData;
-            return new PathData(val);
+            return new PathData(retObjectPathData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPathData != null ? retObjectPathData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPathData != null ? retObjectPathData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

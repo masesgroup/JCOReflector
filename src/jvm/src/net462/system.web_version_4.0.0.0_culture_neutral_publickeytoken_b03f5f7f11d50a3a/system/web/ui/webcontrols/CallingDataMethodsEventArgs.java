@@ -186,10 +186,9 @@ public class CallingDataMethodsEventArgs extends system.EventArgs  {
         java.lang.Object retObjectDataMethodsObject = null;
         try {
             retObjectDataMethodsObject = classInstance.Get("DataMethodsObject");
-            JCObject val = (JCObject)retObjectDataMethodsObject;
-            return new NetObject(val);
+            return new NetObject(retObjectDataMethodsObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataMethodsObject != null ? retObjectDataMethodsObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataMethodsObject != null ? retObjectDataMethodsObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -225,10 +224,9 @@ public class CallingDataMethodsEventArgs extends system.EventArgs  {
         java.lang.Object retObjectDataMethodsType = null;
         try {
             retObjectDataMethodsType = classInstance.Get("DataMethodsType");
-            JCObject val = (JCObject)retObjectDataMethodsType;
-            return new NetType(val);
+            return new NetType(retObjectDataMethodsType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataMethodsType != null ? retObjectDataMethodsType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataMethodsType != null ? retObjectDataMethodsType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

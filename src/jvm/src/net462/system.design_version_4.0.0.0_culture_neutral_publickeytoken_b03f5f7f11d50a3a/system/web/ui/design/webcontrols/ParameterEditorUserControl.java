@@ -387,10 +387,9 @@ public class ParameterEditorUserControl extends system.windows.forms.UserControl
         java.lang.Object retObjectTypeDescriptionProvider = null;
         try {
             retObjectTypeDescriptionProvider = classInstance.Get("TypeDescriptionProvider");
-            JCObject val = (JCObject)retObjectTypeDescriptionProvider;
-            return new TypeDescriptionProvider(val);
+            return new TypeDescriptionProvider(retObjectTypeDescriptionProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTypeDescriptionProvider != null ? retObjectTypeDescriptionProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTypeDescriptionProvider != null ? retObjectTypeDescriptionProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

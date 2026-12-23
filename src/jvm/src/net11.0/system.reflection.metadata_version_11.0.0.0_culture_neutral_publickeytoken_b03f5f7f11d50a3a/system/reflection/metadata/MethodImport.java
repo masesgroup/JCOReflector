@@ -177,10 +177,9 @@ public class MethodImport extends system.ValueType  {
         java.lang.Object retObjectModule = null;
         try {
             retObjectModule = classInstance.Get("Module");
-            JCObject val = (JCObject)retObjectModule;
-            return new ModuleReferenceHandle(val);
+            return new ModuleReferenceHandle(retObjectModule);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectModule != null ? retObjectModule.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectModule != null ? retObjectModule.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -199,10 +198,9 @@ public class MethodImport extends system.ValueType  {
         java.lang.Object retObjectName = null;
         try {
             retObjectName = classInstance.Get("Name");
-            JCObject val = (JCObject)retObjectName;
-            return new StringHandle(val);
+            return new StringHandle(retObjectName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectName != null ? retObjectName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectName != null ? retObjectName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -221,10 +219,9 @@ public class MethodImport extends system.ValueType  {
         java.lang.Object retObjectAttributes = null;
         try {
             retObjectAttributes = classInstance.Get("Attributes");
-            JCObject val = (JCObject)retObjectAttributes;
-            return new MethodImportAttributes(val);
+            return new MethodImportAttributes(retObjectAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

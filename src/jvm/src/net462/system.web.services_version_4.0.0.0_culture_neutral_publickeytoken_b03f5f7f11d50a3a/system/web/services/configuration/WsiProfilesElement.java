@@ -239,10 +239,9 @@ public class WsiProfilesElement extends system.configuration.ConfigurationElemen
         java.lang.Object retObjectName = null;
         try {
             retObjectName = classInstance.Get("Name");
-            JCObject val = (JCObject)retObjectName;
-            return new WsiProfiles(val);
+            return new WsiProfiles(retObjectName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectName != null ? retObjectName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectName != null ? retObjectName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

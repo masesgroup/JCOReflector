@@ -513,10 +513,9 @@ public class GlobalizationSection extends system.configuration.ConfigurationSect
         java.lang.Object retObjectFileEncoding = null;
         try {
             retObjectFileEncoding = classInstance.Get("FileEncoding");
-            JCObject val = (JCObject)retObjectFileEncoding;
-            return new Encoding(val);
+            return new Encoding(retObjectFileEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFileEncoding != null ? retObjectFileEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFileEncoding != null ? retObjectFileEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -567,10 +566,9 @@ public class GlobalizationSection extends system.configuration.ConfigurationSect
         java.lang.Object retObjectRequestEncoding = null;
         try {
             retObjectRequestEncoding = classInstance.Get("RequestEncoding");
-            JCObject val = (JCObject)retObjectRequestEncoding;
-            return new Encoding(val);
+            return new Encoding(retObjectRequestEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRequestEncoding != null ? retObjectRequestEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRequestEncoding != null ? retObjectRequestEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -621,10 +619,9 @@ public class GlobalizationSection extends system.configuration.ConfigurationSect
         java.lang.Object retObjectResponseEncoding = null;
         try {
             retObjectResponseEncoding = classInstance.Get("ResponseEncoding");
-            JCObject val = (JCObject)retObjectResponseEncoding;
-            return new Encoding(val);
+            return new Encoding(retObjectResponseEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResponseEncoding != null ? retObjectResponseEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResponseEncoding != null ? retObjectResponseEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -675,10 +672,9 @@ public class GlobalizationSection extends system.configuration.ConfigurationSect
         java.lang.Object retObjectResponseHeaderEncoding = null;
         try {
             retObjectResponseHeaderEncoding = classInstance.Get("ResponseHeaderEncoding");
-            JCObject val = (JCObject)retObjectResponseHeaderEncoding;
-            return new Encoding(val);
+            return new Encoding(retObjectResponseHeaderEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResponseHeaderEncoding != null ? retObjectResponseHeaderEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResponseHeaderEncoding != null ? retObjectResponseHeaderEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

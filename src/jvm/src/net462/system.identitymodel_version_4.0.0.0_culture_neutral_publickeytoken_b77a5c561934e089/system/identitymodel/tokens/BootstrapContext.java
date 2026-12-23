@@ -292,10 +292,9 @@ public class BootstrapContext extends NetObject  {
         java.lang.Object retObjectSecurityToken = null;
         try {
             retObjectSecurityToken = classInstance.Get("SecurityToken");
-            JCObject val = (JCObject)retObjectSecurityToken;
-            return new SecurityToken(val);
+            return new SecurityToken(retObjectSecurityToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurityToken != null ? retObjectSecurityToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurityToken != null ? retObjectSecurityToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -314,10 +313,9 @@ public class BootstrapContext extends NetObject  {
         java.lang.Object retObjectSecurityTokenHandler = null;
         try {
             retObjectSecurityTokenHandler = classInstance.Get("SecurityTokenHandler");
-            JCObject val = (JCObject)retObjectSecurityTokenHandler;
-            return new SecurityTokenHandler(val);
+            return new SecurityTokenHandler(retObjectSecurityTokenHandler);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurityTokenHandler != null ? retObjectSecurityTokenHandler.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurityTokenHandler != null ? retObjectSecurityTokenHandler.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

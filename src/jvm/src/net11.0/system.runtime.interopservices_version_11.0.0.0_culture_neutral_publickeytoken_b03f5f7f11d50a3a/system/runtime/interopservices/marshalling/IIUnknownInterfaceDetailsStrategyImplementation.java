@@ -162,10 +162,9 @@ public class IIUnknownInterfaceDetailsStrategyImplementation extends NetObject i
         java.lang.Object retObjectGetComExposedTypeDetails = null;
         try {
             retObjectGetComExposedTypeDetails = classInstance.Invoke("GetComExposedTypeDetails", type == null ? null : type.getJCOInstance());
-            JCObject objGetComExposedTypeDetails = (JCObject)retObjectGetComExposedTypeDetails;
-            return new IComExposedDetailsImplementation(objGetComExposedTypeDetails);
+            return new IComExposedDetailsImplementation(retObjectGetComExposedTypeDetails);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetComExposedTypeDetails != null ? retObjectGetComExposedTypeDetails.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetComExposedTypeDetails != null ? retObjectGetComExposedTypeDetails.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -185,10 +184,9 @@ public class IIUnknownInterfaceDetailsStrategyImplementation extends NetObject i
         java.lang.Object retObjectGetIUnknownDerivedDetails = null;
         try {
             retObjectGetIUnknownDerivedDetails = classInstance.Invoke("GetIUnknownDerivedDetails", type == null ? null : type.getJCOInstance());
-            JCObject objGetIUnknownDerivedDetails = (JCObject)retObjectGetIUnknownDerivedDetails;
-            return new IIUnknownDerivedDetailsImplementation(objGetIUnknownDerivedDetails);
+            return new IIUnknownDerivedDetailsImplementation(retObjectGetIUnknownDerivedDetails);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetIUnknownDerivedDetails != null ? retObjectGetIUnknownDerivedDetails.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetIUnknownDerivedDetails != null ? retObjectGetIUnknownDerivedDetails.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

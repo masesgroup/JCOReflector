@@ -189,10 +189,9 @@ public class SoapServerFormatterSink extends NetObject  {
         java.lang.Object retObjectGetResponseStream = null;
         try {
             retObjectGetResponseStream = classInstance.Invoke("GetResponseStream", sinkStack == null ? null : sinkStack.getJCOInstance(), state == null ? null : state.getJCOInstance(), msg == null ? null : msg.getJCOInstance(), headers == null ? null : headers.getJCOInstance());
-            JCObject objGetResponseStream = (JCObject)retObjectGetResponseStream;
-            return new Stream(objGetResponseStream);
+            return new Stream(retObjectGetResponseStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetResponseStream != null ? retObjectGetResponseStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetResponseStream != null ? retObjectGetResponseStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -243,10 +242,9 @@ public class SoapServerFormatterSink extends NetObject  {
         java.lang.Object retObjectProcessMessage = null;
         try {
             retObjectProcessMessage = classInstance.Invoke("ProcessMessage", sinkStack == null ? null : sinkStack.getJCOInstance(), requestMsg == null ? null : requestMsg.getJCOInstance(), requestHeaders == null ? null : requestHeaders.getJCOInstance(), requestStream == null ? null : requestStream.getJCOInstance(), responseMsg.getJCRefOut(), responseHeaders.getJCRefOut(), responseStream.getJCRefOut());
-            JCObject objProcessMessage = (JCObject)retObjectProcessMessage;
-            return new ServerProcessing(objProcessMessage);
+            return new ServerProcessing(retObjectProcessMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProcessMessage != null ? retObjectProcessMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProcessMessage != null ? retObjectProcessMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -308,10 +306,9 @@ public class SoapServerFormatterSink extends NetObject  {
         java.lang.Object retObjectProperties = null;
         try {
             retObjectProperties = classInstance.Get("Properties");
-            JCObject val = (JCObject)retObjectProperties;
-            return new IDictionaryImplementation(val);
+            return new IDictionaryImplementation(retObjectProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -330,10 +327,9 @@ public class SoapServerFormatterSink extends NetObject  {
         java.lang.Object retObjectNextChannelSink = null;
         try {
             retObjectNextChannelSink = classInstance.Get("NextChannelSink");
-            JCObject val = (JCObject)retObjectNextChannelSink;
-            return new IServerChannelSinkImplementation(val);
+            return new IServerChannelSinkImplementation(retObjectNextChannelSink);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNextChannelSink != null ? retObjectNextChannelSink.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNextChannelSink != null ? retObjectNextChannelSink.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -352,10 +348,9 @@ public class SoapServerFormatterSink extends NetObject  {
         java.lang.Object retObjectTypeFilterLevel = null;
         try {
             retObjectTypeFilterLevel = classInstance.Get("TypeFilterLevel");
-            JCObject val = (JCObject)retObjectTypeFilterLevel;
-            return new TypeFilterLevel(val);
+            return new TypeFilterLevel(retObjectTypeFilterLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTypeFilterLevel != null ? retObjectTypeFilterLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTypeFilterLevel != null ? retObjectTypeFilterLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

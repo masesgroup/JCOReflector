@@ -172,10 +172,9 @@ public class PresentationTraceSources extends NetObject  {
         java.lang.Object retObjectGetTraceLevel = null;
         try {
             retObjectGetTraceLevel = classType.Invoke("GetTraceLevel", element == null ? null : element.getJCOInstance());
-            JCObject objGetTraceLevel = (JCObject)retObjectGetTraceLevel;
-            return new PresentationTraceLevel(objGetTraceLevel);
+            return new PresentationTraceLevel(retObjectGetTraceLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTraceLevel != null ? retObjectGetTraceLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTraceLevel != null ? retObjectGetTraceLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -266,10 +265,9 @@ public class PresentationTraceSources extends NetObject  {
         java.lang.Object retObjectAnimationSource = null;
         try {
             retObjectAnimationSource = classType.Get("AnimationSource");
-            JCObject val = (JCObject)retObjectAnimationSource;
-            return new TraceSource(val);
+            return new TraceSource(retObjectAnimationSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAnimationSource != null ? retObjectAnimationSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAnimationSource != null ? retObjectAnimationSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -304,10 +302,9 @@ public class PresentationTraceSources extends NetObject  {
         java.lang.Object retObjectDataBindingSource = null;
         try {
             retObjectDataBindingSource = classType.Get("DataBindingSource");
-            JCObject val = (JCObject)retObjectDataBindingSource;
-            return new TraceSource(val);
+            return new TraceSource(retObjectDataBindingSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataBindingSource != null ? retObjectDataBindingSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataBindingSource != null ? retObjectDataBindingSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -342,10 +339,9 @@ public class PresentationTraceSources extends NetObject  {
         java.lang.Object retObjectDependencyPropertySource = null;
         try {
             retObjectDependencyPropertySource = classType.Get("DependencyPropertySource");
-            JCObject val = (JCObject)retObjectDependencyPropertySource;
-            return new TraceSource(val);
+            return new TraceSource(retObjectDependencyPropertySource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDependencyPropertySource != null ? retObjectDependencyPropertySource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDependencyPropertySource != null ? retObjectDependencyPropertySource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -380,10 +376,9 @@ public class PresentationTraceSources extends NetObject  {
         java.lang.Object retObjectDocumentsSource = null;
         try {
             retObjectDocumentsSource = classType.Get("DocumentsSource");
-            JCObject val = (JCObject)retObjectDocumentsSource;
-            return new TraceSource(val);
+            return new TraceSource(retObjectDocumentsSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDocumentsSource != null ? retObjectDocumentsSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDocumentsSource != null ? retObjectDocumentsSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -418,10 +413,9 @@ public class PresentationTraceSources extends NetObject  {
         java.lang.Object retObjectFreezableSource = null;
         try {
             retObjectFreezableSource = classType.Get("FreezableSource");
-            JCObject val = (JCObject)retObjectFreezableSource;
-            return new TraceSource(val);
+            return new TraceSource(retObjectFreezableSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFreezableSource != null ? retObjectFreezableSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFreezableSource != null ? retObjectFreezableSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -456,10 +450,9 @@ public class PresentationTraceSources extends NetObject  {
         java.lang.Object retObjectHwndHostSource = null;
         try {
             retObjectHwndHostSource = classType.Get("HwndHostSource");
-            JCObject val = (JCObject)retObjectHwndHostSource;
-            return new TraceSource(val);
+            return new TraceSource(retObjectHwndHostSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHwndHostSource != null ? retObjectHwndHostSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHwndHostSource != null ? retObjectHwndHostSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -494,10 +487,9 @@ public class PresentationTraceSources extends NetObject  {
         java.lang.Object retObjectMarkupSource = null;
         try {
             retObjectMarkupSource = classType.Get("MarkupSource");
-            JCObject val = (JCObject)retObjectMarkupSource;
-            return new TraceSource(val);
+            return new TraceSource(retObjectMarkupSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMarkupSource != null ? retObjectMarkupSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMarkupSource != null ? retObjectMarkupSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -532,10 +524,9 @@ public class PresentationTraceSources extends NetObject  {
         java.lang.Object retObjectNameScopeSource = null;
         try {
             retObjectNameScopeSource = classType.Get("NameScopeSource");
-            JCObject val = (JCObject)retObjectNameScopeSource;
-            return new TraceSource(val);
+            return new TraceSource(retObjectNameScopeSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNameScopeSource != null ? retObjectNameScopeSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNameScopeSource != null ? retObjectNameScopeSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -570,10 +561,9 @@ public class PresentationTraceSources extends NetObject  {
         java.lang.Object retObjectResourceDictionarySource = null;
         try {
             retObjectResourceDictionarySource = classType.Get("ResourceDictionarySource");
-            JCObject val = (JCObject)retObjectResourceDictionarySource;
-            return new TraceSource(val);
+            return new TraceSource(retObjectResourceDictionarySource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResourceDictionarySource != null ? retObjectResourceDictionarySource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResourceDictionarySource != null ? retObjectResourceDictionarySource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -608,10 +598,9 @@ public class PresentationTraceSources extends NetObject  {
         java.lang.Object retObjectRoutedEventSource = null;
         try {
             retObjectRoutedEventSource = classType.Get("RoutedEventSource");
-            JCObject val = (JCObject)retObjectRoutedEventSource;
-            return new TraceSource(val);
+            return new TraceSource(retObjectRoutedEventSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRoutedEventSource != null ? retObjectRoutedEventSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRoutedEventSource != null ? retObjectRoutedEventSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -646,10 +635,9 @@ public class PresentationTraceSources extends NetObject  {
         java.lang.Object retObjectShellSource = null;
         try {
             retObjectShellSource = classType.Get("ShellSource");
-            JCObject val = (JCObject)retObjectShellSource;
-            return new TraceSource(val);
+            return new TraceSource(retObjectShellSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShellSource != null ? retObjectShellSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShellSource != null ? retObjectShellSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

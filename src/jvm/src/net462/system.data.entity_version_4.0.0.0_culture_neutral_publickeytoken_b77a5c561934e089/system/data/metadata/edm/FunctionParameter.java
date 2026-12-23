@@ -178,10 +178,9 @@ public class FunctionParameter extends system.data.metadata.edm.MetadataItem  {
         java.lang.Object retObjectDeclaringFunction = null;
         try {
             retObjectDeclaringFunction = classInstance.Get("DeclaringFunction");
-            JCObject val = (JCObject)retObjectDeclaringFunction;
-            return new EdmFunction(val);
+            return new EdmFunction(retObjectDeclaringFunction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeclaringFunction != null ? retObjectDeclaringFunction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeclaringFunction != null ? retObjectDeclaringFunction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -200,10 +199,9 @@ public class FunctionParameter extends system.data.metadata.edm.MetadataItem  {
         java.lang.Object retObjectMode = null;
         try {
             retObjectMode = classInstance.Get("Mode");
-            JCObject val = (JCObject)retObjectMode;
-            return new ParameterMode(val);
+            return new ParameterMode(retObjectMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMode != null ? retObjectMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMode != null ? retObjectMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -222,10 +220,9 @@ public class FunctionParameter extends system.data.metadata.edm.MetadataItem  {
         java.lang.Object retObjectTypeUsage = null;
         try {
             retObjectTypeUsage = classInstance.Get("TypeUsage");
-            JCObject val = (JCObject)retObjectTypeUsage;
-            return new TypeUsage(val);
+            return new TypeUsage(retObjectTypeUsage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTypeUsage != null ? retObjectTypeUsage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTypeUsage != null ? retObjectTypeUsage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

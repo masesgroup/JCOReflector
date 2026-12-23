@@ -193,10 +193,9 @@ public class DetailsViewInsertEventArgs extends system.componentmodel.CancelEven
         java.lang.Object retObjectValues = null;
         try {
             retObjectValues = classInstance.Get("Values");
-            JCObject val = (JCObject)retObjectValues;
-            return new IOrderedDictionaryImplementation(val);
+            return new IOrderedDictionaryImplementation(retObjectValues);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValues != null ? retObjectValues.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValues != null ? retObjectValues.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -215,10 +214,9 @@ public class DetailsViewInsertEventArgs extends system.componentmodel.CancelEven
         java.lang.Object retObjectCommandArgument = null;
         try {
             retObjectCommandArgument = classInstance.Get("CommandArgument");
-            JCObject val = (JCObject)retObjectCommandArgument;
-            return new NetObject(val);
+            return new NetObject(retObjectCommandArgument);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCommandArgument != null ? retObjectCommandArgument.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCommandArgument != null ? retObjectCommandArgument.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

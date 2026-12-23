@@ -174,10 +174,9 @@ public class IPInterfaceProperties extends NetObject  {
         java.lang.Object retObjectGetIPv4Properties = null;
         try {
             retObjectGetIPv4Properties = classInstance.Invoke("GetIPv4Properties");
-            JCObject objGetIPv4Properties = (JCObject)retObjectGetIPv4Properties;
-            return new IPv4InterfaceProperties(objGetIPv4Properties);
+            return new IPv4InterfaceProperties(retObjectGetIPv4Properties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetIPv4Properties != null ? retObjectGetIPv4Properties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetIPv4Properties != null ? retObjectGetIPv4Properties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -196,10 +195,9 @@ public class IPInterfaceProperties extends NetObject  {
         java.lang.Object retObjectGetIPv6Properties = null;
         try {
             retObjectGetIPv6Properties = classInstance.Invoke("GetIPv6Properties");
-            JCObject objGetIPv6Properties = (JCObject)retObjectGetIPv6Properties;
-            return new IPv6InterfaceProperties(objGetIPv6Properties);
+            return new IPv6InterfaceProperties(retObjectGetIPv6Properties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetIPv6Properties != null ? retObjectGetIPv6Properties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetIPv6Properties != null ? retObjectGetIPv6Properties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -264,10 +262,9 @@ public class IPInterfaceProperties extends NetObject  {
         java.lang.Object retObjectGatewayAddresses = null;
         try {
             retObjectGatewayAddresses = classInstance.Get("GatewayAddresses");
-            JCObject val = (JCObject)retObjectGatewayAddresses;
-            return new GatewayIPAddressInformationCollection(val);
+            return new GatewayIPAddressInformationCollection(retObjectGatewayAddresses);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGatewayAddresses != null ? retObjectGatewayAddresses.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGatewayAddresses != null ? retObjectGatewayAddresses.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -286,10 +283,9 @@ public class IPInterfaceProperties extends NetObject  {
         java.lang.Object retObjectDhcpServerAddresses = null;
         try {
             retObjectDhcpServerAddresses = classInstance.Get("DhcpServerAddresses");
-            JCObject val = (JCObject)retObjectDhcpServerAddresses;
-            return new IPAddressCollection(val);
+            return new IPAddressCollection(retObjectDhcpServerAddresses);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDhcpServerAddresses != null ? retObjectDhcpServerAddresses.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDhcpServerAddresses != null ? retObjectDhcpServerAddresses.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -308,10 +304,9 @@ public class IPInterfaceProperties extends NetObject  {
         java.lang.Object retObjectDnsAddresses = null;
         try {
             retObjectDnsAddresses = classInstance.Get("DnsAddresses");
-            JCObject val = (JCObject)retObjectDnsAddresses;
-            return new IPAddressCollection(val);
+            return new IPAddressCollection(retObjectDnsAddresses);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDnsAddresses != null ? retObjectDnsAddresses.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDnsAddresses != null ? retObjectDnsAddresses.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -330,10 +325,9 @@ public class IPInterfaceProperties extends NetObject  {
         java.lang.Object retObjectWinsServersAddresses = null;
         try {
             retObjectWinsServersAddresses = classInstance.Get("WinsServersAddresses");
-            JCObject val = (JCObject)retObjectWinsServersAddresses;
-            return new IPAddressCollection(val);
+            return new IPAddressCollection(retObjectWinsServersAddresses);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWinsServersAddresses != null ? retObjectWinsServersAddresses.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWinsServersAddresses != null ? retObjectWinsServersAddresses.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -352,10 +346,9 @@ public class IPInterfaceProperties extends NetObject  {
         java.lang.Object retObjectAnycastAddresses = null;
         try {
             retObjectAnycastAddresses = classInstance.Get("AnycastAddresses");
-            JCObject val = (JCObject)retObjectAnycastAddresses;
-            return new IPAddressInformationCollection(val);
+            return new IPAddressInformationCollection(retObjectAnycastAddresses);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAnycastAddresses != null ? retObjectAnycastAddresses.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAnycastAddresses != null ? retObjectAnycastAddresses.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -374,10 +367,9 @@ public class IPInterfaceProperties extends NetObject  {
         java.lang.Object retObjectMulticastAddresses = null;
         try {
             retObjectMulticastAddresses = classInstance.Get("MulticastAddresses");
-            JCObject val = (JCObject)retObjectMulticastAddresses;
-            return new MulticastIPAddressInformationCollection(val);
+            return new MulticastIPAddressInformationCollection(retObjectMulticastAddresses);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMulticastAddresses != null ? retObjectMulticastAddresses.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMulticastAddresses != null ? retObjectMulticastAddresses.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -396,10 +388,9 @@ public class IPInterfaceProperties extends NetObject  {
         java.lang.Object retObjectUnicastAddresses = null;
         try {
             retObjectUnicastAddresses = classInstance.Get("UnicastAddresses");
-            JCObject val = (JCObject)retObjectUnicastAddresses;
-            return new UnicastIPAddressInformationCollection(val);
+            return new UnicastIPAddressInformationCollection(retObjectUnicastAddresses);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnicastAddresses != null ? retObjectUnicastAddresses.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnicastAddresses != null ? retObjectUnicastAddresses.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

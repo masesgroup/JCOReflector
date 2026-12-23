@@ -227,10 +227,9 @@ public class DataTemplate extends system.windows.FrameworkTemplate  {
         java.lang.Object retObjectDataTemplateKey = null;
         try {
             retObjectDataTemplateKey = classInstance.Get("DataTemplateKey");
-            JCObject val = (JCObject)retObjectDataTemplateKey;
-            return new NetObject(val);
+            return new NetObject(retObjectDataTemplateKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataTemplateKey != null ? retObjectDataTemplateKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataTemplateKey != null ? retObjectDataTemplateKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -249,10 +248,9 @@ public class DataTemplate extends system.windows.FrameworkTemplate  {
         java.lang.Object retObjectDataType = null;
         try {
             retObjectDataType = classInstance.Get("DataType");
-            JCObject val = (JCObject)retObjectDataType;
-            return new NetObject(val);
+            return new NetObject(retObjectDataType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataType != null ? retObjectDataType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataType != null ? retObjectDataType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -305,10 +303,9 @@ public class DataTemplate extends system.windows.FrameworkTemplate  {
         java.lang.Object retObjectTriggers = null;
         try {
             retObjectTriggers = classInstance.Get("Triggers");
-            JCObject val = (JCObject)retObjectTriggers;
-            return new TriggerCollection(val);
+            return new TriggerCollection(retObjectTriggers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTriggers != null ? retObjectTriggers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTriggers != null ? retObjectTriggers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

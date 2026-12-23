@@ -173,10 +173,9 @@ public class XContainer extends system.xml.linq.XNode  {
         java.lang.Object retObjectDescendants = null;
         try {
             retObjectDescendants = classInstance.Invoke("Descendants");
-            JCObject objDescendants = (JCObject)retObjectDescendants;
-            return new IEnumerable_1Implementation(objDescendants);
+            return new IEnumerable_1Implementation(retObjectDescendants);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDescendants != null ? retObjectDescendants.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDescendants != null ? retObjectDescendants.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -196,10 +195,9 @@ public class XContainer extends system.xml.linq.XNode  {
         java.lang.Object retObjectDescendants = null;
         try {
             retObjectDescendants = classInstance.Invoke("Descendants", name == null ? null : name.getJCOInstance());
-            JCObject objDescendants = (JCObject)retObjectDescendants;
-            return new IEnumerable_1Implementation(objDescendants);
+            return new IEnumerable_1Implementation(retObjectDescendants);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDescendants != null ? retObjectDescendants.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDescendants != null ? retObjectDescendants.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -218,10 +216,9 @@ public class XContainer extends system.xml.linq.XNode  {
         java.lang.Object retObjectElements = null;
         try {
             retObjectElements = classInstance.Invoke("Elements");
-            JCObject objElements = (JCObject)retObjectElements;
-            return new IEnumerable_1Implementation(objElements);
+            return new IEnumerable_1Implementation(retObjectElements);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectElements != null ? retObjectElements.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectElements != null ? retObjectElements.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -241,10 +238,9 @@ public class XContainer extends system.xml.linq.XNode  {
         java.lang.Object retObjectElements = null;
         try {
             retObjectElements = classInstance.Invoke("Elements", name == null ? null : name.getJCOInstance());
-            JCObject objElements = (JCObject)retObjectElements;
-            return new IEnumerable_1Implementation(objElements);
+            return new IEnumerable_1Implementation(retObjectElements);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectElements != null ? retObjectElements.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectElements != null ? retObjectElements.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -263,10 +259,9 @@ public class XContainer extends system.xml.linq.XNode  {
         java.lang.Object retObjectDescendantNodes = null;
         try {
             retObjectDescendantNodes = classInstance.Invoke("DescendantNodes");
-            JCObject objDescendantNodes = (JCObject)retObjectDescendantNodes;
-            return new IEnumerable_1Implementation(objDescendantNodes);
+            return new IEnumerable_1Implementation(retObjectDescendantNodes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDescendantNodes != null ? retObjectDescendantNodes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDescendantNodes != null ? retObjectDescendantNodes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -285,10 +280,9 @@ public class XContainer extends system.xml.linq.XNode  {
         java.lang.Object retObjectNodes = null;
         try {
             retObjectNodes = classInstance.Invoke("Nodes");
-            JCObject objNodes = (JCObject)retObjectNodes;
-            return new IEnumerable_1Implementation(objNodes);
+            return new IEnumerable_1Implementation(retObjectNodes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNodes != null ? retObjectNodes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNodes != null ? retObjectNodes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -308,10 +302,9 @@ public class XContainer extends system.xml.linq.XNode  {
         java.lang.Object retObjectElement = null;
         try {
             retObjectElement = classInstance.Invoke("Element", name == null ? null : name.getJCOInstance());
-            JCObject objElement = (JCObject)retObjectElement;
-            return new XElement(objElement);
+            return new XElement(retObjectElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectElement != null ? retObjectElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectElement != null ? retObjectElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -340,10 +333,9 @@ public class XContainer extends system.xml.linq.XNode  {
         java.lang.Object retObjectCreateWriter = null;
         try {
             retObjectCreateWriter = classInstance.Invoke("CreateWriter");
-            JCObject objCreateWriter = (JCObject)retObjectCreateWriter;
-            return new XmlWriter(objCreateWriter);
+            return new XmlWriter(retObjectCreateWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateWriter != null ? retObjectCreateWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateWriter != null ? retObjectCreateWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -550,10 +542,9 @@ public class XContainer extends system.xml.linq.XNode  {
         java.lang.Object retObjectFirstNode = null;
         try {
             retObjectFirstNode = classInstance.Get("FirstNode");
-            JCObject val = (JCObject)retObjectFirstNode;
-            return new XNode(val);
+            return new XNode(retObjectFirstNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFirstNode != null ? retObjectFirstNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFirstNode != null ? retObjectFirstNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -573,10 +564,9 @@ public class XContainer extends system.xml.linq.XNode  {
         java.lang.Object retObjectLastNode = null;
         try {
             retObjectLastNode = classInstance.Get("LastNode");
-            JCObject val = (JCObject)retObjectLastNode;
-            return new XNode(val);
+            return new XNode(retObjectLastNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLastNode != null ? retObjectLastNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLastNode != null ? retObjectLastNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

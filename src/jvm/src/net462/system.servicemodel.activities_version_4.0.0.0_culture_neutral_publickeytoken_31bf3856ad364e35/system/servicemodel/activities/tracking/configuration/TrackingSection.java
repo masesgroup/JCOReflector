@@ -207,10 +207,9 @@ public class TrackingSection extends system.configuration.ConfigurationSection  
         java.lang.Object retObjectTrackingProfiles = null;
         try {
             retObjectTrackingProfiles = classInstance.Get("TrackingProfiles");
-            JCObject val = (JCObject)retObjectTrackingProfiles;
-            return new Collection_1(val);
+            return new Collection_1(retObjectTrackingProfiles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrackingProfiles != null ? retObjectTrackingProfiles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrackingProfiles != null ? retObjectTrackingProfiles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -246,10 +245,9 @@ public class TrackingSection extends system.configuration.ConfigurationSection  
         java.lang.Object retObjectProfiles = null;
         try {
             retObjectProfiles = classInstance.Get("Profiles");
-            JCObject val = (JCObject)retObjectProfiles;
-            return new ProfileElementCollection(val);
+            return new ProfileElementCollection(retObjectProfiles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProfiles != null ? retObjectProfiles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProfiles != null ? retObjectProfiles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

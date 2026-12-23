@@ -108,8 +108,8 @@ public class ApplicationTrustEnumerator extends NetObject implements Iterator<Ap
      *
      * @param instance the underlying bridge object: it must be a {@code JCObject}
      */
-    public ApplicationTrustEnumerator(JCObject instance) {
-        classInstance = instance.iterator();
+    public ApplicationTrustEnumerator(java.lang.Object instance) {
+        classInstance = ((JCObject) instance).iterator();
     }
 
     public String getJCOAssemblyName() {

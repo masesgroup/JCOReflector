@@ -383,10 +383,9 @@ public class TreeNodeBinding extends NetObject  {
         java.lang.Object retObjectShowCheckBox = null;
         try {
             retObjectShowCheckBox = classInstance.Get("ShowCheckBox");
-            JCObject val = (JCObject)retObjectShowCheckBox;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectShowCheckBox);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShowCheckBox != null ? retObjectShowCheckBox.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShowCheckBox != null ? retObjectShowCheckBox.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1319,10 +1318,9 @@ public class TreeNodeBinding extends NetObject  {
         java.lang.Object retObjectSelectAction = null;
         try {
             retObjectSelectAction = classInstance.Get("SelectAction");
-            JCObject val = (JCObject)retObjectSelectAction;
-            return new TreeNodeSelectAction(val);
+            return new TreeNodeSelectAction(retObjectSelectAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectAction != null ? retObjectSelectAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectAction != null ? retObjectSelectAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

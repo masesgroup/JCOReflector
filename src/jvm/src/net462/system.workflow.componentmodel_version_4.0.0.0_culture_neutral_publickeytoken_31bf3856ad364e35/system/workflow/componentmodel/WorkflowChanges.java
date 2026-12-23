@@ -221,10 +221,9 @@ public class WorkflowChanges extends NetObject  {
         java.lang.Object retObjectGetCondition = null;
         try {
             retObjectGetCondition = classType.Invoke("GetCondition", dependencyObject == null ? null : dependencyObject.getJCOInstance());
-            JCObject objGetCondition = (JCObject)retObjectGetCondition;
-            return new NetObject(objGetCondition);
+            return new NetObject(retObjectGetCondition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCondition != null ? retObjectGetCondition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCondition != null ? retObjectGetCondition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -268,10 +267,9 @@ public class WorkflowChanges extends NetObject  {
         java.lang.Object retObjectValidate = null;
         try {
             retObjectValidate = classInstance.Invoke("Validate");
-            JCObject objValidate = (JCObject)retObjectValidate;
-            return new ValidationErrorCollection(objValidate);
+            return new ValidationErrorCollection(retObjectValidate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidate != null ? retObjectValidate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidate != null ? retObjectValidate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -325,10 +323,9 @@ public class WorkflowChanges extends NetObject  {
         java.lang.Object retObjectTransientWorkflow = null;
         try {
             retObjectTransientWorkflow = classInstance.Get("TransientWorkflow");
-            JCObject val = (JCObject)retObjectTransientWorkflow;
-            return new CompositeActivity(val);
+            return new CompositeActivity(retObjectTransientWorkflow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransientWorkflow != null ? retObjectTransientWorkflow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransientWorkflow != null ? retObjectTransientWorkflow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

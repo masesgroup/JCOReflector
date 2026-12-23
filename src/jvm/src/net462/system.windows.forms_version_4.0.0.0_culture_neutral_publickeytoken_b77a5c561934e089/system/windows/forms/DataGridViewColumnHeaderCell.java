@@ -212,10 +212,9 @@ public class DataGridViewColumnHeaderCell extends system.windows.forms.DataGridV
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -236,10 +235,9 @@ public class DataGridViewColumnHeaderCell extends system.windows.forms.DataGridV
         java.lang.Object retObjectGetInheritedContextMenuStrip = null;
         try {
             retObjectGetInheritedContextMenuStrip = classInstance.Invoke("GetInheritedContextMenuStrip", rowIndex);
-            JCObject objGetInheritedContextMenuStrip = (JCObject)retObjectGetInheritedContextMenuStrip;
-            return new ContextMenuStrip(objGetInheritedContextMenuStrip);
+            return new ContextMenuStrip(retObjectGetInheritedContextMenuStrip);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetInheritedContextMenuStrip != null ? retObjectGetInheritedContextMenuStrip.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetInheritedContextMenuStrip != null ? retObjectGetInheritedContextMenuStrip.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -272,10 +270,9 @@ public class DataGridViewColumnHeaderCell extends system.windows.forms.DataGridV
         java.lang.Object retObjectGetInheritedStyle = null;
         try {
             retObjectGetInheritedStyle = classInstance.Invoke("GetInheritedStyle", inheritedCellStyle == null ? null : inheritedCellStyle.getJCOInstance(), rowIndex, includeColors);
-            JCObject objGetInheritedStyle = (JCObject)retObjectGetInheritedStyle;
-            return new DataGridViewCellStyle(objGetInheritedStyle);
+            return new DataGridViewCellStyle(retObjectGetInheritedStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetInheritedStyle != null ? retObjectGetInheritedStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetInheritedStyle != null ? retObjectGetInheritedStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -298,10 +295,9 @@ public class DataGridViewColumnHeaderCell extends system.windows.forms.DataGridV
         java.lang.Object retObjectSortGlyphDirection = null;
         try {
             retObjectSortGlyphDirection = classInstance.Get("SortGlyphDirection");
-            JCObject val = (JCObject)retObjectSortGlyphDirection;
-            return new SortOrder(val);
+            return new SortOrder(retObjectSortGlyphDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSortGlyphDirection != null ? retObjectSortGlyphDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSortGlyphDirection != null ? retObjectSortGlyphDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

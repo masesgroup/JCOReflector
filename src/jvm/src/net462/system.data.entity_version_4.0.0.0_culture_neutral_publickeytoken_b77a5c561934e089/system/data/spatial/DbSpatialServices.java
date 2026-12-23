@@ -892,10 +892,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectBuffer = null;
         try {
             retObjectBuffer = classInstance.Invoke("Buffer", geographyValue == null ? null : geographyValue.getJCOInstance(), distance);
-            JCObject objBuffer = (JCObject)retObjectBuffer;
-            return new DbGeography(objBuffer);
+            return new DbGeography(retObjectBuffer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuffer != null ? retObjectBuffer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuffer != null ? retObjectBuffer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -916,10 +915,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectDifference = null;
         try {
             retObjectDifference = classInstance.Invoke("Difference", geographyValue == null ? null : geographyValue.getJCOInstance(), otherGeography == null ? null : otherGeography.getJCOInstance());
-            JCObject objDifference = (JCObject)retObjectDifference;
-            return new DbGeography(objDifference);
+            return new DbGeography(retObjectDifference);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDifference != null ? retObjectDifference.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDifference != null ? retObjectDifference.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -940,10 +938,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectElementAt = null;
         try {
             retObjectElementAt = classInstance.Invoke("ElementAt", geographyValue == null ? null : geographyValue.getJCOInstance(), index);
-            JCObject objElementAt = (JCObject)retObjectElementAt;
-            return new DbGeography(objElementAt);
+            return new DbGeography(retObjectElementAt);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectElementAt != null ? retObjectElementAt.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectElementAt != null ? retObjectElementAt.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -964,10 +961,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyCollectionFromBinary = null;
         try {
             retObjectGeographyCollectionFromBinary = classInstance.Invoke("GeographyCollectionFromBinary", geographyCollectionWellKnownBinary, coordinateSystemId);
-            JCObject objGeographyCollectionFromBinary = (JCObject)retObjectGeographyCollectionFromBinary;
-            return new DbGeography(objGeographyCollectionFromBinary);
+            return new DbGeography(retObjectGeographyCollectionFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyCollectionFromBinary != null ? retObjectGeographyCollectionFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyCollectionFromBinary != null ? retObjectGeographyCollectionFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -988,10 +984,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyCollectionFromBinary = null;
         try {
             retObjectGeographyCollectionFromBinary = classInstance.Invoke("GeographyCollectionFromBinary", dupParam0.getJCRefOut(), dupParam1);
-            JCObject objGeographyCollectionFromBinary = (JCObject)retObjectGeographyCollectionFromBinary;
-            return new DbGeography(objGeographyCollectionFromBinary);
+            return new DbGeography(retObjectGeographyCollectionFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyCollectionFromBinary != null ? retObjectGeographyCollectionFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyCollectionFromBinary != null ? retObjectGeographyCollectionFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1012,10 +1007,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyCollectionFromText = null;
         try {
             retObjectGeographyCollectionFromText = classInstance.Invoke("GeographyCollectionFromText", geographyCollectionWellKnownText, coordinateSystemId);
-            JCObject objGeographyCollectionFromText = (JCObject)retObjectGeographyCollectionFromText;
-            return new DbGeography(objGeographyCollectionFromText);
+            return new DbGeography(retObjectGeographyCollectionFromText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyCollectionFromText != null ? retObjectGeographyCollectionFromText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyCollectionFromText != null ? retObjectGeographyCollectionFromText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1035,10 +1029,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyFromBinary = null;
         try {
             retObjectGeographyFromBinary = classInstance.Invoke("GeographyFromBinary", (java.lang.Object)wellKnownBinary);
-            JCObject objGeographyFromBinary = (JCObject)retObjectGeographyFromBinary;
-            return new DbGeography(objGeographyFromBinary);
+            return new DbGeography(retObjectGeographyFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyFromBinary != null ? retObjectGeographyFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyFromBinary != null ? retObjectGeographyFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1058,10 +1051,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyFromBinary = null;
         try {
             retObjectGeographyFromBinary = classInstance.Invoke("GeographyFromBinary", (java.lang.Object)dupParam0.getJCRefOut());
-            JCObject objGeographyFromBinary = (JCObject)retObjectGeographyFromBinary;
-            return new DbGeography(objGeographyFromBinary);
+            return new DbGeography(retObjectGeographyFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyFromBinary != null ? retObjectGeographyFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyFromBinary != null ? retObjectGeographyFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1082,10 +1074,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyFromBinary = null;
         try {
             retObjectGeographyFromBinary = classInstance.Invoke("GeographyFromBinary", wellKnownBinary, coordinateSystemId);
-            JCObject objGeographyFromBinary = (JCObject)retObjectGeographyFromBinary;
-            return new DbGeography(objGeographyFromBinary);
+            return new DbGeography(retObjectGeographyFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyFromBinary != null ? retObjectGeographyFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyFromBinary != null ? retObjectGeographyFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1106,10 +1097,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyFromBinary = null;
         try {
             retObjectGeographyFromBinary = classInstance.Invoke("GeographyFromBinary", dupParam0.getJCRefOut(), dupParam1);
-            JCObject objGeographyFromBinary = (JCObject)retObjectGeographyFromBinary;
-            return new DbGeography(objGeographyFromBinary);
+            return new DbGeography(retObjectGeographyFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyFromBinary != null ? retObjectGeographyFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyFromBinary != null ? retObjectGeographyFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1129,10 +1119,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyFromGml = null;
         try {
             retObjectGeographyFromGml = classInstance.Invoke("GeographyFromGml", geographyMarkup);
-            JCObject objGeographyFromGml = (JCObject)retObjectGeographyFromGml;
-            return new DbGeography(objGeographyFromGml);
+            return new DbGeography(retObjectGeographyFromGml);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyFromGml != null ? retObjectGeographyFromGml.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyFromGml != null ? retObjectGeographyFromGml.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1153,10 +1142,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyFromGml = null;
         try {
             retObjectGeographyFromGml = classInstance.Invoke("GeographyFromGml", geographyMarkup, coordinateSystemId);
-            JCObject objGeographyFromGml = (JCObject)retObjectGeographyFromGml;
-            return new DbGeography(objGeographyFromGml);
+            return new DbGeography(retObjectGeographyFromGml);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyFromGml != null ? retObjectGeographyFromGml.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyFromGml != null ? retObjectGeographyFromGml.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1176,10 +1164,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyFromProviderValue = null;
         try {
             retObjectGeographyFromProviderValue = classInstance.Invoke("GeographyFromProviderValue", providerValue == null ? null : providerValue.getJCOInstance());
-            JCObject objGeographyFromProviderValue = (JCObject)retObjectGeographyFromProviderValue;
-            return new DbGeography(objGeographyFromProviderValue);
+            return new DbGeography(retObjectGeographyFromProviderValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyFromProviderValue != null ? retObjectGeographyFromProviderValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyFromProviderValue != null ? retObjectGeographyFromProviderValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1199,10 +1186,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyFromText = null;
         try {
             retObjectGeographyFromText = classInstance.Invoke("GeographyFromText", wellKnownText);
-            JCObject objGeographyFromText = (JCObject)retObjectGeographyFromText;
-            return new DbGeography(objGeographyFromText);
+            return new DbGeography(retObjectGeographyFromText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyFromText != null ? retObjectGeographyFromText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyFromText != null ? retObjectGeographyFromText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1223,10 +1209,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyFromText = null;
         try {
             retObjectGeographyFromText = classInstance.Invoke("GeographyFromText", wellKnownText, coordinateSystemId);
-            JCObject objGeographyFromText = (JCObject)retObjectGeographyFromText;
-            return new DbGeography(objGeographyFromText);
+            return new DbGeography(retObjectGeographyFromText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyFromText != null ? retObjectGeographyFromText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyFromText != null ? retObjectGeographyFromText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1247,10 +1232,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyLineFromBinary = null;
         try {
             retObjectGeographyLineFromBinary = classInstance.Invoke("GeographyLineFromBinary", lineWellKnownBinary, coordinateSystemId);
-            JCObject objGeographyLineFromBinary = (JCObject)retObjectGeographyLineFromBinary;
-            return new DbGeography(objGeographyLineFromBinary);
+            return new DbGeography(retObjectGeographyLineFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyLineFromBinary != null ? retObjectGeographyLineFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyLineFromBinary != null ? retObjectGeographyLineFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1271,10 +1255,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyLineFromBinary = null;
         try {
             retObjectGeographyLineFromBinary = classInstance.Invoke("GeographyLineFromBinary", dupParam0.getJCRefOut(), dupParam1);
-            JCObject objGeographyLineFromBinary = (JCObject)retObjectGeographyLineFromBinary;
-            return new DbGeography(objGeographyLineFromBinary);
+            return new DbGeography(retObjectGeographyLineFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyLineFromBinary != null ? retObjectGeographyLineFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyLineFromBinary != null ? retObjectGeographyLineFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1295,10 +1278,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyLineFromText = null;
         try {
             retObjectGeographyLineFromText = classInstance.Invoke("GeographyLineFromText", lineWellKnownText, coordinateSystemId);
-            JCObject objGeographyLineFromText = (JCObject)retObjectGeographyLineFromText;
-            return new DbGeography(objGeographyLineFromText);
+            return new DbGeography(retObjectGeographyLineFromText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyLineFromText != null ? retObjectGeographyLineFromText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyLineFromText != null ? retObjectGeographyLineFromText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1319,10 +1301,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyMultiLineFromBinary = null;
         try {
             retObjectGeographyMultiLineFromBinary = classInstance.Invoke("GeographyMultiLineFromBinary", multiLineWellKnownBinary, coordinateSystemId);
-            JCObject objGeographyMultiLineFromBinary = (JCObject)retObjectGeographyMultiLineFromBinary;
-            return new DbGeography(objGeographyMultiLineFromBinary);
+            return new DbGeography(retObjectGeographyMultiLineFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyMultiLineFromBinary != null ? retObjectGeographyMultiLineFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyMultiLineFromBinary != null ? retObjectGeographyMultiLineFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1343,10 +1324,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyMultiLineFromBinary = null;
         try {
             retObjectGeographyMultiLineFromBinary = classInstance.Invoke("GeographyMultiLineFromBinary", dupParam0.getJCRefOut(), dupParam1);
-            JCObject objGeographyMultiLineFromBinary = (JCObject)retObjectGeographyMultiLineFromBinary;
-            return new DbGeography(objGeographyMultiLineFromBinary);
+            return new DbGeography(retObjectGeographyMultiLineFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyMultiLineFromBinary != null ? retObjectGeographyMultiLineFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyMultiLineFromBinary != null ? retObjectGeographyMultiLineFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1367,10 +1347,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyMultiLineFromText = null;
         try {
             retObjectGeographyMultiLineFromText = classInstance.Invoke("GeographyMultiLineFromText", multiLineWellKnownText, coordinateSystemId);
-            JCObject objGeographyMultiLineFromText = (JCObject)retObjectGeographyMultiLineFromText;
-            return new DbGeography(objGeographyMultiLineFromText);
+            return new DbGeography(retObjectGeographyMultiLineFromText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyMultiLineFromText != null ? retObjectGeographyMultiLineFromText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyMultiLineFromText != null ? retObjectGeographyMultiLineFromText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1391,10 +1370,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyMultiPointFromBinary = null;
         try {
             retObjectGeographyMultiPointFromBinary = classInstance.Invoke("GeographyMultiPointFromBinary", multiPointWellKnownBinary, coordinateSystemId);
-            JCObject objGeographyMultiPointFromBinary = (JCObject)retObjectGeographyMultiPointFromBinary;
-            return new DbGeography(objGeographyMultiPointFromBinary);
+            return new DbGeography(retObjectGeographyMultiPointFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyMultiPointFromBinary != null ? retObjectGeographyMultiPointFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyMultiPointFromBinary != null ? retObjectGeographyMultiPointFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1415,10 +1393,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyMultiPointFromBinary = null;
         try {
             retObjectGeographyMultiPointFromBinary = classInstance.Invoke("GeographyMultiPointFromBinary", dupParam0.getJCRefOut(), dupParam1);
-            JCObject objGeographyMultiPointFromBinary = (JCObject)retObjectGeographyMultiPointFromBinary;
-            return new DbGeography(objGeographyMultiPointFromBinary);
+            return new DbGeography(retObjectGeographyMultiPointFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyMultiPointFromBinary != null ? retObjectGeographyMultiPointFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyMultiPointFromBinary != null ? retObjectGeographyMultiPointFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1439,10 +1416,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyMultiPointFromText = null;
         try {
             retObjectGeographyMultiPointFromText = classInstance.Invoke("GeographyMultiPointFromText", multiPointWellKnownText, coordinateSystemId);
-            JCObject objGeographyMultiPointFromText = (JCObject)retObjectGeographyMultiPointFromText;
-            return new DbGeography(objGeographyMultiPointFromText);
+            return new DbGeography(retObjectGeographyMultiPointFromText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyMultiPointFromText != null ? retObjectGeographyMultiPointFromText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyMultiPointFromText != null ? retObjectGeographyMultiPointFromText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1463,10 +1439,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyMultiPolygonFromBinary = null;
         try {
             retObjectGeographyMultiPolygonFromBinary = classInstance.Invoke("GeographyMultiPolygonFromBinary", multiPolygonWellKnownBinary, coordinateSystemId);
-            JCObject objGeographyMultiPolygonFromBinary = (JCObject)retObjectGeographyMultiPolygonFromBinary;
-            return new DbGeography(objGeographyMultiPolygonFromBinary);
+            return new DbGeography(retObjectGeographyMultiPolygonFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyMultiPolygonFromBinary != null ? retObjectGeographyMultiPolygonFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyMultiPolygonFromBinary != null ? retObjectGeographyMultiPolygonFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1487,10 +1462,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyMultiPolygonFromBinary = null;
         try {
             retObjectGeographyMultiPolygonFromBinary = classInstance.Invoke("GeographyMultiPolygonFromBinary", dupParam0.getJCRefOut(), dupParam1);
-            JCObject objGeographyMultiPolygonFromBinary = (JCObject)retObjectGeographyMultiPolygonFromBinary;
-            return new DbGeography(objGeographyMultiPolygonFromBinary);
+            return new DbGeography(retObjectGeographyMultiPolygonFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyMultiPolygonFromBinary != null ? retObjectGeographyMultiPolygonFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyMultiPolygonFromBinary != null ? retObjectGeographyMultiPolygonFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1511,10 +1485,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyMultiPolygonFromText = null;
         try {
             retObjectGeographyMultiPolygonFromText = classInstance.Invoke("GeographyMultiPolygonFromText", multiPolygonWellKnownText, coordinateSystemId);
-            JCObject objGeographyMultiPolygonFromText = (JCObject)retObjectGeographyMultiPolygonFromText;
-            return new DbGeography(objGeographyMultiPolygonFromText);
+            return new DbGeography(retObjectGeographyMultiPolygonFromText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyMultiPolygonFromText != null ? retObjectGeographyMultiPolygonFromText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyMultiPolygonFromText != null ? retObjectGeographyMultiPolygonFromText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1535,10 +1508,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyPointFromBinary = null;
         try {
             retObjectGeographyPointFromBinary = classInstance.Invoke("GeographyPointFromBinary", pointWellKnownBinary, coordinateSystemId);
-            JCObject objGeographyPointFromBinary = (JCObject)retObjectGeographyPointFromBinary;
-            return new DbGeography(objGeographyPointFromBinary);
+            return new DbGeography(retObjectGeographyPointFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyPointFromBinary != null ? retObjectGeographyPointFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyPointFromBinary != null ? retObjectGeographyPointFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1559,10 +1531,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyPointFromBinary = null;
         try {
             retObjectGeographyPointFromBinary = classInstance.Invoke("GeographyPointFromBinary", dupParam0.getJCRefOut(), dupParam1);
-            JCObject objGeographyPointFromBinary = (JCObject)retObjectGeographyPointFromBinary;
-            return new DbGeography(objGeographyPointFromBinary);
+            return new DbGeography(retObjectGeographyPointFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyPointFromBinary != null ? retObjectGeographyPointFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyPointFromBinary != null ? retObjectGeographyPointFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1583,10 +1554,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyPointFromText = null;
         try {
             retObjectGeographyPointFromText = classInstance.Invoke("GeographyPointFromText", pointWellKnownText, coordinateSystemId);
-            JCObject objGeographyPointFromText = (JCObject)retObjectGeographyPointFromText;
-            return new DbGeography(objGeographyPointFromText);
+            return new DbGeography(retObjectGeographyPointFromText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyPointFromText != null ? retObjectGeographyPointFromText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyPointFromText != null ? retObjectGeographyPointFromText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1607,10 +1577,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyPolygonFromBinary = null;
         try {
             retObjectGeographyPolygonFromBinary = classInstance.Invoke("GeographyPolygonFromBinary", polygonWellKnownBinary, coordinateSystemId);
-            JCObject objGeographyPolygonFromBinary = (JCObject)retObjectGeographyPolygonFromBinary;
-            return new DbGeography(objGeographyPolygonFromBinary);
+            return new DbGeography(retObjectGeographyPolygonFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyPolygonFromBinary != null ? retObjectGeographyPolygonFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyPolygonFromBinary != null ? retObjectGeographyPolygonFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1631,10 +1600,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyPolygonFromBinary = null;
         try {
             retObjectGeographyPolygonFromBinary = classInstance.Invoke("GeographyPolygonFromBinary", dupParam0.getJCRefOut(), dupParam1);
-            JCObject objGeographyPolygonFromBinary = (JCObject)retObjectGeographyPolygonFromBinary;
-            return new DbGeography(objGeographyPolygonFromBinary);
+            return new DbGeography(retObjectGeographyPolygonFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyPolygonFromBinary != null ? retObjectGeographyPolygonFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyPolygonFromBinary != null ? retObjectGeographyPolygonFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1655,10 +1623,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeographyPolygonFromText = null;
         try {
             retObjectGeographyPolygonFromText = classInstance.Invoke("GeographyPolygonFromText", polygonWellKnownText, coordinateSystemId);
-            JCObject objGeographyPolygonFromText = (JCObject)retObjectGeographyPolygonFromText;
-            return new DbGeography(objGeographyPolygonFromText);
+            return new DbGeography(retObjectGeographyPolygonFromText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeographyPolygonFromText != null ? retObjectGeographyPolygonFromText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeographyPolygonFromText != null ? retObjectGeographyPolygonFromText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1678,10 +1645,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetEndPoint = null;
         try {
             retObjectGetEndPoint = classInstance.Invoke("GetEndPoint", geographyValue == null ? null : geographyValue.getJCOInstance());
-            JCObject objGetEndPoint = (JCObject)retObjectGetEndPoint;
-            return new DbGeography(objGetEndPoint);
+            return new DbGeography(retObjectGetEndPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEndPoint != null ? retObjectGetEndPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEndPoint != null ? retObjectGetEndPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1701,10 +1667,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetStartPoint = null;
         try {
             retObjectGetStartPoint = classInstance.Invoke("GetStartPoint", geographyValue == null ? null : geographyValue.getJCOInstance());
-            JCObject objGetStartPoint = (JCObject)retObjectGetStartPoint;
-            return new DbGeography(objGetStartPoint);
+            return new DbGeography(retObjectGetStartPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStartPoint != null ? retObjectGetStartPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStartPoint != null ? retObjectGetStartPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1725,10 +1690,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectIntersection = null;
         try {
             retObjectIntersection = classInstance.Invoke("Intersection", geographyValue == null ? null : geographyValue.getJCOInstance(), otherGeography == null ? null : otherGeography.getJCOInstance());
-            JCObject objIntersection = (JCObject)retObjectIntersection;
-            return new DbGeography(objIntersection);
+            return new DbGeography(retObjectIntersection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIntersection != null ? retObjectIntersection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIntersection != null ? retObjectIntersection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1749,10 +1713,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectPointAt = null;
         try {
             retObjectPointAt = classInstance.Invoke("PointAt", geographyValue == null ? null : geographyValue.getJCOInstance(), index);
-            JCObject objPointAt = (JCObject)retObjectPointAt;
-            return new DbGeography(objPointAt);
+            return new DbGeography(retObjectPointAt);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPointAt != null ? retObjectPointAt.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPointAt != null ? retObjectPointAt.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1773,10 +1736,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectSymmetricDifference = null;
         try {
             retObjectSymmetricDifference = classInstance.Invoke("SymmetricDifference", geographyValue == null ? null : geographyValue.getJCOInstance(), otherGeography == null ? null : otherGeography.getJCOInstance());
-            JCObject objSymmetricDifference = (JCObject)retObjectSymmetricDifference;
-            return new DbGeography(objSymmetricDifference);
+            return new DbGeography(retObjectSymmetricDifference);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSymmetricDifference != null ? retObjectSymmetricDifference.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSymmetricDifference != null ? retObjectSymmetricDifference.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1797,10 +1759,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectUnion = null;
         try {
             retObjectUnion = classInstance.Invoke("Union", geographyValue == null ? null : geographyValue.getJCOInstance(), otherGeography == null ? null : otherGeography.getJCOInstance());
-            JCObject objUnion = (JCObject)retObjectUnion;
-            return new DbGeography(objUnion);
+            return new DbGeography(retObjectUnion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnion != null ? retObjectUnion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnion != null ? retObjectUnion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1820,10 +1781,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectCreateWellKnownValue = null;
         try {
             retObjectCreateWellKnownValue = classInstance.Invoke("CreateWellKnownValue", geographyValue == null ? null : geographyValue.getJCOInstance());
-            JCObject objCreateWellKnownValue = (JCObject)retObjectCreateWellKnownValue;
-            return new DbGeographyWellKnownValue(objCreateWellKnownValue);
+            return new DbGeographyWellKnownValue(retObjectCreateWellKnownValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateWellKnownValue != null ? retObjectCreateWellKnownValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateWellKnownValue != null ? retObjectCreateWellKnownValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1844,10 +1804,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectBuffer = null;
         try {
             retObjectBuffer = classInstance.Invoke("Buffer", geometryValue == null ? null : geometryValue.getJCOInstance(), distance);
-            JCObject objBuffer = (JCObject)retObjectBuffer;
-            return new DbGeometry(objBuffer);
+            return new DbGeometry(retObjectBuffer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuffer != null ? retObjectBuffer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuffer != null ? retObjectBuffer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1868,10 +1827,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectDifference = null;
         try {
             retObjectDifference = classInstance.Invoke("Difference", geometryValue == null ? null : geometryValue.getJCOInstance(), otherGeometry == null ? null : otherGeometry.getJCOInstance());
-            JCObject objDifference = (JCObject)retObjectDifference;
-            return new DbGeometry(objDifference);
+            return new DbGeometry(retObjectDifference);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDifference != null ? retObjectDifference.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDifference != null ? retObjectDifference.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1892,10 +1850,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectElementAt = null;
         try {
             retObjectElementAt = classInstance.Invoke("ElementAt", geometryValue == null ? null : geometryValue.getJCOInstance(), index);
-            JCObject objElementAt = (JCObject)retObjectElementAt;
-            return new DbGeometry(objElementAt);
+            return new DbGeometry(retObjectElementAt);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectElementAt != null ? retObjectElementAt.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectElementAt != null ? retObjectElementAt.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1916,10 +1873,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryCollectionFromBinary = null;
         try {
             retObjectGeometryCollectionFromBinary = classInstance.Invoke("GeometryCollectionFromBinary", geometryCollectionWellKnownBinary, coordinateSystemId);
-            JCObject objGeometryCollectionFromBinary = (JCObject)retObjectGeometryCollectionFromBinary;
-            return new DbGeometry(objGeometryCollectionFromBinary);
+            return new DbGeometry(retObjectGeometryCollectionFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryCollectionFromBinary != null ? retObjectGeometryCollectionFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryCollectionFromBinary != null ? retObjectGeometryCollectionFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1940,10 +1896,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryCollectionFromBinary = null;
         try {
             retObjectGeometryCollectionFromBinary = classInstance.Invoke("GeometryCollectionFromBinary", dupParam0.getJCRefOut(), dupParam1);
-            JCObject objGeometryCollectionFromBinary = (JCObject)retObjectGeometryCollectionFromBinary;
-            return new DbGeometry(objGeometryCollectionFromBinary);
+            return new DbGeometry(retObjectGeometryCollectionFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryCollectionFromBinary != null ? retObjectGeometryCollectionFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryCollectionFromBinary != null ? retObjectGeometryCollectionFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1964,10 +1919,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryCollectionFromText = null;
         try {
             retObjectGeometryCollectionFromText = classInstance.Invoke("GeometryCollectionFromText", geometryCollectionWellKnownText, coordinateSystemId);
-            JCObject objGeometryCollectionFromText = (JCObject)retObjectGeometryCollectionFromText;
-            return new DbGeometry(objGeometryCollectionFromText);
+            return new DbGeometry(retObjectGeometryCollectionFromText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryCollectionFromText != null ? retObjectGeometryCollectionFromText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryCollectionFromText != null ? retObjectGeometryCollectionFromText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1987,10 +1941,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryFromBinary = null;
         try {
             retObjectGeometryFromBinary = classInstance.Invoke("GeometryFromBinary", (java.lang.Object)wellKnownBinary);
-            JCObject objGeometryFromBinary = (JCObject)retObjectGeometryFromBinary;
-            return new DbGeometry(objGeometryFromBinary);
+            return new DbGeometry(retObjectGeometryFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryFromBinary != null ? retObjectGeometryFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryFromBinary != null ? retObjectGeometryFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2010,10 +1963,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryFromBinary = null;
         try {
             retObjectGeometryFromBinary = classInstance.Invoke("GeometryFromBinary", (java.lang.Object)dupParam0.getJCRefOut());
-            JCObject objGeometryFromBinary = (JCObject)retObjectGeometryFromBinary;
-            return new DbGeometry(objGeometryFromBinary);
+            return new DbGeometry(retObjectGeometryFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryFromBinary != null ? retObjectGeometryFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryFromBinary != null ? retObjectGeometryFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2034,10 +1986,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryFromBinary = null;
         try {
             retObjectGeometryFromBinary = classInstance.Invoke("GeometryFromBinary", wellKnownBinary, coordinateSystemId);
-            JCObject objGeometryFromBinary = (JCObject)retObjectGeometryFromBinary;
-            return new DbGeometry(objGeometryFromBinary);
+            return new DbGeometry(retObjectGeometryFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryFromBinary != null ? retObjectGeometryFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryFromBinary != null ? retObjectGeometryFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2058,10 +2009,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryFromBinary = null;
         try {
             retObjectGeometryFromBinary = classInstance.Invoke("GeometryFromBinary", dupParam0.getJCRefOut(), dupParam1);
-            JCObject objGeometryFromBinary = (JCObject)retObjectGeometryFromBinary;
-            return new DbGeometry(objGeometryFromBinary);
+            return new DbGeometry(retObjectGeometryFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryFromBinary != null ? retObjectGeometryFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryFromBinary != null ? retObjectGeometryFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2081,10 +2031,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryFromGml = null;
         try {
             retObjectGeometryFromGml = classInstance.Invoke("GeometryFromGml", geometryMarkup);
-            JCObject objGeometryFromGml = (JCObject)retObjectGeometryFromGml;
-            return new DbGeometry(objGeometryFromGml);
+            return new DbGeometry(retObjectGeometryFromGml);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryFromGml != null ? retObjectGeometryFromGml.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryFromGml != null ? retObjectGeometryFromGml.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2105,10 +2054,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryFromGml = null;
         try {
             retObjectGeometryFromGml = classInstance.Invoke("GeometryFromGml", geometryMarkup, coordinateSystemId);
-            JCObject objGeometryFromGml = (JCObject)retObjectGeometryFromGml;
-            return new DbGeometry(objGeometryFromGml);
+            return new DbGeometry(retObjectGeometryFromGml);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryFromGml != null ? retObjectGeometryFromGml.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryFromGml != null ? retObjectGeometryFromGml.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2128,10 +2076,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryFromProviderValue = null;
         try {
             retObjectGeometryFromProviderValue = classInstance.Invoke("GeometryFromProviderValue", providerValue == null ? null : providerValue.getJCOInstance());
-            JCObject objGeometryFromProviderValue = (JCObject)retObjectGeometryFromProviderValue;
-            return new DbGeometry(objGeometryFromProviderValue);
+            return new DbGeometry(retObjectGeometryFromProviderValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryFromProviderValue != null ? retObjectGeometryFromProviderValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryFromProviderValue != null ? retObjectGeometryFromProviderValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2151,10 +2098,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryFromText = null;
         try {
             retObjectGeometryFromText = classInstance.Invoke("GeometryFromText", wellKnownText);
-            JCObject objGeometryFromText = (JCObject)retObjectGeometryFromText;
-            return new DbGeometry(objGeometryFromText);
+            return new DbGeometry(retObjectGeometryFromText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryFromText != null ? retObjectGeometryFromText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryFromText != null ? retObjectGeometryFromText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2175,10 +2121,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryFromText = null;
         try {
             retObjectGeometryFromText = classInstance.Invoke("GeometryFromText", wellKnownText, coordinateSystemId);
-            JCObject objGeometryFromText = (JCObject)retObjectGeometryFromText;
-            return new DbGeometry(objGeometryFromText);
+            return new DbGeometry(retObjectGeometryFromText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryFromText != null ? retObjectGeometryFromText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryFromText != null ? retObjectGeometryFromText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2199,10 +2144,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryLineFromBinary = null;
         try {
             retObjectGeometryLineFromBinary = classInstance.Invoke("GeometryLineFromBinary", lineWellKnownBinary, coordinateSystemId);
-            JCObject objGeometryLineFromBinary = (JCObject)retObjectGeometryLineFromBinary;
-            return new DbGeometry(objGeometryLineFromBinary);
+            return new DbGeometry(retObjectGeometryLineFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryLineFromBinary != null ? retObjectGeometryLineFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryLineFromBinary != null ? retObjectGeometryLineFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2223,10 +2167,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryLineFromBinary = null;
         try {
             retObjectGeometryLineFromBinary = classInstance.Invoke("GeometryLineFromBinary", dupParam0.getJCRefOut(), dupParam1);
-            JCObject objGeometryLineFromBinary = (JCObject)retObjectGeometryLineFromBinary;
-            return new DbGeometry(objGeometryLineFromBinary);
+            return new DbGeometry(retObjectGeometryLineFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryLineFromBinary != null ? retObjectGeometryLineFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryLineFromBinary != null ? retObjectGeometryLineFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2247,10 +2190,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryLineFromText = null;
         try {
             retObjectGeometryLineFromText = classInstance.Invoke("GeometryLineFromText", lineWellKnownText, coordinateSystemId);
-            JCObject objGeometryLineFromText = (JCObject)retObjectGeometryLineFromText;
-            return new DbGeometry(objGeometryLineFromText);
+            return new DbGeometry(retObjectGeometryLineFromText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryLineFromText != null ? retObjectGeometryLineFromText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryLineFromText != null ? retObjectGeometryLineFromText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2271,10 +2213,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryMultiLineFromBinary = null;
         try {
             retObjectGeometryMultiLineFromBinary = classInstance.Invoke("GeometryMultiLineFromBinary", multiLineWellKnownBinary, coordinateSystemId);
-            JCObject objGeometryMultiLineFromBinary = (JCObject)retObjectGeometryMultiLineFromBinary;
-            return new DbGeometry(objGeometryMultiLineFromBinary);
+            return new DbGeometry(retObjectGeometryMultiLineFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryMultiLineFromBinary != null ? retObjectGeometryMultiLineFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryMultiLineFromBinary != null ? retObjectGeometryMultiLineFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2295,10 +2236,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryMultiLineFromBinary = null;
         try {
             retObjectGeometryMultiLineFromBinary = classInstance.Invoke("GeometryMultiLineFromBinary", dupParam0.getJCRefOut(), dupParam1);
-            JCObject objGeometryMultiLineFromBinary = (JCObject)retObjectGeometryMultiLineFromBinary;
-            return new DbGeometry(objGeometryMultiLineFromBinary);
+            return new DbGeometry(retObjectGeometryMultiLineFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryMultiLineFromBinary != null ? retObjectGeometryMultiLineFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryMultiLineFromBinary != null ? retObjectGeometryMultiLineFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2319,10 +2259,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryMultiLineFromText = null;
         try {
             retObjectGeometryMultiLineFromText = classInstance.Invoke("GeometryMultiLineFromText", multiLineWellKnownText, coordinateSystemId);
-            JCObject objGeometryMultiLineFromText = (JCObject)retObjectGeometryMultiLineFromText;
-            return new DbGeometry(objGeometryMultiLineFromText);
+            return new DbGeometry(retObjectGeometryMultiLineFromText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryMultiLineFromText != null ? retObjectGeometryMultiLineFromText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryMultiLineFromText != null ? retObjectGeometryMultiLineFromText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2343,10 +2282,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryMultiPointFromBinary = null;
         try {
             retObjectGeometryMultiPointFromBinary = classInstance.Invoke("GeometryMultiPointFromBinary", multiPointWellKnownBinary, coordinateSystemId);
-            JCObject objGeometryMultiPointFromBinary = (JCObject)retObjectGeometryMultiPointFromBinary;
-            return new DbGeometry(objGeometryMultiPointFromBinary);
+            return new DbGeometry(retObjectGeometryMultiPointFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryMultiPointFromBinary != null ? retObjectGeometryMultiPointFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryMultiPointFromBinary != null ? retObjectGeometryMultiPointFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2367,10 +2305,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryMultiPointFromBinary = null;
         try {
             retObjectGeometryMultiPointFromBinary = classInstance.Invoke("GeometryMultiPointFromBinary", dupParam0.getJCRefOut(), dupParam1);
-            JCObject objGeometryMultiPointFromBinary = (JCObject)retObjectGeometryMultiPointFromBinary;
-            return new DbGeometry(objGeometryMultiPointFromBinary);
+            return new DbGeometry(retObjectGeometryMultiPointFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryMultiPointFromBinary != null ? retObjectGeometryMultiPointFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryMultiPointFromBinary != null ? retObjectGeometryMultiPointFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2391,10 +2328,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryMultiPointFromText = null;
         try {
             retObjectGeometryMultiPointFromText = classInstance.Invoke("GeometryMultiPointFromText", multiPointWellKnownText, coordinateSystemId);
-            JCObject objGeometryMultiPointFromText = (JCObject)retObjectGeometryMultiPointFromText;
-            return new DbGeometry(objGeometryMultiPointFromText);
+            return new DbGeometry(retObjectGeometryMultiPointFromText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryMultiPointFromText != null ? retObjectGeometryMultiPointFromText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryMultiPointFromText != null ? retObjectGeometryMultiPointFromText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2415,10 +2351,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryMultiPolygonFromBinary = null;
         try {
             retObjectGeometryMultiPolygonFromBinary = classInstance.Invoke("GeometryMultiPolygonFromBinary", multiPolygonWellKnownBinary, coordinateSystemId);
-            JCObject objGeometryMultiPolygonFromBinary = (JCObject)retObjectGeometryMultiPolygonFromBinary;
-            return new DbGeometry(objGeometryMultiPolygonFromBinary);
+            return new DbGeometry(retObjectGeometryMultiPolygonFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryMultiPolygonFromBinary != null ? retObjectGeometryMultiPolygonFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryMultiPolygonFromBinary != null ? retObjectGeometryMultiPolygonFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2439,10 +2374,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryMultiPolygonFromBinary = null;
         try {
             retObjectGeometryMultiPolygonFromBinary = classInstance.Invoke("GeometryMultiPolygonFromBinary", dupParam0.getJCRefOut(), dupParam1);
-            JCObject objGeometryMultiPolygonFromBinary = (JCObject)retObjectGeometryMultiPolygonFromBinary;
-            return new DbGeometry(objGeometryMultiPolygonFromBinary);
+            return new DbGeometry(retObjectGeometryMultiPolygonFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryMultiPolygonFromBinary != null ? retObjectGeometryMultiPolygonFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryMultiPolygonFromBinary != null ? retObjectGeometryMultiPolygonFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2463,10 +2397,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryMultiPolygonFromText = null;
         try {
             retObjectGeometryMultiPolygonFromText = classInstance.Invoke("GeometryMultiPolygonFromText", multiPolygonKnownText, coordinateSystemId);
-            JCObject objGeometryMultiPolygonFromText = (JCObject)retObjectGeometryMultiPolygonFromText;
-            return new DbGeometry(objGeometryMultiPolygonFromText);
+            return new DbGeometry(retObjectGeometryMultiPolygonFromText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryMultiPolygonFromText != null ? retObjectGeometryMultiPolygonFromText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryMultiPolygonFromText != null ? retObjectGeometryMultiPolygonFromText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2487,10 +2420,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryPointFromBinary = null;
         try {
             retObjectGeometryPointFromBinary = classInstance.Invoke("GeometryPointFromBinary", pointWellKnownBinary, coordinateSystemId);
-            JCObject objGeometryPointFromBinary = (JCObject)retObjectGeometryPointFromBinary;
-            return new DbGeometry(objGeometryPointFromBinary);
+            return new DbGeometry(retObjectGeometryPointFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryPointFromBinary != null ? retObjectGeometryPointFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryPointFromBinary != null ? retObjectGeometryPointFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2511,10 +2443,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryPointFromBinary = null;
         try {
             retObjectGeometryPointFromBinary = classInstance.Invoke("GeometryPointFromBinary", dupParam0.getJCRefOut(), dupParam1);
-            JCObject objGeometryPointFromBinary = (JCObject)retObjectGeometryPointFromBinary;
-            return new DbGeometry(objGeometryPointFromBinary);
+            return new DbGeometry(retObjectGeometryPointFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryPointFromBinary != null ? retObjectGeometryPointFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryPointFromBinary != null ? retObjectGeometryPointFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2535,10 +2466,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryPointFromText = null;
         try {
             retObjectGeometryPointFromText = classInstance.Invoke("GeometryPointFromText", pointWellKnownText, coordinateSystemId);
-            JCObject objGeometryPointFromText = (JCObject)retObjectGeometryPointFromText;
-            return new DbGeometry(objGeometryPointFromText);
+            return new DbGeometry(retObjectGeometryPointFromText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryPointFromText != null ? retObjectGeometryPointFromText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryPointFromText != null ? retObjectGeometryPointFromText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2559,10 +2489,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryPolygonFromBinary = null;
         try {
             retObjectGeometryPolygonFromBinary = classInstance.Invoke("GeometryPolygonFromBinary", polygonWellKnownBinary, coordinateSystemId);
-            JCObject objGeometryPolygonFromBinary = (JCObject)retObjectGeometryPolygonFromBinary;
-            return new DbGeometry(objGeometryPolygonFromBinary);
+            return new DbGeometry(retObjectGeometryPolygonFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryPolygonFromBinary != null ? retObjectGeometryPolygonFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryPolygonFromBinary != null ? retObjectGeometryPolygonFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2583,10 +2512,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryPolygonFromBinary = null;
         try {
             retObjectGeometryPolygonFromBinary = classInstance.Invoke("GeometryPolygonFromBinary", dupParam0.getJCRefOut(), dupParam1);
-            JCObject objGeometryPolygonFromBinary = (JCObject)retObjectGeometryPolygonFromBinary;
-            return new DbGeometry(objGeometryPolygonFromBinary);
+            return new DbGeometry(retObjectGeometryPolygonFromBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryPolygonFromBinary != null ? retObjectGeometryPolygonFromBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryPolygonFromBinary != null ? retObjectGeometryPolygonFromBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2607,10 +2535,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGeometryPolygonFromText = null;
         try {
             retObjectGeometryPolygonFromText = classInstance.Invoke("GeometryPolygonFromText", polygonWellKnownText, coordinateSystemId);
-            JCObject objGeometryPolygonFromText = (JCObject)retObjectGeometryPolygonFromText;
-            return new DbGeometry(objGeometryPolygonFromText);
+            return new DbGeometry(retObjectGeometryPolygonFromText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeometryPolygonFromText != null ? retObjectGeometryPolygonFromText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeometryPolygonFromText != null ? retObjectGeometryPolygonFromText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2630,10 +2557,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetBoundary = null;
         try {
             retObjectGetBoundary = classInstance.Invoke("GetBoundary", geometryValue == null ? null : geometryValue.getJCOInstance());
-            JCObject objGetBoundary = (JCObject)retObjectGetBoundary;
-            return new DbGeometry(objGetBoundary);
+            return new DbGeometry(retObjectGetBoundary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBoundary != null ? retObjectGetBoundary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBoundary != null ? retObjectGetBoundary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2653,10 +2579,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetCentroid = null;
         try {
             retObjectGetCentroid = classInstance.Invoke("GetCentroid", geometryValue == null ? null : geometryValue.getJCOInstance());
-            JCObject objGetCentroid = (JCObject)retObjectGetCentroid;
-            return new DbGeometry(objGetCentroid);
+            return new DbGeometry(retObjectGetCentroid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCentroid != null ? retObjectGetCentroid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCentroid != null ? retObjectGetCentroid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2676,10 +2601,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetConvexHull = null;
         try {
             retObjectGetConvexHull = classInstance.Invoke("GetConvexHull", geometryValue == null ? null : geometryValue.getJCOInstance());
-            JCObject objGetConvexHull = (JCObject)retObjectGetConvexHull;
-            return new DbGeometry(objGetConvexHull);
+            return new DbGeometry(retObjectGetConvexHull);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetConvexHull != null ? retObjectGetConvexHull.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetConvexHull != null ? retObjectGetConvexHull.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2699,10 +2623,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetEndPoint = null;
         try {
             retObjectGetEndPoint = classInstance.Invoke("GetEndPoint", geometryValue == null ? null : geometryValue.getJCOInstance());
-            JCObject objGetEndPoint = (JCObject)retObjectGetEndPoint;
-            return new DbGeometry(objGetEndPoint);
+            return new DbGeometry(retObjectGetEndPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEndPoint != null ? retObjectGetEndPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEndPoint != null ? retObjectGetEndPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2722,10 +2645,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetEnvelope = null;
         try {
             retObjectGetEnvelope = classInstance.Invoke("GetEnvelope", geometryValue == null ? null : geometryValue.getJCOInstance());
-            JCObject objGetEnvelope = (JCObject)retObjectGetEnvelope;
-            return new DbGeometry(objGetEnvelope);
+            return new DbGeometry(retObjectGetEnvelope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEnvelope != null ? retObjectGetEnvelope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEnvelope != null ? retObjectGetEnvelope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2745,10 +2667,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetExteriorRing = null;
         try {
             retObjectGetExteriorRing = classInstance.Invoke("GetExteriorRing", geometryValue == null ? null : geometryValue.getJCOInstance());
-            JCObject objGetExteriorRing = (JCObject)retObjectGetExteriorRing;
-            return new DbGeometry(objGetExteriorRing);
+            return new DbGeometry(retObjectGetExteriorRing);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetExteriorRing != null ? retObjectGetExteriorRing.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetExteriorRing != null ? retObjectGetExteriorRing.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2768,10 +2689,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetPointOnSurface = null;
         try {
             retObjectGetPointOnSurface = classInstance.Invoke("GetPointOnSurface", geometryValue == null ? null : geometryValue.getJCOInstance());
-            JCObject objGetPointOnSurface = (JCObject)retObjectGetPointOnSurface;
-            return new DbGeometry(objGetPointOnSurface);
+            return new DbGeometry(retObjectGetPointOnSurface);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPointOnSurface != null ? retObjectGetPointOnSurface.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPointOnSurface != null ? retObjectGetPointOnSurface.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2791,10 +2711,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetStartPoint = null;
         try {
             retObjectGetStartPoint = classInstance.Invoke("GetStartPoint", geometryValue == null ? null : geometryValue.getJCOInstance());
-            JCObject objGetStartPoint = (JCObject)retObjectGetStartPoint;
-            return new DbGeometry(objGetStartPoint);
+            return new DbGeometry(retObjectGetStartPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStartPoint != null ? retObjectGetStartPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStartPoint != null ? retObjectGetStartPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2815,10 +2734,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectInteriorRingAt = null;
         try {
             retObjectInteriorRingAt = classInstance.Invoke("InteriorRingAt", geometryValue == null ? null : geometryValue.getJCOInstance(), index);
-            JCObject objInteriorRingAt = (JCObject)retObjectInteriorRingAt;
-            return new DbGeometry(objInteriorRingAt);
+            return new DbGeometry(retObjectInteriorRingAt);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInteriorRingAt != null ? retObjectInteriorRingAt.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInteriorRingAt != null ? retObjectInteriorRingAt.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2839,10 +2757,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectIntersection = null;
         try {
             retObjectIntersection = classInstance.Invoke("Intersection", geometryValue == null ? null : geometryValue.getJCOInstance(), otherGeometry == null ? null : otherGeometry.getJCOInstance());
-            JCObject objIntersection = (JCObject)retObjectIntersection;
-            return new DbGeometry(objIntersection);
+            return new DbGeometry(retObjectIntersection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIntersection != null ? retObjectIntersection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIntersection != null ? retObjectIntersection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2863,10 +2780,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectPointAt = null;
         try {
             retObjectPointAt = classInstance.Invoke("PointAt", geometryValue == null ? null : geometryValue.getJCOInstance(), index);
-            JCObject objPointAt = (JCObject)retObjectPointAt;
-            return new DbGeometry(objPointAt);
+            return new DbGeometry(retObjectPointAt);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPointAt != null ? retObjectPointAt.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPointAt != null ? retObjectPointAt.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2887,10 +2803,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectSymmetricDifference = null;
         try {
             retObjectSymmetricDifference = classInstance.Invoke("SymmetricDifference", geometryValue == null ? null : geometryValue.getJCOInstance(), otherGeometry == null ? null : otherGeometry.getJCOInstance());
-            JCObject objSymmetricDifference = (JCObject)retObjectSymmetricDifference;
-            return new DbGeometry(objSymmetricDifference);
+            return new DbGeometry(retObjectSymmetricDifference);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSymmetricDifference != null ? retObjectSymmetricDifference.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSymmetricDifference != null ? retObjectSymmetricDifference.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2911,10 +2826,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectUnion = null;
         try {
             retObjectUnion = classInstance.Invoke("Union", geometryValue == null ? null : geometryValue.getJCOInstance(), otherGeometry == null ? null : otherGeometry.getJCOInstance());
-            JCObject objUnion = (JCObject)retObjectUnion;
-            return new DbGeometry(objUnion);
+            return new DbGeometry(retObjectUnion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnion != null ? retObjectUnion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnion != null ? retObjectUnion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2934,10 +2848,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectCreateWellKnownValue = null;
         try {
             retObjectCreateWellKnownValue = classInstance.Invoke("CreateWellKnownValue", geometryValue == null ? null : geometryValue.getJCOInstance());
-            JCObject objCreateWellKnownValue = (JCObject)retObjectCreateWellKnownValue;
-            return new DbGeometryWellKnownValue(objCreateWellKnownValue);
+            return new DbGeometryWellKnownValue(retObjectCreateWellKnownValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateWellKnownValue != null ? retObjectCreateWellKnownValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateWellKnownValue != null ? retObjectCreateWellKnownValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2957,10 +2870,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetIsClosed = null;
         try {
             retObjectGetIsClosed = classInstance.Invoke("GetIsClosed", geographyValue == null ? null : geographyValue.getJCOInstance());
-            JCObject objGetIsClosed = (JCObject)retObjectGetIsClosed;
-            return new Nullable_1(objGetIsClosed);
+            return new Nullable_1(retObjectGetIsClosed);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetIsClosed != null ? retObjectGetIsClosed.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetIsClosed != null ? retObjectGetIsClosed.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2980,10 +2892,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetIsClosed = null;
         try {
             retObjectGetIsClosed = classInstance.Invoke("GetIsClosed", geometryValue == null ? null : geometryValue.getJCOInstance());
-            JCObject objGetIsClosed = (JCObject)retObjectGetIsClosed;
-            return new Nullable_1(objGetIsClosed);
+            return new Nullable_1(retObjectGetIsClosed);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetIsClosed != null ? retObjectGetIsClosed.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetIsClosed != null ? retObjectGetIsClosed.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3003,10 +2914,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetIsRing = null;
         try {
             retObjectGetIsRing = classInstance.Invoke("GetIsRing", geometryValue == null ? null : geometryValue.getJCOInstance());
-            JCObject objGetIsRing = (JCObject)retObjectGetIsRing;
-            return new Nullable_1(objGetIsRing);
+            return new Nullable_1(retObjectGetIsRing);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetIsRing != null ? retObjectGetIsRing.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetIsRing != null ? retObjectGetIsRing.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3026,10 +2936,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetArea = null;
         try {
             retObjectGetArea = classInstance.Invoke("GetArea", geographyValue == null ? null : geographyValue.getJCOInstance());
-            JCObject objGetArea = (JCObject)retObjectGetArea;
-            return new Nullable_1(objGetArea);
+            return new Nullable_1(retObjectGetArea);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetArea != null ? retObjectGetArea.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetArea != null ? retObjectGetArea.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3049,10 +2958,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetArea = null;
         try {
             retObjectGetArea = classInstance.Invoke("GetArea", geometryValue == null ? null : geometryValue.getJCOInstance());
-            JCObject objGetArea = (JCObject)retObjectGetArea;
-            return new Nullable_1(objGetArea);
+            return new Nullable_1(retObjectGetArea);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetArea != null ? retObjectGetArea.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetArea != null ? retObjectGetArea.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3072,10 +2980,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetElevation = null;
         try {
             retObjectGetElevation = classInstance.Invoke("GetElevation", geographyValue == null ? null : geographyValue.getJCOInstance());
-            JCObject objGetElevation = (JCObject)retObjectGetElevation;
-            return new Nullable_1(objGetElevation);
+            return new Nullable_1(retObjectGetElevation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetElevation != null ? retObjectGetElevation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetElevation != null ? retObjectGetElevation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3095,10 +3002,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetElevation = null;
         try {
             retObjectGetElevation = classInstance.Invoke("GetElevation", geometryValue == null ? null : geometryValue.getJCOInstance());
-            JCObject objGetElevation = (JCObject)retObjectGetElevation;
-            return new Nullable_1(objGetElevation);
+            return new Nullable_1(retObjectGetElevation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetElevation != null ? retObjectGetElevation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetElevation != null ? retObjectGetElevation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3118,10 +3024,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetLatitude = null;
         try {
             retObjectGetLatitude = classInstance.Invoke("GetLatitude", geographyValue == null ? null : geographyValue.getJCOInstance());
-            JCObject objGetLatitude = (JCObject)retObjectGetLatitude;
-            return new Nullable_1(objGetLatitude);
+            return new Nullable_1(retObjectGetLatitude);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLatitude != null ? retObjectGetLatitude.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLatitude != null ? retObjectGetLatitude.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3141,10 +3046,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetLength = null;
         try {
             retObjectGetLength = classInstance.Invoke("GetLength", geographyValue == null ? null : geographyValue.getJCOInstance());
-            JCObject objGetLength = (JCObject)retObjectGetLength;
-            return new Nullable_1(objGetLength);
+            return new Nullable_1(retObjectGetLength);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLength != null ? retObjectGetLength.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLength != null ? retObjectGetLength.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3164,10 +3068,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetLength = null;
         try {
             retObjectGetLength = classInstance.Invoke("GetLength", geometryValue == null ? null : geometryValue.getJCOInstance());
-            JCObject objGetLength = (JCObject)retObjectGetLength;
-            return new Nullable_1(objGetLength);
+            return new Nullable_1(retObjectGetLength);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLength != null ? retObjectGetLength.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLength != null ? retObjectGetLength.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3187,10 +3090,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetLongitude = null;
         try {
             retObjectGetLongitude = classInstance.Invoke("GetLongitude", geographyValue == null ? null : geographyValue.getJCOInstance());
-            JCObject objGetLongitude = (JCObject)retObjectGetLongitude;
-            return new Nullable_1(objGetLongitude);
+            return new Nullable_1(retObjectGetLongitude);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLongitude != null ? retObjectGetLongitude.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLongitude != null ? retObjectGetLongitude.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3210,10 +3112,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetMeasure = null;
         try {
             retObjectGetMeasure = classInstance.Invoke("GetMeasure", geographyValue == null ? null : geographyValue.getJCOInstance());
-            JCObject objGetMeasure = (JCObject)retObjectGetMeasure;
-            return new Nullable_1(objGetMeasure);
+            return new Nullable_1(retObjectGetMeasure);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMeasure != null ? retObjectGetMeasure.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMeasure != null ? retObjectGetMeasure.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3233,10 +3134,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetMeasure = null;
         try {
             retObjectGetMeasure = classInstance.Invoke("GetMeasure", geometryValue == null ? null : geometryValue.getJCOInstance());
-            JCObject objGetMeasure = (JCObject)retObjectGetMeasure;
-            return new Nullable_1(objGetMeasure);
+            return new Nullable_1(retObjectGetMeasure);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMeasure != null ? retObjectGetMeasure.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMeasure != null ? retObjectGetMeasure.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3256,10 +3156,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetXCoordinate = null;
         try {
             retObjectGetXCoordinate = classInstance.Invoke("GetXCoordinate", geometryValue == null ? null : geometryValue.getJCOInstance());
-            JCObject objGetXCoordinate = (JCObject)retObjectGetXCoordinate;
-            return new Nullable_1(objGetXCoordinate);
+            return new Nullable_1(retObjectGetXCoordinate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetXCoordinate != null ? retObjectGetXCoordinate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetXCoordinate != null ? retObjectGetXCoordinate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3279,10 +3178,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetYCoordinate = null;
         try {
             retObjectGetYCoordinate = classInstance.Invoke("GetYCoordinate", geometryValue == null ? null : geometryValue.getJCOInstance());
-            JCObject objGetYCoordinate = (JCObject)retObjectGetYCoordinate;
-            return new Nullable_1(objGetYCoordinate);
+            return new Nullable_1(retObjectGetYCoordinate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetYCoordinate != null ? retObjectGetYCoordinate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetYCoordinate != null ? retObjectGetYCoordinate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3302,10 +3200,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetElementCount = null;
         try {
             retObjectGetElementCount = classInstance.Invoke("GetElementCount", geographyValue == null ? null : geographyValue.getJCOInstance());
-            JCObject objGetElementCount = (JCObject)retObjectGetElementCount;
-            return new Nullable_1(objGetElementCount);
+            return new Nullable_1(retObjectGetElementCount);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetElementCount != null ? retObjectGetElementCount.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetElementCount != null ? retObjectGetElementCount.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3325,10 +3222,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetElementCount = null;
         try {
             retObjectGetElementCount = classInstance.Invoke("GetElementCount", geometryValue == null ? null : geometryValue.getJCOInstance());
-            JCObject objGetElementCount = (JCObject)retObjectGetElementCount;
-            return new Nullable_1(objGetElementCount);
+            return new Nullable_1(retObjectGetElementCount);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetElementCount != null ? retObjectGetElementCount.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetElementCount != null ? retObjectGetElementCount.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3348,10 +3244,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetInteriorRingCount = null;
         try {
             retObjectGetInteriorRingCount = classInstance.Invoke("GetInteriorRingCount", geometryValue == null ? null : geometryValue.getJCOInstance());
-            JCObject objGetInteriorRingCount = (JCObject)retObjectGetInteriorRingCount;
-            return new Nullable_1(objGetInteriorRingCount);
+            return new Nullable_1(retObjectGetInteriorRingCount);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetInteriorRingCount != null ? retObjectGetInteriorRingCount.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetInteriorRingCount != null ? retObjectGetInteriorRingCount.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3371,10 +3266,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetPointCount = null;
         try {
             retObjectGetPointCount = classInstance.Invoke("GetPointCount", geographyValue == null ? null : geographyValue.getJCOInstance());
-            JCObject objGetPointCount = (JCObject)retObjectGetPointCount;
-            return new Nullable_1(objGetPointCount);
+            return new Nullable_1(retObjectGetPointCount);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPointCount != null ? retObjectGetPointCount.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPointCount != null ? retObjectGetPointCount.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3394,10 +3288,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectGetPointCount = null;
         try {
             retObjectGetPointCount = classInstance.Invoke("GetPointCount", geometryValue == null ? null : geometryValue.getJCOInstance());
-            JCObject objGetPointCount = (JCObject)retObjectGetPointCount;
-            return new Nullable_1(objGetPointCount);
+            return new Nullable_1(retObjectGetPointCount);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPointCount != null ? retObjectGetPointCount.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPointCount != null ? retObjectGetPointCount.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3417,10 +3310,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectCreateProviderValue = null;
         try {
             retObjectCreateProviderValue = classInstance.Invoke("CreateProviderValue", wellKnownValue == null ? null : wellKnownValue.getJCOInstance());
-            JCObject objCreateProviderValue = (JCObject)retObjectCreateProviderValue;
-            return new NetObject(objCreateProviderValue);
+            return new NetObject(retObjectCreateProviderValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateProviderValue != null ? retObjectCreateProviderValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateProviderValue != null ? retObjectCreateProviderValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3440,10 +3332,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectCreateProviderValue = null;
         try {
             retObjectCreateProviderValue = classInstance.Invoke("CreateProviderValue", wellKnownValue == null ? null : wellKnownValue.getJCOInstance());
-            JCObject objCreateProviderValue = (JCObject)retObjectCreateProviderValue;
-            return new NetObject(objCreateProviderValue);
+            return new NetObject(retObjectCreateProviderValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateProviderValue != null ? retObjectCreateProviderValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateProviderValue != null ? retObjectCreateProviderValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3642,10 +3533,9 @@ public class DbSpatialServices extends NetObject  {
         java.lang.Object retObjectDefault = null;
         try {
             retObjectDefault = classType.Get("Default");
-            JCObject val = (JCObject)retObjectDefault;
-            return new DbSpatialServices(val);
+            return new DbSpatialServices(retObjectDefault);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

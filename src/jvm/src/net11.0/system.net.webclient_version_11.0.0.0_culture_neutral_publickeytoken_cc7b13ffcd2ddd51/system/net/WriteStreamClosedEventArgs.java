@@ -186,10 +186,9 @@ public class WriteStreamClosedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectError = null;
         try {
             retObjectError = classInstance.Get("Error");
-            JCObject val = (JCObject)retObjectError;
-            return new NetException(val);
+            return new NetException(retObjectError);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectError != null ? retObjectError.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectError != null ? retObjectError.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

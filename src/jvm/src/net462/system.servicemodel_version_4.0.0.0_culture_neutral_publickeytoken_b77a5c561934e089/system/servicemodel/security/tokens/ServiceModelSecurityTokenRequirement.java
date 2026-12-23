@@ -219,10 +219,9 @@ public class ServiceModelSecurityTokenRequirement extends system.identitymodel.s
         java.lang.Object retObjectMessageSecurityVersion = null;
         try {
             retObjectMessageSecurityVersion = classInstance.Get("MessageSecurityVersion");
-            JCObject val = (JCObject)retObjectMessageSecurityVersion;
-            return new SecurityTokenVersion(val);
+            return new SecurityTokenVersion(retObjectMessageSecurityVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMessageSecurityVersion != null ? retObjectMessageSecurityVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMessageSecurityVersion != null ? retObjectMessageSecurityVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -269,10 +268,9 @@ public class ServiceModelSecurityTokenRequirement extends system.identitymodel.s
         java.lang.Object retObjectIssuerBinding = null;
         try {
             retObjectIssuerBinding = classInstance.Get("IssuerBinding");
-            JCObject val = (JCObject)retObjectIssuerBinding;
-            return new system.servicemodel.channels.Binding(val);
+            return new system.servicemodel.channels.Binding(retObjectIssuerBinding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIssuerBinding != null ? retObjectIssuerBinding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIssuerBinding != null ? retObjectIssuerBinding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -319,10 +317,9 @@ public class ServiceModelSecurityTokenRequirement extends system.identitymodel.s
         java.lang.Object retObjectSecureConversationSecurityBindingElement = null;
         try {
             retObjectSecureConversationSecurityBindingElement = classInstance.Get("SecureConversationSecurityBindingElement");
-            JCObject val = (JCObject)retObjectSecureConversationSecurityBindingElement;
-            return new SecurityBindingElement(val);
+            return new SecurityBindingElement(retObjectSecureConversationSecurityBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecureConversationSecurityBindingElement != null ? retObjectSecureConversationSecurityBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecureConversationSecurityBindingElement != null ? retObjectSecureConversationSecurityBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -369,10 +366,9 @@ public class ServiceModelSecurityTokenRequirement extends system.identitymodel.s
         java.lang.Object retObjectSecurityBindingElement = null;
         try {
             retObjectSecurityBindingElement = classInstance.Get("SecurityBindingElement");
-            JCObject val = (JCObject)retObjectSecurityBindingElement;
-            return new SecurityBindingElement(val);
+            return new SecurityBindingElement(retObjectSecurityBindingElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurityBindingElement != null ? retObjectSecurityBindingElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurityBindingElement != null ? retObjectSecurityBindingElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -419,10 +415,9 @@ public class ServiceModelSecurityTokenRequirement extends system.identitymodel.s
         java.lang.Object retObjectIssuerAddress = null;
         try {
             retObjectIssuerAddress = classInstance.Get("IssuerAddress");
-            JCObject val = (JCObject)retObjectIssuerAddress;
-            return new EndpointAddress(val);
+            return new EndpointAddress(retObjectIssuerAddress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIssuerAddress != null ? retObjectIssuerAddress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIssuerAddress != null ? retObjectIssuerAddress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -469,10 +464,9 @@ public class ServiceModelSecurityTokenRequirement extends system.identitymodel.s
         java.lang.Object retObjectSecurityAlgorithmSuite = null;
         try {
             retObjectSecurityAlgorithmSuite = classInstance.Get("SecurityAlgorithmSuite");
-            JCObject val = (JCObject)retObjectSecurityAlgorithmSuite;
-            return new SecurityAlgorithmSuite(val);
+            return new SecurityAlgorithmSuite(retObjectSecurityAlgorithmSuite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurityAlgorithmSuite != null ? retObjectSecurityAlgorithmSuite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurityAlgorithmSuite != null ? retObjectSecurityAlgorithmSuite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

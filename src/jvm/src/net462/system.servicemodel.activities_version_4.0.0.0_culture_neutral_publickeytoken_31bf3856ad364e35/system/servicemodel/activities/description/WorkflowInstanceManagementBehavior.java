@@ -277,10 +277,9 @@ public class WorkflowInstanceManagementBehavior extends NetObject  {
         java.lang.Object retObjectHttpControlEndpointBinding = null;
         try {
             retObjectHttpControlEndpointBinding = classType.Get("HttpControlEndpointBinding");
-            JCObject val = (JCObject)retObjectHttpControlEndpointBinding;
-            return new system.servicemodel.channels.Binding(val);
+            return new system.servicemodel.channels.Binding(retObjectHttpControlEndpointBinding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHttpControlEndpointBinding != null ? retObjectHttpControlEndpointBinding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHttpControlEndpointBinding != null ? retObjectHttpControlEndpointBinding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -304,10 +303,9 @@ public class WorkflowInstanceManagementBehavior extends NetObject  {
         java.lang.Object retObjectNamedPipeControlEndpointBinding = null;
         try {
             retObjectNamedPipeControlEndpointBinding = classType.Get("NamedPipeControlEndpointBinding");
-            JCObject val = (JCObject)retObjectNamedPipeControlEndpointBinding;
-            return new system.servicemodel.channels.Binding(val);
+            return new system.servicemodel.channels.Binding(retObjectNamedPipeControlEndpointBinding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNamedPipeControlEndpointBinding != null ? retObjectNamedPipeControlEndpointBinding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNamedPipeControlEndpointBinding != null ? retObjectNamedPipeControlEndpointBinding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

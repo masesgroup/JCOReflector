@@ -108,8 +108,8 @@ public class KeyContainerPermissionAccessEntryEnumerator extends NetObject imple
      *
      * @param instance the underlying bridge object: it must be a {@code JCObject}
      */
-    public KeyContainerPermissionAccessEntryEnumerator(JCObject instance) {
-        classInstance = instance.iterator();
+    public KeyContainerPermissionAccessEntryEnumerator(java.lang.Object instance) {
+        classInstance = ((JCObject) instance).iterator();
     }
 
     public String getJCOAssemblyName() {

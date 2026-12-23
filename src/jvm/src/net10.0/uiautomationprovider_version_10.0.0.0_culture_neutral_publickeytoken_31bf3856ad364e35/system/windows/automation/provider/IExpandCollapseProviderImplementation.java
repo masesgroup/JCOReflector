@@ -193,10 +193,9 @@ public class IExpandCollapseProviderImplementation extends NetObject implements 
         java.lang.Object retObjectExpandCollapseState = null;
         try {
             retObjectExpandCollapseState = classInstance.Get("ExpandCollapseState");
-            JCObject val = (JCObject)retObjectExpandCollapseState;
-            return new ExpandCollapseState(val);
+            return new ExpandCollapseState(retObjectExpandCollapseState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpandCollapseState != null ? retObjectExpandCollapseState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpandCollapseState != null ? retObjectExpandCollapseState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

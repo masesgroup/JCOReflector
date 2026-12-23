@@ -183,10 +183,9 @@ public class DeleteIndexBinder extends system.dynamic.DynamicMetaObjectBinder  {
         java.lang.Object retObjectBind = null;
         try {
             retObjectBind = classInstance.Invoke("Bind", target == null ? null : target.getJCOInstance(), toObjectFromArray(args));
-            JCObject objBind = (JCObject)retObjectBind;
-            return new DynamicMetaObject(objBind);
+            return new DynamicMetaObject(retObjectBind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBind != null ? retObjectBind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBind != null ? retObjectBind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -208,10 +207,9 @@ public class DeleteIndexBinder extends system.dynamic.DynamicMetaObjectBinder  {
         java.lang.Object retObjectFallbackDeleteIndex = null;
         try {
             retObjectFallbackDeleteIndex = classInstance.Invoke("FallbackDeleteIndex", target == null ? null : target.getJCOInstance(), toObjectFromArray(indexes), errorSuggestion == null ? null : errorSuggestion.getJCOInstance());
-            JCObject objFallbackDeleteIndex = (JCObject)retObjectFallbackDeleteIndex;
-            return new DynamicMetaObject(objFallbackDeleteIndex);
+            return new DynamicMetaObject(retObjectFallbackDeleteIndex);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFallbackDeleteIndex != null ? retObjectFallbackDeleteIndex.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFallbackDeleteIndex != null ? retObjectFallbackDeleteIndex.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -232,10 +230,9 @@ public class DeleteIndexBinder extends system.dynamic.DynamicMetaObjectBinder  {
         java.lang.Object retObjectFallbackDeleteIndex = null;
         try {
             retObjectFallbackDeleteIndex = classInstance.Invoke("FallbackDeleteIndex", target == null ? null : target.getJCOInstance(), toObjectFromArray(indexes));
-            JCObject objFallbackDeleteIndex = (JCObject)retObjectFallbackDeleteIndex;
-            return new DynamicMetaObject(objFallbackDeleteIndex);
+            return new DynamicMetaObject(retObjectFallbackDeleteIndex);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFallbackDeleteIndex != null ? retObjectFallbackDeleteIndex.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFallbackDeleteIndex != null ? retObjectFallbackDeleteIndex.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -258,10 +255,9 @@ public class DeleteIndexBinder extends system.dynamic.DynamicMetaObjectBinder  {
         java.lang.Object retObjectCallInfo = null;
         try {
             retObjectCallInfo = classInstance.Get("CallInfo");
-            JCObject val = (JCObject)retObjectCallInfo;
-            return new CallInfo(val);
+            return new CallInfo(retObjectCallInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCallInfo != null ? retObjectCallInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCallInfo != null ? retObjectCallInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

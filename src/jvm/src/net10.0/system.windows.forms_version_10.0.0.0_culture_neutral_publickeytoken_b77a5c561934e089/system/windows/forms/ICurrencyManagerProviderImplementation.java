@@ -158,10 +158,9 @@ public class ICurrencyManagerProviderImplementation extends NetObject implements
         java.lang.Object retObjectGetRelatedCurrencyManager = null;
         try {
             retObjectGetRelatedCurrencyManager = classInstance.Invoke("GetRelatedCurrencyManager", dataMember);
-            JCObject objGetRelatedCurrencyManager = (JCObject)retObjectGetRelatedCurrencyManager;
-            return new CurrencyManager(objGetRelatedCurrencyManager);
+            return new CurrencyManager(retObjectGetRelatedCurrencyManager);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRelatedCurrencyManager != null ? retObjectGetRelatedCurrencyManager.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRelatedCurrencyManager != null ? retObjectGetRelatedCurrencyManager.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -184,10 +183,9 @@ public class ICurrencyManagerProviderImplementation extends NetObject implements
         java.lang.Object retObjectCurrencyManager = null;
         try {
             retObjectCurrencyManager = classInstance.Get("CurrencyManager");
-            JCObject val = (JCObject)retObjectCurrencyManager;
-            return new CurrencyManager(val);
+            return new CurrencyManager(retObjectCurrencyManager);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrencyManager != null ? retObjectCurrencyManager.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrencyManager != null ? retObjectCurrencyManager.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

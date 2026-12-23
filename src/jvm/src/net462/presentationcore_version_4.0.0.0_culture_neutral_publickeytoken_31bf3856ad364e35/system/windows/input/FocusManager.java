@@ -209,10 +209,9 @@ public class FocusManager extends NetObject  {
         java.lang.Object retObjectGetFocusScope = null;
         try {
             retObjectGetFocusScope = classType.Invoke("GetFocusScope", element == null ? null : element.getJCOInstance());
-            JCObject objGetFocusScope = (JCObject)retObjectGetFocusScope;
-            return new DependencyObject(objGetFocusScope);
+            return new DependencyObject(retObjectGetFocusScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFocusScope != null ? retObjectGetFocusScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFocusScope != null ? retObjectGetFocusScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -239,10 +238,9 @@ public class FocusManager extends NetObject  {
         java.lang.Object retObjectGetFocusedElement = null;
         try {
             retObjectGetFocusedElement = classType.Invoke("GetFocusedElement", element == null ? null : element.getJCOInstance());
-            JCObject objGetFocusedElement = (JCObject)retObjectGetFocusedElement;
-            return new IInputElementImplementation(objGetFocusedElement);
+            return new IInputElementImplementation(retObjectGetFocusedElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFocusedElement != null ? retObjectGetFocusedElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFocusedElement != null ? retObjectGetFocusedElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

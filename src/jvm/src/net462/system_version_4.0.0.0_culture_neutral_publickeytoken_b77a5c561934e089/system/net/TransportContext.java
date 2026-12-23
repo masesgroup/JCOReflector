@@ -173,10 +173,9 @@ public class TransportContext extends NetObject  {
         java.lang.Object retObjectGetTlsTokenBindings = null;
         try {
             retObjectGetTlsTokenBindings = classInstance.Invoke("GetTlsTokenBindings");
-            JCObject objGetTlsTokenBindings = (JCObject)retObjectGetTlsTokenBindings;
-            return new IEnumerable_1Implementation(objGetTlsTokenBindings);
+            return new IEnumerable_1Implementation(retObjectGetTlsTokenBindings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTlsTokenBindings != null ? retObjectGetTlsTokenBindings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTlsTokenBindings != null ? retObjectGetTlsTokenBindings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -196,10 +195,9 @@ public class TransportContext extends NetObject  {
         java.lang.Object retObjectGetChannelBinding = null;
         try {
             retObjectGetChannelBinding = classInstance.Invoke("GetChannelBinding", kind == null ? null : kind.getJCOInstance());
-            JCObject objGetChannelBinding = (JCObject)retObjectGetChannelBinding;
-            return new ChannelBinding(objGetChannelBinding);
+            return new ChannelBinding(retObjectGetChannelBinding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetChannelBinding != null ? retObjectGetChannelBinding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetChannelBinding != null ? retObjectGetChannelBinding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

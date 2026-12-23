@@ -253,10 +253,9 @@ public class UdpSingleSourceMulticastClient extends NetObject implements AutoClo
         java.lang.Object retObjectBeginJoinGroup = null;
         try {
             retObjectBeginJoinGroup = classInstance.Invoke("BeginJoinGroup", callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginJoinGroup = (JCObject)retObjectBeginJoinGroup;
-            return new IAsyncResultImplementation(objBeginJoinGroup);
+            return new IAsyncResultImplementation(retObjectBeginJoinGroup);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginJoinGroup != null ? retObjectBeginJoinGroup.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginJoinGroup != null ? retObjectBeginJoinGroup.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -285,10 +284,9 @@ public class UdpSingleSourceMulticastClient extends NetObject implements AutoClo
         java.lang.Object retObjectBeginReceiveFromSource = null;
         try {
             retObjectBeginReceiveFromSource = classInstance.Invoke("BeginReceiveFromSource", buffer, offset, count, callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginReceiveFromSource = (JCObject)retObjectBeginReceiveFromSource;
-            return new IAsyncResultImplementation(objBeginReceiveFromSource);
+            return new IAsyncResultImplementation(retObjectBeginReceiveFromSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginReceiveFromSource != null ? retObjectBeginReceiveFromSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginReceiveFromSource != null ? retObjectBeginReceiveFromSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -317,10 +315,9 @@ public class UdpSingleSourceMulticastClient extends NetObject implements AutoClo
         java.lang.Object retObjectBeginReceiveFromSource = null;
         try {
             retObjectBeginReceiveFromSource = classInstance.Invoke("BeginReceiveFromSource", dupParam0.getJCRefOut(), dupParam1, dupParam2, dupParam3, dupParam4 == null ? null : dupParam4.getJCOInstance());
-            JCObject objBeginReceiveFromSource = (JCObject)retObjectBeginReceiveFromSource;
-            return new IAsyncResultImplementation(objBeginReceiveFromSource);
+            return new IAsyncResultImplementation(retObjectBeginReceiveFromSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginReceiveFromSource != null ? retObjectBeginReceiveFromSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginReceiveFromSource != null ? retObjectBeginReceiveFromSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -350,10 +347,9 @@ public class UdpSingleSourceMulticastClient extends NetObject implements AutoClo
         java.lang.Object retObjectBeginSendToSource = null;
         try {
             retObjectBeginSendToSource = classInstance.Invoke("BeginSendToSource", buffer, offset, count, remotePort, callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginSendToSource = (JCObject)retObjectBeginSendToSource;
-            return new IAsyncResultImplementation(objBeginSendToSource);
+            return new IAsyncResultImplementation(retObjectBeginSendToSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginSendToSource != null ? retObjectBeginSendToSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginSendToSource != null ? retObjectBeginSendToSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -383,10 +379,9 @@ public class UdpSingleSourceMulticastClient extends NetObject implements AutoClo
         java.lang.Object retObjectBeginSendToSource = null;
         try {
             retObjectBeginSendToSource = classInstance.Invoke("BeginSendToSource", dupParam0.getJCRefOut(), dupParam1, dupParam2, dupParam3, dupParam4, dupParam5 == null ? null : dupParam5.getJCOInstance());
-            JCObject objBeginSendToSource = (JCObject)retObjectBeginSendToSource;
-            return new IAsyncResultImplementation(objBeginSendToSource);
+            return new IAsyncResultImplementation(retObjectBeginSendToSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginSendToSource != null ? retObjectBeginSendToSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginSendToSource != null ? retObjectBeginSendToSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

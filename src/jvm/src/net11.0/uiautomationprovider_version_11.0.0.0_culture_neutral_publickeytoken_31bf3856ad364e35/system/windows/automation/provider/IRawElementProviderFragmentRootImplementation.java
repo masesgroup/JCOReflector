@@ -196,10 +196,9 @@ public class IRawElementProviderFragmentRootImplementation extends NetObject imp
         java.lang.Object retObjectGetPatternProvider = null;
         try {
             retObjectGetPatternProvider = classInstance.Invoke("GetPatternProvider", patternId);
-            JCObject objGetPatternProvider = (JCObject)retObjectGetPatternProvider;
-            return new NetObject(objGetPatternProvider);
+            return new NetObject(retObjectGetPatternProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPatternProvider != null ? retObjectGetPatternProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPatternProvider != null ? retObjectGetPatternProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -219,10 +218,9 @@ public class IRawElementProviderFragmentRootImplementation extends NetObject imp
         java.lang.Object retObjectGetPropertyValue = null;
         try {
             retObjectGetPropertyValue = classInstance.Invoke("GetPropertyValue", propertyId);
-            JCObject objGetPropertyValue = (JCObject)retObjectGetPropertyValue;
-            return new NetObject(objGetPropertyValue);
+            return new NetObject(retObjectGetPropertyValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPropertyValue != null ? retObjectGetPropertyValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPropertyValue != null ? retObjectGetPropertyValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -243,10 +241,9 @@ public class IRawElementProviderFragmentRootImplementation extends NetObject imp
         java.lang.Object retObjectElementProviderFromPoint = null;
         try {
             retObjectElementProviderFromPoint = classInstance.Invoke("ElementProviderFromPoint", x, y);
-            JCObject objElementProviderFromPoint = (JCObject)retObjectElementProviderFromPoint;
-            return new IRawElementProviderFragmentImplementation(objElementProviderFromPoint);
+            return new IRawElementProviderFragmentImplementation(retObjectElementProviderFromPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectElementProviderFromPoint != null ? retObjectElementProviderFromPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectElementProviderFromPoint != null ? retObjectElementProviderFromPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -265,10 +262,9 @@ public class IRawElementProviderFragmentRootImplementation extends NetObject imp
         java.lang.Object retObjectGetFocus = null;
         try {
             retObjectGetFocus = classInstance.Invoke("GetFocus");
-            JCObject objGetFocus = (JCObject)retObjectGetFocus;
-            return new IRawElementProviderFragmentImplementation(objGetFocus);
+            return new IRawElementProviderFragmentImplementation(retObjectGetFocus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFocus != null ? retObjectGetFocus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFocus != null ? retObjectGetFocus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -288,10 +284,9 @@ public class IRawElementProviderFragmentRootImplementation extends NetObject imp
         java.lang.Object retObjectNavigate = null;
         try {
             retObjectNavigate = classInstance.Invoke("Navigate", direction == null ? null : direction.getJCOInstance());
-            JCObject objNavigate = (JCObject)retObjectNavigate;
-            return new IRawElementProviderFragmentImplementation(objNavigate);
+            return new IRawElementProviderFragmentImplementation(retObjectNavigate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNavigate != null ? retObjectNavigate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNavigate != null ? retObjectNavigate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -358,10 +353,9 @@ public class IRawElementProviderFragmentRootImplementation extends NetObject imp
         java.lang.Object retObjectFragmentRoot = null;
         try {
             retObjectFragmentRoot = classInstance.Get("FragmentRoot");
-            JCObject val = (JCObject)retObjectFragmentRoot;
-            return new IRawElementProviderFragmentRootImplementation(val);
+            return new IRawElementProviderFragmentRootImplementation(retObjectFragmentRoot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFragmentRoot != null ? retObjectFragmentRoot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFragmentRoot != null ? retObjectFragmentRoot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -380,10 +374,9 @@ public class IRawElementProviderFragmentRootImplementation extends NetObject imp
         java.lang.Object retObjectHostRawElementProvider = null;
         try {
             retObjectHostRawElementProvider = classInstance.Get("HostRawElementProvider");
-            JCObject val = (JCObject)retObjectHostRawElementProvider;
-            return new IRawElementProviderSimpleImplementation(val);
+            return new IRawElementProviderSimpleImplementation(retObjectHostRawElementProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHostRawElementProvider != null ? retObjectHostRawElementProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHostRawElementProvider != null ? retObjectHostRawElementProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -402,10 +395,9 @@ public class IRawElementProviderFragmentRootImplementation extends NetObject imp
         java.lang.Object retObjectProviderOptions = null;
         try {
             retObjectProviderOptions = classInstance.Get("ProviderOptions");
-            JCObject val = (JCObject)retObjectProviderOptions;
-            return new ProviderOptions(val);
+            return new ProviderOptions(retObjectProviderOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProviderOptions != null ? retObjectProviderOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProviderOptions != null ? retObjectProviderOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -424,10 +416,9 @@ public class IRawElementProviderFragmentRootImplementation extends NetObject imp
         java.lang.Object retObjectBoundingRectangle = null;
         try {
             retObjectBoundingRectangle = classInstance.Get("BoundingRectangle");
-            JCObject val = (JCObject)retObjectBoundingRectangle;
-            return new Rect(val);
+            return new Rect(retObjectBoundingRectangle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBoundingRectangle != null ? retObjectBoundingRectangle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBoundingRectangle != null ? retObjectBoundingRectangle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -236,10 +236,9 @@ public class DocumentableItem extends NetObject  {
         java.lang.Object retObjectExtensions = null;
         try {
             retObjectExtensions = classInstance.Get("Extensions");
-            JCObject val = (JCObject)retObjectExtensions;
-            return new ServiceDescriptionFormatExtensionCollection(val);
+            return new ServiceDescriptionFormatExtensionCollection(retObjectExtensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtensions != null ? retObjectExtensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtensions != null ? retObjectExtensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -258,10 +257,9 @@ public class DocumentableItem extends NetObject  {
         java.lang.Object retObjectNamespaces = null;
         try {
             retObjectNamespaces = classInstance.Get("Namespaces");
-            JCObject val = (JCObject)retObjectNamespaces;
-            return new XmlSerializerNamespaces(val);
+            return new XmlSerializerNamespaces(retObjectNamespaces);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNamespaces != null ? retObjectNamespaces.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNamespaces != null ? retObjectNamespaces.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -342,10 +340,9 @@ public class DocumentableItem extends NetObject  {
         java.lang.Object retObjectDocumentationElement = null;
         try {
             retObjectDocumentationElement = classInstance.Get("DocumentationElement");
-            JCObject val = (JCObject)retObjectDocumentationElement;
-            return new XmlElement(val);
+            return new XmlElement(retObjectDocumentationElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDocumentationElement != null ? retObjectDocumentationElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDocumentationElement != null ? retObjectDocumentationElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

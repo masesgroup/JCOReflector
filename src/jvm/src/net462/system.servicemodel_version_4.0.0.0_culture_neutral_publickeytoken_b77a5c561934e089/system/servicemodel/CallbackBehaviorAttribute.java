@@ -501,10 +501,9 @@ public class CallbackBehaviorAttribute extends system.Attribute  {
         java.lang.Object retObjectConcurrencyMode = null;
         try {
             retObjectConcurrencyMode = classInstance.Get("ConcurrencyMode");
-            JCObject val = (JCObject)retObjectConcurrencyMode;
-            return new ConcurrencyMode(val);
+            return new ConcurrencyMode(retObjectConcurrencyMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConcurrencyMode != null ? retObjectConcurrencyMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConcurrencyMode != null ? retObjectConcurrencyMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -600,10 +599,9 @@ public class CallbackBehaviorAttribute extends system.Attribute  {
         java.lang.Object retObjectTransactionIsolationLevel = null;
         try {
             retObjectTransactionIsolationLevel = classInstance.Get("TransactionIsolationLevel");
-            JCObject val = (JCObject)retObjectTransactionIsolationLevel;
-            return new IsolationLevel(val);
+            return new IsolationLevel(retObjectTransactionIsolationLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransactionIsolationLevel != null ? retObjectTransactionIsolationLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransactionIsolationLevel != null ? retObjectTransactionIsolationLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

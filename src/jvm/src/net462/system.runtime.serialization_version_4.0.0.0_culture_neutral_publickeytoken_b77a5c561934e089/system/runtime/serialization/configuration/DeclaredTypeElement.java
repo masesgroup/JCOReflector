@@ -242,10 +242,9 @@ public class DeclaredTypeElement extends system.configuration.ConfigurationEleme
         java.lang.Object retObjectKnownTypes = null;
         try {
             retObjectKnownTypes = classInstance.Get("KnownTypes");
-            JCObject val = (JCObject)retObjectKnownTypes;
-            return new TypeElementCollection(val);
+            return new TypeElementCollection(retObjectKnownTypes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKnownTypes != null ? retObjectKnownTypes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKnownTypes != null ? retObjectKnownTypes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

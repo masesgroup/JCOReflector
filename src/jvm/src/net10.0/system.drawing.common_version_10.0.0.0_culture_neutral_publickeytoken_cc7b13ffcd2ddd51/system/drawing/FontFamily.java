@@ -636,10 +636,9 @@ public class FontFamily extends system.MarshalByRefObject implements AutoCloseab
         java.lang.Object retObjectGenericMonospace = null;
         try {
             retObjectGenericMonospace = classType.Get("GenericMonospace");
-            JCObject val = (JCObject)retObjectGenericMonospace;
-            return new FontFamily(val);
+            return new FontFamily(retObjectGenericMonospace);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGenericMonospace != null ? retObjectGenericMonospace.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGenericMonospace != null ? retObjectGenericMonospace.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -666,10 +665,9 @@ public class FontFamily extends system.MarshalByRefObject implements AutoCloseab
         java.lang.Object retObjectGenericSansSerif = null;
         try {
             retObjectGenericSansSerif = classType.Get("GenericSansSerif");
-            JCObject val = (JCObject)retObjectGenericSansSerif;
-            return new FontFamily(val);
+            return new FontFamily(retObjectGenericSansSerif);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGenericSansSerif != null ? retObjectGenericSansSerif.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGenericSansSerif != null ? retObjectGenericSansSerif.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -696,10 +694,9 @@ public class FontFamily extends system.MarshalByRefObject implements AutoCloseab
         java.lang.Object retObjectGenericSerif = null;
         try {
             retObjectGenericSerif = classType.Get("GenericSerif");
-            JCObject val = (JCObject)retObjectGenericSerif;
-            return new FontFamily(val);
+            return new FontFamily(retObjectGenericSerif);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGenericSerif != null ? retObjectGenericSerif.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGenericSerif != null ? retObjectGenericSerif.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

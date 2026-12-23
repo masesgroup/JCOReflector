@@ -243,10 +243,9 @@ public class BasicHttpBindingElement extends system.servicemodel.configuration.H
         java.lang.Object retObjectSecurity = null;
         try {
             retObjectSecurity = classInstance.Get("Security");
-            JCObject val = (JCObject)retObjectSecurity;
-            return new BasicHttpSecurityElement(val);
+            return new BasicHttpSecurityElement(retObjectSecurity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurity != null ? retObjectSecurity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurity != null ? retObjectSecurity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -282,10 +281,9 @@ public class BasicHttpBindingElement extends system.servicemodel.configuration.H
         java.lang.Object retObjectMessageEncoding = null;
         try {
             retObjectMessageEncoding = classInstance.Get("MessageEncoding");
-            JCObject val = (JCObject)retObjectMessageEncoding;
-            return new WSMessageEncoding(val);
+            return new WSMessageEncoding(retObjectMessageEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMessageEncoding != null ? retObjectMessageEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMessageEncoding != null ? retObjectMessageEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

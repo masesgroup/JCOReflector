@@ -353,10 +353,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectEquals = null;
         try {
             retObjectEquals = classType.Invoke("Equals", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objEquals = (JCObject)retObjectEquals;
-            return new OracleBoolean(objEquals);
+            return new OracleBoolean(retObjectEquals);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEquals != null ? retObjectEquals.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEquals != null ? retObjectEquals.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -382,10 +381,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectGreaterThan = null;
         try {
             retObjectGreaterThan = classType.Invoke("GreaterThan", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objGreaterThan = (JCObject)retObjectGreaterThan;
-            return new OracleBoolean(objGreaterThan);
+            return new OracleBoolean(retObjectGreaterThan);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGreaterThan != null ? retObjectGreaterThan.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGreaterThan != null ? retObjectGreaterThan.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -411,10 +409,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectGreaterThanOrEqual = null;
         try {
             retObjectGreaterThanOrEqual = classType.Invoke("GreaterThanOrEqual", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objGreaterThanOrEqual = (JCObject)retObjectGreaterThanOrEqual;
-            return new OracleBoolean(objGreaterThanOrEqual);
+            return new OracleBoolean(retObjectGreaterThanOrEqual);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGreaterThanOrEqual != null ? retObjectGreaterThanOrEqual.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGreaterThanOrEqual != null ? retObjectGreaterThanOrEqual.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -440,10 +437,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectLessThan = null;
         try {
             retObjectLessThan = classType.Invoke("LessThan", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objLessThan = (JCObject)retObjectLessThan;
-            return new OracleBoolean(objLessThan);
+            return new OracleBoolean(retObjectLessThan);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLessThan != null ? retObjectLessThan.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLessThan != null ? retObjectLessThan.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -469,10 +465,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectLessThanOrEqual = null;
         try {
             retObjectLessThanOrEqual = classType.Invoke("LessThanOrEqual", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objLessThanOrEqual = (JCObject)retObjectLessThanOrEqual;
-            return new OracleBoolean(objLessThanOrEqual);
+            return new OracleBoolean(retObjectLessThanOrEqual);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLessThanOrEqual != null ? retObjectLessThanOrEqual.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLessThanOrEqual != null ? retObjectLessThanOrEqual.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -498,10 +493,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectNotEquals = null;
         try {
             retObjectNotEquals = classType.Invoke("NotEquals", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objNotEquals = (JCObject)retObjectNotEquals;
-            return new OracleBoolean(objNotEquals);
+            return new OracleBoolean(retObjectNotEquals);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNotEquals != null ? retObjectNotEquals.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNotEquals != null ? retObjectNotEquals.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -531,10 +525,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectAbs = null;
         try {
             retObjectAbs = classType.Invoke("Abs", n == null ? null : n.getJCOInstance());
-            JCObject objAbs = (JCObject)retObjectAbs;
-            return new OracleNumber(objAbs);
+            return new OracleNumber(retObjectAbs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAbs != null ? retObjectAbs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAbs != null ? retObjectAbs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -564,10 +557,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectAcos = null;
         try {
             retObjectAcos = classType.Invoke("Acos", n == null ? null : n.getJCOInstance());
-            JCObject objAcos = (JCObject)retObjectAcos;
-            return new OracleNumber(objAcos);
+            return new OracleNumber(retObjectAcos);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcos != null ? retObjectAcos.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAcos != null ? retObjectAcos.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -595,10 +587,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classType.Invoke("Add", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new OracleNumber(objAdd);
+            return new OracleNumber(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -628,10 +619,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectAsin = null;
         try {
             retObjectAsin = classType.Invoke("Asin", n == null ? null : n.getJCOInstance());
-            JCObject objAsin = (JCObject)retObjectAsin;
-            return new OracleNumber(objAsin);
+            return new OracleNumber(retObjectAsin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsin != null ? retObjectAsin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsin != null ? retObjectAsin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -661,10 +651,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectAtan = null;
         try {
             retObjectAtan = classType.Invoke("Atan", n == null ? null : n.getJCOInstance());
-            JCObject objAtan = (JCObject)retObjectAtan;
-            return new OracleNumber(objAtan);
+            return new OracleNumber(retObjectAtan);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAtan != null ? retObjectAtan.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAtan != null ? retObjectAtan.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -695,10 +684,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectAtan2 = null;
         try {
             retObjectAtan2 = classType.Invoke("Atan2", y == null ? null : y.getJCOInstance(), x == null ? null : x.getJCOInstance());
-            JCObject objAtan2 = (JCObject)retObjectAtan2;
-            return new OracleNumber(objAtan2);
+            return new OracleNumber(retObjectAtan2);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAtan2 != null ? retObjectAtan2.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAtan2 != null ? retObjectAtan2.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -728,10 +716,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectCeiling = null;
         try {
             retObjectCeiling = classType.Invoke("Ceiling", n == null ? null : n.getJCOInstance());
-            JCObject objCeiling = (JCObject)retObjectCeiling;
-            return new OracleNumber(objCeiling);
+            return new OracleNumber(retObjectCeiling);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCeiling != null ? retObjectCeiling.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCeiling != null ? retObjectCeiling.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -761,10 +748,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectCos = null;
         try {
             retObjectCos = classType.Invoke("Cos", n == null ? null : n.getJCOInstance());
-            JCObject objCos = (JCObject)retObjectCos;
-            return new OracleNumber(objCos);
+            return new OracleNumber(retObjectCos);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCos != null ? retObjectCos.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCos != null ? retObjectCos.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -794,10 +780,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectCosh = null;
         try {
             retObjectCosh = classType.Invoke("Cosh", n == null ? null : n.getJCOInstance());
-            JCObject objCosh = (JCObject)retObjectCosh;
-            return new OracleNumber(objCosh);
+            return new OracleNumber(retObjectCosh);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCosh != null ? retObjectCosh.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCosh != null ? retObjectCosh.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -825,10 +810,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectDivide = null;
         try {
             retObjectDivide = classType.Invoke("Divide", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objDivide = (JCObject)retObjectDivide;
-            return new OracleNumber(objDivide);
+            return new OracleNumber(retObjectDivide);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDivide != null ? retObjectDivide.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDivide != null ? retObjectDivide.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -858,10 +842,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectExp = null;
         try {
             retObjectExp = classType.Invoke("Exp", p == null ? null : p.getJCOInstance());
-            JCObject objExp = (JCObject)retObjectExp;
-            return new OracleNumber(objExp);
+            return new OracleNumber(retObjectExp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExp != null ? retObjectExp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExp != null ? retObjectExp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -891,10 +874,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectFloor = null;
         try {
             retObjectFloor = classType.Invoke("Floor", n == null ? null : n.getJCOInstance());
-            JCObject objFloor = (JCObject)retObjectFloor;
-            return new OracleNumber(objFloor);
+            return new OracleNumber(retObjectFloor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFloor != null ? retObjectFloor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFloor != null ? retObjectFloor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -924,10 +906,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectLog = null;
         try {
             retObjectLog = classType.Invoke("Log", n == null ? null : n.getJCOInstance());
-            JCObject objLog = (JCObject)retObjectLog;
-            return new OracleNumber(objLog);
+            return new OracleNumber(retObjectLog);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLog != null ? retObjectLog.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLog != null ? retObjectLog.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -955,10 +936,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectLog = null;
         try {
             retObjectLog = classType.Invoke("Log", n == null ? null : n.getJCOInstance(), newBase);
-            JCObject objLog = (JCObject)retObjectLog;
-            return new OracleNumber(objLog);
+            return new OracleNumber(retObjectLog);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLog != null ? retObjectLog.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLog != null ? retObjectLog.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -989,10 +969,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectLog = null;
         try {
             retObjectLog = classType.Invoke("Log", n == null ? null : n.getJCOInstance(), newBase == null ? null : newBase.getJCOInstance());
-            JCObject objLog = (JCObject)retObjectLog;
-            return new OracleNumber(objLog);
+            return new OracleNumber(retObjectLog);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLog != null ? retObjectLog.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLog != null ? retObjectLog.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1019,10 +998,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectLog10 = null;
         try {
             retObjectLog10 = classType.Invoke("Log10", n == null ? null : n.getJCOInstance());
-            JCObject objLog10 = (JCObject)retObjectLog10;
-            return new OracleNumber(objLog10);
+            return new OracleNumber(retObjectLog10);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLog10 != null ? retObjectLog10.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLog10 != null ? retObjectLog10.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1048,10 +1026,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectMax = null;
         try {
             retObjectMax = classType.Invoke("Max", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objMax = (JCObject)retObjectMax;
-            return new OracleNumber(objMax);
+            return new OracleNumber(retObjectMax);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMax != null ? retObjectMax.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMax != null ? retObjectMax.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1077,10 +1054,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectMin = null;
         try {
             retObjectMin = classType.Invoke("Min", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objMin = (JCObject)retObjectMin;
-            return new OracleNumber(objMin);
+            return new OracleNumber(retObjectMin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMin != null ? retObjectMin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMin != null ? retObjectMin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1108,10 +1084,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectModulo = null;
         try {
             retObjectModulo = classType.Invoke("Modulo", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objModulo = (JCObject)retObjectModulo;
-            return new OracleNumber(objModulo);
+            return new OracleNumber(retObjectModulo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectModulo != null ? retObjectModulo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectModulo != null ? retObjectModulo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1139,10 +1114,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectMultiply = null;
         try {
             retObjectMultiply = classType.Invoke("Multiply", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objMultiply = (JCObject)retObjectMultiply;
-            return new OracleNumber(objMultiply);
+            return new OracleNumber(retObjectMultiply);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMultiply != null ? retObjectMultiply.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMultiply != null ? retObjectMultiply.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1169,10 +1143,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectNegate = null;
         try {
             retObjectNegate = classType.Invoke("Negate", x == null ? null : x.getJCOInstance());
-            JCObject objNegate = (JCObject)retObjectNegate;
-            return new OracleNumber(objNegate);
+            return new OracleNumber(retObjectNegate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNegate != null ? retObjectNegate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNegate != null ? retObjectNegate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1201,10 +1174,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", s);
-            JCObject objParse = (JCObject)retObjectParse;
-            return new OracleNumber(objParse);
+            return new OracleNumber(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1235,10 +1207,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectPow = null;
         try {
             retObjectPow = classType.Invoke("Pow", x == null ? null : x.getJCOInstance(), y);
-            JCObject objPow = (JCObject)retObjectPow;
-            return new OracleNumber(objPow);
+            return new OracleNumber(retObjectPow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPow != null ? retObjectPow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPow != null ? retObjectPow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1269,10 +1240,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectPow = null;
         try {
             retObjectPow = classType.Invoke("Pow", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objPow = (JCObject)retObjectPow;
-            return new OracleNumber(objPow);
+            return new OracleNumber(retObjectPow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPow != null ? retObjectPow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPow != null ? retObjectPow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1303,10 +1273,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectRound = null;
         try {
             retObjectRound = classType.Invoke("Round", n == null ? null : n.getJCOInstance(), position);
-            JCObject objRound = (JCObject)retObjectRound;
-            return new OracleNumber(objRound);
+            return new OracleNumber(retObjectRound);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRound != null ? retObjectRound.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRound != null ? retObjectRound.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1335,10 +1304,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectShift = null;
         try {
             retObjectShift = classType.Invoke("Shift", n == null ? null : n.getJCOInstance(), digits);
-            JCObject objShift = (JCObject)retObjectShift;
-            return new OracleNumber(objShift);
+            return new OracleNumber(retObjectShift);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShift != null ? retObjectShift.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShift != null ? retObjectShift.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1366,10 +1334,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectSign = null;
         try {
             retObjectSign = classType.Invoke("Sign", n == null ? null : n.getJCOInstance());
-            JCObject objSign = (JCObject)retObjectSign;
-            return new OracleNumber(objSign);
+            return new OracleNumber(retObjectSign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSign != null ? retObjectSign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSign != null ? retObjectSign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1399,10 +1366,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectSin = null;
         try {
             retObjectSin = classType.Invoke("Sin", n == null ? null : n.getJCOInstance());
-            JCObject objSin = (JCObject)retObjectSin;
-            return new OracleNumber(objSin);
+            return new OracleNumber(retObjectSin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSin != null ? retObjectSin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSin != null ? retObjectSin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1432,10 +1398,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectSinh = null;
         try {
             retObjectSinh = classType.Invoke("Sinh", n == null ? null : n.getJCOInstance());
-            JCObject objSinh = (JCObject)retObjectSinh;
-            return new OracleNumber(objSinh);
+            return new OracleNumber(retObjectSinh);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSinh != null ? retObjectSinh.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSinh != null ? retObjectSinh.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1465,10 +1430,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectSqrt = null;
         try {
             retObjectSqrt = classType.Invoke("Sqrt", n == null ? null : n.getJCOInstance());
-            JCObject objSqrt = (JCObject)retObjectSqrt;
-            return new OracleNumber(objSqrt);
+            return new OracleNumber(retObjectSqrt);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSqrt != null ? retObjectSqrt.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSqrt != null ? retObjectSqrt.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1496,10 +1460,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectSubtract = null;
         try {
             retObjectSubtract = classType.Invoke("Subtract", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objSubtract = (JCObject)retObjectSubtract;
-            return new OracleNumber(objSubtract);
+            return new OracleNumber(retObjectSubtract);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubtract != null ? retObjectSubtract.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubtract != null ? retObjectSubtract.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1529,10 +1492,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectTan = null;
         try {
             retObjectTan = classType.Invoke("Tan", n == null ? null : n.getJCOInstance());
-            JCObject objTan = (JCObject)retObjectTan;
-            return new OracleNumber(objTan);
+            return new OracleNumber(retObjectTan);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTan != null ? retObjectTan.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTan != null ? retObjectTan.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1562,10 +1524,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectTanh = null;
         try {
             retObjectTanh = classType.Invoke("Tanh", n == null ? null : n.getJCOInstance());
-            JCObject objTanh = (JCObject)retObjectTanh;
-            return new OracleNumber(objTanh);
+            return new OracleNumber(retObjectTanh);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTanh != null ? retObjectTanh.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTanh != null ? retObjectTanh.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1594,10 +1555,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectTruncate = null;
         try {
             retObjectTruncate = classType.Invoke("Truncate", n == null ? null : n.getJCOInstance(), position);
-            JCObject objTruncate = (JCObject)retObjectTruncate;
-            return new OracleNumber(objTruncate);
+            return new OracleNumber(retObjectTruncate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTruncate != null ? retObjectTruncate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTruncate != null ? retObjectTruncate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1651,10 +1611,9 @@ public class OracleNumber extends system.ValueType  {
         java.lang.Object retObjectValue = null;
         try {
             retObjectValue = classInstance.Get("Value");
-            JCObject val = (JCObject)retObjectValue;
-            return new Decimal(val);
+            return new Decimal(retObjectValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValue != null ? retObjectValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValue != null ? retObjectValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

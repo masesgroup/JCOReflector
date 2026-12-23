@@ -39,7 +39,6 @@ import java.util.ArrayList;
 
 // Import section
 import system.windows.media.animation.SingleKeyFrame;
-import system.Single;
 import system.windows.media.animation.KeyTime;
 
 
@@ -176,7 +175,7 @@ public class LinearSingleKeyFrame extends system.windows.media.animation.SingleK
     /**
      * Initializes a new instance by invoking the .NET constructor.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @throws Throwable if the .NET constructor fails
      * @throws system.ArgumentException if the .NET member raises it
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -185,11 +184,11 @@ public class LinearSingleKeyFrame extends system.windows.media.animation.SingleK
      * @throws system.ArgumentOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Media.Animation.LinearSingleKeyFrame.-ctor" target="_top">.NET documentation</a>
      */
-    public LinearSingleKeyFrame(Single value) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.componentmodel.Win32Exception, system.InvalidOperationException, system.ArgumentOutOfRangeException {
+    public LinearSingleKeyFrame(float value) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.componentmodel.Win32Exception, system.InvalidOperationException, system.ArgumentOutOfRangeException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(value == null ? null : value.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(value));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -198,7 +197,7 @@ public class LinearSingleKeyFrame extends system.windows.media.animation.SingleK
     /**
      * Initializes a new instance by invoking the .NET constructor.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @param keyTime the argument of type {@code KeyTime}
      * @throws Throwable if the .NET constructor fails
      * @throws system.ArgumentException if the .NET member raises it
@@ -208,11 +207,11 @@ public class LinearSingleKeyFrame extends system.windows.media.animation.SingleK
      * @throws system.ArgumentOutOfRangeException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Media.Animation.LinearSingleKeyFrame.-ctor" target="_top">.NET documentation</a>
      */
-    public LinearSingleKeyFrame(Single value, KeyTime keyTime) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.componentmodel.Win32Exception, system.InvalidOperationException, system.ArgumentOutOfRangeException {
+    public LinearSingleKeyFrame(float value, KeyTime keyTime) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.componentmodel.Win32Exception, system.InvalidOperationException, system.ArgumentOutOfRangeException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(value == null ? null : value.getJCOInstance(), keyTime == null ? null : keyTime.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(value, keyTime == null ? null : keyTime.getJCOInstance()));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

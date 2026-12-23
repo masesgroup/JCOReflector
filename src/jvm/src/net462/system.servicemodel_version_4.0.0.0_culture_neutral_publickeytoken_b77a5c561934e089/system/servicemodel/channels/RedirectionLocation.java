@@ -202,10 +202,9 @@ public class RedirectionLocation extends NetObject  {
         java.lang.Object retObjectAddress = null;
         try {
             retObjectAddress = classInstance.Get("Address");
-            JCObject val = (JCObject)retObjectAddress;
-            return new Uri(val);
+            return new Uri(retObjectAddress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddress != null ? retObjectAddress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddress != null ? retObjectAddress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

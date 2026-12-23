@@ -286,10 +286,9 @@ public class DirectoryContext extends NetObject  {
         java.lang.Object retObjectContextType = null;
         try {
             retObjectContextType = classInstance.Get("ContextType");
-            JCObject val = (JCObject)retObjectContextType;
-            return new DirectoryContextType(val);
+            return new DirectoryContextType(retObjectContextType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextType != null ? retObjectContextType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextType != null ? retObjectContextType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

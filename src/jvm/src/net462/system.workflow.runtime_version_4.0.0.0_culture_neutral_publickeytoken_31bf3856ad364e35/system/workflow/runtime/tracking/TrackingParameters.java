@@ -201,10 +201,9 @@ public class TrackingParameters extends NetObject  {
         java.lang.Object retObjectCallPath = null;
         try {
             retObjectCallPath = classInstance.Get("CallPath");
-            JCObject val = (JCObject)retObjectCallPath;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectCallPath);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCallPath != null ? retObjectCallPath.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCallPath != null ? retObjectCallPath.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -223,10 +222,9 @@ public class TrackingParameters extends NetObject  {
         java.lang.Object retObjectCallerContextGuid = null;
         try {
             retObjectCallerContextGuid = classInstance.Get("CallerContextGuid");
-            JCObject val = (JCObject)retObjectCallerContextGuid;
-            return new Guid(val);
+            return new Guid(retObjectCallerContextGuid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCallerContextGuid != null ? retObjectCallerContextGuid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCallerContextGuid != null ? retObjectCallerContextGuid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -245,10 +243,9 @@ public class TrackingParameters extends NetObject  {
         java.lang.Object retObjectCallerInstanceId = null;
         try {
             retObjectCallerInstanceId = classInstance.Get("CallerInstanceId");
-            JCObject val = (JCObject)retObjectCallerInstanceId;
-            return new Guid(val);
+            return new Guid(retObjectCallerInstanceId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCallerInstanceId != null ? retObjectCallerInstanceId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCallerInstanceId != null ? retObjectCallerInstanceId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -267,10 +264,9 @@ public class TrackingParameters extends NetObject  {
         java.lang.Object retObjectCallerParentContextGuid = null;
         try {
             retObjectCallerParentContextGuid = classInstance.Get("CallerParentContextGuid");
-            JCObject val = (JCObject)retObjectCallerParentContextGuid;
-            return new Guid(val);
+            return new Guid(retObjectCallerParentContextGuid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCallerParentContextGuid != null ? retObjectCallerParentContextGuid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCallerParentContextGuid != null ? retObjectCallerParentContextGuid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -289,10 +285,9 @@ public class TrackingParameters extends NetObject  {
         java.lang.Object retObjectContextGuid = null;
         try {
             retObjectContextGuid = classInstance.Get("ContextGuid");
-            JCObject val = (JCObject)retObjectContextGuid;
-            return new Guid(val);
+            return new Guid(retObjectContextGuid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextGuid != null ? retObjectContextGuid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextGuid != null ? retObjectContextGuid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -311,10 +306,9 @@ public class TrackingParameters extends NetObject  {
         java.lang.Object retObjectInstanceId = null;
         try {
             retObjectInstanceId = classInstance.Get("InstanceId");
-            JCObject val = (JCObject)retObjectInstanceId;
-            return new Guid(val);
+            return new Guid(retObjectInstanceId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInstanceId != null ? retObjectInstanceId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInstanceId != null ? retObjectInstanceId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -333,10 +327,9 @@ public class TrackingParameters extends NetObject  {
         java.lang.Object retObjectWorkflowType = null;
         try {
             retObjectWorkflowType = classInstance.Get("WorkflowType");
-            JCObject val = (JCObject)retObjectWorkflowType;
-            return new NetType(val);
+            return new NetType(retObjectWorkflowType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWorkflowType != null ? retObjectWorkflowType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWorkflowType != null ? retObjectWorkflowType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -355,10 +348,9 @@ public class TrackingParameters extends NetObject  {
         java.lang.Object retObjectRootActivity = null;
         try {
             retObjectRootActivity = classInstance.Get("RootActivity");
-            JCObject val = (JCObject)retObjectRootActivity;
-            return new Activity(val);
+            return new Activity(retObjectRootActivity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRootActivity != null ? retObjectRootActivity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRootActivity != null ? retObjectRootActivity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -245,10 +245,9 @@ public class UIHintAttribute extends system.Attribute  {
         java.lang.Object retObjectControlParameters = null;
         try {
             retObjectControlParameters = classInstance.Get("ControlParameters");
-            JCObject val = (JCObject)retObjectControlParameters;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectControlParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectControlParameters != null ? retObjectControlParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectControlParameters != null ? retObjectControlParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

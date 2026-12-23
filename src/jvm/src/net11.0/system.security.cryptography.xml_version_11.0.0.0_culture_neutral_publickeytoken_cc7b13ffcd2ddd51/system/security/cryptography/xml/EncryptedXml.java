@@ -858,10 +858,9 @@ public class EncryptedXml extends NetObject  {
         java.lang.Object retObjectGetDecryptionKey = null;
         try {
             retObjectGetDecryptionKey = classInstance.Invoke("GetDecryptionKey", encryptedData == null ? null : encryptedData.getJCOInstance(), symmetricAlgorithmUri);
-            JCObject objGetDecryptionKey = (JCObject)retObjectGetDecryptionKey;
-            return new SymmetricAlgorithm(objGetDecryptionKey);
+            return new SymmetricAlgorithm(retObjectGetDecryptionKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDecryptionKey != null ? retObjectGetDecryptionKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDecryptionKey != null ? retObjectGetDecryptionKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -892,10 +891,9 @@ public class EncryptedXml extends NetObject  {
         java.lang.Object retObjectEncrypt = null;
         try {
             retObjectEncrypt = classInstance.Invoke("Encrypt", inputElement == null ? null : inputElement.getJCOInstance(), certificate == null ? null : certificate.getJCOInstance());
-            JCObject objEncrypt = (JCObject)retObjectEncrypt;
-            return new EncryptedData(objEncrypt);
+            return new EncryptedData(retObjectEncrypt);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEncrypt != null ? retObjectEncrypt.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncrypt != null ? retObjectEncrypt.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -926,10 +924,9 @@ public class EncryptedXml extends NetObject  {
         java.lang.Object retObjectEncrypt = null;
         try {
             retObjectEncrypt = classInstance.Invoke("Encrypt", inputElement == null ? null : inputElement.getJCOInstance(), keyName);
-            JCObject objEncrypt = (JCObject)retObjectEncrypt;
-            return new EncryptedData(objEncrypt);
+            return new EncryptedData(retObjectEncrypt);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEncrypt != null ? retObjectEncrypt.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncrypt != null ? retObjectEncrypt.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -963,10 +960,9 @@ public class EncryptedXml extends NetObject  {
         java.lang.Object retObjectGetIdElement = null;
         try {
             retObjectGetIdElement = classInstance.Invoke("GetIdElement", document == null ? null : document.getJCOInstance(), idValue);
-            JCObject objGetIdElement = (JCObject)retObjectGetIdElement;
-            return new XmlElement(objGetIdElement);
+            return new XmlElement(retObjectGetIdElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetIdElement != null ? retObjectGetIdElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetIdElement != null ? retObjectGetIdElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1224,10 +1220,9 @@ public class EncryptedXml extends NetObject  {
         java.lang.Object retObjectMode = null;
         try {
             retObjectMode = classInstance.Get("Mode");
-            JCObject val = (JCObject)retObjectMode;
-            return new CipherMode(val);
+            return new CipherMode(retObjectMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMode != null ? retObjectMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMode != null ? retObjectMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1263,10 +1258,9 @@ public class EncryptedXml extends NetObject  {
         java.lang.Object retObjectPadding = null;
         try {
             retObjectPadding = classInstance.Get("Padding");
-            JCObject val = (JCObject)retObjectPadding;
-            return new PaddingMode(val);
+            return new PaddingMode(retObjectPadding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1302,10 +1296,9 @@ public class EncryptedXml extends NetObject  {
         java.lang.Object retObjectDocumentEvidence = null;
         try {
             retObjectDocumentEvidence = classInstance.Get("DocumentEvidence");
-            JCObject val = (JCObject)retObjectDocumentEvidence;
-            return new Evidence(val);
+            return new Evidence(retObjectDocumentEvidence);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDocumentEvidence != null ? retObjectDocumentEvidence.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDocumentEvidence != null ? retObjectDocumentEvidence.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1379,10 +1372,9 @@ public class EncryptedXml extends NetObject  {
         java.lang.Object retObjectEncoding = null;
         try {
             retObjectEncoding = classInstance.Get("Encoding");
-            JCObject val = (JCObject)retObjectEncoding;
-            return new Encoding(val);
+            return new Encoding(retObjectEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEncoding != null ? retObjectEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncoding != null ? retObjectEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1418,10 +1410,9 @@ public class EncryptedXml extends NetObject  {
         java.lang.Object retObjectResolver = null;
         try {
             retObjectResolver = classInstance.Get("Resolver");
-            JCObject val = (JCObject)retObjectResolver;
-            return new XmlResolver(val);
+            return new XmlResolver(retObjectResolver);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolver != null ? retObjectResolver.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolver != null ? retObjectResolver.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

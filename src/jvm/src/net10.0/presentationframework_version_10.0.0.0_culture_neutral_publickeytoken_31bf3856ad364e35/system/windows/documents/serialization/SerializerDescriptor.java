@@ -190,10 +190,9 @@ public class SerializerDescriptor extends NetObject  {
         java.lang.Object retObjectCreateFromFactoryInstance = null;
         try {
             retObjectCreateFromFactoryInstance = classType.Invoke("CreateFromFactoryInstance", factoryInstance == null ? null : factoryInstance.getJCOInstance());
-            JCObject objCreateFromFactoryInstance = (JCObject)retObjectCreateFromFactoryInstance;
-            return new SerializerDescriptor(objCreateFromFactoryInstance);
+            return new SerializerDescriptor(retObjectCreateFromFactoryInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromFactoryInstance != null ? retObjectCreateFromFactoryInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromFactoryInstance != null ? retObjectCreateFromFactoryInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -363,10 +362,9 @@ public class SerializerDescriptor extends NetObject  {
         java.lang.Object retObjectManufacturerWebsite = null;
         try {
             retObjectManufacturerWebsite = classInstance.Get("ManufacturerWebsite");
-            JCObject val = (JCObject)retObjectManufacturerWebsite;
-            return new Uri(val);
+            return new Uri(retObjectManufacturerWebsite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectManufacturerWebsite != null ? retObjectManufacturerWebsite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectManufacturerWebsite != null ? retObjectManufacturerWebsite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -385,10 +383,9 @@ public class SerializerDescriptor extends NetObject  {
         java.lang.Object retObjectAssemblyVersion = null;
         try {
             retObjectAssemblyVersion = classInstance.Get("AssemblyVersion");
-            JCObject val = (JCObject)retObjectAssemblyVersion;
-            return new Version(val);
+            return new Version(retObjectAssemblyVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAssemblyVersion != null ? retObjectAssemblyVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAssemblyVersion != null ? retObjectAssemblyVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -407,10 +404,9 @@ public class SerializerDescriptor extends NetObject  {
         java.lang.Object retObjectWinFXVersion = null;
         try {
             retObjectWinFXVersion = classInstance.Get("WinFXVersion");
-            JCObject val = (JCObject)retObjectWinFXVersion;
-            return new Version(val);
+            return new Version(retObjectWinFXVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWinFXVersion != null ? retObjectWinFXVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWinFXVersion != null ? retObjectWinFXVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

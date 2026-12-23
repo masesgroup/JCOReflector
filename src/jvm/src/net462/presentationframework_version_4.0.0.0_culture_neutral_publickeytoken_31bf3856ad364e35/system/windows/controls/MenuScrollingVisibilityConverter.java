@@ -197,10 +197,9 @@ public class MenuScrollingVisibilityConverter extends NetObject  {
         java.lang.Object retObjectConvert = null;
         try {
             retObjectConvert = classInstance.Invoke("Convert", toObjectFromArray(values), targetType == null ? null : targetType.getJCOInstance(), parameter == null ? null : parameter.getJCOInstance(), culture == null ? null : culture.getJCOInstance());
-            JCObject objConvert = (JCObject)retObjectConvert;
-            return new NetObject(objConvert);
+            return new NetObject(retObjectConvert);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConvert != null ? retObjectConvert.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConvert != null ? retObjectConvert.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

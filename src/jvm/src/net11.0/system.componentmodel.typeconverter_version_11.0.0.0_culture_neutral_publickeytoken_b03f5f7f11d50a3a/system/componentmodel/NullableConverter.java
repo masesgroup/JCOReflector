@@ -370,10 +370,9 @@ public class NullableConverter extends system.componentmodel.TypeConverter  {
         java.lang.Object retObjectGetProperties = null;
         try {
             retObjectGetProperties = classInstance.Invoke("GetProperties", context == null ? null : context.getJCOInstance(), value == null ? null : value.getJCOInstance(), toObjectFromArray(attributes));
-            JCObject objGetProperties = (JCObject)retObjectGetProperties;
-            return new PropertyDescriptorCollection(objGetProperties);
+            return new PropertyDescriptorCollection(retObjectGetProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetProperties != null ? retObjectGetProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetProperties != null ? retObjectGetProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -400,10 +399,9 @@ public class NullableConverter extends system.componentmodel.TypeConverter  {
         java.lang.Object retObjectConvertFrom = null;
         try {
             retObjectConvertFrom = classInstance.Invoke("ConvertFrom", context == null ? null : context.getJCOInstance(), culture == null ? null : culture.getJCOInstance(), value == null ? null : value.getJCOInstance());
-            JCObject objConvertFrom = (JCObject)retObjectConvertFrom;
-            return new NetObject(objConvertFrom);
+            return new NetObject(retObjectConvertFrom);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConvertFrom != null ? retObjectConvertFrom.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConvertFrom != null ? retObjectConvertFrom.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -436,10 +434,9 @@ public class NullableConverter extends system.componentmodel.TypeConverter  {
         java.lang.Object retObjectConvertTo = null;
         try {
             retObjectConvertTo = classInstance.Invoke("ConvertTo", context == null ? null : context.getJCOInstance(), culture == null ? null : culture.getJCOInstance(), value == null ? null : value.getJCOInstance(), destinationType == null ? null : destinationType.getJCOInstance());
-            JCObject objConvertTo = (JCObject)retObjectConvertTo;
-            return new NetObject(objConvertTo);
+            return new NetObject(retObjectConvertTo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConvertTo != null ? retObjectConvertTo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConvertTo != null ? retObjectConvertTo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -460,10 +457,9 @@ public class NullableConverter extends system.componentmodel.TypeConverter  {
         java.lang.Object retObjectCreateInstance = null;
         try {
             retObjectCreateInstance = classInstance.Invoke("CreateInstance", context == null ? null : context.getJCOInstance(), propertyValues == null ? null : propertyValues.getJCOInstance());
-            JCObject objCreateInstance = (JCObject)retObjectCreateInstance;
-            return new NetObject(objCreateInstance);
+            return new NetObject(retObjectCreateInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateInstance != null ? retObjectCreateInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateInstance != null ? retObjectCreateInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -486,10 +482,9 @@ public class NullableConverter extends system.componentmodel.TypeConverter  {
         java.lang.Object retObjectUnderlyingTypeConverter = null;
         try {
             retObjectUnderlyingTypeConverter = classInstance.Get("UnderlyingTypeConverter");
-            JCObject val = (JCObject)retObjectUnderlyingTypeConverter;
-            return new TypeConverter(val);
+            return new TypeConverter(retObjectUnderlyingTypeConverter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnderlyingTypeConverter != null ? retObjectUnderlyingTypeConverter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnderlyingTypeConverter != null ? retObjectUnderlyingTypeConverter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -508,10 +503,9 @@ public class NullableConverter extends system.componentmodel.TypeConverter  {
         java.lang.Object retObjectNullableType = null;
         try {
             retObjectNullableType = classInstance.Get("NullableType");
-            JCObject val = (JCObject)retObjectNullableType;
-            return new NetType(val);
+            return new NetType(retObjectNullableType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNullableType != null ? retObjectNullableType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNullableType != null ? retObjectNullableType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -530,10 +524,9 @@ public class NullableConverter extends system.componentmodel.TypeConverter  {
         java.lang.Object retObjectUnderlyingType = null;
         try {
             retObjectUnderlyingType = classInstance.Get("UnderlyingType");
-            JCObject val = (JCObject)retObjectUnderlyingType;
-            return new NetType(val);
+            return new NetType(retObjectUnderlyingType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnderlyingType != null ? retObjectUnderlyingType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnderlyingType != null ? retObjectUnderlyingType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -287,10 +287,9 @@ public class BasicHttpsBinding extends system.servicemodel.HttpBindingBase  {
         java.lang.Object retObjectCreateBindingElements = null;
         try {
             retObjectCreateBindingElements = classInstance.Invoke("CreateBindingElements");
-            JCObject objCreateBindingElements = (JCObject)retObjectCreateBindingElements;
-            return new BindingElementCollection(objCreateBindingElements);
+            return new BindingElementCollection(retObjectCreateBindingElements);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBindingElements != null ? retObjectCreateBindingElements.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBindingElements != null ? retObjectCreateBindingElements.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -326,10 +325,9 @@ public class BasicHttpsBinding extends system.servicemodel.HttpBindingBase  {
         java.lang.Object retObjectBuildChannelFactory = null;
         try {
             retObjectBuildChannelFactory = classInstance.Invoke("BuildChannelFactory", parameters == null ? null : parameters.getJCOInstance());
-            JCObject objBuildChannelFactory = (JCObject)retObjectBuildChannelFactory;
-            return new IChannelFactory_1Implementation(objBuildChannelFactory);
+            return new IChannelFactory_1Implementation(retObjectBuildChannelFactory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildChannelFactory != null ? retObjectBuildChannelFactory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildChannelFactory != null ? retObjectBuildChannelFactory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -352,10 +350,9 @@ public class BasicHttpsBinding extends system.servicemodel.HttpBindingBase  {
         java.lang.Object retObjectSecurity = null;
         try {
             retObjectSecurity = classInstance.Get("Security");
-            JCObject val = (JCObject)retObjectSecurity;
-            return new BasicHttpsSecurity(val);
+            return new BasicHttpsSecurity(retObjectSecurity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurity != null ? retObjectSecurity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurity != null ? retObjectSecurity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -398,10 +395,9 @@ public class BasicHttpsBinding extends system.servicemodel.HttpBindingBase  {
         java.lang.Object retObjectMessageEncoding = null;
         try {
             retObjectMessageEncoding = classInstance.Get("MessageEncoding");
-            JCObject val = (JCObject)retObjectMessageEncoding;
-            return new WSMessageEncoding(val);
+            return new WSMessageEncoding(retObjectMessageEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMessageEncoding != null ? retObjectMessageEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMessageEncoding != null ? retObjectMessageEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

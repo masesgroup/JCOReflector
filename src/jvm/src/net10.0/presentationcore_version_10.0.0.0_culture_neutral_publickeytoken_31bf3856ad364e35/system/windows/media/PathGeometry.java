@@ -316,10 +316,9 @@ public class PathGeometry extends system.windows.media.Geometry  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new PathGeometry(objClone);
+            return new PathGeometry(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -348,10 +347,9 @@ public class PathGeometry extends system.windows.media.Geometry  {
         java.lang.Object retObjectCloneCurrentValue = null;
         try {
             retObjectCloneCurrentValue = classInstance.Invoke("CloneCurrentValue");
-            JCObject objCloneCurrentValue = (JCObject)retObjectCloneCurrentValue;
-            return new PathGeometry(objCloneCurrentValue);
+            return new PathGeometry(retObjectCloneCurrentValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -371,10 +369,9 @@ public class PathGeometry extends system.windows.media.Geometry  {
         java.lang.Object retObjectCreateFromGeometry = null;
         try {
             retObjectCreateFromGeometry = classType.Invoke("CreateFromGeometry", geometry == null ? null : geometry.getJCOInstance());
-            JCObject objCreateFromGeometry = (JCObject)retObjectCreateFromGeometry;
-            return new PathGeometry(objCreateFromGeometry);
+            return new PathGeometry(retObjectCreateFromGeometry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromGeometry != null ? retObjectCreateFromGeometry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromGeometry != null ? retObjectCreateFromGeometry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -491,10 +488,9 @@ public class PathGeometry extends system.windows.media.Geometry  {
         java.lang.Object retObjectFillRule = null;
         try {
             retObjectFillRule = classInstance.Get("FillRule");
-            JCObject val = (JCObject)retObjectFillRule;
-            return new FillRule(val);
+            return new FillRule(retObjectFillRule);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFillRule != null ? retObjectFillRule.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFillRule != null ? retObjectFillRule.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -547,10 +543,9 @@ public class PathGeometry extends system.windows.media.Geometry  {
         java.lang.Object retObjectFigures = null;
         try {
             retObjectFigures = classInstance.Get("Figures");
-            JCObject val = (JCObject)retObjectFigures;
-            return new PathFigureCollection(val);
+            return new PathFigureCollection(retObjectFigures);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFigures != null ? retObjectFigures.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFigures != null ? retObjectFigures.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

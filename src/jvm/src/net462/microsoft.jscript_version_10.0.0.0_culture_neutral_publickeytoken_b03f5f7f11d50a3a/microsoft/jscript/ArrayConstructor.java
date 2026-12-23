@@ -187,10 +187,9 @@ public class ArrayConstructor extends microsoft.jscript.ScriptFunction  {
         java.lang.Object retObjectConstructArray = null;
         try {
             retObjectConstructArray = classInstance.Invoke("ConstructArray", (java.lang.Object)toObjectFromArray(args));
-            JCObject objConstructArray = (JCObject)retObjectConstructArray;
-            return new ArrayObject(objConstructArray);
+            return new ArrayObject(retObjectConstructArray);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConstructArray != null ? retObjectConstructArray.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConstructArray != null ? retObjectConstructArray.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -225,10 +224,9 @@ public class ArrayConstructor extends microsoft.jscript.ScriptFunction  {
         java.lang.Object retObjectCreateInstance = null;
         try {
             retObjectCreateInstance = classInstance.Invoke("CreateInstance", (java.lang.Object)toObjectFromArray(args));
-            JCObject objCreateInstance = (JCObject)retObjectCreateInstance;
-            return new ArrayObject(objCreateInstance);
+            return new ArrayObject(retObjectCreateInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateInstance != null ? retObjectCreateInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateInstance != null ? retObjectCreateInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -262,10 +260,9 @@ public class ArrayConstructor extends microsoft.jscript.ScriptFunction  {
         java.lang.Object retObjectInvoke = null;
         try {
             retObjectInvoke = classInstance.Invoke("Invoke", (java.lang.Object)toObjectFromArray(args));
-            JCObject objInvoke = (JCObject)retObjectInvoke;
-            return new ArrayObject(objInvoke);
+            return new ArrayObject(retObjectInvoke);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvoke != null ? retObjectInvoke.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvoke != null ? retObjectInvoke.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

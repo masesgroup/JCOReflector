@@ -235,10 +235,9 @@ public class CustomErrorCollection extends system.configuration.ConfigurationEle
         java.lang.Object retObjectGet = null;
         try {
             retObjectGet = classInstance.Invoke("Get", index);
-            JCObject objGet = (JCObject)retObjectGet;
-            return new CustomError(objGet);
+            return new CustomError(retObjectGet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -272,10 +271,9 @@ public class CustomErrorCollection extends system.configuration.ConfigurationEle
         java.lang.Object retObjectGet = null;
         try {
             retObjectGet = classInstance.Invoke("Get", statusCode);
-            JCObject objGet = (JCObject)retObjectGet;
-            return new CustomError(objGet);
+            return new CustomError(retObjectGet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

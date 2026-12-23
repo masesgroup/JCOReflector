@@ -159,10 +159,9 @@ public class IAsyncStartupValidatorImplementation extends NetObject implements I
         java.lang.Object retObjectValidateAsync = null;
         try {
             retObjectValidateAsync = classInstance.Invoke("ValidateAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objValidateAsync = (JCObject)retObjectValidateAsync;
-            return new Task(objValidateAsync);
+            return new Task(retObjectValidateAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidateAsync != null ? retObjectValidateAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidateAsync != null ? retObjectValidateAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

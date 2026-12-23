@@ -223,10 +223,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectGetConstructor = null;
         try {
             retObjectGetConstructor = classType.Invoke("GetConstructor", type == null ? null : type.getJCOInstance(), constructor == null ? null : constructor.getJCOInstance());
-            JCObject objGetConstructor = (JCObject)retObjectGetConstructor;
-            return new ConstructorInfo(objGetConstructor);
+            return new ConstructorInfo(retObjectGetConstructor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetConstructor != null ? retObjectGetConstructor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetConstructor != null ? retObjectGetConstructor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -248,10 +247,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectDefineConstructor = null;
         try {
             retObjectDefineConstructor = classInstance.Invoke("DefineConstructor", attributes == null ? null : attributes.getJCOInstance(), callingConvention == null ? null : callingConvention.getJCOInstance(), toObjectFromArray(parameterTypes));
-            JCObject objDefineConstructor = (JCObject)retObjectDefineConstructor;
-            return new ConstructorBuilder(objDefineConstructor);
+            return new ConstructorBuilder(retObjectDefineConstructor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineConstructor != null ? retObjectDefineConstructor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineConstructor != null ? retObjectDefineConstructor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -271,10 +269,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectDefineDefaultConstructor = null;
         try {
             retObjectDefineDefaultConstructor = classInstance.Invoke("DefineDefaultConstructor", attributes == null ? null : attributes.getJCOInstance());
-            JCObject objDefineDefaultConstructor = (JCObject)retObjectDefineDefaultConstructor;
-            return new ConstructorBuilder(objDefineDefaultConstructor);
+            return new ConstructorBuilder(retObjectDefineDefaultConstructor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineDefaultConstructor != null ? retObjectDefineDefaultConstructor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineDefaultConstructor != null ? retObjectDefineDefaultConstructor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -293,10 +290,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectDefineTypeInitializer = null;
         try {
             retObjectDefineTypeInitializer = classInstance.Invoke("DefineTypeInitializer");
-            JCObject objDefineTypeInitializer = (JCObject)retObjectDefineTypeInitializer;
-            return new ConstructorBuilder(objDefineTypeInitializer);
+            return new ConstructorBuilder(retObjectDefineTypeInitializer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineTypeInitializer != null ? retObjectDefineTypeInitializer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineTypeInitializer != null ? retObjectDefineTypeInitializer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -321,10 +317,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectDefineEvent = null;
         try {
             retObjectDefineEvent = classInstance.Invoke("DefineEvent", name, attributes == null ? null : attributes.getJCOInstance(), eventtype == null ? null : eventtype.getJCOInstance());
-            JCObject objDefineEvent = (JCObject)retObjectDefineEvent;
-            return new EventBuilder(objDefineEvent);
+            return new EventBuilder(retObjectDefineEvent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineEvent != null ? retObjectDefineEvent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineEvent != null ? retObjectDefineEvent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -348,10 +343,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectDefineField = null;
         try {
             retObjectDefineField = classInstance.Invoke("DefineField", fieldName, type == null ? null : type.getJCOInstance(), attributes == null ? null : attributes.getJCOInstance());
-            JCObject objDefineField = (JCObject)retObjectDefineField;
-            return new FieldBuilder(objDefineField);
+            return new FieldBuilder(retObjectDefineField);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineField != null ? retObjectDefineField.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineField != null ? retObjectDefineField.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -378,10 +372,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectDefineField = null;
         try {
             retObjectDefineField = classInstance.Invoke("DefineField", fieldName, type == null ? null : type.getJCOInstance(), toObjectFromArray(requiredCustomModifiers), toObjectFromArray(optionalCustomModifiers), attributes == null ? null : attributes.getJCOInstance());
-            JCObject objDefineField = (JCObject)retObjectDefineField;
-            return new FieldBuilder(objDefineField);
+            return new FieldBuilder(retObjectDefineField);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineField != null ? retObjectDefineField.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineField != null ? retObjectDefineField.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -410,10 +403,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectDefineInitializedData = null;
         try {
             retObjectDefineInitializedData = classInstance.Invoke("DefineInitializedData", name, data, attributes == null ? null : attributes.getJCOInstance());
-            JCObject objDefineInitializedData = (JCObject)retObjectDefineInitializedData;
-            return new FieldBuilder(objDefineInitializedData);
+            return new FieldBuilder(retObjectDefineInitializedData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineInitializedData != null ? retObjectDefineInitializedData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineInitializedData != null ? retObjectDefineInitializedData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -442,10 +434,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectDefineInitializedData = null;
         try {
             retObjectDefineInitializedData = classInstance.Invoke("DefineInitializedData", dupParam0, dupParam1.getJCRefOut(), dupParam2 == null ? null : dupParam2.getJCOInstance());
-            JCObject objDefineInitializedData = (JCObject)retObjectDefineInitializedData;
-            return new FieldBuilder(objDefineInitializedData);
+            return new FieldBuilder(retObjectDefineInitializedData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineInitializedData != null ? retObjectDefineInitializedData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineInitializedData != null ? retObjectDefineInitializedData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -467,10 +458,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectDefineUninitializedData = null;
         try {
             retObjectDefineUninitializedData = classInstance.Invoke("DefineUninitializedData", name, size, attributes == null ? null : attributes.getJCOInstance());
-            JCObject objDefineUninitializedData = (JCObject)retObjectDefineUninitializedData;
-            return new FieldBuilder(objDefineUninitializedData);
+            return new FieldBuilder(retObjectDefineUninitializedData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineUninitializedData != null ? retObjectDefineUninitializedData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineUninitializedData != null ? retObjectDefineUninitializedData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -571,10 +561,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectDefineMethod = null;
         try {
             retObjectDefineMethod = classInstance.Invoke("DefineMethod", name, attributes == null ? null : attributes.getJCOInstance(), callingConvention == null ? null : callingConvention.getJCOInstance(), returnType == null ? null : returnType.getJCOInstance(), toObjectFromArray(parameterTypes));
-            JCObject objDefineMethod = (JCObject)retObjectDefineMethod;
-            return new MethodBuilder(objDefineMethod);
+            return new MethodBuilder(retObjectDefineMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineMethod != null ? retObjectDefineMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineMethod != null ? retObjectDefineMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -601,10 +590,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectDefineMethod = null;
         try {
             retObjectDefineMethod = classInstance.Invoke("DefineMethod", name, attributes == null ? null : attributes.getJCOInstance(), callingConvention == null ? null : callingConvention.getJCOInstance());
-            JCObject objDefineMethod = (JCObject)retObjectDefineMethod;
-            return new MethodBuilder(objDefineMethod);
+            return new MethodBuilder(retObjectDefineMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineMethod != null ? retObjectDefineMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineMethod != null ? retObjectDefineMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -632,10 +620,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectDefineMethod = null;
         try {
             retObjectDefineMethod = classInstance.Invoke("DefineMethod", name, attributes == null ? null : attributes.getJCOInstance(), returnType == null ? null : returnType.getJCOInstance(), toObjectFromArray(parameterTypes));
-            JCObject objDefineMethod = (JCObject)retObjectDefineMethod;
-            return new MethodBuilder(objDefineMethod);
+            return new MethodBuilder(retObjectDefineMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineMethod != null ? retObjectDefineMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineMethod != null ? retObjectDefineMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -661,10 +648,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectDefineMethod = null;
         try {
             retObjectDefineMethod = classInstance.Invoke("DefineMethod", name, attributes == null ? null : attributes.getJCOInstance());
-            JCObject objDefineMethod = (JCObject)retObjectDefineMethod;
-            return new MethodBuilder(objDefineMethod);
+            return new MethodBuilder(retObjectDefineMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineMethod != null ? retObjectDefineMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineMethod != null ? retObjectDefineMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -693,10 +679,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectDefinePInvokeMethod = null;
         try {
             retObjectDefinePInvokeMethod = classInstance.Invoke("DefinePInvokeMethod", name, dllName, attributes == null ? null : attributes.getJCOInstance(), callingConvention == null ? null : callingConvention.getJCOInstance(), returnType == null ? null : returnType.getJCOInstance(), toObjectFromArray(parameterTypes), nativeCallConv == null ? null : nativeCallConv.getJCOInstance(), nativeCharSet == null ? null : nativeCharSet.getJCOInstance());
-            JCObject objDefinePInvokeMethod = (JCObject)retObjectDefinePInvokeMethod;
-            return new MethodBuilder(objDefinePInvokeMethod);
+            return new MethodBuilder(retObjectDefinePInvokeMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefinePInvokeMethod != null ? retObjectDefinePInvokeMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefinePInvokeMethod != null ? retObjectDefinePInvokeMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -726,10 +711,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectDefinePInvokeMethod = null;
         try {
             retObjectDefinePInvokeMethod = classInstance.Invoke("DefinePInvokeMethod", name, dllName, entryName, attributes == null ? null : attributes.getJCOInstance(), callingConvention == null ? null : callingConvention.getJCOInstance(), returnType == null ? null : returnType.getJCOInstance(), toObjectFromArray(parameterTypes), nativeCallConv == null ? null : nativeCallConv.getJCOInstance(), nativeCharSet == null ? null : nativeCharSet.getJCOInstance());
-            JCObject objDefinePInvokeMethod = (JCObject)retObjectDefinePInvokeMethod;
-            return new MethodBuilder(objDefinePInvokeMethod);
+            return new MethodBuilder(retObjectDefinePInvokeMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefinePInvokeMethod != null ? retObjectDefinePInvokeMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefinePInvokeMethod != null ? retObjectDefinePInvokeMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -755,10 +739,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectDefineProperty = null;
         try {
             retObjectDefineProperty = classInstance.Invoke("DefineProperty", name, attributes == null ? null : attributes.getJCOInstance(), callingConvention == null ? null : callingConvention.getJCOInstance(), returnType == null ? null : returnType.getJCOInstance(), toObjectFromArray(parameterTypes));
-            JCObject objDefineProperty = (JCObject)retObjectDefineProperty;
-            return new PropertyBuilder(objDefineProperty);
+            return new PropertyBuilder(retObjectDefineProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineProperty != null ? retObjectDefineProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineProperty != null ? retObjectDefineProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -783,10 +766,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectDefineProperty = null;
         try {
             retObjectDefineProperty = classInstance.Invoke("DefineProperty", name, attributes == null ? null : attributes.getJCOInstance(), returnType == null ? null : returnType.getJCOInstance(), toObjectFromArray(parameterTypes));
-            JCObject objDefineProperty = (JCObject)retObjectDefineProperty;
-            return new PropertyBuilder(objDefineProperty);
+            return new PropertyBuilder(retObjectDefineProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineProperty != null ? retObjectDefineProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineProperty != null ? retObjectDefineProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -811,10 +793,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectDefineNestedType = null;
         try {
             retObjectDefineNestedType = classInstance.Invoke("DefineNestedType", name, attr == null ? null : attr.getJCOInstance(), parent == null ? null : parent.getJCOInstance(), typeSize);
-            JCObject objDefineNestedType = (JCObject)retObjectDefineNestedType;
-            return new TypeBuilder(objDefineNestedType);
+            return new TypeBuilder(retObjectDefineNestedType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineNestedType != null ? retObjectDefineNestedType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineNestedType != null ? retObjectDefineNestedType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -841,10 +822,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectDefineNestedType = null;
         try {
             retObjectDefineNestedType = classInstance.Invoke("DefineNestedType", name, attr == null ? null : attr.getJCOInstance(), parent == null ? null : parent.getJCOInstance(), packSize == null ? null : packSize.getJCOInstance(), typeSize);
-            JCObject objDefineNestedType = (JCObject)retObjectDefineNestedType;
-            return new TypeBuilder(objDefineNestedType);
+            return new TypeBuilder(retObjectDefineNestedType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineNestedType != null ? retObjectDefineNestedType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineNestedType != null ? retObjectDefineNestedType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -869,10 +849,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectDefineNestedType = null;
         try {
             retObjectDefineNestedType = classInstance.Invoke("DefineNestedType", name, attr == null ? null : attr.getJCOInstance(), parent == null ? null : parent.getJCOInstance(), packSize == null ? null : packSize.getJCOInstance());
-            JCObject objDefineNestedType = (JCObject)retObjectDefineNestedType;
-            return new TypeBuilder(objDefineNestedType);
+            return new TypeBuilder(retObjectDefineNestedType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineNestedType != null ? retObjectDefineNestedType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineNestedType != null ? retObjectDefineNestedType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -898,10 +877,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectDefineNestedType = null;
         try {
             retObjectDefineNestedType = classInstance.Invoke("DefineNestedType", name, attr == null ? null : attr.getJCOInstance(), parent == null ? null : parent.getJCOInstance(), toObjectFromArray(interfaces));
-            JCObject objDefineNestedType = (JCObject)retObjectDefineNestedType;
-            return new TypeBuilder(objDefineNestedType);
+            return new TypeBuilder(retObjectDefineNestedType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineNestedType != null ? retObjectDefineNestedType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineNestedType != null ? retObjectDefineNestedType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -925,10 +903,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectDefineNestedType = null;
         try {
             retObjectDefineNestedType = classInstance.Invoke("DefineNestedType", name, attr == null ? null : attr.getJCOInstance(), parent == null ? null : parent.getJCOInstance());
-            JCObject objDefineNestedType = (JCObject)retObjectDefineNestedType;
-            return new TypeBuilder(objDefineNestedType);
+            return new TypeBuilder(retObjectDefineNestedType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineNestedType != null ? retObjectDefineNestedType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineNestedType != null ? retObjectDefineNestedType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -951,10 +928,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectDefineNestedType = null;
         try {
             retObjectDefineNestedType = classInstance.Invoke("DefineNestedType", name, attr == null ? null : attr.getJCOInstance());
-            JCObject objDefineNestedType = (JCObject)retObjectDefineNestedType;
-            return new TypeBuilder(objDefineNestedType);
+            return new TypeBuilder(retObjectDefineNestedType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineNestedType != null ? retObjectDefineNestedType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineNestedType != null ? retObjectDefineNestedType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -976,10 +952,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectDefineNestedType = null;
         try {
             retObjectDefineNestedType = classInstance.Invoke("DefineNestedType", name);
-            JCObject objDefineNestedType = (JCObject)retObjectDefineNestedType;
-            return new TypeBuilder(objDefineNestedType);
+            return new TypeBuilder(retObjectDefineNestedType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineNestedType != null ? retObjectDefineNestedType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineNestedType != null ? retObjectDefineNestedType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1013,10 +988,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectGetField = null;
         try {
             retObjectGetField = classType.Invoke("GetField", type == null ? null : type.getJCOInstance(), field == null ? null : field.getJCOInstance());
-            JCObject objGetField = (JCObject)retObjectGetField;
-            return new FieldInfo(objGetField);
+            return new FieldInfo(retObjectGetField);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetField != null ? retObjectGetField.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetField != null ? retObjectGetField.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1049,10 +1023,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectGetMethod = null;
         try {
             retObjectGetMethod = classType.Invoke("GetMethod", type == null ? null : type.getJCOInstance(), method == null ? null : method.getJCOInstance());
-            JCObject objGetMethod = (JCObject)retObjectGetMethod;
-            return new MethodInfo(objGetMethod);
+            return new MethodInfo(retObjectGetMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMethod != null ? retObjectGetMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMethod != null ? retObjectGetMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1071,10 +1044,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectCreateTypeInfo = null;
         try {
             retObjectCreateTypeInfo = classInstance.Invoke("CreateTypeInfo");
-            JCObject objCreateTypeInfo = (JCObject)retObjectCreateTypeInfo;
-            return new TypeInfo(objCreateTypeInfo);
+            return new TypeInfo(retObjectCreateTypeInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateTypeInfo != null ? retObjectCreateTypeInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateTypeInfo != null ? retObjectCreateTypeInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1093,10 +1065,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectCreateType = null;
         try {
             retObjectCreateType = classInstance.Invoke("CreateType");
-            JCObject objCreateType = (JCObject)retObjectCreateType;
-            return new NetType(objCreateType);
+            return new NetType(retObjectCreateType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateType != null ? retObjectCreateType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateType != null ? retObjectCreateType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1115,10 +1086,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectGetNullableUnderlyingType = null;
         try {
             retObjectGetNullableUnderlyingType = classInstance.Invoke("GetNullableUnderlyingType");
-            JCObject objGetNullableUnderlyingType = (JCObject)retObjectGetNullableUnderlyingType;
-            return new NetType(objGetNullableUnderlyingType);
+            return new NetType(retObjectGetNullableUnderlyingType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNullableUnderlyingType != null ? retObjectGetNullableUnderlyingType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNullableUnderlyingType != null ? retObjectGetNullableUnderlyingType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1146,10 +1116,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectMakeArrayType = null;
         try {
             retObjectMakeArrayType = classInstance.Invoke("MakeArrayType");
-            JCObject objMakeArrayType = (JCObject)retObjectMakeArrayType;
-            return new NetType(objMakeArrayType);
+            return new NetType(retObjectMakeArrayType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMakeArrayType != null ? retObjectMakeArrayType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMakeArrayType != null ? retObjectMakeArrayType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1180,10 +1149,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectMakeArrayType = null;
         try {
             retObjectMakeArrayType = classInstance.Invoke("MakeArrayType", rank);
-            JCObject objMakeArrayType = (JCObject)retObjectMakeArrayType;
-            return new NetType(objMakeArrayType);
+            return new NetType(retObjectMakeArrayType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMakeArrayType != null ? retObjectMakeArrayType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMakeArrayType != null ? retObjectMakeArrayType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1211,10 +1179,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectMakeByRefType = null;
         try {
             retObjectMakeByRefType = classInstance.Invoke("MakeByRefType");
-            JCObject objMakeByRefType = (JCObject)retObjectMakeByRefType;
-            return new NetType(objMakeByRefType);
+            return new NetType(retObjectMakeByRefType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMakeByRefType != null ? retObjectMakeByRefType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMakeByRefType != null ? retObjectMakeByRefType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1247,10 +1214,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectMakeFunctionPointerType = null;
         try {
             retObjectMakeFunctionPointerType = classInstance.Invoke("MakeFunctionPointerType", toObjectFromArray(parameterTypes), isUnmanaged);
-            JCObject objMakeFunctionPointerType = (JCObject)retObjectMakeFunctionPointerType;
-            return new NetType(objMakeFunctionPointerType);
+            return new NetType(retObjectMakeFunctionPointerType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMakeFunctionPointerType != null ? retObjectMakeFunctionPointerType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMakeFunctionPointerType != null ? retObjectMakeFunctionPointerType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1280,10 +1246,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectMakeGenericType = null;
         try {
             retObjectMakeGenericType = classInstance.Invoke("MakeGenericType", (java.lang.Object)toObjectFromArray(typeArguments));
-            JCObject objMakeGenericType = (JCObject)retObjectMakeGenericType;
-            return new NetType(objMakeGenericType);
+            return new NetType(retObjectMakeGenericType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMakeGenericType != null ? retObjectMakeGenericType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMakeGenericType != null ? retObjectMakeGenericType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1311,10 +1276,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectMakePointerType = null;
         try {
             retObjectMakePointerType = classInstance.Invoke("MakePointerType");
-            JCObject objMakePointerType = (JCObject)retObjectMakePointerType;
-            return new NetType(objMakePointerType);
+            return new NetType(retObjectMakePointerType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMakePointerType != null ? retObjectMakePointerType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMakePointerType != null ? retObjectMakePointerType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1524,10 +1488,9 @@ public class TypeBuilder extends system.reflection.TypeInfo  {
         java.lang.Object retObjectPackingSize = null;
         try {
             retObjectPackingSize = classInstance.Get("PackingSize");
-            JCObject val = (JCObject)retObjectPackingSize;
-            return new PackingSize(val);
+            return new PackingSize(retObjectPackingSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPackingSize != null ? retObjectPackingSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPackingSize != null ? retObjectPackingSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

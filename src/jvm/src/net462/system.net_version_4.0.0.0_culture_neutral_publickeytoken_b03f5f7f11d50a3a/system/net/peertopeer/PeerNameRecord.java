@@ -262,10 +262,9 @@ public class PeerNameRecord extends NetObject  {
         java.lang.Object retObjectEndPointCollection = null;
         try {
             retObjectEndPointCollection = classInstance.Get("EndPointCollection");
-            JCObject val = (JCObject)retObjectEndPointCollection;
-            return new IPEndPointCollection(val);
+            return new IPEndPointCollection(retObjectEndPointCollection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndPointCollection != null ? retObjectEndPointCollection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndPointCollection != null ? retObjectEndPointCollection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -284,10 +283,9 @@ public class PeerNameRecord extends NetObject  {
         java.lang.Object retObjectPeerName = null;
         try {
             retObjectPeerName = classInstance.Get("PeerName");
-            JCObject val = (JCObject)retObjectPeerName;
-            return new PeerName(val);
+            return new PeerName(retObjectPeerName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPeerName != null ? retObjectPeerName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPeerName != null ? retObjectPeerName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

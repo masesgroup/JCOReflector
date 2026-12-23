@@ -184,10 +184,9 @@ public class HybridCache extends NetObject  {
         java.lang.Object retObjectRemoveAsync = null;
         try {
             retObjectRemoveAsync = classInstance.Invoke("RemoveAsync", keys == null ? null : keys.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objRemoveAsync = (JCObject)retObjectRemoveAsync;
-            return new ValueTask(objRemoveAsync);
+            return new ValueTask(retObjectRemoveAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveAsync != null ? retObjectRemoveAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveAsync != null ? retObjectRemoveAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -208,10 +207,9 @@ public class HybridCache extends NetObject  {
         java.lang.Object retObjectRemoveAsync = null;
         try {
             retObjectRemoveAsync = classInstance.Invoke("RemoveAsync", key, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objRemoveAsync = (JCObject)retObjectRemoveAsync;
-            return new ValueTask(objRemoveAsync);
+            return new ValueTask(retObjectRemoveAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveAsync != null ? retObjectRemoveAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveAsync != null ? retObjectRemoveAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -238,10 +236,9 @@ public class HybridCache extends NetObject  {
         java.lang.Object retObjectRemoveByTagAsync = null;
         try {
             retObjectRemoveByTagAsync = classInstance.Invoke("RemoveByTagAsync", tags == null ? null : tags.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objRemoveByTagAsync = (JCObject)retObjectRemoveByTagAsync;
-            return new ValueTask(objRemoveByTagAsync);
+            return new ValueTask(retObjectRemoveByTagAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveByTagAsync != null ? retObjectRemoveByTagAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveByTagAsync != null ? retObjectRemoveByTagAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -262,10 +259,9 @@ public class HybridCache extends NetObject  {
         java.lang.Object retObjectRemoveByTagAsync = null;
         try {
             retObjectRemoveByTagAsync = classInstance.Invoke("RemoveByTagAsync", tag, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objRemoveByTagAsync = (JCObject)retObjectRemoveByTagAsync;
-            return new ValueTask(objRemoveByTagAsync);
+            return new ValueTask(retObjectRemoveByTagAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveByTagAsync != null ? retObjectRemoveByTagAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveByTagAsync != null ? retObjectRemoveByTagAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -290,10 +286,9 @@ public class HybridCache extends NetObject  {
         java.lang.Object retObjectSetAsync = null;
         try {
             retObjectSetAsync = classInstance.Invoke("SetAsync", key, value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance(), options == null ? null : options.getJCOInstance(), tags == null ? null : tags.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objSetAsync = (JCObject)retObjectSetAsync;
-            return new ValueTask(objSetAsync);
+            return new ValueTask(retObjectSetAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSetAsync != null ? retObjectSetAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSetAsync != null ? retObjectSetAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -318,10 +313,9 @@ public class HybridCache extends NetObject  {
         java.lang.Object retObjectGetOrCreateAsync = null;
         try {
             retObjectGetOrCreateAsync = classInstance.Invoke("GetOrCreateAsync", key, factory, options == null ? null : options.getJCOInstance(), tags == null ? null : tags.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objGetOrCreateAsync = (JCObject)retObjectGetOrCreateAsync;
-            return new ValueTask_1(objGetOrCreateAsync);
+            return new ValueTask_1(retObjectGetOrCreateAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetOrCreateAsync != null ? retObjectGetOrCreateAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetOrCreateAsync != null ? retObjectGetOrCreateAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -350,10 +344,9 @@ public class HybridCache extends NetObject  {
         java.lang.Object retObjectGetOrCreateAsync = null;
         try {
             retObjectGetOrCreateAsync = classInstance.Invoke("GetOrCreateAsync", key, factory, options == null ? null : options.getJCOInstance(), tags == null ? null : tags.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objGetOrCreateAsync = (JCObject)retObjectGetOrCreateAsync;
-            return new ValueTask_1(objGetOrCreateAsync);
+            return new ValueTask_1(retObjectGetOrCreateAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetOrCreateAsync != null ? retObjectGetOrCreateAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetOrCreateAsync != null ? retObjectGetOrCreateAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -380,10 +373,9 @@ public class HybridCache extends NetObject  {
         java.lang.Object retObjectGetOrCreateAsync = null;
         try {
             retObjectGetOrCreateAsync = classInstance.Invoke("GetOrCreateAsync", key, state == null ? null : ((IJCOBridgeReflected)state).getJCOInstance(), factory, options == null ? null : options.getJCOInstance(), tags == null ? null : tags.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objGetOrCreateAsync = (JCObject)retObjectGetOrCreateAsync;
-            return new ValueTask_1(objGetOrCreateAsync);
+            return new ValueTask_1(retObjectGetOrCreateAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetOrCreateAsync != null ? retObjectGetOrCreateAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetOrCreateAsync != null ? retObjectGetOrCreateAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -416,10 +408,9 @@ public class HybridCache extends NetObject  {
         java.lang.Object retObjectGetOrCreateAsync = null;
         try {
             retObjectGetOrCreateAsync = classInstance.Invoke("GetOrCreateAsync", key, state == null ? null : ((IJCOBridgeReflected)state).getJCOInstance(), factory, options == null ? null : options.getJCOInstance(), tags == null ? null : tags.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objGetOrCreateAsync = (JCObject)retObjectGetOrCreateAsync;
-            return new ValueTask_1(objGetOrCreateAsync);
+            return new ValueTask_1(retObjectGetOrCreateAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetOrCreateAsync != null ? retObjectGetOrCreateAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetOrCreateAsync != null ? retObjectGetOrCreateAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

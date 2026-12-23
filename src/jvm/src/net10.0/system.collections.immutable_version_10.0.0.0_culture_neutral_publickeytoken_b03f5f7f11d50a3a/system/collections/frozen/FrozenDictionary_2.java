@@ -246,13 +246,12 @@ public class FrozenDictionary_2<TKey extends IJCOBridgeReflected, TValue extends
         java.lang.Object retObjectGetValueRefOrNullRef = null;
         try {
             retObjectGetValueRefOrNullRef = classInstance.Invoke("GetValueRefOrNullRef", key == null ? null : ((IJCOBridgeReflected)key).getJCOInstance());
-            JCObject objGetValueRefOrNullRef = (JCObject)retObjectGetValueRefOrNullRef;
             // "new TValue(...)" is never legal Java when
             // TValue is a class-level generic parameter (erasure);
             // build it reflectively instead, via the Class<T> captured at construction time.
-            return this.<TValue>instantiateGenericArgument(1, objGetValueRefOrNullRef);
+            return this.<TValue>instantiateGenericArgument(1, retObjectGetValueRefOrNullRef);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValueRefOrNullRef != null ? retObjectGetValueRefOrNullRef.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValueRefOrNullRef != null ? retObjectGetValueRefOrNullRef.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -417,10 +416,9 @@ public class FrozenDictionary_2<TKey extends IJCOBridgeReflected, TValue extends
         java.lang.Object retObjectComparer = null;
         try {
             retObjectComparer = classInstance.Get("Comparer");
-            JCObject val = (JCObject)retObjectComparer;
-            return new IEqualityComparer_1Implementation(val);
+            return new IEqualityComparer_1Implementation(retObjectComparer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectComparer != null ? retObjectComparer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectComparer != null ? retObjectComparer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -439,10 +437,9 @@ public class FrozenDictionary_2<TKey extends IJCOBridgeReflected, TValue extends
         java.lang.Object retObjectKeys = null;
         try {
             retObjectKeys = classInstance.Get("Keys");
-            JCObject val = (JCObject)retObjectKeys;
-            return new ImmutableArray_1(val);
+            return new ImmutableArray_1(retObjectKeys);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeys != null ? retObjectKeys.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeys != null ? retObjectKeys.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -461,10 +458,9 @@ public class FrozenDictionary_2<TKey extends IJCOBridgeReflected, TValue extends
         java.lang.Object retObjectValues = null;
         try {
             retObjectValues = classInstance.Get("Values");
-            JCObject val = (JCObject)retObjectValues;
-            return new ImmutableArray_1(val);
+            return new ImmutableArray_1(retObjectValues);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValues != null ? retObjectValues.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValues != null ? retObjectValues.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

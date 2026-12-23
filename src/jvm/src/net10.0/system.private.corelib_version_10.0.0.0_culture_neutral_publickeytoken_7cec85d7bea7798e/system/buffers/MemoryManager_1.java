@@ -170,10 +170,9 @@ public class MemoryManager_1<T extends IJCOBridgeReflected> extends NetObject im
         java.lang.Object retObjectPin = null;
         try {
             retObjectPin = classInstance.Invoke("Pin", elementIndex);
-            JCObject objPin = (JCObject)retObjectPin;
-            return new MemoryHandle(objPin);
+            return new MemoryHandle(retObjectPin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPin != null ? retObjectPin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPin != null ? retObjectPin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -246,10 +245,9 @@ public class MemoryManager_1<T extends IJCOBridgeReflected> extends NetObject im
         java.lang.Object retObjectMemory = null;
         try {
             retObjectMemory = classInstance.Get("Memory");
-            JCObject val = (JCObject)retObjectMemory;
-            return new Memory_1(val);
+            return new Memory_1(retObjectMemory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMemory != null ? retObjectMemory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMemory != null ? retObjectMemory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

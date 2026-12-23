@@ -194,10 +194,9 @@ public class MethodSignatureGenerator extends NetObject  {
         java.lang.Object retObjectGenerateMethod = null;
         try {
             retObjectGenerateMethod = classInstance.Invoke("GenerateMethod");
-            JCObject objGenerateMethod = (JCObject)retObjectGenerateMethod;
-            return new CodeMemberMethod(objGenerateMethod);
+            return new CodeMemberMethod(retObjectGenerateMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGenerateMethod != null ? retObjectGenerateMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGenerateMethod != null ? retObjectGenerateMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -228,10 +227,9 @@ public class MethodSignatureGenerator extends NetObject  {
         java.lang.Object retObjectGenerateUpdatingMethods = null;
         try {
             retObjectGenerateUpdatingMethods = classInstance.Invoke("GenerateUpdatingMethods");
-            JCObject objGenerateUpdatingMethods = (JCObject)retObjectGenerateUpdatingMethods;
-            return new CodeTypeDeclaration(objGenerateUpdatingMethods);
+            return new CodeTypeDeclaration(retObjectGenerateUpdatingMethods);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGenerateUpdatingMethods != null ? retObjectGenerateUpdatingMethods.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGenerateUpdatingMethods != null ? retObjectGenerateUpdatingMethods.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -427,10 +425,9 @@ public class MethodSignatureGenerator extends NetObject  {
         java.lang.Object retObjectCodeProvider = null;
         try {
             retObjectCodeProvider = classInstance.Get("CodeProvider");
-            JCObject val = (JCObject)retObjectCodeProvider;
-            return new CodeDomProvider(val);
+            return new CodeDomProvider(retObjectCodeProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCodeProvider != null ? retObjectCodeProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCodeProvider != null ? retObjectCodeProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -466,10 +463,9 @@ public class MethodSignatureGenerator extends NetObject  {
         java.lang.Object retObjectParameterOption = null;
         try {
             retObjectParameterOption = classInstance.Get("ParameterOption");
-            JCObject val = (JCObject)retObjectParameterOption;
-            return new ParameterGenerationOption(val);
+            return new ParameterGenerationOption(retObjectParameterOption);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParameterOption != null ? retObjectParameterOption.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParameterOption != null ? retObjectParameterOption.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -581,10 +577,9 @@ public class MethodSignatureGenerator extends NetObject  {
         java.lang.Object retObjectContainerParameterType = null;
         try {
             retObjectContainerParameterType = classInstance.Get("ContainerParameterType");
-            JCObject val = (JCObject)retObjectContainerParameterType;
-            return new NetType(val);
+            return new NetType(retObjectContainerParameterType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContainerParameterType != null ? retObjectContainerParameterType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContainerParameterType != null ? retObjectContainerParameterType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

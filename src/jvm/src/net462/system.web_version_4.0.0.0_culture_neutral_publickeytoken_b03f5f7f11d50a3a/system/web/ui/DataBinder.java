@@ -224,10 +224,9 @@ public class DataBinder extends NetObject  {
         java.lang.Object retObjectEval = null;
         try {
             retObjectEval = classType.Invoke("Eval", container == null ? null : container.getJCOInstance(), expression);
-            JCObject objEval = (JCObject)retObjectEval;
-            return new NetObject(objEval);
+            return new NetObject(retObjectEval);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEval != null ? retObjectEval.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEval != null ? retObjectEval.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -248,10 +247,9 @@ public class DataBinder extends NetObject  {
         java.lang.Object retObjectGetDataItem = null;
         try {
             retObjectGetDataItem = classType.Invoke("GetDataItem", container == null ? null : container.getJCOInstance());
-            JCObject objGetDataItem = (JCObject)retObjectGetDataItem;
-            return new NetObject(objGetDataItem);
+            return new NetObject(retObjectGetDataItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDataItem != null ? retObjectGetDataItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDataItem != null ? retObjectGetDataItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -273,10 +271,9 @@ public class DataBinder extends NetObject  {
         java.lang.Object retObjectGetDataItem = null;
         try {
             retObjectGetDataItem = classType.Invoke("GetDataItem", container == null ? null : container.getJCOInstance(), foundDataItem.getJCRefOut());
-            JCObject objGetDataItem = (JCObject)retObjectGetDataItem;
-            return new NetObject(objGetDataItem);
+            return new NetObject(retObjectGetDataItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDataItem != null ? retObjectGetDataItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDataItem != null ? retObjectGetDataItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -311,10 +308,9 @@ public class DataBinder extends NetObject  {
         java.lang.Object retObjectGetIndexedPropertyValue = null;
         try {
             retObjectGetIndexedPropertyValue = classType.Invoke("GetIndexedPropertyValue", container == null ? null : container.getJCOInstance(), expr);
-            JCObject objGetIndexedPropertyValue = (JCObject)retObjectGetIndexedPropertyValue;
-            return new NetObject(objGetIndexedPropertyValue);
+            return new NetObject(retObjectGetIndexedPropertyValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetIndexedPropertyValue != null ? retObjectGetIndexedPropertyValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetIndexedPropertyValue != null ? retObjectGetIndexedPropertyValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -348,10 +344,9 @@ public class DataBinder extends NetObject  {
         java.lang.Object retObjectGetPropertyValue = null;
         try {
             retObjectGetPropertyValue = classType.Invoke("GetPropertyValue", container == null ? null : container.getJCOInstance(), propName);
-            JCObject objGetPropertyValue = (JCObject)retObjectGetPropertyValue;
-            return new NetObject(objGetPropertyValue);
+            return new NetObject(retObjectGetPropertyValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPropertyValue != null ? retObjectGetPropertyValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPropertyValue != null ? retObjectGetPropertyValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

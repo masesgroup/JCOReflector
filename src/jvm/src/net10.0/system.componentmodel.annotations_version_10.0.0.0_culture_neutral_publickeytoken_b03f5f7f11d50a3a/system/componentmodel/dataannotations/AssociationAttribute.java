@@ -242,10 +242,9 @@ public class AssociationAttribute extends system.Attribute  {
         java.lang.Object retObjectOtherKeyMembers = null;
         try {
             retObjectOtherKeyMembers = classInstance.Get("OtherKeyMembers");
-            JCObject val = (JCObject)retObjectOtherKeyMembers;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectOtherKeyMembers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOtherKeyMembers != null ? retObjectOtherKeyMembers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOtherKeyMembers != null ? retObjectOtherKeyMembers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -273,10 +272,9 @@ public class AssociationAttribute extends system.Attribute  {
         java.lang.Object retObjectThisKeyMembers = null;
         try {
             retObjectThisKeyMembers = classInstance.Get("ThisKeyMembers");
-            JCObject val = (JCObject)retObjectThisKeyMembers;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectThisKeyMembers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectThisKeyMembers != null ? retObjectThisKeyMembers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectThisKeyMembers != null ? retObjectThisKeyMembers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

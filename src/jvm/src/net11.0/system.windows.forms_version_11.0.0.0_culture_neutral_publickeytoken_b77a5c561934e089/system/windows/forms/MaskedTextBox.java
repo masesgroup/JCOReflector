@@ -506,10 +506,9 @@ public class MaskedTextBox extends system.windows.forms.TextBoxBase  {
         java.lang.Object retObjectGetPositionFromCharIndex = null;
         try {
             retObjectGetPositionFromCharIndex = classInstance.Invoke("GetPositionFromCharIndex", index);
-            JCObject objGetPositionFromCharIndex = (JCObject)retObjectGetPositionFromCharIndex;
-            return new Point(objGetPositionFromCharIndex);
+            return new Point(retObjectGetPositionFromCharIndex);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPositionFromCharIndex != null ? retObjectGetPositionFromCharIndex.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPositionFromCharIndex != null ? retObjectGetPositionFromCharIndex.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -541,10 +540,9 @@ public class MaskedTextBox extends system.windows.forms.TextBoxBase  {
         java.lang.Object retObjectValidateText = null;
         try {
             retObjectValidateText = classInstance.Invoke("ValidateText");
-            JCObject objValidateText = (JCObject)retObjectValidateText;
-            return new NetObject(objValidateText);
+            return new NetObject(retObjectValidateText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidateText != null ? retObjectValidateText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidateText != null ? retObjectValidateText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1342,10 +1340,9 @@ public class MaskedTextBox extends system.windows.forms.TextBoxBase  {
         java.lang.Object retObjectMaskedTextProvider = null;
         try {
             retObjectMaskedTextProvider = classInstance.Get("MaskedTextProvider");
-            JCObject val = (JCObject)retObjectMaskedTextProvider;
-            return new MaskedTextProvider(val);
+            return new MaskedTextProvider(retObjectMaskedTextProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaskedTextProvider != null ? retObjectMaskedTextProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaskedTextProvider != null ? retObjectMaskedTextProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1364,10 +1361,9 @@ public class MaskedTextBox extends system.windows.forms.TextBoxBase  {
         java.lang.Object retObjectCulture = null;
         try {
             retObjectCulture = classInstance.Get("Culture");
-            JCObject val = (JCObject)retObjectCulture;
-            return new CultureInfo(val);
+            return new CultureInfo(retObjectCulture);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCulture != null ? retObjectCulture.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCulture != null ? retObjectCulture.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1420,10 +1416,9 @@ public class MaskedTextBox extends system.windows.forms.TextBoxBase  {
         java.lang.Object retObjectFormatProvider = null;
         try {
             retObjectFormatProvider = classInstance.Get("FormatProvider");
-            JCObject val = (JCObject)retObjectFormatProvider;
-            return new IFormatProviderImplementation(val);
+            return new IFormatProviderImplementation(retObjectFormatProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFormatProvider != null ? retObjectFormatProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFormatProvider != null ? retObjectFormatProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1573,10 +1568,9 @@ public class MaskedTextBox extends system.windows.forms.TextBoxBase  {
         java.lang.Object retObjectValidatingType = null;
         try {
             retObjectValidatingType = classInstance.Get("ValidatingType");
-            JCObject val = (JCObject)retObjectValidatingType;
-            return new NetType(val);
+            return new NetType(retObjectValidatingType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidatingType != null ? retObjectValidatingType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidatingType != null ? retObjectValidatingType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1612,10 +1606,9 @@ public class MaskedTextBox extends system.windows.forms.TextBoxBase  {
         java.lang.Object retObjectTextAlign = null;
         try {
             retObjectTextAlign = classInstance.Get("TextAlign");
-            JCObject val = (JCObject)retObjectTextAlign;
-            return new HorizontalAlignment(val);
+            return new HorizontalAlignment(retObjectTextAlign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextAlign != null ? retObjectTextAlign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextAlign != null ? retObjectTextAlign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1668,10 +1661,9 @@ public class MaskedTextBox extends system.windows.forms.TextBoxBase  {
         java.lang.Object retObjectInsertKeyMode = null;
         try {
             retObjectInsertKeyMode = classInstance.Get("InsertKeyMode");
-            JCObject val = (JCObject)retObjectInsertKeyMode;
-            return new InsertKeyMode(val);
+            return new InsertKeyMode(retObjectInsertKeyMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInsertKeyMode != null ? retObjectInsertKeyMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInsertKeyMode != null ? retObjectInsertKeyMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1714,10 +1706,9 @@ public class MaskedTextBox extends system.windows.forms.TextBoxBase  {
         java.lang.Object retObjectCutCopyMaskFormat = null;
         try {
             retObjectCutCopyMaskFormat = classInstance.Get("CutCopyMaskFormat");
-            JCObject val = (JCObject)retObjectCutCopyMaskFormat;
-            return new MaskFormat(val);
+            return new MaskFormat(retObjectCutCopyMaskFormat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCutCopyMaskFormat != null ? retObjectCutCopyMaskFormat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCutCopyMaskFormat != null ? retObjectCutCopyMaskFormat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1760,10 +1751,9 @@ public class MaskedTextBox extends system.windows.forms.TextBoxBase  {
         java.lang.Object retObjectTextMaskFormat = null;
         try {
             retObjectTextMaskFormat = classInstance.Get("TextMaskFormat");
-            JCObject val = (JCObject)retObjectTextMaskFormat;
-            return new MaskFormat(val);
+            return new MaskFormat(retObjectTextMaskFormat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextMaskFormat != null ? retObjectTextMaskFormat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextMaskFormat != null ? retObjectTextMaskFormat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

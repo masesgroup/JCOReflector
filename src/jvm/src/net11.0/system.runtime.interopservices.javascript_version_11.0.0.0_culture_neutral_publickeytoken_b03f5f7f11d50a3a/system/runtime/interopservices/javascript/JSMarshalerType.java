@@ -178,10 +178,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectAction = null;
         try {
             retObjectAction = classType.Invoke("Action");
-            JCObject objAction = (JCObject)retObjectAction;
-            return new JSMarshalerType(objAction);
+            return new JSMarshalerType(retObjectAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAction != null ? retObjectAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAction != null ? retObjectAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -211,10 +210,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectAction = null;
         try {
             retObjectAction = classType.Invoke("Action", arg1 == null ? null : arg1.getJCOInstance(), arg2 == null ? null : arg2.getJCOInstance(), arg3 == null ? null : arg3.getJCOInstance());
-            JCObject objAction = (JCObject)retObjectAction;
-            return new JSMarshalerType(objAction);
+            return new JSMarshalerType(retObjectAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAction != null ? retObjectAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAction != null ? retObjectAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -243,10 +241,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectAction = null;
         try {
             retObjectAction = classType.Invoke("Action", arg1 == null ? null : arg1.getJCOInstance(), arg2 == null ? null : arg2.getJCOInstance());
-            JCObject objAction = (JCObject)retObjectAction;
-            return new JSMarshalerType(objAction);
+            return new JSMarshalerType(retObjectAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAction != null ? retObjectAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAction != null ? retObjectAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -274,10 +271,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectAction = null;
         try {
             retObjectAction = classType.Invoke("Action", arg1 == null ? null : arg1.getJCOInstance());
-            JCObject objAction = (JCObject)retObjectAction;
-            return new JSMarshalerType(objAction);
+            return new JSMarshalerType(retObjectAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAction != null ? retObjectAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAction != null ? retObjectAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -305,10 +301,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectArray = null;
         try {
             retObjectArray = classType.Invoke("Array", element == null ? null : element.getJCOInstance());
-            JCObject objArray = (JCObject)retObjectArray;
-            return new JSMarshalerType(objArray);
+            return new JSMarshalerType(retObjectArray);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectArray != null ? retObjectArray.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectArray != null ? retObjectArray.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -336,10 +331,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectArraySegment = null;
         try {
             retObjectArraySegment = classType.Invoke("ArraySegment", element == null ? null : element.getJCOInstance());
-            JCObject objArraySegment = (JCObject)retObjectArraySegment;
-            return new JSMarshalerType(objArraySegment);
+            return new JSMarshalerType(retObjectArraySegment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectArraySegment != null ? retObjectArraySegment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectArraySegment != null ? retObjectArraySegment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -370,10 +364,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectFunction = null;
         try {
             retObjectFunction = classType.Invoke("Function", arg1 == null ? null : arg1.getJCOInstance(), arg2 == null ? null : arg2.getJCOInstance(), arg3 == null ? null : arg3.getJCOInstance(), result == null ? null : result.getJCOInstance());
-            JCObject objFunction = (JCObject)retObjectFunction;
-            return new JSMarshalerType(objFunction);
+            return new JSMarshalerType(retObjectFunction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFunction != null ? retObjectFunction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFunction != null ? retObjectFunction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -403,10 +396,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectFunction = null;
         try {
             retObjectFunction = classType.Invoke("Function", arg1 == null ? null : arg1.getJCOInstance(), arg2 == null ? null : arg2.getJCOInstance(), result == null ? null : result.getJCOInstance());
-            JCObject objFunction = (JCObject)retObjectFunction;
-            return new JSMarshalerType(objFunction);
+            return new JSMarshalerType(retObjectFunction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFunction != null ? retObjectFunction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFunction != null ? retObjectFunction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -435,10 +427,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectFunction = null;
         try {
             retObjectFunction = classType.Invoke("Function", arg1 == null ? null : arg1.getJCOInstance(), result == null ? null : result.getJCOInstance());
-            JCObject objFunction = (JCObject)retObjectFunction;
-            return new JSMarshalerType(objFunction);
+            return new JSMarshalerType(retObjectFunction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFunction != null ? retObjectFunction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFunction != null ? retObjectFunction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -466,10 +457,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectFunction = null;
         try {
             retObjectFunction = classType.Invoke("Function", result == null ? null : result.getJCOInstance());
-            JCObject objFunction = (JCObject)retObjectFunction;
-            return new JSMarshalerType(objFunction);
+            return new JSMarshalerType(retObjectFunction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFunction != null ? retObjectFunction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFunction != null ? retObjectFunction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -497,10 +487,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectNullable = null;
         try {
             retObjectNullable = classType.Invoke("Nullable", primitive == null ? null : primitive.getJCOInstance());
-            JCObject objNullable = (JCObject)retObjectNullable;
-            return new JSMarshalerType(objNullable);
+            return new JSMarshalerType(retObjectNullable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNullable != null ? retObjectNullable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNullable != null ? retObjectNullable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -528,10 +517,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectSpan = null;
         try {
             retObjectSpan = classType.Invoke("Span", element == null ? null : element.getJCOInstance());
-            JCObject objSpan = (JCObject)retObjectSpan;
-            return new JSMarshalerType(objSpan);
+            return new JSMarshalerType(retObjectSpan);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSpan != null ? retObjectSpan.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSpan != null ? retObjectSpan.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -558,10 +546,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectTask = null;
         try {
             retObjectTask = classType.Invoke("Task");
-            JCObject objTask = (JCObject)retObjectTask;
-            return new JSMarshalerType(objTask);
+            return new JSMarshalerType(retObjectTask);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTask != null ? retObjectTask.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTask != null ? retObjectTask.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -589,10 +576,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectTask = null;
         try {
             retObjectTask = classType.Invoke("Task", result == null ? null : result.getJCOInstance());
-            JCObject objTask = (JCObject)retObjectTask;
-            return new JSMarshalerType(objTask);
+            return new JSMarshalerType(retObjectTask);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTask != null ? retObjectTask.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTask != null ? retObjectTask.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -623,10 +609,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectBigInt64 = null;
         try {
             retObjectBigInt64 = classType.Get("BigInt64");
-            JCObject val = (JCObject)retObjectBigInt64;
-            return new JSMarshalerType(val);
+            return new JSMarshalerType(retObjectBigInt64);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBigInt64 != null ? retObjectBigInt64.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBigInt64 != null ? retObjectBigInt64.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -653,10 +638,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectBoolean = null;
         try {
             retObjectBoolean = classType.Get("Boolean");
-            JCObject val = (JCObject)retObjectBoolean;
-            return new JSMarshalerType(val);
+            return new JSMarshalerType(retObjectBoolean);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBoolean != null ? retObjectBoolean.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBoolean != null ? retObjectBoolean.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -683,10 +667,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectByte = null;
         try {
             retObjectByte = classType.Get("Byte");
-            JCObject val = (JCObject)retObjectByte;
-            return new JSMarshalerType(val);
+            return new JSMarshalerType(retObjectByte);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectByte != null ? retObjectByte.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectByte != null ? retObjectByte.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -713,10 +696,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectChar = null;
         try {
             retObjectChar = classType.Get("Char");
-            JCObject val = (JCObject)retObjectChar;
-            return new JSMarshalerType(val);
+            return new JSMarshalerType(retObjectChar);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChar != null ? retObjectChar.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChar != null ? retObjectChar.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -743,10 +725,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectDateTime = null;
         try {
             retObjectDateTime = classType.Get("DateTime");
-            JCObject val = (JCObject)retObjectDateTime;
-            return new JSMarshalerType(val);
+            return new JSMarshalerType(retObjectDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDateTime != null ? retObjectDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDateTime != null ? retObjectDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -773,10 +754,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectDateTimeOffset = null;
         try {
             retObjectDateTimeOffset = classType.Get("DateTimeOffset");
-            JCObject val = (JCObject)retObjectDateTimeOffset;
-            return new JSMarshalerType(val);
+            return new JSMarshalerType(retObjectDateTimeOffset);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDateTimeOffset != null ? retObjectDateTimeOffset.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDateTimeOffset != null ? retObjectDateTimeOffset.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -803,10 +783,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectDiscard = null;
         try {
             retObjectDiscard = classType.Get("Discard");
-            JCObject val = (JCObject)retObjectDiscard;
-            return new JSMarshalerType(val);
+            return new JSMarshalerType(retObjectDiscard);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDiscard != null ? retObjectDiscard.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDiscard != null ? retObjectDiscard.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -833,10 +812,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectDouble = null;
         try {
             retObjectDouble = classType.Get("Double");
-            JCObject val = (JCObject)retObjectDouble;
-            return new JSMarshalerType(val);
+            return new JSMarshalerType(retObjectDouble);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDouble != null ? retObjectDouble.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDouble != null ? retObjectDouble.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -863,10 +841,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectException = null;
         try {
             retObjectException = classType.Get("Exception");
-            JCObject val = (JCObject)retObjectException;
-            return new JSMarshalerType(val);
+            return new JSMarshalerType(retObjectException);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectException != null ? retObjectException.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectException != null ? retObjectException.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -893,10 +870,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectInt16 = null;
         try {
             retObjectInt16 = classType.Get("Int16");
-            JCObject val = (JCObject)retObjectInt16;
-            return new JSMarshalerType(val);
+            return new JSMarshalerType(retObjectInt16);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInt16 != null ? retObjectInt16.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInt16 != null ? retObjectInt16.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -923,10 +899,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectInt32 = null;
         try {
             retObjectInt32 = classType.Get("Int32");
-            JCObject val = (JCObject)retObjectInt32;
-            return new JSMarshalerType(val);
+            return new JSMarshalerType(retObjectInt32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInt32 != null ? retObjectInt32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInt32 != null ? retObjectInt32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -953,10 +928,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectInt52 = null;
         try {
             retObjectInt52 = classType.Get("Int52");
-            JCObject val = (JCObject)retObjectInt52;
-            return new JSMarshalerType(val);
+            return new JSMarshalerType(retObjectInt52);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInt52 != null ? retObjectInt52.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInt52 != null ? retObjectInt52.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -983,10 +957,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectIntPtr = null;
         try {
             retObjectIntPtr = classType.Get("IntPtr");
-            JCObject val = (JCObject)retObjectIntPtr;
-            return new JSMarshalerType(val);
+            return new JSMarshalerType(retObjectIntPtr);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIntPtr != null ? retObjectIntPtr.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIntPtr != null ? retObjectIntPtr.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1013,10 +986,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectJSObject = null;
         try {
             retObjectJSObject = classType.Get("JSObject");
-            JCObject val = (JCObject)retObjectJSObject;
-            return new JSMarshalerType(val);
+            return new JSMarshalerType(retObjectJSObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectJSObject != null ? retObjectJSObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectJSObject != null ? retObjectJSObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1043,10 +1015,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectObject = null;
         try {
             retObjectObject = classType.Get("Object");
-            JCObject val = (JCObject)retObjectObject;
-            return new JSMarshalerType(val);
+            return new JSMarshalerType(retObjectObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectObject != null ? retObjectObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectObject != null ? retObjectObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1073,10 +1044,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectSingle = null;
         try {
             retObjectSingle = classType.Get("Single");
-            JCObject val = (JCObject)retObjectSingle;
-            return new JSMarshalerType(val);
+            return new JSMarshalerType(retObjectSingle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSingle != null ? retObjectSingle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSingle != null ? retObjectSingle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1103,10 +1073,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectString = null;
         try {
             retObjectString = classType.Get("String");
-            JCObject val = (JCObject)retObjectString;
-            return new JSMarshalerType(val);
+            return new JSMarshalerType(retObjectString);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectString != null ? retObjectString.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectString != null ? retObjectString.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1133,10 +1102,9 @@ public class JSMarshalerType extends NetObject  {
         java.lang.Object retObjectVoid = null;
         try {
             retObjectVoid = classType.Get("Void");
-            JCObject val = (JCObject)retObjectVoid;
-            return new JSMarshalerType(val);
+            return new JSMarshalerType(retObjectVoid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVoid != null ? retObjectVoid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVoid != null ? retObjectVoid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -337,10 +337,9 @@ public class MenuStrip extends system.windows.forms.ToolStrip  {
         java.lang.Object retObjectGripStyle = null;
         try {
             retObjectGripStyle = classInstance.Get("GripStyle");
-            JCObject val = (JCObject)retObjectGripStyle;
-            return new ToolStripGripStyle(val);
+            return new ToolStripGripStyle(retObjectGripStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGripStyle != null ? retObjectGripStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGripStyle != null ? retObjectGripStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -387,10 +386,9 @@ public class MenuStrip extends system.windows.forms.ToolStrip  {
         java.lang.Object retObjectMdiWindowListItem = null;
         try {
             retObjectMdiWindowListItem = classInstance.Get("MdiWindowListItem");
-            JCObject val = (JCObject)retObjectMdiWindowListItem;
-            return new ToolStripMenuItem(val);
+            return new ToolStripMenuItem(retObjectMdiWindowListItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMdiWindowListItem != null ? retObjectMdiWindowListItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMdiWindowListItem != null ? retObjectMdiWindowListItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

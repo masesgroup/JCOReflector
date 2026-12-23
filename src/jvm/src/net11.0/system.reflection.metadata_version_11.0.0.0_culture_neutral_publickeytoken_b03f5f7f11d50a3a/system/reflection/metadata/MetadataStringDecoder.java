@@ -201,10 +201,9 @@ public class MetadataStringDecoder extends NetObject  {
         java.lang.Object retObjectDefaultUTF8 = null;
         try {
             retObjectDefaultUTF8 = classType.Get("DefaultUTF8");
-            JCObject val = (JCObject)retObjectDefaultUTF8;
-            return new MetadataStringDecoder(val);
+            return new MetadataStringDecoder(retObjectDefaultUTF8);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultUTF8 != null ? retObjectDefaultUTF8.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultUTF8 != null ? retObjectDefaultUTF8.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -223,10 +222,9 @@ public class MetadataStringDecoder extends NetObject  {
         java.lang.Object retObjectEncoding = null;
         try {
             retObjectEncoding = classInstance.Get("Encoding");
-            JCObject val = (JCObject)retObjectEncoding;
-            return new Encoding(val);
+            return new Encoding(retObjectEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEncoding != null ? retObjectEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncoding != null ? retObjectEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

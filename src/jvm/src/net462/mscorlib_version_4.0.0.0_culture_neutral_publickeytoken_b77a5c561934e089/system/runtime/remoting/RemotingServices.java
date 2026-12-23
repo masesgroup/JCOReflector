@@ -344,10 +344,9 @@ public class RemotingServices extends NetObject  {
         java.lang.Object retObjectConnect = null;
         try {
             retObjectConnect = classType.Invoke("Connect", classToProxy == null ? null : classToProxy.getJCOInstance(), url);
-            JCObject objConnect = (JCObject)retObjectConnect;
-            return new NetObject(objConnect);
+            return new NetObject(retObjectConnect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnect != null ? retObjectConnect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnect != null ? retObjectConnect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -382,10 +381,9 @@ public class RemotingServices extends NetObject  {
         java.lang.Object retObjectConnect = null;
         try {
             retObjectConnect = classType.Invoke("Connect", classToProxy == null ? null : classToProxy.getJCOInstance(), url, data == null ? null : data.getJCOInstance());
-            JCObject objConnect = (JCObject)retObjectConnect;
-            return new NetObject(objConnect);
+            return new NetObject(retObjectConnect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnect != null ? retObjectConnect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnect != null ? retObjectConnect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -418,10 +416,9 @@ public class RemotingServices extends NetObject  {
         java.lang.Object retObjectGetLifetimeService = null;
         try {
             retObjectGetLifetimeService = classType.Invoke("GetLifetimeService", obj == null ? null : obj.getJCOInstance());
-            JCObject objGetLifetimeService = (JCObject)retObjectGetLifetimeService;
-            return new NetObject(objGetLifetimeService);
+            return new NetObject(retObjectGetLifetimeService);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLifetimeService != null ? retObjectGetLifetimeService.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLifetimeService != null ? retObjectGetLifetimeService.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -457,10 +454,9 @@ public class RemotingServices extends NetObject  {
         java.lang.Object retObjectUnmarshal = null;
         try {
             retObjectUnmarshal = classType.Invoke("Unmarshal", objectRef == null ? null : objectRef.getJCOInstance());
-            JCObject objUnmarshal = (JCObject)retObjectUnmarshal;
-            return new NetObject(objUnmarshal);
+            return new NetObject(retObjectUnmarshal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnmarshal != null ? retObjectUnmarshal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnmarshal != null ? retObjectUnmarshal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -497,10 +493,9 @@ public class RemotingServices extends NetObject  {
         java.lang.Object retObjectUnmarshal = null;
         try {
             retObjectUnmarshal = classType.Invoke("Unmarshal", objectRef == null ? null : objectRef.getJCOInstance(), fRefine);
-            JCObject objUnmarshal = (JCObject)retObjectUnmarshal;
-            return new NetObject(objUnmarshal);
+            return new NetObject(retObjectUnmarshal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnmarshal != null ? retObjectUnmarshal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnmarshal != null ? retObjectUnmarshal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -532,10 +527,9 @@ public class RemotingServices extends NetObject  {
         java.lang.Object retObjectGetMethodBaseFromMethodMessage = null;
         try {
             retObjectGetMethodBaseFromMethodMessage = classType.Invoke("GetMethodBaseFromMethodMessage", msg == null ? null : msg.getJCOInstance());
-            JCObject objGetMethodBaseFromMethodMessage = (JCObject)retObjectGetMethodBaseFromMethodMessage;
-            return new MethodBase(objGetMethodBaseFromMethodMessage);
+            return new MethodBase(retObjectGetMethodBaseFromMethodMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMethodBaseFromMethodMessage != null ? retObjectGetMethodBaseFromMethodMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMethodBaseFromMethodMessage != null ? retObjectGetMethodBaseFromMethodMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -558,10 +552,9 @@ public class RemotingServices extends NetObject  {
         java.lang.Object retObjectGetEnvoyChainForProxy = null;
         try {
             retObjectGetEnvoyChainForProxy = classType.Invoke("GetEnvoyChainForProxy", obj == null ? null : obj.getJCOInstance());
-            JCObject objGetEnvoyChainForProxy = (JCObject)retObjectGetEnvoyChainForProxy;
-            return new IMessageSinkImplementation(objGetEnvoyChainForProxy);
+            return new IMessageSinkImplementation(retObjectGetEnvoyChainForProxy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEnvoyChainForProxy != null ? retObjectGetEnvoyChainForProxy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEnvoyChainForProxy != null ? retObjectGetEnvoyChainForProxy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -596,10 +589,9 @@ public class RemotingServices extends NetObject  {
         java.lang.Object retObjectExecuteMessage = null;
         try {
             retObjectExecuteMessage = classType.Invoke("ExecuteMessage", target == null ? null : target.getJCOInstance(), reqMsg == null ? null : reqMsg.getJCOInstance());
-            JCObject objExecuteMessage = (JCObject)retObjectExecuteMessage;
-            return new IMethodReturnMessageImplementation(objExecuteMessage);
+            return new IMethodReturnMessageImplementation(retObjectExecuteMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExecuteMessage != null ? retObjectExecuteMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExecuteMessage != null ? retObjectExecuteMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -620,10 +612,9 @@ public class RemotingServices extends NetObject  {
         java.lang.Object retObjectGetObjRefForProxy = null;
         try {
             retObjectGetObjRefForProxy = classType.Invoke("GetObjRefForProxy", obj == null ? null : obj.getJCOInstance());
-            JCObject objGetObjRefForProxy = (JCObject)retObjectGetObjRefForProxy;
-            return new ObjRef(objGetObjRefForProxy);
+            return new ObjRef(retObjectGetObjRefForProxy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetObjRefForProxy != null ? retObjectGetObjRefForProxy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetObjRefForProxy != null ? retObjectGetObjRefForProxy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -653,10 +644,9 @@ public class RemotingServices extends NetObject  {
         java.lang.Object retObjectMarshal = null;
         try {
             retObjectMarshal = classType.Invoke("Marshal", Obj == null ? null : Obj.getJCOInstance());
-            JCObject objMarshal = (JCObject)retObjectMarshal;
-            return new ObjRef(objMarshal);
+            return new ObjRef(retObjectMarshal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMarshal != null ? retObjectMarshal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMarshal != null ? retObjectMarshal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -687,10 +677,9 @@ public class RemotingServices extends NetObject  {
         java.lang.Object retObjectMarshal = null;
         try {
             retObjectMarshal = classType.Invoke("Marshal", Obj == null ? null : Obj.getJCOInstance(), URI);
-            JCObject objMarshal = (JCObject)retObjectMarshal;
-            return new ObjRef(objMarshal);
+            return new ObjRef(retObjectMarshal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMarshal != null ? retObjectMarshal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMarshal != null ? retObjectMarshal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -722,10 +711,9 @@ public class RemotingServices extends NetObject  {
         java.lang.Object retObjectMarshal = null;
         try {
             retObjectMarshal = classType.Invoke("Marshal", Obj == null ? null : Obj.getJCOInstance(), ObjURI, RequestedType == null ? null : RequestedType.getJCOInstance());
-            JCObject objMarshal = (JCObject)retObjectMarshal;
-            return new ObjRef(objMarshal);
+            return new ObjRef(retObjectMarshal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMarshal != null ? retObjectMarshal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMarshal != null ? retObjectMarshal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -745,10 +733,9 @@ public class RemotingServices extends NetObject  {
         java.lang.Object retObjectGetRealProxy = null;
         try {
             retObjectGetRealProxy = classType.Invoke("GetRealProxy", proxy == null ? null : proxy.getJCOInstance());
-            JCObject objGetRealProxy = (JCObject)retObjectGetRealProxy;
-            return new RealProxy(objGetRealProxy);
+            return new RealProxy(retObjectGetRealProxy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRealProxy != null ? retObjectGetRealProxy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRealProxy != null ? retObjectGetRealProxy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -822,10 +809,9 @@ public class RemotingServices extends NetObject  {
         java.lang.Object retObjectGetServerTypeForUri = null;
         try {
             retObjectGetServerTypeForUri = classType.Invoke("GetServerTypeForUri", URI);
-            JCObject objGetServerTypeForUri = (JCObject)retObjectGetServerTypeForUri;
-            return new NetType(objGetServerTypeForUri);
+            return new NetType(retObjectGetServerTypeForUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetServerTypeForUri != null ? retObjectGetServerTypeForUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetServerTypeForUri != null ? retObjectGetServerTypeForUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

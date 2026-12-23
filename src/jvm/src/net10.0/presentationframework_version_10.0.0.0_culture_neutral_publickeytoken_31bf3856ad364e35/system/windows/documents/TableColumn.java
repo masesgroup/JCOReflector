@@ -207,10 +207,9 @@ public class TableColumn extends system.windows.FrameworkContentElement  {
         java.lang.Object retObjectWidth = null;
         try {
             retObjectWidth = classInstance.Get("Width");
-            JCObject val = (JCObject)retObjectWidth;
-            return new GridLength(val);
+            return new GridLength(retObjectWidth);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWidth != null ? retObjectWidth.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWidth != null ? retObjectWidth.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -263,10 +262,9 @@ public class TableColumn extends system.windows.FrameworkContentElement  {
         java.lang.Object retObjectBackground = null;
         try {
             retObjectBackground = classInstance.Get("Background");
-            JCObject val = (JCObject)retObjectBackground;
-            return new Brush(val);
+            return new Brush(retObjectBackground);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBackground != null ? retObjectBackground.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBackground != null ? retObjectBackground.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

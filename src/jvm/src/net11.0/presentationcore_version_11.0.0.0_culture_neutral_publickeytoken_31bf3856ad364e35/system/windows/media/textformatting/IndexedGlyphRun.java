@@ -268,10 +268,9 @@ public class IndexedGlyphRun extends NetObject  {
         java.lang.Object retObjectGlyphRun = null;
         try {
             retObjectGlyphRun = classInstance.Get("GlyphRun");
-            JCObject val = (JCObject)retObjectGlyphRun;
-            return new GlyphRun(val);
+            return new GlyphRun(retObjectGlyphRun);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGlyphRun != null ? retObjectGlyphRun.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGlyphRun != null ? retObjectGlyphRun.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

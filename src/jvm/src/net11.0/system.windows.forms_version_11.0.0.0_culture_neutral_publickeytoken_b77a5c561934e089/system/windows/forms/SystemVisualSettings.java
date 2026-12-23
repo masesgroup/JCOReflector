@@ -38,7 +38,6 @@ import org.mases.jcobridge.netreflection.*;
 import java.util.ArrayList;
 
 // Import section
-import system.Single;
 import system.drawing.Color;
 import system.drawing.Size;
 
@@ -233,16 +232,41 @@ public class SystemVisualSettings extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Forms.SystemVisualSettings.TextScaleFactor" target="_top">.NET documentation</a>
      */
-    public Single getTextScaleFactor() throws Throwable {
+    public float getTextScaleFactor() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectTextScaleFactor = null;
         try {
             retObjectTextScaleFactor = classInstance.Get("TextScaleFactor");
-            JCObject val = (JCObject)retObjectTextScaleFactor;
-            return new Single(val);
+            return (float)retObjectTextScaleFactor;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextScaleFactor != null ? retObjectTextScaleFactor.getClass() : "null"), cce);
+            boolean reportTextScaleFactorError = true;
+            java.lang.String retObjectTextScaleFactor_ToString = retObjectTextScaleFactor == null ? "null" : retObjectTextScaleFactor.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectTextScaleFactor != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectTextScaleFactorClass = retObjectTextScaleFactor.getClass();
+                    // java.lang.reflect.Method retObjectTextScaleFactorMethod = retObjectTextScaleFactorClass.getMethod("floatValue");
+                    // return (float)retObjectTextScaleFactorMethod.invoke(retObjectTextScaleFactor);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectTextScaleFactorNumber = java.text.NumberFormat.getInstance().parse(retObjectTextScaleFactor_ToString);
+                    return retObjectTextScaleFactorNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportTextScaleFactorError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectTextScaleFactor != null ? retObjectTextScaleFactor.getClass() : "null", retObjectTextScaleFactor_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportTextScaleFactorError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -261,10 +285,9 @@ public class SystemVisualSettings extends NetObject  {
         java.lang.Object retObjectAccentColor = null;
         try {
             retObjectAccentColor = classInstance.Get("AccentColor");
-            JCObject val = (JCObject)retObjectAccentColor;
-            return new Color(val);
+            return new Color(retObjectAccentColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAccentColor != null ? retObjectAccentColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAccentColor != null ? retObjectAccentColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -283,10 +306,9 @@ public class SystemVisualSettings extends NetObject  {
         java.lang.Object retObjectFocusBorderMetrics = null;
         try {
             retObjectFocusBorderMetrics = classInstance.Get("FocusBorderMetrics");
-            JCObject val = (JCObject)retObjectFocusBorderMetrics;
-            return new Size(val);
+            return new Size(retObjectFocusBorderMetrics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFocusBorderMetrics != null ? retObjectFocusBorderMetrics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFocusBorderMetrics != null ? retObjectFocusBorderMetrics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

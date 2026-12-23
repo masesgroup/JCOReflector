@@ -193,10 +193,9 @@ public class ToolboxService extends NetObject  {
         java.lang.Object retObjectGetToolboxItems = null;
         try {
             retObjectGetToolboxItems = classType.Invoke("GetToolboxItems", a == null ? null : a.getJCOInstance(), newCodeBase);
-            JCObject objGetToolboxItems = (JCObject)retObjectGetToolboxItems;
-            return new ICollectionImplementation(objGetToolboxItems);
+            return new ICollectionImplementation(retObjectGetToolboxItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetToolboxItems != null ? retObjectGetToolboxItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetToolboxItems != null ? retObjectGetToolboxItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -228,10 +227,9 @@ public class ToolboxService extends NetObject  {
         java.lang.Object retObjectGetToolboxItems = null;
         try {
             retObjectGetToolboxItems = classType.Invoke("GetToolboxItems", a == null ? null : a.getJCOInstance(), newCodeBase, throwOnError);
-            JCObject objGetToolboxItems = (JCObject)retObjectGetToolboxItems;
-            return new ICollectionImplementation(objGetToolboxItems);
+            return new ICollectionImplementation(retObjectGetToolboxItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetToolboxItems != null ? retObjectGetToolboxItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetToolboxItems != null ? retObjectGetToolboxItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -273,10 +271,9 @@ public class ToolboxService extends NetObject  {
         java.lang.Object retObjectGetToolboxItems = null;
         try {
             retObjectGetToolboxItems = classType.Invoke("GetToolboxItems", an == null ? null : an.getJCOInstance());
-            JCObject objGetToolboxItems = (JCObject)retObjectGetToolboxItems;
-            return new ICollectionImplementation(objGetToolboxItems);
+            return new ICollectionImplementation(retObjectGetToolboxItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetToolboxItems != null ? retObjectGetToolboxItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetToolboxItems != null ? retObjectGetToolboxItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -326,10 +323,9 @@ public class ToolboxService extends NetObject  {
         java.lang.Object retObjectGetToolboxItems = null;
         try {
             retObjectGetToolboxItems = classType.Invoke("GetToolboxItems", an == null ? null : an.getJCOInstance(), throwOnError);
-            JCObject objGetToolboxItems = (JCObject)retObjectGetToolboxItems;
-            return new ICollectionImplementation(objGetToolboxItems);
+            return new ICollectionImplementation(retObjectGetToolboxItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetToolboxItems != null ? retObjectGetToolboxItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetToolboxItems != null ? retObjectGetToolboxItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -363,10 +359,9 @@ public class ToolboxService extends NetObject  {
         java.lang.Object retObjectGetToolboxItem = null;
         try {
             retObjectGetToolboxItem = classType.Invoke("GetToolboxItem", toolType == null ? null : toolType.getJCOInstance());
-            JCObject objGetToolboxItem = (JCObject)retObjectGetToolboxItem;
-            return new ToolboxItem(objGetToolboxItem);
+            return new ToolboxItem(retObjectGetToolboxItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetToolboxItem != null ? retObjectGetToolboxItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetToolboxItem != null ? retObjectGetToolboxItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -406,10 +401,9 @@ public class ToolboxService extends NetObject  {
         java.lang.Object retObjectGetToolboxItem = null;
         try {
             retObjectGetToolboxItem = classType.Invoke("GetToolboxItem", toolType == null ? null : toolType.getJCOInstance(), nonPublic);
-            JCObject objGetToolboxItem = (JCObject)retObjectGetToolboxItem;
-            return new ToolboxItem(objGetToolboxItem);
+            return new ToolboxItem(retObjectGetToolboxItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetToolboxItem != null ? retObjectGetToolboxItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetToolboxItem != null ? retObjectGetToolboxItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

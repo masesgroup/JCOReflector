@@ -268,10 +268,9 @@ public class DataGridViewCellValidatingEventArgs extends system.componentmodel.C
         java.lang.Object retObjectFormattedValue = null;
         try {
             retObjectFormattedValue = classInstance.Get("FormattedValue");
-            JCObject val = (JCObject)retObjectFormattedValue;
-            return new NetObject(val);
+            return new NetObject(retObjectFormattedValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFormattedValue != null ? retObjectFormattedValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFormattedValue != null ? retObjectFormattedValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

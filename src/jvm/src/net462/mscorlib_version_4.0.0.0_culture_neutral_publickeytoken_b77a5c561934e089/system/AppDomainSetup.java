@@ -562,10 +562,9 @@ public class AppDomainSetup extends NetObject  {
         java.lang.Object retObjectLoaderOptimization = null;
         try {
             retObjectLoaderOptimization = classInstance.Get("LoaderOptimization");
-            JCObject val = (JCObject)retObjectLoaderOptimization;
-            return new LoaderOptimization(val);
+            return new LoaderOptimization(retObjectLoaderOptimization);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoaderOptimization != null ? retObjectLoaderOptimization.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoaderOptimization != null ? retObjectLoaderOptimization.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -601,10 +600,9 @@ public class AppDomainSetup extends NetObject  {
         java.lang.Object retObjectActivationArguments = null;
         try {
             retObjectActivationArguments = classInstance.Get("ActivationArguments");
-            JCObject val = (JCObject)retObjectActivationArguments;
-            return new ActivationArguments(val);
+            return new ActivationArguments(retObjectActivationArguments);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivationArguments != null ? retObjectActivationArguments.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivationArguments != null ? retObjectActivationArguments.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -650,10 +648,9 @@ public class AppDomainSetup extends NetObject  {
         java.lang.Object retObjectApplicationTrust = null;
         try {
             retObjectApplicationTrust = classInstance.Get("ApplicationTrust");
-            JCObject val = (JCObject)retObjectApplicationTrust;
-            return new ApplicationTrust(val);
+            return new ApplicationTrust(retObjectApplicationTrust);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectApplicationTrust != null ? retObjectApplicationTrust.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectApplicationTrust != null ? retObjectApplicationTrust.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

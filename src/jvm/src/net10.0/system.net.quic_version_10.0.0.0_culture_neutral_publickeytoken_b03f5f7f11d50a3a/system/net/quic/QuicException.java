@@ -208,10 +208,9 @@ public class QuicException extends system.io.IOException {
         java.lang.Object retObjectQuicError = null;
         try {
             retObjectQuicError = classInstance.Get("QuicError");
-            JCObject val = (JCObject)retObjectQuicError;
-            return new QuicError(val);
+            return new QuicError(retObjectQuicError);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectQuicError != null ? retObjectQuicError.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectQuicError != null ? retObjectQuicError.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -230,10 +229,9 @@ public class QuicException extends system.io.IOException {
         java.lang.Object retObjectApplicationErrorCode = null;
         try {
             retObjectApplicationErrorCode = classInstance.Get("ApplicationErrorCode");
-            JCObject val = (JCObject)retObjectApplicationErrorCode;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectApplicationErrorCode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectApplicationErrorCode != null ? retObjectApplicationErrorCode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectApplicationErrorCode != null ? retObjectApplicationErrorCode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -252,10 +250,9 @@ public class QuicException extends system.io.IOException {
         java.lang.Object retObjectTransportErrorCode = null;
         try {
             retObjectTransportErrorCode = classInstance.Get("TransportErrorCode");
-            JCObject val = (JCObject)retObjectTransportErrorCode;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectTransportErrorCode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransportErrorCode != null ? retObjectTransportErrorCode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransportErrorCode != null ? retObjectTransportErrorCode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

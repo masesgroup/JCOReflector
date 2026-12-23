@@ -192,10 +192,9 @@ public class Saml2SecurityKeyIdentifierClause extends system.identitymodel.token
         java.lang.Object retObjectAssertion = null;
         try {
             retObjectAssertion = classInstance.Get("Assertion");
-            JCObject val = (JCObject)retObjectAssertion;
-            return new Saml2Assertion(val);
+            return new Saml2Assertion(retObjectAssertion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAssertion != null ? retObjectAssertion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAssertion != null ? retObjectAssertion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

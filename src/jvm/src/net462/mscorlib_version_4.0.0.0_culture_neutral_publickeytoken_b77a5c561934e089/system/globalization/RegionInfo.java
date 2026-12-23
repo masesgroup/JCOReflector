@@ -312,10 +312,9 @@ public class RegionInfo extends NetObject  {
         java.lang.Object retObjectCurrentRegion = null;
         try {
             retObjectCurrentRegion = classType.Get("CurrentRegion");
-            JCObject val = (JCObject)retObjectCurrentRegion;
-            return new RegionInfo(val);
+            return new RegionInfo(retObjectCurrentRegion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentRegion != null ? retObjectCurrentRegion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentRegion != null ? retObjectCurrentRegion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

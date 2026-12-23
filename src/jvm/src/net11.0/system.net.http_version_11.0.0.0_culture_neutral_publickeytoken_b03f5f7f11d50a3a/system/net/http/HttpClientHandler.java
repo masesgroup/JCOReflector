@@ -835,10 +835,9 @@ public class HttpClientHandler extends system.net.http.HttpMessageHandler  {
         java.lang.Object retObjectProperties = null;
         try {
             retObjectProperties = classInstance.Get("Properties");
-            JCObject val = (JCObject)retObjectProperties;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -857,10 +856,9 @@ public class HttpClientHandler extends system.net.http.HttpMessageHandler  {
         java.lang.Object retObjectMeterFactory = null;
         try {
             retObjectMeterFactory = classInstance.Get("MeterFactory");
-            JCObject val = (JCObject)retObjectMeterFactory;
-            return new IMeterFactoryImplementation(val);
+            return new IMeterFactoryImplementation(retObjectMeterFactory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMeterFactory != null ? retObjectMeterFactory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMeterFactory != null ? retObjectMeterFactory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -979,10 +977,9 @@ public class HttpClientHandler extends system.net.http.HttpMessageHandler  {
         java.lang.Object retObjectCookieContainer = null;
         try {
             retObjectCookieContainer = classInstance.Get("CookieContainer");
-            JCObject val = (JCObject)retObjectCookieContainer;
-            return new CookieContainer(val);
+            return new CookieContainer(retObjectCookieContainer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCookieContainer != null ? retObjectCookieContainer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCookieContainer != null ? retObjectCookieContainer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1025,10 +1022,9 @@ public class HttpClientHandler extends system.net.http.HttpMessageHandler  {
         java.lang.Object retObjectAutomaticDecompression = null;
         try {
             retObjectAutomaticDecompression = classInstance.Get("AutomaticDecompression");
-            JCObject val = (JCObject)retObjectAutomaticDecompression;
-            return new DecompressionMethods(val);
+            return new DecompressionMethods(retObjectAutomaticDecompression);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutomaticDecompression != null ? retObjectAutomaticDecompression.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutomaticDecompression != null ? retObjectAutomaticDecompression.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1071,10 +1067,9 @@ public class HttpClientHandler extends system.net.http.HttpMessageHandler  {
         java.lang.Object retObjectClientCertificateOptions = null;
         try {
             retObjectClientCertificateOptions = classInstance.Get("ClientCertificateOptions");
-            JCObject val = (JCObject)retObjectClientCertificateOptions;
-            return new ClientCertificateOption(val);
+            return new ClientCertificateOption(retObjectClientCertificateOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientCertificateOptions != null ? retObjectClientCertificateOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientCertificateOptions != null ? retObjectClientCertificateOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1123,10 +1118,9 @@ public class HttpClientHandler extends system.net.http.HttpMessageHandler  {
         java.lang.Object retObjectCredentials = null;
         try {
             retObjectCredentials = classInstance.Get("Credentials");
-            JCObject val = (JCObject)retObjectCredentials;
-            return new ICredentialsImplementation(val);
+            return new ICredentialsImplementation(retObjectCredentials);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCredentials != null ? retObjectCredentials.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCredentials != null ? retObjectCredentials.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1167,10 +1161,9 @@ public class HttpClientHandler extends system.net.http.HttpMessageHandler  {
         java.lang.Object retObjectDefaultProxyCredentials = null;
         try {
             retObjectDefaultProxyCredentials = classInstance.Get("DefaultProxyCredentials");
-            JCObject val = (JCObject)retObjectDefaultProxyCredentials;
-            return new ICredentialsImplementation(val);
+            return new ICredentialsImplementation(retObjectDefaultProxyCredentials);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultProxyCredentials != null ? retObjectDefaultProxyCredentials.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultProxyCredentials != null ? retObjectDefaultProxyCredentials.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1211,10 +1204,9 @@ public class HttpClientHandler extends system.net.http.HttpMessageHandler  {
         java.lang.Object retObjectProxy = null;
         try {
             retObjectProxy = classInstance.Get("Proxy");
-            JCObject val = (JCObject)retObjectProxy;
-            return new IWebProxyImplementation(val);
+            return new IWebProxyImplementation(retObjectProxy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProxy != null ? retObjectProxy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProxy != null ? retObjectProxy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1255,10 +1247,9 @@ public class HttpClientHandler extends system.net.http.HttpMessageHandler  {
         java.lang.Object retObjectSslProtocols = null;
         try {
             retObjectSslProtocols = classInstance.Get("SslProtocols");
-            JCObject val = (JCObject)retObjectSslProtocols;
-            return new SslProtocols(val);
+            return new SslProtocols(retObjectSslProtocols);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSslProtocols != null ? retObjectSslProtocols.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSslProtocols != null ? retObjectSslProtocols.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1307,10 +1298,9 @@ public class HttpClientHandler extends system.net.http.HttpMessageHandler  {
         java.lang.Object retObjectClientCertificates = null;
         try {
             retObjectClientCertificates = classInstance.Get("ClientCertificates");
-            JCObject val = (JCObject)retObjectClientCertificates;
-            return new X509CertificateCollection(val);
+            return new X509CertificateCollection(retObjectClientCertificates);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientCertificates != null ? retObjectClientCertificates.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientCertificates != null ? retObjectClientCertificates.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -364,10 +364,9 @@ public class PropertyDescriptorCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectFind = null;
         try {
             retObjectFind = classInstance.Invoke("Find", name, ignoreCase);
-            JCObject objFind = (JCObject)retObjectFind;
-            return new PropertyDescriptor(objFind);
+            return new PropertyDescriptor(retObjectFind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -387,10 +386,9 @@ public class PropertyDescriptorCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectSort = null;
         try {
             retObjectSort = classInstance.Invoke("Sort");
-            JCObject objSort = (JCObject)retObjectSort;
-            return new PropertyDescriptorCollection(objSort);
+            return new PropertyDescriptorCollection(retObjectSort);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSort != null ? retObjectSort.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSort != null ? retObjectSort.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -411,10 +409,9 @@ public class PropertyDescriptorCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectSort = null;
         try {
             retObjectSort = classInstance.Invoke("Sort", comparer == null ? null : comparer.getJCOInstance());
-            JCObject objSort = (JCObject)retObjectSort;
-            return new PropertyDescriptorCollection(objSort);
+            return new PropertyDescriptorCollection(retObjectSort);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSort != null ? retObjectSort.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSort != null ? retObjectSort.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -436,10 +433,9 @@ public class PropertyDescriptorCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectSort = null;
         try {
             retObjectSort = classInstance.Invoke("Sort", names, comparer == null ? null : comparer.getJCOInstance());
-            JCObject objSort = (JCObject)retObjectSort;
-            return new PropertyDescriptorCollection(objSort);
+            return new PropertyDescriptorCollection(retObjectSort);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSort != null ? retObjectSort.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSort != null ? retObjectSort.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -461,10 +457,9 @@ public class PropertyDescriptorCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectSort = null;
         try {
             retObjectSort = classInstance.Invoke("Sort", dupParam0.getJCRefOut(), dupParam1 == null ? null : dupParam1.getJCOInstance());
-            JCObject objSort = (JCObject)retObjectSort;
-            return new PropertyDescriptorCollection(objSort);
+            return new PropertyDescriptorCollection(retObjectSort);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSort != null ? retObjectSort.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSort != null ? retObjectSort.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -485,10 +480,9 @@ public class PropertyDescriptorCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectSort = null;
         try {
             retObjectSort = classInstance.Invoke("Sort", (java.lang.Object)names);
-            JCObject objSort = (JCObject)retObjectSort;
-            return new PropertyDescriptorCollection(objSort);
+            return new PropertyDescriptorCollection(retObjectSort);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSort != null ? retObjectSort.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSort != null ? retObjectSort.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -509,10 +503,9 @@ public class PropertyDescriptorCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectSort = null;
         try {
             retObjectSort = classInstance.Invoke("Sort", (java.lang.Object)dupParam0.getJCRefOut());
-            JCObject objSort = (JCObject)retObjectSort;
-            return new PropertyDescriptorCollection(objSort);
+            return new PropertyDescriptorCollection(retObjectSort);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSort != null ? retObjectSort.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSort != null ? retObjectSort.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

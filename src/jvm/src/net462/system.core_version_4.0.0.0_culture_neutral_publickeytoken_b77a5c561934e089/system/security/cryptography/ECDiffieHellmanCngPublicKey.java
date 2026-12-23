@@ -186,10 +186,9 @@ public class ECDiffieHellmanCngPublicKey extends system.security.cryptography.EC
         java.lang.Object retObjectImport = null;
         try {
             retObjectImport = classInstance.Invoke("Import");
-            JCObject objImport = (JCObject)retObjectImport;
-            return new CngKey(objImport);
+            return new CngKey(retObjectImport);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImport != null ? retObjectImport.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImport != null ? retObjectImport.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -231,10 +230,9 @@ public class ECDiffieHellmanCngPublicKey extends system.security.cryptography.EC
         java.lang.Object retObjectFromXmlString = null;
         try {
             retObjectFromXmlString = classType.Invoke("FromXmlString", xml);
-            JCObject objFromXmlString = (JCObject)retObjectFromXmlString;
-            return new ECDiffieHellmanCngPublicKey(objFromXmlString);
+            return new ECDiffieHellmanCngPublicKey(retObjectFromXmlString);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromXmlString != null ? retObjectFromXmlString.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromXmlString != null ? retObjectFromXmlString.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -267,10 +265,9 @@ public class ECDiffieHellmanCngPublicKey extends system.security.cryptography.EC
         java.lang.Object retObjectFromByteArray = null;
         try {
             retObjectFromByteArray = classType.Invoke("FromByteArray", publicKeyBlob, format == null ? null : format.getJCOInstance());
-            JCObject objFromByteArray = (JCObject)retObjectFromByteArray;
-            return new ECDiffieHellmanPublicKey(objFromByteArray);
+            return new ECDiffieHellmanPublicKey(retObjectFromByteArray);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromByteArray != null ? retObjectFromByteArray.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromByteArray != null ? retObjectFromByteArray.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -303,10 +300,9 @@ public class ECDiffieHellmanCngPublicKey extends system.security.cryptography.EC
         java.lang.Object retObjectFromByteArray = null;
         try {
             retObjectFromByteArray = classType.Invoke("FromByteArray", dupParam0.getJCRefOut(), dupParam1 == null ? null : dupParam1.getJCOInstance());
-            JCObject objFromByteArray = (JCObject)retObjectFromByteArray;
-            return new ECDiffieHellmanPublicKey(objFromByteArray);
+            return new ECDiffieHellmanPublicKey(retObjectFromByteArray);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromByteArray != null ? retObjectFromByteArray.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromByteArray != null ? retObjectFromByteArray.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -341,10 +337,9 @@ public class ECDiffieHellmanCngPublicKey extends system.security.cryptography.EC
         java.lang.Object retObjectExportExplicitParameters = null;
         try {
             retObjectExportExplicitParameters = classInstance.Invoke("ExportExplicitParameters");
-            JCObject objExportExplicitParameters = (JCObject)retObjectExportExplicitParameters;
-            return new ECParameters(objExportExplicitParameters);
+            return new ECParameters(retObjectExportExplicitParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExportExplicitParameters != null ? retObjectExportExplicitParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExportExplicitParameters != null ? retObjectExportExplicitParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -379,10 +374,9 @@ public class ECDiffieHellmanCngPublicKey extends system.security.cryptography.EC
         java.lang.Object retObjectExportParameters = null;
         try {
             retObjectExportParameters = classInstance.Invoke("ExportParameters");
-            JCObject objExportParameters = (JCObject)retObjectExportParameters;
-            return new ECParameters(objExportParameters);
+            return new ECParameters(retObjectExportParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExportParameters != null ? retObjectExportParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExportParameters != null ? retObjectExportParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -443,10 +437,9 @@ public class ECDiffieHellmanCngPublicKey extends system.security.cryptography.EC
         java.lang.Object retObjectBlobFormat = null;
         try {
             retObjectBlobFormat = classInstance.Get("BlobFormat");
-            JCObject val = (JCObject)retObjectBlobFormat;
-            return new CngKeyBlobFormat(val);
+            return new CngKeyBlobFormat(retObjectBlobFormat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBlobFormat != null ? retObjectBlobFormat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBlobFormat != null ? retObjectBlobFormat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

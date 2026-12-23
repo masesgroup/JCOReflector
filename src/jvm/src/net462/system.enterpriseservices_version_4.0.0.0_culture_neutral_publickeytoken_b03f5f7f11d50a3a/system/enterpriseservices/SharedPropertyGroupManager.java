@@ -188,10 +188,9 @@ public class SharedPropertyGroupManager extends NetObjectEnumerable  {
         java.lang.Object retObjectCreatePropertyGroup = null;
         try {
             retObjectCreatePropertyGroup = classInstance.Invoke("CreatePropertyGroup", name, dwIsoMode.getJCRefOut(), dwRelMode.getJCRefOut(), fExist.getJCRefOut());
-            JCObject objCreatePropertyGroup = (JCObject)retObjectCreatePropertyGroup;
-            return new SharedPropertyGroup(objCreatePropertyGroup);
+            return new SharedPropertyGroup(retObjectCreatePropertyGroup);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreatePropertyGroup != null ? retObjectCreatePropertyGroup.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreatePropertyGroup != null ? retObjectCreatePropertyGroup.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -211,10 +210,9 @@ public class SharedPropertyGroupManager extends NetObjectEnumerable  {
         java.lang.Object retObjectGroup = null;
         try {
             retObjectGroup = classInstance.Invoke("Group", name);
-            JCObject objGroup = (JCObject)retObjectGroup;
-            return new SharedPropertyGroup(objGroup);
+            return new SharedPropertyGroup(retObjectGroup);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGroup != null ? retObjectGroup.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroup != null ? retObjectGroup.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

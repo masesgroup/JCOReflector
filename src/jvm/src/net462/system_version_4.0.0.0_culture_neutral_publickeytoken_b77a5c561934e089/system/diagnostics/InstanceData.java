@@ -239,10 +239,9 @@ public class InstanceData extends NetObject  {
         java.lang.Object retObjectSample = null;
         try {
             retObjectSample = classInstance.Get("Sample");
-            JCObject val = (JCObject)retObjectSample;
-            return new CounterSample(val);
+            return new CounterSample(retObjectSample);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSample != null ? retObjectSample.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSample != null ? retObjectSample.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

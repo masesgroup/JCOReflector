@@ -190,10 +190,9 @@ public class TrackingQueryElement extends system.servicemodel.activities.trackin
         java.lang.Object retObjectAnnotations = null;
         try {
             retObjectAnnotations = classInstance.Get("Annotations");
-            JCObject val = (JCObject)retObjectAnnotations;
-            return new AnnotationElementCollection(val);
+            return new AnnotationElementCollection(retObjectAnnotations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAnnotations != null ? retObjectAnnotations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAnnotations != null ? retObjectAnnotations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -174,10 +174,9 @@ public class TaskScheduler extends NetObject  {
         java.lang.Object retObjectFromCurrentSynchronizationContext = null;
         try {
             retObjectFromCurrentSynchronizationContext = classType.Invoke("FromCurrentSynchronizationContext");
-            JCObject objFromCurrentSynchronizationContext = (JCObject)retObjectFromCurrentSynchronizationContext;
-            return new TaskScheduler(objFromCurrentSynchronizationContext);
+            return new TaskScheduler(retObjectFromCurrentSynchronizationContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromCurrentSynchronizationContext != null ? retObjectFromCurrentSynchronizationContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromCurrentSynchronizationContext != null ? retObjectFromCurrentSynchronizationContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -294,10 +293,9 @@ public class TaskScheduler extends NetObject  {
         java.lang.Object retObjectCurrent = null;
         try {
             retObjectCurrent = classType.Get("Current");
-            JCObject val = (JCObject)retObjectCurrent;
-            return new TaskScheduler(val);
+            return new TaskScheduler(retObjectCurrent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrent != null ? retObjectCurrent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrent != null ? retObjectCurrent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -316,10 +314,9 @@ public class TaskScheduler extends NetObject  {
         java.lang.Object retObjectDefault = null;
         try {
             retObjectDefault = classType.Get("Default");
-            JCObject val = (JCObject)retObjectDefault;
-            return new TaskScheduler(val);
+            return new TaskScheduler(retObjectDefault);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

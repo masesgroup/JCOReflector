@@ -177,10 +177,9 @@ public class WorkflowApplicationCompletedEventArgs extends system.activities.Wor
         java.lang.Object retObjectCompletionState = null;
         try {
             retObjectCompletionState = classInstance.Get("CompletionState");
-            JCObject val = (JCObject)retObjectCompletionState;
-            return new ActivityInstanceState(val);
+            return new ActivityInstanceState(retObjectCompletionState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompletionState != null ? retObjectCompletionState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompletionState != null ? retObjectCompletionState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -199,10 +198,9 @@ public class WorkflowApplicationCompletedEventArgs extends system.activities.Wor
         java.lang.Object retObjectOutputs = null;
         try {
             retObjectOutputs = classInstance.Get("Outputs");
-            JCObject val = (JCObject)retObjectOutputs;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectOutputs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutputs != null ? retObjectOutputs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutputs != null ? retObjectOutputs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -221,10 +219,9 @@ public class WorkflowApplicationCompletedEventArgs extends system.activities.Wor
         java.lang.Object retObjectTerminationException = null;
         try {
             retObjectTerminationException = classInstance.Get("TerminationException");
-            JCObject val = (JCObject)retObjectTerminationException;
-            return new NetException(val);
+            return new NetException(retObjectTerminationException);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTerminationException != null ? retObjectTerminationException.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTerminationException != null ? retObjectTerminationException.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

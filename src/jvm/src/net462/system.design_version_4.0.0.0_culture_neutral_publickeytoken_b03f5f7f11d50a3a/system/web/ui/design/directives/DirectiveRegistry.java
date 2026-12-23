@@ -184,10 +184,9 @@ public class DirectiveRegistry extends NetObject  {
         java.lang.Object retObjectGetDirectives = null;
         try {
             retObjectGetDirectives = classType.Invoke("GetDirectives", frameworkVersion == null ? null : frameworkVersion.getJCOInstance(), extension);
-            JCObject objGetDirectives = (JCObject)retObjectGetDirectives;
-            return new ReadOnlyCollection_1(objGetDirectives);
+            return new ReadOnlyCollection_1(retObjectGetDirectives);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDirectives != null ? retObjectGetDirectives.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDirectives != null ? retObjectGetDirectives.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

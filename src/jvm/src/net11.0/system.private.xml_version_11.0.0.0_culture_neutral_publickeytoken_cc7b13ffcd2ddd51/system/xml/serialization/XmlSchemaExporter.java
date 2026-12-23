@@ -292,10 +292,9 @@ public class XmlSchemaExporter extends NetObject  {
         java.lang.Object retObjectExportTypeMapping = null;
         try {
             retObjectExportTypeMapping = classInstance.Invoke("ExportTypeMapping", xmlMembersMapping == null ? null : xmlMembersMapping.getJCOInstance());
-            JCObject objExportTypeMapping = (JCObject)retObjectExportTypeMapping;
-            return new XmlQualifiedName(objExportTypeMapping);
+            return new XmlQualifiedName(retObjectExportTypeMapping);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExportTypeMapping != null ? retObjectExportTypeMapping.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExportTypeMapping != null ? retObjectExportTypeMapping.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

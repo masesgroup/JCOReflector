@@ -570,10 +570,9 @@ public class Pkcs12LoaderLimits extends NetObject  {
         java.lang.Object retObjectIndividualKdfIterationLimit = null;
         try {
             retObjectIndividualKdfIterationLimit = classInstance.Get("IndividualKdfIterationLimit");
-            JCObject val = (JCObject)retObjectIndividualKdfIterationLimit;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectIndividualKdfIterationLimit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIndividualKdfIterationLimit != null ? retObjectIndividualKdfIterationLimit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIndividualKdfIterationLimit != null ? retObjectIndividualKdfIterationLimit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -616,10 +615,9 @@ public class Pkcs12LoaderLimits extends NetObject  {
         java.lang.Object retObjectMacIterationLimit = null;
         try {
             retObjectMacIterationLimit = classInstance.Get("MacIterationLimit");
-            JCObject val = (JCObject)retObjectMacIterationLimit;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectMacIterationLimit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMacIterationLimit != null ? retObjectMacIterationLimit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMacIterationLimit != null ? retObjectMacIterationLimit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -662,10 +660,9 @@ public class Pkcs12LoaderLimits extends NetObject  {
         java.lang.Object retObjectMaxCertificates = null;
         try {
             retObjectMaxCertificates = classInstance.Get("MaxCertificates");
-            JCObject val = (JCObject)retObjectMaxCertificates;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectMaxCertificates);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaxCertificates != null ? retObjectMaxCertificates.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaxCertificates != null ? retObjectMaxCertificates.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -708,10 +705,9 @@ public class Pkcs12LoaderLimits extends NetObject  {
         java.lang.Object retObjectMaxKeys = null;
         try {
             retObjectMaxKeys = classInstance.Get("MaxKeys");
-            JCObject val = (JCObject)retObjectMaxKeys;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectMaxKeys);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaxKeys != null ? retObjectMaxKeys.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaxKeys != null ? retObjectMaxKeys.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -754,10 +750,9 @@ public class Pkcs12LoaderLimits extends NetObject  {
         java.lang.Object retObjectTotalKdfIterationLimit = null;
         try {
             retObjectTotalKdfIterationLimit = classInstance.Get("TotalKdfIterationLimit");
-            JCObject val = (JCObject)retObjectTotalKdfIterationLimit;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectTotalKdfIterationLimit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTotalKdfIterationLimit != null ? retObjectTotalKdfIterationLimit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTotalKdfIterationLimit != null ? retObjectTotalKdfIterationLimit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -800,10 +795,9 @@ public class Pkcs12LoaderLimits extends NetObject  {
         java.lang.Object retObjectDangerousNoLimits = null;
         try {
             retObjectDangerousNoLimits = classType.Get("DangerousNoLimits");
-            JCObject val = (JCObject)retObjectDangerousNoLimits;
-            return new Pkcs12LoaderLimits(val);
+            return new Pkcs12LoaderLimits(retObjectDangerousNoLimits);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDangerousNoLimits != null ? retObjectDangerousNoLimits.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDangerousNoLimits != null ? retObjectDangerousNoLimits.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -822,10 +816,9 @@ public class Pkcs12LoaderLimits extends NetObject  {
         java.lang.Object retObjectDefaults = null;
         try {
             retObjectDefaults = classType.Get("Defaults");
-            JCObject val = (JCObject)retObjectDefaults;
-            return new Pkcs12LoaderLimits(val);
+            return new Pkcs12LoaderLimits(retObjectDefaults);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaults != null ? retObjectDefaults.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaults != null ? retObjectDefaults.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -189,10 +189,9 @@ public class ConfigurationManager extends NetObject  {
         java.lang.Object retObjectOpenExeConfiguration = null;
         try {
             retObjectOpenExeConfiguration = classType.Invoke("OpenExeConfiguration", userLevel == null ? null : userLevel.getJCOInstance());
-            JCObject objOpenExeConfiguration = (JCObject)retObjectOpenExeConfiguration;
-            return new Configuration(objOpenExeConfiguration);
+            return new Configuration(retObjectOpenExeConfiguration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenExeConfiguration != null ? retObjectOpenExeConfiguration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenExeConfiguration != null ? retObjectOpenExeConfiguration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -227,10 +226,9 @@ public class ConfigurationManager extends NetObject  {
         java.lang.Object retObjectOpenExeConfiguration = null;
         try {
             retObjectOpenExeConfiguration = classType.Invoke("OpenExeConfiguration", exePath);
-            JCObject objOpenExeConfiguration = (JCObject)retObjectOpenExeConfiguration;
-            return new Configuration(objOpenExeConfiguration);
+            return new Configuration(retObjectOpenExeConfiguration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenExeConfiguration != null ? retObjectOpenExeConfiguration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenExeConfiguration != null ? retObjectOpenExeConfiguration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -264,10 +262,9 @@ public class ConfigurationManager extends NetObject  {
         java.lang.Object retObjectOpenMachineConfiguration = null;
         try {
             retObjectOpenMachineConfiguration = classType.Invoke("OpenMachineConfiguration");
-            JCObject objOpenMachineConfiguration = (JCObject)retObjectOpenMachineConfiguration;
-            return new Configuration(objOpenMachineConfiguration);
+            return new Configuration(retObjectOpenMachineConfiguration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenMachineConfiguration != null ? retObjectOpenMachineConfiguration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenMachineConfiguration != null ? retObjectOpenMachineConfiguration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -303,10 +300,9 @@ public class ConfigurationManager extends NetObject  {
         java.lang.Object retObjectOpenMappedExeConfiguration = null;
         try {
             retObjectOpenMappedExeConfiguration = classType.Invoke("OpenMappedExeConfiguration", fileMap == null ? null : fileMap.getJCOInstance(), userLevel == null ? null : userLevel.getJCOInstance());
-            JCObject objOpenMappedExeConfiguration = (JCObject)retObjectOpenMappedExeConfiguration;
-            return new Configuration(objOpenMappedExeConfiguration);
+            return new Configuration(retObjectOpenMappedExeConfiguration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenMappedExeConfiguration != null ? retObjectOpenMappedExeConfiguration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenMappedExeConfiguration != null ? retObjectOpenMappedExeConfiguration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -343,10 +339,9 @@ public class ConfigurationManager extends NetObject  {
         java.lang.Object retObjectOpenMappedExeConfiguration = null;
         try {
             retObjectOpenMappedExeConfiguration = classType.Invoke("OpenMappedExeConfiguration", fileMap == null ? null : fileMap.getJCOInstance(), userLevel == null ? null : userLevel.getJCOInstance(), preLoad);
-            JCObject objOpenMappedExeConfiguration = (JCObject)retObjectOpenMappedExeConfiguration;
-            return new Configuration(objOpenMappedExeConfiguration);
+            return new Configuration(retObjectOpenMappedExeConfiguration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenMappedExeConfiguration != null ? retObjectOpenMappedExeConfiguration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenMappedExeConfiguration != null ? retObjectOpenMappedExeConfiguration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -381,10 +376,9 @@ public class ConfigurationManager extends NetObject  {
         java.lang.Object retObjectOpenMappedMachineConfiguration = null;
         try {
             retObjectOpenMappedMachineConfiguration = classType.Invoke("OpenMappedMachineConfiguration", fileMap == null ? null : fileMap.getJCOInstance());
-            JCObject objOpenMappedMachineConfiguration = (JCObject)retObjectOpenMappedMachineConfiguration;
-            return new Configuration(objOpenMappedMachineConfiguration);
+            return new Configuration(retObjectOpenMappedMachineConfiguration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenMappedMachineConfiguration != null ? retObjectOpenMappedMachineConfiguration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenMappedMachineConfiguration != null ? retObjectOpenMappedMachineConfiguration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -410,10 +404,9 @@ public class ConfigurationManager extends NetObject  {
         java.lang.Object retObjectGetSection = null;
         try {
             retObjectGetSection = classType.Invoke("GetSection", sectionName);
-            JCObject objGetSection = (JCObject)retObjectGetSection;
-            return new NetObject(objGetSection);
+            return new NetObject(retObjectGetSection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSection != null ? retObjectGetSection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSection != null ? retObjectGetSection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -465,10 +458,9 @@ public class ConfigurationManager extends NetObject  {
         java.lang.Object retObjectAppSettings = null;
         try {
             retObjectAppSettings = classType.Get("AppSettings");
-            JCObject val = (JCObject)retObjectAppSettings;
-            return new NameValueCollection(val);
+            return new NameValueCollection(retObjectAppSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAppSettings != null ? retObjectAppSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAppSettings != null ? retObjectAppSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -501,10 +493,9 @@ public class ConfigurationManager extends NetObject  {
         java.lang.Object retObjectConnectionStrings = null;
         try {
             retObjectConnectionStrings = classType.Get("ConnectionStrings");
-            JCObject val = (JCObject)retObjectConnectionStrings;
-            return new ConnectionStringSettingsCollection(val);
+            return new ConnectionStringSettingsCollection(retObjectConnectionStrings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnectionStrings != null ? retObjectConnectionStrings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnectionStrings != null ? retObjectConnectionStrings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

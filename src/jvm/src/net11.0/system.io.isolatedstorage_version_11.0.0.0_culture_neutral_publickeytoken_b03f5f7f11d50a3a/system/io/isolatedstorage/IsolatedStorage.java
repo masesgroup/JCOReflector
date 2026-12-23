@@ -377,10 +377,9 @@ public class IsolatedStorage extends system.MarshalByRefObject  {
         java.lang.Object retObjectScope = null;
         try {
             retObjectScope = classInstance.Get("Scope");
-            JCObject val = (JCObject)retObjectScope;
-            return new IsolatedStorageScope(val);
+            return new IsolatedStorageScope(retObjectScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScope != null ? retObjectScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScope != null ? retObjectScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -424,10 +423,9 @@ public class IsolatedStorage extends system.MarshalByRefObject  {
         java.lang.Object retObjectApplicationIdentity = null;
         try {
             retObjectApplicationIdentity = classInstance.Get("ApplicationIdentity");
-            JCObject val = (JCObject)retObjectApplicationIdentity;
-            return new NetObject(val);
+            return new NetObject(retObjectApplicationIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectApplicationIdentity != null ? retObjectApplicationIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectApplicationIdentity != null ? retObjectApplicationIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -454,10 +452,9 @@ public class IsolatedStorage extends system.MarshalByRefObject  {
         java.lang.Object retObjectAssemblyIdentity = null;
         try {
             retObjectAssemblyIdentity = classInstance.Get("AssemblyIdentity");
-            JCObject val = (JCObject)retObjectAssemblyIdentity;
-            return new NetObject(val);
+            return new NetObject(retObjectAssemblyIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAssemblyIdentity != null ? retObjectAssemblyIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAssemblyIdentity != null ? retObjectAssemblyIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -484,10 +481,9 @@ public class IsolatedStorage extends system.MarshalByRefObject  {
         java.lang.Object retObjectDomainIdentity = null;
         try {
             retObjectDomainIdentity = classInstance.Get("DomainIdentity");
-            JCObject val = (JCObject)retObjectDomainIdentity;
-            return new NetObject(val);
+            return new NetObject(retObjectDomainIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDomainIdentity != null ? retObjectDomainIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDomainIdentity != null ? retObjectDomainIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -514,10 +510,9 @@ public class IsolatedStorage extends system.MarshalByRefObject  {
         java.lang.Object retObjectCurrentSize = null;
         try {
             retObjectCurrentSize = classInstance.Get("CurrentSize");
-            JCObject val = (JCObject)retObjectCurrentSize;
-            return new UInt64(val);
+            return new UInt64(retObjectCurrentSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentSize != null ? retObjectCurrentSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentSize != null ? retObjectCurrentSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -544,10 +539,9 @@ public class IsolatedStorage extends system.MarshalByRefObject  {
         java.lang.Object retObjectMaximumSize = null;
         try {
             retObjectMaximumSize = classInstance.Get("MaximumSize");
-            JCObject val = (JCObject)retObjectMaximumSize;
-            return new UInt64(val);
+            return new UInt64(retObjectMaximumSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaximumSize != null ? retObjectMaximumSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaximumSize != null ? retObjectMaximumSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

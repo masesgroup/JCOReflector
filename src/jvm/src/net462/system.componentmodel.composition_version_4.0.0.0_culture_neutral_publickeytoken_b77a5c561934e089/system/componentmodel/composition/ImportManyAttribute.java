@@ -278,10 +278,9 @@ public class ImportManyAttribute extends system.Attribute  {
         java.lang.Object retObjectRequiredCreationPolicy = null;
         try {
             retObjectRequiredCreationPolicy = classInstance.Get("RequiredCreationPolicy");
-            JCObject val = (JCObject)retObjectRequiredCreationPolicy;
-            return new CreationPolicy(val);
+            return new CreationPolicy(retObjectRequiredCreationPolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRequiredCreationPolicy != null ? retObjectRequiredCreationPolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRequiredCreationPolicy != null ? retObjectRequiredCreationPolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -317,10 +316,9 @@ public class ImportManyAttribute extends system.Attribute  {
         java.lang.Object retObjectSource = null;
         try {
             retObjectSource = classInstance.Get("Source");
-            JCObject val = (JCObject)retObjectSource;
-            return new ImportSource(val);
+            return new ImportSource(retObjectSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSource != null ? retObjectSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSource != null ? retObjectSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -394,10 +392,9 @@ public class ImportManyAttribute extends system.Attribute  {
         java.lang.Object retObjectContractType = null;
         try {
             retObjectContractType = classInstance.Get("ContractType");
-            JCObject val = (JCObject)retObjectContractType;
-            return new NetType(val);
+            return new NetType(retObjectContractType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContractType != null ? retObjectContractType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContractType != null ? retObjectContractType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

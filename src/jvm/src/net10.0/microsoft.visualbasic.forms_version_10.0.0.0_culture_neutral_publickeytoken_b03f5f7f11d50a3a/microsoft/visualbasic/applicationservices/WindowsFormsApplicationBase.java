@@ -468,10 +468,9 @@ public class WindowsFormsApplicationBase extends microsoft.visualbasic.applicati
         java.lang.Object retObjectApplicationContext = null;
         try {
             retObjectApplicationContext = classInstance.Get("ApplicationContext");
-            JCObject val = (JCObject)retObjectApplicationContext;
-            return new ApplicationContext(val);
+            return new ApplicationContext(retObjectApplicationContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectApplicationContext != null ? retObjectApplicationContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectApplicationContext != null ? retObjectApplicationContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -490,10 +489,9 @@ public class WindowsFormsApplicationBase extends microsoft.visualbasic.applicati
         java.lang.Object retObjectSplashScreen = null;
         try {
             retObjectSplashScreen = classInstance.Get("SplashScreen");
-            JCObject val = (JCObject)retObjectSplashScreen;
-            return new Form(val);
+            return new Form(retObjectSplashScreen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSplashScreen != null ? retObjectSplashScreen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSplashScreen != null ? retObjectSplashScreen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -537,10 +535,9 @@ public class WindowsFormsApplicationBase extends microsoft.visualbasic.applicati
         java.lang.Object retObjectOpenForms = null;
         try {
             retObjectOpenForms = classInstance.Get("OpenForms");
-            JCObject val = (JCObject)retObjectOpenForms;
-            return new FormCollection(val);
+            return new FormCollection(retObjectOpenForms);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenForms != null ? retObjectOpenForms.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenForms != null ? retObjectOpenForms.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -180,10 +180,9 @@ public class BuffersExtensions extends NetObject  {
         java.lang.Object retObjectPositionOf = null;
         try {
             retObjectPositionOf = classType.Invoke("PositionOf", source.getJCRefOut(), value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
-            JCObject objPositionOf = (JCObject)retObjectPositionOf;
-            return new Nullable_1(objPositionOf);
+            return new Nullable_1(retObjectPositionOf);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPositionOf != null ? retObjectPositionOf.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPositionOf != null ? retObjectPositionOf.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

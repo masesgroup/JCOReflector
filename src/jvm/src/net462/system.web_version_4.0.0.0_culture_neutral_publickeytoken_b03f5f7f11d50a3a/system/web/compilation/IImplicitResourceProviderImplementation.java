@@ -161,10 +161,9 @@ public class IImplicitResourceProviderImplementation extends NetObject implement
         java.lang.Object retObjectGetImplicitResourceKeys = null;
         try {
             retObjectGetImplicitResourceKeys = classInstance.Invoke("GetImplicitResourceKeys", keyPrefix);
-            JCObject objGetImplicitResourceKeys = (JCObject)retObjectGetImplicitResourceKeys;
-            return new ICollectionImplementation(objGetImplicitResourceKeys);
+            return new ICollectionImplementation(retObjectGetImplicitResourceKeys);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetImplicitResourceKeys != null ? retObjectGetImplicitResourceKeys.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetImplicitResourceKeys != null ? retObjectGetImplicitResourceKeys.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -185,10 +184,9 @@ public class IImplicitResourceProviderImplementation extends NetObject implement
         java.lang.Object retObjectGetObject = null;
         try {
             retObjectGetObject = classInstance.Invoke("GetObject", key == null ? null : key.getJCOInstance(), culture == null ? null : culture.getJCOInstance());
-            JCObject objGetObject = (JCObject)retObjectGetObject;
-            return new NetObject(objGetObject);
+            return new NetObject(retObjectGetObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetObject != null ? retObjectGetObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetObject != null ? retObjectGetObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -175,10 +175,9 @@ public class NavigationCommands extends NetObject  {
         java.lang.Object retObjectBrowseBack = null;
         try {
             retObjectBrowseBack = classType.Get("BrowseBack");
-            JCObject val = (JCObject)retObjectBrowseBack;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectBrowseBack);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBrowseBack != null ? retObjectBrowseBack.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBrowseBack != null ? retObjectBrowseBack.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -200,10 +199,9 @@ public class NavigationCommands extends NetObject  {
         java.lang.Object retObjectBrowseForward = null;
         try {
             retObjectBrowseForward = classType.Get("BrowseForward");
-            JCObject val = (JCObject)retObjectBrowseForward;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectBrowseForward);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBrowseForward != null ? retObjectBrowseForward.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBrowseForward != null ? retObjectBrowseForward.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -225,10 +223,9 @@ public class NavigationCommands extends NetObject  {
         java.lang.Object retObjectBrowseHome = null;
         try {
             retObjectBrowseHome = classType.Get("BrowseHome");
-            JCObject val = (JCObject)retObjectBrowseHome;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectBrowseHome);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBrowseHome != null ? retObjectBrowseHome.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBrowseHome != null ? retObjectBrowseHome.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -250,10 +247,9 @@ public class NavigationCommands extends NetObject  {
         java.lang.Object retObjectBrowseStop = null;
         try {
             retObjectBrowseStop = classType.Get("BrowseStop");
-            JCObject val = (JCObject)retObjectBrowseStop;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectBrowseStop);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBrowseStop != null ? retObjectBrowseStop.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBrowseStop != null ? retObjectBrowseStop.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -275,10 +271,9 @@ public class NavigationCommands extends NetObject  {
         java.lang.Object retObjectDecreaseZoom = null;
         try {
             retObjectDecreaseZoom = classType.Get("DecreaseZoom");
-            JCObject val = (JCObject)retObjectDecreaseZoom;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectDecreaseZoom);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDecreaseZoom != null ? retObjectDecreaseZoom.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDecreaseZoom != null ? retObjectDecreaseZoom.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -300,10 +295,9 @@ public class NavigationCommands extends NetObject  {
         java.lang.Object retObjectFavorites = null;
         try {
             retObjectFavorites = classType.Get("Favorites");
-            JCObject val = (JCObject)retObjectFavorites;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectFavorites);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFavorites != null ? retObjectFavorites.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFavorites != null ? retObjectFavorites.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -325,10 +319,9 @@ public class NavigationCommands extends NetObject  {
         java.lang.Object retObjectFirstPage = null;
         try {
             retObjectFirstPage = classType.Get("FirstPage");
-            JCObject val = (JCObject)retObjectFirstPage;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectFirstPage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFirstPage != null ? retObjectFirstPage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFirstPage != null ? retObjectFirstPage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -350,10 +343,9 @@ public class NavigationCommands extends NetObject  {
         java.lang.Object retObjectGoToPage = null;
         try {
             retObjectGoToPage = classType.Get("GoToPage");
-            JCObject val = (JCObject)retObjectGoToPage;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectGoToPage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGoToPage != null ? retObjectGoToPage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGoToPage != null ? retObjectGoToPage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -375,10 +367,9 @@ public class NavigationCommands extends NetObject  {
         java.lang.Object retObjectIncreaseZoom = null;
         try {
             retObjectIncreaseZoom = classType.Get("IncreaseZoom");
-            JCObject val = (JCObject)retObjectIncreaseZoom;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectIncreaseZoom);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIncreaseZoom != null ? retObjectIncreaseZoom.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIncreaseZoom != null ? retObjectIncreaseZoom.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -400,10 +391,9 @@ public class NavigationCommands extends NetObject  {
         java.lang.Object retObjectLastPage = null;
         try {
             retObjectLastPage = classType.Get("LastPage");
-            JCObject val = (JCObject)retObjectLastPage;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectLastPage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLastPage != null ? retObjectLastPage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLastPage != null ? retObjectLastPage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -425,10 +415,9 @@ public class NavigationCommands extends NetObject  {
         java.lang.Object retObjectNavigateJournal = null;
         try {
             retObjectNavigateJournal = classType.Get("NavigateJournal");
-            JCObject val = (JCObject)retObjectNavigateJournal;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectNavigateJournal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNavigateJournal != null ? retObjectNavigateJournal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNavigateJournal != null ? retObjectNavigateJournal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -450,10 +439,9 @@ public class NavigationCommands extends NetObject  {
         java.lang.Object retObjectNextPage = null;
         try {
             retObjectNextPage = classType.Get("NextPage");
-            JCObject val = (JCObject)retObjectNextPage;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectNextPage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNextPage != null ? retObjectNextPage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNextPage != null ? retObjectNextPage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -475,10 +463,9 @@ public class NavigationCommands extends NetObject  {
         java.lang.Object retObjectPreviousPage = null;
         try {
             retObjectPreviousPage = classType.Get("PreviousPage");
-            JCObject val = (JCObject)retObjectPreviousPage;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectPreviousPage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreviousPage != null ? retObjectPreviousPage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreviousPage != null ? retObjectPreviousPage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -500,10 +487,9 @@ public class NavigationCommands extends NetObject  {
         java.lang.Object retObjectRefresh = null;
         try {
             retObjectRefresh = classType.Get("Refresh");
-            JCObject val = (JCObject)retObjectRefresh;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectRefresh);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRefresh != null ? retObjectRefresh.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRefresh != null ? retObjectRefresh.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -525,10 +511,9 @@ public class NavigationCommands extends NetObject  {
         java.lang.Object retObjectSearch = null;
         try {
             retObjectSearch = classType.Get("Search");
-            JCObject val = (JCObject)retObjectSearch;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectSearch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSearch != null ? retObjectSearch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSearch != null ? retObjectSearch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -550,10 +535,9 @@ public class NavigationCommands extends NetObject  {
         java.lang.Object retObjectZoom = null;
         try {
             retObjectZoom = classType.Get("Zoom");
-            JCObject val = (JCObject)retObjectZoom;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectZoom);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectZoom != null ? retObjectZoom.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectZoom != null ? retObjectZoom.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

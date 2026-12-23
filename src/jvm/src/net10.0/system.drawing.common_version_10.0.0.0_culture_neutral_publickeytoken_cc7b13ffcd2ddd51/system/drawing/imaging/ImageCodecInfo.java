@@ -314,10 +314,9 @@ public class ImageCodecInfo extends NetObject  {
         java.lang.Object retObjectFlags = null;
         try {
             retObjectFlags = classInstance.Get("Flags");
-            JCObject val = (JCObject)retObjectFlags;
-            return new ImageCodecFlags(val);
+            return new ImageCodecFlags(retObjectFlags);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlags != null ? retObjectFlags.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlags != null ? retObjectFlags.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -353,10 +352,9 @@ public class ImageCodecInfo extends NetObject  {
         java.lang.Object retObjectClsid = null;
         try {
             retObjectClsid = classInstance.Get("Clsid");
-            JCObject val = (JCObject)retObjectClsid;
-            return new Guid(val);
+            return new Guid(retObjectClsid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClsid != null ? retObjectClsid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClsid != null ? retObjectClsid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -392,10 +390,9 @@ public class ImageCodecInfo extends NetObject  {
         java.lang.Object retObjectFormatID = null;
         try {
             retObjectFormatID = classInstance.Get("FormatID");
-            JCObject val = (JCObject)retObjectFormatID;
-            return new Guid(val);
+            return new Guid(retObjectFormatID);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFormatID != null ? retObjectFormatID.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFormatID != null ? retObjectFormatID.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

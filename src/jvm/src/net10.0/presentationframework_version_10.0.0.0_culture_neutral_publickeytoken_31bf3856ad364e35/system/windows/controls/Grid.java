@@ -709,10 +709,9 @@ public class Grid extends system.windows.controls.Panel  {
         java.lang.Object retObjectColumnDefinitions = null;
         try {
             retObjectColumnDefinitions = classInstance.Get("ColumnDefinitions");
-            JCObject val = (JCObject)retObjectColumnDefinitions;
-            return new ColumnDefinitionCollection(val);
+            return new ColumnDefinitionCollection(retObjectColumnDefinitions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColumnDefinitions != null ? retObjectColumnDefinitions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColumnDefinitions != null ? retObjectColumnDefinitions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -767,10 +766,9 @@ public class Grid extends system.windows.controls.Panel  {
         java.lang.Object retObjectRowDefinitions = null;
         try {
             retObjectRowDefinitions = classInstance.Get("RowDefinitions");
-            JCObject val = (JCObject)retObjectRowDefinitions;
-            return new RowDefinitionCollection(val);
+            return new RowDefinitionCollection(retObjectRowDefinitions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRowDefinitions != null ? retObjectRowDefinitions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRowDefinitions != null ? retObjectRowDefinitions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

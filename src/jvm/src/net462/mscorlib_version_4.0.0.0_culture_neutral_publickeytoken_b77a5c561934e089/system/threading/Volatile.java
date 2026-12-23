@@ -39,7 +39,6 @@ import java.util.ArrayList;
 
 // Import section
 import system.SByte;
-import system.Single;
 import system.UInt16;
 import system.UInt32;
 import system.UInt64;
@@ -288,16 +287,16 @@ public class Volatile extends NetObject  {
     /**
      * Invokes the .NET member Write.
      *
-     * @param location the argument of type {@code JCORefOut<Single>}
-     * @param value the argument of type {@code Single}
+     * @param location the argument of type {@code JCORefOut<java.util.concurrent.atomic.AtomicReference<java.lang.Float>>}
+     * @param value the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Threading.Volatile.Write" target="_top">.NET documentation</a>
      */
-    public static void Write(JCORefOut<Single> location, Single value) throws Throwable {
+    public static void Write(JCORefOut<java.util.concurrent.atomic.AtomicReference<java.lang.Float>> location, float value) throws Throwable {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         try {
-            classType.Invoke("Write", location.getJCRefOut(), value == null ? null : value.getJCOInstance());
+            classType.Invoke("Write", location.getJCRefOut(), value);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -380,10 +380,9 @@ public class XsdDataContractImporter extends NetObject  {
         java.lang.Object retObjectGetCodeTypeReference = null;
         try {
             retObjectGetCodeTypeReference = classInstance.Invoke("GetCodeTypeReference", typeName == null ? null : typeName.getJCOInstance());
-            JCObject objGetCodeTypeReference = (JCObject)retObjectGetCodeTypeReference;
-            return new CodeTypeReference(objGetCodeTypeReference);
+            return new CodeTypeReference(retObjectGetCodeTypeReference);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCodeTypeReference != null ? retObjectGetCodeTypeReference.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCodeTypeReference != null ? retObjectGetCodeTypeReference.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -417,10 +416,9 @@ public class XsdDataContractImporter extends NetObject  {
         java.lang.Object retObjectGetCodeTypeReference = null;
         try {
             retObjectGetCodeTypeReference = classInstance.Invoke("GetCodeTypeReference", typeName == null ? null : typeName.getJCOInstance(), element == null ? null : element.getJCOInstance());
-            JCObject objGetCodeTypeReference = (JCObject)retObjectGetCodeTypeReference;
-            return new CodeTypeReference(objGetCodeTypeReference);
+            return new CodeTypeReference(retObjectGetCodeTypeReference);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCodeTypeReference != null ? retObjectGetCodeTypeReference.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCodeTypeReference != null ? retObjectGetCodeTypeReference.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -453,10 +451,9 @@ public class XsdDataContractImporter extends NetObject  {
         java.lang.Object retObjectGetKnownTypeReferences = null;
         try {
             retObjectGetKnownTypeReferences = classInstance.Invoke("GetKnownTypeReferences", typeName == null ? null : typeName.getJCOInstance());
-            JCObject objGetKnownTypeReferences = (JCObject)retObjectGetKnownTypeReferences;
-            return new ICollection_1Implementation(objGetKnownTypeReferences);
+            return new ICollection_1Implementation(retObjectGetKnownTypeReferences);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetKnownTypeReferences != null ? retObjectGetKnownTypeReferences.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetKnownTypeReferences != null ? retObjectGetKnownTypeReferences.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -493,10 +490,9 @@ public class XsdDataContractImporter extends NetObject  {
         java.lang.Object retObjectImport = null;
         try {
             retObjectImport = classInstance.Invoke("Import", schemas == null ? null : schemas.getJCOInstance(), element == null ? null : element.getJCOInstance());
-            JCObject objImport = (JCObject)retObjectImport;
-            return new XmlQualifiedName(objImport);
+            return new XmlQualifiedName(retObjectImport);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImport != null ? retObjectImport.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImport != null ? retObjectImport.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -620,10 +616,9 @@ public class XsdDataContractImporter extends NetObject  {
         java.lang.Object retObjectCodeCompileUnit = null;
         try {
             retObjectCodeCompileUnit = classInstance.Get("CodeCompileUnit");
-            JCObject val = (JCObject)retObjectCodeCompileUnit;
-            return new CodeCompileUnit(val);
+            return new CodeCompileUnit(retObjectCodeCompileUnit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCodeCompileUnit != null ? retObjectCodeCompileUnit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCodeCompileUnit != null ? retObjectCodeCompileUnit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -642,10 +637,9 @@ public class XsdDataContractImporter extends NetObject  {
         java.lang.Object retObjectOptions = null;
         try {
             retObjectOptions = classInstance.Get("Options");
-            JCObject val = (JCObject)retObjectOptions;
-            return new ImportOptions(val);
+            return new ImportOptions(retObjectOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOptions != null ? retObjectOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOptions != null ? retObjectOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

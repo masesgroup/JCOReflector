@@ -158,10 +158,9 @@ public class ISerializationSurrogateProviderImplementation extends NetObject imp
         java.lang.Object retObjectGetDeserializedObject = null;
         try {
             retObjectGetDeserializedObject = classInstance.Invoke("GetDeserializedObject", obj == null ? null : obj.getJCOInstance(), targetType == null ? null : targetType.getJCOInstance());
-            JCObject objGetDeserializedObject = (JCObject)retObjectGetDeserializedObject;
-            return new NetObject(objGetDeserializedObject);
+            return new NetObject(retObjectGetDeserializedObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDeserializedObject != null ? retObjectGetDeserializedObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDeserializedObject != null ? retObjectGetDeserializedObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -182,10 +181,9 @@ public class ISerializationSurrogateProviderImplementation extends NetObject imp
         java.lang.Object retObjectGetObjectToSerialize = null;
         try {
             retObjectGetObjectToSerialize = classInstance.Invoke("GetObjectToSerialize", obj == null ? null : obj.getJCOInstance(), targetType == null ? null : targetType.getJCOInstance());
-            JCObject objGetObjectToSerialize = (JCObject)retObjectGetObjectToSerialize;
-            return new NetObject(objGetObjectToSerialize);
+            return new NetObject(retObjectGetObjectToSerialize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetObjectToSerialize != null ? retObjectGetObjectToSerialize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetObjectToSerialize != null ? retObjectGetObjectToSerialize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -205,10 +203,9 @@ public class ISerializationSurrogateProviderImplementation extends NetObject imp
         java.lang.Object retObjectGetSurrogateType = null;
         try {
             retObjectGetSurrogateType = classInstance.Invoke("GetSurrogateType", type == null ? null : type.getJCOInstance());
-            JCObject objGetSurrogateType = (JCObject)retObjectGetSurrogateType;
-            return new NetType(objGetSurrogateType);
+            return new NetType(retObjectGetSurrogateType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSurrogateType != null ? retObjectGetSurrogateType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSurrogateType != null ? retObjectGetSurrogateType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

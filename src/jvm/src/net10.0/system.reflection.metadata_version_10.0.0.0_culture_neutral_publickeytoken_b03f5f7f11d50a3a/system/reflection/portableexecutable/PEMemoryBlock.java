@@ -181,10 +181,9 @@ public class PEMemoryBlock extends system.ValueType  {
         java.lang.Object retObjectGetContent = null;
         try {
             retObjectGetContent = classInstance.Invoke("GetContent");
-            JCObject objGetContent = (JCObject)retObjectGetContent;
-            return new ImmutableArray_1(objGetContent);
+            return new ImmutableArray_1(retObjectGetContent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetContent != null ? retObjectGetContent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetContent != null ? retObjectGetContent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -214,10 +213,9 @@ public class PEMemoryBlock extends system.ValueType  {
         java.lang.Object retObjectGetContent = null;
         try {
             retObjectGetContent = classInstance.Invoke("GetContent", start, length);
-            JCObject objGetContent = (JCObject)retObjectGetContent;
-            return new ImmutableArray_1(objGetContent);
+            return new ImmutableArray_1(retObjectGetContent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetContent != null ? retObjectGetContent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetContent != null ? retObjectGetContent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -245,10 +243,9 @@ public class PEMemoryBlock extends system.ValueType  {
         java.lang.Object retObjectGetReader = null;
         try {
             retObjectGetReader = classInstance.Invoke("GetReader");
-            JCObject objGetReader = (JCObject)retObjectGetReader;
-            return new BlobReader(objGetReader);
+            return new BlobReader(retObjectGetReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetReader != null ? retObjectGetReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetReader != null ? retObjectGetReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -278,10 +275,9 @@ public class PEMemoryBlock extends system.ValueType  {
         java.lang.Object retObjectGetReader = null;
         try {
             retObjectGetReader = classInstance.Invoke("GetReader", start, length);
-            JCObject objGetReader = (JCObject)retObjectGetReader;
-            return new BlobReader(objGetReader);
+            return new BlobReader(retObjectGetReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetReader != null ? retObjectGetReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetReader != null ? retObjectGetReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

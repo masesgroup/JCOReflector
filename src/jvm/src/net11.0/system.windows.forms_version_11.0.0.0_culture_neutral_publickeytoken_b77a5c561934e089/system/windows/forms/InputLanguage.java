@@ -189,10 +189,9 @@ public class InputLanguage extends NetObject  {
         java.lang.Object retObjectFromCulture = null;
         try {
             retObjectFromCulture = classType.Invoke("FromCulture", culture == null ? null : culture.getJCOInstance());
-            JCObject objFromCulture = (JCObject)retObjectFromCulture;
-            return new InputLanguage(objFromCulture);
+            return new InputLanguage(retObjectFromCulture);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromCulture != null ? retObjectFromCulture.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromCulture != null ? retObjectFromCulture.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -234,10 +233,9 @@ public class InputLanguage extends NetObject  {
         java.lang.Object retObjectCulture = null;
         try {
             retObjectCulture = classInstance.Get("Culture");
-            JCObject val = (JCObject)retObjectCulture;
-            return new CultureInfo(val);
+            return new CultureInfo(retObjectCulture);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCulture != null ? retObjectCulture.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCulture != null ? retObjectCulture.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -300,10 +298,9 @@ public class InputLanguage extends NetObject  {
         java.lang.Object retObjectCurrentInputLanguage = null;
         try {
             retObjectCurrentInputLanguage = classType.Get("CurrentInputLanguage");
-            JCObject val = (JCObject)retObjectCurrentInputLanguage;
-            return new InputLanguage(val);
+            return new InputLanguage(retObjectCurrentInputLanguage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentInputLanguage != null ? retObjectCurrentInputLanguage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentInputLanguage != null ? retObjectCurrentInputLanguage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -346,10 +343,9 @@ public class InputLanguage extends NetObject  {
         java.lang.Object retObjectDefaultInputLanguage = null;
         try {
             retObjectDefaultInputLanguage = classType.Get("DefaultInputLanguage");
-            JCObject val = (JCObject)retObjectDefaultInputLanguage;
-            return new InputLanguage(val);
+            return new InputLanguage(retObjectDefaultInputLanguage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultInputLanguage != null ? retObjectDefaultInputLanguage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultInputLanguage != null ? retObjectDefaultInputLanguage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -376,10 +372,9 @@ public class InputLanguage extends NetObject  {
         java.lang.Object retObjectInstalledInputLanguages = null;
         try {
             retObjectInstalledInputLanguages = classType.Get("InstalledInputLanguages");
-            JCObject val = (JCObject)retObjectInstalledInputLanguages;
-            return new InputLanguageCollection(val);
+            return new InputLanguageCollection(retObjectInstalledInputLanguages);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInstalledInputLanguages != null ? retObjectInstalledInputLanguages.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInstalledInputLanguages != null ? retObjectInstalledInputLanguages.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

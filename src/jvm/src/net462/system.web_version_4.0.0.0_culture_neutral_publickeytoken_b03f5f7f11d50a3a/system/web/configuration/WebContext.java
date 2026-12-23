@@ -280,10 +280,9 @@ public class WebContext extends NetObject  {
         java.lang.Object retObjectApplicationLevel = null;
         try {
             retObjectApplicationLevel = classInstance.Get("ApplicationLevel");
-            JCObject val = (JCObject)retObjectApplicationLevel;
-            return new WebApplicationLevel(val);
+            return new WebApplicationLevel(retObjectApplicationLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectApplicationLevel != null ? retObjectApplicationLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectApplicationLevel != null ? retObjectApplicationLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

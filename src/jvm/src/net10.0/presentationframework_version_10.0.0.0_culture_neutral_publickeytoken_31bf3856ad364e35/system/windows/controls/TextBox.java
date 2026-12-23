@@ -833,10 +833,9 @@ public class TextBox extends system.windows.controls.primitives.TextBoxBase  {
         java.lang.Object retObjectGetSpellingError = null;
         try {
             retObjectGetSpellingError = classInstance.Invoke("GetSpellingError", charIndex);
-            JCObject objGetSpellingError = (JCObject)retObjectGetSpellingError;
-            return new SpellingError(objGetSpellingError);
+            return new SpellingError(retObjectGetSpellingError);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSpellingError != null ? retObjectGetSpellingError.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSpellingError != null ? retObjectGetSpellingError.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -870,10 +869,9 @@ public class TextBox extends system.windows.controls.primitives.TextBoxBase  {
         java.lang.Object retObjectGetRectFromCharacterIndex = null;
         try {
             retObjectGetRectFromCharacterIndex = classInstance.Invoke("GetRectFromCharacterIndex", charIndex, trailingEdge);
-            JCObject objGetRectFromCharacterIndex = (JCObject)retObjectGetRectFromCharacterIndex;
-            return new Rect(objGetRectFromCharacterIndex);
+            return new Rect(retObjectGetRectFromCharacterIndex);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRectFromCharacterIndex != null ? retObjectGetRectFromCharacterIndex.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRectFromCharacterIndex != null ? retObjectGetRectFromCharacterIndex.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -904,10 +902,9 @@ public class TextBox extends system.windows.controls.primitives.TextBoxBase  {
         java.lang.Object retObjectGetRectFromCharacterIndex = null;
         try {
             retObjectGetRectFromCharacterIndex = classInstance.Invoke("GetRectFromCharacterIndex", charIndex);
-            JCObject objGetRectFromCharacterIndex = (JCObject)retObjectGetRectFromCharacterIndex;
-            return new Rect(objGetRectFromCharacterIndex);
+            return new Rect(retObjectGetRectFromCharacterIndex);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRectFromCharacterIndex != null ? retObjectGetRectFromCharacterIndex.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRectFromCharacterIndex != null ? retObjectGetRectFromCharacterIndex.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1699,10 +1696,9 @@ public class TextBox extends system.windows.controls.primitives.TextBoxBase  {
         java.lang.Object retObjectCharacterCasing = null;
         try {
             retObjectCharacterCasing = classInstance.Get("CharacterCasing");
-            JCObject val = (JCObject)retObjectCharacterCasing;
-            return new CharacterCasing(val);
+            return new CharacterCasing(retObjectCharacterCasing);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCharacterCasing != null ? retObjectCharacterCasing.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCharacterCasing != null ? retObjectCharacterCasing.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1752,10 +1748,9 @@ public class TextBox extends system.windows.controls.primitives.TextBoxBase  {
         java.lang.Object retObjectTypography = null;
         try {
             retObjectTypography = classInstance.Get("Typography");
-            JCObject val = (JCObject)retObjectTypography;
-            return new Typography(val);
+            return new Typography(retObjectTypography);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTypography != null ? retObjectTypography.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTypography != null ? retObjectTypography.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1782,10 +1777,9 @@ public class TextBox extends system.windows.controls.primitives.TextBoxBase  {
         java.lang.Object retObjectTextAlignment = null;
         try {
             retObjectTextAlignment = classInstance.Get("TextAlignment");
-            JCObject val = (JCObject)retObjectTextAlignment;
-            return new TextAlignment(val);
+            return new TextAlignment(retObjectTextAlignment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextAlignment != null ? retObjectTextAlignment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextAlignment != null ? retObjectTextAlignment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1838,10 +1832,9 @@ public class TextBox extends system.windows.controls.primitives.TextBoxBase  {
         java.lang.Object retObjectTextDecorations = null;
         try {
             retObjectTextDecorations = classInstance.Get("TextDecorations");
-            JCObject val = (JCObject)retObjectTextDecorations;
-            return new TextDecorationCollection(val);
+            return new TextDecorationCollection(retObjectTextDecorations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextDecorations != null ? retObjectTextDecorations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextDecorations != null ? retObjectTextDecorations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1894,10 +1887,9 @@ public class TextBox extends system.windows.controls.primitives.TextBoxBase  {
         java.lang.Object retObjectTextWrapping = null;
         try {
             retObjectTextWrapping = classInstance.Get("TextWrapping");
-            JCObject val = (JCObject)retObjectTextWrapping;
-            return new TextWrapping(val);
+            return new TextWrapping(retObjectTextWrapping);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextWrapping != null ? retObjectTextWrapping.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextWrapping != null ? retObjectTextWrapping.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

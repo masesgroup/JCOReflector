@@ -190,10 +190,9 @@ public class ServerComputer extends NetObject  {
         java.lang.Object retObjectClock = null;
         try {
             retObjectClock = classInstance.Get("Clock");
-            JCObject val = (JCObject)retObjectClock;
-            return new Clock(val);
+            return new Clock(retObjectClock);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClock != null ? retObjectClock.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClock != null ? retObjectClock.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -212,10 +211,9 @@ public class ServerComputer extends NetObject  {
         java.lang.Object retObjectInfo = null;
         try {
             retObjectInfo = classInstance.Get("Info");
-            JCObject val = (JCObject)retObjectInfo;
-            return new ComputerInfo(val);
+            return new ComputerInfo(retObjectInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInfo != null ? retObjectInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInfo != null ? retObjectInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -235,10 +233,9 @@ public class ServerComputer extends NetObject  {
         java.lang.Object retObjectNetwork = null;
         try {
             retObjectNetwork = classInstance.Get("Network");
-            JCObject val = (JCObject)retObjectNetwork;
-            return new Network(val);
+            return new Network(retObjectNetwork);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNetwork != null ? retObjectNetwork.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNetwork != null ? retObjectNetwork.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -257,10 +254,9 @@ public class ServerComputer extends NetObject  {
         java.lang.Object retObjectFileSystem = null;
         try {
             retObjectFileSystem = classInstance.Get("FileSystem");
-            JCObject val = (JCObject)retObjectFileSystem;
-            return new FileSystemProxy(val);
+            return new FileSystemProxy(retObjectFileSystem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFileSystem != null ? retObjectFileSystem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFileSystem != null ? retObjectFileSystem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -279,10 +275,9 @@ public class ServerComputer extends NetObject  {
         java.lang.Object retObjectRegistry = null;
         try {
             retObjectRegistry = classInstance.Get("Registry");
-            JCObject val = (JCObject)retObjectRegistry;
-            return new RegistryProxy(val);
+            return new RegistryProxy(retObjectRegistry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegistry != null ? retObjectRegistry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegistry != null ? retObjectRegistry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

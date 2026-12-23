@@ -344,10 +344,9 @@ public class WorkflowItemPresenter extends system.windows.controls.ContentContro
         java.lang.Object retObjectItem = null;
         try {
             retObjectItem = classInstance.Get("Item");
-            JCObject val = (JCObject)retObjectItem;
-            return new ModelItem(val);
+            return new ModelItem(retObjectItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItem != null ? retObjectItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItem != null ? retObjectItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -399,10 +398,9 @@ public class WorkflowItemPresenter extends system.windows.controls.ContentContro
         java.lang.Object retObjectDroppingTypeResolvingOptions = null;
         try {
             retObjectDroppingTypeResolvingOptions = classInstance.Get("DroppingTypeResolvingOptions");
-            JCObject val = (JCObject)retObjectDroppingTypeResolvingOptions;
-            return new TypeResolvingOptions(val);
+            return new TypeResolvingOptions(retObjectDroppingTypeResolvingOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDroppingTypeResolvingOptions != null ? retObjectDroppingTypeResolvingOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDroppingTypeResolvingOptions != null ? retObjectDroppingTypeResolvingOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -508,10 +506,9 @@ public class WorkflowItemPresenter extends system.windows.controls.ContentContro
         java.lang.Object retObjectAllowedItemType = null;
         try {
             retObjectAllowedItemType = classInstance.Get("AllowedItemType");
-            JCObject val = (JCObject)retObjectAllowedItemType;
-            return new NetType(val);
+            return new NetType(retObjectAllowedItemType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAllowedItemType != null ? retObjectAllowedItemType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAllowedItemType != null ? retObjectAllowedItemType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

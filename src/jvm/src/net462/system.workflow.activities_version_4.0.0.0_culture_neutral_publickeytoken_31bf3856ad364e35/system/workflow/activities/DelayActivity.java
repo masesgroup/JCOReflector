@@ -282,10 +282,9 @@ public class DelayActivity extends system.workflow.componentmodel.Activity  {
         java.lang.Object retObjectTimeoutDuration = null;
         try {
             retObjectTimeoutDuration = classInstance.Get("TimeoutDuration");
-            JCObject val = (JCObject)retObjectTimeoutDuration;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectTimeoutDuration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTimeoutDuration != null ? retObjectTimeoutDuration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTimeoutDuration != null ? retObjectTimeoutDuration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

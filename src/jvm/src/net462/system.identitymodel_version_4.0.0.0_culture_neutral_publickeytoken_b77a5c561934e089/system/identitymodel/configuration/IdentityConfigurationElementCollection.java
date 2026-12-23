@@ -200,10 +200,9 @@ public class IdentityConfigurationElementCollection extends system.configuration
         java.lang.Object retObjectGetElement = null;
         try {
             retObjectGetElement = classInstance.Invoke("GetElement", name);
-            JCObject objGetElement = (JCObject)retObjectGetElement;
-            return new IdentityConfigurationElement(objGetElement);
+            return new IdentityConfigurationElement(retObjectGetElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetElement != null ? retObjectGetElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetElement != null ? retObjectGetElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -208,10 +208,9 @@ public class RuntimeEnvironment extends NetObject  {
         java.lang.Object retObjectGetRuntimeInterfaceAsObject = null;
         try {
             retObjectGetRuntimeInterfaceAsObject = classType.Invoke("GetRuntimeInterfaceAsObject", clsid == null ? null : clsid.getJCOInstance(), riid == null ? null : riid.getJCOInstance());
-            JCObject objGetRuntimeInterfaceAsObject = (JCObject)retObjectGetRuntimeInterfaceAsObject;
-            return new NetObject(objGetRuntimeInterfaceAsObject);
+            return new NetObject(retObjectGetRuntimeInterfaceAsObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRuntimeInterfaceAsObject != null ? retObjectGetRuntimeInterfaceAsObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRuntimeInterfaceAsObject != null ? retObjectGetRuntimeInterfaceAsObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

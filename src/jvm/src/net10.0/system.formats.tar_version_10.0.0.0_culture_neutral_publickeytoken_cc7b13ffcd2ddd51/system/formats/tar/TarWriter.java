@@ -260,10 +260,9 @@ public class TarWriter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectWriteEntryAsync = null;
         try {
             retObjectWriteEntryAsync = classInstance.Invoke("WriteEntryAsync", entry == null ? null : entry.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objWriteEntryAsync = (JCObject)retObjectWriteEntryAsync;
-            return new Task(objWriteEntryAsync);
+            return new Task(retObjectWriteEntryAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriteEntryAsync != null ? retObjectWriteEntryAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriteEntryAsync != null ? retObjectWriteEntryAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -296,10 +295,9 @@ public class TarWriter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectWriteEntryAsync = null;
         try {
             retObjectWriteEntryAsync = classInstance.Invoke("WriteEntryAsync", fileName, entryName, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objWriteEntryAsync = (JCObject)retObjectWriteEntryAsync;
-            return new Task(objWriteEntryAsync);
+            return new Task(retObjectWriteEntryAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriteEntryAsync != null ? retObjectWriteEntryAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriteEntryAsync != null ? retObjectWriteEntryAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -324,10 +322,9 @@ public class TarWriter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectDisposeAsync = null;
         try {
             retObjectDisposeAsync = classInstance.Invoke("DisposeAsync");
-            JCObject objDisposeAsync = (JCObject)retObjectDisposeAsync;
-            return new ValueTask(objDisposeAsync);
+            return new ValueTask(retObjectDisposeAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisposeAsync != null ? retObjectDisposeAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisposeAsync != null ? retObjectDisposeAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -453,10 +450,9 @@ public class TarWriter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectFormat = null;
         try {
             retObjectFormat = classInstance.Get("Format");
-            JCObject val = (JCObject)retObjectFormat;
-            return new TarEntryFormat(val);
+            return new TarEntryFormat(retObjectFormat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFormat != null ? retObjectFormat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFormat != null ? retObjectFormat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

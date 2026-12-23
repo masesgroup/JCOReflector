@@ -184,10 +184,9 @@ public class LassoSelectionChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectDeselectedStrokes = null;
         try {
             retObjectDeselectedStrokes = classInstance.Get("DeselectedStrokes");
-            JCObject val = (JCObject)retObjectDeselectedStrokes;
-            return new StrokeCollection(val);
+            return new StrokeCollection(retObjectDeselectedStrokes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeselectedStrokes != null ? retObjectDeselectedStrokes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeselectedStrokes != null ? retObjectDeselectedStrokes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -215,10 +214,9 @@ public class LassoSelectionChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectSelectedStrokes = null;
         try {
             retObjectSelectedStrokes = classInstance.Get("SelectedStrokes");
-            JCObject val = (JCObject)retObjectSelectedStrokes;
-            return new StrokeCollection(val);
+            return new StrokeCollection(retObjectSelectedStrokes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectedStrokes != null ? retObjectSelectedStrokes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectedStrokes != null ? retObjectSelectedStrokes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

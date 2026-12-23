@@ -203,10 +203,9 @@ public class RunWorkerCompletedEventArgs extends system.componentmodel.AsyncComp
         java.lang.Object retObjectResult = null;
         try {
             retObjectResult = classInstance.Get("Result");
-            JCObject val = (JCObject)retObjectResult;
-            return new NetObject(val);
+            return new NetObject(retObjectResult);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResult != null ? retObjectResult.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResult != null ? retObjectResult.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -225,10 +224,9 @@ public class RunWorkerCompletedEventArgs extends system.componentmodel.AsyncComp
         java.lang.Object retObjectUserState = null;
         try {
             retObjectUserState = classInstance.Get("UserState");
-            JCObject val = (JCObject)retObjectUserState;
-            return new NetObject(val);
+            return new NetObject(retObjectUserState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUserState != null ? retObjectUserState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUserState != null ? retObjectUserState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

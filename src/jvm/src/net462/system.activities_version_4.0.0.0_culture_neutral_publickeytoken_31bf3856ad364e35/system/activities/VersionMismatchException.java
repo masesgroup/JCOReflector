@@ -291,10 +291,9 @@ public class VersionMismatchException extends NetException {
         java.lang.Object retObjectActualVersion = null;
         try {
             retObjectActualVersion = classInstance.Get("ActualVersion");
-            JCObject val = (JCObject)retObjectActualVersion;
-            return new WorkflowIdentity(val);
+            return new WorkflowIdentity(retObjectActualVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActualVersion != null ? retObjectActualVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActualVersion != null ? retObjectActualVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -330,10 +329,9 @@ public class VersionMismatchException extends NetException {
         java.lang.Object retObjectExpectedVersion = null;
         try {
             retObjectExpectedVersion = classInstance.Get("ExpectedVersion");
-            JCObject val = (JCObject)retObjectExpectedVersion;
-            return new WorkflowIdentity(val);
+            return new WorkflowIdentity(retObjectExpectedVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpectedVersion != null ? retObjectExpectedVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpectedVersion != null ? retObjectExpectedVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

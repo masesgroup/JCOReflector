@@ -362,10 +362,9 @@ public class GridLength extends system.ValueType  {
         java.lang.Object retObjectAuto = null;
         try {
             retObjectAuto = classType.Get("Auto");
-            JCObject val = (JCObject)retObjectAuto;
-            return new GridLength(val);
+            return new GridLength(retObjectAuto);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuto != null ? retObjectAuto.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuto != null ? retObjectAuto.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -384,10 +383,9 @@ public class GridLength extends system.ValueType  {
         java.lang.Object retObjectGridUnitType = null;
         try {
             retObjectGridUnitType = classInstance.Get("GridUnitType");
-            JCObject val = (JCObject)retObjectGridUnitType;
-            return new GridUnitType(val);
+            return new GridUnitType(retObjectGridUnitType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGridUnitType != null ? retObjectGridUnitType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGridUnitType != null ? retObjectGridUnitType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

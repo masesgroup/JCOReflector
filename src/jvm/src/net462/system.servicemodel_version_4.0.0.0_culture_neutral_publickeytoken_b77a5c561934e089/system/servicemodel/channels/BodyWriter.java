@@ -189,10 +189,9 @@ public class BodyWriter extends NetObject  {
         java.lang.Object retObjectBeginWriteBodyContents = null;
         try {
             retObjectBeginWriteBodyContents = classInstance.Invoke("BeginWriteBodyContents", writer == null ? null : writer.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginWriteBodyContents = (JCObject)retObjectBeginWriteBodyContents;
-            return new IAsyncResultImplementation(objBeginWriteBodyContents);
+            return new IAsyncResultImplementation(retObjectBeginWriteBodyContents);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginWriteBodyContents != null ? retObjectBeginWriteBodyContents.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginWriteBodyContents != null ? retObjectBeginWriteBodyContents.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -227,10 +226,9 @@ public class BodyWriter extends NetObject  {
         java.lang.Object retObjectCreateBufferedCopy = null;
         try {
             retObjectCreateBufferedCopy = classInstance.Invoke("CreateBufferedCopy", maxBufferSize);
-            JCObject objCreateBufferedCopy = (JCObject)retObjectCreateBufferedCopy;
-            return new BodyWriter(objCreateBufferedCopy);
+            return new BodyWriter(retObjectCreateBufferedCopy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBufferedCopy != null ? retObjectCreateBufferedCopy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBufferedCopy != null ? retObjectCreateBufferedCopy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

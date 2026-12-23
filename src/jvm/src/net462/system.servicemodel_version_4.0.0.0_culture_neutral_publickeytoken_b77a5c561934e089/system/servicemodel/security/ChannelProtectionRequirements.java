@@ -229,10 +229,9 @@ public class ChannelProtectionRequirements extends NetObject  {
         java.lang.Object retObjectCreateInverse = null;
         try {
             retObjectCreateInverse = classInstance.Invoke("CreateInverse");
-            JCObject objCreateInverse = (JCObject)retObjectCreateInverse;
-            return new ChannelProtectionRequirements(objCreateInverse);
+            return new ChannelProtectionRequirements(retObjectCreateInverse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateInverse != null ? retObjectCreateInverse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateInverse != null ? retObjectCreateInverse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -366,10 +365,9 @@ public class ChannelProtectionRequirements extends NetObject  {
         java.lang.Object retObjectIncomingEncryptionParts = null;
         try {
             retObjectIncomingEncryptionParts = classInstance.Get("IncomingEncryptionParts");
-            JCObject val = (JCObject)retObjectIncomingEncryptionParts;
-            return new ScopedMessagePartSpecification(val);
+            return new ScopedMessagePartSpecification(retObjectIncomingEncryptionParts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIncomingEncryptionParts != null ? retObjectIncomingEncryptionParts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIncomingEncryptionParts != null ? retObjectIncomingEncryptionParts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -388,10 +386,9 @@ public class ChannelProtectionRequirements extends NetObject  {
         java.lang.Object retObjectIncomingSignatureParts = null;
         try {
             retObjectIncomingSignatureParts = classInstance.Get("IncomingSignatureParts");
-            JCObject val = (JCObject)retObjectIncomingSignatureParts;
-            return new ScopedMessagePartSpecification(val);
+            return new ScopedMessagePartSpecification(retObjectIncomingSignatureParts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIncomingSignatureParts != null ? retObjectIncomingSignatureParts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIncomingSignatureParts != null ? retObjectIncomingSignatureParts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -410,10 +407,9 @@ public class ChannelProtectionRequirements extends NetObject  {
         java.lang.Object retObjectOutgoingEncryptionParts = null;
         try {
             retObjectOutgoingEncryptionParts = classInstance.Get("OutgoingEncryptionParts");
-            JCObject val = (JCObject)retObjectOutgoingEncryptionParts;
-            return new ScopedMessagePartSpecification(val);
+            return new ScopedMessagePartSpecification(retObjectOutgoingEncryptionParts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutgoingEncryptionParts != null ? retObjectOutgoingEncryptionParts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutgoingEncryptionParts != null ? retObjectOutgoingEncryptionParts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -432,10 +428,9 @@ public class ChannelProtectionRequirements extends NetObject  {
         java.lang.Object retObjectOutgoingSignatureParts = null;
         try {
             retObjectOutgoingSignatureParts = classInstance.Get("OutgoingSignatureParts");
-            JCObject val = (JCObject)retObjectOutgoingSignatureParts;
-            return new ScopedMessagePartSpecification(val);
+            return new ScopedMessagePartSpecification(retObjectOutgoingSignatureParts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutgoingSignatureParts != null ? retObjectOutgoingSignatureParts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutgoingSignatureParts != null ? retObjectOutgoingSignatureParts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

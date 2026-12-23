@@ -230,10 +230,9 @@ public class SecureEnvironment extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetActivatedUsers = null;
         try {
             retObjectGetActivatedUsers = classType.Invoke("GetActivatedUsers");
-            JCObject objGetActivatedUsers = (JCObject)retObjectGetActivatedUsers;
-            return new ReadOnlyCollection_1(objGetActivatedUsers);
+            return new ReadOnlyCollection_1(retObjectGetActivatedUsers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetActivatedUsers != null ? retObjectGetActivatedUsers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetActivatedUsers != null ? retObjectGetActivatedUsers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -269,10 +268,9 @@ public class SecureEnvironment extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", applicationManifest, authentication == null ? null : authentication.getJCOInstance(), userActivationMode == null ? null : userActivationMode.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new SecureEnvironment(objCreate);
+            return new SecureEnvironment(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -303,10 +301,9 @@ public class SecureEnvironment extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", applicationManifest, user == null ? null : user.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new SecureEnvironment(objCreate);
+            return new SecureEnvironment(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -402,10 +399,9 @@ public class SecureEnvironment extends NetObject implements AutoCloseable {
         java.lang.Object retObjectUser = null;
         try {
             retObjectUser = classInstance.Get("User");
-            JCObject val = (JCObject)retObjectUser;
-            return new ContentUser(val);
+            return new ContentUser(retObjectUser);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUser != null ? retObjectUser.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUser != null ? retObjectUser.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -442,10 +442,9 @@ public class ISOWeek extends NetObject  {
         java.lang.Object retObjectToDateOnly = null;
         try {
             retObjectToDateOnly = classType.Invoke("ToDateOnly", year, week, dayOfWeek == null ? null : dayOfWeek.getJCOInstance());
-            JCObject objToDateOnly = (JCObject)retObjectToDateOnly;
-            return new DateOnly(objToDateOnly);
+            return new DateOnly(retObjectToDateOnly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDateOnly != null ? retObjectToDateOnly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDateOnly != null ? retObjectToDateOnly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -471,10 +470,9 @@ public class ISOWeek extends NetObject  {
         java.lang.Object retObjectGetYearEnd = null;
         try {
             retObjectGetYearEnd = classType.Invoke("GetYearEnd", year);
-            JCObject objGetYearEnd = (JCObject)retObjectGetYearEnd;
-            return new DateTime(objGetYearEnd);
+            return new DateTime(retObjectGetYearEnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetYearEnd != null ? retObjectGetYearEnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetYearEnd != null ? retObjectGetYearEnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -500,10 +498,9 @@ public class ISOWeek extends NetObject  {
         java.lang.Object retObjectGetYearStart = null;
         try {
             retObjectGetYearStart = classType.Invoke("GetYearStart", year);
-            JCObject objGetYearStart = (JCObject)retObjectGetYearStart;
-            return new DateTime(objGetYearStart);
+            return new DateTime(retObjectGetYearStart);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetYearStart != null ? retObjectGetYearStart.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetYearStart != null ? retObjectGetYearStart.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -535,10 +532,9 @@ public class ISOWeek extends NetObject  {
         java.lang.Object retObjectToDateTime = null;
         try {
             retObjectToDateTime = classType.Invoke("ToDateTime", year, week, dayOfWeek == null ? null : dayOfWeek.getJCOInstance());
-            JCObject objToDateTime = (JCObject)retObjectToDateTime;
-            return new DateTime(objToDateTime);
+            return new DateTime(retObjectToDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

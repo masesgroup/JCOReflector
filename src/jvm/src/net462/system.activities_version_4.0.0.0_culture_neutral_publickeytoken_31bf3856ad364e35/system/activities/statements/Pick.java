@@ -193,10 +193,9 @@ public class Pick extends system.activities.NativeActivity  {
         java.lang.Object retObjectBranches = null;
         try {
             retObjectBranches = classInstance.Get("Branches");
-            JCObject val = (JCObject)retObjectBranches;
-            return new Collection_1(val);
+            return new Collection_1(retObjectBranches);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBranches != null ? retObjectBranches.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBranches != null ? retObjectBranches.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

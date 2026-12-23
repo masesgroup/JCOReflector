@@ -433,10 +433,9 @@ public class EntityParameterCollection extends system.data.common.DbParameterCol
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", value == null ? null : value.getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new EntityParameter(objAdd);
+            return new EntityParameter(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -464,10 +463,9 @@ public class EntityParameterCollection extends system.data.common.DbParameterCol
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", parameterName, dbType == null ? null : dbType.getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new EntityParameter(objAdd);
+            return new EntityParameter(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -496,10 +494,9 @@ public class EntityParameterCollection extends system.data.common.DbParameterCol
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", parameterName, dbType == null ? null : dbType.getJCOInstance(), size);
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new EntityParameter(objAdd);
+            return new EntityParameter(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -520,10 +517,9 @@ public class EntityParameterCollection extends system.data.common.DbParameterCol
         java.lang.Object retObjectAddWithValue = null;
         try {
             retObjectAddWithValue = classInstance.Invoke("AddWithValue", parameterName, value == null ? null : value.getJCOInstance());
-            JCObject objAddWithValue = (JCObject)retObjectAddWithValue;
-            return new EntityParameter(objAddWithValue);
+            return new EntityParameter(retObjectAddWithValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddWithValue != null ? retObjectAddWithValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddWithValue != null ? retObjectAddWithValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

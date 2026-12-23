@@ -204,10 +204,9 @@ public class IRelatedEndImplementation extends NetObject implements IRelatedEnd 
         java.lang.Object retObjectCreateSourceQuery = null;
         try {
             retObjectCreateSourceQuery = classInstance.Invoke("CreateSourceQuery");
-            JCObject objCreateSourceQuery = (JCObject)retObjectCreateSourceQuery;
-            return new IEnumerableImplementation(objCreateSourceQuery);
+            return new IEnumerableImplementation(retObjectCreateSourceQuery);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSourceQuery != null ? retObjectCreateSourceQuery.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSourceQuery != null ? retObjectCreateSourceQuery.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -226,10 +225,9 @@ public class IRelatedEndImplementation extends NetObject implements IRelatedEnd 
         java.lang.Object retObjectGetEnumerator = null;
         try {
             retObjectGetEnumerator = classInstance.Invoke("GetEnumerator");
-            JCObject objGetEnumerator = (JCObject)retObjectGetEnumerator;
-            return new IEnumeratorImplementation(objGetEnumerator);
+            return new IEnumeratorImplementation(retObjectGetEnumerator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEnumerator != null ? retObjectGetEnumerator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEnumerator != null ? retObjectGetEnumerator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -374,10 +372,9 @@ public class IRelatedEndImplementation extends NetObject implements IRelatedEnd 
         java.lang.Object retObjectRelationshipSet = null;
         try {
             retObjectRelationshipSet = classInstance.Get("RelationshipSet");
-            JCObject val = (JCObject)retObjectRelationshipSet;
-            return new RelationshipSet(val);
+            return new RelationshipSet(retObjectRelationshipSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRelationshipSet != null ? retObjectRelationshipSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRelationshipSet != null ? retObjectRelationshipSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -255,10 +255,9 @@ public class ILOpCodeExtensions extends NetObject  {
         java.lang.Object retObjectGetLongBranch = null;
         try {
             retObjectGetLongBranch = classType.Invoke("GetLongBranch", opCode == null ? null : opCode.getJCOInstance());
-            JCObject objGetLongBranch = (JCObject)retObjectGetLongBranch;
-            return new ILOpCode(objGetLongBranch);
+            return new ILOpCode(retObjectGetLongBranch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLongBranch != null ? retObjectGetLongBranch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLongBranch != null ? retObjectGetLongBranch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -286,10 +285,9 @@ public class ILOpCodeExtensions extends NetObject  {
         java.lang.Object retObjectGetShortBranch = null;
         try {
             retObjectGetShortBranch = classType.Invoke("GetShortBranch", opCode == null ? null : opCode.getJCOInstance());
-            JCObject objGetShortBranch = (JCObject)retObjectGetShortBranch;
-            return new ILOpCode(objGetShortBranch);
+            return new ILOpCode(retObjectGetShortBranch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetShortBranch != null ? retObjectGetShortBranch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetShortBranch != null ? retObjectGetShortBranch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

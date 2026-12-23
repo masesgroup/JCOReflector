@@ -186,10 +186,9 @@ public class FunctionPrototype extends microsoft.jscript.ScriptFunction  {
         java.lang.Object retObjectapply = null;
         try {
             retObjectapply = classType.Invoke("apply", thisob == null ? null : thisob.getJCOInstance(), thisarg == null ? null : thisarg.getJCOInstance(), argArray == null ? null : argArray.getJCOInstance());
-            JCObject objapply = (JCObject)retObjectapply;
-            return new NetObject(objapply);
+            return new NetObject(retObjectapply);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectapply != null ? retObjectapply.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectapply != null ? retObjectapply.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -220,10 +219,9 @@ public class FunctionPrototype extends microsoft.jscript.ScriptFunction  {
         java.lang.Object retObjectcall = null;
         try {
             retObjectcall = classType.Invoke("call", thisob == null ? null : thisob.getJCOInstance(), thisarg == null ? null : thisarg.getJCOInstance(), toObjectFromArray(args));
-            JCObject objcall = (JCObject)retObjectcall;
-            return new NetObject(objcall);
+            return new NetObject(retObjectcall);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectcall != null ? retObjectcall.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectcall != null ? retObjectcall.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -269,10 +267,9 @@ public class FunctionPrototype extends microsoft.jscript.ScriptFunction  {
         java.lang.Object retObjectconstructor = null;
         try {
             retObjectconstructor = classType.Get("constructor");
-            JCObject val = (JCObject)retObjectconstructor;
-            return new FunctionConstructor(val);
+            return new FunctionConstructor(retObjectconstructor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectconstructor != null ? retObjectconstructor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectconstructor != null ? retObjectconstructor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

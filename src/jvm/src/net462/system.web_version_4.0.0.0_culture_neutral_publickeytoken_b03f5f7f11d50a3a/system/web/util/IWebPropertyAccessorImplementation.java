@@ -157,10 +157,9 @@ public class IWebPropertyAccessorImplementation extends NetObject implements IWe
         java.lang.Object retObjectGetProperty = null;
         try {
             retObjectGetProperty = classInstance.Invoke("GetProperty", target == null ? null : target.getJCOInstance());
-            JCObject objGetProperty = (JCObject)retObjectGetProperty;
-            return new NetObject(objGetProperty);
+            return new NetObject(retObjectGetProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetProperty != null ? retObjectGetProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetProperty != null ? retObjectGetProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

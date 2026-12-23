@@ -172,10 +172,9 @@ public class ActivationObject extends microsoft.jscript.ScriptObject  {
         java.lang.Object retObjectGetGlobalScope = null;
         try {
             retObjectGetGlobalScope = classInstance.Invoke("GetGlobalScope");
-            JCObject objGetGlobalScope = (JCObject)retObjectGetGlobalScope;
-            return new GlobalScope(objGetGlobalScope);
+            return new GlobalScope(retObjectGetGlobalScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetGlobalScope != null ? retObjectGetGlobalScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetGlobalScope != null ? retObjectGetGlobalScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -194,10 +193,9 @@ public class ActivationObject extends microsoft.jscript.ScriptObject  {
         java.lang.Object retObjectGetDefaultThisObject = null;
         try {
             retObjectGetDefaultThisObject = classInstance.Invoke("GetDefaultThisObject");
-            JCObject objGetDefaultThisObject = (JCObject)retObjectGetDefaultThisObject;
-            return new NetObject(objGetDefaultThisObject);
+            return new NetObject(retObjectGetDefaultThisObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDefaultThisObject != null ? retObjectGetDefaultThisObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDefaultThisObject != null ? retObjectGetDefaultThisObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -218,10 +216,9 @@ public class ActivationObject extends microsoft.jscript.ScriptObject  {
         java.lang.Object retObjectGetMemberValue = null;
         try {
             retObjectGetMemberValue = classInstance.Invoke("GetMemberValue", name, lexlevel);
-            JCObject objGetMemberValue = (JCObject)retObjectGetMemberValue;
-            return new NetObject(objGetMemberValue);
+            return new NetObject(retObjectGetMemberValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMemberValue != null ? retObjectGetMemberValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMemberValue != null ? retObjectGetMemberValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -243,10 +240,9 @@ public class ActivationObject extends microsoft.jscript.ScriptObject  {
         java.lang.Object retObjectGetField = null;
         try {
             retObjectGetField = classInstance.Invoke("GetField", name, lexLevel);
-            JCObject objGetField = (JCObject)retObjectGetField;
-            return new FieldInfo(objGetField);
+            return new FieldInfo(retObjectGetField);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetField != null ? retObjectGetField.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetField != null ? retObjectGetField.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -266,10 +262,9 @@ public class ActivationObject extends microsoft.jscript.ScriptObject  {
         java.lang.Object retObjectGetLocalField = null;
         try {
             retObjectGetLocalField = classInstance.Invoke("GetLocalField", name);
-            JCObject objGetLocalField = (JCObject)retObjectGetLocalField;
-            return new FieldInfo(objGetLocalField);
+            return new FieldInfo(retObjectGetLocalField);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLocalField != null ? retObjectGetLocalField.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLocalField != null ? retObjectGetLocalField.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

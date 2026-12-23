@@ -341,10 +341,9 @@ public class RequestCachingSection extends system.configuration.ConfigurationSec
         java.lang.Object retObjectDefaultPolicyLevel = null;
         try {
             retObjectDefaultPolicyLevel = classInstance.Get("DefaultPolicyLevel");
-            JCObject val = (JCObject)retObjectDefaultPolicyLevel;
-            return new RequestCacheLevel(val);
+            return new RequestCacheLevel(retObjectDefaultPolicyLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultPolicyLevel != null ? retObjectDefaultPolicyLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultPolicyLevel != null ? retObjectDefaultPolicyLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -405,10 +404,9 @@ public class RequestCachingSection extends system.configuration.ConfigurationSec
         java.lang.Object retObjectDefaultFtpCachePolicy = null;
         try {
             retObjectDefaultFtpCachePolicy = classInstance.Get("DefaultFtpCachePolicy");
-            JCObject val = (JCObject)retObjectDefaultFtpCachePolicy;
-            return new FtpCachePolicyElement(val);
+            return new FtpCachePolicyElement(retObjectDefaultFtpCachePolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultFtpCachePolicy != null ? retObjectDefaultFtpCachePolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultFtpCachePolicy != null ? retObjectDefaultFtpCachePolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -440,10 +438,9 @@ public class RequestCachingSection extends system.configuration.ConfigurationSec
         java.lang.Object retObjectDefaultHttpCachePolicy = null;
         try {
             retObjectDefaultHttpCachePolicy = classInstance.Get("DefaultHttpCachePolicy");
-            JCObject val = (JCObject)retObjectDefaultHttpCachePolicy;
-            return new HttpCachePolicyElement(val);
+            return new HttpCachePolicyElement(retObjectDefaultHttpCachePolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultHttpCachePolicy != null ? retObjectDefaultHttpCachePolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultHttpCachePolicy != null ? retObjectDefaultHttpCachePolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -475,10 +472,9 @@ public class RequestCachingSection extends system.configuration.ConfigurationSec
         java.lang.Object retObjectUnspecifiedMaximumAge = null;
         try {
             retObjectUnspecifiedMaximumAge = classInstance.Get("UnspecifiedMaximumAge");
-            JCObject val = (JCObject)retObjectUnspecifiedMaximumAge;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectUnspecifiedMaximumAge);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnspecifiedMaximumAge != null ? retObjectUnspecifiedMaximumAge.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnspecifiedMaximumAge != null ? retObjectUnspecifiedMaximumAge.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

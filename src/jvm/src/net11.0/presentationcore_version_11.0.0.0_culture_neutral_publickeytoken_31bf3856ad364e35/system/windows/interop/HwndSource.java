@@ -227,10 +227,9 @@ public class HwndSource extends system.windows.PresentationSource implements Aut
         java.lang.Object retObjectCreateHandleRef = null;
         try {
             retObjectCreateHandleRef = classInstance.Invoke("CreateHandleRef");
-            JCObject objCreateHandleRef = (JCObject)retObjectCreateHandleRef;
-            return new HandleRef(objCreateHandleRef);
+            return new HandleRef(retObjectCreateHandleRef);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateHandleRef != null ? retObjectCreateHandleRef.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateHandleRef != null ? retObjectCreateHandleRef.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -479,10 +478,9 @@ public class HwndSource extends system.windows.PresentationSource implements Aut
         java.lang.Object retObjectChildKeyboardInputSinks = null;
         try {
             retObjectChildKeyboardInputSinks = classInstance.Get("ChildKeyboardInputSinks");
-            JCObject val = (JCObject)retObjectChildKeyboardInputSinks;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectChildKeyboardInputSinks);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChildKeyboardInputSinks != null ? retObjectChildKeyboardInputSinks.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChildKeyboardInputSinks != null ? retObjectChildKeyboardInputSinks.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -501,10 +499,9 @@ public class HwndSource extends system.windows.PresentationSource implements Aut
         java.lang.Object retObjectRestoreFocusMode = null;
         try {
             retObjectRestoreFocusMode = classInstance.Get("RestoreFocusMode");
-            JCObject val = (JCObject)retObjectRestoreFocusMode;
-            return new RestoreFocusMode(val);
+            return new RestoreFocusMode(retObjectRestoreFocusMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRestoreFocusMode != null ? retObjectRestoreFocusMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRestoreFocusMode != null ? retObjectRestoreFocusMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -523,10 +520,9 @@ public class HwndSource extends system.windows.PresentationSource implements Aut
         java.lang.Object retObjectCompositionTarget = null;
         try {
             retObjectCompositionTarget = classInstance.Get("CompositionTarget");
-            JCObject val = (JCObject)retObjectCompositionTarget;
-            return new HwndTarget(val);
+            return new HwndTarget(retObjectCompositionTarget);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompositionTarget != null ? retObjectCompositionTarget.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompositionTarget != null ? retObjectCompositionTarget.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -553,10 +549,9 @@ public class HwndSource extends system.windows.PresentationSource implements Aut
         java.lang.Object retObjectSizeToContent = null;
         try {
             retObjectSizeToContent = classInstance.Get("SizeToContent");
-            JCObject val = (JCObject)retObjectSizeToContent;
-            return new SizeToContent(val);
+            return new SizeToContent(retObjectSizeToContent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSizeToContent != null ? retObjectSizeToContent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSizeToContent != null ? retObjectSizeToContent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

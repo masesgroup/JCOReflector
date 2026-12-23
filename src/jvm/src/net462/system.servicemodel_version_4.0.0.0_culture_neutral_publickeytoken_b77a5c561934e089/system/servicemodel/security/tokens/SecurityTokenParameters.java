@@ -185,10 +185,9 @@ public class SecurityTokenParameters extends NetObject  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new SecurityTokenParameters(objClone);
+            return new SecurityTokenParameters(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -249,10 +248,9 @@ public class SecurityTokenParameters extends NetObject  {
         java.lang.Object retObjectInclusionMode = null;
         try {
             retObjectInclusionMode = classInstance.Get("InclusionMode");
-            JCObject val = (JCObject)retObjectInclusionMode;
-            return new SecurityTokenInclusionMode(val);
+            return new SecurityTokenInclusionMode(retObjectInclusionMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInclusionMode != null ? retObjectInclusionMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInclusionMode != null ? retObjectInclusionMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -305,10 +303,9 @@ public class SecurityTokenParameters extends NetObject  {
         java.lang.Object retObjectReferenceStyle = null;
         try {
             retObjectReferenceStyle = classInstance.Get("ReferenceStyle");
-            JCObject val = (JCObject)retObjectReferenceStyle;
-            return new SecurityTokenReferenceStyle(val);
+            return new SecurityTokenReferenceStyle(retObjectReferenceStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReferenceStyle != null ? retObjectReferenceStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReferenceStyle != null ? retObjectReferenceStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -236,10 +236,9 @@ public class MouseBinding extends system.windows.input.InputBinding  {
         java.lang.Object retObjectMouseAction = null;
         try {
             retObjectMouseAction = classInstance.Get("MouseAction");
-            JCObject val = (JCObject)retObjectMouseAction;
-            return new MouseAction(val);
+            return new MouseAction(retObjectMouseAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMouseAction != null ? retObjectMouseAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMouseAction != null ? retObjectMouseAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

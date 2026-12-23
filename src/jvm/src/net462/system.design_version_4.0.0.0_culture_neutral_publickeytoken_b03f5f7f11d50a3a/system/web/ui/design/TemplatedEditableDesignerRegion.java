@@ -231,10 +231,9 @@ public class TemplatedEditableDesignerRegion extends system.web.ui.design.Editab
         java.lang.Object retObjectTemplateDefinition = null;
         try {
             retObjectTemplateDefinition = classInstance.Get("TemplateDefinition");
-            JCObject val = (JCObject)retObjectTemplateDefinition;
-            return new TemplateDefinition(val);
+            return new TemplateDefinition(retObjectTemplateDefinition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTemplateDefinition != null ? retObjectTemplateDefinition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTemplateDefinition != null ? retObjectTemplateDefinition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

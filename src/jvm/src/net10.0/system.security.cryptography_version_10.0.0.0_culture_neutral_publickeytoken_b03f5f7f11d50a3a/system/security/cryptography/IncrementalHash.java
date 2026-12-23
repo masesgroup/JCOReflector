@@ -241,10 +241,9 @@ public class IncrementalHash extends NetObject implements AutoCloseable {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new IncrementalHash(objClone);
+            return new IncrementalHash(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -274,10 +273,9 @@ public class IncrementalHash extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateHash = null;
         try {
             retObjectCreateHash = classType.Invoke("CreateHash", hashAlgorithm == null ? null : hashAlgorithm.getJCOInstance());
-            JCObject objCreateHash = (JCObject)retObjectCreateHash;
-            return new IncrementalHash(objCreateHash);
+            return new IncrementalHash(retObjectCreateHash);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateHash != null ? retObjectCreateHash.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateHash != null ? retObjectCreateHash.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -310,10 +308,9 @@ public class IncrementalHash extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateHMAC = null;
         try {
             retObjectCreateHMAC = classType.Invoke("CreateHMAC", hashAlgorithm == null ? null : hashAlgorithm.getJCOInstance(), key);
-            JCObject objCreateHMAC = (JCObject)retObjectCreateHMAC;
-            return new IncrementalHash(objCreateHMAC);
+            return new IncrementalHash(retObjectCreateHMAC);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateHMAC != null ? retObjectCreateHMAC.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateHMAC != null ? retObjectCreateHMAC.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -346,10 +343,9 @@ public class IncrementalHash extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateHMAC = null;
         try {
             retObjectCreateHMAC = classType.Invoke("CreateHMAC", dupParam0 == null ? null : dupParam0.getJCOInstance(), dupParam1.getJCRefOut());
-            JCObject objCreateHMAC = (JCObject)retObjectCreateHMAC;
-            return new IncrementalHash(objCreateHMAC);
+            return new IncrementalHash(retObjectCreateHMAC);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateHMAC != null ? retObjectCreateHMAC.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateHMAC != null ? retObjectCreateHMAC.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -563,10 +559,9 @@ public class IncrementalHash extends NetObject implements AutoCloseable {
         java.lang.Object retObjectAlgorithmName = null;
         try {
             retObjectAlgorithmName = classInstance.Get("AlgorithmName");
-            JCObject val = (JCObject)retObjectAlgorithmName;
-            return new HashAlgorithmName(val);
+            return new HashAlgorithmName(retObjectAlgorithmName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAlgorithmName != null ? retObjectAlgorithmName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAlgorithmName != null ? retObjectAlgorithmName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

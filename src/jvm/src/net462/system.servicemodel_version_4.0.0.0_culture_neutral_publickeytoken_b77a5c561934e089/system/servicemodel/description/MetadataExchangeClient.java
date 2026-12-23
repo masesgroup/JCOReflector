@@ -344,10 +344,9 @@ public class MetadataExchangeClient extends NetObject  {
         java.lang.Object retObjectBeginGetMetadata = null;
         try {
             retObjectBeginGetMetadata = classInstance.Invoke("BeginGetMetadata", callback, asyncState == null ? null : asyncState.getJCOInstance());
-            JCObject objBeginGetMetadata = (JCObject)retObjectBeginGetMetadata;
-            return new IAsyncResultImplementation(objBeginGetMetadata);
+            return new IAsyncResultImplementation(retObjectBeginGetMetadata);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginGetMetadata != null ? retObjectBeginGetMetadata.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginGetMetadata != null ? retObjectBeginGetMetadata.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -388,10 +387,9 @@ public class MetadataExchangeClient extends NetObject  {
         java.lang.Object retObjectBeginGetMetadata = null;
         try {
             retObjectBeginGetMetadata = classInstance.Invoke("BeginGetMetadata", address == null ? null : address.getJCOInstance(), callback, asyncState == null ? null : asyncState.getJCOInstance());
-            JCObject objBeginGetMetadata = (JCObject)retObjectBeginGetMetadata;
-            return new IAsyncResultImplementation(objBeginGetMetadata);
+            return new IAsyncResultImplementation(retObjectBeginGetMetadata);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginGetMetadata != null ? retObjectBeginGetMetadata.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginGetMetadata != null ? retObjectBeginGetMetadata.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -434,10 +432,9 @@ public class MetadataExchangeClient extends NetObject  {
         java.lang.Object retObjectBeginGetMetadata = null;
         try {
             retObjectBeginGetMetadata = classInstance.Invoke("BeginGetMetadata", address == null ? null : address.getJCOInstance(), mode == null ? null : mode.getJCOInstance(), callback, asyncState == null ? null : asyncState.getJCOInstance());
-            JCObject objBeginGetMetadata = (JCObject)retObjectBeginGetMetadata;
-            return new IAsyncResultImplementation(objBeginGetMetadata);
+            return new IAsyncResultImplementation(retObjectBeginGetMetadata);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginGetMetadata != null ? retObjectBeginGetMetadata.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginGetMetadata != null ? retObjectBeginGetMetadata.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -476,10 +473,9 @@ public class MetadataExchangeClient extends NetObject  {
         java.lang.Object retObjectEndGetMetadata = null;
         try {
             retObjectEndGetMetadata = classInstance.Invoke("EndGetMetadata", result == null ? null : result.getJCOInstance());
-            JCObject objEndGetMetadata = (JCObject)retObjectEndGetMetadata;
-            return new MetadataSet(objEndGetMetadata);
+            return new MetadataSet(retObjectEndGetMetadata);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndGetMetadata != null ? retObjectEndGetMetadata.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndGetMetadata != null ? retObjectEndGetMetadata.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -508,10 +504,9 @@ public class MetadataExchangeClient extends NetObject  {
         java.lang.Object retObjectGetMetadata = null;
         try {
             retObjectGetMetadata = classInstance.Invoke("GetMetadata");
-            JCObject objGetMetadata = (JCObject)retObjectGetMetadata;
-            return new MetadataSet(objGetMetadata);
+            return new MetadataSet(retObjectGetMetadata);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMetadata != null ? retObjectGetMetadata.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMetadata != null ? retObjectGetMetadata.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -550,10 +545,9 @@ public class MetadataExchangeClient extends NetObject  {
         java.lang.Object retObjectGetMetadata = null;
         try {
             retObjectGetMetadata = classInstance.Invoke("GetMetadata", address == null ? null : address.getJCOInstance());
-            JCObject objGetMetadata = (JCObject)retObjectGetMetadata;
-            return new MetadataSet(objGetMetadata);
+            return new MetadataSet(retObjectGetMetadata);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMetadata != null ? retObjectGetMetadata.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMetadata != null ? retObjectGetMetadata.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -593,10 +587,9 @@ public class MetadataExchangeClient extends NetObject  {
         java.lang.Object retObjectGetMetadata = null;
         try {
             retObjectGetMetadata = classInstance.Invoke("GetMetadata", address == null ? null : address.getJCOInstance(), via == null ? null : via.getJCOInstance());
-            JCObject objGetMetadata = (JCObject)retObjectGetMetadata;
-            return new MetadataSet(objGetMetadata);
+            return new MetadataSet(retObjectGetMetadata);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMetadata != null ? retObjectGetMetadata.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMetadata != null ? retObjectGetMetadata.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -636,10 +629,9 @@ public class MetadataExchangeClient extends NetObject  {
         java.lang.Object retObjectGetMetadata = null;
         try {
             retObjectGetMetadata = classInstance.Invoke("GetMetadata", address == null ? null : address.getJCOInstance(), mode == null ? null : mode.getJCOInstance());
-            JCObject objGetMetadata = (JCObject)retObjectGetMetadata;
-            return new MetadataSet(objGetMetadata);
+            return new MetadataSet(retObjectGetMetadata);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMetadata != null ? retObjectGetMetadata.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMetadata != null ? retObjectGetMetadata.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -670,10 +662,9 @@ public class MetadataExchangeClient extends NetObject  {
         java.lang.Object retObjectGetMetadataAsync = null;
         try {
             retObjectGetMetadataAsync = classInstance.Invoke("GetMetadataAsync");
-            JCObject objGetMetadataAsync = (JCObject)retObjectGetMetadataAsync;
-            return new Task_1(objGetMetadataAsync);
+            return new Task_1(retObjectGetMetadataAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMetadataAsync != null ? retObjectGetMetadataAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMetadataAsync != null ? retObjectGetMetadataAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -715,10 +706,9 @@ public class MetadataExchangeClient extends NetObject  {
         java.lang.Object retObjectGetMetadataAsync = null;
         try {
             retObjectGetMetadataAsync = classInstance.Invoke("GetMetadataAsync", address == null ? null : address.getJCOInstance());
-            JCObject objGetMetadataAsync = (JCObject)retObjectGetMetadataAsync;
-            return new Task_1(objGetMetadataAsync);
+            return new Task_1(retObjectGetMetadataAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMetadataAsync != null ? retObjectGetMetadataAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMetadataAsync != null ? retObjectGetMetadataAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -761,10 +751,9 @@ public class MetadataExchangeClient extends NetObject  {
         java.lang.Object retObjectGetMetadataAsync = null;
         try {
             retObjectGetMetadataAsync = classInstance.Invoke("GetMetadataAsync", address == null ? null : address.getJCOInstance(), via == null ? null : via.getJCOInstance());
-            JCObject objGetMetadataAsync = (JCObject)retObjectGetMetadataAsync;
-            return new Task_1(objGetMetadataAsync);
+            return new Task_1(retObjectGetMetadataAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMetadataAsync != null ? retObjectGetMetadataAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMetadataAsync != null ? retObjectGetMetadataAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -809,10 +798,9 @@ public class MetadataExchangeClient extends NetObject  {
         java.lang.Object retObjectGetMetadataAsync = null;
         try {
             retObjectGetMetadataAsync = classInstance.Invoke("GetMetadataAsync", address == null ? null : address.getJCOInstance(), mode == null ? null : mode.getJCOInstance());
-            JCObject objGetMetadataAsync = (JCObject)retObjectGetMetadataAsync;
-            return new Task_1(objGetMetadataAsync);
+            return new Task_1(retObjectGetMetadataAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMetadataAsync != null ? retObjectGetMetadataAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMetadataAsync != null ? retObjectGetMetadataAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -952,10 +940,9 @@ public class MetadataExchangeClient extends NetObject  {
         java.lang.Object retObjectHttpCredentials = null;
         try {
             retObjectHttpCredentials = classInstance.Get("HttpCredentials");
-            JCObject val = (JCObject)retObjectHttpCredentials;
-            return new ICredentialsImplementation(val);
+            return new ICredentialsImplementation(retObjectHttpCredentials);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHttpCredentials != null ? retObjectHttpCredentials.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHttpCredentials != null ? retObjectHttpCredentials.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -993,10 +980,9 @@ public class MetadataExchangeClient extends NetObject  {
         java.lang.Object retObjectSoapCredentials = null;
         try {
             retObjectSoapCredentials = classInstance.Get("SoapCredentials");
-            JCObject val = (JCObject)retObjectSoapCredentials;
-            return new ClientCredentials(val);
+            return new ClientCredentials(retObjectSoapCredentials);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSoapCredentials != null ? retObjectSoapCredentials.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSoapCredentials != null ? retObjectSoapCredentials.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1044,10 +1030,9 @@ public class MetadataExchangeClient extends NetObject  {
         java.lang.Object retObjectOperationTimeout = null;
         try {
             retObjectOperationTimeout = classInstance.Get("OperationTimeout");
-            JCObject val = (JCObject)retObjectOperationTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectOperationTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOperationTimeout != null ? retObjectOperationTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOperationTimeout != null ? retObjectOperationTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

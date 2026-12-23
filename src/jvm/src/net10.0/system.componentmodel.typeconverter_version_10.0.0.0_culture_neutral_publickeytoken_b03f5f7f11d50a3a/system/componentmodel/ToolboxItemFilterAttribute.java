@@ -235,10 +235,9 @@ public class ToolboxItemFilterAttribute extends system.Attribute  {
         java.lang.Object retObjectFilterType = null;
         try {
             retObjectFilterType = classInstance.Get("FilterType");
-            JCObject val = (JCObject)retObjectFilterType;
-            return new ToolboxItemFilterType(val);
+            return new ToolboxItemFilterType(retObjectFilterType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFilterType != null ? retObjectFilterType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFilterType != null ? retObjectFilterType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

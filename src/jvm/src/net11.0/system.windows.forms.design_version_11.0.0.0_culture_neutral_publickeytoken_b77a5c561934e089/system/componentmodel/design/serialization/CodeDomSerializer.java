@@ -203,10 +203,9 @@ public class CodeDomSerializer extends system.componentmodel.design.serializatio
         java.lang.Object retObjectSerializeMember = null;
         try {
             retObjectSerializeMember = classInstance.Invoke("SerializeMember", manager == null ? null : manager.getJCOInstance(), owningObject == null ? null : owningObject.getJCOInstance(), member == null ? null : member.getJCOInstance());
-            JCObject objSerializeMember = (JCObject)retObjectSerializeMember;
-            return new CodeStatementCollection(objSerializeMember);
+            return new CodeStatementCollection(retObjectSerializeMember);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSerializeMember != null ? retObjectSerializeMember.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSerializeMember != null ? retObjectSerializeMember.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -241,10 +240,9 @@ public class CodeDomSerializer extends system.componentmodel.design.serializatio
         java.lang.Object retObjectSerializeMemberAbsolute = null;
         try {
             retObjectSerializeMemberAbsolute = classInstance.Invoke("SerializeMemberAbsolute", manager == null ? null : manager.getJCOInstance(), owningObject == null ? null : owningObject.getJCOInstance(), member == null ? null : member.getJCOInstance());
-            JCObject objSerializeMemberAbsolute = (JCObject)retObjectSerializeMemberAbsolute;
-            return new CodeStatementCollection(objSerializeMemberAbsolute);
+            return new CodeStatementCollection(retObjectSerializeMemberAbsolute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSerializeMemberAbsolute != null ? retObjectSerializeMemberAbsolute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSerializeMemberAbsolute != null ? retObjectSerializeMemberAbsolute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -281,10 +279,9 @@ public class CodeDomSerializer extends system.componentmodel.design.serializatio
         java.lang.Object retObjectDeserialize = null;
         try {
             retObjectDeserialize = classInstance.Invoke("Deserialize", manager == null ? null : manager.getJCOInstance(), codeObject == null ? null : codeObject.getJCOInstance());
-            JCObject objDeserialize = (JCObject)retObjectDeserialize;
-            return new NetObject(objDeserialize);
+            return new NetObject(retObjectDeserialize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeserialize != null ? retObjectDeserialize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeserialize != null ? retObjectDeserialize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -320,10 +317,9 @@ public class CodeDomSerializer extends system.componentmodel.design.serializatio
         java.lang.Object retObjectSerialize = null;
         try {
             retObjectSerialize = classInstance.Invoke("Serialize", manager == null ? null : manager.getJCOInstance(), value == null ? null : value.getJCOInstance());
-            JCObject objSerialize = (JCObject)retObjectSerialize;
-            return new NetObject(objSerialize);
+            return new NetObject(retObjectSerialize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSerialize != null ? retObjectSerialize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSerialize != null ? retObjectSerialize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -361,10 +357,9 @@ public class CodeDomSerializer extends system.componentmodel.design.serializatio
         java.lang.Object retObjectSerializeAbsolute = null;
         try {
             retObjectSerializeAbsolute = classInstance.Invoke("SerializeAbsolute", manager == null ? null : manager.getJCOInstance(), value == null ? null : value.getJCOInstance());
-            JCObject objSerializeAbsolute = (JCObject)retObjectSerializeAbsolute;
-            return new NetObject(objSerializeAbsolute);
+            return new NetObject(retObjectSerializeAbsolute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSerializeAbsolute != null ? retObjectSerializeAbsolute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSerializeAbsolute != null ? retObjectSerializeAbsolute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

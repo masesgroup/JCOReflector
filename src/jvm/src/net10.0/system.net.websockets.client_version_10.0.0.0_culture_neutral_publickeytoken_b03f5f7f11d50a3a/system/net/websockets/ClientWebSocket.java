@@ -219,10 +219,9 @@ public class ClientWebSocket extends system.net.websockets.WebSocket  {
         java.lang.Object retObjectCloseAsync = null;
         try {
             retObjectCloseAsync = classInstance.Invoke("CloseAsync", closeStatus == null ? null : closeStatus.getJCOInstance(), statusDescription, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objCloseAsync = (JCObject)retObjectCloseAsync;
-            return new Task(objCloseAsync);
+            return new Task(retObjectCloseAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloseAsync != null ? retObjectCloseAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloseAsync != null ? retObjectCloseAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -252,10 +251,9 @@ public class ClientWebSocket extends system.net.websockets.WebSocket  {
         java.lang.Object retObjectCloseOutputAsync = null;
         try {
             retObjectCloseOutputAsync = classInstance.Invoke("CloseOutputAsync", closeStatus == null ? null : closeStatus.getJCOInstance(), statusDescription, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objCloseOutputAsync = (JCObject)retObjectCloseOutputAsync;
-            return new Task(objCloseOutputAsync);
+            return new Task(retObjectCloseOutputAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloseOutputAsync != null ? retObjectCloseOutputAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloseOutputAsync != null ? retObjectCloseOutputAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -287,10 +285,9 @@ public class ClientWebSocket extends system.net.websockets.WebSocket  {
         java.lang.Object retObjectConnectAsync = null;
         try {
             retObjectConnectAsync = classInstance.Invoke("ConnectAsync", uri == null ? null : uri.getJCOInstance(), invoker == null ? null : invoker.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objConnectAsync = (JCObject)retObjectConnectAsync;
-            return new Task(objConnectAsync);
+            return new Task(retObjectConnectAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnectAsync != null ? retObjectConnectAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnectAsync != null ? retObjectConnectAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -319,10 +316,9 @@ public class ClientWebSocket extends system.net.websockets.WebSocket  {
         java.lang.Object retObjectConnectAsync = null;
         try {
             retObjectConnectAsync = classInstance.Invoke("ConnectAsync", uri == null ? null : uri.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objConnectAsync = (JCObject)retObjectConnectAsync;
-            return new Task(objConnectAsync);
+            return new Task(retObjectConnectAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnectAsync != null ? retObjectConnectAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnectAsync != null ? retObjectConnectAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -353,10 +349,9 @@ public class ClientWebSocket extends system.net.websockets.WebSocket  {
         java.lang.Object retObjectSendAsync = null;
         try {
             retObjectSendAsync = classInstance.Invoke("SendAsync", buffer == null ? null : buffer.getJCOInstance(), messageType == null ? null : messageType.getJCOInstance(), endOfMessage, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objSendAsync = (JCObject)retObjectSendAsync;
-            return new Task(objSendAsync);
+            return new Task(retObjectSendAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -385,10 +380,9 @@ public class ClientWebSocket extends system.net.websockets.WebSocket  {
         java.lang.Object retObjectReceiveAsync = null;
         try {
             retObjectReceiveAsync = classInstance.Invoke("ReceiveAsync", buffer == null ? null : buffer.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objReceiveAsync = (JCObject)retObjectReceiveAsync;
-            return new Task_1(objReceiveAsync);
+            return new Task_1(retObjectReceiveAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReceiveAsync != null ? retObjectReceiveAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReceiveAsync != null ? retObjectReceiveAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -419,10 +413,9 @@ public class ClientWebSocket extends system.net.websockets.WebSocket  {
         java.lang.Object retObjectSendAsync = null;
         try {
             retObjectSendAsync = classInstance.Invoke("SendAsync", buffer == null ? null : buffer.getJCOInstance(), messageType == null ? null : messageType.getJCOInstance(), endOfMessage, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objSendAsync = (JCObject)retObjectSendAsync;
-            return new ValueTask(objSendAsync);
+            return new ValueTask(retObjectSendAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -453,10 +446,9 @@ public class ClientWebSocket extends system.net.websockets.WebSocket  {
         java.lang.Object retObjectSendAsync = null;
         try {
             retObjectSendAsync = classInstance.Invoke("SendAsync", buffer == null ? null : buffer.getJCOInstance(), messageType == null ? null : messageType.getJCOInstance(), messageFlags == null ? null : messageFlags.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objSendAsync = (JCObject)retObjectSendAsync;
-            return new ValueTask(objSendAsync);
+            return new ValueTask(retObjectSendAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -485,10 +477,9 @@ public class ClientWebSocket extends system.net.websockets.WebSocket  {
         java.lang.Object retObjectReceiveAsync = null;
         try {
             retObjectReceiveAsync = classInstance.Invoke("ReceiveAsync", buffer == null ? null : buffer.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objReceiveAsync = (JCObject)retObjectReceiveAsync;
-            return new ValueTask_1(objReceiveAsync);
+            return new ValueTask_1(retObjectReceiveAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReceiveAsync != null ? retObjectReceiveAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReceiveAsync != null ? retObjectReceiveAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -560,10 +551,9 @@ public class ClientWebSocket extends system.net.websockets.WebSocket  {
         java.lang.Object retObjectHttpResponseHeaders = null;
         try {
             retObjectHttpResponseHeaders = classInstance.Get("HttpResponseHeaders");
-            JCObject val = (JCObject)retObjectHttpResponseHeaders;
-            return new IReadOnlyDictionary_2Implementation(val);
+            return new IReadOnlyDictionary_2Implementation(retObjectHttpResponseHeaders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHttpResponseHeaders != null ? retObjectHttpResponseHeaders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHttpResponseHeaders != null ? retObjectHttpResponseHeaders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -599,10 +589,9 @@ public class ClientWebSocket extends system.net.websockets.WebSocket  {
         java.lang.Object retObjectHttpStatusCode = null;
         try {
             retObjectHttpStatusCode = classInstance.Get("HttpStatusCode");
-            JCObject val = (JCObject)retObjectHttpStatusCode;
-            return new HttpStatusCode(val);
+            return new HttpStatusCode(retObjectHttpStatusCode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHttpStatusCode != null ? retObjectHttpStatusCode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHttpStatusCode != null ? retObjectHttpStatusCode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -621,10 +610,9 @@ public class ClientWebSocket extends system.net.websockets.WebSocket  {
         java.lang.Object retObjectOptions = null;
         try {
             retObjectOptions = classInstance.Get("Options");
-            JCObject val = (JCObject)retObjectOptions;
-            return new ClientWebSocketOptions(val);
+            return new ClientWebSocketOptions(retObjectOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOptions != null ? retObjectOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOptions != null ? retObjectOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

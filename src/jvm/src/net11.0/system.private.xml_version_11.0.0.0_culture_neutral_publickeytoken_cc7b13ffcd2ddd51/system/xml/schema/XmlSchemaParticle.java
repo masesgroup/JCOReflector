@@ -173,10 +173,9 @@ public class XmlSchemaParticle extends system.xml.schema.XmlSchemaAnnotated  {
         java.lang.Object retObjectMaxOccurs = null;
         try {
             retObjectMaxOccurs = classInstance.Get("MaxOccurs");
-            JCObject val = (JCObject)retObjectMaxOccurs;
-            return new Decimal(val);
+            return new Decimal(retObjectMaxOccurs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaxOccurs != null ? retObjectMaxOccurs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaxOccurs != null ? retObjectMaxOccurs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -223,10 +222,9 @@ public class XmlSchemaParticle extends system.xml.schema.XmlSchemaAnnotated  {
         java.lang.Object retObjectMinOccurs = null;
         try {
             retObjectMinOccurs = classInstance.Get("MinOccurs");
-            JCObject val = (JCObject)retObjectMinOccurs;
-            return new Decimal(val);
+            return new Decimal(retObjectMinOccurs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinOccurs != null ? retObjectMinOccurs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinOccurs != null ? retObjectMinOccurs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

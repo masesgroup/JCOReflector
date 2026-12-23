@@ -427,10 +427,9 @@ public class ApplicationManifest extends microsoft.build.tasks.deployment.manife
         java.lang.Object retObjectXmlEntryPointIdentity = null;
         try {
             retObjectXmlEntryPointIdentity = classInstance.Get("XmlEntryPointIdentity");
-            JCObject val = (JCObject)retObjectXmlEntryPointIdentity;
-            return new AssemblyIdentity(val);
+            return new AssemblyIdentity(retObjectXmlEntryPointIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXmlEntryPointIdentity != null ? retObjectXmlEntryPointIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXmlEntryPointIdentity != null ? retObjectXmlEntryPointIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -514,10 +513,9 @@ public class ApplicationManifest extends microsoft.build.tasks.deployment.manife
         java.lang.Object retObjectFileAssociations = null;
         try {
             retObjectFileAssociations = classInstance.Get("FileAssociations");
-            JCObject val = (JCObject)retObjectFileAssociations;
-            return new FileAssociationCollection(val);
+            return new FileAssociationCollection(retObjectFileAssociations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFileAssociations != null ? retObjectFileAssociations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFileAssociations != null ? retObjectFileAssociations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -536,10 +534,9 @@ public class ApplicationManifest extends microsoft.build.tasks.deployment.manife
         java.lang.Object retObjectTrustInfo = null;
         try {
             retObjectTrustInfo = classInstance.Get("TrustInfo");
-            JCObject val = (JCObject)retObjectTrustInfo;
-            return new TrustInfo(val);
+            return new TrustInfo(retObjectTrustInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrustInfo != null ? retObjectTrustInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrustInfo != null ? retObjectTrustInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

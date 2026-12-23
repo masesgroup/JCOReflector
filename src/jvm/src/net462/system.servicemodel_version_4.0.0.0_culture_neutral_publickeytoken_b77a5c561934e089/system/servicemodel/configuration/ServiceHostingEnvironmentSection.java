@@ -528,10 +528,9 @@ public class ServiceHostingEnvironmentSection extends system.configuration.Confi
         java.lang.Object retObjectBaseAddressPrefixFilters = null;
         try {
             retObjectBaseAddressPrefixFilters = classInstance.Get("BaseAddressPrefixFilters");
-            JCObject val = (JCObject)retObjectBaseAddressPrefixFilters;
-            return new BaseAddressPrefixFilterElementCollection(val);
+            return new BaseAddressPrefixFilterElementCollection(retObjectBaseAddressPrefixFilters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBaseAddressPrefixFilters != null ? retObjectBaseAddressPrefixFilters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBaseAddressPrefixFilters != null ? retObjectBaseAddressPrefixFilters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -567,10 +566,9 @@ public class ServiceHostingEnvironmentSection extends system.configuration.Confi
         java.lang.Object retObjectServiceActivations = null;
         try {
             retObjectServiceActivations = classInstance.Get("ServiceActivations");
-            JCObject val = (JCObject)retObjectServiceActivations;
-            return new ServiceActivationElementCollection(val);
+            return new ServiceActivationElementCollection(retObjectServiceActivations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServiceActivations != null ? retObjectServiceActivations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServiceActivations != null ? retObjectServiceActivations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -606,10 +604,9 @@ public class ServiceHostingEnvironmentSection extends system.configuration.Confi
         java.lang.Object retObjectTransportConfigurationTypes = null;
         try {
             retObjectTransportConfigurationTypes = classInstance.Get("TransportConfigurationTypes");
-            JCObject val = (JCObject)retObjectTransportConfigurationTypes;
-            return new TransportConfigurationTypeElementCollection(val);
+            return new TransportConfigurationTypeElementCollection(retObjectTransportConfigurationTypes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransportConfigurationTypes != null ? retObjectTransportConfigurationTypes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransportConfigurationTypes != null ? retObjectTransportConfigurationTypes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -183,10 +183,9 @@ public class AddressHeader extends NetObject  {
         java.lang.Object retObjectCreateAddressHeader = null;
         try {
             retObjectCreateAddressHeader = classType.Invoke("CreateAddressHeader", value == null ? null : value.getJCOInstance());
-            JCObject objCreateAddressHeader = (JCObject)retObjectCreateAddressHeader;
-            return new AddressHeader(objCreateAddressHeader);
+            return new AddressHeader(retObjectCreateAddressHeader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateAddressHeader != null ? retObjectCreateAddressHeader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateAddressHeader != null ? retObjectCreateAddressHeader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -220,10 +219,9 @@ public class AddressHeader extends NetObject  {
         java.lang.Object retObjectCreateAddressHeader = null;
         try {
             retObjectCreateAddressHeader = classType.Invoke("CreateAddressHeader", value == null ? null : value.getJCOInstance(), serializer == null ? null : serializer.getJCOInstance());
-            JCObject objCreateAddressHeader = (JCObject)retObjectCreateAddressHeader;
-            return new AddressHeader(objCreateAddressHeader);
+            return new AddressHeader(retObjectCreateAddressHeader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateAddressHeader != null ? retObjectCreateAddressHeader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateAddressHeader != null ? retObjectCreateAddressHeader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -253,10 +251,9 @@ public class AddressHeader extends NetObject  {
         java.lang.Object retObjectCreateAddressHeader = null;
         try {
             retObjectCreateAddressHeader = classType.Invoke("CreateAddressHeader", name, ns, value == null ? null : value.getJCOInstance());
-            JCObject objCreateAddressHeader = (JCObject)retObjectCreateAddressHeader;
-            return new AddressHeader(objCreateAddressHeader);
+            return new AddressHeader(retObjectCreateAddressHeader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateAddressHeader != null ? retObjectCreateAddressHeader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateAddressHeader != null ? retObjectCreateAddressHeader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -290,10 +287,9 @@ public class AddressHeader extends NetObject  {
         java.lang.Object retObjectCreateAddressHeader = null;
         try {
             retObjectCreateAddressHeader = classType.Invoke("CreateAddressHeader", name, ns, value == null ? null : value.getJCOInstance(), serializer == null ? null : serializer.getJCOInstance());
-            JCObject objCreateAddressHeader = (JCObject)retObjectCreateAddressHeader;
-            return new AddressHeader(objCreateAddressHeader);
+            return new AddressHeader(retObjectCreateAddressHeader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateAddressHeader != null ? retObjectCreateAddressHeader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateAddressHeader != null ? retObjectCreateAddressHeader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -312,10 +308,9 @@ public class AddressHeader extends NetObject  {
         java.lang.Object retObjectToMessageHeader = null;
         try {
             retObjectToMessageHeader = classInstance.Invoke("ToMessageHeader");
-            JCObject objToMessageHeader = (JCObject)retObjectToMessageHeader;
-            return new MessageHeader(objToMessageHeader);
+            return new MessageHeader(retObjectToMessageHeader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToMessageHeader != null ? retObjectToMessageHeader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToMessageHeader != null ? retObjectToMessageHeader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -350,10 +345,9 @@ public class AddressHeader extends NetObject  {
         java.lang.Object retObjectGetAddressHeaderReader = null;
         try {
             retObjectGetAddressHeaderReader = classInstance.Invoke("GetAddressHeaderReader");
-            JCObject objGetAddressHeaderReader = (JCObject)retObjectGetAddressHeaderReader;
-            return new XmlDictionaryReader(objGetAddressHeaderReader);
+            return new XmlDictionaryReader(retObjectGetAddressHeaderReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAddressHeaderReader != null ? retObjectGetAddressHeaderReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAddressHeaderReader != null ? retObjectGetAddressHeaderReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

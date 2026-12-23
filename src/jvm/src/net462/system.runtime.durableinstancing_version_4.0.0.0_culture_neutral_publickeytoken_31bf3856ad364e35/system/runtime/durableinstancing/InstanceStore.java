@@ -195,10 +195,9 @@ public class InstanceStore extends NetObject  {
         java.lang.Object retObjectEndWaitForEvents = null;
         try {
             retObjectEndWaitForEvents = classInstance.Invoke("EndWaitForEvents", result == null ? null : result.getJCOInstance());
-            JCObject objEndWaitForEvents = (JCObject)retObjectEndWaitForEvents;
-            return new List_1(objEndWaitForEvents);
+            return new List_1(retObjectEndWaitForEvents);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndWaitForEvents != null ? retObjectEndWaitForEvents.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndWaitForEvents != null ? retObjectEndWaitForEvents.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -237,10 +236,9 @@ public class InstanceStore extends NetObject  {
         java.lang.Object retObjectWaitForEvents = null;
         try {
             retObjectWaitForEvents = classInstance.Invoke("WaitForEvents", handle == null ? null : handle.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance());
-            JCObject objWaitForEvents = (JCObject)retObjectWaitForEvents;
-            return new List_1(objWaitForEvents);
+            return new List_1(retObjectWaitForEvents);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitForEvents != null ? retObjectWaitForEvents.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitForEvents != null ? retObjectWaitForEvents.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -285,10 +283,9 @@ public class InstanceStore extends NetObject  {
         java.lang.Object retObjectBeginExecute = null;
         try {
             retObjectBeginExecute = classInstance.Invoke("BeginExecute", handle == null ? null : handle.getJCOInstance(), command == null ? null : command.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginExecute = (JCObject)retObjectBeginExecute;
-            return new IAsyncResultImplementation(objBeginExecute);
+            return new IAsyncResultImplementation(retObjectBeginExecute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginExecute != null ? retObjectBeginExecute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginExecute != null ? retObjectBeginExecute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -333,10 +330,9 @@ public class InstanceStore extends NetObject  {
         java.lang.Object retObjectBeginWaitForEvents = null;
         try {
             retObjectBeginWaitForEvents = classInstance.Invoke("BeginWaitForEvents", handle == null ? null : handle.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginWaitForEvents = (JCObject)retObjectBeginWaitForEvents;
-            return new IAsyncResultImplementation(objBeginWaitForEvents);
+            return new IAsyncResultImplementation(retObjectBeginWaitForEvents);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginWaitForEvents != null ? retObjectBeginWaitForEvents.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginWaitForEvents != null ? retObjectBeginWaitForEvents.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -355,10 +351,9 @@ public class InstanceStore extends NetObject  {
         java.lang.Object retObjectCreateInstanceHandle = null;
         try {
             retObjectCreateInstanceHandle = classInstance.Invoke("CreateInstanceHandle");
-            JCObject objCreateInstanceHandle = (JCObject)retObjectCreateInstanceHandle;
-            return new InstanceHandle(objCreateInstanceHandle);
+            return new InstanceHandle(retObjectCreateInstanceHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateInstanceHandle != null ? retObjectCreateInstanceHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateInstanceHandle != null ? retObjectCreateInstanceHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -387,10 +382,9 @@ public class InstanceStore extends NetObject  {
         java.lang.Object retObjectCreateInstanceHandle = null;
         try {
             retObjectCreateInstanceHandle = classInstance.Invoke("CreateInstanceHandle", instanceId == null ? null : instanceId.getJCOInstance());
-            JCObject objCreateInstanceHandle = (JCObject)retObjectCreateInstanceHandle;
-            return new InstanceHandle(objCreateInstanceHandle);
+            return new InstanceHandle(retObjectCreateInstanceHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateInstanceHandle != null ? retObjectCreateInstanceHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateInstanceHandle != null ? retObjectCreateInstanceHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -410,10 +404,9 @@ public class InstanceStore extends NetObject  {
         java.lang.Object retObjectCreateInstanceHandle = null;
         try {
             retObjectCreateInstanceHandle = classInstance.Invoke("CreateInstanceHandle", owner == null ? null : owner.getJCOInstance());
-            JCObject objCreateInstanceHandle = (JCObject)retObjectCreateInstanceHandle;
-            return new InstanceHandle(objCreateInstanceHandle);
+            return new InstanceHandle(retObjectCreateInstanceHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateInstanceHandle != null ? retObjectCreateInstanceHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateInstanceHandle != null ? retObjectCreateInstanceHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -446,10 +439,9 @@ public class InstanceStore extends NetObject  {
         java.lang.Object retObjectCreateInstanceHandle = null;
         try {
             retObjectCreateInstanceHandle = classInstance.Invoke("CreateInstanceHandle", owner == null ? null : owner.getJCOInstance(), instanceId == null ? null : instanceId.getJCOInstance());
-            JCObject objCreateInstanceHandle = (JCObject)retObjectCreateInstanceHandle;
-            return new InstanceHandle(objCreateInstanceHandle);
+            return new InstanceHandle(retObjectCreateInstanceHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateInstanceHandle != null ? retObjectCreateInstanceHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateInstanceHandle != null ? retObjectCreateInstanceHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -485,10 +477,9 @@ public class InstanceStore extends NetObject  {
         java.lang.Object retObjectEndExecute = null;
         try {
             retObjectEndExecute = classInstance.Invoke("EndExecute", result == null ? null : result.getJCOInstance());
-            JCObject objEndExecute = (JCObject)retObjectEndExecute;
-            return new InstanceView(objEndExecute);
+            return new InstanceView(retObjectEndExecute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndExecute != null ? retObjectEndExecute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndExecute != null ? retObjectEndExecute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -538,10 +529,9 @@ public class InstanceStore extends NetObject  {
         java.lang.Object retObjectExecute = null;
         try {
             retObjectExecute = classInstance.Invoke("Execute", handle == null ? null : handle.getJCOInstance(), command == null ? null : command.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance());
-            JCObject objExecute = (JCObject)retObjectExecute;
-            return new InstanceView(objExecute);
+            return new InstanceView(retObjectExecute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExecute != null ? retObjectExecute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExecute != null ? retObjectExecute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -564,10 +554,9 @@ public class InstanceStore extends NetObject  {
         java.lang.Object retObjectDefaultInstanceOwner = null;
         try {
             retObjectDefaultInstanceOwner = classInstance.Get("DefaultInstanceOwner");
-            JCObject val = (JCObject)retObjectDefaultInstanceOwner;
-            return new InstanceOwner(val);
+            return new InstanceOwner(retObjectDefaultInstanceOwner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultInstanceOwner != null ? retObjectDefaultInstanceOwner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultInstanceOwner != null ? retObjectDefaultInstanceOwner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

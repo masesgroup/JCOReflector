@@ -178,10 +178,9 @@ public class IDockProviderImplementation extends NetObject implements IDockProvi
         java.lang.Object retObjectDockPosition = null;
         try {
             retObjectDockPosition = classInstance.Get("DockPosition");
-            JCObject val = (JCObject)retObjectDockPosition;
-            return new DockPosition(val);
+            return new DockPosition(retObjectDockPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDockPosition != null ? retObjectDockPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDockPosition != null ? retObjectDockPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

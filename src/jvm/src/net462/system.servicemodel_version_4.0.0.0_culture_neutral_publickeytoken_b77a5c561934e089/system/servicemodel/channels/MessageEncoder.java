@@ -211,10 +211,9 @@ public class MessageEncoder extends NetObject  {
         java.lang.Object retObjectWriteMessage = null;
         try {
             retObjectWriteMessage = classInstance.Invoke("WriteMessage", message == null ? null : message.getJCOInstance(), maxMessageSize, bufferManager == null ? null : bufferManager.getJCOInstance());
-            JCObject objWriteMessage = (JCObject)retObjectWriteMessage;
-            return new ArraySegment_1(objWriteMessage);
+            return new ArraySegment_1(retObjectWriteMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriteMessage != null ? retObjectWriteMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriteMessage != null ? retObjectWriteMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -237,10 +236,9 @@ public class MessageEncoder extends NetObject  {
         java.lang.Object retObjectWriteMessage = null;
         try {
             retObjectWriteMessage = classInstance.Invoke("WriteMessage", message == null ? null : message.getJCOInstance(), maxMessageSize, bufferManager == null ? null : bufferManager.getJCOInstance(), messageOffset);
-            JCObject objWriteMessage = (JCObject)retObjectWriteMessage;
-            return new ArraySegment_1(objWriteMessage);
+            return new ArraySegment_1(retObjectWriteMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriteMessage != null ? retObjectWriteMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriteMessage != null ? retObjectWriteMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -269,10 +267,9 @@ public class MessageEncoder extends NetObject  {
         java.lang.Object retObjectBeginWriteMessage = null;
         try {
             retObjectBeginWriteMessage = classInstance.Invoke("BeginWriteMessage", message == null ? null : message.getJCOInstance(), stream == null ? null : stream.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginWriteMessage = (JCObject)retObjectBeginWriteMessage;
-            return new IAsyncResultImplementation(objBeginWriteMessage);
+            return new IAsyncResultImplementation(retObjectBeginWriteMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginWriteMessage != null ? retObjectBeginWriteMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginWriteMessage != null ? retObjectBeginWriteMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -293,10 +290,9 @@ public class MessageEncoder extends NetObject  {
         java.lang.Object retObjectReadMessage = null;
         try {
             retObjectReadMessage = classInstance.Invoke("ReadMessage", buffer == null ? null : buffer.getJCOInstance(), bufferManager == null ? null : bufferManager.getJCOInstance());
-            JCObject objReadMessage = (JCObject)retObjectReadMessage;
-            return new Message(objReadMessage);
+            return new Message(retObjectReadMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadMessage != null ? retObjectReadMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadMessage != null ? retObjectReadMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -318,10 +314,9 @@ public class MessageEncoder extends NetObject  {
         java.lang.Object retObjectReadMessage = null;
         try {
             retObjectReadMessage = classInstance.Invoke("ReadMessage", buffer == null ? null : buffer.getJCOInstance(), bufferManager == null ? null : bufferManager.getJCOInstance(), contentType);
-            JCObject objReadMessage = (JCObject)retObjectReadMessage;
-            return new Message(objReadMessage);
+            return new Message(retObjectReadMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadMessage != null ? retObjectReadMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadMessage != null ? retObjectReadMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -342,10 +337,9 @@ public class MessageEncoder extends NetObject  {
         java.lang.Object retObjectReadMessage = null;
         try {
             retObjectReadMessage = classInstance.Invoke("ReadMessage", stream == null ? null : stream.getJCOInstance(), maxSizeOfHeaders);
-            JCObject objReadMessage = (JCObject)retObjectReadMessage;
-            return new Message(objReadMessage);
+            return new Message(retObjectReadMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadMessage != null ? retObjectReadMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadMessage != null ? retObjectReadMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -367,10 +361,9 @@ public class MessageEncoder extends NetObject  {
         java.lang.Object retObjectReadMessage = null;
         try {
             retObjectReadMessage = classInstance.Invoke("ReadMessage", stream == null ? null : stream.getJCOInstance(), maxSizeOfHeaders, contentType);
-            JCObject objReadMessage = (JCObject)retObjectReadMessage;
-            return new Message(objReadMessage);
+            return new Message(retObjectReadMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadMessage != null ? retObjectReadMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadMessage != null ? retObjectReadMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -447,10 +440,9 @@ public class MessageEncoder extends NetObject  {
         java.lang.Object retObjectMessageVersion = null;
         try {
             retObjectMessageVersion = classInstance.Get("MessageVersion");
-            JCObject val = (JCObject)retObjectMessageVersion;
-            return new MessageVersion(val);
+            return new MessageVersion(retObjectMessageVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMessageVersion != null ? retObjectMessageVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMessageVersion != null ? retObjectMessageVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

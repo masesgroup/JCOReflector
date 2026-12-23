@@ -247,10 +247,9 @@ public class ComponentTray extends system.windows.forms.ScrollableControl  {
         java.lang.Object retObjectGetNextComponent = null;
         try {
             retObjectGetNextComponent = classInstance.Invoke("GetNextComponent", component == null ? null : component.getJCOInstance(), forward);
-            JCObject objGetNextComponent = (JCObject)retObjectGetNextComponent;
-            return new IComponentImplementation(objGetNextComponent);
+            return new IComponentImplementation(retObjectGetNextComponent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNextComponent != null ? retObjectGetNextComponent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNextComponent != null ? retObjectGetNextComponent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -283,10 +282,9 @@ public class ComponentTray extends system.windows.forms.ScrollableControl  {
         java.lang.Object retObjectGetLocation = null;
         try {
             retObjectGetLocation = classInstance.Invoke("GetLocation", receiver == null ? null : receiver.getJCOInstance());
-            JCObject objGetLocation = (JCObject)retObjectGetLocation;
-            return new Point(objGetLocation);
+            return new Point(retObjectGetLocation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLocation != null ? retObjectGetLocation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLocation != null ? retObjectGetLocation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -306,10 +304,9 @@ public class ComponentTray extends system.windows.forms.ScrollableControl  {
         java.lang.Object retObjectGetTrayLocation = null;
         try {
             retObjectGetTrayLocation = classInstance.Invoke("GetTrayLocation", receiver == null ? null : receiver.getJCOInstance());
-            JCObject objGetTrayLocation = (JCObject)retObjectGetTrayLocation;
-            return new Point(objGetTrayLocation);
+            return new Point(retObjectGetTrayLocation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTrayLocation != null ? retObjectGetTrayLocation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTrayLocation != null ? retObjectGetTrayLocation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

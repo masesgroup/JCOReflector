@@ -38,7 +38,6 @@ import org.mases.jcobridge.netreflection.*;
 
 // Import section
 import system.SByte;
-import system.Single;
 import system.DateTime;
 import system.Decimal;
 import system.TypeCode;
@@ -139,7 +138,7 @@ public interface IFormatterConverter extends IJCOBridgeReflected {
 
     public SByte ToSByte(NetObject value) throws Throwable;
 
-    public Single ToSingle(NetObject value) throws Throwable;
+    public float ToSingle(NetObject value) throws Throwable;
 
     public DateTime ToDateTime(NetObject value) throws Throwable;
 

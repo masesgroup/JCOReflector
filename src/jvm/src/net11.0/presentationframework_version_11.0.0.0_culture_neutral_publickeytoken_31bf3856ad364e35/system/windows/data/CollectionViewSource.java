@@ -248,10 +248,9 @@ public class CollectionViewSource extends system.windows.DependencyObject  {
         java.lang.Object retObjectGetDefaultView = null;
         try {
             retObjectGetDefaultView = classType.Invoke("GetDefaultView", source == null ? null : source.getJCOInstance());
-            JCObject objGetDefaultView = (JCObject)retObjectGetDefaultView;
-            return new ICollectionViewImplementation(objGetDefaultView);
+            return new ICollectionViewImplementation(retObjectGetDefaultView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDefaultView != null ? retObjectGetDefaultView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDefaultView != null ? retObjectGetDefaultView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -270,10 +269,9 @@ public class CollectionViewSource extends system.windows.DependencyObject  {
         java.lang.Object retObjectDeferRefresh = null;
         try {
             retObjectDeferRefresh = classInstance.Invoke("DeferRefresh");
-            JCObject objDeferRefresh = (JCObject)retObjectDeferRefresh;
-            return new IDisposableImplementation(objDeferRefresh);
+            return new IDisposableImplementation(retObjectDeferRefresh);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeferRefresh != null ? retObjectDeferRefresh.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeferRefresh != null ? retObjectDeferRefresh.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -660,10 +658,9 @@ public class CollectionViewSource extends system.windows.DependencyObject  {
         java.lang.Object retObjectGroupDescriptions = null;
         try {
             retObjectGroupDescriptions = classInstance.Get("GroupDescriptions");
-            JCObject val = (JCObject)retObjectGroupDescriptions;
-            return new ObservableCollection_1(val);
+            return new ObservableCollection_1(retObjectGroupDescriptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGroupDescriptions != null ? retObjectGroupDescriptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupDescriptions != null ? retObjectGroupDescriptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -689,10 +686,9 @@ public class CollectionViewSource extends system.windows.DependencyObject  {
         java.lang.Object retObjectLiveFilteringProperties = null;
         try {
             retObjectLiveFilteringProperties = classInstance.Get("LiveFilteringProperties");
-            JCObject val = (JCObject)retObjectLiveFilteringProperties;
-            return new ObservableCollection_1(val);
+            return new ObservableCollection_1(retObjectLiveFilteringProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLiveFilteringProperties != null ? retObjectLiveFilteringProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLiveFilteringProperties != null ? retObjectLiveFilteringProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -718,10 +714,9 @@ public class CollectionViewSource extends system.windows.DependencyObject  {
         java.lang.Object retObjectLiveGroupingProperties = null;
         try {
             retObjectLiveGroupingProperties = classInstance.Get("LiveGroupingProperties");
-            JCObject val = (JCObject)retObjectLiveGroupingProperties;
-            return new ObservableCollection_1(val);
+            return new ObservableCollection_1(retObjectLiveGroupingProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLiveGroupingProperties != null ? retObjectLiveGroupingProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLiveGroupingProperties != null ? retObjectLiveGroupingProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -747,10 +742,9 @@ public class CollectionViewSource extends system.windows.DependencyObject  {
         java.lang.Object retObjectLiveSortingProperties = null;
         try {
             retObjectLiveSortingProperties = classInstance.Get("LiveSortingProperties");
-            JCObject val = (JCObject)retObjectLiveSortingProperties;
-            return new ObservableCollection_1(val);
+            return new ObservableCollection_1(retObjectLiveSortingProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLiveSortingProperties != null ? retObjectLiveSortingProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLiveSortingProperties != null ? retObjectLiveSortingProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -782,10 +776,9 @@ public class CollectionViewSource extends system.windows.DependencyObject  {
         java.lang.Object retObjectView = null;
         try {
             retObjectView = classInstance.Get("View");
-            JCObject val = (JCObject)retObjectView;
-            return new ICollectionViewImplementation(val);
+            return new ICollectionViewImplementation(retObjectView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectView != null ? retObjectView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectView != null ? retObjectView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -804,10 +797,9 @@ public class CollectionViewSource extends system.windows.DependencyObject  {
         java.lang.Object retObjectSortDescriptions = null;
         try {
             retObjectSortDescriptions = classInstance.Get("SortDescriptions");
-            JCObject val = (JCObject)retObjectSortDescriptions;
-            return new SortDescriptionCollection(val);
+            return new SortDescriptionCollection(retObjectSortDescriptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSortDescriptions != null ? retObjectSortDescriptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSortDescriptions != null ? retObjectSortDescriptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -826,10 +818,9 @@ public class CollectionViewSource extends system.windows.DependencyObject  {
         java.lang.Object retObjectCulture = null;
         try {
             retObjectCulture = classInstance.Get("Culture");
-            JCObject val = (JCObject)retObjectCulture;
-            return new CultureInfo(val);
+            return new CultureInfo(retObjectCulture);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCulture != null ? retObjectCulture.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCulture != null ? retObjectCulture.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -883,10 +874,9 @@ public class CollectionViewSource extends system.windows.DependencyObject  {
         java.lang.Object retObjectIsLiveFiltering = null;
         try {
             retObjectIsLiveFiltering = classInstance.Get("IsLiveFiltering");
-            JCObject val = (JCObject)retObjectIsLiveFiltering;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectIsLiveFiltering);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIsLiveFiltering != null ? retObjectIsLiveFiltering.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsLiveFiltering != null ? retObjectIsLiveFiltering.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -939,10 +929,9 @@ public class CollectionViewSource extends system.windows.DependencyObject  {
         java.lang.Object retObjectIsLiveGrouping = null;
         try {
             retObjectIsLiveGrouping = classInstance.Get("IsLiveGrouping");
-            JCObject val = (JCObject)retObjectIsLiveGrouping;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectIsLiveGrouping);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIsLiveGrouping != null ? retObjectIsLiveGrouping.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsLiveGrouping != null ? retObjectIsLiveGrouping.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -995,10 +984,9 @@ public class CollectionViewSource extends system.windows.DependencyObject  {
         java.lang.Object retObjectIsLiveSorting = null;
         try {
             retObjectIsLiveSorting = classInstance.Get("IsLiveSorting");
-            JCObject val = (JCObject)retObjectIsLiveSorting;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectIsLiveSorting);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIsLiveSorting != null ? retObjectIsLiveSorting.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsLiveSorting != null ? retObjectIsLiveSorting.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1051,10 +1039,9 @@ public class CollectionViewSource extends system.windows.DependencyObject  {
         java.lang.Object retObjectSource = null;
         try {
             retObjectSource = classInstance.Get("Source");
-            JCObject val = (JCObject)retObjectSource;
-            return new NetObject(val);
+            return new NetObject(retObjectSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSource != null ? retObjectSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSource != null ? retObjectSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1107,10 +1094,9 @@ public class CollectionViewSource extends system.windows.DependencyObject  {
         java.lang.Object retObjectCollectionViewType = null;
         try {
             retObjectCollectionViewType = classInstance.Get("CollectionViewType");
-            JCObject val = (JCObject)retObjectCollectionViewType;
-            return new NetType(val);
+            return new NetType(retObjectCollectionViewType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCollectionViewType != null ? retObjectCollectionViewType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCollectionViewType != null ? retObjectCollectionViewType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -239,10 +239,9 @@ public class WebReference extends NetObject  {
         java.lang.Object retObjectProxyCode = null;
         try {
             retObjectProxyCode = classInstance.Get("ProxyCode");
-            JCObject val = (JCObject)retObjectProxyCode;
-            return new CodeNamespace(val);
+            return new CodeNamespace(retObjectProxyCode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProxyCode != null ? retObjectProxyCode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProxyCode != null ? retObjectProxyCode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -261,10 +260,9 @@ public class WebReference extends NetObject  {
         java.lang.Object retObjectValidationWarnings = null;
         try {
             retObjectValidationWarnings = classInstance.Get("ValidationWarnings");
-            JCObject val = (JCObject)retObjectValidationWarnings;
-            return new StringCollection(val);
+            return new StringCollection(retObjectValidationWarnings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidationWarnings != null ? retObjectValidationWarnings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidationWarnings != null ? retObjectValidationWarnings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -363,10 +361,9 @@ public class WebReference extends NetObject  {
         java.lang.Object retObjectWarnings = null;
         try {
             retObjectWarnings = classInstance.Get("Warnings");
-            JCObject val = (JCObject)retObjectWarnings;
-            return new ServiceDescriptionImportWarnings(val);
+            return new ServiceDescriptionImportWarnings(retObjectWarnings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWarnings != null ? retObjectWarnings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWarnings != null ? retObjectWarnings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -402,10 +399,9 @@ public class WebReference extends NetObject  {
         java.lang.Object retObjectDocuments = null;
         try {
             retObjectDocuments = classInstance.Get("Documents");
-            JCObject val = (JCObject)retObjectDocuments;
-            return new DiscoveryClientDocumentCollection(val);
+            return new DiscoveryClientDocumentCollection(retObjectDocuments);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDocuments != null ? retObjectDocuments.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDocuments != null ? retObjectDocuments.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

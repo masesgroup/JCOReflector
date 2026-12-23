@@ -204,10 +204,9 @@ public class AdamInstance extends system.directoryservices.activedirectory.Direc
         java.lang.Object retObjectGetReplicationMetadata = null;
         try {
             retObjectGetReplicationMetadata = classInstance.Invoke("GetReplicationMetadata", objectPath);
-            JCObject objGetReplicationMetadata = (JCObject)retObjectGetReplicationMetadata;
-            return new ActiveDirectoryReplicationMetadata(objGetReplicationMetadata);
+            return new ActiveDirectoryReplicationMetadata(retObjectGetReplicationMetadata);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetReplicationMetadata != null ? retObjectGetReplicationMetadata.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetReplicationMetadata != null ? retObjectGetReplicationMetadata.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -243,10 +242,9 @@ public class AdamInstance extends system.directoryservices.activedirectory.Direc
         java.lang.Object retObjectFindOne = null;
         try {
             retObjectFindOne = classType.Invoke("FindOne", context == null ? null : context.getJCOInstance(), partitionName);
-            JCObject objFindOne = (JCObject)retObjectFindOne;
-            return new AdamInstance(objFindOne);
+            return new AdamInstance(retObjectFindOne);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindOne != null ? retObjectFindOne.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindOne != null ? retObjectFindOne.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -288,10 +286,9 @@ public class AdamInstance extends system.directoryservices.activedirectory.Direc
         java.lang.Object retObjectGetAdamInstance = null;
         try {
             retObjectGetAdamInstance = classType.Invoke("GetAdamInstance", context == null ? null : context.getJCOInstance());
-            JCObject objGetAdamInstance = (JCObject)retObjectGetAdamInstance;
-            return new AdamInstance(objGetAdamInstance);
+            return new AdamInstance(retObjectGetAdamInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAdamInstance != null ? retObjectGetAdamInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAdamInstance != null ? retObjectGetAdamInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -329,10 +326,9 @@ public class AdamInstance extends system.directoryservices.activedirectory.Direc
         java.lang.Object retObjectFindAll = null;
         try {
             retObjectFindAll = classType.Invoke("FindAll", context == null ? null : context.getJCOInstance(), partitionName);
-            JCObject objFindAll = (JCObject)retObjectFindAll;
-            return new AdamInstanceCollection(objFindAll);
+            return new AdamInstanceCollection(retObjectFindAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindAll != null ? retObjectFindAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindAll != null ? retObjectFindAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -371,10 +367,9 @@ public class AdamInstance extends system.directoryservices.activedirectory.Direc
         java.lang.Object retObjectGetReplicationCursors = null;
         try {
             retObjectGetReplicationCursors = classInstance.Invoke("GetReplicationCursors", partition);
-            JCObject objGetReplicationCursors = (JCObject)retObjectGetReplicationCursors;
-            return new ReplicationCursorCollection(objGetReplicationCursors);
+            return new ReplicationCursorCollection(retObjectGetReplicationCursors);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetReplicationCursors != null ? retObjectGetReplicationCursors.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetReplicationCursors != null ? retObjectGetReplicationCursors.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -407,10 +402,9 @@ public class AdamInstance extends system.directoryservices.activedirectory.Direc
         java.lang.Object retObjectGetReplicationConnectionFailures = null;
         try {
             retObjectGetReplicationConnectionFailures = classInstance.Invoke("GetReplicationConnectionFailures");
-            JCObject objGetReplicationConnectionFailures = (JCObject)retObjectGetReplicationConnectionFailures;
-            return new ReplicationFailureCollection(objGetReplicationConnectionFailures);
+            return new ReplicationFailureCollection(retObjectGetReplicationConnectionFailures);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetReplicationConnectionFailures != null ? retObjectGetReplicationConnectionFailures.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetReplicationConnectionFailures != null ? retObjectGetReplicationConnectionFailures.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -446,10 +440,9 @@ public class AdamInstance extends system.directoryservices.activedirectory.Direc
         java.lang.Object retObjectGetAllReplicationNeighbors = null;
         try {
             retObjectGetAllReplicationNeighbors = classInstance.Invoke("GetAllReplicationNeighbors");
-            JCObject objGetAllReplicationNeighbors = (JCObject)retObjectGetAllReplicationNeighbors;
-            return new ReplicationNeighborCollection(objGetAllReplicationNeighbors);
+            return new ReplicationNeighborCollection(retObjectGetAllReplicationNeighbors);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAllReplicationNeighbors != null ? retObjectGetAllReplicationNeighbors.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAllReplicationNeighbors != null ? retObjectGetAllReplicationNeighbors.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -488,10 +481,9 @@ public class AdamInstance extends system.directoryservices.activedirectory.Direc
         java.lang.Object retObjectGetReplicationNeighbors = null;
         try {
             retObjectGetReplicationNeighbors = classInstance.Invoke("GetReplicationNeighbors", partition);
-            JCObject objGetReplicationNeighbors = (JCObject)retObjectGetReplicationNeighbors;
-            return new ReplicationNeighborCollection(objGetReplicationNeighbors);
+            return new ReplicationNeighborCollection(retObjectGetReplicationNeighbors);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetReplicationNeighbors != null ? retObjectGetReplicationNeighbors.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetReplicationNeighbors != null ? retObjectGetReplicationNeighbors.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -527,10 +519,9 @@ public class AdamInstance extends system.directoryservices.activedirectory.Direc
         java.lang.Object retObjectGetReplicationOperationInformation = null;
         try {
             retObjectGetReplicationOperationInformation = classInstance.Invoke("GetReplicationOperationInformation");
-            JCObject objGetReplicationOperationInformation = (JCObject)retObjectGetReplicationOperationInformation;
-            return new ReplicationOperationInformation(objGetReplicationOperationInformation);
+            return new ReplicationOperationInformation(retObjectGetReplicationOperationInformation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetReplicationOperationInformation != null ? retObjectGetReplicationOperationInformation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetReplicationOperationInformation != null ? retObjectGetReplicationOperationInformation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -926,10 +917,9 @@ public class AdamInstance extends system.directoryservices.activedirectory.Direc
         java.lang.Object retObjectRoles = null;
         try {
             retObjectRoles = classInstance.Get("Roles");
-            JCObject val = (JCObject)retObjectRoles;
-            return new AdamRoleCollection(val);
+            return new AdamRoleCollection(retObjectRoles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRoles != null ? retObjectRoles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRoles != null ? retObjectRoles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -970,10 +960,9 @@ public class AdamInstance extends system.directoryservices.activedirectory.Direc
         java.lang.Object retObjectConfigurationSet = null;
         try {
             retObjectConfigurationSet = classInstance.Get("ConfigurationSet");
-            JCObject val = (JCObject)retObjectConfigurationSet;
-            return new ConfigurationSet(val);
+            return new ConfigurationSet(retObjectConfigurationSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConfigurationSet != null ? retObjectConfigurationSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConfigurationSet != null ? retObjectConfigurationSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

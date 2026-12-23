@@ -1456,10 +1456,9 @@ public class DocumentViewer extends system.windows.controls.primitives.DocumentV
         java.lang.Object retObjectFitToHeightCommand = null;
         try {
             retObjectFitToHeightCommand = classType.Get("FitToHeightCommand");
-            JCObject val = (JCObject)retObjectFitToHeightCommand;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectFitToHeightCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFitToHeightCommand != null ? retObjectFitToHeightCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFitToHeightCommand != null ? retObjectFitToHeightCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1478,10 +1477,9 @@ public class DocumentViewer extends system.windows.controls.primitives.DocumentV
         java.lang.Object retObjectFitToMaxPagesAcrossCommand = null;
         try {
             retObjectFitToMaxPagesAcrossCommand = classType.Get("FitToMaxPagesAcrossCommand");
-            JCObject val = (JCObject)retObjectFitToMaxPagesAcrossCommand;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectFitToMaxPagesAcrossCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFitToMaxPagesAcrossCommand != null ? retObjectFitToMaxPagesAcrossCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFitToMaxPagesAcrossCommand != null ? retObjectFitToMaxPagesAcrossCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1500,10 +1498,9 @@ public class DocumentViewer extends system.windows.controls.primitives.DocumentV
         java.lang.Object retObjectFitToWidthCommand = null;
         try {
             retObjectFitToWidthCommand = classType.Get("FitToWidthCommand");
-            JCObject val = (JCObject)retObjectFitToWidthCommand;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectFitToWidthCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFitToWidthCommand != null ? retObjectFitToWidthCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFitToWidthCommand != null ? retObjectFitToWidthCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1522,10 +1519,9 @@ public class DocumentViewer extends system.windows.controls.primitives.DocumentV
         java.lang.Object retObjectViewThumbnailsCommand = null;
         try {
             retObjectViewThumbnailsCommand = classType.Get("ViewThumbnailsCommand");
-            JCObject val = (JCObject)retObjectViewThumbnailsCommand;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectViewThumbnailsCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectViewThumbnailsCommand != null ? retObjectViewThumbnailsCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectViewThumbnailsCommand != null ? retObjectViewThumbnailsCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

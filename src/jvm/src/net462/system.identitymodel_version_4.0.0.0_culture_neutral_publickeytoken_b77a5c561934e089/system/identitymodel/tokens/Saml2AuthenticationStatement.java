@@ -238,10 +238,9 @@ public class Saml2AuthenticationStatement extends system.identitymodel.tokens.Sa
         java.lang.Object retObjectAuthenticationInstant = null;
         try {
             retObjectAuthenticationInstant = classInstance.Get("AuthenticationInstant");
-            JCObject val = (JCObject)retObjectAuthenticationInstant;
-            return new DateTime(val);
+            return new DateTime(retObjectAuthenticationInstant);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthenticationInstant != null ? retObjectAuthenticationInstant.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthenticationInstant != null ? retObjectAuthenticationInstant.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -283,10 +282,9 @@ public class Saml2AuthenticationStatement extends system.identitymodel.tokens.Sa
         java.lang.Object retObjectAuthenticationContext = null;
         try {
             retObjectAuthenticationContext = classInstance.Get("AuthenticationContext");
-            JCObject val = (JCObject)retObjectAuthenticationContext;
-            return new Saml2AuthenticationContext(val);
+            return new Saml2AuthenticationContext(retObjectAuthenticationContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthenticationContext != null ? retObjectAuthenticationContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthenticationContext != null ? retObjectAuthenticationContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -333,10 +331,9 @@ public class Saml2AuthenticationStatement extends system.identitymodel.tokens.Sa
         java.lang.Object retObjectSubjectLocality = null;
         try {
             retObjectSubjectLocality = classInstance.Get("SubjectLocality");
-            JCObject val = (JCObject)retObjectSubjectLocality;
-            return new Saml2SubjectLocality(val);
+            return new Saml2SubjectLocality(retObjectSubjectLocality);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubjectLocality != null ? retObjectSubjectLocality.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubjectLocality != null ? retObjectSubjectLocality.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -372,10 +369,9 @@ public class Saml2AuthenticationStatement extends system.identitymodel.tokens.Sa
         java.lang.Object retObjectSessionNotOnOrAfter = null;
         try {
             retObjectSessionNotOnOrAfter = classInstance.Get("SessionNotOnOrAfter");
-            JCObject val = (JCObject)retObjectSessionNotOnOrAfter;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectSessionNotOnOrAfter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSessionNotOnOrAfter != null ? retObjectSessionNotOnOrAfter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSessionNotOnOrAfter != null ? retObjectSessionNotOnOrAfter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

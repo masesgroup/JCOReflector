@@ -404,10 +404,9 @@ public class IBuildSettingsImplementation extends NetObject implements IBuildSet
         java.lang.Object retObjectComponentsLocation = null;
         try {
             retObjectComponentsLocation = classInstance.Get("ComponentsLocation");
-            JCObject val = (JCObject)retObjectComponentsLocation;
-            return new ComponentsLocation(val);
+            return new ComponentsLocation(retObjectComponentsLocation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectComponentsLocation != null ? retObjectComponentsLocation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectComponentsLocation != null ? retObjectComponentsLocation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -443,10 +442,9 @@ public class IBuildSettingsImplementation extends NetObject implements IBuildSet
         java.lang.Object retObjectProductBuilders = null;
         try {
             retObjectProductBuilders = classInstance.Get("ProductBuilders");
-            JCObject val = (JCObject)retObjectProductBuilders;
-            return new ProductBuilderCollection(val);
+            return new ProductBuilderCollection(retObjectProductBuilders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProductBuilders != null ? retObjectProductBuilders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProductBuilders != null ? retObjectProductBuilders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -159,10 +159,9 @@ public class IDesignerSerializationServiceImplementation extends NetObject imple
         java.lang.Object retObjectDeserialize = null;
         try {
             retObjectDeserialize = classInstance.Invoke("Deserialize", serializationData == null ? null : serializationData.getJCOInstance());
-            JCObject objDeserialize = (JCObject)retObjectDeserialize;
-            return new ICollectionImplementation(objDeserialize);
+            return new ICollectionImplementation(retObjectDeserialize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeserialize != null ? retObjectDeserialize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeserialize != null ? retObjectDeserialize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -182,10 +181,9 @@ public class IDesignerSerializationServiceImplementation extends NetObject imple
         java.lang.Object retObjectSerialize = null;
         try {
             retObjectSerialize = classInstance.Invoke("Serialize", objects == null ? null : objects.getJCOInstance());
-            JCObject objSerialize = (JCObject)retObjectSerialize;
-            return new NetObject(objSerialize);
+            return new NetObject(retObjectSerialize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSerialize != null ? retObjectSerialize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSerialize != null ? retObjectSerialize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -234,10 +234,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectMobileControls = null;
         try {
             retObjectMobileControls = classInstance.Get("MobileControls");
-            JCObject val = (JCObject)retObjectMobileControls;
-            return new ConfigurationSection(val);
+            return new ConfigurationSection(retObjectMobileControls);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMobileControls != null ? retObjectMobileControls.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMobileControls != null ? retObjectMobileControls.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -269,10 +268,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectBrowserCaps = null;
         try {
             retObjectBrowserCaps = classInstance.Get("BrowserCaps");
-            JCObject val = (JCObject)retObjectBrowserCaps;
-            return new DefaultSection(val);
+            return new DefaultSection(retObjectBrowserCaps);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBrowserCaps != null ? retObjectBrowserCaps.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBrowserCaps != null ? retObjectBrowserCaps.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -304,10 +302,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectDeviceFilters = null;
         try {
             retObjectDeviceFilters = classInstance.Get("DeviceFilters");
-            JCObject val = (JCObject)retObjectDeviceFilters;
-            return new DefaultSection(val);
+            return new DefaultSection(retObjectDeviceFilters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeviceFilters != null ? retObjectDeviceFilters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeviceFilters != null ? retObjectDeviceFilters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -339,10 +336,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectProtocols = null;
         try {
             retObjectProtocols = classInstance.Get("Protocols");
-            JCObject val = (JCObject)retObjectProtocols;
-            return new DefaultSection(val);
+            return new DefaultSection(retObjectProtocols);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProtocols != null ? retObjectProtocols.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProtocols != null ? retObjectProtocols.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -374,10 +370,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectAnonymousIdentification = null;
         try {
             retObjectAnonymousIdentification = classInstance.Get("AnonymousIdentification");
-            JCObject val = (JCObject)retObjectAnonymousIdentification;
-            return new AnonymousIdentificationSection(val);
+            return new AnonymousIdentificationSection(retObjectAnonymousIdentification);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAnonymousIdentification != null ? retObjectAnonymousIdentification.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAnonymousIdentification != null ? retObjectAnonymousIdentification.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -409,10 +404,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectAuthentication = null;
         try {
             retObjectAuthentication = classInstance.Get("Authentication");
-            JCObject val = (JCObject)retObjectAuthentication;
-            return new AuthenticationSection(val);
+            return new AuthenticationSection(retObjectAuthentication);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthentication != null ? retObjectAuthentication.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthentication != null ? retObjectAuthentication.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -444,10 +438,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectAuthorization = null;
         try {
             retObjectAuthorization = classInstance.Get("Authorization");
-            JCObject val = (JCObject)retObjectAuthorization;
-            return new AuthorizationSection(val);
+            return new AuthorizationSection(retObjectAuthorization);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthorization != null ? retObjectAuthorization.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthorization != null ? retObjectAuthorization.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -479,10 +472,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectClientTarget = null;
         try {
             retObjectClientTarget = classInstance.Get("ClientTarget");
-            JCObject val = (JCObject)retObjectClientTarget;
-            return new ClientTargetSection(val);
+            return new ClientTargetSection(retObjectClientTarget);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientTarget != null ? retObjectClientTarget.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientTarget != null ? retObjectClientTarget.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -514,10 +506,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectCompilation = null;
         try {
             retObjectCompilation = classInstance.Get("Compilation");
-            JCObject val = (JCObject)retObjectCompilation;
-            return new CompilationSection(val);
+            return new CompilationSection(retObjectCompilation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompilation != null ? retObjectCompilation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompilation != null ? retObjectCompilation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -549,10 +540,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectCustomErrors = null;
         try {
             retObjectCustomErrors = classInstance.Get("CustomErrors");
-            JCObject val = (JCObject)retObjectCustomErrors;
-            return new CustomErrorsSection(val);
+            return new CustomErrorsSection(retObjectCustomErrors);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCustomErrors != null ? retObjectCustomErrors.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCustomErrors != null ? retObjectCustomErrors.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -584,10 +574,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectDeployment = null;
         try {
             retObjectDeployment = classInstance.Get("Deployment");
-            JCObject val = (JCObject)retObjectDeployment;
-            return new DeploymentSection(val);
+            return new DeploymentSection(retObjectDeployment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeployment != null ? retObjectDeployment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeployment != null ? retObjectDeployment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -619,10 +608,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectFullTrustAssemblies = null;
         try {
             retObjectFullTrustAssemblies = classInstance.Get("FullTrustAssemblies");
-            JCObject val = (JCObject)retObjectFullTrustAssemblies;
-            return new FullTrustAssembliesSection(val);
+            return new FullTrustAssembliesSection(retObjectFullTrustAssemblies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFullTrustAssemblies != null ? retObjectFullTrustAssemblies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFullTrustAssemblies != null ? retObjectFullTrustAssemblies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -654,10 +642,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectGlobalization = null;
         try {
             retObjectGlobalization = classInstance.Get("Globalization");
-            JCObject val = (JCObject)retObjectGlobalization;
-            return new GlobalizationSection(val);
+            return new GlobalizationSection(retObjectGlobalization);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGlobalization != null ? retObjectGlobalization.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGlobalization != null ? retObjectGlobalization.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -689,10 +676,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectHealthMonitoring = null;
         try {
             retObjectHealthMonitoring = classInstance.Get("HealthMonitoring");
-            JCObject val = (JCObject)retObjectHealthMonitoring;
-            return new HealthMonitoringSection(val);
+            return new HealthMonitoringSection(retObjectHealthMonitoring);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHealthMonitoring != null ? retObjectHealthMonitoring.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHealthMonitoring != null ? retObjectHealthMonitoring.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -724,10 +710,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectHostingEnvironment = null;
         try {
             retObjectHostingEnvironment = classInstance.Get("HostingEnvironment");
-            JCObject val = (JCObject)retObjectHostingEnvironment;
-            return new HostingEnvironmentSection(val);
+            return new HostingEnvironmentSection(retObjectHostingEnvironment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHostingEnvironment != null ? retObjectHostingEnvironment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHostingEnvironment != null ? retObjectHostingEnvironment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -759,10 +744,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectHttpCookies = null;
         try {
             retObjectHttpCookies = classInstance.Get("HttpCookies");
-            JCObject val = (JCObject)retObjectHttpCookies;
-            return new HttpCookiesSection(val);
+            return new HttpCookiesSection(retObjectHttpCookies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHttpCookies != null ? retObjectHttpCookies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHttpCookies != null ? retObjectHttpCookies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -794,10 +778,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectHttpHandlers = null;
         try {
             retObjectHttpHandlers = classInstance.Get("HttpHandlers");
-            JCObject val = (JCObject)retObjectHttpHandlers;
-            return new HttpHandlersSection(val);
+            return new HttpHandlersSection(retObjectHttpHandlers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHttpHandlers != null ? retObjectHttpHandlers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHttpHandlers != null ? retObjectHttpHandlers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -829,10 +812,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectHttpModules = null;
         try {
             retObjectHttpModules = classInstance.Get("HttpModules");
-            JCObject val = (JCObject)retObjectHttpModules;
-            return new HttpModulesSection(val);
+            return new HttpModulesSection(retObjectHttpModules);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHttpModules != null ? retObjectHttpModules.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHttpModules != null ? retObjectHttpModules.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -864,10 +846,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectHttpRuntime = null;
         try {
             retObjectHttpRuntime = classInstance.Get("HttpRuntime");
-            JCObject val = (JCObject)retObjectHttpRuntime;
-            return new HttpRuntimeSection(val);
+            return new HttpRuntimeSection(retObjectHttpRuntime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHttpRuntime != null ? retObjectHttpRuntime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHttpRuntime != null ? retObjectHttpRuntime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -899,10 +880,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectIdentity = null;
         try {
             retObjectIdentity = classInstance.Get("Identity");
-            JCObject val = (JCObject)retObjectIdentity;
-            return new IdentitySection(val);
+            return new IdentitySection(retObjectIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIdentity != null ? retObjectIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIdentity != null ? retObjectIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -934,10 +914,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectMachineKey = null;
         try {
             retObjectMachineKey = classInstance.Get("MachineKey");
-            JCObject val = (JCObject)retObjectMachineKey;
-            return new MachineKeySection(val);
+            return new MachineKeySection(retObjectMachineKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMachineKey != null ? retObjectMachineKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMachineKey != null ? retObjectMachineKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -969,10 +948,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectMembership = null;
         try {
             retObjectMembership = classInstance.Get("Membership");
-            JCObject val = (JCObject)retObjectMembership;
-            return new MembershipSection(val);
+            return new MembershipSection(retObjectMembership);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMembership != null ? retObjectMembership.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMembership != null ? retObjectMembership.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1004,10 +982,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectPages = null;
         try {
             retObjectPages = classInstance.Get("Pages");
-            JCObject val = (JCObject)retObjectPages;
-            return new PagesSection(val);
+            return new PagesSection(retObjectPages);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPages != null ? retObjectPages.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPages != null ? retObjectPages.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1039,10 +1016,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectPartialTrustVisibleAssemblies = null;
         try {
             retObjectPartialTrustVisibleAssemblies = classInstance.Get("PartialTrustVisibleAssemblies");
-            JCObject val = (JCObject)retObjectPartialTrustVisibleAssemblies;
-            return new PartialTrustVisibleAssembliesSection(val);
+            return new PartialTrustVisibleAssembliesSection(retObjectPartialTrustVisibleAssemblies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPartialTrustVisibleAssemblies != null ? retObjectPartialTrustVisibleAssemblies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPartialTrustVisibleAssemblies != null ? retObjectPartialTrustVisibleAssemblies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1074,10 +1050,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectProcessModel = null;
         try {
             retObjectProcessModel = classInstance.Get("ProcessModel");
-            JCObject val = (JCObject)retObjectProcessModel;
-            return new ProcessModelSection(val);
+            return new ProcessModelSection(retObjectProcessModel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProcessModel != null ? retObjectProcessModel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProcessModel != null ? retObjectProcessModel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1109,10 +1084,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectProfile = null;
         try {
             retObjectProfile = classInstance.Get("Profile");
-            JCObject val = (JCObject)retObjectProfile;
-            return new ProfileSection(val);
+            return new ProfileSection(retObjectProfile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProfile != null ? retObjectProfile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProfile != null ? retObjectProfile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1144,10 +1118,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectRoleManager = null;
         try {
             retObjectRoleManager = classInstance.Get("RoleManager");
-            JCObject val = (JCObject)retObjectRoleManager;
-            return new RoleManagerSection(val);
+            return new RoleManagerSection(retObjectRoleManager);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRoleManager != null ? retObjectRoleManager.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRoleManager != null ? retObjectRoleManager.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1179,10 +1152,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectSecurityPolicy = null;
         try {
             retObjectSecurityPolicy = classInstance.Get("SecurityPolicy");
-            JCObject val = (JCObject)retObjectSecurityPolicy;
-            return new SecurityPolicySection(val);
+            return new SecurityPolicySection(retObjectSecurityPolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurityPolicy != null ? retObjectSecurityPolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurityPolicy != null ? retObjectSecurityPolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1214,10 +1186,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectSessionState = null;
         try {
             retObjectSessionState = classInstance.Get("SessionState");
-            JCObject val = (JCObject)retObjectSessionState;
-            return new SessionStateSection(val);
+            return new SessionStateSection(retObjectSessionState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSessionState != null ? retObjectSessionState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSessionState != null ? retObjectSessionState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1249,10 +1220,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectSiteMap = null;
         try {
             retObjectSiteMap = classInstance.Get("SiteMap");
-            JCObject val = (JCObject)retObjectSiteMap;
-            return new SiteMapSection(val);
+            return new SiteMapSection(retObjectSiteMap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSiteMap != null ? retObjectSiteMap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSiteMap != null ? retObjectSiteMap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1284,10 +1254,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectTrace = null;
         try {
             retObjectTrace = classInstance.Get("Trace");
-            JCObject val = (JCObject)retObjectTrace;
-            return new TraceSection(val);
+            return new TraceSection(retObjectTrace);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrace != null ? retObjectTrace.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrace != null ? retObjectTrace.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1319,10 +1288,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectTrust = null;
         try {
             retObjectTrust = classInstance.Get("Trust");
-            JCObject val = (JCObject)retObjectTrust;
-            return new TrustSection(val);
+            return new TrustSection(retObjectTrust);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrust != null ? retObjectTrust.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrust != null ? retObjectTrust.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1354,10 +1322,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectUrlMappings = null;
         try {
             retObjectUrlMappings = classInstance.Get("UrlMappings");
-            JCObject val = (JCObject)retObjectUrlMappings;
-            return new UrlMappingsSection(val);
+            return new UrlMappingsSection(retObjectUrlMappings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUrlMappings != null ? retObjectUrlMappings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUrlMappings != null ? retObjectUrlMappings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1389,10 +1356,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectWebControls = null;
         try {
             retObjectWebControls = classInstance.Get("WebControls");
-            JCObject val = (JCObject)retObjectWebControls;
-            return new WebControlsSection(val);
+            return new WebControlsSection(retObjectWebControls);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWebControls != null ? retObjectWebControls.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWebControls != null ? retObjectWebControls.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1424,10 +1390,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectWebParts = null;
         try {
             retObjectWebParts = classInstance.Get("WebParts");
-            JCObject val = (JCObject)retObjectWebParts;
-            return new WebPartsSection(val);
+            return new WebPartsSection(retObjectWebParts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWebParts != null ? retObjectWebParts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWebParts != null ? retObjectWebParts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1459,10 +1424,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectXhtmlConformance = null;
         try {
             retObjectXhtmlConformance = classInstance.Get("XhtmlConformance");
-            JCObject val = (JCObject)retObjectXhtmlConformance;
-            return new XhtmlConformanceSection(val);
+            return new XhtmlConformanceSection(retObjectXhtmlConformance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXhtmlConformance != null ? retObjectXhtmlConformance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXhtmlConformance != null ? retObjectXhtmlConformance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1494,10 +1458,9 @@ public class SystemWebSectionGroup extends system.configuration.ConfigurationSec
         java.lang.Object retObjectWebServices = null;
         try {
             retObjectWebServices = classInstance.Get("WebServices");
-            JCObject val = (JCObject)retObjectWebServices;
-            return new WebServicesSection(val);
+            return new WebServicesSection(retObjectWebServices);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWebServices != null ? retObjectWebServices.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWebServices != null ? retObjectWebServices.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

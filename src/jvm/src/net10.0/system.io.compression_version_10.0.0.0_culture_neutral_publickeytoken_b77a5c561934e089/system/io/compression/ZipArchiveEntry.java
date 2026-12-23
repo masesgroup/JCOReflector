@@ -186,10 +186,9 @@ public class ZipArchiveEntry extends NetObject  {
         java.lang.Object retObjectOpen = null;
         try {
             retObjectOpen = classInstance.Invoke("Open");
-            JCObject objOpen = (JCObject)retObjectOpen;
-            return new Stream(objOpen);
+            return new Stream(retObjectOpen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -215,10 +214,9 @@ public class ZipArchiveEntry extends NetObject  {
         java.lang.Object retObjectOpenAsync = null;
         try {
             retObjectOpenAsync = classInstance.Invoke("OpenAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objOpenAsync = (JCObject)retObjectOpenAsync;
-            return new Task_1(objOpenAsync);
+            return new Task_1(retObjectOpenAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenAsync != null ? retObjectOpenAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenAsync != null ? retObjectOpenAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -473,10 +471,9 @@ public class ZipArchiveEntry extends NetObject  {
         java.lang.Object retObjectLastWriteTime = null;
         try {
             retObjectLastWriteTime = classInstance.Get("LastWriteTime");
-            JCObject val = (JCObject)retObjectLastWriteTime;
-            return new DateTimeOffset(val);
+            return new DateTimeOffset(retObjectLastWriteTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLastWriteTime != null ? retObjectLastWriteTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLastWriteTime != null ? retObjectLastWriteTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -521,10 +518,9 @@ public class ZipArchiveEntry extends NetObject  {
         java.lang.Object retObjectArchive = null;
         try {
             retObjectArchive = classInstance.Get("Archive");
-            JCObject val = (JCObject)retObjectArchive;
-            return new ZipArchive(val);
+            return new ZipArchive(retObjectArchive);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectArchive != null ? retObjectArchive.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectArchive != null ? retObjectArchive.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -664,10 +660,9 @@ public class ZipArchiveEntry extends NetObject  {
         java.lang.Object retObjectCrc32 = null;
         try {
             retObjectCrc32 = classInstance.Get("Crc32");
-            JCObject val = (JCObject)retObjectCrc32;
-            return new UInt32(val);
+            return new UInt32(retObjectCrc32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCrc32 != null ? retObjectCrc32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCrc32 != null ? retObjectCrc32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

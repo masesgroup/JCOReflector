@@ -160,10 +160,9 @@ public class IPostBackContainerImplementation extends NetObject implements IPost
         java.lang.Object retObjectGetPostBackOptions = null;
         try {
             retObjectGetPostBackOptions = classInstance.Invoke("GetPostBackOptions", buttonControl == null ? null : buttonControl.getJCOInstance());
-            JCObject objGetPostBackOptions = (JCObject)retObjectGetPostBackOptions;
-            return new PostBackOptions(objGetPostBackOptions);
+            return new PostBackOptions(retObjectGetPostBackOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPostBackOptions != null ? retObjectGetPostBackOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPostBackOptions != null ? retObjectGetPostBackOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -197,10 +197,9 @@ public class MemoryMappedFile extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateFromFile = null;
         try {
             retObjectCreateFromFile = classType.Invoke("CreateFromFile", fileHandle == null ? null : fileHandle.getJCOInstance(), mapName, capacity, access == null ? null : access.getJCOInstance(), inheritability == null ? null : inheritability.getJCOInstance(), leaveOpen);
-            JCObject objCreateFromFile = (JCObject)retObjectCreateFromFile;
-            return new MemoryMappedFile(objCreateFromFile);
+            return new MemoryMappedFile(retObjectCreateFromFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromFile != null ? retObjectCreateFromFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromFile != null ? retObjectCreateFromFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -237,10 +236,9 @@ public class MemoryMappedFile extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateFromFile = null;
         try {
             retObjectCreateFromFile = classType.Invoke("CreateFromFile", fileStream == null ? null : fileStream.getJCOInstance(), mapName, capacity, access == null ? null : access.getJCOInstance(), inheritability == null ? null : inheritability.getJCOInstance(), leaveOpen);
-            JCObject objCreateFromFile = (JCObject)retObjectCreateFromFile;
-            return new MemoryMappedFile(objCreateFromFile);
+            return new MemoryMappedFile(retObjectCreateFromFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromFile != null ? retObjectCreateFromFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromFile != null ? retObjectCreateFromFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -279,10 +277,9 @@ public class MemoryMappedFile extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateFromFile = null;
         try {
             retObjectCreateFromFile = classType.Invoke("CreateFromFile", path, mode == null ? null : mode.getJCOInstance(), mapName, capacity, access == null ? null : access.getJCOInstance());
-            JCObject objCreateFromFile = (JCObject)retObjectCreateFromFile;
-            return new MemoryMappedFile(objCreateFromFile);
+            return new MemoryMappedFile(retObjectCreateFromFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromFile != null ? retObjectCreateFromFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromFile != null ? retObjectCreateFromFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -320,10 +317,9 @@ public class MemoryMappedFile extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateFromFile = null;
         try {
             retObjectCreateFromFile = classType.Invoke("CreateFromFile", path, mode == null ? null : mode.getJCOInstance(), mapName, capacity);
-            JCObject objCreateFromFile = (JCObject)retObjectCreateFromFile;
-            return new MemoryMappedFile(objCreateFromFile);
+            return new MemoryMappedFile(retObjectCreateFromFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromFile != null ? retObjectCreateFromFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromFile != null ? retObjectCreateFromFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -360,10 +356,9 @@ public class MemoryMappedFile extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateFromFile = null;
         try {
             retObjectCreateFromFile = classType.Invoke("CreateFromFile", path, mode == null ? null : mode.getJCOInstance(), mapName);
-            JCObject objCreateFromFile = (JCObject)retObjectCreateFromFile;
-            return new MemoryMappedFile(objCreateFromFile);
+            return new MemoryMappedFile(retObjectCreateFromFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromFile != null ? retObjectCreateFromFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromFile != null ? retObjectCreateFromFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -399,10 +394,9 @@ public class MemoryMappedFile extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateFromFile = null;
         try {
             retObjectCreateFromFile = classType.Invoke("CreateFromFile", path, mode == null ? null : mode.getJCOInstance());
-            JCObject objCreateFromFile = (JCObject)retObjectCreateFromFile;
-            return new MemoryMappedFile(objCreateFromFile);
+            return new MemoryMappedFile(retObjectCreateFromFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromFile != null ? retObjectCreateFromFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromFile != null ? retObjectCreateFromFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -437,10 +431,9 @@ public class MemoryMappedFile extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateFromFile = null;
         try {
             retObjectCreateFromFile = classType.Invoke("CreateFromFile", path);
-            JCObject objCreateFromFile = (JCObject)retObjectCreateFromFile;
-            return new MemoryMappedFile(objCreateFromFile);
+            return new MemoryMappedFile(retObjectCreateFromFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromFile != null ? retObjectCreateFromFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromFile != null ? retObjectCreateFromFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -477,10 +470,9 @@ public class MemoryMappedFile extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateNew = null;
         try {
             retObjectCreateNew = classType.Invoke("CreateNew", mapName, capacity, access == null ? null : access.getJCOInstance(), options == null ? null : options.getJCOInstance(), inheritability == null ? null : inheritability.getJCOInstance());
-            JCObject objCreateNew = (JCObject)retObjectCreateNew;
-            return new MemoryMappedFile(objCreateNew);
+            return new MemoryMappedFile(retObjectCreateNew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateNew != null ? retObjectCreateNew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateNew != null ? retObjectCreateNew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -513,10 +505,9 @@ public class MemoryMappedFile extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateNew = null;
         try {
             retObjectCreateNew = classType.Invoke("CreateNew", mapName, capacity, access == null ? null : access.getJCOInstance());
-            JCObject objCreateNew = (JCObject)retObjectCreateNew;
-            return new MemoryMappedFile(objCreateNew);
+            return new MemoryMappedFile(retObjectCreateNew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateNew != null ? retObjectCreateNew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateNew != null ? retObjectCreateNew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -548,10 +539,9 @@ public class MemoryMappedFile extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateNew = null;
         try {
             retObjectCreateNew = classType.Invoke("CreateNew", mapName, capacity);
-            JCObject objCreateNew = (JCObject)retObjectCreateNew;
-            return new MemoryMappedFile(objCreateNew);
+            return new MemoryMappedFile(retObjectCreateNew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateNew != null ? retObjectCreateNew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateNew != null ? retObjectCreateNew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -586,10 +576,9 @@ public class MemoryMappedFile extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateOrOpen = null;
         try {
             retObjectCreateOrOpen = classType.Invoke("CreateOrOpen", mapName, capacity, access == null ? null : access.getJCOInstance(), options == null ? null : options.getJCOInstance(), inheritability == null ? null : inheritability.getJCOInstance());
-            JCObject objCreateOrOpen = (JCObject)retObjectCreateOrOpen;
-            return new MemoryMappedFile(objCreateOrOpen);
+            return new MemoryMappedFile(retObjectCreateOrOpen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateOrOpen != null ? retObjectCreateOrOpen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateOrOpen != null ? retObjectCreateOrOpen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -623,10 +612,9 @@ public class MemoryMappedFile extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateOrOpen = null;
         try {
             retObjectCreateOrOpen = classType.Invoke("CreateOrOpen", mapName, capacity, access == null ? null : access.getJCOInstance());
-            JCObject objCreateOrOpen = (JCObject)retObjectCreateOrOpen;
-            return new MemoryMappedFile(objCreateOrOpen);
+            return new MemoryMappedFile(retObjectCreateOrOpen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateOrOpen != null ? retObjectCreateOrOpen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateOrOpen != null ? retObjectCreateOrOpen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -659,10 +647,9 @@ public class MemoryMappedFile extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateOrOpen = null;
         try {
             retObjectCreateOrOpen = classType.Invoke("CreateOrOpen", mapName, capacity);
-            JCObject objCreateOrOpen = (JCObject)retObjectCreateOrOpen;
-            return new MemoryMappedFile(objCreateOrOpen);
+            return new MemoryMappedFile(retObjectCreateOrOpen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateOrOpen != null ? retObjectCreateOrOpen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateOrOpen != null ? retObjectCreateOrOpen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -693,10 +680,9 @@ public class MemoryMappedFile extends NetObject implements AutoCloseable {
         java.lang.Object retObjectOpenExisting = null;
         try {
             retObjectOpenExisting = classType.Invoke("OpenExisting", mapName, desiredAccessRights == null ? null : desiredAccessRights.getJCOInstance(), inheritability == null ? null : inheritability.getJCOInstance());
-            JCObject objOpenExisting = (JCObject)retObjectOpenExisting;
-            return new MemoryMappedFile(objOpenExisting);
+            return new MemoryMappedFile(retObjectOpenExisting);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenExisting != null ? retObjectOpenExisting.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenExisting != null ? retObjectOpenExisting.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -724,10 +710,9 @@ public class MemoryMappedFile extends NetObject implements AutoCloseable {
         java.lang.Object retObjectOpenExisting = null;
         try {
             retObjectOpenExisting = classType.Invoke("OpenExisting", mapName, desiredAccessRights == null ? null : desiredAccessRights.getJCOInstance());
-            JCObject objOpenExisting = (JCObject)retObjectOpenExisting;
-            return new MemoryMappedFile(objOpenExisting);
+            return new MemoryMappedFile(retObjectOpenExisting);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenExisting != null ? retObjectOpenExisting.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenExisting != null ? retObjectOpenExisting.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -754,10 +739,9 @@ public class MemoryMappedFile extends NetObject implements AutoCloseable {
         java.lang.Object retObjectOpenExisting = null;
         try {
             retObjectOpenExisting = classType.Invoke("OpenExisting", mapName);
-            JCObject objOpenExisting = (JCObject)retObjectOpenExisting;
-            return new MemoryMappedFile(objOpenExisting);
+            return new MemoryMappedFile(retObjectOpenExisting);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenExisting != null ? retObjectOpenExisting.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenExisting != null ? retObjectOpenExisting.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -788,10 +772,9 @@ public class MemoryMappedFile extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateViewAccessor = null;
         try {
             retObjectCreateViewAccessor = classInstance.Invoke("CreateViewAccessor");
-            JCObject objCreateViewAccessor = (JCObject)retObjectCreateViewAccessor;
-            return new MemoryMappedViewAccessor(objCreateViewAccessor);
+            return new MemoryMappedViewAccessor(retObjectCreateViewAccessor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateViewAccessor != null ? retObjectCreateViewAccessor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateViewAccessor != null ? retObjectCreateViewAccessor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -828,10 +811,9 @@ public class MemoryMappedFile extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateViewAccessor = null;
         try {
             retObjectCreateViewAccessor = classInstance.Invoke("CreateViewAccessor", offset, size, access == null ? null : access.getJCOInstance());
-            JCObject objCreateViewAccessor = (JCObject)retObjectCreateViewAccessor;
-            return new MemoryMappedViewAccessor(objCreateViewAccessor);
+            return new MemoryMappedViewAccessor(retObjectCreateViewAccessor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateViewAccessor != null ? retObjectCreateViewAccessor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateViewAccessor != null ? retObjectCreateViewAccessor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -864,10 +846,9 @@ public class MemoryMappedFile extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateViewAccessor = null;
         try {
             retObjectCreateViewAccessor = classInstance.Invoke("CreateViewAccessor", offset, size);
-            JCObject objCreateViewAccessor = (JCObject)retObjectCreateViewAccessor;
-            return new MemoryMappedViewAccessor(objCreateViewAccessor);
+            return new MemoryMappedViewAccessor(retObjectCreateViewAccessor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateViewAccessor != null ? retObjectCreateViewAccessor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateViewAccessor != null ? retObjectCreateViewAccessor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -898,10 +879,9 @@ public class MemoryMappedFile extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateViewStream = null;
         try {
             retObjectCreateViewStream = classInstance.Invoke("CreateViewStream");
-            JCObject objCreateViewStream = (JCObject)retObjectCreateViewStream;
-            return new MemoryMappedViewStream(objCreateViewStream);
+            return new MemoryMappedViewStream(retObjectCreateViewStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateViewStream != null ? retObjectCreateViewStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateViewStream != null ? retObjectCreateViewStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -938,10 +918,9 @@ public class MemoryMappedFile extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateViewStream = null;
         try {
             retObjectCreateViewStream = classInstance.Invoke("CreateViewStream", offset, size, access == null ? null : access.getJCOInstance());
-            JCObject objCreateViewStream = (JCObject)retObjectCreateViewStream;
-            return new MemoryMappedViewStream(objCreateViewStream);
+            return new MemoryMappedViewStream(retObjectCreateViewStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateViewStream != null ? retObjectCreateViewStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateViewStream != null ? retObjectCreateViewStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -974,10 +953,9 @@ public class MemoryMappedFile extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateViewStream = null;
         try {
             retObjectCreateViewStream = classInstance.Invoke("CreateViewStream", offset, size);
-            JCObject objCreateViewStream = (JCObject)retObjectCreateViewStream;
-            return new MemoryMappedViewStream(objCreateViewStream);
+            return new MemoryMappedViewStream(retObjectCreateViewStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateViewStream != null ? retObjectCreateViewStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateViewStream != null ? retObjectCreateViewStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1031,10 +1009,9 @@ public class MemoryMappedFile extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSafeMemoryMappedFileHandle = null;
         try {
             retObjectSafeMemoryMappedFileHandle = classInstance.Get("SafeMemoryMappedFileHandle");
-            JCObject val = (JCObject)retObjectSafeMemoryMappedFileHandle;
-            return new SafeMemoryMappedFileHandle(val);
+            return new SafeMemoryMappedFileHandle(retObjectSafeMemoryMappedFileHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSafeMemoryMappedFileHandle != null ? retObjectSafeMemoryMappedFileHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSafeMemoryMappedFileHandle != null ? retObjectSafeMemoryMappedFileHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

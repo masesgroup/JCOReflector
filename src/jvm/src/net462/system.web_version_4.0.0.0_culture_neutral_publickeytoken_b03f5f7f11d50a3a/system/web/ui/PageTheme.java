@@ -212,10 +212,9 @@ public class PageTheme extends NetObject  {
         java.lang.Object retObjectCreateSkinKey = null;
         try {
             retObjectCreateSkinKey = classType.Invoke("CreateSkinKey", controlType == null ? null : controlType.getJCOInstance(), skinID);
-            JCObject objCreateSkinKey = (JCObject)retObjectCreateSkinKey;
-            return new NetObject(objCreateSkinKey);
+            return new NetObject(retObjectCreateSkinKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSkinKey != null ? retObjectCreateSkinKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSkinKey != null ? retObjectCreateSkinKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

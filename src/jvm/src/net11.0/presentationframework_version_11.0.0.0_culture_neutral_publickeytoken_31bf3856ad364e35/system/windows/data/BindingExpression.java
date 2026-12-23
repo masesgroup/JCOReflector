@@ -229,10 +229,9 @@ public class BindingExpression extends system.windows.data.BindingExpressionBase
         java.lang.Object retObjectDataItem = null;
         try {
             retObjectDataItem = classInstance.Get("DataItem");
-            JCObject val = (JCObject)retObjectDataItem;
-            return new NetObject(val);
+            return new NetObject(retObjectDataItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataItem != null ? retObjectDataItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataItem != null ? retObjectDataItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -251,10 +250,9 @@ public class BindingExpression extends system.windows.data.BindingExpressionBase
         java.lang.Object retObjectResolvedSource = null;
         try {
             retObjectResolvedSource = classInstance.Get("ResolvedSource");
-            JCObject val = (JCObject)retObjectResolvedSource;
-            return new NetObject(val);
+            return new NetObject(retObjectResolvedSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolvedSource != null ? retObjectResolvedSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolvedSource != null ? retObjectResolvedSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -294,10 +292,9 @@ public class BindingExpression extends system.windows.data.BindingExpressionBase
         java.lang.Object retObjectParentBinding = null;
         try {
             retObjectParentBinding = classInstance.Get("ParentBinding");
-            JCObject val = (JCObject)retObjectParentBinding;
-            return new system.windows.data.Binding(val);
+            return new system.windows.data.Binding(retObjectParentBinding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParentBinding != null ? retObjectParentBinding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParentBinding != null ? retObjectParentBinding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

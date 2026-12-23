@@ -458,10 +458,9 @@ public class StreamWriter extends system.io.TextWriter  {
         java.lang.Object retObjectFlushAsync = null;
         try {
             retObjectFlushAsync = classInstance.Invoke("FlushAsync");
-            JCObject objFlushAsync = (JCObject)retObjectFlushAsync;
-            return new Task(objFlushAsync);
+            return new Task(retObjectFlushAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlushAsync != null ? retObjectFlushAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlushAsync != null ? retObjectFlushAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -492,10 +491,9 @@ public class StreamWriter extends system.io.TextWriter  {
         java.lang.Object retObjectFlushAsync = null;
         try {
             retObjectFlushAsync = classInstance.Invoke("FlushAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objFlushAsync = (JCObject)retObjectFlushAsync;
-            return new Task(objFlushAsync);
+            return new Task(retObjectFlushAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlushAsync != null ? retObjectFlushAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlushAsync != null ? retObjectFlushAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -526,10 +524,9 @@ public class StreamWriter extends system.io.TextWriter  {
         java.lang.Object retObjectWriteAsync = null;
         try {
             retObjectWriteAsync = classInstance.Invoke("WriteAsync", value);
-            JCObject objWriteAsync = (JCObject)retObjectWriteAsync;
-            return new Task(objWriteAsync);
+            return new Task(retObjectWriteAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriteAsync != null ? retObjectWriteAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriteAsync != null ? retObjectWriteAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -563,10 +560,9 @@ public class StreamWriter extends system.io.TextWriter  {
         java.lang.Object retObjectWriteAsync = null;
         try {
             retObjectWriteAsync = classInstance.Invoke("WriteAsync", buffer, index, count);
-            JCObject objWriteAsync = (JCObject)retObjectWriteAsync;
-            return new Task(objWriteAsync);
+            return new Task(retObjectWriteAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriteAsync != null ? retObjectWriteAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriteAsync != null ? retObjectWriteAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -600,10 +596,9 @@ public class StreamWriter extends system.io.TextWriter  {
         java.lang.Object retObjectWriteAsync = null;
         try {
             retObjectWriteAsync = classInstance.Invoke("WriteAsync", dupParam0.getJCRefOut(), dupParam1, dupParam2);
-            JCObject objWriteAsync = (JCObject)retObjectWriteAsync;
-            return new Task(objWriteAsync);
+            return new Task(retObjectWriteAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriteAsync != null ? retObjectWriteAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriteAsync != null ? retObjectWriteAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -635,10 +630,9 @@ public class StreamWriter extends system.io.TextWriter  {
         java.lang.Object retObjectWriteAsync = null;
         try {
             retObjectWriteAsync = classInstance.Invoke("WriteAsync", buffer == null ? null : buffer.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objWriteAsync = (JCObject)retObjectWriteAsync;
-            return new Task(objWriteAsync);
+            return new Task(retObjectWriteAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriteAsync != null ? retObjectWriteAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriteAsync != null ? retObjectWriteAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -669,10 +663,9 @@ public class StreamWriter extends system.io.TextWriter  {
         java.lang.Object retObjectWriteAsync = null;
         try {
             retObjectWriteAsync = classInstance.Invoke("WriteAsync", value);
-            JCObject objWriteAsync = (JCObject)retObjectWriteAsync;
-            return new Task(objWriteAsync);
+            return new Task(retObjectWriteAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriteAsync != null ? retObjectWriteAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriteAsync != null ? retObjectWriteAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -702,10 +695,9 @@ public class StreamWriter extends system.io.TextWriter  {
         java.lang.Object retObjectWriteLineAsync = null;
         try {
             retObjectWriteLineAsync = classInstance.Invoke("WriteLineAsync");
-            JCObject objWriteLineAsync = (JCObject)retObjectWriteLineAsync;
-            return new Task(objWriteLineAsync);
+            return new Task(retObjectWriteLineAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriteLineAsync != null ? retObjectWriteLineAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriteLineAsync != null ? retObjectWriteLineAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -736,10 +728,9 @@ public class StreamWriter extends system.io.TextWriter  {
         java.lang.Object retObjectWriteLineAsync = null;
         try {
             retObjectWriteLineAsync = classInstance.Invoke("WriteLineAsync", value);
-            JCObject objWriteLineAsync = (JCObject)retObjectWriteLineAsync;
-            return new Task(objWriteLineAsync);
+            return new Task(retObjectWriteLineAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriteLineAsync != null ? retObjectWriteLineAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriteLineAsync != null ? retObjectWriteLineAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -773,10 +764,9 @@ public class StreamWriter extends system.io.TextWriter  {
         java.lang.Object retObjectWriteLineAsync = null;
         try {
             retObjectWriteLineAsync = classInstance.Invoke("WriteLineAsync", buffer, index, count);
-            JCObject objWriteLineAsync = (JCObject)retObjectWriteLineAsync;
-            return new Task(objWriteLineAsync);
+            return new Task(retObjectWriteLineAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriteLineAsync != null ? retObjectWriteLineAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriteLineAsync != null ? retObjectWriteLineAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -810,10 +800,9 @@ public class StreamWriter extends system.io.TextWriter  {
         java.lang.Object retObjectWriteLineAsync = null;
         try {
             retObjectWriteLineAsync = classInstance.Invoke("WriteLineAsync", dupParam0.getJCRefOut(), dupParam1, dupParam2);
-            JCObject objWriteLineAsync = (JCObject)retObjectWriteLineAsync;
-            return new Task(objWriteLineAsync);
+            return new Task(retObjectWriteLineAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriteLineAsync != null ? retObjectWriteLineAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriteLineAsync != null ? retObjectWriteLineAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -845,10 +834,9 @@ public class StreamWriter extends system.io.TextWriter  {
         java.lang.Object retObjectWriteLineAsync = null;
         try {
             retObjectWriteLineAsync = classInstance.Invoke("WriteLineAsync", buffer == null ? null : buffer.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objWriteLineAsync = (JCObject)retObjectWriteLineAsync;
-            return new Task(objWriteLineAsync);
+            return new Task(retObjectWriteLineAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriteLineAsync != null ? retObjectWriteLineAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriteLineAsync != null ? retObjectWriteLineAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -879,10 +867,9 @@ public class StreamWriter extends system.io.TextWriter  {
         java.lang.Object retObjectWriteLineAsync = null;
         try {
             retObjectWriteLineAsync = classInstance.Invoke("WriteLineAsync", value);
-            JCObject objWriteLineAsync = (JCObject)retObjectWriteLineAsync;
-            return new Task(objWriteLineAsync);
+            return new Task(retObjectWriteLineAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriteLineAsync != null ? retObjectWriteLineAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriteLineAsync != null ? retObjectWriteLineAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -913,10 +900,9 @@ public class StreamWriter extends system.io.TextWriter  {
         java.lang.Object retObjectDisposeAsync = null;
         try {
             retObjectDisposeAsync = classInstance.Invoke("DisposeAsync");
-            JCObject objDisposeAsync = (JCObject)retObjectDisposeAsync;
-            return new ValueTask(objDisposeAsync);
+            return new ValueTask(retObjectDisposeAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisposeAsync != null ? retObjectDisposeAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisposeAsync != null ? retObjectDisposeAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1462,10 +1448,9 @@ public class StreamWriter extends system.io.TextWriter  {
         java.lang.Object retObjectBaseStream = null;
         try {
             retObjectBaseStream = classInstance.Get("BaseStream");
-            JCObject val = (JCObject)retObjectBaseStream;
-            return new Stream(val);
+            return new Stream(retObjectBaseStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBaseStream != null ? retObjectBaseStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBaseStream != null ? retObjectBaseStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

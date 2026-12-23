@@ -176,10 +176,9 @@ public class VisualStyleElement extends NetObject  {
         java.lang.Object retObjectCreateElement = null;
         try {
             retObjectCreateElement = classType.Invoke("CreateElement", className, part, state);
-            JCObject objCreateElement = (JCObject)retObjectCreateElement;
-            return new VisualStyleElement(objCreateElement);
+            return new VisualStyleElement(retObjectCreateElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateElement != null ? retObjectCreateElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateElement != null ? retObjectCreateElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

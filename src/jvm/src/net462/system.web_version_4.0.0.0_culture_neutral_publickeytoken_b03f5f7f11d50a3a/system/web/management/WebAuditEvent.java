@@ -190,10 +190,9 @@ public class WebAuditEvent extends system.web.management.WebManagementEvent  {
         java.lang.Object retObjectRequestInformation = null;
         try {
             retObjectRequestInformation = classInstance.Get("RequestInformation");
-            JCObject val = (JCObject)retObjectRequestInformation;
-            return new WebRequestInformation(val);
+            return new WebRequestInformation(retObjectRequestInformation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRequestInformation != null ? retObjectRequestInformation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRequestInformation != null ? retObjectRequestInformation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

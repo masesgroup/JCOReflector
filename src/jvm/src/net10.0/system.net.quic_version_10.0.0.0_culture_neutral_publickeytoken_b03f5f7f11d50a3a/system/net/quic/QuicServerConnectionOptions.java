@@ -187,10 +187,9 @@ public class QuicServerConnectionOptions extends system.net.quic.QuicConnectionO
         java.lang.Object retObjectServerAuthenticationOptions = null;
         try {
             retObjectServerAuthenticationOptions = classInstance.Get("ServerAuthenticationOptions");
-            JCObject val = (JCObject)retObjectServerAuthenticationOptions;
-            return new SslServerAuthenticationOptions(val);
+            return new SslServerAuthenticationOptions(retObjectServerAuthenticationOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServerAuthenticationOptions != null ? retObjectServerAuthenticationOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServerAuthenticationOptions != null ? retObjectServerAuthenticationOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -156,10 +156,9 @@ public class INormalizeForIsolatedStorageImplementation extends NetObject implem
         java.lang.Object retObjectNormalize = null;
         try {
             retObjectNormalize = classInstance.Invoke("Normalize");
-            JCObject objNormalize = (JCObject)retObjectNormalize;
-            return new NetObject(objNormalize);
+            return new NetObject(retObjectNormalize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNormalize != null ? retObjectNormalize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNormalize != null ? retObjectNormalize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

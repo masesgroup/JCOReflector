@@ -221,10 +221,9 @@ public class ValueSerializer extends NetObject  {
         java.lang.Object retObjectTypeReferences = null;
         try {
             retObjectTypeReferences = classInstance.Invoke("TypeReferences", value == null ? null : value.getJCOInstance(), context == null ? null : context.getJCOInstance());
-            JCObject objTypeReferences = (JCObject)retObjectTypeReferences;
-            return new IEnumerable_1Implementation(objTypeReferences);
+            return new IEnumerable_1Implementation(retObjectTypeReferences);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTypeReferences != null ? retObjectTypeReferences.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTypeReferences != null ? retObjectTypeReferences.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -253,10 +252,9 @@ public class ValueSerializer extends NetObject  {
         java.lang.Object retObjectConvertFromString = null;
         try {
             retObjectConvertFromString = classInstance.Invoke("ConvertFromString", value, context == null ? null : context.getJCOInstance());
-            JCObject objConvertFromString = (JCObject)retObjectConvertFromString;
-            return new NetObject(objConvertFromString);
+            return new NetObject(retObjectConvertFromString);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConvertFromString != null ? retObjectConvertFromString.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConvertFromString != null ? retObjectConvertFromString.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -318,10 +316,9 @@ public class ValueSerializer extends NetObject  {
         java.lang.Object retObjectGetSerializerFor = null;
         try {
             retObjectGetSerializerFor = classType.Invoke("GetSerializerFor", descriptor == null ? null : descriptor.getJCOInstance(), context == null ? null : context.getJCOInstance());
-            JCObject objGetSerializerFor = (JCObject)retObjectGetSerializerFor;
-            return new ValueSerializer(objGetSerializerFor);
+            return new ValueSerializer(retObjectGetSerializerFor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSerializerFor != null ? retObjectGetSerializerFor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSerializerFor != null ? retObjectGetSerializerFor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -356,10 +353,9 @@ public class ValueSerializer extends NetObject  {
         java.lang.Object retObjectGetSerializerFor = null;
         try {
             retObjectGetSerializerFor = classType.Invoke("GetSerializerFor", descriptor == null ? null : descriptor.getJCOInstance());
-            JCObject objGetSerializerFor = (JCObject)retObjectGetSerializerFor;
-            return new ValueSerializer(objGetSerializerFor);
+            return new ValueSerializer(retObjectGetSerializerFor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSerializerFor != null ? retObjectGetSerializerFor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSerializerFor != null ? retObjectGetSerializerFor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -392,10 +388,9 @@ public class ValueSerializer extends NetObject  {
         java.lang.Object retObjectGetSerializerFor = null;
         try {
             retObjectGetSerializerFor = classType.Invoke("GetSerializerFor", type == null ? null : type.getJCOInstance(), context == null ? null : context.getJCOInstance());
-            JCObject objGetSerializerFor = (JCObject)retObjectGetSerializerFor;
-            return new ValueSerializer(objGetSerializerFor);
+            return new ValueSerializer(retObjectGetSerializerFor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSerializerFor != null ? retObjectGetSerializerFor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSerializerFor != null ? retObjectGetSerializerFor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -432,10 +427,9 @@ public class ValueSerializer extends NetObject  {
         java.lang.Object retObjectGetSerializerFor = null;
         try {
             retObjectGetSerializerFor = classType.Invoke("GetSerializerFor", type == null ? null : type.getJCOInstance());
-            JCObject objGetSerializerFor = (JCObject)retObjectGetSerializerFor;
-            return new ValueSerializer(objGetSerializerFor);
+            return new ValueSerializer(retObjectGetSerializerFor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSerializerFor != null ? retObjectGetSerializerFor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSerializerFor != null ? retObjectGetSerializerFor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

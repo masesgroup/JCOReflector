@@ -273,10 +273,9 @@ public class Annotation extends NetObject  {
         java.lang.Object retObjectGetSchema = null;
         try {
             retObjectGetSchema = classInstance.Invoke("GetSchema");
-            JCObject objGetSchema = (JCObject)retObjectGetSchema;
-            return new XmlSchema(objGetSchema);
+            return new XmlSchema(retObjectGetSchema);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSchema != null ? retObjectGetSchema.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSchema != null ? retObjectGetSchema.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -367,10 +366,9 @@ public class Annotation extends NetObject  {
         java.lang.Object retObjectAuthors = null;
         try {
             retObjectAuthors = classInstance.Get("Authors");
-            JCObject val = (JCObject)retObjectAuthors;
-            return new Collection_1(val);
+            return new Collection_1(retObjectAuthors);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthors != null ? retObjectAuthors.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthors != null ? retObjectAuthors.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,10 +387,9 @@ public class Annotation extends NetObject  {
         java.lang.Object retObjectAnchors = null;
         try {
             retObjectAnchors = classInstance.Get("Anchors");
-            JCObject val = (JCObject)retObjectAnchors;
-            return new Collection_1(val);
+            return new Collection_1(retObjectAnchors);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAnchors != null ? retObjectAnchors.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAnchors != null ? retObjectAnchors.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -411,10 +408,9 @@ public class Annotation extends NetObject  {
         java.lang.Object retObjectCargos = null;
         try {
             retObjectCargos = classInstance.Get("Cargos");
-            JCObject val = (JCObject)retObjectCargos;
-            return new Collection_1(val);
+            return new Collection_1(retObjectCargos);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCargos != null ? retObjectCargos.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCargos != null ? retObjectCargos.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -433,10 +429,9 @@ public class Annotation extends NetObject  {
         java.lang.Object retObjectCreationTime = null;
         try {
             retObjectCreationTime = classInstance.Get("CreationTime");
-            JCObject val = (JCObject)retObjectCreationTime;
-            return new DateTime(val);
+            return new DateTime(retObjectCreationTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreationTime != null ? retObjectCreationTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreationTime != null ? retObjectCreationTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -455,10 +450,9 @@ public class Annotation extends NetObject  {
         java.lang.Object retObjectLastModificationTime = null;
         try {
             retObjectLastModificationTime = classInstance.Get("LastModificationTime");
-            JCObject val = (JCObject)retObjectLastModificationTime;
-            return new DateTime(val);
+            return new DateTime(retObjectLastModificationTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLastModificationTime != null ? retObjectLastModificationTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLastModificationTime != null ? retObjectLastModificationTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -477,10 +471,9 @@ public class Annotation extends NetObject  {
         java.lang.Object retObjectId = null;
         try {
             retObjectId = classInstance.Get("Id");
-            JCObject val = (JCObject)retObjectId;
-            return new Guid(val);
+            return new Guid(retObjectId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectId != null ? retObjectId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectId != null ? retObjectId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -499,10 +492,9 @@ public class Annotation extends NetObject  {
         java.lang.Object retObjectAnnotationType = null;
         try {
             retObjectAnnotationType = classInstance.Get("AnnotationType");
-            JCObject val = (JCObject)retObjectAnnotationType;
-            return new XmlQualifiedName(val);
+            return new XmlQualifiedName(retObjectAnnotationType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAnnotationType != null ? retObjectAnnotationType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAnnotationType != null ? retObjectAnnotationType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -225,10 +225,9 @@ public class ResultPropertyCollection extends system.collections.DictionaryBase 
         java.lang.Object retObjectPropertyNames = null;
         try {
             retObjectPropertyNames = classInstance.Get("PropertyNames");
-            JCObject val = (JCObject)retObjectPropertyNames;
-            return new ICollectionImplementation(val);
+            return new ICollectionImplementation(retObjectPropertyNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPropertyNames != null ? retObjectPropertyNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPropertyNames != null ? retObjectPropertyNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -247,10 +246,9 @@ public class ResultPropertyCollection extends system.collections.DictionaryBase 
         java.lang.Object retObjectValues = null;
         try {
             retObjectValues = classInstance.Get("Values");
-            JCObject val = (JCObject)retObjectValues;
-            return new ICollectionImplementation(val);
+            return new ICollectionImplementation(retObjectValues);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValues != null ? retObjectValues.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValues != null ? retObjectValues.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

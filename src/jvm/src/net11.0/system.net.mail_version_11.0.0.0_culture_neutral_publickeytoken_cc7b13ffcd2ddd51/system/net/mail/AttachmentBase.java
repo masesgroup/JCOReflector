@@ -206,10 +206,9 @@ public class AttachmentBase extends NetObject implements AutoCloseable {
         java.lang.Object retObjectContentStream = null;
         try {
             retObjectContentStream = classInstance.Get("ContentStream");
-            JCObject val = (JCObject)retObjectContentStream;
-            return new Stream(val);
+            return new Stream(retObjectContentStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContentStream != null ? retObjectContentStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContentStream != null ? retObjectContentStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -236,10 +235,9 @@ public class AttachmentBase extends NetObject implements AutoCloseable {
         java.lang.Object retObjectContentType = null;
         try {
             retObjectContentType = classInstance.Get("ContentType");
-            JCObject val = (JCObject)retObjectContentType;
-            return new ContentType(val);
+            return new ContentType(retObjectContentType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContentType != null ? retObjectContentType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContentType != null ? retObjectContentType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -297,10 +295,9 @@ public class AttachmentBase extends NetObject implements AutoCloseable {
         java.lang.Object retObjectTransferEncoding = null;
         try {
             retObjectTransferEncoding = classInstance.Get("TransferEncoding");
-            JCObject val = (JCObject)retObjectTransferEncoding;
-            return new TransferEncoding(val);
+            return new TransferEncoding(retObjectTransferEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransferEncoding != null ? retObjectTransferEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransferEncoding != null ? retObjectTransferEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

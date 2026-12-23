@@ -38,7 +38,6 @@ import org.mases.jcobridge.netreflection.*;
 import java.util.ArrayList;
 
 // Import section
-import system.Single;
 
 
 /**
@@ -168,16 +167,41 @@ public class ManipulationDelta2D extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Input.Manipulations.ManipulationDelta2D.ExpansionX" target="_top">.NET documentation</a>
      */
-    public Single getExpansionX() throws Throwable {
+    public float getExpansionX() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectExpansionX = null;
         try {
             retObjectExpansionX = classInstance.Get("ExpansionX");
-            JCObject val = (JCObject)retObjectExpansionX;
-            return new Single(val);
+            return (float)retObjectExpansionX;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpansionX != null ? retObjectExpansionX.getClass() : "null"), cce);
+            boolean reportExpansionXError = true;
+            java.lang.String retObjectExpansionX_ToString = retObjectExpansionX == null ? "null" : retObjectExpansionX.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectExpansionX != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectExpansionXClass = retObjectExpansionX.getClass();
+                    // java.lang.reflect.Method retObjectExpansionXMethod = retObjectExpansionXClass.getMethod("floatValue");
+                    // return (float)retObjectExpansionXMethod.invoke(retObjectExpansionX);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectExpansionXNumber = java.text.NumberFormat.getInstance().parse(retObjectExpansionX_ToString);
+                    return retObjectExpansionXNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportExpansionXError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectExpansionX != null ? retObjectExpansionX.getClass() : "null", retObjectExpansionX_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportExpansionXError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -190,16 +214,41 @@ public class ManipulationDelta2D extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Input.Manipulations.ManipulationDelta2D.ExpansionY" target="_top">.NET documentation</a>
      */
-    public Single getExpansionY() throws Throwable {
+    public float getExpansionY() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectExpansionY = null;
         try {
             retObjectExpansionY = classInstance.Get("ExpansionY");
-            JCObject val = (JCObject)retObjectExpansionY;
-            return new Single(val);
+            return (float)retObjectExpansionY;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpansionY != null ? retObjectExpansionY.getClass() : "null"), cce);
+            boolean reportExpansionYError = true;
+            java.lang.String retObjectExpansionY_ToString = retObjectExpansionY == null ? "null" : retObjectExpansionY.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectExpansionY != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectExpansionYClass = retObjectExpansionY.getClass();
+                    // java.lang.reflect.Method retObjectExpansionYMethod = retObjectExpansionYClass.getMethod("floatValue");
+                    // return (float)retObjectExpansionYMethod.invoke(retObjectExpansionY);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectExpansionYNumber = java.text.NumberFormat.getInstance().parse(retObjectExpansionY_ToString);
+                    return retObjectExpansionYNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportExpansionYError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectExpansionY != null ? retObjectExpansionY.getClass() : "null", retObjectExpansionY_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportExpansionYError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -212,16 +261,41 @@ public class ManipulationDelta2D extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Input.Manipulations.ManipulationDelta2D.Rotation" target="_top">.NET documentation</a>
      */
-    public Single getRotation() throws Throwable {
+    public float getRotation() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectRotation = null;
         try {
             retObjectRotation = classInstance.Get("Rotation");
-            JCObject val = (JCObject)retObjectRotation;
-            return new Single(val);
+            return (float)retObjectRotation;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRotation != null ? retObjectRotation.getClass() : "null"), cce);
+            boolean reportRotationError = true;
+            java.lang.String retObjectRotation_ToString = retObjectRotation == null ? "null" : retObjectRotation.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectRotation != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectRotationClass = retObjectRotation.getClass();
+                    // java.lang.reflect.Method retObjectRotationMethod = retObjectRotationClass.getMethod("floatValue");
+                    // return (float)retObjectRotationMethod.invoke(retObjectRotation);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectRotationNumber = java.text.NumberFormat.getInstance().parse(retObjectRotation_ToString);
+                    return retObjectRotationNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportRotationError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectRotation != null ? retObjectRotation.getClass() : "null", retObjectRotation_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportRotationError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -234,16 +308,41 @@ public class ManipulationDelta2D extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Input.Manipulations.ManipulationDelta2D.ScaleX" target="_top">.NET documentation</a>
      */
-    public Single getScaleX() throws Throwable {
+    public float getScaleX() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectScaleX = null;
         try {
             retObjectScaleX = classInstance.Get("ScaleX");
-            JCObject val = (JCObject)retObjectScaleX;
-            return new Single(val);
+            return (float)retObjectScaleX;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScaleX != null ? retObjectScaleX.getClass() : "null"), cce);
+            boolean reportScaleXError = true;
+            java.lang.String retObjectScaleX_ToString = retObjectScaleX == null ? "null" : retObjectScaleX.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectScaleX != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectScaleXClass = retObjectScaleX.getClass();
+                    // java.lang.reflect.Method retObjectScaleXMethod = retObjectScaleXClass.getMethod("floatValue");
+                    // return (float)retObjectScaleXMethod.invoke(retObjectScaleX);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectScaleXNumber = java.text.NumberFormat.getInstance().parse(retObjectScaleX_ToString);
+                    return retObjectScaleXNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportScaleXError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectScaleX != null ? retObjectScaleX.getClass() : "null", retObjectScaleX_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportScaleXError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -256,16 +355,41 @@ public class ManipulationDelta2D extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Input.Manipulations.ManipulationDelta2D.ScaleY" target="_top">.NET documentation</a>
      */
-    public Single getScaleY() throws Throwable {
+    public float getScaleY() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectScaleY = null;
         try {
             retObjectScaleY = classInstance.Get("ScaleY");
-            JCObject val = (JCObject)retObjectScaleY;
-            return new Single(val);
+            return (float)retObjectScaleY;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScaleY != null ? retObjectScaleY.getClass() : "null"), cce);
+            boolean reportScaleYError = true;
+            java.lang.String retObjectScaleY_ToString = retObjectScaleY == null ? "null" : retObjectScaleY.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectScaleY != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectScaleYClass = retObjectScaleY.getClass();
+                    // java.lang.reflect.Method retObjectScaleYMethod = retObjectScaleYClass.getMethod("floatValue");
+                    // return (float)retObjectScaleYMethod.invoke(retObjectScaleY);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectScaleYNumber = java.text.NumberFormat.getInstance().parse(retObjectScaleY_ToString);
+                    return retObjectScaleYNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportScaleYError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectScaleY != null ? retObjectScaleY.getClass() : "null", retObjectScaleY_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportScaleYError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -278,16 +402,41 @@ public class ManipulationDelta2D extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Input.Manipulations.ManipulationDelta2D.TranslationX" target="_top">.NET documentation</a>
      */
-    public Single getTranslationX() throws Throwable {
+    public float getTranslationX() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectTranslationX = null;
         try {
             retObjectTranslationX = classInstance.Get("TranslationX");
-            JCObject val = (JCObject)retObjectTranslationX;
-            return new Single(val);
+            return (float)retObjectTranslationX;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTranslationX != null ? retObjectTranslationX.getClass() : "null"), cce);
+            boolean reportTranslationXError = true;
+            java.lang.String retObjectTranslationX_ToString = retObjectTranslationX == null ? "null" : retObjectTranslationX.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectTranslationX != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectTranslationXClass = retObjectTranslationX.getClass();
+                    // java.lang.reflect.Method retObjectTranslationXMethod = retObjectTranslationXClass.getMethod("floatValue");
+                    // return (float)retObjectTranslationXMethod.invoke(retObjectTranslationX);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectTranslationXNumber = java.text.NumberFormat.getInstance().parse(retObjectTranslationX_ToString);
+                    return retObjectTranslationXNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportTranslationXError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectTranslationX != null ? retObjectTranslationX.getClass() : "null", retObjectTranslationX_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportTranslationXError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -300,16 +449,41 @@ public class ManipulationDelta2D extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Input.Manipulations.ManipulationDelta2D.TranslationY" target="_top">.NET documentation</a>
      */
-    public Single getTranslationY() throws Throwable {
+    public float getTranslationY() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectTranslationY = null;
         try {
             retObjectTranslationY = classInstance.Get("TranslationY");
-            JCObject val = (JCObject)retObjectTranslationY;
-            return new Single(val);
+            return (float)retObjectTranslationY;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTranslationY != null ? retObjectTranslationY.getClass() : "null"), cce);
+            boolean reportTranslationYError = true;
+            java.lang.String retObjectTranslationY_ToString = retObjectTranslationY == null ? "null" : retObjectTranslationY.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectTranslationY != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectTranslationYClass = retObjectTranslationY.getClass();
+                    // java.lang.reflect.Method retObjectTranslationYMethod = retObjectTranslationYClass.getMethod("floatValue");
+                    // return (float)retObjectTranslationYMethod.invoke(retObjectTranslationY);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectTranslationYNumber = java.text.NumberFormat.getInstance().parse(retObjectTranslationY_ToString);
+                    return retObjectTranslationYNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportTranslationYError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectTranslationY != null ? retObjectTranslationY.getClass() : "null", retObjectTranslationY_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportTranslationYError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

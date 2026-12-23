@@ -189,10 +189,9 @@ public class AuthorizationContext extends NetObject  {
         java.lang.Object retObjectCreateDefaultAuthorizationContext = null;
         try {
             retObjectCreateDefaultAuthorizationContext = classType.Invoke("CreateDefaultAuthorizationContext", authorizationPolicies == null ? null : authorizationPolicies.getJCOInstance());
-            JCObject objCreateDefaultAuthorizationContext = (JCObject)retObjectCreateDefaultAuthorizationContext;
-            return new AuthorizationContext(objCreateDefaultAuthorizationContext);
+            return new AuthorizationContext(retObjectCreateDefaultAuthorizationContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDefaultAuthorizationContext != null ? retObjectCreateDefaultAuthorizationContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDefaultAuthorizationContext != null ? retObjectCreateDefaultAuthorizationContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -215,10 +214,9 @@ public class AuthorizationContext extends NetObject  {
         java.lang.Object retObjectProperties = null;
         try {
             retObjectProperties = classInstance.Get("Properties");
-            JCObject val = (JCObject)retObjectProperties;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -237,10 +235,9 @@ public class AuthorizationContext extends NetObject  {
         java.lang.Object retObjectClaimSets = null;
         try {
             retObjectClaimSets = classInstance.Get("ClaimSets");
-            JCObject val = (JCObject)retObjectClaimSets;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectClaimSets);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClaimSets != null ? retObjectClaimSets.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClaimSets != null ? retObjectClaimSets.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -259,10 +256,9 @@ public class AuthorizationContext extends NetObject  {
         java.lang.Object retObjectExpirationTime = null;
         try {
             retObjectExpirationTime = classInstance.Get("ExpirationTime");
-            JCObject val = (JCObject)retObjectExpirationTime;
-            return new DateTime(val);
+            return new DateTime(retObjectExpirationTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpirationTime != null ? retObjectExpirationTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpirationTime != null ? retObjectExpirationTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

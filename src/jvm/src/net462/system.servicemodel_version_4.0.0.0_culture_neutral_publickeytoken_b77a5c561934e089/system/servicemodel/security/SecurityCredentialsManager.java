@@ -168,10 +168,9 @@ public class SecurityCredentialsManager extends NetObject  {
         java.lang.Object retObjectCreateSecurityTokenManager = null;
         try {
             retObjectCreateSecurityTokenManager = classInstance.Invoke("CreateSecurityTokenManager");
-            JCObject objCreateSecurityTokenManager = (JCObject)retObjectCreateSecurityTokenManager;
-            return new SecurityTokenManager(objCreateSecurityTokenManager);
+            return new SecurityTokenManager(retObjectCreateSecurityTokenManager);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSecurityTokenManager != null ? retObjectCreateSecurityTokenManager.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSecurityTokenManager != null ? retObjectCreateSecurityTokenManager.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

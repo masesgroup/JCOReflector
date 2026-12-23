@@ -426,10 +426,9 @@ public class ISymbolVariableImplementation extends NetObject implements ISymbolV
         java.lang.Object retObjectAddressKind = null;
         try {
             retObjectAddressKind = classInstance.Get("AddressKind");
-            JCObject val = (JCObject)retObjectAddressKind;
-            return new SymAddressKind(val);
+            return new SymAddressKind(retObjectAddressKind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddressKind != null ? retObjectAddressKind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddressKind != null ? retObjectAddressKind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -448,10 +447,9 @@ public class ISymbolVariableImplementation extends NetObject implements ISymbolV
         java.lang.Object retObjectAttributes = null;
         try {
             retObjectAttributes = classInstance.Get("Attributes");
-            JCObject val = (JCObject)retObjectAttributes;
-            return new NetObject(val);
+            return new NetObject(retObjectAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

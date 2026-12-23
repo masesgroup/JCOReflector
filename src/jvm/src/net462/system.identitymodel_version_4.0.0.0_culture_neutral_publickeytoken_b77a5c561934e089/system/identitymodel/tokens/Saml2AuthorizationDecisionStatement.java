@@ -243,10 +243,9 @@ public class Saml2AuthorizationDecisionStatement extends system.identitymodel.to
         java.lang.Object retObjectActions = null;
         try {
             retObjectActions = classInstance.Get("Actions");
-            JCObject val = (JCObject)retObjectActions;
-            return new Collection_1(val);
+            return new Collection_1(retObjectActions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActions != null ? retObjectActions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActions != null ? retObjectActions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -265,10 +264,9 @@ public class Saml2AuthorizationDecisionStatement extends system.identitymodel.to
         java.lang.Object retObjectEvidence = null;
         try {
             retObjectEvidence = classInstance.Get("Evidence");
-            JCObject val = (JCObject)retObjectEvidence;
-            return new Saml2Evidence(val);
+            return new Saml2Evidence(retObjectEvidence);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEvidence != null ? retObjectEvidence.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEvidence != null ? retObjectEvidence.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -304,10 +302,9 @@ public class Saml2AuthorizationDecisionStatement extends system.identitymodel.to
         java.lang.Object retObjectDecision = null;
         try {
             retObjectDecision = classInstance.Get("Decision");
-            JCObject val = (JCObject)retObjectDecision;
-            return new SamlAccessDecision(val);
+            return new SamlAccessDecision(retObjectDecision);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDecision != null ? retObjectDecision.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDecision != null ? retObjectDecision.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -354,10 +351,9 @@ public class Saml2AuthorizationDecisionStatement extends system.identitymodel.to
         java.lang.Object retObjectResource = null;
         try {
             retObjectResource = classInstance.Get("Resource");
-            JCObject val = (JCObject)retObjectResource;
-            return new Uri(val);
+            return new Uri(retObjectResource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResource != null ? retObjectResource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResource != null ? retObjectResource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

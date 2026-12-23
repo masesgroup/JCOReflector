@@ -235,10 +235,9 @@ public class XmlObjectSerializer extends NetObject  {
         java.lang.Object retObjectReadObject = null;
         try {
             retObjectReadObject = classInstance.Invoke("ReadObject", stream == null ? null : stream.getJCOInstance());
-            JCObject objReadObject = (JCObject)retObjectReadObject;
-            return new NetObject(objReadObject);
+            return new NetObject(retObjectReadObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadObject != null ? retObjectReadObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadObject != null ? retObjectReadObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -259,10 +258,9 @@ public class XmlObjectSerializer extends NetObject  {
         java.lang.Object retObjectReadObject = null;
         try {
             retObjectReadObject = classInstance.Invoke("ReadObject", reader == null ? null : reader.getJCOInstance(), verifyObjectName);
-            JCObject objReadObject = (JCObject)retObjectReadObject;
-            return new NetObject(objReadObject);
+            return new NetObject(retObjectReadObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadObject != null ? retObjectReadObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadObject != null ? retObjectReadObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -292,10 +290,9 @@ public class XmlObjectSerializer extends NetObject  {
         java.lang.Object retObjectReadObject = null;
         try {
             retObjectReadObject = classInstance.Invoke("ReadObject", reader == null ? null : reader.getJCOInstance());
-            JCObject objReadObject = (JCObject)retObjectReadObject;
-            return new NetObject(objReadObject);
+            return new NetObject(retObjectReadObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadObject != null ? retObjectReadObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadObject != null ? retObjectReadObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -323,10 +320,9 @@ public class XmlObjectSerializer extends NetObject  {
         java.lang.Object retObjectReadObject = null;
         try {
             retObjectReadObject = classInstance.Invoke("ReadObject", reader == null ? null : reader.getJCOInstance(), verifyObjectName);
-            JCObject objReadObject = (JCObject)retObjectReadObject;
-            return new NetObject(objReadObject);
+            return new NetObject(retObjectReadObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadObject != null ? retObjectReadObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadObject != null ? retObjectReadObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -356,10 +352,9 @@ public class XmlObjectSerializer extends NetObject  {
         java.lang.Object retObjectReadObject = null;
         try {
             retObjectReadObject = classInstance.Invoke("ReadObject", reader == null ? null : reader.getJCOInstance());
-            JCObject objReadObject = (JCObject)retObjectReadObject;
-            return new NetObject(objReadObject);
+            return new NetObject(retObjectReadObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadObject != null ? retObjectReadObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadObject != null ? retObjectReadObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -279,10 +279,9 @@ public class X509SignatureGenerator extends NetObject  {
         java.lang.Object retObjectCreateForCompositeMLDsa = null;
         try {
             retObjectCreateForCompositeMLDsa = classType.Invoke("CreateForCompositeMLDsa", key == null ? null : key.getJCOInstance());
-            JCObject objCreateForCompositeMLDsa = (JCObject)retObjectCreateForCompositeMLDsa;
-            return new X509SignatureGenerator(objCreateForCompositeMLDsa);
+            return new X509SignatureGenerator(retObjectCreateForCompositeMLDsa);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateForCompositeMLDsa != null ? retObjectCreateForCompositeMLDsa.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateForCompositeMLDsa != null ? retObjectCreateForCompositeMLDsa.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -309,10 +308,9 @@ public class X509SignatureGenerator extends NetObject  {
         java.lang.Object retObjectCreateForECDsa = null;
         try {
             retObjectCreateForECDsa = classType.Invoke("CreateForECDsa", key == null ? null : key.getJCOInstance());
-            JCObject objCreateForECDsa = (JCObject)retObjectCreateForECDsa;
-            return new X509SignatureGenerator(objCreateForECDsa);
+            return new X509SignatureGenerator(retObjectCreateForECDsa);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateForECDsa != null ? retObjectCreateForECDsa.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateForECDsa != null ? retObjectCreateForECDsa.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -339,10 +337,9 @@ public class X509SignatureGenerator extends NetObject  {
         java.lang.Object retObjectCreateForMLDsa = null;
         try {
             retObjectCreateForMLDsa = classType.Invoke("CreateForMLDsa", key == null ? null : key.getJCOInstance());
-            JCObject objCreateForMLDsa = (JCObject)retObjectCreateForMLDsa;
-            return new X509SignatureGenerator(objCreateForMLDsa);
+            return new X509SignatureGenerator(retObjectCreateForMLDsa);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateForMLDsa != null ? retObjectCreateForMLDsa.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateForMLDsa != null ? retObjectCreateForMLDsa.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -370,10 +367,9 @@ public class X509SignatureGenerator extends NetObject  {
         java.lang.Object retObjectCreateForRSA = null;
         try {
             retObjectCreateForRSA = classType.Invoke("CreateForRSA", key == null ? null : key.getJCOInstance(), signaturePadding == null ? null : signaturePadding.getJCOInstance());
-            JCObject objCreateForRSA = (JCObject)retObjectCreateForRSA;
-            return new X509SignatureGenerator(objCreateForRSA);
+            return new X509SignatureGenerator(retObjectCreateForRSA);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateForRSA != null ? retObjectCreateForRSA.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateForRSA != null ? retObjectCreateForRSA.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -400,10 +396,9 @@ public class X509SignatureGenerator extends NetObject  {
         java.lang.Object retObjectCreateForSlhDsa = null;
         try {
             retObjectCreateForSlhDsa = classType.Invoke("CreateForSlhDsa", key == null ? null : key.getJCOInstance());
-            JCObject objCreateForSlhDsa = (JCObject)retObjectCreateForSlhDsa;
-            return new X509SignatureGenerator(objCreateForSlhDsa);
+            return new X509SignatureGenerator(retObjectCreateForSlhDsa);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateForSlhDsa != null ? retObjectCreateForSlhDsa.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateForSlhDsa != null ? retObjectCreateForSlhDsa.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -426,10 +421,9 @@ public class X509SignatureGenerator extends NetObject  {
         java.lang.Object retObjectPublicKey = null;
         try {
             retObjectPublicKey = classInstance.Get("PublicKey");
-            JCObject val = (JCObject)retObjectPublicKey;
-            return new PublicKey(val);
+            return new PublicKey(retObjectPublicKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPublicKey != null ? retObjectPublicKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPublicKey != null ? retObjectPublicKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

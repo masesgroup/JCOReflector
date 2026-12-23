@@ -176,10 +176,9 @@ public class DbExpressionBinding extends NetObject  {
         java.lang.Object retObjectExpression = null;
         try {
             retObjectExpression = classInstance.Get("Expression");
-            JCObject val = (JCObject)retObjectExpression;
-            return new DbExpression(val);
+            return new DbExpression(retObjectExpression);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpression != null ? retObjectExpression.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpression != null ? retObjectExpression.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -198,10 +197,9 @@ public class DbExpressionBinding extends NetObject  {
         java.lang.Object retObjectVariable = null;
         try {
             retObjectVariable = classInstance.Get("Variable");
-            JCObject val = (JCObject)retObjectVariable;
-            return new DbVariableReferenceExpression(val);
+            return new DbVariableReferenceExpression(retObjectVariable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVariable != null ? retObjectVariable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVariable != null ? retObjectVariable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -220,10 +218,9 @@ public class DbExpressionBinding extends NetObject  {
         java.lang.Object retObjectVariableType = null;
         try {
             retObjectVariableType = classInstance.Get("VariableType");
-            JCObject val = (JCObject)retObjectVariableType;
-            return new TypeUsage(val);
+            return new TypeUsage(retObjectVariableType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVariableType != null ? retObjectVariableType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVariableType != null ? retObjectVariableType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

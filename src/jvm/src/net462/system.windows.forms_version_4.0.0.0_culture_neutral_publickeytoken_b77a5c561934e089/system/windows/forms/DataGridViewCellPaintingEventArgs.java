@@ -411,10 +411,9 @@ public class DataGridViewCellPaintingEventArgs extends system.componentmodel.Han
         java.lang.Object retObjectGraphics = null;
         try {
             retObjectGraphics = classInstance.Get("Graphics");
-            JCObject val = (JCObject)retObjectGraphics;
-            return new Graphics(val);
+            return new Graphics(retObjectGraphics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGraphics != null ? retObjectGraphics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGraphics != null ? retObjectGraphics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -433,10 +432,9 @@ public class DataGridViewCellPaintingEventArgs extends system.componentmodel.Han
         java.lang.Object retObjectCellBounds = null;
         try {
             retObjectCellBounds = classInstance.Get("CellBounds");
-            JCObject val = (JCObject)retObjectCellBounds;
-            return new Rectangle(val);
+            return new Rectangle(retObjectCellBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCellBounds != null ? retObjectCellBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCellBounds != null ? retObjectCellBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -455,10 +453,9 @@ public class DataGridViewCellPaintingEventArgs extends system.componentmodel.Han
         java.lang.Object retObjectClipBounds = null;
         try {
             retObjectClipBounds = classInstance.Get("ClipBounds");
-            JCObject val = (JCObject)retObjectClipBounds;
-            return new Rectangle(val);
+            return new Rectangle(retObjectClipBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClipBounds != null ? retObjectClipBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClipBounds != null ? retObjectClipBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -477,10 +474,9 @@ public class DataGridViewCellPaintingEventArgs extends system.componentmodel.Han
         java.lang.Object retObjectFormattedValue = null;
         try {
             retObjectFormattedValue = classInstance.Get("FormattedValue");
-            JCObject val = (JCObject)retObjectFormattedValue;
-            return new NetObject(val);
+            return new NetObject(retObjectFormattedValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFormattedValue != null ? retObjectFormattedValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFormattedValue != null ? retObjectFormattedValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -499,10 +495,9 @@ public class DataGridViewCellPaintingEventArgs extends system.componentmodel.Han
         java.lang.Object retObjectValue = null;
         try {
             retObjectValue = classInstance.Get("Value");
-            JCObject val = (JCObject)retObjectValue;
-            return new NetObject(val);
+            return new NetObject(retObjectValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValue != null ? retObjectValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValue != null ? retObjectValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -542,10 +537,9 @@ public class DataGridViewCellPaintingEventArgs extends system.componentmodel.Han
         java.lang.Object retObjectAdvancedBorderStyle = null;
         try {
             retObjectAdvancedBorderStyle = classInstance.Get("AdvancedBorderStyle");
-            JCObject val = (JCObject)retObjectAdvancedBorderStyle;
-            return new DataGridViewAdvancedBorderStyle(val);
+            return new DataGridViewAdvancedBorderStyle(retObjectAdvancedBorderStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdvancedBorderStyle != null ? retObjectAdvancedBorderStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdvancedBorderStyle != null ? retObjectAdvancedBorderStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -564,10 +558,9 @@ public class DataGridViewCellPaintingEventArgs extends system.componentmodel.Han
         java.lang.Object retObjectCellStyle = null;
         try {
             retObjectCellStyle = classInstance.Get("CellStyle");
-            JCObject val = (JCObject)retObjectCellStyle;
-            return new DataGridViewCellStyle(val);
+            return new DataGridViewCellStyle(retObjectCellStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCellStyle != null ? retObjectCellStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCellStyle != null ? retObjectCellStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -586,10 +579,9 @@ public class DataGridViewCellPaintingEventArgs extends system.componentmodel.Han
         java.lang.Object retObjectState = null;
         try {
             retObjectState = classInstance.Get("State");
-            JCObject val = (JCObject)retObjectState;
-            return new DataGridViewElementStates(val);
+            return new DataGridViewElementStates(retObjectState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectState != null ? retObjectState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectState != null ? retObjectState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -608,10 +600,9 @@ public class DataGridViewCellPaintingEventArgs extends system.componentmodel.Han
         java.lang.Object retObjectPaintParts = null;
         try {
             retObjectPaintParts = classInstance.Get("PaintParts");
-            JCObject val = (JCObject)retObjectPaintParts;
-            return new DataGridViewPaintParts(val);
+            return new DataGridViewPaintParts(retObjectPaintParts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPaintParts != null ? retObjectPaintParts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPaintParts != null ? retObjectPaintParts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

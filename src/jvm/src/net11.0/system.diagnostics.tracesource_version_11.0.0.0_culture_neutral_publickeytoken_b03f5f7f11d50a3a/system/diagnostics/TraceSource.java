@@ -536,10 +536,9 @@ public class TraceSource extends NetObject  {
         java.lang.Object retObjectAttributes = null;
         try {
             retObjectAttributes = classInstance.Get("Attributes");
-            JCObject val = (JCObject)retObjectAttributes;
-            return new StringDictionary(val);
+            return new StringDictionary(retObjectAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -558,10 +557,9 @@ public class TraceSource extends NetObject  {
         java.lang.Object retObjectDefaultLevel = null;
         try {
             retObjectDefaultLevel = classInstance.Get("DefaultLevel");
-            JCObject val = (JCObject)retObjectDefaultLevel;
-            return new SourceLevels(val);
+            return new SourceLevels(retObjectDefaultLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultLevel != null ? retObjectDefaultLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultLevel != null ? retObjectDefaultLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -590,10 +588,9 @@ public class TraceSource extends NetObject  {
         java.lang.Object retObjectSwitch = null;
         try {
             retObjectSwitch = classInstance.Get("Switch");
-            JCObject val = (JCObject)retObjectSwitch;
-            return new SourceSwitch(val);
+            return new SourceSwitch(retObjectSwitch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSwitch != null ? retObjectSwitch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSwitch != null ? retObjectSwitch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -647,10 +644,9 @@ public class TraceSource extends NetObject  {
         java.lang.Object retObjectListeners = null;
         try {
             retObjectListeners = classInstance.Get("Listeners");
-            JCObject val = (JCObject)retObjectListeners;
-            return new TraceListenerCollection(val);
+            return new TraceListenerCollection(retObjectListeners);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectListeners != null ? retObjectListeners.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectListeners != null ? retObjectListeners.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

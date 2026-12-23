@@ -183,10 +183,9 @@ public class GlobalProxySelection extends NetObject  {
         java.lang.Object retObjectGetEmptyWebProxy = null;
         try {
             retObjectGetEmptyWebProxy = classType.Invoke("GetEmptyWebProxy");
-            JCObject objGetEmptyWebProxy = (JCObject)retObjectGetEmptyWebProxy;
-            return new IWebProxyImplementation(objGetEmptyWebProxy);
+            return new IWebProxyImplementation(retObjectGetEmptyWebProxy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEmptyWebProxy != null ? retObjectGetEmptyWebProxy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEmptyWebProxy != null ? retObjectGetEmptyWebProxy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -213,10 +212,9 @@ public class GlobalProxySelection extends NetObject  {
         java.lang.Object retObjectSelect = null;
         try {
             retObjectSelect = classType.Get("Select");
-            JCObject val = (JCObject)retObjectSelect;
-            return new IWebProxyImplementation(val);
+            return new IWebProxyImplementation(retObjectSelect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelect != null ? retObjectSelect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelect != null ? retObjectSelect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

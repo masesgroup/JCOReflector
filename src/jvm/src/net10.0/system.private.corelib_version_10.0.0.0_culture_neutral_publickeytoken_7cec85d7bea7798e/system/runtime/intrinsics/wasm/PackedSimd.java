@@ -39,7 +39,6 @@ import java.util.ArrayList;
 
 // Import section
 import system.runtime.intrinsics.Vector128_1;
-import system.Single;
 import system.UInt32;
 import system.SByte;
 import system.UInt16;
@@ -361,10 +360,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classType.Invoke("Add", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new Vector128_1(objAdd);
+            return new Vector128_1(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -394,10 +392,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectAddSaturate = null;
         try {
             retObjectAddSaturate = classType.Invoke("AddSaturate", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objAddSaturate = (JCObject)retObjectAddSaturate;
-            return new Vector128_1(objAddSaturate);
+            return new Vector128_1(retObjectAddSaturate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddSaturate != null ? retObjectAddSaturate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddSaturate != null ? retObjectAddSaturate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -427,10 +424,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectAnd = null;
         try {
             retObjectAnd = classType.Invoke("And", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objAnd = (JCObject)retObjectAnd;
-            return new Vector128_1(objAnd);
+            return new Vector128_1(retObjectAnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAnd != null ? retObjectAnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAnd != null ? retObjectAnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -460,10 +456,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectAndNot = null;
         try {
             retObjectAndNot = classType.Invoke("AndNot", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objAndNot = (JCObject)retObjectAndNot;
-            return new Vector128_1(objAndNot);
+            return new Vector128_1(retObjectAndNot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAndNot != null ? retObjectAndNot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAndNot != null ? retObjectAndNot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -493,10 +488,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectAverageRounded = null;
         try {
             retObjectAverageRounded = classType.Invoke("AverageRounded", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objAverageRounded = (JCObject)retObjectAverageRounded;
-            return new Vector128_1(objAverageRounded);
+            return new Vector128_1(retObjectAverageRounded);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAverageRounded != null ? retObjectAverageRounded.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAverageRounded != null ? retObjectAverageRounded.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -527,10 +521,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectBitwiseSelect = null;
         try {
             retObjectBitwiseSelect = classType.Invoke("BitwiseSelect", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance(), select == null ? null : select.getJCOInstance());
-            JCObject objBitwiseSelect = (JCObject)retObjectBitwiseSelect;
-            return new Vector128_1(objBitwiseSelect);
+            return new Vector128_1(retObjectBitwiseSelect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBitwiseSelect != null ? retObjectBitwiseSelect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBitwiseSelect != null ? retObjectBitwiseSelect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -560,10 +553,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectCompareEqual = null;
         try {
             retObjectCompareEqual = classType.Invoke("CompareEqual", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objCompareEqual = (JCObject)retObjectCompareEqual;
-            return new Vector128_1(objCompareEqual);
+            return new Vector128_1(retObjectCompareEqual);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompareEqual != null ? retObjectCompareEqual.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompareEqual != null ? retObjectCompareEqual.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -593,10 +585,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectCompareGreaterThan = null;
         try {
             retObjectCompareGreaterThan = classType.Invoke("CompareGreaterThan", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objCompareGreaterThan = (JCObject)retObjectCompareGreaterThan;
-            return new Vector128_1(objCompareGreaterThan);
+            return new Vector128_1(retObjectCompareGreaterThan);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompareGreaterThan != null ? retObjectCompareGreaterThan.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompareGreaterThan != null ? retObjectCompareGreaterThan.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -626,10 +617,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectCompareGreaterThanOrEqual = null;
         try {
             retObjectCompareGreaterThanOrEqual = classType.Invoke("CompareGreaterThanOrEqual", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objCompareGreaterThanOrEqual = (JCObject)retObjectCompareGreaterThanOrEqual;
-            return new Vector128_1(objCompareGreaterThanOrEqual);
+            return new Vector128_1(retObjectCompareGreaterThanOrEqual);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompareGreaterThanOrEqual != null ? retObjectCompareGreaterThanOrEqual.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompareGreaterThanOrEqual != null ? retObjectCompareGreaterThanOrEqual.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -659,10 +649,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectCompareLessThan = null;
         try {
             retObjectCompareLessThan = classType.Invoke("CompareLessThan", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objCompareLessThan = (JCObject)retObjectCompareLessThan;
-            return new Vector128_1(objCompareLessThan);
+            return new Vector128_1(retObjectCompareLessThan);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompareLessThan != null ? retObjectCompareLessThan.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompareLessThan != null ? retObjectCompareLessThan.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -692,10 +681,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectCompareLessThanOrEqual = null;
         try {
             retObjectCompareLessThanOrEqual = classType.Invoke("CompareLessThanOrEqual", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objCompareLessThanOrEqual = (JCObject)retObjectCompareLessThanOrEqual;
-            return new Vector128_1(objCompareLessThanOrEqual);
+            return new Vector128_1(retObjectCompareLessThanOrEqual);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompareLessThanOrEqual != null ? retObjectCompareLessThanOrEqual.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompareLessThanOrEqual != null ? retObjectCompareLessThanOrEqual.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -725,10 +713,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectCompareNotEqual = null;
         try {
             retObjectCompareNotEqual = classType.Invoke("CompareNotEqual", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objCompareNotEqual = (JCObject)retObjectCompareNotEqual;
-            return new Vector128_1(objCompareNotEqual);
+            return new Vector128_1(retObjectCompareNotEqual);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompareNotEqual != null ? retObjectCompareNotEqual.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompareNotEqual != null ? retObjectCompareNotEqual.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -758,10 +745,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectConvertNarrowingSaturateUnsigned = null;
         try {
             retObjectConvertNarrowingSaturateUnsigned = classType.Invoke("ConvertNarrowingSaturateUnsigned", lower == null ? null : lower.getJCOInstance(), upper == null ? null : upper.getJCOInstance());
-            JCObject objConvertNarrowingSaturateUnsigned = (JCObject)retObjectConvertNarrowingSaturateUnsigned;
-            return new Vector128_1(objConvertNarrowingSaturateUnsigned);
+            return new Vector128_1(retObjectConvertNarrowingSaturateUnsigned);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConvertNarrowingSaturateUnsigned != null ? retObjectConvertNarrowingSaturateUnsigned.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConvertNarrowingSaturateUnsigned != null ? retObjectConvertNarrowingSaturateUnsigned.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -791,10 +777,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectMax = null;
         try {
             retObjectMax = classType.Invoke("Max", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objMax = (JCObject)retObjectMax;
-            return new Vector128_1(objMax);
+            return new Vector128_1(retObjectMax);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMax != null ? retObjectMax.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMax != null ? retObjectMax.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -824,10 +809,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectMin = null;
         try {
             retObjectMin = classType.Invoke("Min", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objMin = (JCObject)retObjectMin;
-            return new Vector128_1(objMin);
+            return new Vector128_1(retObjectMin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMin != null ? retObjectMin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMin != null ? retObjectMin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -856,10 +840,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectNegate = null;
         try {
             retObjectNegate = classType.Invoke("Negate", value == null ? null : value.getJCOInstance());
-            JCObject objNegate = (JCObject)retObjectNegate;
-            return new Vector128_1(objNegate);
+            return new Vector128_1(retObjectNegate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNegate != null ? retObjectNegate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNegate != null ? retObjectNegate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -888,10 +871,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectNot = null;
         try {
             retObjectNot = classType.Invoke("Not", value == null ? null : value.getJCOInstance());
-            JCObject objNot = (JCObject)retObjectNot;
-            return new Vector128_1(objNot);
+            return new Vector128_1(retObjectNot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNot != null ? retObjectNot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNot != null ? retObjectNot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -921,10 +903,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectOr = null;
         try {
             retObjectOr = classType.Invoke("Or", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objOr = (JCObject)retObjectOr;
-            return new Vector128_1(objOr);
+            return new Vector128_1(retObjectOr);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOr != null ? retObjectOr.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOr != null ? retObjectOr.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -953,10 +934,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectPopCount = null;
         try {
             retObjectPopCount = classType.Invoke("PopCount", value == null ? null : value.getJCOInstance());
-            JCObject objPopCount = (JCObject)retObjectPopCount;
-            return new Vector128_1(objPopCount);
+            return new Vector128_1(retObjectPopCount);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPopCount != null ? retObjectPopCount.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPopCount != null ? retObjectPopCount.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -987,10 +967,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectReplaceScalar = null;
         try {
             retObjectReplaceScalar = classType.Invoke("ReplaceScalar", vector == null ? null : vector.getJCOInstance(), imm, value == null ? null : value.getJCOInstance());
-            JCObject objReplaceScalar = (JCObject)retObjectReplaceScalar;
-            return new Vector128_1(objReplaceScalar);
+            return new Vector128_1(retObjectReplaceScalar);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReplaceScalar != null ? retObjectReplaceScalar.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReplaceScalar != null ? retObjectReplaceScalar.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1020,10 +999,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectShiftLeft = null;
         try {
             retObjectShiftLeft = classType.Invoke("ShiftLeft", value == null ? null : value.getJCOInstance(), count);
-            JCObject objShiftLeft = (JCObject)retObjectShiftLeft;
-            return new Vector128_1(objShiftLeft);
+            return new Vector128_1(retObjectShiftLeft);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShiftLeft != null ? retObjectShiftLeft.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShiftLeft != null ? retObjectShiftLeft.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1053,10 +1031,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectShiftRightArithmetic = null;
         try {
             retObjectShiftRightArithmetic = classType.Invoke("ShiftRightArithmetic", value == null ? null : value.getJCOInstance(), count);
-            JCObject objShiftRightArithmetic = (JCObject)retObjectShiftRightArithmetic;
-            return new Vector128_1(objShiftRightArithmetic);
+            return new Vector128_1(retObjectShiftRightArithmetic);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShiftRightArithmetic != null ? retObjectShiftRightArithmetic.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShiftRightArithmetic != null ? retObjectShiftRightArithmetic.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1086,10 +1063,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectShiftRightLogical = null;
         try {
             retObjectShiftRightLogical = classType.Invoke("ShiftRightLogical", value == null ? null : value.getJCOInstance(), count);
-            JCObject objShiftRightLogical = (JCObject)retObjectShiftRightLogical;
-            return new Vector128_1(objShiftRightLogical);
+            return new Vector128_1(retObjectShiftRightLogical);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShiftRightLogical != null ? retObjectShiftRightLogical.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShiftRightLogical != null ? retObjectShiftRightLogical.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1118,10 +1094,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectSplat = null;
         try {
             retObjectSplat = classType.Invoke("Splat", value);
-            JCObject objSplat = (JCObject)retObjectSplat;
-            return new Vector128_1(objSplat);
+            return new Vector128_1(retObjectSplat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSplat != null ? retObjectSplat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSplat != null ? retObjectSplat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1151,10 +1126,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectSubtract = null;
         try {
             retObjectSubtract = classType.Invoke("Subtract", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objSubtract = (JCObject)retObjectSubtract;
-            return new Vector128_1(objSubtract);
+            return new Vector128_1(retObjectSubtract);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubtract != null ? retObjectSubtract.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubtract != null ? retObjectSubtract.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1184,10 +1158,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectSubtractSaturate = null;
         try {
             retObjectSubtractSaturate = classType.Invoke("SubtractSaturate", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objSubtractSaturate = (JCObject)retObjectSubtractSaturate;
-            return new Vector128_1(objSubtractSaturate);
+            return new Vector128_1(retObjectSubtractSaturate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubtractSaturate != null ? retObjectSubtractSaturate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubtractSaturate != null ? retObjectSubtractSaturate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1217,10 +1190,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectSwizzle = null;
         try {
             retObjectSwizzle = classType.Invoke("Swizzle", vector == null ? null : vector.getJCOInstance(), indices == null ? null : indices.getJCOInstance());
-            JCObject objSwizzle = (JCObject)retObjectSwizzle;
-            return new Vector128_1(objSwizzle);
+            return new Vector128_1(retObjectSwizzle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSwizzle != null ? retObjectSwizzle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSwizzle != null ? retObjectSwizzle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1250,10 +1222,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectXor = null;
         try {
             retObjectXor = classType.Invoke("Xor", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objXor = (JCObject)retObjectXor;
-            return new Vector128_1(objXor);
+            return new Vector128_1(retObjectXor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXor != null ? retObjectXor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXor != null ? retObjectXor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1282,10 +1253,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectAbs = null;
         try {
             retObjectAbs = classType.Invoke("Abs", value == null ? null : value.getJCOInstance());
-            JCObject objAbs = (JCObject)retObjectAbs;
-            return new Vector128_1(objAbs);
+            return new Vector128_1(retObjectAbs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAbs != null ? retObjectAbs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAbs != null ? retObjectAbs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1314,10 +1284,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectCeiling = null;
         try {
             retObjectCeiling = classType.Invoke("Ceiling", value == null ? null : value.getJCOInstance());
-            JCObject objCeiling = (JCObject)retObjectCeiling;
-            return new Vector128_1(objCeiling);
+            return new Vector128_1(retObjectCeiling);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCeiling != null ? retObjectCeiling.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCeiling != null ? retObjectCeiling.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1346,10 +1315,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectConvertToDoubleLower = null;
         try {
             retObjectConvertToDoubleLower = classType.Invoke("ConvertToDoubleLower", value == null ? null : value.getJCOInstance());
-            JCObject objConvertToDoubleLower = (JCObject)retObjectConvertToDoubleLower;
-            return new Vector128_1(objConvertToDoubleLower);
+            return new Vector128_1(retObjectConvertToDoubleLower);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConvertToDoubleLower != null ? retObjectConvertToDoubleLower.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConvertToDoubleLower != null ? retObjectConvertToDoubleLower.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1379,10 +1347,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectDivide = null;
         try {
             retObjectDivide = classType.Invoke("Divide", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objDivide = (JCObject)retObjectDivide;
-            return new Vector128_1(objDivide);
+            return new Vector128_1(retObjectDivide);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDivide != null ? retObjectDivide.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDivide != null ? retObjectDivide.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1411,10 +1378,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectFloor = null;
         try {
             retObjectFloor = classType.Invoke("Floor", value == null ? null : value.getJCOInstance());
-            JCObject objFloor = (JCObject)retObjectFloor;
-            return new Vector128_1(objFloor);
+            return new Vector128_1(retObjectFloor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFloor != null ? retObjectFloor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFloor != null ? retObjectFloor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1444,10 +1410,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectMultiply = null;
         try {
             retObjectMultiply = classType.Invoke("Multiply", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objMultiply = (JCObject)retObjectMultiply;
-            return new Vector128_1(objMultiply);
+            return new Vector128_1(retObjectMultiply);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMultiply != null ? retObjectMultiply.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMultiply != null ? retObjectMultiply.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1477,10 +1442,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectPseudoMax = null;
         try {
             retObjectPseudoMax = classType.Invoke("PseudoMax", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objPseudoMax = (JCObject)retObjectPseudoMax;
-            return new Vector128_1(objPseudoMax);
+            return new Vector128_1(retObjectPseudoMax);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPseudoMax != null ? retObjectPseudoMax.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPseudoMax != null ? retObjectPseudoMax.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1510,10 +1474,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectPseudoMin = null;
         try {
             retObjectPseudoMin = classType.Invoke("PseudoMin", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objPseudoMin = (JCObject)retObjectPseudoMin;
-            return new Vector128_1(objPseudoMin);
+            return new Vector128_1(retObjectPseudoMin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPseudoMin != null ? retObjectPseudoMin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPseudoMin != null ? retObjectPseudoMin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1544,10 +1507,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectReplaceScalar = null;
         try {
             retObjectReplaceScalar = classType.Invoke("ReplaceScalar", vector == null ? null : vector.getJCOInstance(), imm, value);
-            JCObject objReplaceScalar = (JCObject)retObjectReplaceScalar;
-            return new Vector128_1(objReplaceScalar);
+            return new Vector128_1(retObjectReplaceScalar);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReplaceScalar != null ? retObjectReplaceScalar.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReplaceScalar != null ? retObjectReplaceScalar.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1576,10 +1538,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectRoundToNearest = null;
         try {
             retObjectRoundToNearest = classType.Invoke("RoundToNearest", value == null ? null : value.getJCOInstance());
-            JCObject objRoundToNearest = (JCObject)retObjectRoundToNearest;
-            return new Vector128_1(objRoundToNearest);
+            return new Vector128_1(retObjectRoundToNearest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRoundToNearest != null ? retObjectRoundToNearest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRoundToNearest != null ? retObjectRoundToNearest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1608,10 +1569,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectSplat = null;
         try {
             retObjectSplat = classType.Invoke("Splat", value);
-            JCObject objSplat = (JCObject)retObjectSplat;
-            return new Vector128_1(objSplat);
+            return new Vector128_1(retObjectSplat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSplat != null ? retObjectSplat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSplat != null ? retObjectSplat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1640,10 +1600,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectSqrt = null;
         try {
             retObjectSqrt = classType.Invoke("Sqrt", value == null ? null : value.getJCOInstance());
-            JCObject objSqrt = (JCObject)retObjectSqrt;
-            return new Vector128_1(objSqrt);
+            return new Vector128_1(retObjectSqrt);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSqrt != null ? retObjectSqrt.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSqrt != null ? retObjectSqrt.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1672,10 +1631,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectTruncate = null;
         try {
             retObjectTruncate = classType.Invoke("Truncate", value == null ? null : value.getJCOInstance());
-            JCObject objTruncate = (JCObject)retObjectTruncate;
-            return new Vector128_1(objTruncate);
+            return new Vector128_1(retObjectTruncate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTruncate != null ? retObjectTruncate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTruncate != null ? retObjectTruncate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1704,10 +1662,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectAddPairwiseWidening = null;
         try {
             retObjectAddPairwiseWidening = classType.Invoke("AddPairwiseWidening", value == null ? null : value.getJCOInstance());
-            JCObject objAddPairwiseWidening = (JCObject)retObjectAddPairwiseWidening;
-            return new Vector128_1(objAddPairwiseWidening);
+            return new Vector128_1(retObjectAddPairwiseWidening);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddPairwiseWidening != null ? retObjectAddPairwiseWidening.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddPairwiseWidening != null ? retObjectAddPairwiseWidening.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1737,10 +1694,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectConvertNarrowingSaturateSigned = null;
         try {
             retObjectConvertNarrowingSaturateSigned = classType.Invoke("ConvertNarrowingSaturateSigned", lower == null ? null : lower.getJCOInstance(), upper == null ? null : upper.getJCOInstance());
-            JCObject objConvertNarrowingSaturateSigned = (JCObject)retObjectConvertNarrowingSaturateSigned;
-            return new Vector128_1(objConvertNarrowingSaturateSigned);
+            return new Vector128_1(retObjectConvertNarrowingSaturateSigned);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConvertNarrowingSaturateSigned != null ? retObjectConvertNarrowingSaturateSigned.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConvertNarrowingSaturateSigned != null ? retObjectConvertNarrowingSaturateSigned.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1770,10 +1726,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectMultiplyRoundedSaturateQ15 = null;
         try {
             retObjectMultiplyRoundedSaturateQ15 = classType.Invoke("MultiplyRoundedSaturateQ15", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objMultiplyRoundedSaturateQ15 = (JCObject)retObjectMultiplyRoundedSaturateQ15;
-            return new Vector128_1(objMultiplyRoundedSaturateQ15);
+            return new Vector128_1(retObjectMultiplyRoundedSaturateQ15);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMultiplyRoundedSaturateQ15 != null ? retObjectMultiplyRoundedSaturateQ15.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMultiplyRoundedSaturateQ15 != null ? retObjectMultiplyRoundedSaturateQ15.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1803,10 +1758,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectMultiplyWideningLower = null;
         try {
             retObjectMultiplyWideningLower = classType.Invoke("MultiplyWideningLower", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objMultiplyWideningLower = (JCObject)retObjectMultiplyWideningLower;
-            return new Vector128_1(objMultiplyWideningLower);
+            return new Vector128_1(retObjectMultiplyWideningLower);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMultiplyWideningLower != null ? retObjectMultiplyWideningLower.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMultiplyWideningLower != null ? retObjectMultiplyWideningLower.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1836,10 +1790,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectMultiplyWideningUpper = null;
         try {
             retObjectMultiplyWideningUpper = classType.Invoke("MultiplyWideningUpper", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objMultiplyWideningUpper = (JCObject)retObjectMultiplyWideningUpper;
-            return new Vector128_1(objMultiplyWideningUpper);
+            return new Vector128_1(retObjectMultiplyWideningUpper);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMultiplyWideningUpper != null ? retObjectMultiplyWideningUpper.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMultiplyWideningUpper != null ? retObjectMultiplyWideningUpper.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1870,10 +1823,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectReplaceScalar = null;
         try {
             retObjectReplaceScalar = classType.Invoke("ReplaceScalar", vector == null ? null : vector.getJCOInstance(), imm, value);
-            JCObject objReplaceScalar = (JCObject)retObjectReplaceScalar;
-            return new Vector128_1(objReplaceScalar);
+            return new Vector128_1(retObjectReplaceScalar);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReplaceScalar != null ? retObjectReplaceScalar.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReplaceScalar != null ? retObjectReplaceScalar.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1902,10 +1854,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectSignExtendWideningLower = null;
         try {
             retObjectSignExtendWideningLower = classType.Invoke("SignExtendWideningLower", value == null ? null : value.getJCOInstance());
-            JCObject objSignExtendWideningLower = (JCObject)retObjectSignExtendWideningLower;
-            return new Vector128_1(objSignExtendWideningLower);
+            return new Vector128_1(retObjectSignExtendWideningLower);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSignExtendWideningLower != null ? retObjectSignExtendWideningLower.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSignExtendWideningLower != null ? retObjectSignExtendWideningLower.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1934,10 +1885,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectSignExtendWideningUpper = null;
         try {
             retObjectSignExtendWideningUpper = classType.Invoke("SignExtendWideningUpper", value == null ? null : value.getJCOInstance());
-            JCObject objSignExtendWideningUpper = (JCObject)retObjectSignExtendWideningUpper;
-            return new Vector128_1(objSignExtendWideningUpper);
+            return new Vector128_1(retObjectSignExtendWideningUpper);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSignExtendWideningUpper != null ? retObjectSignExtendWideningUpper.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSignExtendWideningUpper != null ? retObjectSignExtendWideningUpper.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1966,10 +1916,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectSplat = null;
         try {
             retObjectSplat = classType.Invoke("Splat", value);
-            JCObject objSplat = (JCObject)retObjectSplat;
-            return new Vector128_1(objSplat);
+            return new Vector128_1(retObjectSplat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSplat != null ? retObjectSplat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSplat != null ? retObjectSplat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1998,10 +1947,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectZeroExtendWideningLower = null;
         try {
             retObjectZeroExtendWideningLower = classType.Invoke("ZeroExtendWideningLower", value == null ? null : value.getJCOInstance());
-            JCObject objZeroExtendWideningLower = (JCObject)retObjectZeroExtendWideningLower;
-            return new Vector128_1(objZeroExtendWideningLower);
+            return new Vector128_1(retObjectZeroExtendWideningLower);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectZeroExtendWideningLower != null ? retObjectZeroExtendWideningLower.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectZeroExtendWideningLower != null ? retObjectZeroExtendWideningLower.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2030,10 +1978,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectZeroExtendWideningUpper = null;
         try {
             retObjectZeroExtendWideningUpper = classType.Invoke("ZeroExtendWideningUpper", value == null ? null : value.getJCOInstance());
-            JCObject objZeroExtendWideningUpper = (JCObject)retObjectZeroExtendWideningUpper;
-            return new Vector128_1(objZeroExtendWideningUpper);
+            return new Vector128_1(retObjectZeroExtendWideningUpper);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectZeroExtendWideningUpper != null ? retObjectZeroExtendWideningUpper.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectZeroExtendWideningUpper != null ? retObjectZeroExtendWideningUpper.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2062,10 +2009,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectConvertToInt32Saturate = null;
         try {
             retObjectConvertToInt32Saturate = classType.Invoke("ConvertToInt32Saturate", value == null ? null : value.getJCOInstance());
-            JCObject objConvertToInt32Saturate = (JCObject)retObjectConvertToInt32Saturate;
-            return new Vector128_1(objConvertToInt32Saturate);
+            return new Vector128_1(retObjectConvertToInt32Saturate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConvertToInt32Saturate != null ? retObjectConvertToInt32Saturate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConvertToInt32Saturate != null ? retObjectConvertToInt32Saturate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2095,10 +2041,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectDot = null;
         try {
             retObjectDot = classType.Invoke("Dot", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objDot = (JCObject)retObjectDot;
-            return new Vector128_1(objDot);
+            return new Vector128_1(retObjectDot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDot != null ? retObjectDot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDot != null ? retObjectDot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2127,10 +2072,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectSplat = null;
         try {
             retObjectSplat = classType.Invoke("Splat", value);
-            JCObject objSplat = (JCObject)retObjectSplat;
-            return new Vector128_1(objSplat);
+            return new Vector128_1(retObjectSplat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSplat != null ? retObjectSplat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSplat != null ? retObjectSplat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2161,10 +2105,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectReplaceScalar = null;
         try {
             retObjectReplaceScalar = classType.Invoke("ReplaceScalar", vector == null ? null : vector.getJCOInstance(), imm, value);
-            JCObject objReplaceScalar = (JCObject)retObjectReplaceScalar;
-            return new Vector128_1(objReplaceScalar);
+            return new Vector128_1(retObjectReplaceScalar);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReplaceScalar != null ? retObjectReplaceScalar.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReplaceScalar != null ? retObjectReplaceScalar.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2193,10 +2136,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectSplat = null;
         try {
             retObjectSplat = classType.Invoke("Splat", value);
-            JCObject objSplat = (JCObject)retObjectSplat;
-            return new Vector128_1(objSplat);
+            return new Vector128_1(retObjectSplat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSplat != null ? retObjectSplat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSplat != null ? retObjectSplat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2225,10 +2167,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectSplat = null;
         try {
             retObjectSplat = classType.Invoke("Splat", value == null ? null : value.getJCOInstance());
-            JCObject objSplat = (JCObject)retObjectSplat;
-            return new Vector128_1(objSplat);
+            return new Vector128_1(retObjectSplat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSplat != null ? retObjectSplat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSplat != null ? retObjectSplat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2257,10 +2198,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectConvertToSingle = null;
         try {
             retObjectConvertToSingle = classType.Invoke("ConvertToSingle", value == null ? null : value.getJCOInstance());
-            JCObject objConvertToSingle = (JCObject)retObjectConvertToSingle;
-            return new Vector128_1(objConvertToSingle);
+            return new Vector128_1(retObjectConvertToSingle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConvertToSingle != null ? retObjectConvertToSingle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConvertToSingle != null ? retObjectConvertToSingle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2271,7 +2211,7 @@ public class PackedSimd extends NetObject  {
      *
      * @param vector the argument of type {@code Vector128_1}
      * @param imm the argument of type {@code byte}
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentException if the .NET member raises it
@@ -2285,16 +2225,15 @@ public class PackedSimd extends NetObject  {
      * @throws system.ObjectDisposedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Runtime.Intrinsics.Wasm.PackedSimd.ReplaceScalar" target="_top">.NET documentation</a>
      */
-    public static Vector128_1 ReplaceScalar(Vector128_1 vector, byte imm, Single value) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.InvalidOperationException, system.NotSupportedException, system.ArrayTypeMismatchException, system.globalization.CultureNotFoundException, system.ObjectDisposedException {
+    public static Vector128_1 ReplaceScalar(Vector128_1 vector, byte imm, float value) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.InvalidOperationException, system.NotSupportedException, system.ArrayTypeMismatchException, system.globalization.CultureNotFoundException, system.ObjectDisposedException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectReplaceScalar = null;
         try {
-            retObjectReplaceScalar = classType.Invoke("ReplaceScalar", vector == null ? null : vector.getJCOInstance(), imm, value == null ? null : value.getJCOInstance());
-            JCObject objReplaceScalar = (JCObject)retObjectReplaceScalar;
-            return new Vector128_1(objReplaceScalar);
+            retObjectReplaceScalar = classType.Invoke("ReplaceScalar", vector == null ? null : vector.getJCOInstance(), imm, value);
+            return new Vector128_1(retObjectReplaceScalar);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReplaceScalar != null ? retObjectReplaceScalar.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReplaceScalar != null ? retObjectReplaceScalar.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2303,7 +2242,7 @@ public class PackedSimd extends NetObject  {
     /**
      * Invokes the .NET member Splat.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentException if the .NET member raises it
@@ -2317,16 +2256,15 @@ public class PackedSimd extends NetObject  {
      * @throws system.ObjectDisposedException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Runtime.Intrinsics.Wasm.PackedSimd.Splat" target="_top">.NET documentation</a>
      */
-    public static Vector128_1 Splat(Single value) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.InvalidOperationException, system.NotSupportedException, system.ArrayTypeMismatchException, system.globalization.CultureNotFoundException, system.ObjectDisposedException {
+    public static Vector128_1 Splat(float value) throws Throwable, system.ArgumentException, system.ArgumentNullException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.InvalidOperationException, system.NotSupportedException, system.ArrayTypeMismatchException, system.globalization.CultureNotFoundException, system.ObjectDisposedException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectSplat = null;
         try {
-            retObjectSplat = classType.Invoke("Splat", value == null ? null : value.getJCOInstance());
-            JCObject objSplat = (JCObject)retObjectSplat;
-            return new Vector128_1(objSplat);
+            retObjectSplat = classType.Invoke("Splat", value);
+            return new Vector128_1(retObjectSplat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSplat != null ? retObjectSplat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSplat != null ? retObjectSplat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2355,10 +2293,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectSplat = null;
         try {
             retObjectSplat = classType.Invoke("Splat", value == null ? null : value.getJCOInstance());
-            JCObject objSplat = (JCObject)retObjectSplat;
-            return new Vector128_1(objSplat);
+            return new Vector128_1(retObjectSplat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSplat != null ? retObjectSplat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSplat != null ? retObjectSplat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2387,10 +2324,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectConvertToUInt32Saturate = null;
         try {
             retObjectConvertToUInt32Saturate = classType.Invoke("ConvertToUInt32Saturate", value == null ? null : value.getJCOInstance());
-            JCObject objConvertToUInt32Saturate = (JCObject)retObjectConvertToUInt32Saturate;
-            return new Vector128_1(objConvertToUInt32Saturate);
+            return new Vector128_1(retObjectConvertToUInt32Saturate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConvertToUInt32Saturate != null ? retObjectConvertToUInt32Saturate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConvertToUInt32Saturate != null ? retObjectConvertToUInt32Saturate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2419,10 +2355,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectSplat = null;
         try {
             retObjectSplat = classType.Invoke("Splat", value == null ? null : value.getJCOInstance());
-            JCObject objSplat = (JCObject)retObjectSplat;
-            return new Vector128_1(objSplat);
+            return new Vector128_1(retObjectSplat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSplat != null ? retObjectSplat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSplat != null ? retObjectSplat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2453,10 +2388,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectReplaceScalar = null;
         try {
             retObjectReplaceScalar = classType.Invoke("ReplaceScalar", vector == null ? null : vector.getJCOInstance(), imm, value == null ? null : value.getJCOInstance());
-            JCObject objReplaceScalar = (JCObject)retObjectReplaceScalar;
-            return new Vector128_1(objReplaceScalar);
+            return new Vector128_1(retObjectReplaceScalar);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReplaceScalar != null ? retObjectReplaceScalar.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReplaceScalar != null ? retObjectReplaceScalar.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2485,10 +2419,9 @@ public class PackedSimd extends NetObject  {
         java.lang.Object retObjectSplat = null;
         try {
             retObjectSplat = classType.Invoke("Splat", value == null ? null : value.getJCOInstance());
-            JCObject objSplat = (JCObject)retObjectSplat;
-            return new Vector128_1(objSplat);
+            return new Vector128_1(retObjectSplat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSplat != null ? retObjectSplat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSplat != null ? retObjectSplat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -241,10 +241,9 @@ public class AsyncCodeActivityContext extends system.activities.CodeActivityCont
         java.lang.Object retObjectUserState = null;
         try {
             retObjectUserState = classInstance.Get("UserState");
-            JCObject val = (JCObject)retObjectUserState;
-            return new NetObject(val);
+            return new NetObject(retObjectUserState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUserState != null ? retObjectUserState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUserState != null ? retObjectUserState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

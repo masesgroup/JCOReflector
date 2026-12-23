@@ -170,10 +170,9 @@ public class Context extends NetObject  {
         java.lang.Object retObjectGetToken = null;
         try {
             retObjectGetToken = classInstance.Invoke("GetToken");
-            JCObject objGetToken = (JCObject)retObjectGetToken;
-            return new JSToken(objGetToken);
+            return new JSToken(retObjectGetToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetToken != null ? retObjectGetToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetToken != null ? retObjectGetToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

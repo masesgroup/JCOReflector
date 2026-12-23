@@ -186,10 +186,9 @@ public class TracingBuilderExtensions extends NetObject  {
         java.lang.Object retObjectAddListener = null;
         try {
             retObjectAddListener = classType.Invoke("AddListener", builder == null ? null : builder.getJCOInstance(), name, configure);
-            JCObject objAddListener = (JCObject)retObjectAddListener;
-            return new ITracingBuilderImplementation(objAddListener);
+            return new ITracingBuilderImplementation(retObjectAddListener);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddListener != null ? retObjectAddListener.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddListener != null ? retObjectAddListener.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -218,10 +217,9 @@ public class TracingBuilderExtensions extends NetObject  {
         java.lang.Object retObjectAddListener = null;
         try {
             retObjectAddListener = classType.Invoke("AddListener", builder == null ? null : builder.getJCOInstance(), name, configure);
-            JCObject objAddListener = (JCObject)retObjectAddListener;
-            return new ITracingBuilderImplementation(objAddListener);
+            return new ITracingBuilderImplementation(retObjectAddListener);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddListener != null ? retObjectAddListener.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddListener != null ? retObjectAddListener.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -248,10 +246,9 @@ public class TracingBuilderExtensions extends NetObject  {
         java.lang.Object retObjectClearListeners = null;
         try {
             retObjectClearListeners = classType.Invoke("ClearListeners", builder == null ? null : builder.getJCOInstance());
-            JCObject objClearListeners = (JCObject)retObjectClearListeners;
-            return new ITracingBuilderImplementation(objClearListeners);
+            return new ITracingBuilderImplementation(retObjectClearListeners);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClearListeners != null ? retObjectClearListeners.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClearListeners != null ? retObjectClearListeners.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -282,10 +279,9 @@ public class TracingBuilderExtensions extends NetObject  {
         java.lang.Object retObjectDisableTracing = null;
         try {
             retObjectDisableTracing = classType.Invoke("DisableTracing", builder == null ? null : builder.getJCOInstance(), sourceName, operationName, listenerName, scopes == null ? null : scopes.getJCOInstance());
-            JCObject objDisableTracing = (JCObject)retObjectDisableTracing;
-            return new ITracingBuilderImplementation(objDisableTracing);
+            return new ITracingBuilderImplementation(retObjectDisableTracing);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisableTracing != null ? retObjectDisableTracing.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisableTracing != null ? retObjectDisableTracing.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -316,10 +312,9 @@ public class TracingBuilderExtensions extends NetObject  {
         java.lang.Object retObjectEnableTracing = null;
         try {
             retObjectEnableTracing = classType.Invoke("EnableTracing", builder == null ? null : builder.getJCOInstance(), sourceName, operationName, listenerName, scopes == null ? null : scopes.getJCOInstance());
-            JCObject objEnableTracing = (JCObject)retObjectEnableTracing;
-            return new ITracingBuilderImplementation(objEnableTracing);
+            return new ITracingBuilderImplementation(retObjectEnableTracing);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnableTracing != null ? retObjectEnableTracing.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnableTracing != null ? retObjectEnableTracing.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -353,10 +348,9 @@ public class TracingBuilderExtensions extends NetObject  {
         java.lang.Object retObjectDisableTracing = null;
         try {
             retObjectDisableTracing = classType.Invoke("DisableTracing", options == null ? null : options.getJCOInstance(), sourceName, operationName, listenerName, scopes == null ? null : scopes.getJCOInstance());
-            JCObject objDisableTracing = (JCObject)retObjectDisableTracing;
-            return new TracingOptions(objDisableTracing);
+            return new TracingOptions(retObjectDisableTracing);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisableTracing != null ? retObjectDisableTracing.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisableTracing != null ? retObjectDisableTracing.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -390,10 +384,9 @@ public class TracingBuilderExtensions extends NetObject  {
         java.lang.Object retObjectEnableTracing = null;
         try {
             retObjectEnableTracing = classType.Invoke("EnableTracing", options == null ? null : options.getJCOInstance(), sourceName, operationName, listenerName, scopes == null ? null : scopes.getJCOInstance());
-            JCObject objEnableTracing = (JCObject)retObjectEnableTracing;
-            return new TracingOptions(objEnableTracing);
+            return new TracingOptions(retObjectEnableTracing);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnableTracing != null ? retObjectEnableTracing.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnableTracing != null ? retObjectEnableTracing.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

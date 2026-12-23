@@ -184,10 +184,9 @@ public class CodePagesEncodingProvider extends system.text.EncodingProvider  {
         java.lang.Object retObjectGetEncodings = null;
         try {
             retObjectGetEncodings = classInstance.Invoke("GetEncodings");
-            JCObject objGetEncodings = (JCObject)retObjectGetEncodings;
-            return new IEnumerable_1Implementation(objGetEncodings);
+            return new IEnumerable_1Implementation(retObjectGetEncodings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEncodings != null ? retObjectGetEncodings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEncodings != null ? retObjectGetEncodings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -223,10 +222,9 @@ public class CodePagesEncodingProvider extends system.text.EncodingProvider  {
         java.lang.Object retObjectGetEncoding = null;
         try {
             retObjectGetEncoding = classInstance.Invoke("GetEncoding", codepage);
-            JCObject objGetEncoding = (JCObject)retObjectGetEncoding;
-            return new Encoding(objGetEncoding);
+            return new Encoding(retObjectGetEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEncoding != null ? retObjectGetEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEncoding != null ? retObjectGetEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -261,10 +259,9 @@ public class CodePagesEncodingProvider extends system.text.EncodingProvider  {
         java.lang.Object retObjectGetEncoding = null;
         try {
             retObjectGetEncoding = classInstance.Invoke("GetEncoding", name);
-            JCObject objGetEncoding = (JCObject)retObjectGetEncoding;
-            return new Encoding(objGetEncoding);
+            return new Encoding(retObjectGetEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEncoding != null ? retObjectGetEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEncoding != null ? retObjectGetEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -287,10 +284,9 @@ public class CodePagesEncodingProvider extends system.text.EncodingProvider  {
         java.lang.Object retObjectInstance = null;
         try {
             retObjectInstance = classType.Get("Instance");
-            JCObject val = (JCObject)retObjectInstance;
-            return new EncodingProvider(val);
+            return new EncodingProvider(retObjectInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInstance != null ? retObjectInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInstance != null ? retObjectInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -672,10 +672,9 @@ public class ServicePoint extends NetObject  {
         java.lang.Object retObjectIdleSince = null;
         try {
             retObjectIdleSince = classInstance.Get("IdleSince");
-            JCObject val = (JCObject)retObjectIdleSince;
-            return new DateTime(val);
+            return new DateTime(retObjectIdleSince);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIdleSince != null ? retObjectIdleSince.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIdleSince != null ? retObjectIdleSince.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -749,10 +748,9 @@ public class ServicePoint extends NetObject  {
         java.lang.Object retObjectCertificate = null;
         try {
             retObjectCertificate = classInstance.Get("Certificate");
-            JCObject val = (JCObject)retObjectCertificate;
-            return new X509Certificate(val);
+            return new X509Certificate(retObjectCertificate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCertificate != null ? retObjectCertificate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCertificate != null ? retObjectCertificate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -788,10 +786,9 @@ public class ServicePoint extends NetObject  {
         java.lang.Object retObjectClientCertificate = null;
         try {
             retObjectClientCertificate = classInstance.Get("ClientCertificate");
-            JCObject val = (JCObject)retObjectClientCertificate;
-            return new X509Certificate(val);
+            return new X509Certificate(retObjectClientCertificate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientCertificate != null ? retObjectClientCertificate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientCertificate != null ? retObjectClientCertificate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -831,10 +828,9 @@ public class ServicePoint extends NetObject  {
         java.lang.Object retObjectAddress = null;
         try {
             retObjectAddress = classInstance.Get("Address");
-            JCObject val = (JCObject)retObjectAddress;
-            return new Uri(val);
+            return new Uri(retObjectAddress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddress != null ? retObjectAddress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddress != null ? retObjectAddress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -853,10 +849,9 @@ public class ServicePoint extends NetObject  {
         java.lang.Object retObjectProtocolVersion = null;
         try {
             retObjectProtocolVersion = classInstance.Get("ProtocolVersion");
-            JCObject val = (JCObject)retObjectProtocolVersion;
-            return new Version(val);
+            return new Version(retObjectProtocolVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProtocolVersion != null ? retObjectProtocolVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProtocolVersion != null ? retObjectProtocolVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

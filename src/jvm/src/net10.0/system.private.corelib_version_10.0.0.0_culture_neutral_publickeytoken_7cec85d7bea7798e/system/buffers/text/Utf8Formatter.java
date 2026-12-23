@@ -39,7 +39,6 @@ import java.util.ArrayList;
 
 // Import section
 import system.SByte;
-import system.Single;
 import system.DateTime;
 import system.DateTimeOffset;
 import system.Decimal;

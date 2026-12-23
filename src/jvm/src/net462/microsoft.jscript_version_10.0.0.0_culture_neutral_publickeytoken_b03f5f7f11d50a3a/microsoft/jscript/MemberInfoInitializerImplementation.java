@@ -158,10 +158,9 @@ public class MemberInfoInitializerImplementation extends NetObject implements Me
         java.lang.Object retObjectGetCOMMemberInfo = null;
         try {
             retObjectGetCOMMemberInfo = classInstance.Invoke("GetCOMMemberInfo");
-            JCObject objGetCOMMemberInfo = (JCObject)retObjectGetCOMMemberInfo;
-            return new COMMemberInfoImplementation(objGetCOMMemberInfo);
+            return new COMMemberInfoImplementation(retObjectGetCOMMemberInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCOMMemberInfo != null ? retObjectGetCOMMemberInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCOMMemberInfo != null ? retObjectGetCOMMemberInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

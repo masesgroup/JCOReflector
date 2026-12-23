@@ -269,10 +269,9 @@ public class EncryptedKeyEncryptingCredentials extends system.identitymodel.toke
         java.lang.Object retObjectWrappingCredentials = null;
         try {
             retObjectWrappingCredentials = classInstance.Get("WrappingCredentials");
-            JCObject val = (JCObject)retObjectWrappingCredentials;
-            return new EncryptingCredentials(val);
+            return new EncryptingCredentials(retObjectWrappingCredentials);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWrappingCredentials != null ? retObjectWrappingCredentials.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWrappingCredentials != null ? retObjectWrappingCredentials.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

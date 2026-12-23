@@ -175,10 +175,9 @@ public class PingCompletedEventArgs extends system.componentmodel.AsyncCompleted
         java.lang.Object retObjectReply = null;
         try {
             retObjectReply = classInstance.Get("Reply");
-            JCObject val = (JCObject)retObjectReply;
-            return new PingReply(val);
+            return new PingReply(retObjectReply);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReply != null ? retObjectReply.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReply != null ? retObjectReply.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

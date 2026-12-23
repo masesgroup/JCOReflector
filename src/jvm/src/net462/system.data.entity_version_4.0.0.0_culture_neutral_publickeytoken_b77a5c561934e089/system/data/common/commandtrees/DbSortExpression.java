@@ -197,10 +197,9 @@ public class DbSortExpression extends system.data.common.commandtrees.DbExpressi
         java.lang.Object retObjectSortOrder = null;
         try {
             retObjectSortOrder = classInstance.Get("SortOrder");
-            JCObject val = (JCObject)retObjectSortOrder;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectSortOrder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSortOrder != null ? retObjectSortOrder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSortOrder != null ? retObjectSortOrder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -219,10 +218,9 @@ public class DbSortExpression extends system.data.common.commandtrees.DbExpressi
         java.lang.Object retObjectInput = null;
         try {
             retObjectInput = classInstance.Get("Input");
-            JCObject val = (JCObject)retObjectInput;
-            return new DbExpressionBinding(val);
+            return new DbExpressionBinding(retObjectInput);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInput != null ? retObjectInput.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInput != null ? retObjectInput.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

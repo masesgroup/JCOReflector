@@ -217,10 +217,9 @@ public class LocationReferenceEnvironment extends NetObject  {
         java.lang.Object retObjectGetLocationReferences = null;
         try {
             retObjectGetLocationReferences = classInstance.Invoke("GetLocationReferences");
-            JCObject objGetLocationReferences = (JCObject)retObjectGetLocationReferences;
-            return new IEnumerable_1Implementation(objGetLocationReferences);
+            return new IEnumerable_1Implementation(retObjectGetLocationReferences);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLocationReferences != null ? retObjectGetLocationReferences.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLocationReferences != null ? retObjectGetLocationReferences.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -243,10 +242,9 @@ public class LocationReferenceEnvironment extends NetObject  {
         java.lang.Object retObjectRoot = null;
         try {
             retObjectRoot = classInstance.Get("Root");
-            JCObject val = (JCObject)retObjectRoot;
-            return new Activity(val);
+            return new Activity(retObjectRoot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRoot != null ? retObjectRoot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRoot != null ? retObjectRoot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -265,10 +263,9 @@ public class LocationReferenceEnvironment extends NetObject  {
         java.lang.Object retObjectParent = null;
         try {
             retObjectParent = classInstance.Get("Parent");
-            JCObject val = (JCObject)retObjectParent;
-            return new LocationReferenceEnvironment(val);
+            return new LocationReferenceEnvironment(retObjectParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

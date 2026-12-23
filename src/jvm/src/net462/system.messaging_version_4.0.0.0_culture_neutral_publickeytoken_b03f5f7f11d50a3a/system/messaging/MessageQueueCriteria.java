@@ -214,10 +214,9 @@ public class MessageQueueCriteria extends NetObject  {
         java.lang.Object retObjectCreatedAfter = null;
         try {
             retObjectCreatedAfter = classInstance.Get("CreatedAfter");
-            JCObject val = (JCObject)retObjectCreatedAfter;
-            return new DateTime(val);
+            return new DateTime(retObjectCreatedAfter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreatedAfter != null ? retObjectCreatedAfter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreatedAfter != null ? retObjectCreatedAfter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -282,10 +281,9 @@ public class MessageQueueCriteria extends NetObject  {
         java.lang.Object retObjectCreatedBefore = null;
         try {
             retObjectCreatedBefore = classInstance.Get("CreatedBefore");
-            JCObject val = (JCObject)retObjectCreatedBefore;
-            return new DateTime(val);
+            return new DateTime(retObjectCreatedBefore);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreatedBefore != null ? retObjectCreatedBefore.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreatedBefore != null ? retObjectCreatedBefore.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -350,10 +348,9 @@ public class MessageQueueCriteria extends NetObject  {
         java.lang.Object retObjectModifiedAfter = null;
         try {
             retObjectModifiedAfter = classInstance.Get("ModifiedAfter");
-            JCObject val = (JCObject)retObjectModifiedAfter;
-            return new DateTime(val);
+            return new DateTime(retObjectModifiedAfter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectModifiedAfter != null ? retObjectModifiedAfter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectModifiedAfter != null ? retObjectModifiedAfter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -418,10 +415,9 @@ public class MessageQueueCriteria extends NetObject  {
         java.lang.Object retObjectModifiedBefore = null;
         try {
             retObjectModifiedBefore = classInstance.Get("ModifiedBefore");
-            JCObject val = (JCObject)retObjectModifiedBefore;
-            return new DateTime(val);
+            return new DateTime(retObjectModifiedBefore);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectModifiedBefore != null ? retObjectModifiedBefore.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectModifiedBefore != null ? retObjectModifiedBefore.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -486,10 +482,9 @@ public class MessageQueueCriteria extends NetObject  {
         java.lang.Object retObjectCategory = null;
         try {
             retObjectCategory = classInstance.Get("Category");
-            JCObject val = (JCObject)retObjectCategory;
-            return new Guid(val);
+            return new Guid(retObjectCategory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCategory != null ? retObjectCategory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCategory != null ? retObjectCategory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

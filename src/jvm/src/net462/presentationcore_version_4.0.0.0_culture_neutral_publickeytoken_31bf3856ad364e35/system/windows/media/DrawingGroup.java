@@ -203,10 +203,9 @@ public class DrawingGroup extends system.windows.media.Drawing  {
         java.lang.Object retObjectAppend = null;
         try {
             retObjectAppend = classInstance.Invoke("Append");
-            JCObject objAppend = (JCObject)retObjectAppend;
-            return new DrawingContext(objAppend);
+            return new DrawingContext(retObjectAppend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAppend != null ? retObjectAppend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAppend != null ? retObjectAppend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -233,10 +232,9 @@ public class DrawingGroup extends system.windows.media.Drawing  {
         java.lang.Object retObjectOpen = null;
         try {
             retObjectOpen = classInstance.Invoke("Open");
-            JCObject objOpen = (JCObject)retObjectOpen;
-            return new DrawingContext(objOpen);
+            return new DrawingContext(retObjectOpen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -261,10 +259,9 @@ public class DrawingGroup extends system.windows.media.Drawing  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new DrawingGroup(objClone);
+            return new DrawingGroup(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -291,10 +288,9 @@ public class DrawingGroup extends system.windows.media.Drawing  {
         java.lang.Object retObjectCloneCurrentValue = null;
         try {
             retObjectCloneCurrentValue = classInstance.Invoke("CloneCurrentValue");
-            JCObject objCloneCurrentValue = (JCObject)retObjectCloneCurrentValue;
-            return new DrawingGroup(objCloneCurrentValue);
+            return new DrawingGroup(retObjectCloneCurrentValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -405,10 +401,9 @@ public class DrawingGroup extends system.windows.media.Drawing  {
         java.lang.Object retObjectOpacityMask = null;
         try {
             retObjectOpacityMask = classInstance.Get("OpacityMask");
-            JCObject val = (JCObject)retObjectOpacityMask;
-            return new Brush(val);
+            return new Brush(retObjectOpacityMask);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpacityMask != null ? retObjectOpacityMask.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpacityMask != null ? retObjectOpacityMask.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -460,10 +455,9 @@ public class DrawingGroup extends system.windows.media.Drawing  {
         java.lang.Object retObjectChildren = null;
         try {
             retObjectChildren = classInstance.Get("Children");
-            JCObject val = (JCObject)retObjectChildren;
-            return new DrawingCollection(val);
+            return new DrawingCollection(retObjectChildren);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChildren != null ? retObjectChildren.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChildren != null ? retObjectChildren.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -515,10 +509,9 @@ public class DrawingGroup extends system.windows.media.Drawing  {
         java.lang.Object retObjectBitmapEffect = null;
         try {
             retObjectBitmapEffect = classInstance.Get("BitmapEffect");
-            JCObject val = (JCObject)retObjectBitmapEffect;
-            return new BitmapEffect(val);
+            return new BitmapEffect(retObjectBitmapEffect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBitmapEffect != null ? retObjectBitmapEffect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBitmapEffect != null ? retObjectBitmapEffect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -570,10 +563,9 @@ public class DrawingGroup extends system.windows.media.Drawing  {
         java.lang.Object retObjectBitmapEffectInput = null;
         try {
             retObjectBitmapEffectInput = classInstance.Get("BitmapEffectInput");
-            JCObject val = (JCObject)retObjectBitmapEffectInput;
-            return new BitmapEffectInput(val);
+            return new BitmapEffectInput(retObjectBitmapEffectInput);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBitmapEffectInput != null ? retObjectBitmapEffectInput.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBitmapEffectInput != null ? retObjectBitmapEffectInput.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -625,10 +617,9 @@ public class DrawingGroup extends system.windows.media.Drawing  {
         java.lang.Object retObjectClipGeometry = null;
         try {
             retObjectClipGeometry = classInstance.Get("ClipGeometry");
-            JCObject val = (JCObject)retObjectClipGeometry;
-            return new Geometry(val);
+            return new Geometry(retObjectClipGeometry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClipGeometry != null ? retObjectClipGeometry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClipGeometry != null ? retObjectClipGeometry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -680,10 +671,9 @@ public class DrawingGroup extends system.windows.media.Drawing  {
         java.lang.Object retObjectGuidelineSet = null;
         try {
             retObjectGuidelineSet = classInstance.Get("GuidelineSet");
-            JCObject val = (JCObject)retObjectGuidelineSet;
-            return new GuidelineSet(val);
+            return new GuidelineSet(retObjectGuidelineSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGuidelineSet != null ? retObjectGuidelineSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGuidelineSet != null ? retObjectGuidelineSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -735,10 +725,9 @@ public class DrawingGroup extends system.windows.media.Drawing  {
         java.lang.Object retObjectTransform = null;
         try {
             retObjectTransform = classInstance.Get("Transform");
-            JCObject val = (JCObject)retObjectTransform;
-            return new Transform(val);
+            return new Transform(retObjectTransform);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

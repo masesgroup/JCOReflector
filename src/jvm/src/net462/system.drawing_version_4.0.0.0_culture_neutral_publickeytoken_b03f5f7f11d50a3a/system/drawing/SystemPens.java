@@ -184,10 +184,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectFromSystemColor = null;
         try {
             retObjectFromSystemColor = classType.Invoke("FromSystemColor", c == null ? null : c.getJCOInstance());
-            JCObject objFromSystemColor = (JCObject)retObjectFromSystemColor;
-            return new Pen(objFromSystemColor);
+            return new Pen(retObjectFromSystemColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromSystemColor != null ? retObjectFromSystemColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromSystemColor != null ? retObjectFromSystemColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -223,10 +222,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectActiveBorder = null;
         try {
             retObjectActiveBorder = classType.Get("ActiveBorder");
-            JCObject val = (JCObject)retObjectActiveBorder;
-            return new Pen(val);
+            return new Pen(retObjectActiveBorder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActiveBorder != null ? retObjectActiveBorder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActiveBorder != null ? retObjectActiveBorder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -258,10 +256,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectActiveCaption = null;
         try {
             retObjectActiveCaption = classType.Get("ActiveCaption");
-            JCObject val = (JCObject)retObjectActiveCaption;
-            return new Pen(val);
+            return new Pen(retObjectActiveCaption);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActiveCaption != null ? retObjectActiveCaption.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActiveCaption != null ? retObjectActiveCaption.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -293,10 +290,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectActiveCaptionText = null;
         try {
             retObjectActiveCaptionText = classType.Get("ActiveCaptionText");
-            JCObject val = (JCObject)retObjectActiveCaptionText;
-            return new Pen(val);
+            return new Pen(retObjectActiveCaptionText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActiveCaptionText != null ? retObjectActiveCaptionText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActiveCaptionText != null ? retObjectActiveCaptionText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -328,10 +324,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectAppWorkspace = null;
         try {
             retObjectAppWorkspace = classType.Get("AppWorkspace");
-            JCObject val = (JCObject)retObjectAppWorkspace;
-            return new Pen(val);
+            return new Pen(retObjectAppWorkspace);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAppWorkspace != null ? retObjectAppWorkspace.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAppWorkspace != null ? retObjectAppWorkspace.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -363,10 +358,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectButtonFace = null;
         try {
             retObjectButtonFace = classType.Get("ButtonFace");
-            JCObject val = (JCObject)retObjectButtonFace;
-            return new Pen(val);
+            return new Pen(retObjectButtonFace);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectButtonFace != null ? retObjectButtonFace.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectButtonFace != null ? retObjectButtonFace.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -398,10 +392,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectButtonHighlight = null;
         try {
             retObjectButtonHighlight = classType.Get("ButtonHighlight");
-            JCObject val = (JCObject)retObjectButtonHighlight;
-            return new Pen(val);
+            return new Pen(retObjectButtonHighlight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectButtonHighlight != null ? retObjectButtonHighlight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectButtonHighlight != null ? retObjectButtonHighlight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -433,10 +426,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectButtonShadow = null;
         try {
             retObjectButtonShadow = classType.Get("ButtonShadow");
-            JCObject val = (JCObject)retObjectButtonShadow;
-            return new Pen(val);
+            return new Pen(retObjectButtonShadow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectButtonShadow != null ? retObjectButtonShadow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectButtonShadow != null ? retObjectButtonShadow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -468,10 +460,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectControl = null;
         try {
             retObjectControl = classType.Get("Control");
-            JCObject val = (JCObject)retObjectControl;
-            return new Pen(val);
+            return new Pen(retObjectControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectControl != null ? retObjectControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectControl != null ? retObjectControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -503,10 +494,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectControlDark = null;
         try {
             retObjectControlDark = classType.Get("ControlDark");
-            JCObject val = (JCObject)retObjectControlDark;
-            return new Pen(val);
+            return new Pen(retObjectControlDark);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectControlDark != null ? retObjectControlDark.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectControlDark != null ? retObjectControlDark.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -538,10 +528,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectControlDarkDark = null;
         try {
             retObjectControlDarkDark = classType.Get("ControlDarkDark");
-            JCObject val = (JCObject)retObjectControlDarkDark;
-            return new Pen(val);
+            return new Pen(retObjectControlDarkDark);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectControlDarkDark != null ? retObjectControlDarkDark.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectControlDarkDark != null ? retObjectControlDarkDark.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -573,10 +562,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectControlLight = null;
         try {
             retObjectControlLight = classType.Get("ControlLight");
-            JCObject val = (JCObject)retObjectControlLight;
-            return new Pen(val);
+            return new Pen(retObjectControlLight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectControlLight != null ? retObjectControlLight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectControlLight != null ? retObjectControlLight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -608,10 +596,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectControlLightLight = null;
         try {
             retObjectControlLightLight = classType.Get("ControlLightLight");
-            JCObject val = (JCObject)retObjectControlLightLight;
-            return new Pen(val);
+            return new Pen(retObjectControlLightLight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectControlLightLight != null ? retObjectControlLightLight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectControlLightLight != null ? retObjectControlLightLight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -643,10 +630,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectControlText = null;
         try {
             retObjectControlText = classType.Get("ControlText");
-            JCObject val = (JCObject)retObjectControlText;
-            return new Pen(val);
+            return new Pen(retObjectControlText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectControlText != null ? retObjectControlText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectControlText != null ? retObjectControlText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -678,10 +664,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectDesktop = null;
         try {
             retObjectDesktop = classType.Get("Desktop");
-            JCObject val = (JCObject)retObjectDesktop;
-            return new Pen(val);
+            return new Pen(retObjectDesktop);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesktop != null ? retObjectDesktop.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesktop != null ? retObjectDesktop.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -713,10 +698,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectGradientActiveCaption = null;
         try {
             retObjectGradientActiveCaption = classType.Get("GradientActiveCaption");
-            JCObject val = (JCObject)retObjectGradientActiveCaption;
-            return new Pen(val);
+            return new Pen(retObjectGradientActiveCaption);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGradientActiveCaption != null ? retObjectGradientActiveCaption.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGradientActiveCaption != null ? retObjectGradientActiveCaption.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -748,10 +732,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectGradientInactiveCaption = null;
         try {
             retObjectGradientInactiveCaption = classType.Get("GradientInactiveCaption");
-            JCObject val = (JCObject)retObjectGradientInactiveCaption;
-            return new Pen(val);
+            return new Pen(retObjectGradientInactiveCaption);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGradientInactiveCaption != null ? retObjectGradientInactiveCaption.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGradientInactiveCaption != null ? retObjectGradientInactiveCaption.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -783,10 +766,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectGrayText = null;
         try {
             retObjectGrayText = classType.Get("GrayText");
-            JCObject val = (JCObject)retObjectGrayText;
-            return new Pen(val);
+            return new Pen(retObjectGrayText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGrayText != null ? retObjectGrayText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGrayText != null ? retObjectGrayText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -818,10 +800,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectHighlight = null;
         try {
             retObjectHighlight = classType.Get("Highlight");
-            JCObject val = (JCObject)retObjectHighlight;
-            return new Pen(val);
+            return new Pen(retObjectHighlight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHighlight != null ? retObjectHighlight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHighlight != null ? retObjectHighlight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -853,10 +834,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectHighlightText = null;
         try {
             retObjectHighlightText = classType.Get("HighlightText");
-            JCObject val = (JCObject)retObjectHighlightText;
-            return new Pen(val);
+            return new Pen(retObjectHighlightText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHighlightText != null ? retObjectHighlightText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHighlightText != null ? retObjectHighlightText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -888,10 +868,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectHotTrack = null;
         try {
             retObjectHotTrack = classType.Get("HotTrack");
-            JCObject val = (JCObject)retObjectHotTrack;
-            return new Pen(val);
+            return new Pen(retObjectHotTrack);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHotTrack != null ? retObjectHotTrack.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHotTrack != null ? retObjectHotTrack.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -923,10 +902,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectInactiveBorder = null;
         try {
             retObjectInactiveBorder = classType.Get("InactiveBorder");
-            JCObject val = (JCObject)retObjectInactiveBorder;
-            return new Pen(val);
+            return new Pen(retObjectInactiveBorder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInactiveBorder != null ? retObjectInactiveBorder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInactiveBorder != null ? retObjectInactiveBorder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -958,10 +936,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectInactiveCaption = null;
         try {
             retObjectInactiveCaption = classType.Get("InactiveCaption");
-            JCObject val = (JCObject)retObjectInactiveCaption;
-            return new Pen(val);
+            return new Pen(retObjectInactiveCaption);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInactiveCaption != null ? retObjectInactiveCaption.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInactiveCaption != null ? retObjectInactiveCaption.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -993,10 +970,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectInactiveCaptionText = null;
         try {
             retObjectInactiveCaptionText = classType.Get("InactiveCaptionText");
-            JCObject val = (JCObject)retObjectInactiveCaptionText;
-            return new Pen(val);
+            return new Pen(retObjectInactiveCaptionText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInactiveCaptionText != null ? retObjectInactiveCaptionText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInactiveCaptionText != null ? retObjectInactiveCaptionText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1028,10 +1004,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectInfo = null;
         try {
             retObjectInfo = classType.Get("Info");
-            JCObject val = (JCObject)retObjectInfo;
-            return new Pen(val);
+            return new Pen(retObjectInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInfo != null ? retObjectInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInfo != null ? retObjectInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1063,10 +1038,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectInfoText = null;
         try {
             retObjectInfoText = classType.Get("InfoText");
-            JCObject val = (JCObject)retObjectInfoText;
-            return new Pen(val);
+            return new Pen(retObjectInfoText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInfoText != null ? retObjectInfoText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInfoText != null ? retObjectInfoText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1098,10 +1072,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectMenu = null;
         try {
             retObjectMenu = classType.Get("Menu");
-            JCObject val = (JCObject)retObjectMenu;
-            return new Pen(val);
+            return new Pen(retObjectMenu);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMenu != null ? retObjectMenu.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMenu != null ? retObjectMenu.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1133,10 +1106,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectMenuBar = null;
         try {
             retObjectMenuBar = classType.Get("MenuBar");
-            JCObject val = (JCObject)retObjectMenuBar;
-            return new Pen(val);
+            return new Pen(retObjectMenuBar);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMenuBar != null ? retObjectMenuBar.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMenuBar != null ? retObjectMenuBar.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1168,10 +1140,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectMenuHighlight = null;
         try {
             retObjectMenuHighlight = classType.Get("MenuHighlight");
-            JCObject val = (JCObject)retObjectMenuHighlight;
-            return new Pen(val);
+            return new Pen(retObjectMenuHighlight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMenuHighlight != null ? retObjectMenuHighlight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMenuHighlight != null ? retObjectMenuHighlight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1203,10 +1174,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectMenuText = null;
         try {
             retObjectMenuText = classType.Get("MenuText");
-            JCObject val = (JCObject)retObjectMenuText;
-            return new Pen(val);
+            return new Pen(retObjectMenuText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMenuText != null ? retObjectMenuText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMenuText != null ? retObjectMenuText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1238,10 +1208,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectScrollBar = null;
         try {
             retObjectScrollBar = classType.Get("ScrollBar");
-            JCObject val = (JCObject)retObjectScrollBar;
-            return new Pen(val);
+            return new Pen(retObjectScrollBar);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScrollBar != null ? retObjectScrollBar.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScrollBar != null ? retObjectScrollBar.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1273,10 +1242,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectWindow = null;
         try {
             retObjectWindow = classType.Get("Window");
-            JCObject val = (JCObject)retObjectWindow;
-            return new Pen(val);
+            return new Pen(retObjectWindow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWindow != null ? retObjectWindow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWindow != null ? retObjectWindow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1308,10 +1276,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectWindowFrame = null;
         try {
             retObjectWindowFrame = classType.Get("WindowFrame");
-            JCObject val = (JCObject)retObjectWindowFrame;
-            return new Pen(val);
+            return new Pen(retObjectWindowFrame);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWindowFrame != null ? retObjectWindowFrame.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWindowFrame != null ? retObjectWindowFrame.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1343,10 +1310,9 @@ public class SystemPens extends NetObject  {
         java.lang.Object retObjectWindowText = null;
         try {
             retObjectWindowText = classType.Get("WindowText");
-            JCObject val = (JCObject)retObjectWindowText;
-            return new Pen(val);
+            return new Pen(retObjectWindowText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWindowText != null ? retObjectWindowText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWindowText != null ? retObjectWindowText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

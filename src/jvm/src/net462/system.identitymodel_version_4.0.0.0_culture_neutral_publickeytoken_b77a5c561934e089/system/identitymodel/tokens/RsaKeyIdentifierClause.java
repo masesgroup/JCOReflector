@@ -335,10 +335,9 @@ public class RsaKeyIdentifierClause extends system.identitymodel.tokens.Security
         java.lang.Object retObjectCreateKey = null;
         try {
             retObjectCreateKey = classInstance.Invoke("CreateKey");
-            JCObject objCreateKey = (JCObject)retObjectCreateKey;
-            return new SecurityKey(objCreateKey);
+            return new SecurityKey(retObjectCreateKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateKey != null ? retObjectCreateKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateKey != null ? retObjectCreateKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -417,10 +416,9 @@ public class RsaKeyIdentifierClause extends system.identitymodel.tokens.Security
         java.lang.Object retObjectRsa = null;
         try {
             retObjectRsa = classInstance.Get("Rsa");
-            JCObject val = (JCObject)retObjectRsa;
-            return new RSA(val);
+            return new RSA(retObjectRsa);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRsa != null ? retObjectRsa.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRsa != null ? retObjectRsa.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

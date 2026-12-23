@@ -201,10 +201,9 @@ public class Rule extends microsoft.build.framework.xamltypes.RuleSchema  {
         java.lang.Object retObjectGetProperty = null;
         try {
             retObjectGetProperty = classInstance.Invoke("GetProperty", propertyName);
-            JCObject objGetProperty = (JCObject)retObjectGetProperty;
-            return new BaseProperty(objGetProperty);
+            return new BaseProperty(retObjectGetProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetProperty != null ? retObjectGetProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetProperty != null ? retObjectGetProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -224,10 +223,9 @@ public class Rule extends microsoft.build.framework.xamltypes.RuleSchema  {
         java.lang.Object retObjectGetSchemaObjects = null;
         try {
             retObjectGetSchemaObjects = classInstance.Invoke("GetSchemaObjects", type == null ? null : type.getJCOInstance());
-            JCObject objGetSchemaObjects = (JCObject)retObjectGetSchemaObjects;
-            return new IEnumerable_1Implementation(objGetSchemaObjects);
+            return new IEnumerable_1Implementation(retObjectGetSchemaObjects);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSchemaObjects != null ? retObjectGetSchemaObjects.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSchemaObjects != null ? retObjectGetSchemaObjects.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -246,10 +244,9 @@ public class Rule extends microsoft.build.framework.xamltypes.RuleSchema  {
         java.lang.Object retObjectGetSchemaObjectTypes = null;
         try {
             retObjectGetSchemaObjectTypes = classInstance.Invoke("GetSchemaObjectTypes");
-            JCObject objGetSchemaObjectTypes = (JCObject)retObjectGetSchemaObjectTypes;
-            return new IEnumerable_1Implementation(objGetSchemaObjectTypes);
+            return new IEnumerable_1Implementation(retObjectGetSchemaObjectTypes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSchemaObjectTypes != null ? retObjectGetSchemaObjectTypes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSchemaObjectTypes != null ? retObjectGetSchemaObjectTypes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -279,10 +276,9 @@ public class Rule extends microsoft.build.framework.xamltypes.RuleSchema  {
         java.lang.Object retObjectGetPropertiesInCategory = null;
         try {
             retObjectGetPropertiesInCategory = classInstance.Invoke("GetPropertiesInCategory", categoryName);
-            JCObject objGetPropertiesInCategory = (JCObject)retObjectGetPropertiesInCategory;
-            return new IList_1Implementation(objGetPropertiesInCategory);
+            return new IList_1Implementation(retObjectGetPropertiesInCategory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPropertiesInCategory != null ? retObjectGetPropertiesInCategory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPropertiesInCategory != null ? retObjectGetPropertiesInCategory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -311,10 +307,9 @@ public class Rule extends microsoft.build.framework.xamltypes.RuleSchema  {
         java.lang.Object retObjectGetPropertiesByCategory = null;
         try {
             retObjectGetPropertiesByCategory = classInstance.Invoke("GetPropertiesByCategory");
-            JCObject objGetPropertiesByCategory = (JCObject)retObjectGetPropertiesByCategory;
-            return new OrderedDictionary(objGetPropertiesByCategory);
+            return new OrderedDictionary(retObjectGetPropertiesByCategory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPropertiesByCategory != null ? retObjectGetPropertiesByCategory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPropertiesByCategory != null ? retObjectGetPropertiesByCategory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -548,10 +543,9 @@ public class Rule extends microsoft.build.framework.xamltypes.RuleSchema  {
         java.lang.Object retObjectDataSource = null;
         try {
             retObjectDataSource = classInstance.Get("DataSource");
-            JCObject val = (JCObject)retObjectDataSource;
-            return new DataSource(val);
+            return new DataSource(retObjectDataSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataSource != null ? retObjectDataSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataSource != null ? retObjectDataSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -587,10 +581,9 @@ public class Rule extends microsoft.build.framework.xamltypes.RuleSchema  {
         java.lang.Object retObjectOverrideMode = null;
         try {
             retObjectOverrideMode = classInstance.Get("OverrideMode");
-            JCObject val = (JCObject)retObjectOverrideMode;
-            return new RuleOverrideMode(val);
+            return new RuleOverrideMode(retObjectOverrideMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOverrideMode != null ? retObjectOverrideMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOverrideMode != null ? retObjectOverrideMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -626,10 +619,9 @@ public class Rule extends microsoft.build.framework.xamltypes.RuleSchema  {
         java.lang.Object retObjectMetadata = null;
         try {
             retObjectMetadata = classInstance.Get("Metadata");
-            JCObject val = (JCObject)retObjectMetadata;
-            return new Dictionary_2(val);
+            return new Dictionary_2(retObjectMetadata);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMetadata != null ? retObjectMetadata.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMetadata != null ? retObjectMetadata.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -665,10 +657,9 @@ public class Rule extends microsoft.build.framework.xamltypes.RuleSchema  {
         java.lang.Object retObjectProperties = null;
         try {
             retObjectProperties = classInstance.Get("Properties");
-            JCObject val = (JCObject)retObjectProperties;
-            return new List_1(val);
+            return new List_1(retObjectProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -704,10 +695,9 @@ public class Rule extends microsoft.build.framework.xamltypes.RuleSchema  {
         java.lang.Object retObjectCategories = null;
         try {
             retObjectCategories = classInstance.Get("Categories");
-            JCObject val = (JCObject)retObjectCategories;
-            return new List_1(val);
+            return new List_1(retObjectCategories);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCategories != null ? retObjectCategories.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCategories != null ? retObjectCategories.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -753,10 +743,9 @@ public class Rule extends microsoft.build.framework.xamltypes.RuleSchema  {
         java.lang.Object retObjectEvaluatedCategories = null;
         try {
             retObjectEvaluatedCategories = classInstance.Get("EvaluatedCategories");
-            JCObject val = (JCObject)retObjectEvaluatedCategories;
-            return new List_1(val);
+            return new List_1(retObjectEvaluatedCategories);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEvaluatedCategories != null ? retObjectEvaluatedCategories.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEvaluatedCategories != null ? retObjectEvaluatedCategories.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -267,10 +267,9 @@ public class X509BasicConstraintsExtension extends system.security.cryptography.
         java.lang.Object retObjectCreateForCertificateAuthority = null;
         try {
             retObjectCreateForCertificateAuthority = classType.Invoke("CreateForCertificateAuthority", pathLengthConstraint == null ? null : pathLengthConstraint.getJCOInstance());
-            JCObject objCreateForCertificateAuthority = (JCObject)retObjectCreateForCertificateAuthority;
-            return new X509BasicConstraintsExtension(objCreateForCertificateAuthority);
+            return new X509BasicConstraintsExtension(retObjectCreateForCertificateAuthority);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateForCertificateAuthority != null ? retObjectCreateForCertificateAuthority.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateForCertificateAuthority != null ? retObjectCreateForCertificateAuthority.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -300,10 +299,9 @@ public class X509BasicConstraintsExtension extends system.security.cryptography.
         java.lang.Object retObjectCreateForEndEntity = null;
         try {
             retObjectCreateForEndEntity = classType.Invoke("CreateForEndEntity", critical);
-            JCObject objCreateForEndEntity = (JCObject)retObjectCreateForEndEntity;
-            return new X509BasicConstraintsExtension(objCreateForEndEntity);
+            return new X509BasicConstraintsExtension(retObjectCreateForEndEntity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateForEndEntity != null ? retObjectCreateForEndEntity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateForEndEntity != null ? retObjectCreateForEndEntity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

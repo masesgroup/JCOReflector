@@ -183,10 +183,9 @@ public class WebResponse extends system.MarshalByRefObject implements AutoClosea
         java.lang.Object retObjectGetResponseStream = null;
         try {
             retObjectGetResponseStream = classInstance.Invoke("GetResponseStream");
-            JCObject objGetResponseStream = (JCObject)retObjectGetResponseStream;
-            return new Stream(objGetResponseStream);
+            return new Stream(retObjectGetResponseStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetResponseStream != null ? retObjectGetResponseStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetResponseStream != null ? retObjectGetResponseStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -426,10 +425,9 @@ public class WebResponse extends system.MarshalByRefObject implements AutoClosea
         java.lang.Object retObjectHeaders = null;
         try {
             retObjectHeaders = classInstance.Get("Headers");
-            JCObject val = (JCObject)retObjectHeaders;
-            return new WebHeaderCollection(val);
+            return new WebHeaderCollection(retObjectHeaders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaders != null ? retObjectHeaders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaders != null ? retObjectHeaders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -516,10 +514,9 @@ public class WebResponse extends system.MarshalByRefObject implements AutoClosea
         java.lang.Object retObjectResponseUri = null;
         try {
             retObjectResponseUri = classInstance.Get("ResponseUri");
-            JCObject val = (JCObject)retObjectResponseUri;
-            return new Uri(val);
+            return new Uri(retObjectResponseUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResponseUri != null ? retObjectResponseUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResponseUri != null ? retObjectResponseUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

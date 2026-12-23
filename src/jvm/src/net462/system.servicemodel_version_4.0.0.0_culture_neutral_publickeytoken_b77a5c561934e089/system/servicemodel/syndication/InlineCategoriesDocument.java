@@ -266,10 +266,9 @@ public class InlineCategoriesDocument extends system.servicemodel.syndication.Ca
         java.lang.Object retObjectCategories = null;
         try {
             retObjectCategories = classInstance.Get("Categories");
-            JCObject val = (JCObject)retObjectCategories;
-            return new Collection_1(val);
+            return new Collection_1(retObjectCategories);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCategories != null ? retObjectCategories.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCategories != null ? retObjectCategories.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

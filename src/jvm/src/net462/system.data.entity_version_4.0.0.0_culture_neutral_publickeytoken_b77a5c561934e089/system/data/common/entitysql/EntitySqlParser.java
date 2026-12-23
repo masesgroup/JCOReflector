@@ -185,10 +185,9 @@ public class EntitySqlParser extends NetObject  {
         java.lang.Object retObjectParseLambda = null;
         try {
             retObjectParseLambda = classInstance.Invoke("ParseLambda", query, toObjectFromArray(variables));
-            JCObject objParseLambda = (JCObject)retObjectParseLambda;
-            return new DbLambda(objParseLambda);
+            return new DbLambda(retObjectParseLambda);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParseLambda != null ? retObjectParseLambda.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParseLambda != null ? retObjectParseLambda.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -219,10 +218,9 @@ public class EntitySqlParser extends NetObject  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classInstance.Invoke("Parse", query, toObjectFromArray(parameters));
-            JCObject objParse = (JCObject)retObjectParse;
-            return new ParseResult(objParse);
+            return new ParseResult(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

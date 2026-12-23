@@ -208,10 +208,9 @@ public class UriSection extends system.configuration.ConfigurationSection  {
         java.lang.Object retObjectIdn = null;
         try {
             retObjectIdn = classInstance.Get("Idn");
-            JCObject val = (JCObject)retObjectIdn;
-            return new IdnElement(val);
+            return new IdnElement(retObjectIdn);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIdn != null ? retObjectIdn.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIdn != null ? retObjectIdn.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -244,10 +243,9 @@ public class UriSection extends system.configuration.ConfigurationSection  {
         java.lang.Object retObjectIriParsing = null;
         try {
             retObjectIriParsing = classInstance.Get("IriParsing");
-            JCObject val = (JCObject)retObjectIriParsing;
-            return new IriParsingElement(val);
+            return new IriParsingElement(retObjectIriParsing);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIriParsing != null ? retObjectIriParsing.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIriParsing != null ? retObjectIriParsing.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -280,10 +278,9 @@ public class UriSection extends system.configuration.ConfigurationSection  {
         java.lang.Object retObjectSchemeSettings = null;
         try {
             retObjectSchemeSettings = classInstance.Get("SchemeSettings");
-            JCObject val = (JCObject)retObjectSchemeSettings;
-            return new SchemeSettingElementCollection(val);
+            return new SchemeSettingElementCollection(retObjectSchemeSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSchemeSettings != null ? retObjectSchemeSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSchemeSettings != null ? retObjectSchemeSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

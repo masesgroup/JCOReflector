@@ -221,10 +221,9 @@ public class CngAlgorithm extends NetObject  {
         java.lang.Object retObjectECDiffieHellman = null;
         try {
             retObjectECDiffieHellman = classType.Get("ECDiffieHellman");
-            JCObject val = (JCObject)retObjectECDiffieHellman;
-            return new CngAlgorithm(val);
+            return new CngAlgorithm(retObjectECDiffieHellman);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectECDiffieHellman != null ? retObjectECDiffieHellman.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectECDiffieHellman != null ? retObjectECDiffieHellman.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -245,10 +244,9 @@ public class CngAlgorithm extends NetObject  {
         java.lang.Object retObjectECDiffieHellmanP256 = null;
         try {
             retObjectECDiffieHellmanP256 = classType.Get("ECDiffieHellmanP256");
-            JCObject val = (JCObject)retObjectECDiffieHellmanP256;
-            return new CngAlgorithm(val);
+            return new CngAlgorithm(retObjectECDiffieHellmanP256);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectECDiffieHellmanP256 != null ? retObjectECDiffieHellmanP256.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectECDiffieHellmanP256 != null ? retObjectECDiffieHellmanP256.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -269,10 +267,9 @@ public class CngAlgorithm extends NetObject  {
         java.lang.Object retObjectECDiffieHellmanP384 = null;
         try {
             retObjectECDiffieHellmanP384 = classType.Get("ECDiffieHellmanP384");
-            JCObject val = (JCObject)retObjectECDiffieHellmanP384;
-            return new CngAlgorithm(val);
+            return new CngAlgorithm(retObjectECDiffieHellmanP384);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectECDiffieHellmanP384 != null ? retObjectECDiffieHellmanP384.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectECDiffieHellmanP384 != null ? retObjectECDiffieHellmanP384.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -293,10 +290,9 @@ public class CngAlgorithm extends NetObject  {
         java.lang.Object retObjectECDiffieHellmanP521 = null;
         try {
             retObjectECDiffieHellmanP521 = classType.Get("ECDiffieHellmanP521");
-            JCObject val = (JCObject)retObjectECDiffieHellmanP521;
-            return new CngAlgorithm(val);
+            return new CngAlgorithm(retObjectECDiffieHellmanP521);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectECDiffieHellmanP521 != null ? retObjectECDiffieHellmanP521.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectECDiffieHellmanP521 != null ? retObjectECDiffieHellmanP521.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -317,10 +313,9 @@ public class CngAlgorithm extends NetObject  {
         java.lang.Object retObjectECDsa = null;
         try {
             retObjectECDsa = classType.Get("ECDsa");
-            JCObject val = (JCObject)retObjectECDsa;
-            return new CngAlgorithm(val);
+            return new CngAlgorithm(retObjectECDsa);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectECDsa != null ? retObjectECDsa.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectECDsa != null ? retObjectECDsa.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -341,10 +336,9 @@ public class CngAlgorithm extends NetObject  {
         java.lang.Object retObjectECDsaP256 = null;
         try {
             retObjectECDsaP256 = classType.Get("ECDsaP256");
-            JCObject val = (JCObject)retObjectECDsaP256;
-            return new CngAlgorithm(val);
+            return new CngAlgorithm(retObjectECDsaP256);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectECDsaP256 != null ? retObjectECDsaP256.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectECDsaP256 != null ? retObjectECDsaP256.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -365,10 +359,9 @@ public class CngAlgorithm extends NetObject  {
         java.lang.Object retObjectECDsaP384 = null;
         try {
             retObjectECDsaP384 = classType.Get("ECDsaP384");
-            JCObject val = (JCObject)retObjectECDsaP384;
-            return new CngAlgorithm(val);
+            return new CngAlgorithm(retObjectECDsaP384);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectECDsaP384 != null ? retObjectECDsaP384.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectECDsaP384 != null ? retObjectECDsaP384.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,10 +382,9 @@ public class CngAlgorithm extends NetObject  {
         java.lang.Object retObjectECDsaP521 = null;
         try {
             retObjectECDsaP521 = classType.Get("ECDsaP521");
-            JCObject val = (JCObject)retObjectECDsaP521;
-            return new CngAlgorithm(val);
+            return new CngAlgorithm(retObjectECDsaP521);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectECDsaP521 != null ? retObjectECDsaP521.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectECDsaP521 != null ? retObjectECDsaP521.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -413,10 +405,9 @@ public class CngAlgorithm extends NetObject  {
         java.lang.Object retObjectMD5 = null;
         try {
             retObjectMD5 = classType.Get("MD5");
-            JCObject val = (JCObject)retObjectMD5;
-            return new CngAlgorithm(val);
+            return new CngAlgorithm(retObjectMD5);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMD5 != null ? retObjectMD5.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMD5 != null ? retObjectMD5.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -437,10 +428,9 @@ public class CngAlgorithm extends NetObject  {
         java.lang.Object retObjectMLDsa = null;
         try {
             retObjectMLDsa = classType.Get("MLDsa");
-            JCObject val = (JCObject)retObjectMLDsa;
-            return new CngAlgorithm(val);
+            return new CngAlgorithm(retObjectMLDsa);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMLDsa != null ? retObjectMLDsa.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMLDsa != null ? retObjectMLDsa.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -461,10 +451,9 @@ public class CngAlgorithm extends NetObject  {
         java.lang.Object retObjectMLKem = null;
         try {
             retObjectMLKem = classType.Get("MLKem");
-            JCObject val = (JCObject)retObjectMLKem;
-            return new CngAlgorithm(val);
+            return new CngAlgorithm(retObjectMLKem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMLKem != null ? retObjectMLKem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMLKem != null ? retObjectMLKem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -485,10 +474,9 @@ public class CngAlgorithm extends NetObject  {
         java.lang.Object retObjectRsa = null;
         try {
             retObjectRsa = classType.Get("Rsa");
-            JCObject val = (JCObject)retObjectRsa;
-            return new CngAlgorithm(val);
+            return new CngAlgorithm(retObjectRsa);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRsa != null ? retObjectRsa.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRsa != null ? retObjectRsa.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -509,10 +497,9 @@ public class CngAlgorithm extends NetObject  {
         java.lang.Object retObjectSha1 = null;
         try {
             retObjectSha1 = classType.Get("Sha1");
-            JCObject val = (JCObject)retObjectSha1;
-            return new CngAlgorithm(val);
+            return new CngAlgorithm(retObjectSha1);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSha1 != null ? retObjectSha1.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSha1 != null ? retObjectSha1.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -533,10 +520,9 @@ public class CngAlgorithm extends NetObject  {
         java.lang.Object retObjectSha256 = null;
         try {
             retObjectSha256 = classType.Get("Sha256");
-            JCObject val = (JCObject)retObjectSha256;
-            return new CngAlgorithm(val);
+            return new CngAlgorithm(retObjectSha256);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSha256 != null ? retObjectSha256.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSha256 != null ? retObjectSha256.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -557,10 +543,9 @@ public class CngAlgorithm extends NetObject  {
         java.lang.Object retObjectSha384 = null;
         try {
             retObjectSha384 = classType.Get("Sha384");
-            JCObject val = (JCObject)retObjectSha384;
-            return new CngAlgorithm(val);
+            return new CngAlgorithm(retObjectSha384);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSha384 != null ? retObjectSha384.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSha384 != null ? retObjectSha384.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -581,10 +566,9 @@ public class CngAlgorithm extends NetObject  {
         java.lang.Object retObjectSha512 = null;
         try {
             retObjectSha512 = classType.Get("Sha512");
-            JCObject val = (JCObject)retObjectSha512;
-            return new CngAlgorithm(val);
+            return new CngAlgorithm(retObjectSha512);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSha512 != null ? retObjectSha512.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSha512 != null ? retObjectSha512.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -605,10 +589,9 @@ public class CngAlgorithm extends NetObject  {
         java.lang.Object retObjectSlhDsa = null;
         try {
             retObjectSlhDsa = classType.Get("SlhDsa");
-            JCObject val = (JCObject)retObjectSlhDsa;
-            return new CngAlgorithm(val);
+            return new CngAlgorithm(retObjectSlhDsa);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSlhDsa != null ? retObjectSlhDsa.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSlhDsa != null ? retObjectSlhDsa.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

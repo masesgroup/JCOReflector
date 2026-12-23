@@ -174,10 +174,9 @@ public class EntityTypeBase extends system.data.metadata.edm.StructuralType  {
         java.lang.Object retObjectKeyMembers = null;
         try {
             retObjectKeyMembers = classInstance.Get("KeyMembers");
-            JCObject val = (JCObject)retObjectKeyMembers;
-            return new ReadOnlyMetadataCollection_1(val);
+            return new ReadOnlyMetadataCollection_1(retObjectKeyMembers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyMembers != null ? retObjectKeyMembers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyMembers != null ? retObjectKeyMembers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

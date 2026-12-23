@@ -274,10 +274,9 @@ public class Move extends microsoft.build.tasks.TaskExtension  {
         java.lang.Object retObjectDestinationFolder = null;
         try {
             retObjectDestinationFolder = classInstance.Get("DestinationFolder");
-            JCObject val = (JCObject)retObjectDestinationFolder;
-            return new ITaskItemImplementation(val);
+            return new ITaskItemImplementation(retObjectDestinationFolder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDestinationFolder != null ? retObjectDestinationFolder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDestinationFolder != null ? retObjectDestinationFolder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

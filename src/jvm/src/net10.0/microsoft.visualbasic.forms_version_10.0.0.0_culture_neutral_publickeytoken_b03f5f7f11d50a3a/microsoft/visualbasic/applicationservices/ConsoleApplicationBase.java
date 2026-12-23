@@ -196,10 +196,9 @@ public class ConsoleApplicationBase extends microsoft.visualbasic.applicationser
         java.lang.Object retObjectCommandLineArgs = null;
         try {
             retObjectCommandLineArgs = classInstance.Get("CommandLineArgs");
-            JCObject val = (JCObject)retObjectCommandLineArgs;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectCommandLineArgs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCommandLineArgs != null ? retObjectCommandLineArgs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCommandLineArgs != null ? retObjectCommandLineArgs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

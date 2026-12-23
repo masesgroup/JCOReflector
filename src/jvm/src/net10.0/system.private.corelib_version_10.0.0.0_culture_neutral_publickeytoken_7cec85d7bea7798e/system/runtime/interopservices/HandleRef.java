@@ -174,10 +174,9 @@ public class HandleRef extends system.ValueType  {
         java.lang.Object retObjectWrapper = null;
         try {
             retObjectWrapper = classInstance.Get("Wrapper");
-            JCObject val = (JCObject)retObjectWrapper;
-            return new NetObject(val);
+            return new NetObject(retObjectWrapper);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWrapper != null ? retObjectWrapper.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWrapper != null ? retObjectWrapper.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

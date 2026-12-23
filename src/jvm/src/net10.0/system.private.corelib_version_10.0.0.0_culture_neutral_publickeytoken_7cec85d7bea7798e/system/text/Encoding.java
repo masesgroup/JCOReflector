@@ -1785,10 +1785,9 @@ public class Encoding extends NetObject  {
         java.lang.Object retObjectCreateTranscodingStream = null;
         try {
             retObjectCreateTranscodingStream = classType.Invoke("CreateTranscodingStream", innerStream == null ? null : innerStream.getJCOInstance(), innerStreamEncoding == null ? null : innerStreamEncoding.getJCOInstance(), outerStreamEncoding == null ? null : outerStreamEncoding.getJCOInstance(), leaveOpen);
-            JCObject objCreateTranscodingStream = (JCObject)retObjectCreateTranscodingStream;
-            return new Stream(objCreateTranscodingStream);
+            return new Stream(retObjectCreateTranscodingStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateTranscodingStream != null ? retObjectCreateTranscodingStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateTranscodingStream != null ? retObjectCreateTranscodingStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1812,10 +1811,9 @@ public class Encoding extends NetObject  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1944,10 +1942,9 @@ public class Encoding extends NetObject  {
         java.lang.Object retObjectGetDecoder = null;
         try {
             retObjectGetDecoder = classInstance.Invoke("GetDecoder");
-            JCObject objGetDecoder = (JCObject)retObjectGetDecoder;
-            return new Decoder(objGetDecoder);
+            return new Decoder(retObjectGetDecoder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDecoder != null ? retObjectGetDecoder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDecoder != null ? retObjectGetDecoder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1966,10 +1963,9 @@ public class Encoding extends NetObject  {
         java.lang.Object retObjectGetEncoder = null;
         try {
             retObjectGetEncoder = classInstance.Invoke("GetEncoder");
-            JCObject objGetEncoder = (JCObject)retObjectGetEncoder;
-            return new Encoder(objGetEncoder);
+            return new Encoder(retObjectGetEncoder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEncoder != null ? retObjectGetEncoder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEncoder != null ? retObjectGetEncoder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1999,10 +1995,9 @@ public class Encoding extends NetObject  {
         java.lang.Object retObjectGetEncoding = null;
         try {
             retObjectGetEncoding = classType.Invoke("GetEncoding", codepage, encoderFallback == null ? null : encoderFallback.getJCOInstance(), decoderFallback == null ? null : decoderFallback.getJCOInstance());
-            JCObject objGetEncoding = (JCObject)retObjectGetEncoding;
-            return new Encoding(objGetEncoding);
+            return new Encoding(retObjectGetEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEncoding != null ? retObjectGetEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEncoding != null ? retObjectGetEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2031,10 +2026,9 @@ public class Encoding extends NetObject  {
         java.lang.Object retObjectGetEncoding = null;
         try {
             retObjectGetEncoding = classType.Invoke("GetEncoding", codepage);
-            JCObject objGetEncoding = (JCObject)retObjectGetEncoding;
-            return new Encoding(objGetEncoding);
+            return new Encoding(retObjectGetEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEncoding != null ? retObjectGetEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEncoding != null ? retObjectGetEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2064,10 +2058,9 @@ public class Encoding extends NetObject  {
         java.lang.Object retObjectGetEncoding = null;
         try {
             retObjectGetEncoding = classType.Invoke("GetEncoding", name, encoderFallback == null ? null : encoderFallback.getJCOInstance(), decoderFallback == null ? null : decoderFallback.getJCOInstance());
-            JCObject objGetEncoding = (JCObject)retObjectGetEncoding;
-            return new Encoding(objGetEncoding);
+            return new Encoding(retObjectGetEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEncoding != null ? retObjectGetEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEncoding != null ? retObjectGetEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2095,10 +2088,9 @@ public class Encoding extends NetObject  {
         java.lang.Object retObjectGetEncoding = null;
         try {
             retObjectGetEncoding = classType.Invoke("GetEncoding", name);
-            JCObject objGetEncoding = (JCObject)retObjectGetEncoding;
-            return new Encoding(objGetEncoding);
+            return new Encoding(retObjectGetEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEncoding != null ? retObjectGetEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEncoding != null ? retObjectGetEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2559,10 +2551,9 @@ public class Encoding extends NetObject  {
         java.lang.Object retObjectDecoderFallback = null;
         try {
             retObjectDecoderFallback = classInstance.Get("DecoderFallback");
-            JCObject val = (JCObject)retObjectDecoderFallback;
-            return new DecoderFallback(val);
+            return new DecoderFallback(retObjectDecoderFallback);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDecoderFallback != null ? retObjectDecoderFallback.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDecoderFallback != null ? retObjectDecoderFallback.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2609,10 +2600,9 @@ public class Encoding extends NetObject  {
         java.lang.Object retObjectEncoderFallback = null;
         try {
             retObjectEncoderFallback = classInstance.Get("EncoderFallback");
-            JCObject val = (JCObject)retObjectEncoderFallback;
-            return new EncoderFallback(val);
+            return new EncoderFallback(retObjectEncoderFallback);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEncoderFallback != null ? retObjectEncoderFallback.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncoderFallback != null ? retObjectEncoderFallback.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2659,10 +2649,9 @@ public class Encoding extends NetObject  {
         java.lang.Object retObjectASCII = null;
         try {
             retObjectASCII = classType.Get("ASCII");
-            JCObject val = (JCObject)retObjectASCII;
-            return new Encoding(val);
+            return new Encoding(retObjectASCII);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectASCII != null ? retObjectASCII.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectASCII != null ? retObjectASCII.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2681,10 +2670,9 @@ public class Encoding extends NetObject  {
         java.lang.Object retObjectBigEndianUnicode = null;
         try {
             retObjectBigEndianUnicode = classType.Get("BigEndianUnicode");
-            JCObject val = (JCObject)retObjectBigEndianUnicode;
-            return new Encoding(val);
+            return new Encoding(retObjectBigEndianUnicode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBigEndianUnicode != null ? retObjectBigEndianUnicode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBigEndianUnicode != null ? retObjectBigEndianUnicode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2703,10 +2691,9 @@ public class Encoding extends NetObject  {
         java.lang.Object retObjectDefault = null;
         try {
             retObjectDefault = classType.Get("Default");
-            JCObject val = (JCObject)retObjectDefault;
-            return new Encoding(val);
+            return new Encoding(retObjectDefault);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefault != null ? retObjectDefault.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2725,10 +2712,9 @@ public class Encoding extends NetObject  {
         java.lang.Object retObjectLatin1 = null;
         try {
             retObjectLatin1 = classType.Get("Latin1");
-            JCObject val = (JCObject)retObjectLatin1;
-            return new Encoding(val);
+            return new Encoding(retObjectLatin1);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLatin1 != null ? retObjectLatin1.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLatin1 != null ? retObjectLatin1.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2747,10 +2733,9 @@ public class Encoding extends NetObject  {
         java.lang.Object retObjectUnicode = null;
         try {
             retObjectUnicode = classType.Get("Unicode");
-            JCObject val = (JCObject)retObjectUnicode;
-            return new Encoding(val);
+            return new Encoding(retObjectUnicode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnicode != null ? retObjectUnicode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnicode != null ? retObjectUnicode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2769,10 +2754,9 @@ public class Encoding extends NetObject  {
         java.lang.Object retObjectUTF32 = null;
         try {
             retObjectUTF32 = classType.Get("UTF32");
-            JCObject val = (JCObject)retObjectUTF32;
-            return new Encoding(val);
+            return new Encoding(retObjectUTF32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUTF32 != null ? retObjectUTF32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUTF32 != null ? retObjectUTF32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2791,10 +2775,9 @@ public class Encoding extends NetObject  {
         java.lang.Object retObjectUTF7 = null;
         try {
             retObjectUTF7 = classType.Get("UTF7");
-            JCObject val = (JCObject)retObjectUTF7;
-            return new Encoding(val);
+            return new Encoding(retObjectUTF7);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUTF7 != null ? retObjectUTF7.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUTF7 != null ? retObjectUTF7.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2813,10 +2796,9 @@ public class Encoding extends NetObject  {
         java.lang.Object retObjectUTF8 = null;
         try {
             retObjectUTF8 = classType.Get("UTF8");
-            JCObject val = (JCObject)retObjectUTF8;
-            return new Encoding(val);
+            return new Encoding(retObjectUTF8);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUTF8 != null ? retObjectUTF8.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUTF8 != null ? retObjectUTF8.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

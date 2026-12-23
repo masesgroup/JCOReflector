@@ -380,10 +380,9 @@ public class NamedPipeConnectionPoolSettingsElement extends system.servicemodel.
         java.lang.Object retObjectIdleTimeout = null;
         try {
             retObjectIdleTimeout = classInstance.Get("IdleTimeout");
-            JCObject val = (JCObject)retObjectIdleTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectIdleTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIdleTimeout != null ? retObjectIdleTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIdleTimeout != null ? retObjectIdleTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

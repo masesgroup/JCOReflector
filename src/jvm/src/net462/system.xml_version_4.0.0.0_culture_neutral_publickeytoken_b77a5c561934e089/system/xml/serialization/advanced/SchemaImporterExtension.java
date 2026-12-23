@@ -179,10 +179,9 @@ public class SchemaImporterExtension extends NetObject  {
         java.lang.Object retObjectImportDefaultValue = null;
         try {
             retObjectImportDefaultValue = classInstance.Invoke("ImportDefaultValue", value, type);
-            JCObject objImportDefaultValue = (JCObject)retObjectImportDefaultValue;
-            return new CodeExpression(objImportDefaultValue);
+            return new CodeExpression(retObjectImportDefaultValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportDefaultValue != null ? retObjectImportDefaultValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportDefaultValue != null ? retObjectImportDefaultValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

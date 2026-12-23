@@ -173,10 +173,9 @@ public class XPathItem extends NetObject  {
         java.lang.Object retObjectValueAs = null;
         try {
             retObjectValueAs = classInstance.Invoke("ValueAs", returnType == null ? null : returnType.getJCOInstance(), nsResolver == null ? null : nsResolver.getJCOInstance());
-            JCObject objValueAs = (JCObject)retObjectValueAs;
-            return new NetObject(objValueAs);
+            return new NetObject(retObjectValueAs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValueAs != null ? retObjectValueAs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValueAs != null ? retObjectValueAs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -196,10 +195,9 @@ public class XPathItem extends NetObject  {
         java.lang.Object retObjectValueAs = null;
         try {
             retObjectValueAs = classInstance.Invoke("ValueAs", returnType == null ? null : returnType.getJCOInstance());
-            JCObject objValueAs = (JCObject)retObjectValueAs;
-            return new NetObject(objValueAs);
+            return new NetObject(retObjectValueAs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValueAs != null ? retObjectValueAs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValueAs != null ? retObjectValueAs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -405,10 +403,9 @@ public class XPathItem extends NetObject  {
         java.lang.Object retObjectValueAsDateTime = null;
         try {
             retObjectValueAsDateTime = classInstance.Get("ValueAsDateTime");
-            JCObject val = (JCObject)retObjectValueAsDateTime;
-            return new DateTime(val);
+            return new DateTime(retObjectValueAsDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValueAsDateTime != null ? retObjectValueAsDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValueAsDateTime != null ? retObjectValueAsDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -427,10 +424,9 @@ public class XPathItem extends NetObject  {
         java.lang.Object retObjectTypedValue = null;
         try {
             retObjectTypedValue = classInstance.Get("TypedValue");
-            JCObject val = (JCObject)retObjectTypedValue;
-            return new NetObject(val);
+            return new NetObject(retObjectTypedValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTypedValue != null ? retObjectTypedValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTypedValue != null ? retObjectTypedValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -470,10 +466,9 @@ public class XPathItem extends NetObject  {
         java.lang.Object retObjectValueType = null;
         try {
             retObjectValueType = classInstance.Get("ValueType");
-            JCObject val = (JCObject)retObjectValueType;
-            return new NetType(val);
+            return new NetType(retObjectValueType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValueType != null ? retObjectValueType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValueType != null ? retObjectValueType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -492,10 +487,9 @@ public class XPathItem extends NetObject  {
         java.lang.Object retObjectXmlType = null;
         try {
             retObjectXmlType = classInstance.Get("XmlType");
-            JCObject val = (JCObject)retObjectXmlType;
-            return new XmlSchemaType(val);
+            return new XmlSchemaType(retObjectXmlType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXmlType != null ? retObjectXmlType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXmlType != null ? retObjectXmlType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

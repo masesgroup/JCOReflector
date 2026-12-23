@@ -175,10 +175,9 @@ public class DocumentPaginator extends NetObject  {
         java.lang.Object retObjectGetPage = null;
         try {
             retObjectGetPage = classInstance.Invoke("GetPage", pageNumber);
-            JCObject objGetPage = (JCObject)retObjectGetPage;
-            return new DocumentPage(objGetPage);
+            return new DocumentPage(retObjectGetPage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPage != null ? retObjectGetPage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPage != null ? retObjectGetPage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,10 +388,9 @@ public class DocumentPaginator extends NetObject  {
         java.lang.Object retObjectSource = null;
         try {
             retObjectSource = classInstance.Get("Source");
-            JCObject val = (JCObject)retObjectSource;
-            return new IDocumentPaginatorSourceImplementation(val);
+            return new IDocumentPaginatorSourceImplementation(retObjectSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSource != null ? retObjectSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSource != null ? retObjectSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -411,10 +409,9 @@ public class DocumentPaginator extends NetObject  {
         java.lang.Object retObjectPageSize = null;
         try {
             retObjectPageSize = classInstance.Get("PageSize");
-            JCObject val = (JCObject)retObjectPageSize;
-            return new Size(val);
+            return new Size(retObjectPageSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPageSize != null ? retObjectPageSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPageSize != null ? retObjectPageSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

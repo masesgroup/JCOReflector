@@ -342,10 +342,9 @@ public class WorkflowElementDialog extends system.windows.controls.ContentContro
         java.lang.Object retObjectContext = null;
         try {
             retObjectContext = classInstance.Get("Context");
-            JCObject val = (JCObject)retObjectContext;
-            return new EditingContext(val);
+            return new EditingContext(retObjectContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContext != null ? retObjectContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContext != null ? retObjectContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -397,10 +396,9 @@ public class WorkflowElementDialog extends system.windows.controls.ContentContro
         java.lang.Object retObjectModelItem = null;
         try {
             retObjectModelItem = classInstance.Get("ModelItem");
-            JCObject val = (JCObject)retObjectModelItem;
-            return new ModelItem(val);
+            return new ModelItem(retObjectModelItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectModelItem != null ? retObjectModelItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectModelItem != null ? retObjectModelItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -536,10 +534,9 @@ public class WorkflowElementDialog extends system.windows.controls.ContentContro
         java.lang.Object retObjectOwner = null;
         try {
             retObjectOwner = classInstance.Get("Owner");
-            JCObject val = (JCObject)retObjectOwner;
-            return new DependencyObject(val);
+            return new DependencyObject(retObjectOwner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOwner != null ? retObjectOwner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOwner != null ? retObjectOwner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -583,10 +580,9 @@ public class WorkflowElementDialog extends system.windows.controls.ContentContro
         java.lang.Object retObjectWindowResizeMode = null;
         try {
             retObjectWindowResizeMode = classInstance.Get("WindowResizeMode");
-            JCObject val = (JCObject)retObjectWindowResizeMode;
-            return new ResizeMode(val);
+            return new ResizeMode(retObjectWindowResizeMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWindowResizeMode != null ? retObjectWindowResizeMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWindowResizeMode != null ? retObjectWindowResizeMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -638,10 +634,9 @@ public class WorkflowElementDialog extends system.windows.controls.ContentContro
         java.lang.Object retObjectWindowSizeToContent = null;
         try {
             retObjectWindowSizeToContent = classInstance.Get("WindowSizeToContent");
-            JCObject val = (JCObject)retObjectWindowSizeToContent;
-            return new SizeToContent(val);
+            return new SizeToContent(retObjectWindowSizeToContent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWindowSizeToContent != null ? retObjectWindowSizeToContent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWindowSizeToContent != null ? retObjectWindowSizeToContent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

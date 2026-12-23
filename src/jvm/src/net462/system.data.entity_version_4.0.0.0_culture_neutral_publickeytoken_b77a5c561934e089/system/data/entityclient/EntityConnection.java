@@ -260,10 +260,9 @@ public class EntityConnection extends system.data.common.DbConnection  {
         java.lang.Object retObjectCreateCommand = null;
         try {
             retObjectCreateCommand = classInstance.Invoke("CreateCommand");
-            JCObject objCreateCommand = (JCObject)retObjectCreateCommand;
-            return new EntityCommand(objCreateCommand);
+            return new EntityCommand(retObjectCreateCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateCommand != null ? retObjectCreateCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateCommand != null ? retObjectCreateCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -282,10 +281,9 @@ public class EntityConnection extends system.data.common.DbConnection  {
         java.lang.Object retObjectBeginTransaction = null;
         try {
             retObjectBeginTransaction = classInstance.Invoke("BeginTransaction");
-            JCObject objBeginTransaction = (JCObject)retObjectBeginTransaction;
-            return new EntityTransaction(objBeginTransaction);
+            return new EntityTransaction(retObjectBeginTransaction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginTransaction != null ? retObjectBeginTransaction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginTransaction != null ? retObjectBeginTransaction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -305,10 +303,9 @@ public class EntityConnection extends system.data.common.DbConnection  {
         java.lang.Object retObjectBeginTransaction = null;
         try {
             retObjectBeginTransaction = classInstance.Invoke("BeginTransaction", isolationLevel == null ? null : isolationLevel.getJCOInstance());
-            JCObject objBeginTransaction = (JCObject)retObjectBeginTransaction;
-            return new EntityTransaction(objBeginTransaction);
+            return new EntityTransaction(retObjectBeginTransaction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginTransaction != null ? retObjectBeginTransaction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginTransaction != null ? retObjectBeginTransaction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -342,10 +339,9 @@ public class EntityConnection extends system.data.common.DbConnection  {
         java.lang.Object retObjectGetMetadataWorkspace = null;
         try {
             retObjectGetMetadataWorkspace = classInstance.Invoke("GetMetadataWorkspace");
-            JCObject objGetMetadataWorkspace = (JCObject)retObjectGetMetadataWorkspace;
-            return new MetadataWorkspace(objGetMetadataWorkspace);
+            return new MetadataWorkspace(retObjectGetMetadataWorkspace);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMetadataWorkspace != null ? retObjectGetMetadataWorkspace.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMetadataWorkspace != null ? retObjectGetMetadataWorkspace.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -469,10 +465,9 @@ public class EntityConnection extends system.data.common.DbConnection  {
         java.lang.Object retObjectStoreConnection = null;
         try {
             retObjectStoreConnection = classInstance.Get("StoreConnection");
-            JCObject val = (JCObject)retObjectStoreConnection;
-            return new DbConnection(val);
+            return new DbConnection(retObjectStoreConnection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStoreConnection != null ? retObjectStoreConnection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStoreConnection != null ? retObjectStoreConnection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

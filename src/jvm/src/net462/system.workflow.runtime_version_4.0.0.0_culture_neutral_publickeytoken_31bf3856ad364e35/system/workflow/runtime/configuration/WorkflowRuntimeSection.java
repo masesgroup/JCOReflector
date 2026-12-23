@@ -454,10 +454,9 @@ public class WorkflowRuntimeSection extends system.configuration.ConfigurationSe
         java.lang.Object retObjectCommonParameters = null;
         try {
             retObjectCommonParameters = classInstance.Get("CommonParameters");
-            JCObject val = (JCObject)retObjectCommonParameters;
-            return new NameValueConfigurationCollection(val);
+            return new NameValueConfigurationCollection(retObjectCommonParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCommonParameters != null ? retObjectCommonParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCommonParameters != null ? retObjectCommonParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -566,10 +565,9 @@ public class WorkflowRuntimeSection extends system.configuration.ConfigurationSe
         java.lang.Object retObjectServices = null;
         try {
             retObjectServices = classInstance.Get("Services");
-            JCObject val = (JCObject)retObjectServices;
-            return new WorkflowRuntimeServiceElementCollection(val);
+            return new WorkflowRuntimeServiceElementCollection(retObjectServices);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServices != null ? retObjectServices.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServices != null ? retObjectServices.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

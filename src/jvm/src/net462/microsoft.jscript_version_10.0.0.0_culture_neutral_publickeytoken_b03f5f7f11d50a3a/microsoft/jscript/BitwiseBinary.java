@@ -199,10 +199,9 @@ public class BitwiseBinary extends microsoft.jscript.BinaryOp  {
         java.lang.Object retObjectEvaluateBitwiseBinary = null;
         try {
             retObjectEvaluateBitwiseBinary = classInstance.Invoke("EvaluateBitwiseBinary", v1 == null ? null : v1.getJCOInstance(), v2 == null ? null : v2.getJCOInstance());
-            JCObject objEvaluateBitwiseBinary = (JCObject)retObjectEvaluateBitwiseBinary;
-            return new NetObject(objEvaluateBitwiseBinary);
+            return new NetObject(retObjectEvaluateBitwiseBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEvaluateBitwiseBinary != null ? retObjectEvaluateBitwiseBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEvaluateBitwiseBinary != null ? retObjectEvaluateBitwiseBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

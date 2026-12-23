@@ -182,10 +182,9 @@ public class TlsContext extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateClient = null;
         try {
             retObjectCreateClient = classType.Invoke("CreateClient", options == null ? null : options.getJCOInstance());
-            JCObject objCreateClient = (JCObject)retObjectCreateClient;
-            return new TlsContext(objCreateClient);
+            return new TlsContext(retObjectCreateClient);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateClient != null ? retObjectCreateClient.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateClient != null ? retObjectCreateClient.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -218,10 +217,9 @@ public class TlsContext extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateServer = null;
         try {
             retObjectCreateServer = classType.Invoke("CreateServer", options == null ? null : options.getJCOInstance());
-            JCObject objCreateServer = (JCObject)retObjectCreateServer;
-            return new TlsContext(objCreateServer);
+            return new TlsContext(retObjectCreateServer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateServer != null ? retObjectCreateServer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateServer != null ? retObjectCreateServer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

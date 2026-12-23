@@ -266,10 +266,9 @@ public class SendSettings extends NetObject  {
         java.lang.Object retObjectProtectionLevel = null;
         try {
             retObjectProtectionLevel = classInstance.Get("ProtectionLevel");
-            JCObject val = (JCObject)retObjectProtectionLevel;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectProtectionLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProtectionLevel != null ? retObjectProtectionLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProtectionLevel != null ? retObjectProtectionLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -305,10 +304,9 @@ public class SendSettings extends NetObject  {
         java.lang.Object retObjectTokenImpersonationLevel = null;
         try {
             retObjectTokenImpersonationLevel = classInstance.Get("TokenImpersonationLevel");
-            JCObject val = (JCObject)retObjectTokenImpersonationLevel;
-            return new TokenImpersonationLevel(val);
+            return new TokenImpersonationLevel(retObjectTokenImpersonationLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTokenImpersonationLevel != null ? retObjectTokenImpersonationLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTokenImpersonationLevel != null ? retObjectTokenImpersonationLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -344,10 +342,9 @@ public class SendSettings extends NetObject  {
         java.lang.Object retObjectEndpoint = null;
         try {
             retObjectEndpoint = classInstance.Get("Endpoint");
-            JCObject val = (JCObject)retObjectEndpoint;
-            return new Endpoint(val);
+            return new Endpoint(retObjectEndpoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndpoint != null ? retObjectEndpoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndpoint != null ? retObjectEndpoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -459,10 +456,9 @@ public class SendSettings extends NetObject  {
         java.lang.Object retObjectEndpointAddress = null;
         try {
             retObjectEndpointAddress = classInstance.Get("EndpointAddress");
-            JCObject val = (JCObject)retObjectEndpointAddress;
-            return new Uri(val);
+            return new Uri(retObjectEndpointAddress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndpointAddress != null ? retObjectEndpointAddress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndpointAddress != null ? retObjectEndpointAddress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

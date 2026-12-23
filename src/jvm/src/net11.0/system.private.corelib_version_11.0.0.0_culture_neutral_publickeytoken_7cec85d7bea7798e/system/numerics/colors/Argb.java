@@ -176,10 +176,9 @@ public class Argb extends NetObject  {
         java.lang.Object retObjectCreateBigEndian = null;
         try {
             retObjectCreateBigEndian = classType.Invoke("CreateBigEndian", color == null ? null : color.getJCOInstance());
-            JCObject objCreateBigEndian = (JCObject)retObjectCreateBigEndian;
-            return new Argb_1(objCreateBigEndian);
+            return new Argb_1(retObjectCreateBigEndian);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBigEndian != null ? retObjectCreateBigEndian.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBigEndian != null ? retObjectCreateBigEndian.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -205,10 +204,9 @@ public class Argb extends NetObject  {
         java.lang.Object retObjectCreateLittleEndian = null;
         try {
             retObjectCreateLittleEndian = classType.Invoke("CreateLittleEndian", color == null ? null : color.getJCOInstance());
-            JCObject objCreateLittleEndian = (JCObject)retObjectCreateLittleEndian;
-            return new Argb_1(objCreateLittleEndian);
+            return new Argb_1(retObjectCreateLittleEndian);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateLittleEndian != null ? retObjectCreateLittleEndian.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateLittleEndian != null ? retObjectCreateLittleEndian.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -234,10 +232,9 @@ public class Argb extends NetObject  {
         java.lang.Object retObjectToUInt32BigEndian = null;
         try {
             retObjectToUInt32BigEndian = classType.Invoke("ToUInt32BigEndian", color == null ? null : color.getJCOInstance());
-            JCObject objToUInt32BigEndian = (JCObject)retObjectToUInt32BigEndian;
-            return new UInt32(objToUInt32BigEndian);
+            return new UInt32(retObjectToUInt32BigEndian);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt32BigEndian != null ? retObjectToUInt32BigEndian.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt32BigEndian != null ? retObjectToUInt32BigEndian.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -263,10 +260,9 @@ public class Argb extends NetObject  {
         java.lang.Object retObjectToUInt32LittleEndian = null;
         try {
             retObjectToUInt32LittleEndian = classType.Invoke("ToUInt32LittleEndian", color == null ? null : color.getJCOInstance());
-            JCObject objToUInt32LittleEndian = (JCObject)retObjectToUInt32LittleEndian;
-            return new UInt32(objToUInt32LittleEndian);
+            return new UInt32(retObjectToUInt32LittleEndian);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUInt32LittleEndian != null ? retObjectToUInt32LittleEndian.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUInt32LittleEndian != null ? retObjectToUInt32LittleEndian.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

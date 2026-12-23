@@ -536,10 +536,9 @@ public class DataGridColumn extends NetObject  {
         java.lang.Object retObjectFooterStyle = null;
         try {
             retObjectFooterStyle = classInstance.Get("FooterStyle");
-            JCObject val = (JCObject)retObjectFooterStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectFooterStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFooterStyle != null ? retObjectFooterStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFooterStyle != null ? retObjectFooterStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -559,10 +558,9 @@ public class DataGridColumn extends NetObject  {
         java.lang.Object retObjectHeaderStyle = null;
         try {
             retObjectHeaderStyle = classInstance.Get("HeaderStyle");
-            JCObject val = (JCObject)retObjectHeaderStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectHeaderStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaderStyle != null ? retObjectHeaderStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaderStyle != null ? retObjectHeaderStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -582,10 +580,9 @@ public class DataGridColumn extends NetObject  {
         java.lang.Object retObjectItemStyle = null;
         try {
             retObjectItemStyle = classInstance.Get("ItemStyle");
-            JCObject val = (JCObject)retObjectItemStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectItemStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItemStyle != null ? retObjectItemStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItemStyle != null ? retObjectItemStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

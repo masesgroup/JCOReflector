@@ -350,10 +350,9 @@ public class DsmlSoapHttpConnection extends system.directoryservices.protocols.D
         java.lang.Object retObjectSendRequest = null;
         try {
             retObjectSendRequest = classInstance.Invoke("SendRequest", request == null ? null : request.getJCOInstance());
-            JCObject objSendRequest = (JCObject)retObjectSendRequest;
-            return new DirectoryResponse(objSendRequest);
+            return new DirectoryResponse(retObjectSendRequest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendRequest != null ? retObjectSendRequest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendRequest != null ? retObjectSendRequest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -392,10 +391,9 @@ public class DsmlSoapHttpConnection extends system.directoryservices.protocols.D
         java.lang.Object retObjectEndSendRequest = null;
         try {
             retObjectEndSendRequest = classInstance.Invoke("EndSendRequest", asyncResult == null ? null : asyncResult.getJCOInstance());
-            JCObject objEndSendRequest = (JCObject)retObjectEndSendRequest;
-            return new DsmlResponseDocument(objEndSendRequest);
+            return new DsmlResponseDocument(retObjectEndSendRequest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndSendRequest != null ? retObjectEndSendRequest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndSendRequest != null ? retObjectEndSendRequest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -437,10 +435,9 @@ public class DsmlSoapHttpConnection extends system.directoryservices.protocols.D
         java.lang.Object retObjectSendRequest = null;
         try {
             retObjectSendRequest = classInstance.Invoke("SendRequest", request == null ? null : request.getJCOInstance());
-            JCObject objSendRequest = (JCObject)retObjectSendRequest;
-            return new DsmlResponseDocument(objSendRequest);
+            return new DsmlResponseDocument(retObjectSendRequest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendRequest != null ? retObjectSendRequest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendRequest != null ? retObjectSendRequest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -492,10 +489,9 @@ public class DsmlSoapHttpConnection extends system.directoryservices.protocols.D
         java.lang.Object retObjectBeginSendRequest = null;
         try {
             retObjectBeginSendRequest = classInstance.Invoke("BeginSendRequest", request == null ? null : request.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginSendRequest = (JCObject)retObjectBeginSendRequest;
-            return new IAsyncResultImplementation(objBeginSendRequest);
+            return new IAsyncResultImplementation(retObjectBeginSendRequest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginSendRequest != null ? retObjectBeginSendRequest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginSendRequest != null ? retObjectBeginSendRequest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -623,10 +619,9 @@ public class DsmlSoapHttpConnection extends system.directoryservices.protocols.D
         java.lang.Object retObjectAuthType = null;
         try {
             retObjectAuthType = classInstance.Get("AuthType");
-            JCObject val = (JCObject)retObjectAuthType;
-            return new AuthType(val);
+            return new AuthType(retObjectAuthType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthType != null ? retObjectAuthType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthType != null ? retObjectAuthType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -701,10 +701,9 @@ public class EnvelopedCms extends NetObject  {
         java.lang.Object retObjectUnprotectedAttributes = null;
         try {
             retObjectUnprotectedAttributes = classInstance.Get("UnprotectedAttributes");
-            JCObject val = (JCObject)retObjectUnprotectedAttributes;
-            return new CryptographicAttributeObjectCollection(val);
+            return new CryptographicAttributeObjectCollection(retObjectUnprotectedAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnprotectedAttributes != null ? retObjectUnprotectedAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnprotectedAttributes != null ? retObjectUnprotectedAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -723,10 +722,9 @@ public class EnvelopedCms extends NetObject  {
         java.lang.Object retObjectContentEncryptionAlgorithm = null;
         try {
             retObjectContentEncryptionAlgorithm = classInstance.Get("ContentEncryptionAlgorithm");
-            JCObject val = (JCObject)retObjectContentEncryptionAlgorithm;
-            return new AlgorithmIdentifier(val);
+            return new AlgorithmIdentifier(retObjectContentEncryptionAlgorithm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContentEncryptionAlgorithm != null ? retObjectContentEncryptionAlgorithm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContentEncryptionAlgorithm != null ? retObjectContentEncryptionAlgorithm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -745,10 +743,9 @@ public class EnvelopedCms extends NetObject  {
         java.lang.Object retObjectContentInfo = null;
         try {
             retObjectContentInfo = classInstance.Get("ContentInfo");
-            JCObject val = (JCObject)retObjectContentInfo;
-            return new ContentInfo(val);
+            return new ContentInfo(retObjectContentInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContentInfo != null ? retObjectContentInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContentInfo != null ? retObjectContentInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -784,10 +781,9 @@ public class EnvelopedCms extends NetObject  {
         java.lang.Object retObjectRecipientInfos = null;
         try {
             retObjectRecipientInfos = classInstance.Get("RecipientInfos");
-            JCObject val = (JCObject)retObjectRecipientInfos;
-            return new RecipientInfoCollection(val);
+            return new RecipientInfoCollection(retObjectRecipientInfos);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRecipientInfos != null ? retObjectRecipientInfos.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRecipientInfos != null ? retObjectRecipientInfos.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -806,10 +802,9 @@ public class EnvelopedCms extends NetObject  {
         java.lang.Object retObjectCertificates = null;
         try {
             retObjectCertificates = classInstance.Get("Certificates");
-            JCObject val = (JCObject)retObjectCertificates;
-            return new X509Certificate2Collection(val);
+            return new X509Certificate2Collection(retObjectCertificates);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCertificates != null ? retObjectCertificates.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCertificates != null ? retObjectCertificates.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -353,10 +353,9 @@ public class IColumnMappingCollectionImplementation extends IEnumerableImplement
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", sourceColumnName, dataSetColumnName);
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new IColumnMappingImplementation(objAdd);
+            return new IColumnMappingImplementation(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -376,10 +375,9 @@ public class IColumnMappingCollectionImplementation extends IEnumerableImplement
         java.lang.Object retObjectGetByDataSetColumn = null;
         try {
             retObjectGetByDataSetColumn = classInstance.Invoke("GetByDataSetColumn", dataSetColumnName);
-            JCObject objGetByDataSetColumn = (JCObject)retObjectGetByDataSetColumn;
-            return new IColumnMappingImplementation(objGetByDataSetColumn);
+            return new IColumnMappingImplementation(retObjectGetByDataSetColumn);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetByDataSetColumn != null ? retObjectGetByDataSetColumn.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetByDataSetColumn != null ? retObjectGetByDataSetColumn.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -615,10 +613,9 @@ public class IColumnMappingCollectionImplementation extends IEnumerableImplement
         java.lang.Object retObjectSyncRoot = null;
         try {
             retObjectSyncRoot = classInstance.Get("SyncRoot");
-            JCObject val = (JCObject)retObjectSyncRoot;
-            return new NetObject(val);
+            return new NetObject(retObjectSyncRoot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSyncRoot != null ? retObjectSyncRoot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSyncRoot != null ? retObjectSyncRoot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

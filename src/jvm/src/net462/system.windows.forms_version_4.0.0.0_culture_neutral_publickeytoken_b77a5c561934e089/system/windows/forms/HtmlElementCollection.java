@@ -184,10 +184,9 @@ public class HtmlElementCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectGetElementsByName = null;
         try {
             retObjectGetElementsByName = classInstance.Invoke("GetElementsByName", name);
-            JCObject objGetElementsByName = (JCObject)retObjectGetElementsByName;
-            return new HtmlElementCollection(objGetElementsByName);
+            return new HtmlElementCollection(retObjectGetElementsByName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetElementsByName != null ? retObjectGetElementsByName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetElementsByName != null ? retObjectGetElementsByName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

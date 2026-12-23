@@ -226,10 +226,9 @@ public class CodeDomComponentSerializationService extends system.componentmodel.
         java.lang.Object retObjectDeserialize = null;
         try {
             retObjectDeserialize = classInstance.Invoke("Deserialize", store == null ? null : store.getJCOInstance(), container == null ? null : container.getJCOInstance());
-            JCObject objDeserialize = (JCObject)retObjectDeserialize;
-            return new ICollectionImplementation(objDeserialize);
+            return new ICollectionImplementation(retObjectDeserialize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeserialize != null ? retObjectDeserialize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeserialize != null ? retObjectDeserialize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -265,10 +264,9 @@ public class CodeDomComponentSerializationService extends system.componentmodel.
         java.lang.Object retObjectDeserialize = null;
         try {
             retObjectDeserialize = classInstance.Invoke("Deserialize", store == null ? null : store.getJCOInstance());
-            JCObject objDeserialize = (JCObject)retObjectDeserialize;
-            return new ICollectionImplementation(objDeserialize);
+            return new ICollectionImplementation(retObjectDeserialize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeserialize != null ? retObjectDeserialize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeserialize != null ? retObjectDeserialize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -292,10 +290,9 @@ public class CodeDomComponentSerializationService extends system.componentmodel.
         java.lang.Object retObjectCreateStore = null;
         try {
             retObjectCreateStore = classInstance.Invoke("CreateStore");
-            JCObject objCreateStore = (JCObject)retObjectCreateStore;
-            return new SerializationStore(objCreateStore);
+            return new SerializationStore(retObjectCreateStore);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateStore != null ? retObjectCreateStore.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateStore != null ? retObjectCreateStore.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -324,10 +321,9 @@ public class CodeDomComponentSerializationService extends system.componentmodel.
         java.lang.Object retObjectLoadStore = null;
         try {
             retObjectLoadStore = classInstance.Invoke("LoadStore", stream == null ? null : stream.getJCOInstance());
-            JCObject objLoadStore = (JCObject)retObjectLoadStore;
-            return new SerializationStore(objLoadStore);
+            return new SerializationStore(retObjectLoadStore);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadStore != null ? retObjectLoadStore.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadStore != null ? retObjectLoadStore.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

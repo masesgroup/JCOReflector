@@ -242,10 +242,9 @@ public class CompoundAce extends system.security.accesscontrol.KnownAce  {
         java.lang.Object retObjectCompoundAceType = null;
         try {
             retObjectCompoundAceType = classInstance.Get("CompoundAceType");
-            JCObject val = (JCObject)retObjectCompoundAceType;
-            return new CompoundAceType(val);
+            return new CompoundAceType(retObjectCompoundAceType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompoundAceType != null ? retObjectCompoundAceType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompoundAceType != null ? retObjectCompoundAceType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

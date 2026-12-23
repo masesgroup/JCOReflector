@@ -247,10 +247,9 @@ public class HttpListenerTimeoutManager extends NetObject  {
         java.lang.Object retObjectDrainEntityBody = null;
         try {
             retObjectDrainEntityBody = classInstance.Get("DrainEntityBody");
-            JCObject val = (JCObject)retObjectDrainEntityBody;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectDrainEntityBody);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDrainEntityBody != null ? retObjectDrainEntityBody.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDrainEntityBody != null ? retObjectDrainEntityBody.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -295,10 +294,9 @@ public class HttpListenerTimeoutManager extends NetObject  {
         java.lang.Object retObjectEntityBody = null;
         try {
             retObjectEntityBody = classInstance.Get("EntityBody");
-            JCObject val = (JCObject)retObjectEntityBody;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectEntityBody);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEntityBody != null ? retObjectEntityBody.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEntityBody != null ? retObjectEntityBody.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -343,10 +341,9 @@ public class HttpListenerTimeoutManager extends NetObject  {
         java.lang.Object retObjectHeaderWait = null;
         try {
             retObjectHeaderWait = classInstance.Get("HeaderWait");
-            JCObject val = (JCObject)retObjectHeaderWait;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectHeaderWait);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaderWait != null ? retObjectHeaderWait.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaderWait != null ? retObjectHeaderWait.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -391,10 +388,9 @@ public class HttpListenerTimeoutManager extends NetObject  {
         java.lang.Object retObjectIdleConnection = null;
         try {
             retObjectIdleConnection = classInstance.Get("IdleConnection");
-            JCObject val = (JCObject)retObjectIdleConnection;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectIdleConnection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIdleConnection != null ? retObjectIdleConnection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIdleConnection != null ? retObjectIdleConnection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -439,10 +435,9 @@ public class HttpListenerTimeoutManager extends NetObject  {
         java.lang.Object retObjectRequestQueue = null;
         try {
             retObjectRequestQueue = classInstance.Get("RequestQueue");
-            JCObject val = (JCObject)retObjectRequestQueue;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectRequestQueue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRequestQueue != null ? retObjectRequestQueue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRequestQueue != null ? retObjectRequestQueue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

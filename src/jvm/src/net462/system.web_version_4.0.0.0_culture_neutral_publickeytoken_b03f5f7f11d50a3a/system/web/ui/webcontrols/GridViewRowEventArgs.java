@@ -192,10 +192,9 @@ public class GridViewRowEventArgs extends system.EventArgs  {
         java.lang.Object retObjectRow = null;
         try {
             retObjectRow = classInstance.Get("Row");
-            JCObject val = (JCObject)retObjectRow;
-            return new GridViewRow(val);
+            return new GridViewRow(retObjectRow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRow != null ? retObjectRow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRow != null ? retObjectRow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -191,10 +191,9 @@ public class FileIOPermissionAttribute extends system.security.permissions.CodeA
         java.lang.Object retObjectCreatePermission = null;
         try {
             retObjectCreatePermission = classInstance.Invoke("CreatePermission");
-            JCObject objCreatePermission = (JCObject)retObjectCreatePermission;
-            return new IPermissionImplementation(objCreatePermission);
+            return new IPermissionImplementation(retObjectCreatePermission);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreatePermission != null ? retObjectCreatePermission.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreatePermission != null ? retObjectCreatePermission.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -217,10 +216,9 @@ public class FileIOPermissionAttribute extends system.security.permissions.CodeA
         java.lang.Object retObjectAllFiles = null;
         try {
             retObjectAllFiles = classInstance.Get("AllFiles");
-            JCObject val = (JCObject)retObjectAllFiles;
-            return new FileIOPermissionAccess(val);
+            return new FileIOPermissionAccess(retObjectAllFiles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAllFiles != null ? retObjectAllFiles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAllFiles != null ? retObjectAllFiles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -256,10 +254,9 @@ public class FileIOPermissionAttribute extends system.security.permissions.CodeA
         java.lang.Object retObjectAllLocalFiles = null;
         try {
             retObjectAllLocalFiles = classInstance.Get("AllLocalFiles");
-            JCObject val = (JCObject)retObjectAllLocalFiles;
-            return new FileIOPermissionAccess(val);
+            return new FileIOPermissionAccess(retObjectAllLocalFiles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAllLocalFiles != null ? retObjectAllLocalFiles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAllLocalFiles != null ? retObjectAllLocalFiles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

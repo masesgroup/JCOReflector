@@ -178,10 +178,9 @@ public class TrackingWorkflowChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectChanges = null;
         try {
             retObjectChanges = classInstance.Get("Changes");
-            JCObject val = (JCObject)retObjectChanges;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectChanges);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChanges != null ? retObjectChanges.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChanges != null ? retObjectChanges.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -200,10 +199,9 @@ public class TrackingWorkflowChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectDefinition = null;
         try {
             retObjectDefinition = classInstance.Get("Definition");
-            JCObject val = (JCObject)retObjectDefinition;
-            return new Activity(val);
+            return new Activity(retObjectDefinition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefinition != null ? retObjectDefinition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefinition != null ? retObjectDefinition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -226,10 +226,9 @@ public class BinaryClientFormatterSinkProvider extends NetObject  {
         java.lang.Object retObjectCreateSink = null;
         try {
             retObjectCreateSink = classInstance.Invoke("CreateSink", channel == null ? null : channel.getJCOInstance(), url, remoteChannelData == null ? null : remoteChannelData.getJCOInstance());
-            JCObject objCreateSink = (JCObject)retObjectCreateSink;
-            return new IClientChannelSinkImplementation(objCreateSink);
+            return new IClientChannelSinkImplementation(retObjectCreateSink);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSink != null ? retObjectCreateSink.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSink != null ? retObjectCreateSink.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -252,10 +251,9 @@ public class BinaryClientFormatterSinkProvider extends NetObject  {
         java.lang.Object retObjectNext = null;
         try {
             retObjectNext = classInstance.Get("Next");
-            JCObject val = (JCObject)retObjectNext;
-            return new IClientChannelSinkProviderImplementation(val);
+            return new IClientChannelSinkProviderImplementation(retObjectNext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNext != null ? retObjectNext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNext != null ? retObjectNext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

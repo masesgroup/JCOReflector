@@ -231,10 +231,9 @@ public class DataGridColumnReorderingEventArgs extends system.windows.controls.D
         java.lang.Object retObjectDragIndicator = null;
         try {
             retObjectDragIndicator = classInstance.Get("DragIndicator");
-            JCObject val = (JCObject)retObjectDragIndicator;
-            return new Control(val);
+            return new Control(retObjectDragIndicator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDragIndicator != null ? retObjectDragIndicator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDragIndicator != null ? retObjectDragIndicator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -270,10 +269,9 @@ public class DataGridColumnReorderingEventArgs extends system.windows.controls.D
         java.lang.Object retObjectDropLocationIndicator = null;
         try {
             retObjectDropLocationIndicator = classInstance.Get("DropLocationIndicator");
-            JCObject val = (JCObject)retObjectDropLocationIndicator;
-            return new Control(val);
+            return new Control(retObjectDropLocationIndicator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDropLocationIndicator != null ? retObjectDropLocationIndicator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDropLocationIndicator != null ? retObjectDropLocationIndicator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

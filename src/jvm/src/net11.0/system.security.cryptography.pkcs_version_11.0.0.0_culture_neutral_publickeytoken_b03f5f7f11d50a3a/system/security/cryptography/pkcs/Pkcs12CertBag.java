@@ -217,10 +217,9 @@ public class Pkcs12CertBag extends system.security.cryptography.pkcs.Pkcs12SafeB
         java.lang.Object retObjectGetCertificateType = null;
         try {
             retObjectGetCertificateType = classInstance.Invoke("GetCertificateType");
-            JCObject objGetCertificateType = (JCObject)retObjectGetCertificateType;
-            return new Oid(objGetCertificateType);
+            return new Oid(retObjectGetCertificateType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCertificateType != null ? retObjectGetCertificateType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCertificateType != null ? retObjectGetCertificateType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -254,10 +253,9 @@ public class Pkcs12CertBag extends system.security.cryptography.pkcs.Pkcs12SafeB
         java.lang.Object retObjectGetCertificate = null;
         try {
             retObjectGetCertificate = classInstance.Invoke("GetCertificate");
-            JCObject objGetCertificate = (JCObject)retObjectGetCertificate;
-            return new X509Certificate2(objGetCertificate);
+            return new X509Certificate2(retObjectGetCertificate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCertificate != null ? retObjectGetCertificate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCertificate != null ? retObjectGetCertificate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -301,10 +299,9 @@ public class Pkcs12CertBag extends system.security.cryptography.pkcs.Pkcs12SafeB
         java.lang.Object retObjectEncodedCertificate = null;
         try {
             retObjectEncodedCertificate = classInstance.Get("EncodedCertificate");
-            JCObject val = (JCObject)retObjectEncodedCertificate;
-            return new ReadOnlyMemory_1(val);
+            return new ReadOnlyMemory_1(retObjectEncodedCertificate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEncodedCertificate != null ? retObjectEncodedCertificate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncodedCertificate != null ? retObjectEncodedCertificate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

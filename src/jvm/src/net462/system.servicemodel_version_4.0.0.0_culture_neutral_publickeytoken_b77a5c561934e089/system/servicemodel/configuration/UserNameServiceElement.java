@@ -491,10 +491,9 @@ public class UserNameServiceElement extends system.configuration.ConfigurationEl
         java.lang.Object retObjectUserNamePasswordValidationMode = null;
         try {
             retObjectUserNamePasswordValidationMode = classInstance.Get("UserNamePasswordValidationMode");
-            JCObject val = (JCObject)retObjectUserNamePasswordValidationMode;
-            return new UserNamePasswordValidationMode(val);
+            return new UserNamePasswordValidationMode(retObjectUserNamePasswordValidationMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUserNamePasswordValidationMode != null ? retObjectUserNamePasswordValidationMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUserNamePasswordValidationMode != null ? retObjectUserNamePasswordValidationMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -711,10 +710,9 @@ public class UserNameServiceElement extends system.configuration.ConfigurationEl
         java.lang.Object retObjectCachedLogonTokenLifetime = null;
         try {
             retObjectCachedLogonTokenLifetime = classInstance.Get("CachedLogonTokenLifetime");
-            JCObject val = (JCObject)retObjectCachedLogonTokenLifetime;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectCachedLogonTokenLifetime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCachedLogonTokenLifetime != null ? retObjectCachedLogonTokenLifetime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCachedLogonTokenLifetime != null ? retObjectCachedLogonTokenLifetime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

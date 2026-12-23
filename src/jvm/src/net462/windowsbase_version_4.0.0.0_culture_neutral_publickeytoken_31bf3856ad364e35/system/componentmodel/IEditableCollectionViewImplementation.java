@@ -157,10 +157,9 @@ public class IEditableCollectionViewImplementation extends NetObject implements 
         java.lang.Object retObjectAddNew = null;
         try {
             retObjectAddNew = classInstance.Invoke("AddNew");
-            JCObject objAddNew = (JCObject)retObjectAddNew;
-            return new NetObject(objAddNew);
+            return new NetObject(retObjectAddNew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddNew != null ? retObjectAddNew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddNew != null ? retObjectAddNew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -403,10 +402,9 @@ public class IEditableCollectionViewImplementation extends NetObject implements 
         java.lang.Object retObjectNewItemPlaceholderPosition = null;
         try {
             retObjectNewItemPlaceholderPosition = classInstance.Get("NewItemPlaceholderPosition");
-            JCObject val = (JCObject)retObjectNewItemPlaceholderPosition;
-            return new NewItemPlaceholderPosition(val);
+            return new NewItemPlaceholderPosition(retObjectNewItemPlaceholderPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewItemPlaceholderPosition != null ? retObjectNewItemPlaceholderPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewItemPlaceholderPosition != null ? retObjectNewItemPlaceholderPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -442,10 +440,9 @@ public class IEditableCollectionViewImplementation extends NetObject implements 
         java.lang.Object retObjectCurrentAddItem = null;
         try {
             retObjectCurrentAddItem = classInstance.Get("CurrentAddItem");
-            JCObject val = (JCObject)retObjectCurrentAddItem;
-            return new NetObject(val);
+            return new NetObject(retObjectCurrentAddItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentAddItem != null ? retObjectCurrentAddItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentAddItem != null ? retObjectCurrentAddItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -464,10 +461,9 @@ public class IEditableCollectionViewImplementation extends NetObject implements 
         java.lang.Object retObjectCurrentEditItem = null;
         try {
             retObjectCurrentEditItem = classInstance.Get("CurrentEditItem");
-            JCObject val = (JCObject)retObjectCurrentEditItem;
-            return new NetObject(val);
+            return new NetObject(retObjectCurrentEditItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentEditItem != null ? retObjectCurrentEditItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentEditItem != null ? retObjectCurrentEditItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

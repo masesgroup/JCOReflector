@@ -219,10 +219,9 @@ public class TextSource extends NetObject  {
         java.lang.Object retObjectGetTextRun = null;
         try {
             retObjectGetTextRun = classInstance.Invoke("GetTextRun", textSourceCharacterIndex);
-            JCObject objGetTextRun = (JCObject)retObjectGetTextRun;
-            return new TextRun(objGetTextRun);
+            return new TextRun(retObjectGetTextRun);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTextRun != null ? retObjectGetTextRun.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTextRun != null ? retObjectGetTextRun.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -242,10 +241,9 @@ public class TextSource extends NetObject  {
         java.lang.Object retObjectGetPrecedingText = null;
         try {
             retObjectGetPrecedingText = classInstance.Invoke("GetPrecedingText", textSourceCharacterIndexLimit);
-            JCObject objGetPrecedingText = (JCObject)retObjectGetPrecedingText;
-            return new TextSpan_1(objGetPrecedingText);
+            return new TextSpan_1(retObjectGetPrecedingText);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPrecedingText != null ? retObjectGetPrecedingText.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPrecedingText != null ? retObjectGetPrecedingText.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

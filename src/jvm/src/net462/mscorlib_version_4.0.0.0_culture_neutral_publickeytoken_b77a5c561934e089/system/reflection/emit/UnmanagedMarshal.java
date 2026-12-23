@@ -173,10 +173,9 @@ public class UnmanagedMarshal extends NetObject  {
         java.lang.Object retObjectDefineByValArray = null;
         try {
             retObjectDefineByValArray = classType.Invoke("DefineByValArray", elemCount);
-            JCObject objDefineByValArray = (JCObject)retObjectDefineByValArray;
-            return new UnmanagedMarshal(objDefineByValArray);
+            return new UnmanagedMarshal(retObjectDefineByValArray);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineByValArray != null ? retObjectDefineByValArray.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineByValArray != null ? retObjectDefineByValArray.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -196,10 +195,9 @@ public class UnmanagedMarshal extends NetObject  {
         java.lang.Object retObjectDefineByValTStr = null;
         try {
             retObjectDefineByValTStr = classType.Invoke("DefineByValTStr", elemCount);
-            JCObject objDefineByValTStr = (JCObject)retObjectDefineByValTStr;
-            return new UnmanagedMarshal(objDefineByValTStr);
+            return new UnmanagedMarshal(retObjectDefineByValTStr);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineByValTStr != null ? retObjectDefineByValTStr.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineByValTStr != null ? retObjectDefineByValTStr.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -219,10 +217,9 @@ public class UnmanagedMarshal extends NetObject  {
         java.lang.Object retObjectDefineLPArray = null;
         try {
             retObjectDefineLPArray = classType.Invoke("DefineLPArray", elemType == null ? null : elemType.getJCOInstance());
-            JCObject objDefineLPArray = (JCObject)retObjectDefineLPArray;
-            return new UnmanagedMarshal(objDefineLPArray);
+            return new UnmanagedMarshal(retObjectDefineLPArray);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineLPArray != null ? retObjectDefineLPArray.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineLPArray != null ? retObjectDefineLPArray.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -242,10 +239,9 @@ public class UnmanagedMarshal extends NetObject  {
         java.lang.Object retObjectDefineSafeArray = null;
         try {
             retObjectDefineSafeArray = classType.Invoke("DefineSafeArray", elemType == null ? null : elemType.getJCOInstance());
-            JCObject objDefineSafeArray = (JCObject)retObjectDefineSafeArray;
-            return new UnmanagedMarshal(objDefineSafeArray);
+            return new UnmanagedMarshal(retObjectDefineSafeArray);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineSafeArray != null ? retObjectDefineSafeArray.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineSafeArray != null ? retObjectDefineSafeArray.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -266,10 +262,9 @@ public class UnmanagedMarshal extends NetObject  {
         java.lang.Object retObjectDefineUnmanagedMarshal = null;
         try {
             retObjectDefineUnmanagedMarshal = classType.Invoke("DefineUnmanagedMarshal", unmanagedType == null ? null : unmanagedType.getJCOInstance());
-            JCObject objDefineUnmanagedMarshal = (JCObject)retObjectDefineUnmanagedMarshal;
-            return new UnmanagedMarshal(objDefineUnmanagedMarshal);
+            return new UnmanagedMarshal(retObjectDefineUnmanagedMarshal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefineUnmanagedMarshal != null ? retObjectDefineUnmanagedMarshal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefineUnmanagedMarshal != null ? retObjectDefineUnmanagedMarshal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -341,10 +336,9 @@ public class UnmanagedMarshal extends NetObject  {
         java.lang.Object retObjectIIDGuid = null;
         try {
             retObjectIIDGuid = classInstance.Get("IIDGuid");
-            JCObject val = (JCObject)retObjectIIDGuid;
-            return new Guid(val);
+            return new Guid(retObjectIIDGuid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIIDGuid != null ? retObjectIIDGuid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIIDGuid != null ? retObjectIIDGuid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -364,10 +358,9 @@ public class UnmanagedMarshal extends NetObject  {
         java.lang.Object retObjectBaseType = null;
         try {
             retObjectBaseType = classInstance.Get("BaseType");
-            JCObject val = (JCObject)retObjectBaseType;
-            return new UnmanagedType(val);
+            return new UnmanagedType(retObjectBaseType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBaseType != null ? retObjectBaseType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBaseType != null ? retObjectBaseType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -386,10 +379,9 @@ public class UnmanagedMarshal extends NetObject  {
         java.lang.Object retObjectGetUnmanagedType = null;
         try {
             retObjectGetUnmanagedType = classInstance.Get("GetUnmanagedType");
-            JCObject val = (JCObject)retObjectGetUnmanagedType;
-            return new UnmanagedType(val);
+            return new UnmanagedType(retObjectGetUnmanagedType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUnmanagedType != null ? retObjectGetUnmanagedType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUnmanagedType != null ? retObjectGetUnmanagedType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

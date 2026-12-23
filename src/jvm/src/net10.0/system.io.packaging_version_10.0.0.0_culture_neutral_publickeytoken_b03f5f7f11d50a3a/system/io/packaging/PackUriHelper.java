@@ -342,10 +342,9 @@ public class PackUriHelper extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", packageUri == null ? null : packageUri.getJCOInstance(), partUri == null ? null : partUri.getJCOInstance(), fragment);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new Uri(objCreate);
+            return new Uri(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -377,10 +376,9 @@ public class PackUriHelper extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", packageUri == null ? null : packageUri.getJCOInstance(), partUri == null ? null : partUri.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new Uri(objCreate);
+            return new Uri(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -411,10 +409,9 @@ public class PackUriHelper extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", packageUri == null ? null : packageUri.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new Uri(objCreate);
+            return new Uri(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -447,10 +444,9 @@ public class PackUriHelper extends NetObject  {
         java.lang.Object retObjectCreatePartUri = null;
         try {
             retObjectCreatePartUri = classType.Invoke("CreatePartUri", partUri == null ? null : partUri.getJCOInstance());
-            JCObject objCreatePartUri = (JCObject)retObjectCreatePartUri;
-            return new Uri(objCreatePartUri);
+            return new Uri(retObjectCreatePartUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreatePartUri != null ? retObjectCreatePartUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreatePartUri != null ? retObjectCreatePartUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -484,10 +480,9 @@ public class PackUriHelper extends NetObject  {
         java.lang.Object retObjectGetNormalizedPartUri = null;
         try {
             retObjectGetNormalizedPartUri = classType.Invoke("GetNormalizedPartUri", partUri == null ? null : partUri.getJCOInstance());
-            JCObject objGetNormalizedPartUri = (JCObject)retObjectGetNormalizedPartUri;
-            return new Uri(objGetNormalizedPartUri);
+            return new Uri(retObjectGetNormalizedPartUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNormalizedPartUri != null ? retObjectGetNormalizedPartUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNormalizedPartUri != null ? retObjectGetNormalizedPartUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -517,10 +512,9 @@ public class PackUriHelper extends NetObject  {
         java.lang.Object retObjectGetPackageUri = null;
         try {
             retObjectGetPackageUri = classType.Invoke("GetPackageUri", packUri == null ? null : packUri.getJCOInstance());
-            JCObject objGetPackageUri = (JCObject)retObjectGetPackageUri;
-            return new Uri(objGetPackageUri);
+            return new Uri(retObjectGetPackageUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPackageUri != null ? retObjectGetPackageUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPackageUri != null ? retObjectGetPackageUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -550,10 +544,9 @@ public class PackUriHelper extends NetObject  {
         java.lang.Object retObjectGetPartUri = null;
         try {
             retObjectGetPartUri = classType.Invoke("GetPartUri", packUri == null ? null : packUri.getJCOInstance());
-            JCObject objGetPartUri = (JCObject)retObjectGetPartUri;
-            return new Uri(objGetPartUri);
+            return new Uri(retObjectGetPartUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPartUri != null ? retObjectGetPartUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPartUri != null ? retObjectGetPartUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -589,10 +582,9 @@ public class PackUriHelper extends NetObject  {
         java.lang.Object retObjectGetRelationshipPartUri = null;
         try {
             retObjectGetRelationshipPartUri = classType.Invoke("GetRelationshipPartUri", partUri == null ? null : partUri.getJCOInstance());
-            JCObject objGetRelationshipPartUri = (JCObject)retObjectGetRelationshipPartUri;
-            return new Uri(objGetRelationshipPartUri);
+            return new Uri(retObjectGetRelationshipPartUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRelationshipPartUri != null ? retObjectGetRelationshipPartUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRelationshipPartUri != null ? retObjectGetRelationshipPartUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -627,10 +619,9 @@ public class PackUriHelper extends NetObject  {
         java.lang.Object retObjectGetRelativeUri = null;
         try {
             retObjectGetRelativeUri = classType.Invoke("GetRelativeUri", sourcePartUri == null ? null : sourcePartUri.getJCOInstance(), targetPartUri == null ? null : targetPartUri.getJCOInstance());
-            JCObject objGetRelativeUri = (JCObject)retObjectGetRelativeUri;
-            return new Uri(objGetRelativeUri);
+            return new Uri(retObjectGetRelativeUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRelativeUri != null ? retObjectGetRelativeUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRelativeUri != null ? retObjectGetRelativeUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -664,10 +655,9 @@ public class PackUriHelper extends NetObject  {
         java.lang.Object retObjectGetSourcePartUriFromRelationshipPartUri = null;
         try {
             retObjectGetSourcePartUriFromRelationshipPartUri = classType.Invoke("GetSourcePartUriFromRelationshipPartUri", relationshipPartUri == null ? null : relationshipPartUri.getJCOInstance());
-            JCObject objGetSourcePartUriFromRelationshipPartUri = (JCObject)retObjectGetSourcePartUriFromRelationshipPartUri;
-            return new Uri(objGetSourcePartUriFromRelationshipPartUri);
+            return new Uri(retObjectGetSourcePartUriFromRelationshipPartUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSourcePartUriFromRelationshipPartUri != null ? retObjectGetSourcePartUriFromRelationshipPartUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSourcePartUriFromRelationshipPartUri != null ? retObjectGetSourcePartUriFromRelationshipPartUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -703,10 +693,9 @@ public class PackUriHelper extends NetObject  {
         java.lang.Object retObjectResolvePartUri = null;
         try {
             retObjectResolvePartUri = classType.Invoke("ResolvePartUri", sourcePartUri == null ? null : sourcePartUri.getJCOInstance(), targetUri == null ? null : targetUri.getJCOInstance());
-            JCObject objResolvePartUri = (JCObject)retObjectResolvePartUri;
-            return new Uri(objResolvePartUri);
+            return new Uri(retObjectResolvePartUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolvePartUri != null ? retObjectResolvePartUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolvePartUri != null ? retObjectResolvePartUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

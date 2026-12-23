@@ -178,10 +178,9 @@ public class TextFormatter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectFormatMinMaxParagraphWidth = null;
         try {
             retObjectFormatMinMaxParagraphWidth = classInstance.Invoke("FormatMinMaxParagraphWidth", textSource == null ? null : textSource.getJCOInstance(), firstCharIndex, paragraphProperties == null ? null : paragraphProperties.getJCOInstance());
-            JCObject objFormatMinMaxParagraphWidth = (JCObject)retObjectFormatMinMaxParagraphWidth;
-            return new MinMaxParagraphWidth(objFormatMinMaxParagraphWidth);
+            return new MinMaxParagraphWidth(retObjectFormatMinMaxParagraphWidth);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFormatMinMaxParagraphWidth != null ? retObjectFormatMinMaxParagraphWidth.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFormatMinMaxParagraphWidth != null ? retObjectFormatMinMaxParagraphWidth.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -204,10 +203,9 @@ public class TextFormatter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectFormatMinMaxParagraphWidth = null;
         try {
             retObjectFormatMinMaxParagraphWidth = classInstance.Invoke("FormatMinMaxParagraphWidth", textSource == null ? null : textSource.getJCOInstance(), firstCharIndex, paragraphProperties == null ? null : paragraphProperties.getJCOInstance(), textRunCache == null ? null : textRunCache.getJCOInstance());
-            JCObject objFormatMinMaxParagraphWidth = (JCObject)retObjectFormatMinMaxParagraphWidth;
-            return new MinMaxParagraphWidth(objFormatMinMaxParagraphWidth);
+            return new MinMaxParagraphWidth(retObjectFormatMinMaxParagraphWidth);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFormatMinMaxParagraphWidth != null ? retObjectFormatMinMaxParagraphWidth.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFormatMinMaxParagraphWidth != null ? retObjectFormatMinMaxParagraphWidth.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -232,10 +230,9 @@ public class TextFormatter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create");
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new TextFormatter(objCreate);
+            return new TextFormatter(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -270,10 +267,9 @@ public class TextFormatter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", textFormattingMode == null ? null : textFormattingMode.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new TextFormatter(objCreate);
+            return new TextFormatter(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -297,10 +293,9 @@ public class TextFormatter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectFormatLine = null;
         try {
             retObjectFormatLine = classInstance.Invoke("FormatLine", textSource == null ? null : textSource.getJCOInstance(), firstCharIndex, paragraphWidth, paragraphProperties == null ? null : paragraphProperties.getJCOInstance(), previousLineBreak == null ? null : previousLineBreak.getJCOInstance());
-            JCObject objFormatLine = (JCObject)retObjectFormatLine;
-            return new TextLine(objFormatLine);
+            return new TextLine(retObjectFormatLine);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFormatLine != null ? retObjectFormatLine.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFormatLine != null ? retObjectFormatLine.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -325,10 +320,9 @@ public class TextFormatter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectFormatLine = null;
         try {
             retObjectFormatLine = classInstance.Invoke("FormatLine", textSource == null ? null : textSource.getJCOInstance(), firstCharIndex, paragraphWidth, paragraphProperties == null ? null : paragraphProperties.getJCOInstance(), previousLineBreak == null ? null : previousLineBreak.getJCOInstance(), textRunCache == null ? null : textRunCache.getJCOInstance());
-            JCObject objFormatLine = (JCObject)retObjectFormatLine;
-            return new TextLine(objFormatLine);
+            return new TextLine(retObjectFormatLine);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFormatLine != null ? retObjectFormatLine.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFormatLine != null ? retObjectFormatLine.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -290,10 +290,9 @@ public class DataGridTextColumn extends system.windows.controls.DataGridBoundCol
         java.lang.Object retObjectFontStyle = null;
         try {
             retObjectFontStyle = classInstance.Get("FontStyle");
-            JCObject val = (JCObject)retObjectFontStyle;
-            return new FontStyle(val);
+            return new FontStyle(retObjectFontStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFontStyle != null ? retObjectFontStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFontStyle != null ? retObjectFontStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -346,10 +345,9 @@ public class DataGridTextColumn extends system.windows.controls.DataGridBoundCol
         java.lang.Object retObjectFontWeight = null;
         try {
             retObjectFontWeight = classInstance.Get("FontWeight");
-            JCObject val = (JCObject)retObjectFontWeight;
-            return new FontWeight(val);
+            return new FontWeight(retObjectFontWeight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFontWeight != null ? retObjectFontWeight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFontWeight != null ? retObjectFontWeight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -402,10 +400,9 @@ public class DataGridTextColumn extends system.windows.controls.DataGridBoundCol
         java.lang.Object retObjectForeground = null;
         try {
             retObjectForeground = classInstance.Get("Foreground");
-            JCObject val = (JCObject)retObjectForeground;
-            return new Brush(val);
+            return new Brush(retObjectForeground);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForeground != null ? retObjectForeground.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForeground != null ? retObjectForeground.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -458,10 +455,9 @@ public class DataGridTextColumn extends system.windows.controls.DataGridBoundCol
         java.lang.Object retObjectFontFamily = null;
         try {
             retObjectFontFamily = classInstance.Get("FontFamily");
-            JCObject val = (JCObject)retObjectFontFamily;
-            return new FontFamily(val);
+            return new FontFamily(retObjectFontFamily);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFontFamily != null ? retObjectFontFamily.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFontFamily != null ? retObjectFontFamily.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -520,10 +516,9 @@ public class DataGridTextColumn extends system.windows.controls.DataGridBoundCol
         java.lang.Object retObjectDefaultEditingElementStyle = null;
         try {
             retObjectDefaultEditingElementStyle = classType.Get("DefaultEditingElementStyle");
-            JCObject val = (JCObject)retObjectDefaultEditingElementStyle;
-            return new Style(val);
+            return new Style(retObjectDefaultEditingElementStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultEditingElementStyle != null ? retObjectDefaultEditingElementStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultEditingElementStyle != null ? retObjectDefaultEditingElementStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -556,10 +551,9 @@ public class DataGridTextColumn extends system.windows.controls.DataGridBoundCol
         java.lang.Object retObjectDefaultElementStyle = null;
         try {
             retObjectDefaultElementStyle = classType.Get("DefaultElementStyle");
-            JCObject val = (JCObject)retObjectDefaultElementStyle;
-            return new Style(val);
+            return new Style(retObjectDefaultElementStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultElementStyle != null ? retObjectDefaultElementStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultElementStyle != null ? retObjectDefaultElementStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

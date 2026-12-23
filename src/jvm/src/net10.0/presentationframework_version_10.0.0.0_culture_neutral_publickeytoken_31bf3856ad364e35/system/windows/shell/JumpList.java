@@ -238,10 +238,9 @@ public class JumpList extends NetObject  {
         java.lang.Object retObjectGetJumpList = null;
         try {
             retObjectGetJumpList = classType.Invoke("GetJumpList", application == null ? null : application.getJCOInstance());
-            JCObject objGetJumpList = (JCObject)retObjectGetJumpList;
-            return new JumpList(objGetJumpList);
+            return new JumpList(retObjectGetJumpList);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetJumpList != null ? retObjectGetJumpList.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetJumpList != null ? retObjectGetJumpList.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -552,10 +551,9 @@ public class JumpList extends NetObject  {
         java.lang.Object retObjectJumpItems = null;
         try {
             retObjectJumpItems = classInstance.Get("JumpItems");
-            JCObject val = (JCObject)retObjectJumpItems;
-            return new List_1(val);
+            return new List_1(retObjectJumpItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectJumpItems != null ? retObjectJumpItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectJumpItems != null ? retObjectJumpItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

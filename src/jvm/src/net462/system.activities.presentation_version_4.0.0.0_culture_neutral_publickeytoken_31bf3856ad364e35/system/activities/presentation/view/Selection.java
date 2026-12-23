@@ -318,10 +318,9 @@ public class Selection extends system.activities.presentation.ContextItem  {
         java.lang.Object retObjectSelect = null;
         try {
             retObjectSelect = classType.Invoke("Select", context == null ? null : context.getJCOInstance(), itemToSelect == null ? null : itemToSelect.getJCOInstance());
-            JCObject objSelect = (JCObject)retObjectSelect;
-            return new Selection(objSelect);
+            return new Selection(retObjectSelect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelect != null ? retObjectSelect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelect != null ? retObjectSelect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -349,10 +348,9 @@ public class Selection extends system.activities.presentation.ContextItem  {
         java.lang.Object retObjectSelectOnly = null;
         try {
             retObjectSelectOnly = classType.Invoke("SelectOnly", context == null ? null : context.getJCOInstance(), itemToSelect == null ? null : itemToSelect.getJCOInstance());
-            JCObject objSelectOnly = (JCObject)retObjectSelectOnly;
-            return new Selection(objSelectOnly);
+            return new Selection(retObjectSelectOnly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectOnly != null ? retObjectSelectOnly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectOnly != null ? retObjectSelectOnly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -380,10 +378,9 @@ public class Selection extends system.activities.presentation.ContextItem  {
         java.lang.Object retObjectToggle = null;
         try {
             retObjectToggle = classType.Invoke("Toggle", context == null ? null : context.getJCOInstance(), itemToToggle == null ? null : itemToToggle.getJCOInstance());
-            JCObject objToggle = (JCObject)retObjectToggle;
-            return new Selection(objToggle);
+            return new Selection(retObjectToggle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToggle != null ? retObjectToggle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToggle != null ? retObjectToggle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -411,10 +408,9 @@ public class Selection extends system.activities.presentation.ContextItem  {
         java.lang.Object retObjectUnion = null;
         try {
             retObjectUnion = classType.Invoke("Union", context == null ? null : context.getJCOInstance(), itemToAdd == null ? null : itemToAdd.getJCOInstance());
-            JCObject objUnion = (JCObject)retObjectUnion;
-            return new Selection(objUnion);
+            return new Selection(retObjectUnion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnion != null ? retObjectUnion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnion != null ? retObjectUnion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -534,10 +530,9 @@ public class Selection extends system.activities.presentation.ContextItem  {
         java.lang.Object retObjectPrimarySelection = null;
         try {
             retObjectPrimarySelection = classInstance.Get("PrimarySelection");
-            JCObject val = (JCObject)retObjectPrimarySelection;
-            return new ModelItem(val);
+            return new ModelItem(retObjectPrimarySelection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrimarySelection != null ? retObjectPrimarySelection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrimarySelection != null ? retObjectPrimarySelection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -556,10 +551,9 @@ public class Selection extends system.activities.presentation.ContextItem  {
         java.lang.Object retObjectSelectedObjects = null;
         try {
             retObjectSelectedObjects = classInstance.Get("SelectedObjects");
-            JCObject val = (JCObject)retObjectSelectedObjects;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectSelectedObjects);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectedObjects != null ? retObjectSelectedObjects.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectedObjects != null ? retObjectSelectedObjects.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

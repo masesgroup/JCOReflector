@@ -197,10 +197,9 @@ public class XmlXapResolver extends system.xml.XmlResolver  {
         java.lang.Object retObjectGetEntity = null;
         try {
             retObjectGetEntity = classInstance.Invoke("GetEntity", absoluteUri == null ? null : absoluteUri.getJCOInstance(), role, ofObjectToReturn == null ? null : ofObjectToReturn.getJCOInstance());
-            JCObject objGetEntity = (JCObject)retObjectGetEntity;
-            return new NetObject(objGetEntity);
+            return new NetObject(retObjectGetEntity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEntity != null ? retObjectGetEntity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEntity != null ? retObjectGetEntity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

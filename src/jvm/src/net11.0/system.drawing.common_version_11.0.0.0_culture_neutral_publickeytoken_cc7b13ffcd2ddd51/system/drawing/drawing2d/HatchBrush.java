@@ -239,10 +239,9 @@ public class HatchBrush extends system.drawing.Brush  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -275,10 +274,9 @@ public class HatchBrush extends system.drawing.Brush  {
         java.lang.Object retObjectBackgroundColor = null;
         try {
             retObjectBackgroundColor = classInstance.Get("BackgroundColor");
-            JCObject val = (JCObject)retObjectBackgroundColor;
-            return new Color(val);
+            return new Color(retObjectBackgroundColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBackgroundColor != null ? retObjectBackgroundColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBackgroundColor != null ? retObjectBackgroundColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -307,10 +305,9 @@ public class HatchBrush extends system.drawing.Brush  {
         java.lang.Object retObjectForegroundColor = null;
         try {
             retObjectForegroundColor = classInstance.Get("ForegroundColor");
-            JCObject val = (JCObject)retObjectForegroundColor;
-            return new Color(val);
+            return new Color(retObjectForegroundColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForegroundColor != null ? retObjectForegroundColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForegroundColor != null ? retObjectForegroundColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -339,10 +336,9 @@ public class HatchBrush extends system.drawing.Brush  {
         java.lang.Object retObjectHatchStyle = null;
         try {
             retObjectHatchStyle = classInstance.Get("HatchStyle");
-            JCObject val = (JCObject)retObjectHatchStyle;
-            return new HatchStyle(val);
+            return new HatchStyle(retObjectHatchStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHatchStyle != null ? retObjectHatchStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHatchStyle != null ? retObjectHatchStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

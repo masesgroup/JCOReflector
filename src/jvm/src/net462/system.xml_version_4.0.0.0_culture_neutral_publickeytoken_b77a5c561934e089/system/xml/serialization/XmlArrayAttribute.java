@@ -393,10 +393,9 @@ public class XmlArrayAttribute extends system.Attribute  {
         java.lang.Object retObjectForm = null;
         try {
             retObjectForm = classInstance.Get("Form");
-            JCObject val = (JCObject)retObjectForm;
-            return new XmlSchemaForm(val);
+            return new XmlSchemaForm(retObjectForm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForm != null ? retObjectForm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForm != null ? retObjectForm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

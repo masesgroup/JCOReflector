@@ -188,10 +188,9 @@ public class ControlParser extends NetObject  {
         java.lang.Object retObjectParseControl = null;
         try {
             retObjectParseControl = classType.Invoke("ParseControl", designerHost == null ? null : designerHost.getJCOInstance(), controlText);
-            JCObject objParseControl = (JCObject)retObjectParseControl;
-            return new Control(objParseControl);
+            return new Control(retObjectParseControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParseControl != null ? retObjectParseControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParseControl != null ? retObjectParseControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -225,10 +224,9 @@ public class ControlParser extends NetObject  {
         java.lang.Object retObjectParseControl = null;
         try {
             retObjectParseControl = classType.Invoke("ParseControl", designerHost == null ? null : designerHost.getJCOInstance(), controlText, directives);
-            JCObject objParseControl = (JCObject)retObjectParseControl;
-            return new Control(objParseControl);
+            return new Control(retObjectParseControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParseControl != null ? retObjectParseControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParseControl != null ? retObjectParseControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -306,10 +304,9 @@ public class ControlParser extends NetObject  {
         java.lang.Object retObjectParseTemplate = null;
         try {
             retObjectParseTemplate = classType.Invoke("ParseTemplate", designerHost == null ? null : designerHost.getJCOInstance(), templateText);
-            JCObject objParseTemplate = (JCObject)retObjectParseTemplate;
-            return new ITemplateImplementation(objParseTemplate);
+            return new ITemplateImplementation(retObjectParseTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParseTemplate != null ? retObjectParseTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParseTemplate != null ? retObjectParseTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -346,10 +343,9 @@ public class ControlParser extends NetObject  {
         java.lang.Object retObjectParseTemplate = null;
         try {
             retObjectParseTemplate = classType.Invoke("ParseTemplate", designerHost == null ? null : designerHost.getJCOInstance(), templateText, directives);
-            JCObject objParseTemplate = (JCObject)retObjectParseTemplate;
-            return new ITemplateImplementation(objParseTemplate);
+            return new ITemplateImplementation(retObjectParseTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParseTemplate != null ? retObjectParseTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParseTemplate != null ? retObjectParseTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

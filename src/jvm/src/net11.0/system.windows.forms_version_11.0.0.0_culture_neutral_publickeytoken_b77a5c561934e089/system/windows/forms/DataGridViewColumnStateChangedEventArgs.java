@@ -201,10 +201,9 @@ public class DataGridViewColumnStateChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectColumn = null;
         try {
             retObjectColumn = classInstance.Get("Column");
-            JCObject val = (JCObject)retObjectColumn;
-            return new DataGridViewColumn(val);
+            return new DataGridViewColumn(retObjectColumn);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColumn != null ? retObjectColumn.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColumn != null ? retObjectColumn.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -223,10 +222,9 @@ public class DataGridViewColumnStateChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectStateChanged = null;
         try {
             retObjectStateChanged = classInstance.Get("StateChanged");
-            JCObject val = (JCObject)retObjectStateChanged;
-            return new DataGridViewElementStates(val);
+            return new DataGridViewElementStates(retObjectStateChanged);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStateChanged != null ? retObjectStateChanged.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStateChanged != null ? retObjectStateChanged.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

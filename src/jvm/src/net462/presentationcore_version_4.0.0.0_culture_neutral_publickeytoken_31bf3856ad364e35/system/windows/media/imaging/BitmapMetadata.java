@@ -235,10 +235,9 @@ public class BitmapMetadata extends system.windows.media.ImageMetadata  {
         java.lang.Object retObjectGetQuery = null;
         try {
             retObjectGetQuery = classInstance.Invoke("GetQuery", query);
-            JCObject objGetQuery = (JCObject)retObjectGetQuery;
-            return new NetObject(objGetQuery);
+            return new NetObject(retObjectGetQuery);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetQuery != null ? retObjectGetQuery.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetQuery != null ? retObjectGetQuery.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -265,10 +264,9 @@ public class BitmapMetadata extends system.windows.media.ImageMetadata  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new BitmapMetadata(objClone);
+            return new BitmapMetadata(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -499,10 +497,9 @@ public class BitmapMetadata extends system.windows.media.ImageMetadata  {
         java.lang.Object retObjectAuthor = null;
         try {
             retObjectAuthor = classInstance.Get("Author");
-            JCObject val = (JCObject)retObjectAuthor;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectAuthor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthor != null ? retObjectAuthor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthor != null ? retObjectAuthor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -564,10 +561,9 @@ public class BitmapMetadata extends system.windows.media.ImageMetadata  {
         java.lang.Object retObjectKeywords = null;
         try {
             retObjectKeywords = classInstance.Get("Keywords");
-            JCObject val = (JCObject)retObjectKeywords;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectKeywords);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeywords != null ? retObjectKeywords.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeywords != null ? retObjectKeywords.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

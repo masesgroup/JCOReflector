@@ -229,10 +229,9 @@ public class RegistryAuditRule extends system.security.accesscontrol.AuditRule  
         java.lang.Object retObjectRegistryRights = null;
         try {
             retObjectRegistryRights = classInstance.Get("RegistryRights");
-            JCObject val = (JCObject)retObjectRegistryRights;
-            return new RegistryRights(val);
+            return new RegistryRights(retObjectRegistryRights);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegistryRights != null ? retObjectRegistryRights.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegistryRights != null ? retObjectRegistryRights.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

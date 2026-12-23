@@ -237,10 +237,9 @@ public class ActiveDirectorySchemaProperty extends NetObject implements AutoClos
         java.lang.Object retObjectFindByName = null;
         try {
             retObjectFindByName = classType.Invoke("FindByName", context == null ? null : context.getJCOInstance(), ldapDisplayName);
-            JCObject objFindByName = (JCObject)retObjectFindByName;
-            return new ActiveDirectorySchemaProperty(objFindByName);
+            return new ActiveDirectorySchemaProperty(retObjectFindByName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindByName != null ? retObjectFindByName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindByName != null ? retObjectFindByName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -274,10 +273,9 @@ public class ActiveDirectorySchemaProperty extends NetObject implements AutoClos
         java.lang.Object retObjectGetDirectoryEntry = null;
         try {
             retObjectGetDirectoryEntry = classInstance.Invoke("GetDirectoryEntry");
-            JCObject objGetDirectoryEntry = (JCObject)retObjectGetDirectoryEntry;
-            return new DirectoryEntry(objGetDirectoryEntry);
+            return new DirectoryEntry(retObjectGetDirectoryEntry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDirectoryEntry != null ? retObjectGetDirectoryEntry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDirectoryEntry != null ? retObjectGetDirectoryEntry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -846,10 +844,9 @@ public class ActiveDirectorySchemaProperty extends NetObject implements AutoClos
         java.lang.Object retObjectLink = null;
         try {
             retObjectLink = classInstance.Get("Link");
-            JCObject val = (JCObject)retObjectLink;
-            return new ActiveDirectorySchemaProperty(val);
+            return new ActiveDirectorySchemaProperty(retObjectLink);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLink != null ? retObjectLink.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLink != null ? retObjectLink.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -880,10 +877,9 @@ public class ActiveDirectorySchemaProperty extends NetObject implements AutoClos
         java.lang.Object retObjectSyntax = null;
         try {
             retObjectSyntax = classInstance.Get("Syntax");
-            JCObject val = (JCObject)retObjectSyntax;
-            return new ActiveDirectorySyntax(val);
+            return new ActiveDirectorySyntax(retObjectSyntax);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSyntax != null ? retObjectSyntax.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSyntax != null ? retObjectSyntax.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -948,10 +944,9 @@ public class ActiveDirectorySchemaProperty extends NetObject implements AutoClos
         java.lang.Object retObjectSchemaGuid = null;
         try {
             retObjectSchemaGuid = classInstance.Get("SchemaGuid");
-            JCObject val = (JCObject)retObjectSchemaGuid;
-            return new Guid(val);
+            return new Guid(retObjectSchemaGuid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSchemaGuid != null ? retObjectSchemaGuid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSchemaGuid != null ? retObjectSchemaGuid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1008,10 +1003,9 @@ public class ActiveDirectorySchemaProperty extends NetObject implements AutoClos
         java.lang.Object retObjectLinkId = null;
         try {
             retObjectLinkId = classInstance.Get("LinkId");
-            JCObject val = (JCObject)retObjectLinkId;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectLinkId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLinkId != null ? retObjectLinkId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLinkId != null ? retObjectLinkId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1070,10 +1064,9 @@ public class ActiveDirectorySchemaProperty extends NetObject implements AutoClos
         java.lang.Object retObjectRangeLower = null;
         try {
             retObjectRangeLower = classInstance.Get("RangeLower");
-            JCObject val = (JCObject)retObjectRangeLower;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectRangeLower);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRangeLower != null ? retObjectRangeLower.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRangeLower != null ? retObjectRangeLower.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1132,10 +1125,9 @@ public class ActiveDirectorySchemaProperty extends NetObject implements AutoClos
         java.lang.Object retObjectRangeUpper = null;
         try {
             retObjectRangeUpper = classInstance.Get("RangeUpper");
-            JCObject val = (JCObject)retObjectRangeUpper;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectRangeUpper);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRangeUpper != null ? retObjectRangeUpper.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRangeUpper != null ? retObjectRangeUpper.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

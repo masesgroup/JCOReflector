@@ -213,10 +213,9 @@ public class ArrayBufferWriter_1<T extends IJCOBridgeReflected> extends NetObjec
         java.lang.Object retObjectGetMemory = null;
         try {
             retObjectGetMemory = classInstance.Invoke("GetMemory", sizeHint);
-            JCObject objGetMemory = (JCObject)retObjectGetMemory;
-            return new Memory_1(objGetMemory);
+            return new Memory_1(retObjectGetMemory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMemory != null ? retObjectGetMemory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMemory != null ? retObjectGetMemory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -449,10 +448,9 @@ public class ArrayBufferWriter_1<T extends IJCOBridgeReflected> extends NetObjec
         java.lang.Object retObjectWrittenMemory = null;
         try {
             retObjectWrittenMemory = classInstance.Get("WrittenMemory");
-            JCObject val = (JCObject)retObjectWrittenMemory;
-            return new ReadOnlyMemory_1(val);
+            return new ReadOnlyMemory_1(retObjectWrittenMemory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWrittenMemory != null ? retObjectWrittenMemory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWrittenMemory != null ? retObjectWrittenMemory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

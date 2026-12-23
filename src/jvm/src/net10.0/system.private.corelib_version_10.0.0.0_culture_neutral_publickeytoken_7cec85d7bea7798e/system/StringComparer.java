@@ -497,10 +497,9 @@ public class StringComparer extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", culture == null ? null : culture.getJCOInstance(), ignoreCase);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new StringComparer(objCreate);
+            return new StringComparer(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -535,10 +534,9 @@ public class StringComparer extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", culture == null ? null : culture.getJCOInstance(), options == null ? null : options.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new StringComparer(objCreate);
+            return new StringComparer(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -564,10 +562,9 @@ public class StringComparer extends NetObject  {
         java.lang.Object retObjectFromComparison = null;
         try {
             retObjectFromComparison = classType.Invoke("FromComparison", comparisonType == null ? null : comparisonType.getJCOInstance());
-            JCObject objFromComparison = (JCObject)retObjectFromComparison;
-            return new StringComparer(objFromComparison);
+            return new StringComparer(retObjectFromComparison);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromComparison != null ? retObjectFromComparison.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromComparison != null ? retObjectFromComparison.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -597,10 +594,9 @@ public class StringComparer extends NetObject  {
         java.lang.Object retObjectCurrentCulture = null;
         try {
             retObjectCurrentCulture = classType.Get("CurrentCulture");
-            JCObject val = (JCObject)retObjectCurrentCulture;
-            return new StringComparer(val);
+            return new StringComparer(retObjectCurrentCulture);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentCulture != null ? retObjectCurrentCulture.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentCulture != null ? retObjectCurrentCulture.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -626,10 +622,9 @@ public class StringComparer extends NetObject  {
         java.lang.Object retObjectCurrentCultureIgnoreCase = null;
         try {
             retObjectCurrentCultureIgnoreCase = classType.Get("CurrentCultureIgnoreCase");
-            JCObject val = (JCObject)retObjectCurrentCultureIgnoreCase;
-            return new StringComparer(val);
+            return new StringComparer(retObjectCurrentCultureIgnoreCase);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentCultureIgnoreCase != null ? retObjectCurrentCultureIgnoreCase.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentCultureIgnoreCase != null ? retObjectCurrentCultureIgnoreCase.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -648,10 +643,9 @@ public class StringComparer extends NetObject  {
         java.lang.Object retObjectInvariantCulture = null;
         try {
             retObjectInvariantCulture = classType.Get("InvariantCulture");
-            JCObject val = (JCObject)retObjectInvariantCulture;
-            return new StringComparer(val);
+            return new StringComparer(retObjectInvariantCulture);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvariantCulture != null ? retObjectInvariantCulture.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvariantCulture != null ? retObjectInvariantCulture.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -670,10 +664,9 @@ public class StringComparer extends NetObject  {
         java.lang.Object retObjectInvariantCultureIgnoreCase = null;
         try {
             retObjectInvariantCultureIgnoreCase = classType.Get("InvariantCultureIgnoreCase");
-            JCObject val = (JCObject)retObjectInvariantCultureIgnoreCase;
-            return new StringComparer(val);
+            return new StringComparer(retObjectInvariantCultureIgnoreCase);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvariantCultureIgnoreCase != null ? retObjectInvariantCultureIgnoreCase.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvariantCultureIgnoreCase != null ? retObjectInvariantCultureIgnoreCase.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -692,10 +685,9 @@ public class StringComparer extends NetObject  {
         java.lang.Object retObjectOrdinal = null;
         try {
             retObjectOrdinal = classType.Get("Ordinal");
-            JCObject val = (JCObject)retObjectOrdinal;
-            return new StringComparer(val);
+            return new StringComparer(retObjectOrdinal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOrdinal != null ? retObjectOrdinal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrdinal != null ? retObjectOrdinal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -714,10 +706,9 @@ public class StringComparer extends NetObject  {
         java.lang.Object retObjectOrdinalIgnoreCase = null;
         try {
             retObjectOrdinalIgnoreCase = classType.Get("OrdinalIgnoreCase");
-            JCObject val = (JCObject)retObjectOrdinalIgnoreCase;
-            return new StringComparer(val);
+            return new StringComparer(retObjectOrdinalIgnoreCase);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOrdinalIgnoreCase != null ? retObjectOrdinalIgnoreCase.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrdinalIgnoreCase != null ? retObjectOrdinalIgnoreCase.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

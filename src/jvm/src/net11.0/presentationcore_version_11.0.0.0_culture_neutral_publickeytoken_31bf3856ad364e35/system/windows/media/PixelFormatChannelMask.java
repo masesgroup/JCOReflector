@@ -204,10 +204,9 @@ public class PixelFormatChannelMask extends system.ValueType  {
         java.lang.Object retObjectMask = null;
         try {
             retObjectMask = classInstance.Get("Mask");
-            JCObject val = (JCObject)retObjectMask;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectMask);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMask != null ? retObjectMask.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMask != null ? retObjectMask.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -186,10 +186,9 @@ public class Pkcs12SecretBag extends system.security.cryptography.pkcs.Pkcs12Saf
         java.lang.Object retObjectGetSecretType = null;
         try {
             retObjectGetSecretType = classInstance.Invoke("GetSecretType");
-            JCObject objGetSecretType = (JCObject)retObjectGetSecretType;
-            return new Oid(objGetSecretType);
+            return new Oid(retObjectGetSecretType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSecretType != null ? retObjectGetSecretType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSecretType != null ? retObjectGetSecretType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -212,10 +211,9 @@ public class Pkcs12SecretBag extends system.security.cryptography.pkcs.Pkcs12Saf
         java.lang.Object retObjectSecretValue = null;
         try {
             retObjectSecretValue = classInstance.Get("SecretValue");
-            JCObject val = (JCObject)retObjectSecretValue;
-            return new ReadOnlyMemory_1(val);
+            return new ReadOnlyMemory_1(retObjectSecretValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecretValue != null ? retObjectSecretValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecretValue != null ? retObjectSecretValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

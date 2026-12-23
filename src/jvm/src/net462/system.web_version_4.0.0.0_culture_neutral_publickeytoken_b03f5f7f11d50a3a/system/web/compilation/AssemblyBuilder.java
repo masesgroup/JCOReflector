@@ -199,10 +199,9 @@ public class AssemblyBuilder extends NetObject  {
         java.lang.Object retObjectCreateEmbeddedResource = null;
         try {
             retObjectCreateEmbeddedResource = classInstance.Invoke("CreateEmbeddedResource", buildProvider == null ? null : buildProvider.getJCOInstance(), name);
-            JCObject objCreateEmbeddedResource = (JCObject)retObjectCreateEmbeddedResource;
-            return new Stream(objCreateEmbeddedResource);
+            return new Stream(retObjectCreateEmbeddedResource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateEmbeddedResource != null ? retObjectCreateEmbeddedResource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateEmbeddedResource != null ? retObjectCreateEmbeddedResource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -231,10 +230,9 @@ public class AssemblyBuilder extends NetObject  {
         java.lang.Object retObjectCreateCodeFile = null;
         try {
             retObjectCreateCodeFile = classInstance.Invoke("CreateCodeFile", buildProvider == null ? null : buildProvider.getJCOInstance());
-            JCObject objCreateCodeFile = (JCObject)retObjectCreateCodeFile;
-            return new TextWriter(objCreateCodeFile);
+            return new TextWriter(retObjectCreateCodeFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateCodeFile != null ? retObjectCreateCodeFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateCodeFile != null ? retObjectCreateCodeFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -408,10 +406,9 @@ public class AssemblyBuilder extends NetObject  {
         java.lang.Object retObjectCodeDomProvider = null;
         try {
             retObjectCodeDomProvider = classInstance.Get("CodeDomProvider");
-            JCObject val = (JCObject)retObjectCodeDomProvider;
-            return new CodeDomProvider(val);
+            return new CodeDomProvider(retObjectCodeDomProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCodeDomProvider != null ? retObjectCodeDomProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCodeDomProvider != null ? retObjectCodeDomProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

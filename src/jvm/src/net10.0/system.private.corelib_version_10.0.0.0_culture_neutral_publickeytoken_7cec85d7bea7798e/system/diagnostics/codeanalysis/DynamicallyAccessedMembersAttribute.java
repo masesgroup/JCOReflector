@@ -192,10 +192,9 @@ public class DynamicallyAccessedMembersAttribute extends system.Attribute  {
         java.lang.Object retObjectMemberTypes = null;
         try {
             retObjectMemberTypes = classInstance.Get("MemberTypes");
-            JCObject val = (JCObject)retObjectMemberTypes;
-            return new DynamicallyAccessedMemberTypes(val);
+            return new DynamicallyAccessedMemberTypes(retObjectMemberTypes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMemberTypes != null ? retObjectMemberTypes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMemberTypes != null ? retObjectMemberTypes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

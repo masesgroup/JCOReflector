@@ -195,10 +195,9 @@ public class ActivityDesignerLayoutEventArgs extends system.EventArgs  {
         java.lang.Object retObjectGraphics = null;
         try {
             retObjectGraphics = classInstance.Get("Graphics");
-            JCObject val = (JCObject)retObjectGraphics;
-            return new Graphics(val);
+            return new Graphics(retObjectGraphics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGraphics != null ? retObjectGraphics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGraphics != null ? retObjectGraphics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -217,10 +216,9 @@ public class ActivityDesignerLayoutEventArgs extends system.EventArgs  {
         java.lang.Object retObjectDesignerTheme = null;
         try {
             retObjectDesignerTheme = classInstance.Get("DesignerTheme");
-            JCObject val = (JCObject)retObjectDesignerTheme;
-            return new ActivityDesignerTheme(val);
+            return new ActivityDesignerTheme(retObjectDesignerTheme);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesignerTheme != null ? retObjectDesignerTheme.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesignerTheme != null ? retObjectDesignerTheme.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -257,10 +255,9 @@ public class ActivityDesignerLayoutEventArgs extends system.EventArgs  {
         java.lang.Object retObjectAmbientTheme = null;
         try {
             retObjectAmbientTheme = classInstance.Get("AmbientTheme");
-            JCObject val = (JCObject)retObjectAmbientTheme;
-            return new AmbientTheme(val);
+            return new AmbientTheme(retObjectAmbientTheme);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAmbientTheme != null ? retObjectAmbientTheme.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAmbientTheme != null ? retObjectAmbientTheme.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

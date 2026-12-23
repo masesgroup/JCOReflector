@@ -38,7 +38,6 @@ import org.mases.jcobridge.netreflection.*;
 import java.util.ArrayList;
 
 // Import section
-import system.Single;
 import system.collections.IEqualityComparer;
 import system.collections.IEqualityComparerImplementation;
 import system.collections.IHashCodeProvider;
@@ -218,7 +217,7 @@ public class Hashtable extends NetObjectEnumerable  {
      * Initializes a new instance by invoking the .NET constructor.
      *
      * @param capacity the argument of type {@code int}
-     * @param loadFactor the argument of type {@code Single}
+     * @param loadFactor the argument of type {@code float}
      * @throws Throwable if the .NET constructor fails
      * @throws system.ArgumentOutOfRangeException if the .NET member raises it
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -233,11 +232,11 @@ public class Hashtable extends NetObjectEnumerable  {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Collections.Hashtable.-ctor" target="_top">.NET documentation</a>
      */
-    public Hashtable(int capacity, Single loadFactor) throws Throwable, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.TypeLoadException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotSupportedException, system.globalization.CultureNotFoundException, system.OutOfMemoryException, system.FormatException {
+    public Hashtable(int capacity, float loadFactor) throws Throwable, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.TypeLoadException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.NotSupportedException, system.globalization.CultureNotFoundException, system.OutOfMemoryException, system.FormatException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(capacity, loadFactor == null ? null : loadFactor.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(capacity, loadFactor));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -247,7 +246,7 @@ public class Hashtable extends NetObjectEnumerable  {
      * Initializes a new instance by invoking the .NET constructor.
      *
      * @param capacity the argument of type {@code int}
-     * @param loadFactor the argument of type {@code Single}
+     * @param loadFactor the argument of type {@code float}
      * @param equalityComparer the argument of type {@code IEqualityComparer}
      * @throws Throwable if the .NET constructor fails
      * @throws system.ArgumentOutOfRangeException if the .NET member raises it
@@ -261,11 +260,11 @@ public class Hashtable extends NetObjectEnumerable  {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Collections.Hashtable.-ctor" target="_top">.NET documentation</a>
      */
-    public Hashtable(int capacity, Single loadFactor, IEqualityComparer equalityComparer) throws Throwable, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.globalization.CultureNotFoundException, system.OutOfMemoryException, system.FormatException {
+    public Hashtable(int capacity, float loadFactor, IEqualityComparer equalityComparer) throws Throwable, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.globalization.CultureNotFoundException, system.OutOfMemoryException, system.FormatException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(capacity, loadFactor == null ? null : loadFactor.getJCOInstance(), equalityComparer == null ? null : equalityComparer.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(capacity, loadFactor, equalityComparer == null ? null : equalityComparer.getJCOInstance()));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -275,7 +274,7 @@ public class Hashtable extends NetObjectEnumerable  {
      * Initializes a new instance by invoking the .NET constructor.
      *
      * @param capacity the argument of type {@code int}
-     * @param loadFactor the argument of type {@code Single}
+     * @param loadFactor the argument of type {@code float}
      * @param hcp the argument of type {@code IHashCodeProvider}
      * @param comparer the argument of type {@code IComparer}
      * @throws Throwable if the .NET constructor fails
@@ -290,11 +289,11 @@ public class Hashtable extends NetObjectEnumerable  {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Collections.Hashtable.-ctor" target="_top">.NET documentation</a>
      */
-    public Hashtable(int capacity, Single loadFactor, IHashCodeProvider hcp, IComparer comparer) throws Throwable, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.globalization.CultureNotFoundException, system.OutOfMemoryException, system.FormatException {
+    public Hashtable(int capacity, float loadFactor, IHashCodeProvider hcp, IComparer comparer) throws Throwable, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.globalization.CultureNotFoundException, system.OutOfMemoryException, system.FormatException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(capacity, loadFactor == null ? null : loadFactor.getJCOInstance(), hcp == null ? null : hcp.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(capacity, loadFactor, hcp == null ? null : hcp.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance()));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -377,7 +376,7 @@ public class Hashtable extends NetObjectEnumerable  {
      * Initializes a new instance by invoking the .NET constructor.
      *
      * @param d the argument of type {@code IDictionary}
-     * @param loadFactor the argument of type {@code Single}
+     * @param loadFactor the argument of type {@code float}
      * @throws Throwable if the .NET constructor fails
      * @throws system.ArgumentOutOfRangeException if the .NET member raises it
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -386,11 +385,11 @@ public class Hashtable extends NetObjectEnumerable  {
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Collections.Hashtable.-ctor" target="_top">.NET documentation</a>
      */
-    public Hashtable(IDictionary d, Single loadFactor) throws Throwable, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.ArgumentException, system.FormatException, system.InvalidOperationException {
+    public Hashtable(IDictionary d, float loadFactor) throws Throwable, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.ArgumentException, system.FormatException, system.InvalidOperationException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(d == null ? null : d.getJCOInstance(), loadFactor == null ? null : loadFactor.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(d == null ? null : d.getJCOInstance(), loadFactor));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -400,7 +399,7 @@ public class Hashtable extends NetObjectEnumerable  {
      * Initializes a new instance by invoking the .NET constructor.
      *
      * @param d the argument of type {@code IDictionary}
-     * @param loadFactor the argument of type {@code Single}
+     * @param loadFactor the argument of type {@code float}
      * @param equalityComparer the argument of type {@code IEqualityComparer}
      * @throws Throwable if the .NET constructor fails
      * @throws system.ArgumentOutOfRangeException if the .NET member raises it
@@ -412,11 +411,11 @@ public class Hashtable extends NetObjectEnumerable  {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Collections.Hashtable.-ctor" target="_top">.NET documentation</a>
      */
-    public Hashtable(IDictionary d, Single loadFactor, IEqualityComparer equalityComparer) throws Throwable, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.FormatException {
+    public Hashtable(IDictionary d, float loadFactor, IEqualityComparer equalityComparer) throws Throwable, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.FormatException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(d == null ? null : d.getJCOInstance(), loadFactor == null ? null : loadFactor.getJCOInstance(), equalityComparer == null ? null : equalityComparer.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(d == null ? null : d.getJCOInstance(), loadFactor, equalityComparer == null ? null : equalityComparer.getJCOInstance()));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -426,7 +425,7 @@ public class Hashtable extends NetObjectEnumerable  {
      * Initializes a new instance by invoking the .NET constructor.
      *
      * @param d the argument of type {@code IDictionary}
-     * @param loadFactor the argument of type {@code Single}
+     * @param loadFactor the argument of type {@code float}
      * @param hcp the argument of type {@code IHashCodeProvider}
      * @param comparer the argument of type {@code IComparer}
      * @throws Throwable if the .NET constructor fails
@@ -439,11 +438,11 @@ public class Hashtable extends NetObjectEnumerable  {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Collections.Hashtable.-ctor" target="_top">.NET documentation</a>
      */
-    public Hashtable(IDictionary d, Single loadFactor, IHashCodeProvider hcp, IComparer comparer) throws Throwable, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.FormatException {
+    public Hashtable(IDictionary d, float loadFactor, IHashCodeProvider hcp, IComparer comparer) throws Throwable, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.FormatException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(d == null ? null : d.getJCOInstance(), loadFactor == null ? null : loadFactor.getJCOInstance(), hcp == null ? null : hcp.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(d == null ? null : d.getJCOInstance(), loadFactor, hcp == null ? null : hcp.getJCOInstance(), comparer == null ? null : comparer.getJCOInstance()));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -632,10 +631,9 @@ public class Hashtable extends NetObjectEnumerable  {
         java.lang.Object retObjectSynchronized = null;
         try {
             retObjectSynchronized = classType.Invoke("Synchronized", table == null ? null : table.getJCOInstance());
-            JCObject objSynchronized = (JCObject)retObjectSynchronized;
-            return new Hashtable(objSynchronized);
+            return new Hashtable(retObjectSynchronized);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSynchronized != null ? retObjectSynchronized.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSynchronized != null ? retObjectSynchronized.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -659,10 +657,9 @@ public class Hashtable extends NetObjectEnumerable  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -924,10 +921,9 @@ public class Hashtable extends NetObjectEnumerable  {
         java.lang.Object retObjectKeys = null;
         try {
             retObjectKeys = classInstance.Get("Keys");
-            JCObject val = (JCObject)retObjectKeys;
-            return new ICollectionImplementation(val);
+            return new ICollectionImplementation(retObjectKeys);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeys != null ? retObjectKeys.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeys != null ? retObjectKeys.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -946,10 +942,9 @@ public class Hashtable extends NetObjectEnumerable  {
         java.lang.Object retObjectValues = null;
         try {
             retObjectValues = classInstance.Get("Values");
-            JCObject val = (JCObject)retObjectValues;
-            return new ICollectionImplementation(val);
+            return new ICollectionImplementation(retObjectValues);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValues != null ? retObjectValues.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValues != null ? retObjectValues.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -968,10 +963,9 @@ public class Hashtable extends NetObjectEnumerable  {
         java.lang.Object retObjectSyncRoot = null;
         try {
             retObjectSyncRoot = classInstance.Get("SyncRoot");
-            JCObject val = (JCObject)retObjectSyncRoot;
-            return new NetObject(val);
+            return new NetObject(retObjectSyncRoot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSyncRoot != null ? retObjectSyncRoot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSyncRoot != null ? retObjectSyncRoot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

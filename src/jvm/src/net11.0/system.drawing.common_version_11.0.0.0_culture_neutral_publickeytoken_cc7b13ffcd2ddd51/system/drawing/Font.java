@@ -42,7 +42,6 @@ import system.MarshalByRefObject;
 import system.drawing.Font;
 import system.drawing.FontStyle;
 import system.drawing.FontFamily;
-import system.Single;
 import system.drawing.GraphicsUnit;
 import system.drawing.Graphics;
 import system.runtime.serialization.SerializationInfo;
@@ -191,7 +190,7 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
      * Initializes a new instance by invoking the .NET constructor.
      *
      * @param family the argument of type {@code FontFamily}
-     * @param emSize the argument of type {@code Single}
+     * @param emSize the argument of type {@code float}
      * @param style the argument of type {@code FontStyle}
      * @param unit the argument of type {@code GraphicsUnit}
      * @param gdiCharSet the argument of type {@code byte}
@@ -208,11 +207,11 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.OutOfMemoryException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Font.-ctor" target="_top">.NET documentation</a>
      */
-    public Font(FontFamily family, Single emSize, FontStyle style, GraphicsUnit unit, byte gdiCharSet, boolean gdiVerticalFont) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.FormatException, system.OutOfMemoryException {
+    public Font(FontFamily family, float emSize, FontStyle style, GraphicsUnit unit, byte gdiCharSet, boolean gdiVerticalFont) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.FormatException, system.OutOfMemoryException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(family == null ? null : family.getJCOInstance(), emSize == null ? null : emSize.getJCOInstance(), style == null ? null : style.getJCOInstance(), unit == null ? null : unit.getJCOInstance(), gdiCharSet, gdiVerticalFont));
+            setJCOInstance((JCObject)classType.NewObject(family == null ? null : family.getJCOInstance(), emSize, style == null ? null : style.getJCOInstance(), unit == null ? null : unit.getJCOInstance(), gdiCharSet, gdiVerticalFont));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -222,7 +221,7 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
      * Initializes a new instance by invoking the .NET constructor.
      *
      * @param family the argument of type {@code FontFamily}
-     * @param emSize the argument of type {@code Single}
+     * @param emSize the argument of type {@code float}
      * @param style the argument of type {@code FontStyle}
      * @param unit the argument of type {@code GraphicsUnit}
      * @param gdiCharSet the argument of type {@code byte}
@@ -238,11 +237,11 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.OutOfMemoryException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Font.-ctor" target="_top">.NET documentation</a>
      */
-    public Font(FontFamily family, Single emSize, FontStyle style, GraphicsUnit unit, byte gdiCharSet) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.FormatException, system.OutOfMemoryException {
+    public Font(FontFamily family, float emSize, FontStyle style, GraphicsUnit unit, byte gdiCharSet) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.FormatException, system.OutOfMemoryException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(family == null ? null : family.getJCOInstance(), emSize == null ? null : emSize.getJCOInstance(), style == null ? null : style.getJCOInstance(), unit == null ? null : unit.getJCOInstance(), gdiCharSet));
+            setJCOInstance((JCObject)classType.NewObject(family == null ? null : family.getJCOInstance(), emSize, style == null ? null : style.getJCOInstance(), unit == null ? null : unit.getJCOInstance(), gdiCharSet));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -252,7 +251,7 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
      * Initializes a new instance by invoking the .NET constructor.
      *
      * @param family the argument of type {@code FontFamily}
-     * @param emSize the argument of type {@code Single}
+     * @param emSize the argument of type {@code float}
      * @param style the argument of type {@code FontStyle}
      * @param unit the argument of type {@code GraphicsUnit}
      * @throws Throwable if the .NET constructor fails
@@ -267,11 +266,11 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.OutOfMemoryException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Font.-ctor" target="_top">.NET documentation</a>
      */
-    public Font(FontFamily family, Single emSize, FontStyle style, GraphicsUnit unit) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.FormatException, system.OutOfMemoryException {
+    public Font(FontFamily family, float emSize, FontStyle style, GraphicsUnit unit) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.FormatException, system.OutOfMemoryException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(family == null ? null : family.getJCOInstance(), emSize == null ? null : emSize.getJCOInstance(), style == null ? null : style.getJCOInstance(), unit == null ? null : unit.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(family == null ? null : family.getJCOInstance(), emSize, style == null ? null : style.getJCOInstance(), unit == null ? null : unit.getJCOInstance()));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -281,7 +280,7 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
      * Initializes a new instance by invoking the .NET constructor.
      *
      * @param family the argument of type {@code FontFamily}
-     * @param emSize the argument of type {@code Single}
+     * @param emSize the argument of type {@code float}
      * @param style the argument of type {@code FontStyle}
      * @throws Throwable if the .NET constructor fails
      * @throws system.ArgumentException if the .NET member raises it
@@ -295,11 +294,11 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.OutOfMemoryException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Font.-ctor" target="_top">.NET documentation</a>
      */
-    public Font(FontFamily family, Single emSize, FontStyle style) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.FormatException, system.OutOfMemoryException {
+    public Font(FontFamily family, float emSize, FontStyle style) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.FormatException, system.OutOfMemoryException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(family == null ? null : family.getJCOInstance(), emSize == null ? null : emSize.getJCOInstance(), style == null ? null : style.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(family == null ? null : family.getJCOInstance(), emSize, style == null ? null : style.getJCOInstance()));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -309,7 +308,7 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
      * Initializes a new instance by invoking the .NET constructor.
      *
      * @param family the argument of type {@code FontFamily}
-     * @param emSize the argument of type {@code Single}
+     * @param emSize the argument of type {@code float}
      * @param unit the argument of type {@code GraphicsUnit}
      * @throws Throwable if the .NET constructor fails
      * @throws system.ArgumentException if the .NET member raises it
@@ -323,11 +322,11 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.OutOfMemoryException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Font.-ctor" target="_top">.NET documentation</a>
      */
-    public Font(FontFamily family, Single emSize, GraphicsUnit unit) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.FormatException, system.OutOfMemoryException {
+    public Font(FontFamily family, float emSize, GraphicsUnit unit) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.FormatException, system.OutOfMemoryException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(family == null ? null : family.getJCOInstance(), emSize == null ? null : emSize.getJCOInstance(), unit == null ? null : unit.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(family == null ? null : family.getJCOInstance(), emSize, unit == null ? null : unit.getJCOInstance()));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -337,7 +336,7 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
      * Initializes a new instance by invoking the .NET constructor.
      *
      * @param family the argument of type {@code FontFamily}
-     * @param emSize the argument of type {@code Single}
+     * @param emSize the argument of type {@code float}
      * @throws Throwable if the .NET constructor fails
      * @throws system.ArgumentException if the .NET member raises it
      * @throws system.NotSupportedException if the .NET member raises it
@@ -350,11 +349,11 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.OutOfMemoryException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Font.-ctor" target="_top">.NET documentation</a>
      */
-    public Font(FontFamily family, Single emSize) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.FormatException, system.OutOfMemoryException {
+    public Font(FontFamily family, float emSize) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.FormatException, system.OutOfMemoryException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(family == null ? null : family.getJCOInstance(), emSize == null ? null : emSize.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(family == null ? null : family.getJCOInstance(), emSize));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -364,7 +363,7 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
      * Initializes a new instance by invoking the .NET constructor.
      *
      * @param familyName the argument of type {@code java.lang.String}
-     * @param emSize the argument of type {@code Single}
+     * @param emSize the argument of type {@code float}
      * @param style the argument of type {@code FontStyle}
      * @param unit the argument of type {@code GraphicsUnit}
      * @param gdiCharSet the argument of type {@code byte}
@@ -383,11 +382,11 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Font.-ctor" target="_top">.NET documentation</a>
      */
-    public Font(java.lang.String familyName, Single emSize, FontStyle style, GraphicsUnit unit, byte gdiCharSet, boolean gdiVerticalFont) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArgumentNullException, system.ArgumentException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ObjectDisposedException, system.InvalidOperationException, system.OutOfMemoryException, system.IndexOutOfRangeException, system.FormatException {
+    public Font(java.lang.String familyName, float emSize, FontStyle style, GraphicsUnit unit, byte gdiCharSet, boolean gdiVerticalFont) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArgumentNullException, system.ArgumentException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ObjectDisposedException, system.InvalidOperationException, system.OutOfMemoryException, system.IndexOutOfRangeException, system.FormatException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(familyName, emSize == null ? null : emSize.getJCOInstance(), style == null ? null : style.getJCOInstance(), unit == null ? null : unit.getJCOInstance(), gdiCharSet, gdiVerticalFont));
+            setJCOInstance((JCObject)classType.NewObject(familyName, emSize, style == null ? null : style.getJCOInstance(), unit == null ? null : unit.getJCOInstance(), gdiCharSet, gdiVerticalFont));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -397,7 +396,7 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
      * Initializes a new instance by invoking the .NET constructor.
      *
      * @param familyName the argument of type {@code java.lang.String}
-     * @param emSize the argument of type {@code Single}
+     * @param emSize the argument of type {@code float}
      * @param style the argument of type {@code FontStyle}
      * @param unit the argument of type {@code GraphicsUnit}
      * @param gdiCharSet the argument of type {@code byte}
@@ -413,11 +412,11 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.OutOfMemoryException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Font.-ctor" target="_top">.NET documentation</a>
      */
-    public Font(java.lang.String familyName, Single emSize, FontStyle style, GraphicsUnit unit, byte gdiCharSet) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.IndexOutOfRangeException, system.PlatformNotSupportedException, system.FormatException, system.ArgumentNullException, system.OutOfMemoryException {
+    public Font(java.lang.String familyName, float emSize, FontStyle style, GraphicsUnit unit, byte gdiCharSet) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.IndexOutOfRangeException, system.PlatformNotSupportedException, system.FormatException, system.ArgumentNullException, system.OutOfMemoryException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(familyName, emSize == null ? null : emSize.getJCOInstance(), style == null ? null : style.getJCOInstance(), unit == null ? null : unit.getJCOInstance(), gdiCharSet));
+            setJCOInstance((JCObject)classType.NewObject(familyName, emSize, style == null ? null : style.getJCOInstance(), unit == null ? null : unit.getJCOInstance(), gdiCharSet));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -427,7 +426,7 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
      * Initializes a new instance by invoking the .NET constructor.
      *
      * @param familyName the argument of type {@code java.lang.String}
-     * @param emSize the argument of type {@code Single}
+     * @param emSize the argument of type {@code float}
      * @param style the argument of type {@code FontStyle}
      * @param unit the argument of type {@code GraphicsUnit}
      * @throws Throwable if the .NET constructor fails
@@ -442,11 +441,11 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.OutOfMemoryException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Font.-ctor" target="_top">.NET documentation</a>
      */
-    public Font(java.lang.String familyName, Single emSize, FontStyle style, GraphicsUnit unit) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.IndexOutOfRangeException, system.PlatformNotSupportedException, system.FormatException, system.ArgumentNullException, system.OutOfMemoryException {
+    public Font(java.lang.String familyName, float emSize, FontStyle style, GraphicsUnit unit) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.IndexOutOfRangeException, system.PlatformNotSupportedException, system.FormatException, system.ArgumentNullException, system.OutOfMemoryException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(familyName, emSize == null ? null : emSize.getJCOInstance(), style == null ? null : style.getJCOInstance(), unit == null ? null : unit.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(familyName, emSize, style == null ? null : style.getJCOInstance(), unit == null ? null : unit.getJCOInstance()));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -456,7 +455,7 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
      * Initializes a new instance by invoking the .NET constructor.
      *
      * @param familyName the argument of type {@code java.lang.String}
-     * @param emSize the argument of type {@code Single}
+     * @param emSize the argument of type {@code float}
      * @param style the argument of type {@code FontStyle}
      * @throws Throwable if the .NET constructor fails
      * @throws system.ArgumentException if the .NET member raises it
@@ -470,11 +469,11 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.OutOfMemoryException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Font.-ctor" target="_top">.NET documentation</a>
      */
-    public Font(java.lang.String familyName, Single emSize, FontStyle style) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.IndexOutOfRangeException, system.PlatformNotSupportedException, system.FormatException, system.ArgumentNullException, system.OutOfMemoryException {
+    public Font(java.lang.String familyName, float emSize, FontStyle style) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.IndexOutOfRangeException, system.PlatformNotSupportedException, system.FormatException, system.ArgumentNullException, system.OutOfMemoryException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(familyName, emSize == null ? null : emSize.getJCOInstance(), style == null ? null : style.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(familyName, emSize, style == null ? null : style.getJCOInstance()));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -484,7 +483,7 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
      * Initializes a new instance by invoking the .NET constructor.
      *
      * @param familyName the argument of type {@code java.lang.String}
-     * @param emSize the argument of type {@code Single}
+     * @param emSize the argument of type {@code float}
      * @param unit the argument of type {@code GraphicsUnit}
      * @throws Throwable if the .NET constructor fails
      * @throws system.ArgumentException if the .NET member raises it
@@ -498,11 +497,11 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.OutOfMemoryException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Font.-ctor" target="_top">.NET documentation</a>
      */
-    public Font(java.lang.String familyName, Single emSize, GraphicsUnit unit) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.IndexOutOfRangeException, system.PlatformNotSupportedException, system.FormatException, system.ArgumentNullException, system.OutOfMemoryException {
+    public Font(java.lang.String familyName, float emSize, GraphicsUnit unit) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.IndexOutOfRangeException, system.PlatformNotSupportedException, system.FormatException, system.ArgumentNullException, system.OutOfMemoryException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(familyName, emSize == null ? null : emSize.getJCOInstance(), unit == null ? null : unit.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(familyName, emSize, unit == null ? null : unit.getJCOInstance()));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -512,7 +511,7 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
      * Initializes a new instance by invoking the .NET constructor.
      *
      * @param familyName the argument of type {@code java.lang.String}
-     * @param emSize the argument of type {@code Single}
+     * @param emSize the argument of type {@code float}
      * @throws Throwable if the .NET constructor fails
      * @throws system.ArgumentException if the .NET member raises it
      * @throws system.NotSupportedException if the .NET member raises it
@@ -525,11 +524,11 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.OutOfMemoryException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Font.-ctor" target="_top">.NET documentation</a>
      */
-    public Font(java.lang.String familyName, Single emSize) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.IndexOutOfRangeException, system.PlatformNotSupportedException, system.FormatException, system.ArgumentNullException, system.OutOfMemoryException {
+    public Font(java.lang.String familyName, float emSize) throws Throwable, system.ArgumentException, system.NotSupportedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.IndexOutOfRangeException, system.PlatformNotSupportedException, system.FormatException, system.ArgumentNullException, system.OutOfMemoryException {
         try {
             // add reference to assemblyName.dll file
             addReference(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
-            setJCOInstance((JCObject)classType.NewObject(familyName, emSize == null ? null : emSize.getJCOInstance()));
+            setJCOInstance((JCObject)classType.NewObject(familyName, emSize));
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -555,16 +554,41 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.ArgumentNullException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Font.GetHeight" target="_top">.NET documentation</a>
      */
-    public Single GetHeight() throws Throwable, system.ArgumentException, system.ObjectDisposedException, system.InvalidOperationException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.IndexOutOfRangeException, system.FormatException, system.ArgumentNullException {
+    public float GetHeight() throws Throwable, system.ArgumentException, system.ObjectDisposedException, system.InvalidOperationException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.IndexOutOfRangeException, system.FormatException, system.ArgumentNullException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectGetHeight = null;
         try {
             retObjectGetHeight = classInstance.Invoke("GetHeight");
-            JCObject objGetHeight = (JCObject)retObjectGetHeight;
-            return new Single(objGetHeight);
+            return (float)retObjectGetHeight;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetHeight != null ? retObjectGetHeight.getClass() : "null"), cce);
+            boolean reportGetHeightError = true;
+            java.lang.String retObjectGetHeight_ToString = retObjectGetHeight == null ? "null" : retObjectGetHeight.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectGetHeight != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectGetHeightClass = retObjectGetHeight.getClass();
+                    // java.lang.reflect.Method retObjectGetHeightMethod = retObjectGetHeightClass.getMethod("floatValue");
+                    // return (float)retObjectGetHeightMethod.invoke(retObjectGetHeight);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectGetHeightNumber = java.text.NumberFormat.getInstance().parse(retObjectGetHeight_ToString);
+                    return retObjectGetHeightNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportGetHeightError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectGetHeight != null ? retObjectGetHeight.getClass() : "null", retObjectGetHeight_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportGetHeightError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -573,7 +597,7 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
     /**
      * Invokes the .NET member GetHeight.
      *
-     * @param dpi the argument of type {@code Single}
+     * @param dpi the argument of type {@code float}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentNullException if the .NET member raises it
@@ -588,16 +612,41 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Font.GetHeight" target="_top">.NET documentation</a>
      */
-    public Single GetHeight(Single dpi) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
+    public float GetHeight(float dpi) throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectGetHeight = null;
         try {
-            retObjectGetHeight = classInstance.Invoke("GetHeight", dpi == null ? null : dpi.getJCOInstance());
-            JCObject objGetHeight = (JCObject)retObjectGetHeight;
-            return new Single(objGetHeight);
+            retObjectGetHeight = classInstance.Invoke("GetHeight", dpi);
+            return (float)retObjectGetHeight;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetHeight != null ? retObjectGetHeight.getClass() : "null"), cce);
+            boolean reportGetHeightError = true;
+            java.lang.String retObjectGetHeight_ToString = retObjectGetHeight == null ? "null" : retObjectGetHeight.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectGetHeight != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectGetHeightClass = retObjectGetHeight.getClass();
+                    // java.lang.reflect.Method retObjectGetHeightMethod = retObjectGetHeightClass.getMethod("floatValue");
+                    // return (float)retObjectGetHeightMethod.invoke(retObjectGetHeight);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectGetHeightNumber = java.text.NumberFormat.getInstance().parse(retObjectGetHeight_ToString);
+                    return retObjectGetHeightNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportGetHeightError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectGetHeight != null ? retObjectGetHeight.getClass() : "null", retObjectGetHeight_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportGetHeightError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -620,16 +669,41 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Font.GetHeight" target="_top">.NET documentation</a>
      */
-    public Single GetHeight(Graphics graphics) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentNullException, system.IndexOutOfRangeException, system.FormatException {
+    public float GetHeight(Graphics graphics) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentNullException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectGetHeight = null;
         try {
             retObjectGetHeight = classInstance.Invoke("GetHeight", graphics == null ? null : graphics.getJCOInstance());
-            JCObject objGetHeight = (JCObject)retObjectGetHeight;
-            return new Single(objGetHeight);
+            return (float)retObjectGetHeight;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetHeight != null ? retObjectGetHeight.getClass() : "null"), cce);
+            boolean reportGetHeightError = true;
+            java.lang.String retObjectGetHeight_ToString = retObjectGetHeight == null ? "null" : retObjectGetHeight.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectGetHeight != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectGetHeightClass = retObjectGetHeight.getClass();
+                    // java.lang.reflect.Method retObjectGetHeightMethod = retObjectGetHeightClass.getMethod("floatValue");
+                    // return (float)retObjectGetHeightMethod.invoke(retObjectGetHeight);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectGetHeightNumber = java.text.NumberFormat.getInstance().parse(retObjectGetHeight_ToString);
+                    return retObjectGetHeightNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportGetHeightError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectGetHeight != null ? retObjectGetHeight.getClass() : "null", retObjectGetHeight_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportGetHeightError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -659,10 +733,9 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectFromLogFont = null;
         try {
             retObjectFromLogFont = classType.Invoke("FromLogFont", lf == null ? null : lf.getJCOInstance());
-            JCObject objFromLogFont = (JCObject)retObjectFromLogFont;
-            return new Font(objFromLogFont);
+            return new Font(retObjectFromLogFont);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromLogFont != null ? retObjectFromLogFont.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromLogFont != null ? retObjectFromLogFont.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -692,10 +765,9 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1040,16 +1112,41 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Font.Size" target="_top">.NET documentation</a>
      */
-    public Single getSize() throws Throwable {
+    public float getSize() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectSize = null;
         try {
             retObjectSize = classInstance.Get("Size");
-            JCObject val = (JCObject)retObjectSize;
-            return new Single(val);
+            return (float)retObjectSize;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSize != null ? retObjectSize.getClass() : "null"), cce);
+            boolean reportSizeError = true;
+            java.lang.String retObjectSize_ToString = retObjectSize == null ? "null" : retObjectSize.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectSize != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectSizeClass = retObjectSize.getClass();
+                    // java.lang.reflect.Method retObjectSizeMethod = retObjectSizeClass.getMethod("floatValue");
+                    // return (float)retObjectSizeMethod.invoke(retObjectSize);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectSizeNumber = java.text.NumberFormat.getInstance().parse(retObjectSize_ToString);
+                    return retObjectSizeNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportSizeError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectSize != null ? retObjectSize.getClass() : "null", retObjectSize_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportSizeError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1070,16 +1167,41 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.ArgumentNullException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Font.SizeInPoints" target="_top">.NET documentation</a>
      */
-    public Single getSizeInPoints() throws Throwable, system.ArgumentException, system.ObjectDisposedException, system.InvalidOperationException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.IndexOutOfRangeException, system.FormatException, system.ArgumentNullException {
+    public float getSizeInPoints() throws Throwable, system.ArgumentException, system.ObjectDisposedException, system.InvalidOperationException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.IndexOutOfRangeException, system.FormatException, system.ArgumentNullException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectSizeInPoints = null;
         try {
             retObjectSizeInPoints = classInstance.Get("SizeInPoints");
-            JCObject val = (JCObject)retObjectSizeInPoints;
-            return new Single(val);
+            return (float)retObjectSizeInPoints;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSizeInPoints != null ? retObjectSizeInPoints.getClass() : "null"), cce);
+            boolean reportSizeInPointsError = true;
+            java.lang.String retObjectSizeInPoints_ToString = retObjectSizeInPoints == null ? "null" : retObjectSizeInPoints.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectSizeInPoints != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectSizeInPointsClass = retObjectSizeInPoints.getClass();
+                    // java.lang.reflect.Method retObjectSizeInPointsMethod = retObjectSizeInPointsClass.getMethod("floatValue");
+                    // return (float)retObjectSizeInPointsMethod.invoke(retObjectSizeInPoints);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectSizeInPointsNumber = java.text.NumberFormat.getInstance().parse(retObjectSizeInPoints_ToString);
+                    return retObjectSizeInPointsNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportSizeInPointsError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectSizeInPoints != null ? retObjectSizeInPoints.getClass() : "null", retObjectSizeInPoints_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportSizeInPointsError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1098,10 +1220,9 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectFontFamily = null;
         try {
             retObjectFontFamily = classInstance.Get("FontFamily");
-            JCObject val = (JCObject)retObjectFontFamily;
-            return new FontFamily(val);
+            return new FontFamily(retObjectFontFamily);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFontFamily != null ? retObjectFontFamily.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFontFamily != null ? retObjectFontFamily.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1120,10 +1241,9 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectStyle = null;
         try {
             retObjectStyle = classInstance.Get("Style");
-            JCObject val = (JCObject)retObjectStyle;
-            return new FontStyle(val);
+            return new FontStyle(retObjectStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStyle != null ? retObjectStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStyle != null ? retObjectStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1142,10 +1262,9 @@ public class Font extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectUnit = null;
         try {
             retObjectUnit = classInstance.Get("Unit");
-            JCObject val = (JCObject)retObjectUnit;
-            return new GraphicsUnit(val);
+            return new GraphicsUnit(retObjectUnit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnit != null ? retObjectUnit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnit != null ? retObjectUnit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

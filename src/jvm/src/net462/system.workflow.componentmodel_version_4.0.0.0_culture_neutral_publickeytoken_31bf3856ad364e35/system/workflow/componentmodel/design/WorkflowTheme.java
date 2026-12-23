@@ -274,10 +274,9 @@ public class WorkflowTheme extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetDesignerTheme = null;
         try {
             retObjectGetDesignerTheme = classInstance.Invoke("GetDesignerTheme", designer == null ? null : designer.getJCOInstance());
-            JCObject objGetDesignerTheme = (JCObject)retObjectGetDesignerTheme;
-            return new ActivityDesignerTheme(objGetDesignerTheme);
+            return new ActivityDesignerTheme(retObjectGetDesignerTheme);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDesignerTheme != null ? retObjectGetDesignerTheme.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDesignerTheme != null ? retObjectGetDesignerTheme.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -323,10 +322,9 @@ public class WorkflowTheme extends NetObject implements AutoCloseable {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new WorkflowTheme(objClone);
+            return new WorkflowTheme(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -370,10 +368,9 @@ public class WorkflowTheme extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateStandardTheme = null;
         try {
             retObjectCreateStandardTheme = classType.Invoke("CreateStandardTheme", standardThemeType == null ? null : standardThemeType.getJCOInstance());
-            JCObject objCreateStandardTheme = (JCObject)retObjectCreateStandardTheme;
-            return new WorkflowTheme(objCreateStandardTheme);
+            return new WorkflowTheme(retObjectCreateStandardTheme);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateStandardTheme != null ? retObjectCreateStandardTheme.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateStandardTheme != null ? retObjectCreateStandardTheme.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -419,10 +416,9 @@ public class WorkflowTheme extends NetObject implements AutoCloseable {
         java.lang.Object retObjectLoad = null;
         try {
             retObjectLoad = classType.Invoke("Load", serializationManager == null ? null : serializationManager.getJCOInstance(), themeFilePath);
-            JCObject objLoad = (JCObject)retObjectLoad;
-            return new WorkflowTheme(objLoad);
+            return new WorkflowTheme(retObjectLoad);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -470,10 +466,9 @@ public class WorkflowTheme extends NetObject implements AutoCloseable {
         java.lang.Object retObjectLoad = null;
         try {
             retObjectLoad = classType.Invoke("Load", themeFilePath);
-            JCObject objLoad = (JCObject)retObjectLoad;
-            return new WorkflowTheme(objLoad);
+            return new WorkflowTheme(retObjectLoad);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -521,10 +516,9 @@ public class WorkflowTheme extends NetObject implements AutoCloseable {
         java.lang.Object retObjectLoadThemeSettingFromRegistry = null;
         try {
             retObjectLoadThemeSettingFromRegistry = classType.Invoke("LoadThemeSettingFromRegistry");
-            JCObject objLoadThemeSettingFromRegistry = (JCObject)retObjectLoadThemeSettingFromRegistry;
-            return new WorkflowTheme(objLoadThemeSettingFromRegistry);
+            return new WorkflowTheme(retObjectLoadThemeSettingFromRegistry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadThemeSettingFromRegistry != null ? retObjectLoadThemeSettingFromRegistry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadThemeSettingFromRegistry != null ? retObjectLoadThemeSettingFromRegistry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -748,10 +742,9 @@ public class WorkflowTheme extends NetObject implements AutoCloseable {
         java.lang.Object retObjectStandardThemes = null;
         try {
             retObjectStandardThemes = classType.Get("StandardThemes");
-            JCObject val = (JCObject)retObjectStandardThemes;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectStandardThemes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStandardThemes != null ? retObjectStandardThemes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStandardThemes != null ? retObjectStandardThemes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -770,10 +763,9 @@ public class WorkflowTheme extends NetObject implements AutoCloseable {
         java.lang.Object retObjectDesignerThemes = null;
         try {
             retObjectDesignerThemes = classInstance.Get("DesignerThemes");
-            JCObject val = (JCObject)retObjectDesignerThemes;
-            return new IListImplementation(val);
+            return new IListImplementation(retObjectDesignerThemes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesignerThemes != null ? retObjectDesignerThemes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesignerThemes != null ? retObjectDesignerThemes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1130,10 +1122,9 @@ public class WorkflowTheme extends NetObject implements AutoCloseable {
         java.lang.Object retObjectAmbientTheme = null;
         try {
             retObjectAmbientTheme = classInstance.Get("AmbientTheme");
-            JCObject val = (JCObject)retObjectAmbientTheme;
-            return new AmbientTheme(val);
+            return new AmbientTheme(retObjectAmbientTheme);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAmbientTheme != null ? retObjectAmbientTheme.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAmbientTheme != null ? retObjectAmbientTheme.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1152,10 +1143,9 @@ public class WorkflowTheme extends NetObject implements AutoCloseable {
         java.lang.Object retObjectType = null;
         try {
             retObjectType = classInstance.Get("Type");
-            JCObject val = (JCObject)retObjectType;
-            return new ThemeType(val);
+            return new ThemeType(retObjectType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectType != null ? retObjectType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectType != null ? retObjectType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1203,10 +1193,9 @@ public class WorkflowTheme extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCurrentTheme = null;
         try {
             retObjectCurrentTheme = classType.Get("CurrentTheme");
-            JCObject val = (JCObject)retObjectCurrentTheme;
-            return new WorkflowTheme(val);
+            return new WorkflowTheme(retObjectCurrentTheme);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentTheme != null ? retObjectCurrentTheme.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentTheme != null ? retObjectCurrentTheme.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

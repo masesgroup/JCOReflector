@@ -351,10 +351,9 @@ public class TreeNode extends system.MarshalByRefObject  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1146,10 +1145,9 @@ public class TreeNode extends system.MarshalByRefObject  {
         java.lang.Object retObjectBackColor = null;
         try {
             retObjectBackColor = classInstance.Get("BackColor");
-            JCObject val = (JCObject)retObjectBackColor;
-            return new Color(val);
+            return new Color(retObjectBackColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBackColor != null ? retObjectBackColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBackColor != null ? retObjectBackColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1198,10 +1196,9 @@ public class TreeNode extends system.MarshalByRefObject  {
         java.lang.Object retObjectForeColor = null;
         try {
             retObjectForeColor = classInstance.Get("ForeColor");
-            JCObject val = (JCObject)retObjectForeColor;
-            return new Color(val);
+            return new Color(retObjectForeColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForeColor != null ? retObjectForeColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForeColor != null ? retObjectForeColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1250,10 +1247,9 @@ public class TreeNode extends system.MarshalByRefObject  {
         java.lang.Object retObjectNodeFont = null;
         try {
             retObjectNodeFont = classInstance.Get("NodeFont");
-            JCObject val = (JCObject)retObjectNodeFont;
-            return new Font(val);
+            return new Font(retObjectNodeFont);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNodeFont != null ? retObjectNodeFont.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNodeFont != null ? retObjectNodeFont.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1314,10 +1310,9 @@ public class TreeNode extends system.MarshalByRefObject  {
         java.lang.Object retObjectBounds = null;
         try {
             retObjectBounds = classInstance.Get("Bounds");
-            JCObject val = (JCObject)retObjectBounds;
-            return new Rectangle(val);
+            return new Rectangle(retObjectBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBounds != null ? retObjectBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBounds != null ? retObjectBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1336,10 +1331,9 @@ public class TreeNode extends system.MarshalByRefObject  {
         java.lang.Object retObjectTag = null;
         try {
             retObjectTag = classInstance.Get("Tag");
-            JCObject val = (JCObject)retObjectTag;
-            return new NetObject(val);
+            return new NetObject(retObjectTag);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTag != null ? retObjectTag.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTag != null ? retObjectTag.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1686,10 +1680,9 @@ public class TreeNode extends system.MarshalByRefObject  {
         java.lang.Object retObjectContextMenu = null;
         try {
             retObjectContextMenu = classInstance.Get("ContextMenu");
-            JCObject val = (JCObject)retObjectContextMenu;
-            return new ContextMenu(val);
+            return new ContextMenu(retObjectContextMenu);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextMenu != null ? retObjectContextMenu.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextMenu != null ? retObjectContextMenu.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1725,10 +1718,9 @@ public class TreeNode extends system.MarshalByRefObject  {
         java.lang.Object retObjectContextMenuStrip = null;
         try {
             retObjectContextMenuStrip = classInstance.Get("ContextMenuStrip");
-            JCObject val = (JCObject)retObjectContextMenuStrip;
-            return new ContextMenuStrip(val);
+            return new ContextMenuStrip(retObjectContextMenuStrip);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextMenuStrip != null ? retObjectContextMenuStrip.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextMenuStrip != null ? retObjectContextMenuStrip.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1764,10 +1756,9 @@ public class TreeNode extends system.MarshalByRefObject  {
         java.lang.Object retObjectFirstNode = null;
         try {
             retObjectFirstNode = classInstance.Get("FirstNode");
-            JCObject val = (JCObject)retObjectFirstNode;
-            return new TreeNode(val);
+            return new TreeNode(retObjectFirstNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFirstNode != null ? retObjectFirstNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFirstNode != null ? retObjectFirstNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1786,10 +1777,9 @@ public class TreeNode extends system.MarshalByRefObject  {
         java.lang.Object retObjectLastNode = null;
         try {
             retObjectLastNode = classInstance.Get("LastNode");
-            JCObject val = (JCObject)retObjectLastNode;
-            return new TreeNode(val);
+            return new TreeNode(retObjectLastNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLastNode != null ? retObjectLastNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLastNode != null ? retObjectLastNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1809,10 +1799,9 @@ public class TreeNode extends system.MarshalByRefObject  {
         java.lang.Object retObjectNextNode = null;
         try {
             retObjectNextNode = classInstance.Get("NextNode");
-            JCObject val = (JCObject)retObjectNextNode;
-            return new TreeNode(val);
+            return new TreeNode(retObjectNextNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNextNode != null ? retObjectNextNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNextNode != null ? retObjectNextNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1841,10 +1830,9 @@ public class TreeNode extends system.MarshalByRefObject  {
         java.lang.Object retObjectNextVisibleNode = null;
         try {
             retObjectNextVisibleNode = classInstance.Get("NextVisibleNode");
-            JCObject val = (JCObject)retObjectNextVisibleNode;
-            return new TreeNode(val);
+            return new TreeNode(retObjectNextVisibleNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNextVisibleNode != null ? retObjectNextVisibleNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNextVisibleNode != null ? retObjectNextVisibleNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1863,10 +1851,9 @@ public class TreeNode extends system.MarshalByRefObject  {
         java.lang.Object retObjectParent = null;
         try {
             retObjectParent = classInstance.Get("Parent");
-            JCObject val = (JCObject)retObjectParent;
-            return new TreeNode(val);
+            return new TreeNode(retObjectParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1886,10 +1873,9 @@ public class TreeNode extends system.MarshalByRefObject  {
         java.lang.Object retObjectPrevNode = null;
         try {
             retObjectPrevNode = classInstance.Get("PrevNode");
-            JCObject val = (JCObject)retObjectPrevNode;
-            return new TreeNode(val);
+            return new TreeNode(retObjectPrevNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrevNode != null ? retObjectPrevNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrevNode != null ? retObjectPrevNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1918,10 +1904,9 @@ public class TreeNode extends system.MarshalByRefObject  {
         java.lang.Object retObjectPrevVisibleNode = null;
         try {
             retObjectPrevVisibleNode = classInstance.Get("PrevVisibleNode");
-            JCObject val = (JCObject)retObjectPrevVisibleNode;
-            return new TreeNode(val);
+            return new TreeNode(retObjectPrevVisibleNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrevVisibleNode != null ? retObjectPrevVisibleNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrevVisibleNode != null ? retObjectPrevVisibleNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1940,10 +1925,9 @@ public class TreeNode extends system.MarshalByRefObject  {
         java.lang.Object retObjectNodes = null;
         try {
             retObjectNodes = classInstance.Get("Nodes");
-            JCObject val = (JCObject)retObjectNodes;
-            return new TreeNodeCollection(val);
+            return new TreeNodeCollection(retObjectNodes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNodes != null ? retObjectNodes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNodes != null ? retObjectNodes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1962,10 +1946,9 @@ public class TreeNode extends system.MarshalByRefObject  {
         java.lang.Object retObjectTreeView = null;
         try {
             retObjectTreeView = classInstance.Get("TreeView");
-            JCObject val = (JCObject)retObjectTreeView;
-            return new TreeView(val);
+            return new TreeView(retObjectTreeView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTreeView != null ? retObjectTreeView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTreeView != null ? retObjectTreeView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

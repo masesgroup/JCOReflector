@@ -183,10 +183,9 @@ public class TypeMapping extends NetObject  {
         java.lang.Object retObjectGetOrCreateExternalTypeMapping = null;
         try {
             retObjectGetOrCreateExternalTypeMapping = classType.Invoke("GetOrCreateExternalTypeMapping");
-            JCObject objGetOrCreateExternalTypeMapping = (JCObject)retObjectGetOrCreateExternalTypeMapping;
-            return new IReadOnlyDictionary_2Implementation(objGetOrCreateExternalTypeMapping);
+            return new IReadOnlyDictionary_2Implementation(retObjectGetOrCreateExternalTypeMapping);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetOrCreateExternalTypeMapping != null ? retObjectGetOrCreateExternalTypeMapping.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetOrCreateExternalTypeMapping != null ? retObjectGetOrCreateExternalTypeMapping.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -219,10 +218,9 @@ public class TypeMapping extends NetObject  {
         java.lang.Object retObjectGetOrCreateProxyTypeMapping = null;
         try {
             retObjectGetOrCreateProxyTypeMapping = classType.Invoke("GetOrCreateProxyTypeMapping");
-            JCObject objGetOrCreateProxyTypeMapping = (JCObject)retObjectGetOrCreateProxyTypeMapping;
-            return new IReadOnlyDictionary_2Implementation(objGetOrCreateProxyTypeMapping);
+            return new IReadOnlyDictionary_2Implementation(retObjectGetOrCreateProxyTypeMapping);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetOrCreateProxyTypeMapping != null ? retObjectGetOrCreateProxyTypeMapping.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetOrCreateProxyTypeMapping != null ? retObjectGetOrCreateProxyTypeMapping.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

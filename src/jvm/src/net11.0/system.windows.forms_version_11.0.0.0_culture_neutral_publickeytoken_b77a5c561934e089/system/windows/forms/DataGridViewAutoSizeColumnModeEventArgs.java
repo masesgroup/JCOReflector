@@ -194,10 +194,9 @@ public class DataGridViewAutoSizeColumnModeEventArgs extends system.EventArgs  {
         java.lang.Object retObjectPreviousMode = null;
         try {
             retObjectPreviousMode = classInstance.Get("PreviousMode");
-            JCObject val = (JCObject)retObjectPreviousMode;
-            return new DataGridViewAutoSizeColumnMode(val);
+            return new DataGridViewAutoSizeColumnMode(retObjectPreviousMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreviousMode != null ? retObjectPreviousMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreviousMode != null ? retObjectPreviousMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +215,9 @@ public class DataGridViewAutoSizeColumnModeEventArgs extends system.EventArgs  {
         java.lang.Object retObjectColumn = null;
         try {
             retObjectColumn = classInstance.Get("Column");
-            JCObject val = (JCObject)retObjectColumn;
-            return new DataGridViewColumn(val);
+            return new DataGridViewColumn(retObjectColumn);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColumn != null ? retObjectColumn.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColumn != null ? retObjectColumn.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

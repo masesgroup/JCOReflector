@@ -184,10 +184,9 @@ public class BinaryExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectUpdate = null;
         try {
             retObjectUpdate = classInstance.Invoke("Update", left == null ? null : left.getJCOInstance(), conversion == null ? null : conversion.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objUpdate = (JCObject)retObjectUpdate;
-            return new BinaryExpression(objUpdate);
+            return new BinaryExpression(retObjectUpdate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUpdate != null ? retObjectUpdate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUpdate != null ? retObjectUpdate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -219,10 +218,9 @@ public class BinaryExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectReduce = null;
         try {
             retObjectReduce = classInstance.Invoke("Reduce");
-            JCObject objReduce = (JCObject)retObjectReduce;
-            return new Expression(objReduce);
+            return new Expression(retObjectReduce);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReduce != null ? retObjectReduce.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReduce != null ? retObjectReduce.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -303,10 +301,9 @@ public class BinaryExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectLeft = null;
         try {
             retObjectLeft = classInstance.Get("Left");
-            JCObject val = (JCObject)retObjectLeft;
-            return new Expression(val);
+            return new Expression(retObjectLeft);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLeft != null ? retObjectLeft.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLeft != null ? retObjectLeft.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -325,10 +322,9 @@ public class BinaryExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectRight = null;
         try {
             retObjectRight = classInstance.Get("Right");
-            JCObject val = (JCObject)retObjectRight;
-            return new Expression(val);
+            return new Expression(retObjectRight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRight != null ? retObjectRight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRight != null ? retObjectRight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -347,10 +343,9 @@ public class BinaryExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectConversion = null;
         try {
             retObjectConversion = classInstance.Get("Conversion");
-            JCObject val = (JCObject)retObjectConversion;
-            return new LambdaExpression(val);
+            return new LambdaExpression(retObjectConversion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConversion != null ? retObjectConversion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConversion != null ? retObjectConversion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -369,10 +364,9 @@ public class BinaryExpression extends system.linq.expressions.Expression  {
         java.lang.Object retObjectMethod = null;
         try {
             retObjectMethod = classInstance.Get("Method");
-            JCObject val = (JCObject)retObjectMethod;
-            return new MethodInfo(val);
+            return new MethodInfo(retObjectMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMethod != null ? retObjectMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMethod != null ? retObjectMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

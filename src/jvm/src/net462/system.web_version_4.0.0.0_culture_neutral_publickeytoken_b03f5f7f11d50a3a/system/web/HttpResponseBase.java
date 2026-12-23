@@ -190,10 +190,9 @@ public class HttpResponseBase extends NetObject  {
         java.lang.Object retObjectBeginFlush = null;
         try {
             retObjectBeginFlush = classInstance.Invoke("BeginFlush", callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginFlush = (JCObject)retObjectBeginFlush;
-            return new IAsyncResultImplementation(objBeginFlush);
+            return new IAsyncResultImplementation(retObjectBeginFlush);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginFlush != null ? retObjectBeginFlush.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginFlush != null ? retObjectBeginFlush.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -236,10 +235,9 @@ public class HttpResponseBase extends NetObject  {
         java.lang.Object retObjectFlushAsync = null;
         try {
             retObjectFlushAsync = classInstance.Invoke("FlushAsync");
-            JCObject objFlushAsync = (JCObject)retObjectFlushAsync;
-            return new Task(objFlushAsync);
+            return new Task(retObjectFlushAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlushAsync != null ? retObjectFlushAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlushAsync != null ? retObjectFlushAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -260,10 +258,9 @@ public class HttpResponseBase extends NetObject  {
         java.lang.Object retObjectAddOnSendingHeaders = null;
         try {
             retObjectAddOnSendingHeaders = classInstance.Invoke("AddOnSendingHeaders", callback);
-            JCObject objAddOnSendingHeaders = (JCObject)retObjectAddOnSendingHeaders;
-            return new ISubscriptionTokenImplementation(objAddOnSendingHeaders);
+            return new ISubscriptionTokenImplementation(retObjectAddOnSendingHeaders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddOnSendingHeaders != null ? retObjectAddOnSendingHeaders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddOnSendingHeaders != null ? retObjectAddOnSendingHeaders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1815,10 +1812,9 @@ public class HttpResponseBase extends NetObject  {
         java.lang.Object retObjectHeaders = null;
         try {
             retObjectHeaders = classInstance.Get("Headers");
-            JCObject val = (JCObject)retObjectHeaders;
-            return new NameValueCollection(val);
+            return new NameValueCollection(retObjectHeaders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaders != null ? retObjectHeaders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaders != null ? retObjectHeaders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1838,10 +1834,9 @@ public class HttpResponseBase extends NetObject  {
         java.lang.Object retObjectExpiresAbsolute = null;
         try {
             retObjectExpiresAbsolute = classInstance.Get("ExpiresAbsolute");
-            JCObject val = (JCObject)retObjectExpiresAbsolute;
-            return new DateTime(val);
+            return new DateTime(retObjectExpiresAbsolute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpiresAbsolute != null ? retObjectExpiresAbsolute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpiresAbsolute != null ? retObjectExpiresAbsolute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1879,10 +1874,9 @@ public class HttpResponseBase extends NetObject  {
         java.lang.Object retObjectFilter = null;
         try {
             retObjectFilter = classInstance.Get("Filter");
-            JCObject val = (JCObject)retObjectFilter;
-            return new Stream(val);
+            return new Stream(retObjectFilter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFilter != null ? retObjectFilter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFilter != null ? retObjectFilter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1920,10 +1914,9 @@ public class HttpResponseBase extends NetObject  {
         java.lang.Object retObjectOutputStream = null;
         try {
             retObjectOutputStream = classInstance.Get("OutputStream");
-            JCObject val = (JCObject)retObjectOutputStream;
-            return new Stream(val);
+            return new Stream(retObjectOutputStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutputStream != null ? retObjectOutputStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutputStream != null ? retObjectOutputStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1943,10 +1936,9 @@ public class HttpResponseBase extends NetObject  {
         java.lang.Object retObjectOutput = null;
         try {
             retObjectOutput = classInstance.Get("Output");
-            JCObject val = (JCObject)retObjectOutput;
-            return new TextWriter(val);
+            return new TextWriter(retObjectOutput);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutput != null ? retObjectOutput.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutput != null ? retObjectOutput.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2224,10 +2216,9 @@ public class HttpResponseBase extends NetObject  {
         java.lang.Object retObjectContentEncoding = null;
         try {
             retObjectContentEncoding = classInstance.Get("ContentEncoding");
-            JCObject val = (JCObject)retObjectContentEncoding;
-            return new Encoding(val);
+            return new Encoding(retObjectContentEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContentEncoding != null ? retObjectContentEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContentEncoding != null ? retObjectContentEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2265,10 +2256,9 @@ public class HttpResponseBase extends NetObject  {
         java.lang.Object retObjectHeaderEncoding = null;
         try {
             retObjectHeaderEncoding = classInstance.Get("HeaderEncoding");
-            JCObject val = (JCObject)retObjectHeaderEncoding;
-            return new Encoding(val);
+            return new Encoding(retObjectHeaderEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaderEncoding != null ? retObjectHeaderEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaderEncoding != null ? retObjectHeaderEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2306,10 +2296,9 @@ public class HttpResponseBase extends NetObject  {
         java.lang.Object retObjectClientDisconnectedToken = null;
         try {
             retObjectClientDisconnectedToken = classInstance.Get("ClientDisconnectedToken");
-            JCObject val = (JCObject)retObjectClientDisconnectedToken;
-            return new CancellationToken(val);
+            return new CancellationToken(retObjectClientDisconnectedToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientDisconnectedToken != null ? retObjectClientDisconnectedToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientDisconnectedToken != null ? retObjectClientDisconnectedToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2329,10 +2318,9 @@ public class HttpResponseBase extends NetObject  {
         java.lang.Object retObjectCache = null;
         try {
             retObjectCache = classInstance.Get("Cache");
-            JCObject val = (JCObject)retObjectCache;
-            return new HttpCachePolicyBase(val);
+            return new HttpCachePolicyBase(retObjectCache);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCache != null ? retObjectCache.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCache != null ? retObjectCache.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2352,10 +2340,9 @@ public class HttpResponseBase extends NetObject  {
         java.lang.Object retObjectCookies = null;
         try {
             retObjectCookies = classInstance.Get("Cookies");
-            JCObject val = (JCObject)retObjectCookies;
-            return new HttpCookieCollection(val);
+            return new HttpCookieCollection(retObjectCookies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCookies != null ? retObjectCookies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCookies != null ? retObjectCookies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

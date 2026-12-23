@@ -279,10 +279,9 @@ public class DesignSurface extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateNestedContainer = null;
         try {
             retObjectCreateNestedContainer = classInstance.Invoke("CreateNestedContainer", owningComponent == null ? null : owningComponent.getJCOInstance());
-            JCObject objCreateNestedContainer = (JCObject)retObjectCreateNestedContainer;
-            return new INestedContainerImplementation(objCreateNestedContainer);
+            return new INestedContainerImplementation(retObjectCreateNestedContainer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateNestedContainer != null ? retObjectCreateNestedContainer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateNestedContainer != null ? retObjectCreateNestedContainer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -306,10 +305,9 @@ public class DesignSurface extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateNestedContainer = null;
         try {
             retObjectCreateNestedContainer = classInstance.Invoke("CreateNestedContainer", owningComponent == null ? null : owningComponent.getJCOInstance(), containerName);
-            JCObject objCreateNestedContainer = (JCObject)retObjectCreateNestedContainer;
-            return new INestedContainerImplementation(objCreateNestedContainer);
+            return new INestedContainerImplementation(retObjectCreateNestedContainer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateNestedContainer != null ? retObjectCreateNestedContainer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateNestedContainer != null ? retObjectCreateNestedContainer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -333,10 +331,9 @@ public class DesignSurface extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetService = null;
         try {
             retObjectGetService = classInstance.Invoke("GetService", serviceType == null ? null : serviceType.getJCOInstance());
-            JCObject objGetService = (JCObject)retObjectGetService;
-            return new NetObject(objGetService);
+            return new NetObject(retObjectGetService);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetService != null ? retObjectGetService.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetService != null ? retObjectGetService.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -525,10 +522,9 @@ public class DesignSurface extends NetObject implements AutoCloseable {
         java.lang.Object retObjectLoadErrors = null;
         try {
             retObjectLoadErrors = classInstance.Get("LoadErrors");
-            JCObject val = (JCObject)retObjectLoadErrors;
-            return new ICollectionImplementation(val);
+            return new ICollectionImplementation(retObjectLoadErrors);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadErrors != null ? retObjectLoadErrors.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadErrors != null ? retObjectLoadErrors.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -548,10 +544,9 @@ public class DesignSurface extends NetObject implements AutoCloseable {
         java.lang.Object retObjectComponentContainer = null;
         try {
             retObjectComponentContainer = classInstance.Get("ComponentContainer");
-            JCObject val = (JCObject)retObjectComponentContainer;
-            return new IContainerImplementation(val);
+            return new IContainerImplementation(retObjectComponentContainer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectComponentContainer != null ? retObjectComponentContainer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectComponentContainer != null ? retObjectComponentContainer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -585,10 +580,9 @@ public class DesignSurface extends NetObject implements AutoCloseable {
         java.lang.Object retObjectView = null;
         try {
             retObjectView = classInstance.Get("View");
-            JCObject val = (JCObject)retObjectView;
-            return new NetObject(val);
+            return new NetObject(retObjectView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectView != null ? retObjectView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectView != null ? retObjectView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

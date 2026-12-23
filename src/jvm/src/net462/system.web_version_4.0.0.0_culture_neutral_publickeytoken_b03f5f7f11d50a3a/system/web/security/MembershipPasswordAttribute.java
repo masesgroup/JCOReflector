@@ -387,10 +387,9 @@ public class MembershipPasswordAttribute extends system.componentmodel.dataannot
         java.lang.Object retObjectPasswordStrengthRegexTimeout = null;
         try {
             retObjectPasswordStrengthRegexTimeout = classInstance.Get("PasswordStrengthRegexTimeout");
-            JCObject val = (JCObject)retObjectPasswordStrengthRegexTimeout;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectPasswordStrengthRegexTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPasswordStrengthRegexTimeout != null ? retObjectPasswordStrengthRegexTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPasswordStrengthRegexTimeout != null ? retObjectPasswordStrengthRegexTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -593,10 +592,9 @@ public class MembershipPasswordAttribute extends system.componentmodel.dataannot
         java.lang.Object retObjectResourceType = null;
         try {
             retObjectResourceType = classInstance.Get("ResourceType");
-            JCObject val = (JCObject)retObjectResourceType;
-            return new NetType(val);
+            return new NetType(retObjectResourceType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResourceType != null ? retObjectResourceType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResourceType != null ? retObjectResourceType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

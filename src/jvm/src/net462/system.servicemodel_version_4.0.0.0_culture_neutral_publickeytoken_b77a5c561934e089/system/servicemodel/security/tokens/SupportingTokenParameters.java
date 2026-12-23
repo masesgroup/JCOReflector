@@ -193,10 +193,9 @@ public class SupportingTokenParameters extends NetObject  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new SupportingTokenParameters(objClone);
+            return new SupportingTokenParameters(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -236,10 +235,9 @@ public class SupportingTokenParameters extends NetObject  {
         java.lang.Object retObjectEndorsing = null;
         try {
             retObjectEndorsing = classInstance.Get("Endorsing");
-            JCObject val = (JCObject)retObjectEndorsing;
-            return new Collection_1(val);
+            return new Collection_1(retObjectEndorsing);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndorsing != null ? retObjectEndorsing.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndorsing != null ? retObjectEndorsing.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -258,10 +256,9 @@ public class SupportingTokenParameters extends NetObject  {
         java.lang.Object retObjectSigned = null;
         try {
             retObjectSigned = classInstance.Get("Signed");
-            JCObject val = (JCObject)retObjectSigned;
-            return new Collection_1(val);
+            return new Collection_1(retObjectSigned);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSigned != null ? retObjectSigned.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSigned != null ? retObjectSigned.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -280,10 +277,9 @@ public class SupportingTokenParameters extends NetObject  {
         java.lang.Object retObjectSignedEncrypted = null;
         try {
             retObjectSignedEncrypted = classInstance.Get("SignedEncrypted");
-            JCObject val = (JCObject)retObjectSignedEncrypted;
-            return new Collection_1(val);
+            return new Collection_1(retObjectSignedEncrypted);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSignedEncrypted != null ? retObjectSignedEncrypted.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSignedEncrypted != null ? retObjectSignedEncrypted.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -302,10 +298,9 @@ public class SupportingTokenParameters extends NetObject  {
         java.lang.Object retObjectSignedEndorsing = null;
         try {
             retObjectSignedEndorsing = classInstance.Get("SignedEndorsing");
-            JCObject val = (JCObject)retObjectSignedEndorsing;
-            return new Collection_1(val);
+            return new Collection_1(retObjectSignedEndorsing);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSignedEndorsing != null ? retObjectSignedEndorsing.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSignedEndorsing != null ? retObjectSignedEndorsing.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

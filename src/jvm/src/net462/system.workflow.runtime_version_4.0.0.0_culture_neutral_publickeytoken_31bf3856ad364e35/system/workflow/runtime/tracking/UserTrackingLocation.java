@@ -482,10 +482,9 @@ public class UserTrackingLocation extends NetObject  {
         java.lang.Object retObjectActivityType = null;
         try {
             retObjectActivityType = classInstance.Get("ActivityType");
-            JCObject val = (JCObject)retObjectActivityType;
-            return new NetType(val);
+            return new NetType(retObjectActivityType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivityType != null ? retObjectActivityType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivityType != null ? retObjectActivityType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -521,10 +520,9 @@ public class UserTrackingLocation extends NetObject  {
         java.lang.Object retObjectArgumentType = null;
         try {
             retObjectArgumentType = classInstance.Get("ArgumentType");
-            JCObject val = (JCObject)retObjectArgumentType;
-            return new NetType(val);
+            return new NetType(retObjectArgumentType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectArgumentType != null ? retObjectArgumentType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectArgumentType != null ? retObjectArgumentType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -560,10 +558,9 @@ public class UserTrackingLocation extends NetObject  {
         java.lang.Object retObjectConditions = null;
         try {
             retObjectConditions = classInstance.Get("Conditions");
-            JCObject val = (JCObject)retObjectConditions;
-            return new TrackingConditionCollection(val);
+            return new TrackingConditionCollection(retObjectConditions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConditions != null ? retObjectConditions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConditions != null ? retObjectConditions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

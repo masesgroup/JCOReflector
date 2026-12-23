@@ -491,10 +491,9 @@ public class FileDialog extends microsoft.win32.CommonDialog  {
         java.lang.Object retObjectCustomPlaces = null;
         try {
             retObjectCustomPlaces = classInstance.Get("CustomPlaces");
-            JCObject val = (JCObject)retObjectCustomPlaces;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectCustomPlaces);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCustomPlaces != null ? retObjectCustomPlaces.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCustomPlaces != null ? retObjectCustomPlaces.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

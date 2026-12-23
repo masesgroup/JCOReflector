@@ -255,10 +255,9 @@ public class StatusBar extends system.windows.controls.ItemsControl  {
         java.lang.Object retObjectItemContainerTemplateSelector = null;
         try {
             retObjectItemContainerTemplateSelector = classInstance.Get("ItemContainerTemplateSelector");
-            JCObject val = (JCObject)retObjectItemContainerTemplateSelector;
-            return new ItemContainerTemplateSelector(val);
+            return new ItemContainerTemplateSelector(retObjectItemContainerTemplateSelector);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItemContainerTemplateSelector != null ? retObjectItemContainerTemplateSelector.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItemContainerTemplateSelector != null ? retObjectItemContainerTemplateSelector.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -303,10 +302,9 @@ public class StatusBar extends system.windows.controls.ItemsControl  {
         java.lang.Object retObjectSeparatorStyleKey = null;
         try {
             retObjectSeparatorStyleKey = classType.Get("SeparatorStyleKey");
-            JCObject val = (JCObject)retObjectSeparatorStyleKey;
-            return new ResourceKey(val);
+            return new ResourceKey(retObjectSeparatorStyleKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSeparatorStyleKey != null ? retObjectSeparatorStyleKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSeparatorStyleKey != null ? retObjectSeparatorStyleKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

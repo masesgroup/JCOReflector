@@ -352,10 +352,9 @@ public class TransactionFlowElement extends system.servicemodel.configuration.Bi
         java.lang.Object retObjectTransactionProtocol = null;
         try {
             retObjectTransactionProtocol = classInstance.Get("TransactionProtocol");
-            JCObject val = (JCObject)retObjectTransactionProtocol;
-            return new TransactionProtocol(val);
+            return new TransactionProtocol(retObjectTransactionProtocol);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransactionProtocol != null ? retObjectTransactionProtocol.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransactionProtocol != null ? retObjectTransactionProtocol.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

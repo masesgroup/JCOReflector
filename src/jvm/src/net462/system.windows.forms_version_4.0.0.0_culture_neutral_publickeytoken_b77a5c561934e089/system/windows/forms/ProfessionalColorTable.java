@@ -232,10 +232,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectButtonCheckedGradientBegin = null;
         try {
             retObjectButtonCheckedGradientBegin = classInstance.Get("ButtonCheckedGradientBegin");
-            JCObject val = (JCObject)retObjectButtonCheckedGradientBegin;
-            return new Color(val);
+            return new Color(retObjectButtonCheckedGradientBegin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectButtonCheckedGradientBegin != null ? retObjectButtonCheckedGradientBegin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectButtonCheckedGradientBegin != null ? retObjectButtonCheckedGradientBegin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -262,10 +261,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectButtonCheckedGradientEnd = null;
         try {
             retObjectButtonCheckedGradientEnd = classInstance.Get("ButtonCheckedGradientEnd");
-            JCObject val = (JCObject)retObjectButtonCheckedGradientEnd;
-            return new Color(val);
+            return new Color(retObjectButtonCheckedGradientEnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectButtonCheckedGradientEnd != null ? retObjectButtonCheckedGradientEnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectButtonCheckedGradientEnd != null ? retObjectButtonCheckedGradientEnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -292,10 +290,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectButtonCheckedGradientMiddle = null;
         try {
             retObjectButtonCheckedGradientMiddle = classInstance.Get("ButtonCheckedGradientMiddle");
-            JCObject val = (JCObject)retObjectButtonCheckedGradientMiddle;
-            return new Color(val);
+            return new Color(retObjectButtonCheckedGradientMiddle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectButtonCheckedGradientMiddle != null ? retObjectButtonCheckedGradientMiddle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectButtonCheckedGradientMiddle != null ? retObjectButtonCheckedGradientMiddle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -322,10 +319,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectButtonCheckedHighlight = null;
         try {
             retObjectButtonCheckedHighlight = classInstance.Get("ButtonCheckedHighlight");
-            JCObject val = (JCObject)retObjectButtonCheckedHighlight;
-            return new Color(val);
+            return new Color(retObjectButtonCheckedHighlight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectButtonCheckedHighlight != null ? retObjectButtonCheckedHighlight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectButtonCheckedHighlight != null ? retObjectButtonCheckedHighlight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -344,10 +340,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectButtonCheckedHighlightBorder = null;
         try {
             retObjectButtonCheckedHighlightBorder = classInstance.Get("ButtonCheckedHighlightBorder");
-            JCObject val = (JCObject)retObjectButtonCheckedHighlightBorder;
-            return new Color(val);
+            return new Color(retObjectButtonCheckedHighlightBorder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectButtonCheckedHighlightBorder != null ? retObjectButtonCheckedHighlightBorder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectButtonCheckedHighlightBorder != null ? retObjectButtonCheckedHighlightBorder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -374,10 +369,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectButtonPressedBorder = null;
         try {
             retObjectButtonPressedBorder = classInstance.Get("ButtonPressedBorder");
-            JCObject val = (JCObject)retObjectButtonPressedBorder;
-            return new Color(val);
+            return new Color(retObjectButtonPressedBorder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectButtonPressedBorder != null ? retObjectButtonPressedBorder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectButtonPressedBorder != null ? retObjectButtonPressedBorder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -404,10 +398,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectButtonPressedGradientBegin = null;
         try {
             retObjectButtonPressedGradientBegin = classInstance.Get("ButtonPressedGradientBegin");
-            JCObject val = (JCObject)retObjectButtonPressedGradientBegin;
-            return new Color(val);
+            return new Color(retObjectButtonPressedGradientBegin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectButtonPressedGradientBegin != null ? retObjectButtonPressedGradientBegin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectButtonPressedGradientBegin != null ? retObjectButtonPressedGradientBegin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -434,10 +427,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectButtonPressedGradientEnd = null;
         try {
             retObjectButtonPressedGradientEnd = classInstance.Get("ButtonPressedGradientEnd");
-            JCObject val = (JCObject)retObjectButtonPressedGradientEnd;
-            return new Color(val);
+            return new Color(retObjectButtonPressedGradientEnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectButtonPressedGradientEnd != null ? retObjectButtonPressedGradientEnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectButtonPressedGradientEnd != null ? retObjectButtonPressedGradientEnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -464,10 +456,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectButtonPressedGradientMiddle = null;
         try {
             retObjectButtonPressedGradientMiddle = classInstance.Get("ButtonPressedGradientMiddle");
-            JCObject val = (JCObject)retObjectButtonPressedGradientMiddle;
-            return new Color(val);
+            return new Color(retObjectButtonPressedGradientMiddle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectButtonPressedGradientMiddle != null ? retObjectButtonPressedGradientMiddle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectButtonPressedGradientMiddle != null ? retObjectButtonPressedGradientMiddle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -494,10 +485,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectButtonPressedHighlight = null;
         try {
             retObjectButtonPressedHighlight = classInstance.Get("ButtonPressedHighlight");
-            JCObject val = (JCObject)retObjectButtonPressedHighlight;
-            return new Color(val);
+            return new Color(retObjectButtonPressedHighlight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectButtonPressedHighlight != null ? retObjectButtonPressedHighlight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectButtonPressedHighlight != null ? retObjectButtonPressedHighlight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -516,10 +506,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectButtonPressedHighlightBorder = null;
         try {
             retObjectButtonPressedHighlightBorder = classInstance.Get("ButtonPressedHighlightBorder");
-            JCObject val = (JCObject)retObjectButtonPressedHighlightBorder;
-            return new Color(val);
+            return new Color(retObjectButtonPressedHighlightBorder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectButtonPressedHighlightBorder != null ? retObjectButtonPressedHighlightBorder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectButtonPressedHighlightBorder != null ? retObjectButtonPressedHighlightBorder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -546,10 +535,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectButtonSelectedBorder = null;
         try {
             retObjectButtonSelectedBorder = classInstance.Get("ButtonSelectedBorder");
-            JCObject val = (JCObject)retObjectButtonSelectedBorder;
-            return new Color(val);
+            return new Color(retObjectButtonSelectedBorder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectButtonSelectedBorder != null ? retObjectButtonSelectedBorder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectButtonSelectedBorder != null ? retObjectButtonSelectedBorder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -576,10 +564,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectButtonSelectedGradientBegin = null;
         try {
             retObjectButtonSelectedGradientBegin = classInstance.Get("ButtonSelectedGradientBegin");
-            JCObject val = (JCObject)retObjectButtonSelectedGradientBegin;
-            return new Color(val);
+            return new Color(retObjectButtonSelectedGradientBegin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectButtonSelectedGradientBegin != null ? retObjectButtonSelectedGradientBegin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectButtonSelectedGradientBegin != null ? retObjectButtonSelectedGradientBegin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -606,10 +593,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectButtonSelectedGradientEnd = null;
         try {
             retObjectButtonSelectedGradientEnd = classInstance.Get("ButtonSelectedGradientEnd");
-            JCObject val = (JCObject)retObjectButtonSelectedGradientEnd;
-            return new Color(val);
+            return new Color(retObjectButtonSelectedGradientEnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectButtonSelectedGradientEnd != null ? retObjectButtonSelectedGradientEnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectButtonSelectedGradientEnd != null ? retObjectButtonSelectedGradientEnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -636,10 +622,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectButtonSelectedGradientMiddle = null;
         try {
             retObjectButtonSelectedGradientMiddle = classInstance.Get("ButtonSelectedGradientMiddle");
-            JCObject val = (JCObject)retObjectButtonSelectedGradientMiddle;
-            return new Color(val);
+            return new Color(retObjectButtonSelectedGradientMiddle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectButtonSelectedGradientMiddle != null ? retObjectButtonSelectedGradientMiddle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectButtonSelectedGradientMiddle != null ? retObjectButtonSelectedGradientMiddle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -666,10 +651,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectButtonSelectedHighlight = null;
         try {
             retObjectButtonSelectedHighlight = classInstance.Get("ButtonSelectedHighlight");
-            JCObject val = (JCObject)retObjectButtonSelectedHighlight;
-            return new Color(val);
+            return new Color(retObjectButtonSelectedHighlight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectButtonSelectedHighlight != null ? retObjectButtonSelectedHighlight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectButtonSelectedHighlight != null ? retObjectButtonSelectedHighlight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -694,10 +678,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectButtonSelectedHighlightBorder = null;
         try {
             retObjectButtonSelectedHighlightBorder = classInstance.Get("ButtonSelectedHighlightBorder");
-            JCObject val = (JCObject)retObjectButtonSelectedHighlightBorder;
-            return new Color(val);
+            return new Color(retObjectButtonSelectedHighlightBorder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectButtonSelectedHighlightBorder != null ? retObjectButtonSelectedHighlightBorder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectButtonSelectedHighlightBorder != null ? retObjectButtonSelectedHighlightBorder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -724,10 +707,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectCheckBackground = null;
         try {
             retObjectCheckBackground = classInstance.Get("CheckBackground");
-            JCObject val = (JCObject)retObjectCheckBackground;
-            return new Color(val);
+            return new Color(retObjectCheckBackground);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCheckBackground != null ? retObjectCheckBackground.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCheckBackground != null ? retObjectCheckBackground.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -754,10 +736,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectCheckPressedBackground = null;
         try {
             retObjectCheckPressedBackground = classInstance.Get("CheckPressedBackground");
-            JCObject val = (JCObject)retObjectCheckPressedBackground;
-            return new Color(val);
+            return new Color(retObjectCheckPressedBackground);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCheckPressedBackground != null ? retObjectCheckPressedBackground.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCheckPressedBackground != null ? retObjectCheckPressedBackground.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -784,10 +765,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectCheckSelectedBackground = null;
         try {
             retObjectCheckSelectedBackground = classInstance.Get("CheckSelectedBackground");
-            JCObject val = (JCObject)retObjectCheckSelectedBackground;
-            return new Color(val);
+            return new Color(retObjectCheckSelectedBackground);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCheckSelectedBackground != null ? retObjectCheckSelectedBackground.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCheckSelectedBackground != null ? retObjectCheckSelectedBackground.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -814,10 +794,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectGripDark = null;
         try {
             retObjectGripDark = classInstance.Get("GripDark");
-            JCObject val = (JCObject)retObjectGripDark;
-            return new Color(val);
+            return new Color(retObjectGripDark);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGripDark != null ? retObjectGripDark.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGripDark != null ? retObjectGripDark.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -844,10 +823,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectGripLight = null;
         try {
             retObjectGripLight = classInstance.Get("GripLight");
-            JCObject val = (JCObject)retObjectGripLight;
-            return new Color(val);
+            return new Color(retObjectGripLight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGripLight != null ? retObjectGripLight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGripLight != null ? retObjectGripLight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -874,10 +852,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectImageMarginGradientBegin = null;
         try {
             retObjectImageMarginGradientBegin = classInstance.Get("ImageMarginGradientBegin");
-            JCObject val = (JCObject)retObjectImageMarginGradientBegin;
-            return new Color(val);
+            return new Color(retObjectImageMarginGradientBegin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImageMarginGradientBegin != null ? retObjectImageMarginGradientBegin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImageMarginGradientBegin != null ? retObjectImageMarginGradientBegin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -904,10 +881,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectImageMarginGradientEnd = null;
         try {
             retObjectImageMarginGradientEnd = classInstance.Get("ImageMarginGradientEnd");
-            JCObject val = (JCObject)retObjectImageMarginGradientEnd;
-            return new Color(val);
+            return new Color(retObjectImageMarginGradientEnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImageMarginGradientEnd != null ? retObjectImageMarginGradientEnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImageMarginGradientEnd != null ? retObjectImageMarginGradientEnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -934,10 +910,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectImageMarginGradientMiddle = null;
         try {
             retObjectImageMarginGradientMiddle = classInstance.Get("ImageMarginGradientMiddle");
-            JCObject val = (JCObject)retObjectImageMarginGradientMiddle;
-            return new Color(val);
+            return new Color(retObjectImageMarginGradientMiddle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImageMarginGradientMiddle != null ? retObjectImageMarginGradientMiddle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImageMarginGradientMiddle != null ? retObjectImageMarginGradientMiddle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -964,10 +939,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectImageMarginRevealedGradientBegin = null;
         try {
             retObjectImageMarginRevealedGradientBegin = classInstance.Get("ImageMarginRevealedGradientBegin");
-            JCObject val = (JCObject)retObjectImageMarginRevealedGradientBegin;
-            return new Color(val);
+            return new Color(retObjectImageMarginRevealedGradientBegin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImageMarginRevealedGradientBegin != null ? retObjectImageMarginRevealedGradientBegin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImageMarginRevealedGradientBegin != null ? retObjectImageMarginRevealedGradientBegin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -994,10 +968,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectImageMarginRevealedGradientEnd = null;
         try {
             retObjectImageMarginRevealedGradientEnd = classInstance.Get("ImageMarginRevealedGradientEnd");
-            JCObject val = (JCObject)retObjectImageMarginRevealedGradientEnd;
-            return new Color(val);
+            return new Color(retObjectImageMarginRevealedGradientEnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImageMarginRevealedGradientEnd != null ? retObjectImageMarginRevealedGradientEnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImageMarginRevealedGradientEnd != null ? retObjectImageMarginRevealedGradientEnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1024,10 +997,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectImageMarginRevealedGradientMiddle = null;
         try {
             retObjectImageMarginRevealedGradientMiddle = classInstance.Get("ImageMarginRevealedGradientMiddle");
-            JCObject val = (JCObject)retObjectImageMarginRevealedGradientMiddle;
-            return new Color(val);
+            return new Color(retObjectImageMarginRevealedGradientMiddle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImageMarginRevealedGradientMiddle != null ? retObjectImageMarginRevealedGradientMiddle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImageMarginRevealedGradientMiddle != null ? retObjectImageMarginRevealedGradientMiddle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1054,10 +1026,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectMenuBorder = null;
         try {
             retObjectMenuBorder = classInstance.Get("MenuBorder");
-            JCObject val = (JCObject)retObjectMenuBorder;
-            return new Color(val);
+            return new Color(retObjectMenuBorder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMenuBorder != null ? retObjectMenuBorder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMenuBorder != null ? retObjectMenuBorder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1084,10 +1055,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectMenuItemBorder = null;
         try {
             retObjectMenuItemBorder = classInstance.Get("MenuItemBorder");
-            JCObject val = (JCObject)retObjectMenuItemBorder;
-            return new Color(val);
+            return new Color(retObjectMenuItemBorder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMenuItemBorder != null ? retObjectMenuItemBorder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMenuItemBorder != null ? retObjectMenuItemBorder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1114,10 +1084,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectMenuItemPressedGradientBegin = null;
         try {
             retObjectMenuItemPressedGradientBegin = classInstance.Get("MenuItemPressedGradientBegin");
-            JCObject val = (JCObject)retObjectMenuItemPressedGradientBegin;
-            return new Color(val);
+            return new Color(retObjectMenuItemPressedGradientBegin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMenuItemPressedGradientBegin != null ? retObjectMenuItemPressedGradientBegin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMenuItemPressedGradientBegin != null ? retObjectMenuItemPressedGradientBegin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1144,10 +1113,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectMenuItemPressedGradientEnd = null;
         try {
             retObjectMenuItemPressedGradientEnd = classInstance.Get("MenuItemPressedGradientEnd");
-            JCObject val = (JCObject)retObjectMenuItemPressedGradientEnd;
-            return new Color(val);
+            return new Color(retObjectMenuItemPressedGradientEnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMenuItemPressedGradientEnd != null ? retObjectMenuItemPressedGradientEnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMenuItemPressedGradientEnd != null ? retObjectMenuItemPressedGradientEnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1174,10 +1142,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectMenuItemPressedGradientMiddle = null;
         try {
             retObjectMenuItemPressedGradientMiddle = classInstance.Get("MenuItemPressedGradientMiddle");
-            JCObject val = (JCObject)retObjectMenuItemPressedGradientMiddle;
-            return new Color(val);
+            return new Color(retObjectMenuItemPressedGradientMiddle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMenuItemPressedGradientMiddle != null ? retObjectMenuItemPressedGradientMiddle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMenuItemPressedGradientMiddle != null ? retObjectMenuItemPressedGradientMiddle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1204,10 +1171,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectMenuItemSelected = null;
         try {
             retObjectMenuItemSelected = classInstance.Get("MenuItemSelected");
-            JCObject val = (JCObject)retObjectMenuItemSelected;
-            return new Color(val);
+            return new Color(retObjectMenuItemSelected);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMenuItemSelected != null ? retObjectMenuItemSelected.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMenuItemSelected != null ? retObjectMenuItemSelected.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1234,10 +1200,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectMenuItemSelectedGradientBegin = null;
         try {
             retObjectMenuItemSelectedGradientBegin = classInstance.Get("MenuItemSelectedGradientBegin");
-            JCObject val = (JCObject)retObjectMenuItemSelectedGradientBegin;
-            return new Color(val);
+            return new Color(retObjectMenuItemSelectedGradientBegin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMenuItemSelectedGradientBegin != null ? retObjectMenuItemSelectedGradientBegin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMenuItemSelectedGradientBegin != null ? retObjectMenuItemSelectedGradientBegin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1264,10 +1229,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectMenuItemSelectedGradientEnd = null;
         try {
             retObjectMenuItemSelectedGradientEnd = classInstance.Get("MenuItemSelectedGradientEnd");
-            JCObject val = (JCObject)retObjectMenuItemSelectedGradientEnd;
-            return new Color(val);
+            return new Color(retObjectMenuItemSelectedGradientEnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMenuItemSelectedGradientEnd != null ? retObjectMenuItemSelectedGradientEnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMenuItemSelectedGradientEnd != null ? retObjectMenuItemSelectedGradientEnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1294,10 +1258,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectMenuStripGradientBegin = null;
         try {
             retObjectMenuStripGradientBegin = classInstance.Get("MenuStripGradientBegin");
-            JCObject val = (JCObject)retObjectMenuStripGradientBegin;
-            return new Color(val);
+            return new Color(retObjectMenuStripGradientBegin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMenuStripGradientBegin != null ? retObjectMenuStripGradientBegin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMenuStripGradientBegin != null ? retObjectMenuStripGradientBegin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1324,10 +1287,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectMenuStripGradientEnd = null;
         try {
             retObjectMenuStripGradientEnd = classInstance.Get("MenuStripGradientEnd");
-            JCObject val = (JCObject)retObjectMenuStripGradientEnd;
-            return new Color(val);
+            return new Color(retObjectMenuStripGradientEnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMenuStripGradientEnd != null ? retObjectMenuStripGradientEnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMenuStripGradientEnd != null ? retObjectMenuStripGradientEnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1354,10 +1316,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectOverflowButtonGradientBegin = null;
         try {
             retObjectOverflowButtonGradientBegin = classInstance.Get("OverflowButtonGradientBegin");
-            JCObject val = (JCObject)retObjectOverflowButtonGradientBegin;
-            return new Color(val);
+            return new Color(retObjectOverflowButtonGradientBegin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOverflowButtonGradientBegin != null ? retObjectOverflowButtonGradientBegin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOverflowButtonGradientBegin != null ? retObjectOverflowButtonGradientBegin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1384,10 +1345,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectOverflowButtonGradientEnd = null;
         try {
             retObjectOverflowButtonGradientEnd = classInstance.Get("OverflowButtonGradientEnd");
-            JCObject val = (JCObject)retObjectOverflowButtonGradientEnd;
-            return new Color(val);
+            return new Color(retObjectOverflowButtonGradientEnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOverflowButtonGradientEnd != null ? retObjectOverflowButtonGradientEnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOverflowButtonGradientEnd != null ? retObjectOverflowButtonGradientEnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1414,10 +1374,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectOverflowButtonGradientMiddle = null;
         try {
             retObjectOverflowButtonGradientMiddle = classInstance.Get("OverflowButtonGradientMiddle");
-            JCObject val = (JCObject)retObjectOverflowButtonGradientMiddle;
-            return new Color(val);
+            return new Color(retObjectOverflowButtonGradientMiddle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOverflowButtonGradientMiddle != null ? retObjectOverflowButtonGradientMiddle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOverflowButtonGradientMiddle != null ? retObjectOverflowButtonGradientMiddle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1444,10 +1403,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectRaftingContainerGradientBegin = null;
         try {
             retObjectRaftingContainerGradientBegin = classInstance.Get("RaftingContainerGradientBegin");
-            JCObject val = (JCObject)retObjectRaftingContainerGradientBegin;
-            return new Color(val);
+            return new Color(retObjectRaftingContainerGradientBegin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRaftingContainerGradientBegin != null ? retObjectRaftingContainerGradientBegin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRaftingContainerGradientBegin != null ? retObjectRaftingContainerGradientBegin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1474,10 +1432,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectRaftingContainerGradientEnd = null;
         try {
             retObjectRaftingContainerGradientEnd = classInstance.Get("RaftingContainerGradientEnd");
-            JCObject val = (JCObject)retObjectRaftingContainerGradientEnd;
-            return new Color(val);
+            return new Color(retObjectRaftingContainerGradientEnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRaftingContainerGradientEnd != null ? retObjectRaftingContainerGradientEnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRaftingContainerGradientEnd != null ? retObjectRaftingContainerGradientEnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1504,10 +1461,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectSeparatorDark = null;
         try {
             retObjectSeparatorDark = classInstance.Get("SeparatorDark");
-            JCObject val = (JCObject)retObjectSeparatorDark;
-            return new Color(val);
+            return new Color(retObjectSeparatorDark);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSeparatorDark != null ? retObjectSeparatorDark.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSeparatorDark != null ? retObjectSeparatorDark.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1534,10 +1490,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectSeparatorLight = null;
         try {
             retObjectSeparatorLight = classInstance.Get("SeparatorLight");
-            JCObject val = (JCObject)retObjectSeparatorLight;
-            return new Color(val);
+            return new Color(retObjectSeparatorLight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSeparatorLight != null ? retObjectSeparatorLight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSeparatorLight != null ? retObjectSeparatorLight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1564,10 +1519,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectStatusStripGradientBegin = null;
         try {
             retObjectStatusStripGradientBegin = classInstance.Get("StatusStripGradientBegin");
-            JCObject val = (JCObject)retObjectStatusStripGradientBegin;
-            return new Color(val);
+            return new Color(retObjectStatusStripGradientBegin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStatusStripGradientBegin != null ? retObjectStatusStripGradientBegin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStatusStripGradientBegin != null ? retObjectStatusStripGradientBegin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1594,10 +1548,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectStatusStripGradientEnd = null;
         try {
             retObjectStatusStripGradientEnd = classInstance.Get("StatusStripGradientEnd");
-            JCObject val = (JCObject)retObjectStatusStripGradientEnd;
-            return new Color(val);
+            return new Color(retObjectStatusStripGradientEnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStatusStripGradientEnd != null ? retObjectStatusStripGradientEnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStatusStripGradientEnd != null ? retObjectStatusStripGradientEnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1624,10 +1577,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectToolStripBorder = null;
         try {
             retObjectToolStripBorder = classInstance.Get("ToolStripBorder");
-            JCObject val = (JCObject)retObjectToolStripBorder;
-            return new Color(val);
+            return new Color(retObjectToolStripBorder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToolStripBorder != null ? retObjectToolStripBorder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToolStripBorder != null ? retObjectToolStripBorder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1654,10 +1606,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectToolStripContentPanelGradientBegin = null;
         try {
             retObjectToolStripContentPanelGradientBegin = classInstance.Get("ToolStripContentPanelGradientBegin");
-            JCObject val = (JCObject)retObjectToolStripContentPanelGradientBegin;
-            return new Color(val);
+            return new Color(retObjectToolStripContentPanelGradientBegin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToolStripContentPanelGradientBegin != null ? retObjectToolStripContentPanelGradientBegin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToolStripContentPanelGradientBegin != null ? retObjectToolStripContentPanelGradientBegin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1684,10 +1635,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectToolStripContentPanelGradientEnd = null;
         try {
             retObjectToolStripContentPanelGradientEnd = classInstance.Get("ToolStripContentPanelGradientEnd");
-            JCObject val = (JCObject)retObjectToolStripContentPanelGradientEnd;
-            return new Color(val);
+            return new Color(retObjectToolStripContentPanelGradientEnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToolStripContentPanelGradientEnd != null ? retObjectToolStripContentPanelGradientEnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToolStripContentPanelGradientEnd != null ? retObjectToolStripContentPanelGradientEnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1714,10 +1664,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectToolStripDropDownBackground = null;
         try {
             retObjectToolStripDropDownBackground = classInstance.Get("ToolStripDropDownBackground");
-            JCObject val = (JCObject)retObjectToolStripDropDownBackground;
-            return new Color(val);
+            return new Color(retObjectToolStripDropDownBackground);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToolStripDropDownBackground != null ? retObjectToolStripDropDownBackground.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToolStripDropDownBackground != null ? retObjectToolStripDropDownBackground.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1744,10 +1693,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectToolStripGradientBegin = null;
         try {
             retObjectToolStripGradientBegin = classInstance.Get("ToolStripGradientBegin");
-            JCObject val = (JCObject)retObjectToolStripGradientBegin;
-            return new Color(val);
+            return new Color(retObjectToolStripGradientBegin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToolStripGradientBegin != null ? retObjectToolStripGradientBegin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToolStripGradientBegin != null ? retObjectToolStripGradientBegin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1774,10 +1722,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectToolStripGradientEnd = null;
         try {
             retObjectToolStripGradientEnd = classInstance.Get("ToolStripGradientEnd");
-            JCObject val = (JCObject)retObjectToolStripGradientEnd;
-            return new Color(val);
+            return new Color(retObjectToolStripGradientEnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToolStripGradientEnd != null ? retObjectToolStripGradientEnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToolStripGradientEnd != null ? retObjectToolStripGradientEnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1804,10 +1751,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectToolStripGradientMiddle = null;
         try {
             retObjectToolStripGradientMiddle = classInstance.Get("ToolStripGradientMiddle");
-            JCObject val = (JCObject)retObjectToolStripGradientMiddle;
-            return new Color(val);
+            return new Color(retObjectToolStripGradientMiddle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToolStripGradientMiddle != null ? retObjectToolStripGradientMiddle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToolStripGradientMiddle != null ? retObjectToolStripGradientMiddle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1834,10 +1780,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectToolStripPanelGradientBegin = null;
         try {
             retObjectToolStripPanelGradientBegin = classInstance.Get("ToolStripPanelGradientBegin");
-            JCObject val = (JCObject)retObjectToolStripPanelGradientBegin;
-            return new Color(val);
+            return new Color(retObjectToolStripPanelGradientBegin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToolStripPanelGradientBegin != null ? retObjectToolStripPanelGradientBegin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToolStripPanelGradientBegin != null ? retObjectToolStripPanelGradientBegin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1864,10 +1809,9 @@ public class ProfessionalColorTable extends NetObject  {
         java.lang.Object retObjectToolStripPanelGradientEnd = null;
         try {
             retObjectToolStripPanelGradientEnd = classInstance.Get("ToolStripPanelGradientEnd");
-            JCObject val = (JCObject)retObjectToolStripPanelGradientEnd;
-            return new Color(val);
+            return new Color(retObjectToolStripPanelGradientEnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToolStripPanelGradientEnd != null ? retObjectToolStripPanelGradientEnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToolStripPanelGradientEnd != null ? retObjectToolStripPanelGradientEnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

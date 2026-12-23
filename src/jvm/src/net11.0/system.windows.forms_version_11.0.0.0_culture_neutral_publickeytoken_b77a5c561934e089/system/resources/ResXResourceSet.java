@@ -221,10 +221,9 @@ public class ResXResourceSet extends system.resources.ResourceSet  {
         java.lang.Object retObjectGetDefaultReader = null;
         try {
             retObjectGetDefaultReader = classInstance.Invoke("GetDefaultReader");
-            JCObject objGetDefaultReader = (JCObject)retObjectGetDefaultReader;
-            return new NetType(objGetDefaultReader);
+            return new NetType(retObjectGetDefaultReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDefaultReader != null ? retObjectGetDefaultReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDefaultReader != null ? retObjectGetDefaultReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -243,10 +242,9 @@ public class ResXResourceSet extends system.resources.ResourceSet  {
         java.lang.Object retObjectGetDefaultWriter = null;
         try {
             retObjectGetDefaultWriter = classInstance.Invoke("GetDefaultWriter");
-            JCObject objGetDefaultWriter = (JCObject)retObjectGetDefaultWriter;
-            return new NetType(objGetDefaultWriter);
+            return new NetType(retObjectGetDefaultWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDefaultWriter != null ? retObjectGetDefaultWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDefaultWriter != null ? retObjectGetDefaultWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

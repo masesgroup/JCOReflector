@@ -233,10 +233,9 @@ public class AdornedElementPlaceholder extends system.windows.FrameworkElement  
         java.lang.Object retObjectAdornedElement = null;
         try {
             retObjectAdornedElement = classInstance.Get("AdornedElement");
-            JCObject val = (JCObject)retObjectAdornedElement;
-            return new UIElement(val);
+            return new UIElement(retObjectAdornedElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdornedElement != null ? retObjectAdornedElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdornedElement != null ? retObjectAdornedElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -255,10 +254,9 @@ public class AdornedElementPlaceholder extends system.windows.FrameworkElement  
         java.lang.Object retObjectChild = null;
         try {
             retObjectChild = classInstance.Get("Child");
-            JCObject val = (JCObject)retObjectChild;
-            return new UIElement(val);
+            return new UIElement(retObjectChild);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChild != null ? retObjectChild.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChild != null ? retObjectChild.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

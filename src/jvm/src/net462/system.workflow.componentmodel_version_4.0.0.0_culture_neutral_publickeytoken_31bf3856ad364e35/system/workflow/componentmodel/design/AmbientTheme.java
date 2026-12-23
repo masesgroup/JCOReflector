@@ -708,10 +708,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectBackgroundBrush = null;
         try {
             retObjectBackgroundBrush = classInstance.Get("BackgroundBrush");
-            JCObject val = (JCObject)retObjectBackgroundBrush;
-            return new Brush(val);
+            return new Brush(retObjectBackgroundBrush);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBackgroundBrush != null ? retObjectBackgroundBrush.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBackgroundBrush != null ? retObjectBackgroundBrush.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -740,10 +739,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectCommentIndicatorBrush = null;
         try {
             retObjectCommentIndicatorBrush = classInstance.Get("CommentIndicatorBrush");
-            JCObject val = (JCObject)retObjectCommentIndicatorBrush;
-            return new Brush(val);
+            return new Brush(retObjectCommentIndicatorBrush);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCommentIndicatorBrush != null ? retObjectCommentIndicatorBrush.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCommentIndicatorBrush != null ? retObjectCommentIndicatorBrush.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -772,10 +770,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectDropIndicatorBrush = null;
         try {
             retObjectDropIndicatorBrush = classInstance.Get("DropIndicatorBrush");
-            JCObject val = (JCObject)retObjectDropIndicatorBrush;
-            return new Brush(val);
+            return new Brush(retObjectDropIndicatorBrush);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDropIndicatorBrush != null ? retObjectDropIndicatorBrush.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDropIndicatorBrush != null ? retObjectDropIndicatorBrush.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -804,10 +801,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectForegroundBrush = null;
         try {
             retObjectForegroundBrush = classInstance.Get("ForegroundBrush");
-            JCObject val = (JCObject)retObjectForegroundBrush;
-            return new Brush(val);
+            return new Brush(retObjectForegroundBrush);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForegroundBrush != null ? retObjectForegroundBrush.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForegroundBrush != null ? retObjectForegroundBrush.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -836,10 +832,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectMajorGridBrush = null;
         try {
             retObjectMajorGridBrush = classInstance.Get("MajorGridBrush");
-            JCObject val = (JCObject)retObjectMajorGridBrush;
-            return new Brush(val);
+            return new Brush(retObjectMajorGridBrush);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMajorGridBrush != null ? retObjectMajorGridBrush.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMajorGridBrush != null ? retObjectMajorGridBrush.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -868,10 +863,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectReadonlyIndicatorBrush = null;
         try {
             retObjectReadonlyIndicatorBrush = classInstance.Get("ReadonlyIndicatorBrush");
-            JCObject val = (JCObject)retObjectReadonlyIndicatorBrush;
-            return new Brush(val);
+            return new Brush(retObjectReadonlyIndicatorBrush);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadonlyIndicatorBrush != null ? retObjectReadonlyIndicatorBrush.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadonlyIndicatorBrush != null ? retObjectReadonlyIndicatorBrush.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -900,10 +894,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectSelectionForegroundBrush = null;
         try {
             retObjectSelectionForegroundBrush = classInstance.Get("SelectionForegroundBrush");
-            JCObject val = (JCObject)retObjectSelectionForegroundBrush;
-            return new Brush(val);
+            return new Brush(retObjectSelectionForegroundBrush);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectionForegroundBrush != null ? retObjectSelectionForegroundBrush.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectionForegroundBrush != null ? retObjectSelectionForegroundBrush.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -922,10 +915,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectBackColor = null;
         try {
             retObjectBackColor = classInstance.Get("BackColor");
-            JCObject val = (JCObject)retObjectBackColor;
-            return new Color(val);
+            return new Color(retObjectBackColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBackColor != null ? retObjectBackColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBackColor != null ? retObjectBackColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -975,10 +967,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectCommentIndicatorColor = null;
         try {
             retObjectCommentIndicatorColor = classInstance.Get("CommentIndicatorColor");
-            JCObject val = (JCObject)retObjectCommentIndicatorColor;
-            return new Color(val);
+            return new Color(retObjectCommentIndicatorColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCommentIndicatorColor != null ? retObjectCommentIndicatorColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCommentIndicatorColor != null ? retObjectCommentIndicatorColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1029,10 +1020,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectDropIndicatorColor = null;
         try {
             retObjectDropIndicatorColor = classInstance.Get("DropIndicatorColor");
-            JCObject val = (JCObject)retObjectDropIndicatorColor;
-            return new Color(val);
+            return new Color(retObjectDropIndicatorColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDropIndicatorColor != null ? retObjectDropIndicatorColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDropIndicatorColor != null ? retObjectDropIndicatorColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1083,10 +1073,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectForeColor = null;
         try {
             retObjectForeColor = classInstance.Get("ForeColor");
-            JCObject val = (JCObject)retObjectForeColor;
-            return new Color(val);
+            return new Color(retObjectForeColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForeColor != null ? retObjectForeColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForeColor != null ? retObjectForeColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1137,10 +1126,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectGridColor = null;
         try {
             retObjectGridColor = classInstance.Get("GridColor");
-            JCObject val = (JCObject)retObjectGridColor;
-            return new Color(val);
+            return new Color(retObjectGridColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGridColor != null ? retObjectGridColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGridColor != null ? retObjectGridColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1191,10 +1179,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectReadonlyIndicatorColor = null;
         try {
             retObjectReadonlyIndicatorColor = classInstance.Get("ReadonlyIndicatorColor");
-            JCObject val = (JCObject)retObjectReadonlyIndicatorColor;
-            return new Color(val);
+            return new Color(retObjectReadonlyIndicatorColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadonlyIndicatorColor != null ? retObjectReadonlyIndicatorColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadonlyIndicatorColor != null ? retObjectReadonlyIndicatorColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1244,10 +1231,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectSelectionForeColor = null;
         try {
             retObjectSelectionForeColor = classInstance.Get("SelectionForeColor");
-            JCObject val = (JCObject)retObjectSelectionForeColor;
-            return new Color(val);
+            return new Color(retObjectSelectionForeColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectionForeColor != null ? retObjectSelectionForeColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectionForeColor != null ? retObjectSelectionForeColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1298,10 +1284,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectSelectionPatternColor = null;
         try {
             retObjectSelectionPatternColor = classInstance.Get("SelectionPatternColor");
-            JCObject val = (JCObject)retObjectSelectionPatternColor;
-            return new Color(val);
+            return new Color(retObjectSelectionPatternColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectionPatternColor != null ? retObjectSelectionPatternColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectionPatternColor != null ? retObjectSelectionPatternColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1352,10 +1337,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectGridStyle = null;
         try {
             retObjectGridStyle = classInstance.Get("GridStyle");
-            JCObject val = (JCObject)retObjectGridStyle;
-            return new DashStyle(val);
+            return new DashStyle(retObjectGridStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGridStyle != null ? retObjectGridStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGridStyle != null ? retObjectGridStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1417,10 +1401,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectBoldFont = null;
         try {
             retObjectBoldFont = classInstance.Get("BoldFont");
-            JCObject val = (JCObject)retObjectBoldFont;
-            return new Font(val);
+            return new Font(retObjectBoldFont);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBoldFont != null ? retObjectBoldFont.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBoldFont != null ? retObjectBoldFont.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1450,10 +1433,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectFont = null;
         try {
             retObjectFont = classInstance.Get("Font");
-            JCObject val = (JCObject)retObjectFont;
-            return new Font(val);
+            return new Font(retObjectFont);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFont != null ? retObjectFont.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFont != null ? retObjectFont.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1495,10 +1477,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectWorkflowWatermarkImage = null;
         try {
             retObjectWorkflowWatermarkImage = classInstance.Get("WorkflowWatermarkImage");
-            JCObject val = (JCObject)retObjectWorkflowWatermarkImage;
-            return new Image(val);
+            return new Image(retObjectWorkflowWatermarkImage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWorkflowWatermarkImage != null ? retObjectWorkflowWatermarkImage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWorkflowWatermarkImage != null ? retObjectWorkflowWatermarkImage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1527,10 +1508,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectCommentIndicatorPen = null;
         try {
             retObjectCommentIndicatorPen = classInstance.Get("CommentIndicatorPen");
-            JCObject val = (JCObject)retObjectCommentIndicatorPen;
-            return new Pen(val);
+            return new Pen(retObjectCommentIndicatorPen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCommentIndicatorPen != null ? retObjectCommentIndicatorPen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCommentIndicatorPen != null ? retObjectCommentIndicatorPen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1568,10 +1548,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectDropIndicatorPen = null;
         try {
             retObjectDropIndicatorPen = classInstance.Get("DropIndicatorPen");
-            JCObject val = (JCObject)retObjectDropIndicatorPen;
-            return new Pen(val);
+            return new Pen(retObjectDropIndicatorPen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDropIndicatorPen != null ? retObjectDropIndicatorPen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDropIndicatorPen != null ? retObjectDropIndicatorPen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1602,10 +1581,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectForegroundPen = null;
         try {
             retObjectForegroundPen = classInstance.Get("ForegroundPen");
-            JCObject val = (JCObject)retObjectForegroundPen;
-            return new Pen(val);
+            return new Pen(retObjectForegroundPen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForegroundPen != null ? retObjectForegroundPen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForegroundPen != null ? retObjectForegroundPen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1636,10 +1614,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectMajorGridPen = null;
         try {
             retObjectMajorGridPen = classInstance.Get("MajorGridPen");
-            JCObject val = (JCObject)retObjectMajorGridPen;
-            return new Pen(val);
+            return new Pen(retObjectMajorGridPen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMajorGridPen != null ? retObjectMajorGridPen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMajorGridPen != null ? retObjectMajorGridPen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1669,10 +1646,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectMinorGridPen = null;
         try {
             retObjectMinorGridPen = classInstance.Get("MinorGridPen");
-            JCObject val = (JCObject)retObjectMinorGridPen;
-            return new Pen(val);
+            return new Pen(retObjectMinorGridPen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinorGridPen != null ? retObjectMinorGridPen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinorGridPen != null ? retObjectMinorGridPen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1701,10 +1677,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectSelectionForegroundPen = null;
         try {
             retObjectSelectionForegroundPen = classInstance.Get("SelectionForegroundPen");
-            JCObject val = (JCObject)retObjectSelectionForegroundPen;
-            return new Pen(val);
+            return new Pen(retObjectSelectionForegroundPen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectionForegroundPen != null ? retObjectSelectionForegroundPen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectionForegroundPen != null ? retObjectSelectionForegroundPen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1735,10 +1710,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectSelectionPatternPen = null;
         try {
             retObjectSelectionPatternPen = classInstance.Get("SelectionPatternPen");
-            JCObject val = (JCObject)retObjectSelectionPatternPen;
-            return new Pen(val);
+            return new Pen(retObjectSelectionPatternPen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectionPatternPen != null ? retObjectSelectionPatternPen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectionPatternPen != null ? retObjectSelectionPatternPen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1757,10 +1731,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectGlyphSize = null;
         try {
             retObjectGlyphSize = classInstance.Get("GlyphSize");
-            JCObject val = (JCObject)retObjectGlyphSize;
-            return new Size(val);
+            return new Size(retObjectGlyphSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGlyphSize != null ? retObjectGlyphSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGlyphSize != null ? retObjectGlyphSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1779,10 +1752,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectGridSize = null;
         try {
             retObjectGridSize = classInstance.Get("GridSize");
-            JCObject val = (JCObject)retObjectGridSize;
-            return new Size(val);
+            return new Size(retObjectGridSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGridSize != null ? retObjectGridSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGridSize != null ? retObjectGridSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1801,10 +1773,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectMargin = null;
         try {
             retObjectMargin = classInstance.Get("Margin");
-            JCObject val = (JCObject)retObjectMargin;
-            return new Size(val);
+            return new Size(retObjectMargin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMargin != null ? retObjectMargin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMargin != null ? retObjectMargin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1823,10 +1794,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectSelectionSize = null;
         try {
             retObjectSelectionSize = classInstance.Get("SelectionSize");
-            JCObject val = (JCObject)retObjectSelectionSize;
-            return new Size(val);
+            return new Size(retObjectSelectionSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectionSize != null ? retObjectSelectionSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectionSize != null ? retObjectSelectionSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1962,10 +1932,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectWatermarkAlignment = null;
         try {
             retObjectWatermarkAlignment = classInstance.Get("WatermarkAlignment");
-            JCObject val = (JCObject)retObjectWatermarkAlignment;
-            return new DesignerContentAlignment(val);
+            return new DesignerContentAlignment(retObjectWatermarkAlignment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWatermarkAlignment != null ? retObjectWatermarkAlignment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWatermarkAlignment != null ? retObjectWatermarkAlignment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2015,10 +1984,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectDesignerSize = null;
         try {
             retObjectDesignerSize = classInstance.Get("DesignerSize");
-            JCObject val = (JCObject)retObjectDesignerSize;
-            return new DesignerSize(val);
+            return new DesignerSize(retObjectDesignerSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesignerSize != null ? retObjectDesignerSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesignerSize != null ? retObjectDesignerSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2068,10 +2036,9 @@ public class AmbientTheme extends system.workflow.componentmodel.design.Designer
         java.lang.Object retObjectTextQuality = null;
         try {
             retObjectTextQuality = classInstance.Get("TextQuality");
-            JCObject val = (JCObject)retObjectTextQuality;
-            return new TextQuality(val);
+            return new TextQuality(retObjectTextQuality);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextQuality != null ? retObjectTextQuality.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextQuality != null ? retObjectTextQuality.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

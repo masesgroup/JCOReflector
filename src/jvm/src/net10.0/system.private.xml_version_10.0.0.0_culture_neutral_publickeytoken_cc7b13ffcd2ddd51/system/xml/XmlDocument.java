@@ -247,10 +247,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectCreateAttribute = null;
         try {
             retObjectCreateAttribute = classInstance.Invoke("CreateAttribute", prefix, localName, namespaceURI);
-            JCObject objCreateAttribute = (JCObject)retObjectCreateAttribute;
-            return new XmlAttribute(objCreateAttribute);
+            return new XmlAttribute(retObjectCreateAttribute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateAttribute != null ? retObjectCreateAttribute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateAttribute != null ? retObjectCreateAttribute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -279,10 +278,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectCreateAttribute = null;
         try {
             retObjectCreateAttribute = classInstance.Invoke("CreateAttribute", qualifiedName, namespaceURI);
-            JCObject objCreateAttribute = (JCObject)retObjectCreateAttribute;
-            return new XmlAttribute(objCreateAttribute);
+            return new XmlAttribute(retObjectCreateAttribute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateAttribute != null ? retObjectCreateAttribute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateAttribute != null ? retObjectCreateAttribute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -310,10 +308,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectCreateAttribute = null;
         try {
             retObjectCreateAttribute = classInstance.Invoke("CreateAttribute", name);
-            JCObject objCreateAttribute = (JCObject)retObjectCreateAttribute;
-            return new XmlAttribute(objCreateAttribute);
+            return new XmlAttribute(retObjectCreateAttribute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateAttribute != null ? retObjectCreateAttribute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateAttribute != null ? retObjectCreateAttribute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -335,10 +332,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectCreateCDataSection = null;
         try {
             retObjectCreateCDataSection = classInstance.Invoke("CreateCDataSection", data);
-            JCObject objCreateCDataSection = (JCObject)retObjectCreateCDataSection;
-            return new XmlCDataSection(objCreateCDataSection);
+            return new XmlCDataSection(retObjectCreateCDataSection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateCDataSection != null ? retObjectCreateCDataSection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateCDataSection != null ? retObjectCreateCDataSection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -360,10 +356,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectCreateComment = null;
         try {
             retObjectCreateComment = classInstance.Invoke("CreateComment", data);
-            JCObject objCreateComment = (JCObject)retObjectCreateComment;
-            return new XmlComment(objCreateComment);
+            return new XmlComment(retObjectCreateComment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateComment != null ? retObjectCreateComment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateComment != null ? retObjectCreateComment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -394,10 +389,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectCreateXmlDeclaration = null;
         try {
             retObjectCreateXmlDeclaration = classInstance.Invoke("CreateXmlDeclaration", version, encoding, standalone);
-            JCObject objCreateXmlDeclaration = (JCObject)retObjectCreateXmlDeclaration;
-            return new XmlDeclaration(objCreateXmlDeclaration);
+            return new XmlDeclaration(retObjectCreateXmlDeclaration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateXmlDeclaration != null ? retObjectCreateXmlDeclaration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateXmlDeclaration != null ? retObjectCreateXmlDeclaration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -424,10 +418,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectCreateDocumentFragment = null;
         try {
             retObjectCreateDocumentFragment = classInstance.Invoke("CreateDocumentFragment");
-            JCObject objCreateDocumentFragment = (JCObject)retObjectCreateDocumentFragment;
-            return new XmlDocumentFragment(objCreateDocumentFragment);
+            return new XmlDocumentFragment(retObjectCreateDocumentFragment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDocumentFragment != null ? retObjectCreateDocumentFragment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDocumentFragment != null ? retObjectCreateDocumentFragment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -458,10 +451,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectCreateDocumentType = null;
         try {
             retObjectCreateDocumentType = classInstance.Invoke("CreateDocumentType", name, publicId, systemId, internalSubset);
-            JCObject objCreateDocumentType = (JCObject)retObjectCreateDocumentType;
-            return new XmlDocumentType(objCreateDocumentType);
+            return new XmlDocumentType(retObjectCreateDocumentType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDocumentType != null ? retObjectCreateDocumentType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDocumentType != null ? retObjectCreateDocumentType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -495,10 +487,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectCreateElement = null;
         try {
             retObjectCreateElement = classInstance.Invoke("CreateElement", prefix, localName, namespaceURI);
-            JCObject objCreateElement = (JCObject)retObjectCreateElement;
-            return new XmlElement(objCreateElement);
+            return new XmlElement(retObjectCreateElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateElement != null ? retObjectCreateElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateElement != null ? retObjectCreateElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -527,10 +518,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectCreateElement = null;
         try {
             retObjectCreateElement = classInstance.Invoke("CreateElement", qualifiedName, namespaceURI);
-            JCObject objCreateElement = (JCObject)retObjectCreateElement;
-            return new XmlElement(objCreateElement);
+            return new XmlElement(retObjectCreateElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateElement != null ? retObjectCreateElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateElement != null ? retObjectCreateElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -558,10 +548,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectCreateElement = null;
         try {
             retObjectCreateElement = classInstance.Invoke("CreateElement", name);
-            JCObject objCreateElement = (JCObject)retObjectCreateElement;
-            return new XmlElement(objCreateElement);
+            return new XmlElement(retObjectCreateElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateElement != null ? retObjectCreateElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateElement != null ? retObjectCreateElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -587,10 +576,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectGetElementById = null;
         try {
             retObjectGetElementById = classInstance.Invoke("GetElementById", elementId);
-            JCObject objGetElementById = (JCObject)retObjectGetElementById;
-            return new XmlElement(objGetElementById);
+            return new XmlElement(retObjectGetElementById);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetElementById != null ? retObjectGetElementById.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetElementById != null ? retObjectGetElementById.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -615,10 +603,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectCreateEntityReference = null;
         try {
             retObjectCreateEntityReference = classInstance.Invoke("CreateEntityReference", name);
-            JCObject objCreateEntityReference = (JCObject)retObjectCreateEntityReference;
-            return new XmlEntityReference(objCreateEntityReference);
+            return new XmlEntityReference(retObjectCreateEntityReference);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateEntityReference != null ? retObjectCreateEntityReference.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateEntityReference != null ? retObjectCreateEntityReference.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -649,10 +636,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectCloneNode = null;
         try {
             retObjectCloneNode = classInstance.Invoke("CloneNode", deep);
-            JCObject objCloneNode = (JCObject)retObjectCloneNode;
-            return new XmlNode(objCloneNode);
+            return new XmlNode(retObjectCloneNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloneNode != null ? retObjectCloneNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloneNode != null ? retObjectCloneNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -685,10 +671,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectCreateNode = null;
         try {
             retObjectCreateNode = classInstance.Invoke("CreateNode", nodeTypeString, name, namespaceURI);
-            JCObject objCreateNode = (JCObject)retObjectCreateNode;
-            return new XmlNode(objCreateNode);
+            return new XmlNode(retObjectCreateNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateNode != null ? retObjectCreateNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateNode != null ? retObjectCreateNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -721,10 +706,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectCreateNode = null;
         try {
             retObjectCreateNode = classInstance.Invoke("CreateNode", type == null ? null : type.getJCOInstance(), prefix, name, namespaceURI);
-            JCObject objCreateNode = (JCObject)retObjectCreateNode;
-            return new XmlNode(objCreateNode);
+            return new XmlNode(retObjectCreateNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateNode != null ? retObjectCreateNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateNode != null ? retObjectCreateNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -756,10 +740,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectCreateNode = null;
         try {
             retObjectCreateNode = classInstance.Invoke("CreateNode", type == null ? null : type.getJCOInstance(), name, namespaceURI);
-            JCObject objCreateNode = (JCObject)retObjectCreateNode;
-            return new XmlNode(objCreateNode);
+            return new XmlNode(retObjectCreateNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateNode != null ? retObjectCreateNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateNode != null ? retObjectCreateNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -792,10 +775,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectImportNode = null;
         try {
             retObjectImportNode = classInstance.Invoke("ImportNode", node == null ? null : node.getJCOInstance(), deep);
-            JCObject objImportNode = (JCObject)retObjectImportNode;
-            return new XmlNode(objImportNode);
+            return new XmlNode(retObjectImportNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportNode != null ? retObjectImportNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportNode != null ? retObjectImportNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -825,10 +807,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectReadNode = null;
         try {
             retObjectReadNode = classInstance.Invoke("ReadNode", reader == null ? null : reader.getJCOInstance());
-            JCObject objReadNode = (JCObject)retObjectReadNode;
-            return new XmlNode(objReadNode);
+            return new XmlNode(retObjectReadNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadNode != null ? retObjectReadNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadNode != null ? retObjectReadNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -853,10 +834,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectGetElementsByTagName = null;
         try {
             retObjectGetElementsByTagName = classInstance.Invoke("GetElementsByTagName", localName, namespaceURI);
-            JCObject objGetElementsByTagName = (JCObject)retObjectGetElementsByTagName;
-            return new XmlNodeList(objGetElementsByTagName);
+            return new XmlNodeList(retObjectGetElementsByTagName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetElementsByTagName != null ? retObjectGetElementsByTagName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetElementsByTagName != null ? retObjectGetElementsByTagName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -880,10 +860,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectGetElementsByTagName = null;
         try {
             retObjectGetElementsByTagName = classInstance.Invoke("GetElementsByTagName", name);
-            JCObject objGetElementsByTagName = (JCObject)retObjectGetElementsByTagName;
-            return new XmlNodeList(objGetElementsByTagName);
+            return new XmlNodeList(retObjectGetElementsByTagName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetElementsByTagName != null ? retObjectGetElementsByTagName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetElementsByTagName != null ? retObjectGetElementsByTagName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -913,10 +892,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectCreateProcessingInstruction = null;
         try {
             retObjectCreateProcessingInstruction = classInstance.Invoke("CreateProcessingInstruction", target, data);
-            JCObject objCreateProcessingInstruction = (JCObject)retObjectCreateProcessingInstruction;
-            return new XmlProcessingInstruction(objCreateProcessingInstruction);
+            return new XmlProcessingInstruction(retObjectCreateProcessingInstruction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateProcessingInstruction != null ? retObjectCreateProcessingInstruction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateProcessingInstruction != null ? retObjectCreateProcessingInstruction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -940,10 +918,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectCreateSignificantWhitespace = null;
         try {
             retObjectCreateSignificantWhitespace = classInstance.Invoke("CreateSignificantWhitespace", text);
-            JCObject objCreateSignificantWhitespace = (JCObject)retObjectCreateSignificantWhitespace;
-            return new XmlSignificantWhitespace(objCreateSignificantWhitespace);
+            return new XmlSignificantWhitespace(retObjectCreateSignificantWhitespace);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSignificantWhitespace != null ? retObjectCreateSignificantWhitespace.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSignificantWhitespace != null ? retObjectCreateSignificantWhitespace.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -965,10 +942,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectCreateTextNode = null;
         try {
             retObjectCreateTextNode = classInstance.Invoke("CreateTextNode", text);
-            JCObject objCreateTextNode = (JCObject)retObjectCreateTextNode;
-            return new XmlText(objCreateTextNode);
+            return new XmlText(retObjectCreateTextNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateTextNode != null ? retObjectCreateTextNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateTextNode != null ? retObjectCreateTextNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -992,10 +968,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectCreateWhitespace = null;
         try {
             retObjectCreateWhitespace = classInstance.Invoke("CreateWhitespace", text);
-            JCObject objCreateWhitespace = (JCObject)retObjectCreateWhitespace;
-            return new XmlWhitespace(objCreateWhitespace);
+            return new XmlWhitespace(retObjectCreateWhitespace);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateWhitespace != null ? retObjectCreateWhitespace.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateWhitespace != null ? retObjectCreateWhitespace.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1017,10 +992,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectCreateNavigator = null;
         try {
             retObjectCreateNavigator = classInstance.Invoke("CreateNavigator");
-            JCObject objCreateNavigator = (JCObject)retObjectCreateNavigator;
-            return new XPathNavigator(objCreateNavigator);
+            return new XPathNavigator(retObjectCreateNavigator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateNavigator != null ? retObjectCreateNavigator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateNavigator != null ? retObjectCreateNavigator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1427,10 +1401,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectSchemas = null;
         try {
             retObjectSchemas = classInstance.Get("Schemas");
-            JCObject val = (JCObject)retObjectSchemas;
-            return new XmlSchemaSet(val);
+            return new XmlSchemaSet(retObjectSchemas);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSchemas != null ? retObjectSchemas.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSchemas != null ? retObjectSchemas.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1466,10 +1439,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectDocumentType = null;
         try {
             retObjectDocumentType = classInstance.Get("DocumentType");
-            JCObject val = (JCObject)retObjectDocumentType;
-            return new XmlDocumentType(val);
+            return new XmlDocumentType(retObjectDocumentType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDocumentType != null ? retObjectDocumentType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDocumentType != null ? retObjectDocumentType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1488,10 +1460,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectDocumentElement = null;
         try {
             retObjectDocumentElement = classInstance.Get("DocumentElement");
-            JCObject val = (JCObject)retObjectDocumentElement;
-            return new XmlElement(val);
+            return new XmlElement(retObjectDocumentElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDocumentElement != null ? retObjectDocumentElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDocumentElement != null ? retObjectDocumentElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1510,10 +1481,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectImplementation = null;
         try {
             retObjectImplementation = classInstance.Get("Implementation");
-            JCObject val = (JCObject)retObjectImplementation;
-            return new XmlImplementation(val);
+            return new XmlImplementation(retObjectImplementation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImplementation != null ? retObjectImplementation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImplementation != null ? retObjectImplementation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1532,10 +1502,9 @@ public class XmlDocument extends system.xml.XmlNode  {
         java.lang.Object retObjectNameTable = null;
         try {
             retObjectNameTable = classInstance.Get("NameTable");
-            JCObject val = (JCObject)retObjectNameTable;
-            return new XmlNameTable(val);
+            return new XmlNameTable(retObjectNameTable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNameTable != null ? retObjectNameTable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNameTable != null ? retObjectNameTable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -182,10 +182,9 @@ public class With extends microsoft.jscript.AST  {
         java.lang.Object retObjectJScriptWith = null;
         try {
             retObjectJScriptWith = classType.Invoke("JScriptWith", withOb == null ? null : withOb.getJCOInstance(), engine == null ? null : engine.getJCOInstance());
-            JCObject objJScriptWith = (JCObject)retObjectJScriptWith;
-            return new NetObject(objJScriptWith);
+            return new NetObject(retObjectJScriptWith);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectJScriptWith != null ? retObjectJScriptWith.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectJScriptWith != null ? retObjectJScriptWith.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

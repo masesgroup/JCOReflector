@@ -240,10 +240,9 @@ public class ThemeMode extends system.ValueType  {
         java.lang.Object retObjectDark = null;
         try {
             retObjectDark = classType.Get("Dark");
-            JCObject val = (JCObject)retObjectDark;
-            return new ThemeMode(val);
+            return new ThemeMode(retObjectDark);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDark != null ? retObjectDark.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDark != null ? retObjectDark.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -262,10 +261,9 @@ public class ThemeMode extends system.ValueType  {
         java.lang.Object retObjectLight = null;
         try {
             retObjectLight = classType.Get("Light");
-            JCObject val = (JCObject)retObjectLight;
-            return new ThemeMode(val);
+            return new ThemeMode(retObjectLight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLight != null ? retObjectLight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLight != null ? retObjectLight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -284,10 +282,9 @@ public class ThemeMode extends system.ValueType  {
         java.lang.Object retObjectNone = null;
         try {
             retObjectNone = classType.Get("None");
-            JCObject val = (JCObject)retObjectNone;
-            return new ThemeMode(val);
+            return new ThemeMode(retObjectNone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNone != null ? retObjectNone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNone != null ? retObjectNone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -306,10 +303,9 @@ public class ThemeMode extends system.ValueType  {
         java.lang.Object retObjectSystem = null;
         try {
             retObjectSystem = classType.Get("System");
-            JCObject val = (JCObject)retObjectSystem;
-            return new ThemeMode(val);
+            return new ThemeMode(retObjectSystem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSystem != null ? retObjectSystem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSystem != null ? retObjectSystem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

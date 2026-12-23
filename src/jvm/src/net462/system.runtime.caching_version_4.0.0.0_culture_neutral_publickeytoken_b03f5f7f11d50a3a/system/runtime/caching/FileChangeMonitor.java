@@ -174,10 +174,9 @@ public class FileChangeMonitor extends system.runtime.caching.ChangeMonitor  {
         java.lang.Object retObjectFilePaths = null;
         try {
             retObjectFilePaths = classInstance.Get("FilePaths");
-            JCObject val = (JCObject)retObjectFilePaths;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectFilePaths);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFilePaths != null ? retObjectFilePaths.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFilePaths != null ? retObjectFilePaths.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -196,10 +195,9 @@ public class FileChangeMonitor extends system.runtime.caching.ChangeMonitor  {
         java.lang.Object retObjectLastModified = null;
         try {
             retObjectLastModified = classInstance.Get("LastModified");
-            JCObject val = (JCObject)retObjectLastModified;
-            return new DateTimeOffset(val);
+            return new DateTimeOffset(retObjectLastModified);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLastModified != null ? retObjectLastModified.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLastModified != null ? retObjectLastModified.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -218,10 +218,9 @@ public class Glyphs extends system.windows.FrameworkElement  {
         java.lang.Object retObjectToGlyphRun = null;
         try {
             retObjectToGlyphRun = classInstance.Invoke("ToGlyphRun");
-            JCObject objToGlyphRun = (JCObject)retObjectToGlyphRun;
-            return new GlyphRun(objToGlyphRun);
+            return new GlyphRun(retObjectToGlyphRun);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToGlyphRun != null ? retObjectToGlyphRun.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToGlyphRun != null ? retObjectToGlyphRun.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -850,10 +849,9 @@ public class Glyphs extends system.windows.FrameworkElement  {
         java.lang.Object retObjectFontUri = null;
         try {
             retObjectFontUri = classInstance.Get("FontUri");
-            JCObject val = (JCObject)retObjectFontUri;
-            return new Uri(val);
+            return new Uri(retObjectFontUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFontUri != null ? retObjectFontUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFontUri != null ? retObjectFontUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -906,10 +904,9 @@ public class Glyphs extends system.windows.FrameworkElement  {
         java.lang.Object retObjectFill = null;
         try {
             retObjectFill = classInstance.Get("Fill");
-            JCObject val = (JCObject)retObjectFill;
-            return new Brush(val);
+            return new Brush(retObjectFill);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFill != null ? retObjectFill.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFill != null ? retObjectFill.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -962,10 +959,9 @@ public class Glyphs extends system.windows.FrameworkElement  {
         java.lang.Object retObjectStyleSimulations = null;
         try {
             retObjectStyleSimulations = classInstance.Get("StyleSimulations");
-            JCObject val = (JCObject)retObjectStyleSimulations;
-            return new StyleSimulations(val);
+            return new StyleSimulations(retObjectStyleSimulations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStyleSimulations != null ? retObjectStyleSimulations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStyleSimulations != null ? retObjectStyleSimulations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

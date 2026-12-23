@@ -470,10 +470,9 @@ public class QuicConnectionOptions extends NetObject  {
         java.lang.Object retObjectInitialReceiveWindowSizes = null;
         try {
             retObjectInitialReceiveWindowSizes = classInstance.Get("InitialReceiveWindowSizes");
-            JCObject val = (JCObject)retObjectInitialReceiveWindowSizes;
-            return new QuicReceiveWindowSizes(val);
+            return new QuicReceiveWindowSizes(retObjectInitialReceiveWindowSizes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInitialReceiveWindowSizes != null ? retObjectInitialReceiveWindowSizes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInitialReceiveWindowSizes != null ? retObjectInitialReceiveWindowSizes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -509,10 +508,9 @@ public class QuicConnectionOptions extends NetObject  {
         java.lang.Object retObjectHandshakeTimeout = null;
         try {
             retObjectHandshakeTimeout = classInstance.Get("HandshakeTimeout");
-            JCObject val = (JCObject)retObjectHandshakeTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectHandshakeTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHandshakeTimeout != null ? retObjectHandshakeTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHandshakeTimeout != null ? retObjectHandshakeTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -548,10 +546,9 @@ public class QuicConnectionOptions extends NetObject  {
         java.lang.Object retObjectIdleTimeout = null;
         try {
             retObjectIdleTimeout = classInstance.Get("IdleTimeout");
-            JCObject val = (JCObject)retObjectIdleTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectIdleTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIdleTimeout != null ? retObjectIdleTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIdleTimeout != null ? retObjectIdleTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -587,10 +584,9 @@ public class QuicConnectionOptions extends NetObject  {
         java.lang.Object retObjectKeepAliveInterval = null;
         try {
             retObjectKeepAliveInterval = classInstance.Get("KeepAliveInterval");
-            JCObject val = (JCObject)retObjectKeepAliveInterval;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectKeepAliveInterval);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeepAliveInterval != null ? retObjectKeepAliveInterval.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeepAliveInterval != null ? retObjectKeepAliveInterval.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

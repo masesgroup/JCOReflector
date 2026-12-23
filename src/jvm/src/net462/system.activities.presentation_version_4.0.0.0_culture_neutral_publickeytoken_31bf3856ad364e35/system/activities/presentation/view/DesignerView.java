@@ -189,10 +189,9 @@ public class DesignerView extends system.windows.controls.UserControl  {
         java.lang.Object retObjectGetCommandMenuMode = null;
         try {
             retObjectGetCommandMenuMode = classType.Invoke("GetCommandMenuMode", obj == null ? null : obj.getJCOInstance());
-            JCObject objGetCommandMenuMode = (JCObject)retObjectGetCommandMenuMode;
-            return new CommandMenuMode(objGetCommandMenuMode);
+            return new CommandMenuMode(retObjectGetCommandMenuMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCommandMenuMode != null ? retObjectGetCommandMenuMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCommandMenuMode != null ? retObjectGetCommandMenuMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -677,10 +676,9 @@ public class DesignerView extends system.windows.controls.UserControl  {
         java.lang.Object retObjectContext = null;
         try {
             retObjectContext = classInstance.Get("Context");
-            JCObject val = (JCObject)retObjectContext;
-            return new EditingContext(val);
+            return new EditingContext(retObjectContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContext != null ? retObjectContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContext != null ? retObjectContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -707,10 +705,9 @@ public class DesignerView extends system.windows.controls.UserControl  {
         java.lang.Object retObjectActivitySchema = null;
         try {
             retObjectActivitySchema = classInstance.Get("ActivitySchema");
-            JCObject val = (JCObject)retObjectActivitySchema;
-            return new ModelItem(val);
+            return new ModelItem(retObjectActivitySchema);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivitySchema != null ? retObjectActivitySchema.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivitySchema != null ? retObjectActivitySchema.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -754,10 +751,9 @@ public class DesignerView extends system.windows.controls.UserControl  {
         java.lang.Object retObjectWorkflowShellBarItemVisibility = null;
         try {
             retObjectWorkflowShellBarItemVisibility = classInstance.Get("WorkflowShellBarItemVisibility");
-            JCObject val = (JCObject)retObjectWorkflowShellBarItemVisibility;
-            return new ShellBarItemVisibility(val);
+            return new ShellBarItemVisibility(retObjectWorkflowShellBarItemVisibility);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWorkflowShellBarItemVisibility != null ? retObjectWorkflowShellBarItemVisibility.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWorkflowShellBarItemVisibility != null ? retObjectWorkflowShellBarItemVisibility.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -799,10 +795,9 @@ public class DesignerView extends system.windows.controls.UserControl  {
         java.lang.Object retObjectWorkflowShellHeaderItemsVisibility = null;
         try {
             retObjectWorkflowShellHeaderItemsVisibility = classInstance.Get("WorkflowShellHeaderItemsVisibility");
-            JCObject val = (JCObject)retObjectWorkflowShellHeaderItemsVisibility;
-            return new ShellHeaderItemsVisibility(val);
+            return new ShellHeaderItemsVisibility(retObjectWorkflowShellHeaderItemsVisibility);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWorkflowShellHeaderItemsVisibility != null ? retObjectWorkflowShellHeaderItemsVisibility.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWorkflowShellHeaderItemsVisibility != null ? retObjectWorkflowShellHeaderItemsVisibility.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -851,10 +846,9 @@ public class DesignerView extends system.windows.controls.UserControl  {
         java.lang.Object retObjectFocusedViewElement = null;
         try {
             retObjectFocusedViewElement = classInstance.Get("FocusedViewElement");
-            JCObject val = (JCObject)retObjectFocusedViewElement;
-            return new WorkflowViewElement(val);
+            return new WorkflowViewElement(retObjectFocusedViewElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFocusedViewElement != null ? retObjectFocusedViewElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFocusedViewElement != null ? retObjectFocusedViewElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -906,10 +900,9 @@ public class DesignerView extends system.windows.controls.UserControl  {
         java.lang.Object retObjectMenuItemStyle = null;
         try {
             retObjectMenuItemStyle = classInstance.Get("MenuItemStyle");
-            JCObject val = (JCObject)retObjectMenuItemStyle;
-            return new Style(val);
+            return new Style(retObjectMenuItemStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMenuItemStyle != null ? retObjectMenuItemStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMenuItemStyle != null ? retObjectMenuItemStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -961,10 +954,9 @@ public class DesignerView extends system.windows.controls.UserControl  {
         java.lang.Object retObjectMenuSeparatorStyle = null;
         try {
             retObjectMenuSeparatorStyle = classInstance.Get("MenuSeparatorStyle");
-            JCObject val = (JCObject)retObjectMenuSeparatorStyle;
-            return new Style(val);
+            return new Style(retObjectMenuSeparatorStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMenuSeparatorStyle != null ? retObjectMenuSeparatorStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMenuSeparatorStyle != null ? retObjectMenuSeparatorStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1016,10 +1008,9 @@ public class DesignerView extends system.windows.controls.UserControl  {
         java.lang.Object retObjectRootDesigner = null;
         try {
             retObjectRootDesigner = classInstance.Get("RootDesigner");
-            JCObject val = (JCObject)retObjectRootDesigner;
-            return new UIElement(val);
+            return new UIElement(retObjectRootDesigner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRootDesigner != null ? retObjectRootDesigner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRootDesigner != null ? retObjectRootDesigner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

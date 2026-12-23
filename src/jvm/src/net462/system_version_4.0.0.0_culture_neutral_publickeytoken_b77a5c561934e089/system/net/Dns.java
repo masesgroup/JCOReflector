@@ -197,10 +197,9 @@ public class Dns extends NetObject  {
         java.lang.Object retObjectBeginGetHostAddresses = null;
         try {
             retObjectBeginGetHostAddresses = classType.Invoke("BeginGetHostAddresses", hostNameOrAddress, requestCallback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginGetHostAddresses = (JCObject)retObjectBeginGetHostAddresses;
-            return new IAsyncResultImplementation(objBeginGetHostAddresses);
+            return new IAsyncResultImplementation(retObjectBeginGetHostAddresses);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginGetHostAddresses != null ? retObjectBeginGetHostAddresses.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginGetHostAddresses != null ? retObjectBeginGetHostAddresses.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -243,10 +242,9 @@ public class Dns extends NetObject  {
         java.lang.Object retObjectBeginGetHostByName = null;
         try {
             retObjectBeginGetHostByName = classType.Invoke("BeginGetHostByName", hostName, requestCallback, stateObject == null ? null : stateObject.getJCOInstance());
-            JCObject objBeginGetHostByName = (JCObject)retObjectBeginGetHostByName;
-            return new IAsyncResultImplementation(objBeginGetHostByName);
+            return new IAsyncResultImplementation(retObjectBeginGetHostByName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginGetHostByName != null ? retObjectBeginGetHostByName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginGetHostByName != null ? retObjectBeginGetHostByName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -280,10 +278,9 @@ public class Dns extends NetObject  {
         java.lang.Object retObjectBeginGetHostEntry = null;
         try {
             retObjectBeginGetHostEntry = classType.Invoke("BeginGetHostEntry", address == null ? null : address.getJCOInstance(), requestCallback, stateObject == null ? null : stateObject.getJCOInstance());
-            JCObject objBeginGetHostEntry = (JCObject)retObjectBeginGetHostEntry;
-            return new IAsyncResultImplementation(objBeginGetHostEntry);
+            return new IAsyncResultImplementation(retObjectBeginGetHostEntry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginGetHostEntry != null ? retObjectBeginGetHostEntry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginGetHostEntry != null ? retObjectBeginGetHostEntry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -326,10 +323,9 @@ public class Dns extends NetObject  {
         java.lang.Object retObjectBeginGetHostEntry = null;
         try {
             retObjectBeginGetHostEntry = classType.Invoke("BeginGetHostEntry", hostNameOrAddress, requestCallback, stateObject == null ? null : stateObject.getJCOInstance());
-            JCObject objBeginGetHostEntry = (JCObject)retObjectBeginGetHostEntry;
-            return new IAsyncResultImplementation(objBeginGetHostEntry);
+            return new IAsyncResultImplementation(retObjectBeginGetHostEntry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginGetHostEntry != null ? retObjectBeginGetHostEntry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginGetHostEntry != null ? retObjectBeginGetHostEntry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -372,10 +368,9 @@ public class Dns extends NetObject  {
         java.lang.Object retObjectBeginResolve = null;
         try {
             retObjectBeginResolve = classType.Invoke("BeginResolve", hostName, requestCallback, stateObject == null ? null : stateObject.getJCOInstance());
-            JCObject objBeginResolve = (JCObject)retObjectBeginResolve;
-            return new IAsyncResultImplementation(objBeginResolve);
+            return new IAsyncResultImplementation(retObjectBeginResolve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginResolve != null ? retObjectBeginResolve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginResolve != null ? retObjectBeginResolve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -509,10 +504,9 @@ public class Dns extends NetObject  {
         java.lang.Object retObjectEndGetHostByName = null;
         try {
             retObjectEndGetHostByName = classType.Invoke("EndGetHostByName", asyncResult == null ? null : asyncResult.getJCOInstance());
-            JCObject objEndGetHostByName = (JCObject)retObjectEndGetHostByName;
-            return new IPHostEntry(objEndGetHostByName);
+            return new IPHostEntry(retObjectEndGetHostByName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndGetHostByName != null ? retObjectEndGetHostByName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndGetHostByName != null ? retObjectEndGetHostByName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -552,10 +546,9 @@ public class Dns extends NetObject  {
         java.lang.Object retObjectEndGetHostEntry = null;
         try {
             retObjectEndGetHostEntry = classType.Invoke("EndGetHostEntry", asyncResult == null ? null : asyncResult.getJCOInstance());
-            JCObject objEndGetHostEntry = (JCObject)retObjectEndGetHostEntry;
-            return new IPHostEntry(objEndGetHostEntry);
+            return new IPHostEntry(retObjectEndGetHostEntry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndGetHostEntry != null ? retObjectEndGetHostEntry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndGetHostEntry != null ? retObjectEndGetHostEntry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -595,10 +588,9 @@ public class Dns extends NetObject  {
         java.lang.Object retObjectEndResolve = null;
         try {
             retObjectEndResolve = classType.Invoke("EndResolve", asyncResult == null ? null : asyncResult.getJCOInstance());
-            JCObject objEndResolve = (JCObject)retObjectEndResolve;
-            return new IPHostEntry(objEndResolve);
+            return new IPHostEntry(retObjectEndResolve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndResolve != null ? retObjectEndResolve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndResolve != null ? retObjectEndResolve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -633,10 +625,9 @@ public class Dns extends NetObject  {
         java.lang.Object retObjectGetHostByAddress = null;
         try {
             retObjectGetHostByAddress = classType.Invoke("GetHostByAddress", address == null ? null : address.getJCOInstance());
-            JCObject objGetHostByAddress = (JCObject)retObjectGetHostByAddress;
-            return new IPHostEntry(objGetHostByAddress);
+            return new IPHostEntry(retObjectGetHostByAddress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetHostByAddress != null ? retObjectGetHostByAddress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetHostByAddress != null ? retObjectGetHostByAddress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -672,10 +663,9 @@ public class Dns extends NetObject  {
         java.lang.Object retObjectGetHostByAddress = null;
         try {
             retObjectGetHostByAddress = classType.Invoke("GetHostByAddress", address);
-            JCObject objGetHostByAddress = (JCObject)retObjectGetHostByAddress;
-            return new IPHostEntry(objGetHostByAddress);
+            return new IPHostEntry(retObjectGetHostByAddress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetHostByAddress != null ? retObjectGetHostByAddress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetHostByAddress != null ? retObjectGetHostByAddress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -708,10 +698,9 @@ public class Dns extends NetObject  {
         java.lang.Object retObjectGetHostByName = null;
         try {
             retObjectGetHostByName = classType.Invoke("GetHostByName", hostName);
-            JCObject objGetHostByName = (JCObject)retObjectGetHostByName;
-            return new IPHostEntry(objGetHostByName);
+            return new IPHostEntry(retObjectGetHostByName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetHostByName != null ? retObjectGetHostByName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetHostByName != null ? retObjectGetHostByName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -746,10 +735,9 @@ public class Dns extends NetObject  {
         java.lang.Object retObjectGetHostEntry = null;
         try {
             retObjectGetHostEntry = classType.Invoke("GetHostEntry", address == null ? null : address.getJCOInstance());
-            JCObject objGetHostEntry = (JCObject)retObjectGetHostEntry;
-            return new IPHostEntry(objGetHostEntry);
+            return new IPHostEntry(retObjectGetHostEntry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetHostEntry != null ? retObjectGetHostEntry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetHostEntry != null ? retObjectGetHostEntry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -785,10 +773,9 @@ public class Dns extends NetObject  {
         java.lang.Object retObjectGetHostEntry = null;
         try {
             retObjectGetHostEntry = classType.Invoke("GetHostEntry", hostNameOrAddress);
-            JCObject objGetHostEntry = (JCObject)retObjectGetHostEntry;
-            return new IPHostEntry(objGetHostEntry);
+            return new IPHostEntry(retObjectGetHostEntry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetHostEntry != null ? retObjectGetHostEntry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetHostEntry != null ? retObjectGetHostEntry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -824,10 +811,9 @@ public class Dns extends NetObject  {
         java.lang.Object retObjectResolve = null;
         try {
             retObjectResolve = classType.Invoke("Resolve", hostName);
-            JCObject objResolve = (JCObject)retObjectResolve;
-            return new IPHostEntry(objResolve);
+            return new IPHostEntry(retObjectResolve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -913,10 +899,9 @@ public class Dns extends NetObject  {
         java.lang.Object retObjectGetHostAddressesAsync = null;
         try {
             retObjectGetHostAddressesAsync = classType.Invoke("GetHostAddressesAsync", hostNameOrAddress);
-            JCObject objGetHostAddressesAsync = (JCObject)retObjectGetHostAddressesAsync;
-            return new Task_1(objGetHostAddressesAsync);
+            return new Task_1(retObjectGetHostAddressesAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetHostAddressesAsync != null ? retObjectGetHostAddressesAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetHostAddressesAsync != null ? retObjectGetHostAddressesAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -962,10 +947,9 @@ public class Dns extends NetObject  {
         java.lang.Object retObjectGetHostEntryAsync = null;
         try {
             retObjectGetHostEntryAsync = classType.Invoke("GetHostEntryAsync", address == null ? null : address.getJCOInstance());
-            JCObject objGetHostEntryAsync = (JCObject)retObjectGetHostEntryAsync;
-            return new Task_1(objGetHostEntryAsync);
+            return new Task_1(retObjectGetHostEntryAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetHostEntryAsync != null ? retObjectGetHostEntryAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetHostEntryAsync != null ? retObjectGetHostEntryAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1013,10 +997,9 @@ public class Dns extends NetObject  {
         java.lang.Object retObjectGetHostEntryAsync = null;
         try {
             retObjectGetHostEntryAsync = classType.Invoke("GetHostEntryAsync", hostNameOrAddress);
-            JCObject objGetHostEntryAsync = (JCObject)retObjectGetHostEntryAsync;
-            return new Task_1(objGetHostEntryAsync);
+            return new Task_1(retObjectGetHostEntryAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetHostEntryAsync != null ? retObjectGetHostEntryAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetHostEntryAsync != null ? retObjectGetHostEntryAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

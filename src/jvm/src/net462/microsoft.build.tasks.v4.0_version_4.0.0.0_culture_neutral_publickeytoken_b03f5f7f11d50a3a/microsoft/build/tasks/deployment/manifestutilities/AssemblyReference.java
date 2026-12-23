@@ -249,10 +249,9 @@ public class AssemblyReference extends microsoft.build.tasks.deployment.manifest
         java.lang.Object retObjectAssemblyIdentity = null;
         try {
             retObjectAssemblyIdentity = classInstance.Get("AssemblyIdentity");
-            JCObject val = (JCObject)retObjectAssemblyIdentity;
-            return new AssemblyIdentity(val);
+            return new AssemblyIdentity(retObjectAssemblyIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAssemblyIdentity != null ? retObjectAssemblyIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAssemblyIdentity != null ? retObjectAssemblyIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -288,10 +287,9 @@ public class AssemblyReference extends microsoft.build.tasks.deployment.manifest
         java.lang.Object retObjectXmlAssemblyIdentity = null;
         try {
             retObjectXmlAssemblyIdentity = classInstance.Get("XmlAssemblyIdentity");
-            JCObject val = (JCObject)retObjectXmlAssemblyIdentity;
-            return new AssemblyIdentity(val);
+            return new AssemblyIdentity(retObjectXmlAssemblyIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXmlAssemblyIdentity != null ? retObjectXmlAssemblyIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXmlAssemblyIdentity != null ? retObjectXmlAssemblyIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -327,10 +325,9 @@ public class AssemblyReference extends microsoft.build.tasks.deployment.manifest
         java.lang.Object retObjectReferenceType = null;
         try {
             retObjectReferenceType = classInstance.Get("ReferenceType");
-            JCObject val = (JCObject)retObjectReferenceType;
-            return new AssemblyReferenceType(val);
+            return new AssemblyReferenceType(retObjectReferenceType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReferenceType != null ? retObjectReferenceType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReferenceType != null ? retObjectReferenceType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

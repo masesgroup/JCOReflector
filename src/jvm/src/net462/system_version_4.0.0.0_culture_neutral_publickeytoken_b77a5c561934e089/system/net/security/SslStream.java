@@ -627,10 +627,9 @@ public class SslStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectBeginAuthenticateAsClient = null;
         try {
             retObjectBeginAuthenticateAsClient = classInstance.Invoke("BeginAuthenticateAsClient", targetHost, asyncCallback, asyncState == null ? null : asyncState.getJCOInstance());
-            JCObject objBeginAuthenticateAsClient = (JCObject)retObjectBeginAuthenticateAsClient;
-            return new IAsyncResultImplementation(objBeginAuthenticateAsClient);
+            return new IAsyncResultImplementation(retObjectBeginAuthenticateAsClient);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginAuthenticateAsClient != null ? retObjectBeginAuthenticateAsClient.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginAuthenticateAsClient != null ? retObjectBeginAuthenticateAsClient.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -676,10 +675,9 @@ public class SslStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectBeginAuthenticateAsClient = null;
         try {
             retObjectBeginAuthenticateAsClient = classInstance.Invoke("BeginAuthenticateAsClient", targetHost, clientCertificates == null ? null : clientCertificates.getJCOInstance(), checkCertificateRevocation, asyncCallback, asyncState == null ? null : asyncState.getJCOInstance());
-            JCObject objBeginAuthenticateAsClient = (JCObject)retObjectBeginAuthenticateAsClient;
-            return new IAsyncResultImplementation(objBeginAuthenticateAsClient);
+            return new IAsyncResultImplementation(retObjectBeginAuthenticateAsClient);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginAuthenticateAsClient != null ? retObjectBeginAuthenticateAsClient.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginAuthenticateAsClient != null ? retObjectBeginAuthenticateAsClient.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -722,10 +720,9 @@ public class SslStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectBeginAuthenticateAsClient = null;
         try {
             retObjectBeginAuthenticateAsClient = classInstance.Invoke("BeginAuthenticateAsClient", targetHost, clientCertificates == null ? null : clientCertificates.getJCOInstance(), enabledSslProtocols == null ? null : enabledSslProtocols.getJCOInstance(), checkCertificateRevocation, asyncCallback, asyncState == null ? null : asyncState.getJCOInstance());
-            JCObject objBeginAuthenticateAsClient = (JCObject)retObjectBeginAuthenticateAsClient;
-            return new IAsyncResultImplementation(objBeginAuthenticateAsClient);
+            return new IAsyncResultImplementation(retObjectBeginAuthenticateAsClient);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginAuthenticateAsClient != null ? retObjectBeginAuthenticateAsClient.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginAuthenticateAsClient != null ? retObjectBeginAuthenticateAsClient.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -771,10 +768,9 @@ public class SslStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectBeginAuthenticateAsServer = null;
         try {
             retObjectBeginAuthenticateAsServer = classInstance.Invoke("BeginAuthenticateAsServer", serverCertificate == null ? null : serverCertificate.getJCOInstance(), clientCertificateRequired, checkCertificateRevocation, asyncCallback, asyncState == null ? null : asyncState.getJCOInstance());
-            JCObject objBeginAuthenticateAsServer = (JCObject)retObjectBeginAuthenticateAsServer;
-            return new IAsyncResultImplementation(objBeginAuthenticateAsServer);
+            return new IAsyncResultImplementation(retObjectBeginAuthenticateAsServer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginAuthenticateAsServer != null ? retObjectBeginAuthenticateAsServer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginAuthenticateAsServer != null ? retObjectBeginAuthenticateAsServer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -817,10 +813,9 @@ public class SslStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectBeginAuthenticateAsServer = null;
         try {
             retObjectBeginAuthenticateAsServer = classInstance.Invoke("BeginAuthenticateAsServer", serverCertificate == null ? null : serverCertificate.getJCOInstance(), clientCertificateRequired, enabledSslProtocols == null ? null : enabledSslProtocols.getJCOInstance(), checkCertificateRevocation, asyncCallback, asyncState == null ? null : asyncState.getJCOInstance());
-            JCObject objBeginAuthenticateAsServer = (JCObject)retObjectBeginAuthenticateAsServer;
-            return new IAsyncResultImplementation(objBeginAuthenticateAsServer);
+            return new IAsyncResultImplementation(retObjectBeginAuthenticateAsServer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginAuthenticateAsServer != null ? retObjectBeginAuthenticateAsServer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginAuthenticateAsServer != null ? retObjectBeginAuthenticateAsServer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -864,10 +859,9 @@ public class SslStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectBeginAuthenticateAsServer = null;
         try {
             retObjectBeginAuthenticateAsServer = classInstance.Invoke("BeginAuthenticateAsServer", serverCertificate == null ? null : serverCertificate.getJCOInstance(), asyncCallback, asyncState == null ? null : asyncState.getJCOInstance());
-            JCObject objBeginAuthenticateAsServer = (JCObject)retObjectBeginAuthenticateAsServer;
-            return new IAsyncResultImplementation(objBeginAuthenticateAsServer);
+            return new IAsyncResultImplementation(retObjectBeginAuthenticateAsServer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginAuthenticateAsServer != null ? retObjectBeginAuthenticateAsServer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginAuthenticateAsServer != null ? retObjectBeginAuthenticateAsServer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -911,10 +905,9 @@ public class SslStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectBeginRead = null;
         try {
             retObjectBeginRead = classInstance.Invoke("BeginRead", buffer, offset, count, asyncCallback, asyncState == null ? null : asyncState.getJCOInstance());
-            JCObject objBeginRead = (JCObject)retObjectBeginRead;
-            return new IAsyncResultImplementation(objBeginRead);
+            return new IAsyncResultImplementation(retObjectBeginRead);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginRead != null ? retObjectBeginRead.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginRead != null ? retObjectBeginRead.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -958,10 +951,9 @@ public class SslStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectBeginRead = null;
         try {
             retObjectBeginRead = classInstance.Invoke("BeginRead", dupParam0.getJCRefOut(), dupParam1, dupParam2, dupParam3, dupParam4 == null ? null : dupParam4.getJCOInstance());
-            JCObject objBeginRead = (JCObject)retObjectBeginRead;
-            return new IAsyncResultImplementation(objBeginRead);
+            return new IAsyncResultImplementation(retObjectBeginRead);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginRead != null ? retObjectBeginRead.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginRead != null ? retObjectBeginRead.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1003,10 +995,9 @@ public class SslStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectBeginWrite = null;
         try {
             retObjectBeginWrite = classInstance.Invoke("BeginWrite", buffer, offset, count, asyncCallback, asyncState == null ? null : asyncState.getJCOInstance());
-            JCObject objBeginWrite = (JCObject)retObjectBeginWrite;
-            return new IAsyncResultImplementation(objBeginWrite);
+            return new IAsyncResultImplementation(retObjectBeginWrite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginWrite != null ? retObjectBeginWrite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginWrite != null ? retObjectBeginWrite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1048,10 +1039,9 @@ public class SslStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectBeginWrite = null;
         try {
             retObjectBeginWrite = classInstance.Invoke("BeginWrite", dupParam0.getJCRefOut(), dupParam1, dupParam2, dupParam3, dupParam4 == null ? null : dupParam4.getJCOInstance());
-            JCObject objBeginWrite = (JCObject)retObjectBeginWrite;
-            return new IAsyncResultImplementation(objBeginWrite);
+            return new IAsyncResultImplementation(retObjectBeginWrite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginWrite != null ? retObjectBeginWrite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginWrite != null ? retObjectBeginWrite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1089,10 +1079,9 @@ public class SslStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectAuthenticateAsClientAsync = null;
         try {
             retObjectAuthenticateAsClientAsync = classInstance.Invoke("AuthenticateAsClientAsync", targetHost);
-            JCObject objAuthenticateAsClientAsync = (JCObject)retObjectAuthenticateAsClientAsync;
-            return new Task(objAuthenticateAsClientAsync);
+            return new Task(retObjectAuthenticateAsClientAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthenticateAsClientAsync != null ? retObjectAuthenticateAsClientAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthenticateAsClientAsync != null ? retObjectAuthenticateAsClientAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1134,10 +1123,9 @@ public class SslStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectAuthenticateAsClientAsync = null;
         try {
             retObjectAuthenticateAsClientAsync = classInstance.Invoke("AuthenticateAsClientAsync", targetHost, clientCertificates == null ? null : clientCertificates.getJCOInstance(), checkCertificateRevocation);
-            JCObject objAuthenticateAsClientAsync = (JCObject)retObjectAuthenticateAsClientAsync;
-            return new Task(objAuthenticateAsClientAsync);
+            return new Task(retObjectAuthenticateAsClientAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthenticateAsClientAsync != null ? retObjectAuthenticateAsClientAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthenticateAsClientAsync != null ? retObjectAuthenticateAsClientAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1175,10 +1163,9 @@ public class SslStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectAuthenticateAsClientAsync = null;
         try {
             retObjectAuthenticateAsClientAsync = classInstance.Invoke("AuthenticateAsClientAsync", targetHost, clientCertificates == null ? null : clientCertificates.getJCOInstance(), enabledSslProtocols == null ? null : enabledSslProtocols.getJCOInstance(), checkCertificateRevocation);
-            JCObject objAuthenticateAsClientAsync = (JCObject)retObjectAuthenticateAsClientAsync;
-            return new Task(objAuthenticateAsClientAsync);
+            return new Task(retObjectAuthenticateAsClientAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthenticateAsClientAsync != null ? retObjectAuthenticateAsClientAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthenticateAsClientAsync != null ? retObjectAuthenticateAsClientAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1216,10 +1203,9 @@ public class SslStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectAuthenticateAsServerAsync = null;
         try {
             retObjectAuthenticateAsServerAsync = classInstance.Invoke("AuthenticateAsServerAsync", serverCertificate == null ? null : serverCertificate.getJCOInstance());
-            JCObject objAuthenticateAsServerAsync = (JCObject)retObjectAuthenticateAsServerAsync;
-            return new Task(objAuthenticateAsServerAsync);
+            return new Task(retObjectAuthenticateAsServerAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthenticateAsServerAsync != null ? retObjectAuthenticateAsServerAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthenticateAsServerAsync != null ? retObjectAuthenticateAsServerAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1261,10 +1247,9 @@ public class SslStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectAuthenticateAsServerAsync = null;
         try {
             retObjectAuthenticateAsServerAsync = classInstance.Invoke("AuthenticateAsServerAsync", serverCertificate == null ? null : serverCertificate.getJCOInstance(), clientCertificateRequired, checkCertificateRevocation);
-            JCObject objAuthenticateAsServerAsync = (JCObject)retObjectAuthenticateAsServerAsync;
-            return new Task(objAuthenticateAsServerAsync);
+            return new Task(retObjectAuthenticateAsServerAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthenticateAsServerAsync != null ? retObjectAuthenticateAsServerAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthenticateAsServerAsync != null ? retObjectAuthenticateAsServerAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1302,10 +1287,9 @@ public class SslStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectAuthenticateAsServerAsync = null;
         try {
             retObjectAuthenticateAsServerAsync = classInstance.Invoke("AuthenticateAsServerAsync", serverCertificate == null ? null : serverCertificate.getJCOInstance(), clientCertificateRequired, enabledSslProtocols == null ? null : enabledSslProtocols.getJCOInstance(), checkCertificateRevocation);
-            JCObject objAuthenticateAsServerAsync = (JCObject)retObjectAuthenticateAsServerAsync;
-            return new Task(objAuthenticateAsServerAsync);
+            return new Task(retObjectAuthenticateAsServerAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthenticateAsServerAsync != null ? retObjectAuthenticateAsServerAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthenticateAsServerAsync != null ? retObjectAuthenticateAsServerAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1339,10 +1323,9 @@ public class SslStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectShutdownAsync = null;
         try {
             retObjectShutdownAsync = classInstance.Invoke("ShutdownAsync");
-            JCObject objShutdownAsync = (JCObject)retObjectShutdownAsync;
-            return new Task(objShutdownAsync);
+            return new Task(retObjectShutdownAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShutdownAsync != null ? retObjectShutdownAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShutdownAsync != null ? retObjectShutdownAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2085,10 +2068,9 @@ public class SslStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectTransportContext = null;
         try {
             retObjectTransportContext = classInstance.Get("TransportContext");
-            JCObject val = (JCObject)retObjectTransportContext;
-            return new TransportContext(val);
+            return new TransportContext(retObjectTransportContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransportContext != null ? retObjectTransportContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransportContext != null ? retObjectTransportContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2116,10 +2098,9 @@ public class SslStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectCipherAlgorithm = null;
         try {
             retObjectCipherAlgorithm = classInstance.Get("CipherAlgorithm");
-            JCObject val = (JCObject)retObjectCipherAlgorithm;
-            return new CipherAlgorithmType(val);
+            return new CipherAlgorithmType(retObjectCipherAlgorithm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCipherAlgorithm != null ? retObjectCipherAlgorithm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCipherAlgorithm != null ? retObjectCipherAlgorithm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2147,10 +2128,9 @@ public class SslStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectKeyExchangeAlgorithm = null;
         try {
             retObjectKeyExchangeAlgorithm = classInstance.Get("KeyExchangeAlgorithm");
-            JCObject val = (JCObject)retObjectKeyExchangeAlgorithm;
-            return new ExchangeAlgorithmType(val);
+            return new ExchangeAlgorithmType(retObjectKeyExchangeAlgorithm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyExchangeAlgorithm != null ? retObjectKeyExchangeAlgorithm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyExchangeAlgorithm != null ? retObjectKeyExchangeAlgorithm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2178,10 +2158,9 @@ public class SslStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectHashAlgorithm = null;
         try {
             retObjectHashAlgorithm = classInstance.Get("HashAlgorithm");
-            JCObject val = (JCObject)retObjectHashAlgorithm;
-            return new HashAlgorithmType(val);
+            return new HashAlgorithmType(retObjectHashAlgorithm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHashAlgorithm != null ? retObjectHashAlgorithm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHashAlgorithm != null ? retObjectHashAlgorithm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2209,10 +2188,9 @@ public class SslStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectSslProtocol = null;
         try {
             retObjectSslProtocol = classInstance.Get("SslProtocol");
-            JCObject val = (JCObject)retObjectSslProtocol;
-            return new SslProtocols(val);
+            return new SslProtocols(retObjectSslProtocol);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSslProtocol != null ? retObjectSslProtocol.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSslProtocol != null ? retObjectSslProtocol.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2240,10 +2218,9 @@ public class SslStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectLocalCertificate = null;
         try {
             retObjectLocalCertificate = classInstance.Get("LocalCertificate");
-            JCObject val = (JCObject)retObjectLocalCertificate;
-            return new X509Certificate(val);
+            return new X509Certificate(retObjectLocalCertificate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocalCertificate != null ? retObjectLocalCertificate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocalCertificate != null ? retObjectLocalCertificate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2274,10 +2251,9 @@ public class SslStream extends system.net.security.AuthenticatedStream  {
         java.lang.Object retObjectRemoteCertificate = null;
         try {
             retObjectRemoteCertificate = classInstance.Get("RemoteCertificate");
-            JCObject val = (JCObject)retObjectRemoteCertificate;
-            return new X509Certificate(val);
+            return new X509Certificate(retObjectRemoteCertificate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoteCertificate != null ? retObjectRemoteCertificate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoteCertificate != null ? retObjectRemoteCertificate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

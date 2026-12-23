@@ -172,10 +172,9 @@ public class PeerMessagePropagationFilter extends NetObject  {
         java.lang.Object retObjectShouldMessagePropagate = null;
         try {
             retObjectShouldMessagePropagate = classInstance.Invoke("ShouldMessagePropagate", message == null ? null : message.getJCOInstance(), origination == null ? null : origination.getJCOInstance());
-            JCObject objShouldMessagePropagate = (JCObject)retObjectShouldMessagePropagate;
-            return new PeerMessagePropagation(objShouldMessagePropagate);
+            return new PeerMessagePropagation(retObjectShouldMessagePropagate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShouldMessagePropagate != null ? retObjectShouldMessagePropagate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShouldMessagePropagate != null ? retObjectShouldMessagePropagate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

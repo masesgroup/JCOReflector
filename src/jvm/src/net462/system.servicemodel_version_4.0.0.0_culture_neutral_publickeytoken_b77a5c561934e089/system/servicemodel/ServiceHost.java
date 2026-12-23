@@ -262,10 +262,9 @@ public class ServiceHost extends system.servicemodel.ServiceHostBase  {
         java.lang.Object retObjectAddServiceEndpoint = null;
         try {
             retObjectAddServiceEndpoint = classInstance.Invoke("AddServiceEndpoint", implementedContract == null ? null : implementedContract.getJCOInstance(), binding == null ? null : binding.getJCOInstance(), address);
-            JCObject objAddServiceEndpoint = (JCObject)retObjectAddServiceEndpoint;
-            return new ServiceEndpoint(objAddServiceEndpoint);
+            return new ServiceEndpoint(retObjectAddServiceEndpoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddServiceEndpoint != null ? retObjectAddServiceEndpoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddServiceEndpoint != null ? retObjectAddServiceEndpoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -302,10 +301,9 @@ public class ServiceHost extends system.servicemodel.ServiceHostBase  {
         java.lang.Object retObjectAddServiceEndpoint = null;
         try {
             retObjectAddServiceEndpoint = classInstance.Invoke("AddServiceEndpoint", implementedContract == null ? null : implementedContract.getJCOInstance(), binding == null ? null : binding.getJCOInstance(), address, listenUri == null ? null : listenUri.getJCOInstance());
-            JCObject objAddServiceEndpoint = (JCObject)retObjectAddServiceEndpoint;
-            return new ServiceEndpoint(objAddServiceEndpoint);
+            return new ServiceEndpoint(retObjectAddServiceEndpoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddServiceEndpoint != null ? retObjectAddServiceEndpoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddServiceEndpoint != null ? retObjectAddServiceEndpoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -343,10 +341,9 @@ public class ServiceHost extends system.servicemodel.ServiceHostBase  {
         java.lang.Object retObjectAddServiceEndpoint = null;
         try {
             retObjectAddServiceEndpoint = classInstance.Invoke("AddServiceEndpoint", implementedContract == null ? null : implementedContract.getJCOInstance(), binding == null ? null : binding.getJCOInstance(), address == null ? null : address.getJCOInstance());
-            JCObject objAddServiceEndpoint = (JCObject)retObjectAddServiceEndpoint;
-            return new ServiceEndpoint(objAddServiceEndpoint);
+            return new ServiceEndpoint(retObjectAddServiceEndpoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddServiceEndpoint != null ? retObjectAddServiceEndpoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddServiceEndpoint != null ? retObjectAddServiceEndpoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -382,10 +379,9 @@ public class ServiceHost extends system.servicemodel.ServiceHostBase  {
         java.lang.Object retObjectAddServiceEndpoint = null;
         try {
             retObjectAddServiceEndpoint = classInstance.Invoke("AddServiceEndpoint", implementedContract == null ? null : implementedContract.getJCOInstance(), binding == null ? null : binding.getJCOInstance(), address == null ? null : address.getJCOInstance(), listenUri == null ? null : listenUri.getJCOInstance());
-            JCObject objAddServiceEndpoint = (JCObject)retObjectAddServiceEndpoint;
-            return new ServiceEndpoint(objAddServiceEndpoint);
+            return new ServiceEndpoint(retObjectAddServiceEndpoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddServiceEndpoint != null ? retObjectAddServiceEndpoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddServiceEndpoint != null ? retObjectAddServiceEndpoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -408,10 +404,9 @@ public class ServiceHost extends system.servicemodel.ServiceHostBase  {
         java.lang.Object retObjectSingletonInstance = null;
         try {
             retObjectSingletonInstance = classInstance.Get("SingletonInstance");
-            JCObject val = (JCObject)retObjectSingletonInstance;
-            return new NetObject(val);
+            return new NetObject(retObjectSingletonInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSingletonInstance != null ? retObjectSingletonInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSingletonInstance != null ? retObjectSingletonInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

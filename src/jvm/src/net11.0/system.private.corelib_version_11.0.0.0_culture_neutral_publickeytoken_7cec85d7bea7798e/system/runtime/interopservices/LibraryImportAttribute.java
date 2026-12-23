@@ -230,10 +230,9 @@ public class LibraryImportAttribute extends system.Attribute  {
         java.lang.Object retObjectStringMarshalling = null;
         try {
             retObjectStringMarshalling = classInstance.Get("StringMarshalling");
-            JCObject val = (JCObject)retObjectStringMarshalling;
-            return new StringMarshalling(val);
+            return new StringMarshalling(retObjectStringMarshalling);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStringMarshalling != null ? retObjectStringMarshalling.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStringMarshalling != null ? retObjectStringMarshalling.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -328,10 +327,9 @@ public class LibraryImportAttribute extends system.Attribute  {
         java.lang.Object retObjectStringMarshallingCustomType = null;
         try {
             retObjectStringMarshallingCustomType = classInstance.Get("StringMarshallingCustomType");
-            JCObject val = (JCObject)retObjectStringMarshallingCustomType;
-            return new NetType(val);
+            return new NetType(retObjectStringMarshallingCustomType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStringMarshallingCustomType != null ? retObjectStringMarshallingCustomType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStringMarshallingCustomType != null ? retObjectStringMarshallingCustomType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

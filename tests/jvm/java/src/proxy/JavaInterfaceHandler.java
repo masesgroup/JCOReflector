@@ -38,7 +38,8 @@ public abstract class JavaInterfaceHandler extends JCDelegate implements IJCEven
     private static JCOBridge load() {
         try {
             JCOBridge instance = JCOBridgeInstance.getInstance(ASSEMBLY);
-            instance.AddReference(new java.io.File(JCOReflector.getRTFolder(), ASSEMBLY + ".dll").getPath());
+            instance.AddPath(JCOReflector.getRTFolder());
+            instance.AddReference(ASSEMBLY);
             return instance;
         } catch (Throwable e) {
             throw new IllegalStateException("Cannot load " + ASSEMBLY, e);

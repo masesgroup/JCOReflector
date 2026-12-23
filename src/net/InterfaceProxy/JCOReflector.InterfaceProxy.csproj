@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<Import Project="..\Common\Common.props" />
+	<PropertyGroup>
+		<AssemblyName>MASES.JCOReflectorProxy</AssemblyName>
+		<RootNamespace>MASES.JCOReflector.Proxy</RootNamespace>
+		<Title>JCOReflector Proxy - Proxy interface for JCOReflector callback</Title>
+		<Description>JCOReflector Proxy - Proxy interface for JCOReflector callback</Description>
+		<Product>MASES.JCOReflectorProxy</Product>
+		<OutputPath>..\..\..\bin\</OutputPath>
+	</PropertyGroup>
+	<ItemGroup Condition="'$(TargetFramework)' == 'net462'">
+		<PackageReference Include="System.Reflection.DispatchProxy" Version="4.8.2" />
+	</ItemGroup>
+</Project>

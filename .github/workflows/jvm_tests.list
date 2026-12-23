@@ -17,6 +17,9 @@
 #   [java,!windows] nettest.X -a b    -> Java on Linux and macOS
 # -----------------------------------------------------------------------------
 
+# --- proxy -------------------------------------------------------------------
+[java] proxy.InterfaceProxyPrototype -preparedefaultrtandrun
+
 # --- generics ----------------------------------------------------------------
 generics.GenericStaticFactoryGenerated -preparedefaultrtandrun
 generics.GenericAlternateEqualityComparerIsReflected -preparedefaultrtandrun

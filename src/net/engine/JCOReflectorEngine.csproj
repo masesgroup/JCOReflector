@@ -1,35 +1,14 @@
 <Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="..\Common\Common.props" />
   <PropertyGroup>
     <AssemblyName>MASES.JCOReflectorEngine</AssemblyName>
     <RootNamespace>MASES.JCOReflector.Engine</RootNamespace>
     <Title>JCOReflector Engine - JCOBridge based Java class generator that mimic .NET classes</Title>
     <Description>JCOReflector Engine - JCOBridge based Java class generator that mimic .NET classes</Description>
-    <Copyright>Copyright (c) 2020-2026 MASES s.r.l.</Copyright>
-    <Authors>MASES s.r.l.</Authors>
-    <Company>MASES s.r.l.</Company>
-    <Version>2.0.1.0</Version>
     <Product>MASES.JCOReflectorEngine</Product>
-    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
-    <TargetFrameworks>net462;net10.0;net11.0</TargetFrameworks>
     <OutputPath>..\..\..\bin\</OutputPath>
-    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
-    <PackageRequireLicenseAcceptance>true</PackageRequireLicenseAcceptance>
-    <PackageProjectUrl>https://github.com/masesgroup/JCOReflector/</PackageProjectUrl>
-    <RepositoryUrl>https://github.com/masesgroup/JCOReflector</RepositoryUrl>
-    <PackageReleaseNotes>https://github.com/masesgroup/JCOReflector/releases</PackageReleaseNotes>
-    <PackageLicenseFile>LICENSE</PackageLicenseFile>
-    <PackageIcon>JCOB128x128.png</PackageIcon>
     <PackageTags>jcoreflector jvm-enabled-language kotlin clojure java scala reflection dotnet clr netcore bridge jcobridge class framework csharp</PackageTags>
     <PackageId>MASES.JCOReflectorEngine</PackageId>
-    <IncludeSymbols>true</IncludeSymbols>
-    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
-    <EmbedUntrackedSources>true</EmbedUntrackedSources>
-    <SignAssembly>true</SignAssembly>
-    <AssemblyOriginatorKeyFile>..\Common\JCOReflector.snk</AssemblyOriginatorKeyFile>
-    <PackageReadmeFile>README.md</PackageReadmeFile>
-  </PropertyGroup>
-  <PropertyGroup Condition="'$(GITHUB_ACTIONS)' == 'true'">
-    <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
   </PropertyGroup>
   <ItemGroup Condition="'$(TargetFramework)' == 'net462'">
     <Reference Include="System.IO.Compression" />
@@ -116,12 +95,7 @@
 	  <EmbeddedResource Condition="$(TargetFramework) == 'net8.0'" Include="..\..\jvm\src\net8.0\assemblies.list" />
 	  <EmbeddedResource Condition="$(TargetFramework) == 'net9.0'" Include="..\..\jvm\src\net9.0\assemblies.list" />
 	  <EmbeddedResource Condition="$(TargetFramework) == 'net10.0'" Include="..\..\jvm\src\net10.0\assemblies.list" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="..\..\..\LICENSE" Pack="true" PackagePath="" />
-    <None Include="..\Common\JCOB128x128.png" Pack="true" PackagePath="" />
-    <None Include="..\Common\JCOReflector.snk" Link="JCOReflector.snk" />
-    <None Include="..\..\..\README.md" Pack="true" PackagePath="\" />
+	  <EmbeddedResource Condition="$(TargetFramework) == 'net11.0'" Include="..\..\jvm\src\net11.0\assemblies.list" />
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="MASES.CLIParser" Version="3.2.1" />
@@ -129,5 +103,8 @@
       <IncludeAssets>All</IncludeAssets>
       <PrivateAssets>None</PrivateAssets>
     </PackageReference>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\InterfaceProxy\JCOReflector.InterfaceProxy.csproj" />
   </ItemGroup>
 </Project>

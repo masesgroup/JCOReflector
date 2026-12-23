@@ -393,7 +393,7 @@ jobs:
 
       - name: Build Java test source file for ${{ matrix.framework }}
         continue-on-error: ${{ inputs.ForceExecution == true }}
-        run: javac -cp "${{ env.RT_DIR }}/JCOBridge.jar;./bin/${{ matrix.framework }}/JCOReflector.jar" ./tests/jvm/java/src/generics/*.java ./tests/jvm/java/src/hierarchy/*.java ./tests/jvm/java/src/mscorlib/*.java ./tests/jvm/java/src/nettest/*.java ./tests/jvm/java/src/refout/*.java
+        run: javac -cp "${{ env.RT_DIR }}/JCOBridge.jar;./bin/${{ matrix.framework }}/JCOReflector.jar" ./tests/jvm/java/src/generics/*.java ./tests/jvm/java/src/hierarchy/*.java ./tests/jvm/java/src/mscorlib/*.java ./tests/jvm/java/src/nettest/*.java ./tests/jvm/java/src/proxy/*.java ./tests/jvm/java/src/refout/*.java
 
       - name: Prepare extra argument
         if: matrix.framework == 'net11.0'
@@ -899,7 +899,7 @@ jobs:
 
       - name: Build Java test source file
         continue-on-error: ${{ inputs.ForceExecution == true }}
-        run: javac -cp ./bin/${{ matrix.framework }}/JCOReflector.jar:${{ env.RT_DIR }}/JCOBridge.jar ./tests/jvm/java/src/generics/*.java ./tests/jvm/java/src/hierarchy/*.java ./tests/jvm/java/src/mscorlib/*.java ./tests/jvm/java/src/nettest/*.java ./tests/jvm/java/src/refout/*.java
+        run: javac -cp ./bin/${{ matrix.framework }}/JCOReflector.jar:${{ env.RT_DIR }}/JCOBridge.jar ./tests/jvm/java/src/generics/*.java ./tests/jvm/java/src/hierarchy/*.java ./tests/jvm/java/src/mscorlib/*.java ./tests/jvm/java/src/nettest/*.java ./tests/jvm/java/src/proxy/*.java ./tests/jvm/java/src/refout/*.java
 
       - name: Run Java tests
         env:
@@ -1303,7 +1303,7 @@ jobs:
 
       - name: Build Java test source file
         continue-on-error: ${{ inputs.ForceExecution == true }}
-        run: javac -cp ./bin/${{ matrix.framework }}/JCOReflector.jar:${{ env.RT_DIR }}/JCOBridge.jar ./tests/jvm/java/src/generics/*.java ./tests/jvm/java/src/hierarchy/*.java ./tests/jvm/java/src/mscorlib/*.java ./tests/jvm/java/src/nettest/*.java ./tests/jvm/java/src/refout/*.java
+        run: javac -cp ./bin/${{ matrix.framework }}/JCOReflector.jar:${{ env.RT_DIR }}/JCOBridge.jar ./tests/jvm/java/src/generics/*.java ./tests/jvm/java/src/hierarchy/*.java ./tests/jvm/java/src/mscorlib/*.java ./tests/jvm/java/src/nettest/*.java ./tests/jvm/java/src/proxy/*.java ./tests/jvm/java/src/refout/*.java
 
       - name: Run Java tests
         env:

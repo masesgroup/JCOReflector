@@ -23,6 +23,7 @@
  */
 
 using System;
+using System.Collections.Concurrent;
 using System.Linq;
 using System.Reflection;
 using MASES.JCOBridge.C2JBridge;
@@ -33,7 +34,27 @@ namespace MASES.JCOReflector.Proxy
     public delegate object JavaInterfaceHandler(string methodName, object[] args);
 
     /// <summary>Implements any public interface forwarding its members to a <see cref="JavaInterfaceHandler"/>.</summary>
-    public class JavaInterfaceProxy : DispatchProxy
+    public class JCOReflectorProxy
+    {
+        static readonly MethodInfo CreateMethod = typeof(DispatchProxy).GetMethods()
+                .Single(m => m.Name == nameof(DispatchProxy.Create) && m.IsGenericMethodDefinition);
+
+        static MethodInfo FromInterfaceType(Type interfaceType) => CreateMethod.MakeGenericMethod(interfaceType, typeof(JavaInnerInterfaceProxy));
+        static readonly ConcurrentDictionary<Type, MethodInfo> _proxyTypeMapper = new();
+
+        /// <summary>Creates the proxy of an interface. Not generic, so that it can be invoked from Java.</summary>
+        public static object Create(string interfaceTypeName, JavaInterfaceHandler handler)
+        {
+            if (handler == null) throw new ArgumentNullException(nameof(handler));
+            var interfaceType = Type.GetType(interfaceTypeName, true);
+            var proxy = _proxyTypeMapper.GetOrAdd(interfaceType, FromInterfaceType).Invoke(null, null) as JavaInnerInterfaceProxy;
+            proxy.SetHandler(handler);
+            return proxy;
+        }
+    }
+
+    /// <summary>Implements any public interface forwarding its members to a <see cref="JavaInterfaceHandler"/>.</summary>
+    public class JavaInnerInterfaceProxy : DispatchProxy
     {
         // Convert<TReturn>(object): the type is known only at runtime
         static readonly MethodInfo ConvertMethod = typeof(JCOBridgeExtensions).GetMethods()
@@ -41,17 +62,14 @@ namespace MASES.JCOReflector.Proxy
                          && m.GetParameters().Length == 1
                          && m.GetParameters()[0].ParameterType == typeof(object));
 
+        static MethodInfo FromReturnType(Type returnType) => ConvertMethod.MakeGenericMethod(returnType);
+        static readonly ConcurrentDictionary<Type, MethodInfo> _methodsTypeMapper = new();
+
         JavaInterfaceHandler _handler;
 
-        /// <summary>Creates the proxy of an interface. Not generic, so that it can be invoked from Java.</summary>
-        public static object Create(string interfaceTypeName, JavaInterfaceHandler handler)
+        internal void SetHandler(JavaInterfaceHandler handler)
         {
-            var interfaceType = Type.GetType(interfaceTypeName, true);
-            var create = typeof(DispatchProxy).GetMethods()
-                .Single(m => m.Name == nameof(DispatchProxy.Create) && m.IsGenericMethodDefinition);
-            var proxy = create.MakeGenericMethod(interfaceType, typeof(JavaInterfaceProxy)).Invoke(null, null);
-            ((JavaInterfaceProxy)proxy)._handler = handler ?? throw new ArgumentNullException(nameof(handler));
-            return proxy;
+            _handler = handler;
         }
 
         protected override object Invoke(MethodInfo targetMethod, object[] args)
@@ -67,7 +85,7 @@ namespace MASES.JCOReflector.Proxy
             }
             if (returnType.IsInstanceOfType(result)) return result;
             // a value from Java arrives as a JavaObject, which only the bridge can convert
-            return ConvertMethod.MakeGenericMethod(returnType).Invoke(null, new[] { result });
+            return _methodsTypeMapper.GetOrAdd(returnType, FromReturnType).Invoke(null, new[] { result });
         }
     }
 }

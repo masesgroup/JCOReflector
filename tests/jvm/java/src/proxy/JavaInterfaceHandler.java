@@ -52,7 +52,7 @@ public abstract class JavaInterfaceHandler extends JCDelegate implements IJCEven
 
     /** Returns the .NET object which implements the interface and calls this instance. */
     public java.lang.Object createProxy(java.lang.String interfaceTypeName) throws Throwable {
-        JCType type = bridge.GetType("MASES.JCOReflector.Proxy.JavaInterfaceProxy, " + ASSEMBLY);
+        JCType type = bridge.GetType("MASES.JCOReflector.Proxy.JCOReflectorProxy, " + ASSEMBLY);
         return type.Invoke("Create", interfaceTypeName, this);
     }
 

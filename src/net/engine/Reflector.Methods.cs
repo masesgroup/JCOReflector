@@ -132,6 +132,9 @@ namespace MASES.JCOReflector.Engine
                 inputParams.Append(string.Format(Const.Parameters.INPUT_PARAMETER, $"java.lang.Class<{typeParameter.Name}>", "typeArgument" + typeParameter.Name));
             }
             var execParams = new StringBuilder();
+            var delegateParams = new StringBuilder();
+            // the parameter whose Java instance knows the classes of the type arguments of the class
+            string inferenceSource = null;
 
             foreach (var parameter in method.GetParameters())
             {
@@ -146,19 +149,34 @@ namespace MASES.JCOReflector.Engine
                 }
                 var paramName = ReplaceSinglekeyword(parameter.Name);
                 inputParams.Append(string.Format(Const.Parameters.INPUT_PARAMETER, paramType, paramName));
+                delegateParams.Append(string.Format(Const.Parameters.INPUT_PARAMETER, paramType, paramName));
+                if (inferenceSource == null && parameter.ParameterType.IsGenericType
+                    && parameter.ParameterType.GetGenericArguments().SequenceEqual(typeParameters))
+                {
+                    inferenceSource = paramName;
+                }
                 execParams.Append(string.Format(Const.Parameters.INVOKE_PARAMETER_NONPRIMITIVE, string.Empty, paramName));
             }
 
-            var inputParamStr = inputParams.ToString();
-            return Const.Templates.GetTemplate(Const.Templates.ReflectorClassGenericFactoryMethodTemplate)
-                                  .Replace(Const.Methods.METHOD_MODIFIER_KEYWORD, $"{Const.SpecialNames.STATIC_KEYWORD}<{bounds}> ")
-                                  .Replace(Const.Methods.METHOD_JAVA_NAME, method.Name)
-                                  .Replace(Const.Methods.METHOD_NAME, method.Name)
-                                  .Replace(Const.Methods.METHOD_RETURN_TYPE, $"{className}<{arguments}>")
-                                  .Replace(Const.Methods.METHOD_PARAMETERS, inputParamStr.Substring(0, inputParamStr.Length - 2))
-                                  .Replace(Const.Methods.METHOD_TYPE_ARGUMENTS, string.Join(", ", typeParameters.Select(t => "typeArgument" + t.Name)))
-                                  .Replace(Const.Methods.METHOD_INVOKE_PARAMETERS, execParams.ToString())
-                                  .Replace(Const.Exceptions.THROWABLE_TEMPLATE, method.ExceptionStringBuilder(imports));
+            var exceptions = method.ExceptionStringBuilder(imports);
+            Func<StringBuilder, string, string> fill = (parameterList, classes) =>
+                Const.Templates.GetTemplate(Const.Templates.ReflectorClassGenericFactoryMethodTemplate)
+                               .Replace(Const.Methods.METHOD_MODIFIER_KEYWORD, $"{Const.SpecialNames.STATIC_KEYWORD}<{bounds}> ")
+                               .Replace(Const.Methods.METHOD_JAVA_NAME, method.Name)
+                               .Replace(Const.Methods.METHOD_NAME, method.Name)
+                               .Replace(Const.Methods.METHOD_RETURN_TYPE, $"{className}<{arguments}>")
+                               .Replace(Const.Methods.METHOD_PARAMETERS, parameterList.ToString(0, parameterList.Length - 2))
+                               .Replace(Const.Methods.METHOD_TYPE_ARGUMENTS, classes)
+                               .Replace(Const.Methods.METHOD_INVOKE_PARAMETERS, execParams.ToString())
+                               .Replace(Const.Exceptions.THROWABLE_TEMPLATE, exceptions);
+
+            var explicitClasses = string.Join(", ", typeParameters.Select(t => "typeArgument" + t.Name));
+            var code = fill(inputParams, $"new java.lang.Class<?>[] {{ {explicitClasses} }}");
+            if (inferenceSource != null)
+            {
+                code += fill(delegateParams, $"org.mases.jcobridge.netreflection.NetGenericHelper.resolveTypeArguments({inferenceSource}.getClass())");
+            }
+            return code;
         }
 
         static string ExportMethods(this Type type, IList<Type> imports, IList<Type> implementableInterfaces, bool withInheritance, string destFolder, string assemblyname, out string returnEnumeratorType, out string returnInterfaceSection)

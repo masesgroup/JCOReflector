@@ -57,6 +57,11 @@ public class GenericStaticFactoryGenerated {
         if (comparer.Compare(system.Int32.valueOf(1), system.Int32.valueOf(2)) <= 0)
             throw new AssertionError("Compare did not use the Java comparison");
 
+        // the type argument is inferred from the anonymous subclass of Comparison_1
+        Comparer_1<system.Int32> inferred = Comparer_1.Create(descending);
+        if (inferred.Compare(system.Int32.valueOf(1), system.Int32.valueOf(2)) <= 0)
+            throw new AssertionError("The inferred Create did not use the Java comparison");
+
         List_1<system.Int32> list = new List_1<system.Int32>() {};
         list.Add(system.Int32.valueOf(1));
         list.Add(system.Int32.valueOf(2));

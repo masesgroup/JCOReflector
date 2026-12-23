@@ -44,6 +44,7 @@
   </Target-->
   <ItemGroup>
     <EmbeddedResource Include="JCObjectReflectorClassGenericConstructor.template" />
+    <EmbeddedResource Include="JCObjectReflectorClassGenericFactoryMethod.template" />
     <EmbeddedResource Include="JCObjectReflectorClassGeneric.template" />
     <EmbeddedResource Include="JCObjectReflectorClassEnumerable.template" />
     <EmbeddedResource Include="JCObjectReflectorClassEvent.template" />

@@ -126,9 +126,12 @@ namespace MASES.JCOReflector.Engine
             var arguments = string.Join(", ", typeParameters.Select(t => t.Name));
             var className = type.GetJavaClassName(type.Assembly);
 
-            var inputParams = typeParameters.Select(t => $"java.lang.Class<{t.Name}> typeArgument{t.Name}").ToList();
-            var typeArguments = string.Join(", ", typeParameters.Select(t => "typeArgument" + t.Name));
-            var invokeParams = new StringBuilder();
+            var inputParams = new StringBuilder();
+            foreach (var typeParameter in typeParameters)
+            {
+                inputParams.Append(string.Format(Const.Parameters.INPUT_PARAMETER, $"java.lang.Class<{typeParameter.Name}>", "typeArgument" + typeParameter.Name));
+            }
+            var execParams = new StringBuilder();
 
             foreach (var parameter in method.GetParameters())
             {
@@ -142,20 +145,20 @@ namespace MASES.JCOReflector.Engine
                     paramType = ResolveGenericTypeName(parameter.ParameterType, imports);
                 }
                 var paramName = ReplaceSinglekeyword(parameter.Name);
-                inputParams.Add($"{paramType} {paramName}");
-                invokeParams.Append($", {paramName} == null ? null : {paramName}.getJCOInstance()");
+                inputParams.Append(string.Format(Const.Parameters.INPUT_PARAMETER, paramType, paramName));
+                execParams.Append(string.Format(Const.Parameters.INVOKE_PARAMETER_NONPRIMITIVE, string.Empty, paramName));
             }
 
-            var code = new StringBuilder();
-            code.AppendLine("    @SuppressWarnings(\"unchecked\")");
-            code.AppendLine($"    public static <{bounds}> {className}<{arguments}> {method.Name}({string.Join(", ", inputParams)}) throws Throwable {{");
-            code.AppendLine($"        java.lang.Class<?>[] typeArguments = new java.lang.Class<?>[] {{ {typeArguments} }};");
-            code.AppendLine($"        java.lang.Object handle = invokeOnClosedType(className, assemblyFullName, assemblyShortName, typeArguments, \"{method.Name}\"{invokeParams});");
-            code.AppendLine($"        {className}<{arguments}> result = new {className}<{arguments}>(handle);");
-            code.AppendLine("        result.setGenericArgumentClasses(typeArguments);");
-            code.AppendLine("        return result;");
-            code.AppendLine("    }");
-            return code.ToString();
+            var inputParamStr = inputParams.ToString();
+            return Const.Templates.GetTemplate(Const.Templates.ReflectorClassGenericFactoryMethodTemplate)
+                                  .Replace(Const.Methods.METHOD_MODIFIER_KEYWORD, $"{Const.SpecialNames.STATIC_KEYWORD}<{bounds}> ")
+                                  .Replace(Const.Methods.METHOD_JAVA_NAME, method.Name)
+                                  .Replace(Const.Methods.METHOD_NAME, method.Name)
+                                  .Replace(Const.Methods.METHOD_RETURN_TYPE, $"{className}<{arguments}>")
+                                  .Replace(Const.Methods.METHOD_PARAMETERS, inputParamStr.Substring(0, inputParamStr.Length - 2))
+                                  .Replace(Const.Methods.METHOD_TYPE_ARGUMENTS, string.Join(", ", typeParameters.Select(t => "typeArgument" + t.Name)))
+                                  .Replace(Const.Methods.METHOD_INVOKE_PARAMETERS, execParams.ToString())
+                                  .Replace(Const.Exceptions.THROWABLE_TEMPLATE, method.ExceptionStringBuilder(imports));
         }
 
         static string ExportMethods(this Type type, IList<Type> imports, IList<Type> implementableInterfaces, bool withInheritance, string destFolder, string assemblyname, out string returnEnumeratorType, out string returnInterfaceSection)

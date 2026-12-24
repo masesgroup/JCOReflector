@@ -61,13 +61,14 @@ public class InterfaceProxyPrototype {
                 }
             }
         };
-        java.lang.Object proxy = handler.createProxy("System.Collections.Generic.IComparer`1[System.Int32], mscorlib");
 
-        List_1<system.Int32> list = new List_1<system.Int32>() {};
-        list.Add(system.Int32.valueOf(1));
-        list.Add(system.Int32.valueOf(2));
-        list.Sort(new IComparer_1Implementation<system.Int32>(proxy));
-        if (list.ToArray()[0].getValue() != 2) throw new AssertionError("Sort ignored the Java comparer");
+        try (java.lang.Object proxy = handler.createProxy("System.Collections.Generic.IComparer`1[System.Int32], mscorlib")) {
+            List_1<system.Int32> list = new List_1<system.Int32>() {};
+            list.Add(system.Int32.valueOf(1));
+            list.Add(system.Int32.valueOf(2));
+            list.Sort(new IComparer_1Implementation<system.Int32>(proxy));
+            if (list.ToArray()[0].getValue() != 2) throw new AssertionError("Sort ignored the Java comparer");
+        }
     }
 
     // nothing goes back to .NET

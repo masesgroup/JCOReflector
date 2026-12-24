@@ -31,9 +31,13 @@ import org.mases.jcobridge.netreflection.*;
  * Prototype (issue #496): the Java side of {@code MASES.JCOReflector.Proxy.JavaInterfaceHandler}.
  * The assembly is read from the runtime folder.
  */
-public abstract class JavaInterfaceHandler extends JCDelegate implements IJCEventEmit {
+public abstract class JavaInterfaceHandler extends JCDelegate implements IJCEventEmit, AutoCloseable {
     static final java.lang.String ASSEMBLY = "MASES.JCOReflectorProxy";
     static final JCOBridge bridge = load();
+    static final AtomicLong indexes = new AtomicLong(0L);
+
+    JCType proxyType = bridge.GetType("MASES.JCOReflector.Proxy.JCOReflectorProxy, " + ASSEMBLY);
+    long myIndex = indexes.incrementAndGet();
 
     private static JCOBridge load() {
         try {
@@ -52,8 +56,16 @@ public abstract class JavaInterfaceHandler extends JCDelegate implements IJCEven
 
     /** Returns the .NET object which implements the interface and calls this instance. */
     public java.lang.Object createProxy(java.lang.String interfaceTypeName) throws Throwable {
-        JCType type = bridge.GetType("MASES.JCOReflector.Proxy.JCOReflectorProxy, " + ASSEMBLY);
-        return type.Invoke("Create", interfaceTypeName, this);
+        return proxyType.Invoke("CreateInterfaceProxy", myIndex, interfaceTypeName, this);
+    }
+
+    public void release() {
+        proxyType.Invoke("ReleaseInterfaceProxy", myIndex);
+    }
+
+    @Override
+    public void close() {
+        release();
     }
 
     /** Runs the method of the interface with the given name. */

@@ -41,15 +41,28 @@ namespace MASES.JCOReflector.Proxy
 
         static MethodInfo FromInterfaceType(Type interfaceType) => CreateMethod.MakeGenericMethod(interfaceType, typeof(JavaInnerInterfaceProxy));
         static readonly ConcurrentDictionary<Type, MethodInfo> _proxyTypeMapper = new();
+        static readonly ConcurrentDictionary<long, object> _proxies = new();
 
         /// <summary>Creates the proxy of an interface. Not generic, so that it can be invoked from Java.</summary>
-        public static object Create(string interfaceTypeName, JavaInterfaceHandler handler)
+        public static object CreateInterfaceProxy(long index, string interfaceTypeName, JavaInterfaceHandler handler)
         {
             if (handler == null) throw new ArgumentNullException(nameof(handler));
             var interfaceType = Type.GetType(interfaceTypeName, true);
             var proxy = _proxyTypeMapper.GetOrAdd(interfaceType, FromInterfaceType).Invoke(null, null) as JavaInnerInterfaceProxy;
             proxy.SetHandler(handler);
+            if (!_proxies.TryAdd(index, proxy))
+            {
+                throw new InvalidOperationException($"Index {index} has duplicates, cannot store the geenrated proxy.");
+            }
             return proxy;
+        }
+
+        public static void ReleaseInterfaceProxy(long index)
+        {
+            if (!_proxies.TryRemove(index, out var proxy))
+            {
+                throw new InvalidOperationException($"Proxy at index {index} was never registered or just released.");
+            }
         }
     }
 

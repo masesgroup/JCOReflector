@@ -28,15 +28,15 @@ import org.mases.jcobridge.*;
 import org.mases.jcobridge.netreflection.*;
 
 /**
- * Prototype (issue #496): the Java side of {@code MASES.JCOReflector.Proxy.JavaInterfaceHandler}.
+ * Prototype (issue #496): the Java side of {@code MASES.JCOReflector.Proxy.JCOReflectorProxy}.
  * The assembly is read from the runtime folder.
  */
 public abstract class JavaInterfaceHandler extends JCDelegate implements IJCEventEmit, AutoCloseable {
     static final java.lang.String ASSEMBLY = "MASES.JCOReflectorProxy";
     static final JCOBridge bridge = load();
-    static final AtomicLong indexes = new AtomicLong(0L);
+	static final JCType proxyType = bridge.GetType("MASES.JCOReflector.Proxy.JCOReflectorProxy, " + ASSEMBLY);
+    static final java.util.concurrent.atomic.AtomicLong indexes = new java.util.concurrent.atomic.AtomicLong(0L);
 
-    JCType proxyType = bridge.GetType("MASES.JCOReflector.Proxy.JCOReflectorProxy, " + ASSEMBLY);
     long myIndex = indexes.incrementAndGet();
 
     private static JCOBridge load() {
@@ -51,7 +51,7 @@ public abstract class JavaInterfaceHandler extends JCDelegate implements IJCEven
     }
 
     protected JavaInterfaceHandler() {
-        super("MASES.JCOReflector.Proxy.JavaInterfaceHandler, " + ASSEMBLY);
+        super("MASES.JCOReflector.Proxy.JCOReflectorProxy, " + ASSEMBLY);
     }
 
     /** Returns the .NET object which implements the interface and calls this instance. */

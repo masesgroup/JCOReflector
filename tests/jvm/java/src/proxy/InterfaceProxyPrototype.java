@@ -50,7 +50,7 @@ public class InterfaceProxyPrototype {
 
     // a value goes back to .NET
     static void testComparer() throws Throwable {
-        JavaInterfaceHandler handler = new JavaInterfaceHandler() {
+        try (JavaInterfaceHandler handler = new JavaInterfaceHandler() {
             @Override
             protected java.lang.Object invoke(java.lang.String method, java.lang.Object[] args) {
                 switch (method) {
@@ -60,9 +60,8 @@ public class InterfaceProxyPrototype {
                         throw new UnsupportedOperationException(method);
                 }
             }
-        };
-
-        try (java.lang.Object proxy = handler.createProxy("System.Collections.Generic.IComparer`1[System.Int32], mscorlib")) {
+        }) {
+			java.lang.Object proxy = handler.createProxy("System.Collections.Generic.IComparer`1[System.Int32], mscorlib");
             List_1<system.Int32> list = new List_1<system.Int32>() {};
             list.Add(system.Int32.valueOf(1));
             list.Add(system.Int32.valueOf(2));

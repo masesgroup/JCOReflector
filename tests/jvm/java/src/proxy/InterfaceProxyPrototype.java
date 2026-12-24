@@ -61,7 +61,7 @@ public class InterfaceProxyPrototype {
                 }
             }
         }) {
-			java.lang.Object proxy = handler.createProxy("System.Collections.Generic.IComparer`1[System.Int32], mscorlib");
+			JCObject proxy = handler.createProxy("System.Collections.Generic.IComparer`1[System.Int32], mscorlib");
             List_1<system.Int32> list = new List_1<system.Int32>() {};
             list.Add(system.Int32.valueOf(1));
             list.Add(system.Int32.valueOf(2));
@@ -80,7 +80,7 @@ public class InterfaceProxyPrototype {
                 return null;
             }
         };
-        ((JCObject) handler.createProxy("System.IDisposable, mscorlib")).Invoke("Dispose");
+        handler.createProxy("System.IDisposable, mscorlib")).Invoke("Dispose");
         if (calls.get() != 1) throw new AssertionError("Expected 1 call of Dispose, got " + calls.get());
     }
 }

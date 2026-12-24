@@ -34,7 +34,7 @@ import org.mases.jcobridge.netreflection.*;
 public abstract class JavaInterfaceHandler extends JCDelegate implements IJCEventEmit, AutoCloseable {
     static final java.lang.String ASSEMBLY = "MASES.JCOReflectorProxy";
     static final JCOBridge bridge = load();
-	static final JCType proxyType = bridge.GetType("MASES.JCOReflector.Proxy.JCOReflectorProxy, " + ASSEMBLY);
+	static final JCType proxyType = createProxyType();
     static final java.util.concurrent.atomic.AtomicLong indexes = new java.util.concurrent.atomic.AtomicLong(0L);
 
     long myIndex = indexes.incrementAndGet();
@@ -49,17 +49,25 @@ public abstract class JavaInterfaceHandler extends JCDelegate implements IJCEven
             throw new IllegalStateException("Cannot load " + ASSEMBLY, e);
         }
     }
+	
+    private static JCType createProxyType() {
+        try {
+            return bridge.GetType("MASES.JCOReflector.Proxy.JCOReflectorProxy, " + ASSEMBLY);
+        } catch (Throwable e) {
+            throw new IllegalStateException("Cannot load " + ASSEMBLY, e);
+        }
+    }
 
     protected JavaInterfaceHandler() {
         super("MASES.JCOReflector.Proxy.JCOReflectorProxy, " + ASSEMBLY);
     }
 
     /** Returns the .NET object which implements the interface and calls this instance. */
-    public java.lang.Object createProxy(java.lang.String interfaceTypeName) throws Throwable {
-        return proxyType.Invoke("CreateInterfaceProxy", myIndex, interfaceTypeName, this);
+    public JCObject createProxy(java.lang.String interfaceTypeName) throws Throwable {
+        return (JCObject)proxyType.Invoke("CreateInterfaceProxy", myIndex, interfaceTypeName, this);
     }
 
-    public void release() {
+    public void release() throws Throwable {
         proxyType.Invoke("ReleaseInterfaceProxy", myIndex);
     }
 

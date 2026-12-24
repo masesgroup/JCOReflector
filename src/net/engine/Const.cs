@@ -206,6 +206,7 @@ namespace MASES.JCOReflector.Engine
 #if NET6_0 || NET7_0 || NET8_0 || NET9_0 || NET10_0 || NET11_0
             public static string[] JCOBridgeFiles = new string[]
             {
+                "MASES.JCOReflectorProxy.dll",
                 "J2CBridgeHostActivator_arm.so",
                 "J2CBridgeHostActivator_arm64.so",
                 "J2CBridgeHostActivator_x64.so",
@@ -262,6 +263,8 @@ namespace MASES.JCOReflector.Engine
 #elif NETFRAMEWORK
             public static string[] JCOBridgeFiles = new string[]
             {
+                "MASES.JCOReflectorProxy.dll",
+                "System.Reflection.DispatchProxy.dll",
                 "C2JBridge.dll",
                 "IpAddressIdGenerator.exe",
                 "IpAddressIdGenerator.exe.config",
@@ -367,6 +370,7 @@ namespace MASES.JCOReflector.Engine
                 ReflectorClassObjectArrayMethodTemplate,
                 ReflectorClassObjectArrayGenericMethodTemplate,
                 ReflectorClassGenericFactoryMethodTemplate,
+                ReflectorInterfaceListenerTemplate,
 
                 ReflectorClassVoidMethodDeprecatedTemplate,
                 ReflectorClassNativeMethodDeprecatedTemplate,
@@ -470,6 +474,7 @@ namespace MASES.JCOReflector.Engine
             public const string ReflectorClassNativeArrayMethodTemplate = "JCObjectReflectorClassNativeMethodArray.template";
             public const string ReflectorClassObjectMethodTemplate = "JCObjectReflectorClassObjectMethod.template";
             public const string ReflectorClassGenericFactoryMethodTemplate = "JCObjectReflectorClassGenericFactoryMethod.template";
+            public const string ReflectorInterfaceListenerTemplate = "JCObjectReflectorInterfaceListener.template";
             public const string ReflectorClassObjectMethodGenericTemplate = "JCObjectReflectorClassObjectMethodGeneric.template";
             public const string ReflectorClassObjectArrayMethodTemplate = "JCObjectReflectorClassObjectMethodArray.template";
             public const string ReflectorClassObjectArrayGenericMethodTemplate = "JCObjectReflectorClassObjectMethodArrayGeneric.template";

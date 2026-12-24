@@ -1,0 +1,47 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+	<PropertyGroup>
+		<Copyright>Copyright (c) 2020-2026 MASES s.r.l.</Copyright>
+		<Owners>MASES s.r.l.</Owners>
+		<Authors>MASES s.r.l.</Authors>
+		<Company>MASES s.r.l.</Company>
+		<Version>2.0.1.0</Version>
+		<LangVersion>latest</LangVersion>
+		<GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+		<PackageRequireLicenseAcceptance>true</PackageRequireLicenseAcceptance>
+		<PackageProjectUrl>https://github.com/masesgroup/JCOReflector/</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/masesgroup/JCOReflector</RepositoryUrl>
+		<PackageReleaseNotes>https://github.com/masesgroup/JCOReflector/releases</PackageReleaseNotes>
+		<PackageLicenseFile>LICENSE</PackageLicenseFile>
+		<PackageIcon>JCOB128x128.png</PackageIcon>
+		<IncludeSymbols>true</IncludeSymbols>
+		<SymbolPackageFormat>snupkg</SymbolPackageFormat>
+		<EmbedUntrackedSources>true</EmbedUntrackedSources>
+		<SignAssembly>true</SignAssembly>
+		<AssemblyOriginatorKeyFile>..\Common\JCOReflector.snk</AssemblyOriginatorKeyFile>
+		<PackageReadmeFile>README.md</PackageReadmeFile>
+		<NoWarn>$(NoWarn);0618</NoWarn>
+		<!--see https://learn.microsoft.com/en-us/dotnet/core/compatibility/interop/9.0/cet-support-->
+		<CETCompat>false</CETCompat>
+	</PropertyGroup>
+	<PropertyGroup Condition="'$(JCOREFLECTOR_DOCKER_BUILD_ACTIONS)' != 'true'">
+		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+		<TargetFrameworks>net462;net10.0;net11.0</TargetFrameworks>
+	</PropertyGroup>
+	<PropertyGroup Condition="'$(JCOREFLECTOR_DOCKER_BUILD_ACTIONS)' == 'true'">
+		<DefineConstants>$(DefineConstants);JCOREFLECTOR_DOCKER_BUILD_ACTIONS</DefineConstants>
+		<GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+		<TargetFramework>net10.0</TargetFramework>
+	</PropertyGroup>
+	<ItemGroup Condition="'$(JCOREFLECTOR_DOCKER_BUILD_ACTIONS)' != 'true'">
+		<None Include="..\..\..\LICENSE" Pack="true" PackagePath="" />
+	</ItemGroup>
+	<ItemGroup>
+		<None Include="..\Common\JCOB128x128.png" Pack="true" PackagePath="" />
+		<None Include="..\Common\JCOReflector.snk" Link="JCOReflector.snk" />
+		<None Include="..\..\..\README.md" Pack="true" PackagePath="\" />
+	</ItemGroup>
+	<PropertyGroup Condition="'$(GITHUB_ACTIONS)' == 'true'">
+		<ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
+		<DefineConstants>$(DefineConstants);GITHUB_ACTIONS</DefineConstants>
+	</PropertyGroup>
+</Project>

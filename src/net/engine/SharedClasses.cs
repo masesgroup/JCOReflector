@@ -1684,6 +1684,8 @@ namespace MASES.JCOReflector.Engine
         public bool EnableInterfaceInheritance { get; set; }
         public bool EnableRefOutParameters { get; set; }
         public bool EnableGenerics { get; set; }
+        /// <summary>The CLR names of the interfaces which get a Java listener.</summary>
+        public string[] InterfaceListeners { get; set; }
         public bool DryRun { get; set; }
         public bool AvoidReportAndStatistics { get; set; }
         public bool AvoidDisableInternalNamespace { get; set; }

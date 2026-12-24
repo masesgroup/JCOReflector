@@ -34,9 +34,7 @@ jobs:
         with:
           fetch-depth: '1'
   
-      - run: (Get-Content ${{ github.workspace }}\src\net\CLI\JCOReflectorCLI.csproj).Replace('<Version>${{ inputs.CurrentVersion }}.0</Version>', '<Version>${{ inputs.NewVersion }}.0</Version>') | Set-Content ${{ github.workspace }}\src\net\CLI\JCOReflectorCLI.csproj
-      - run: (Get-Content ${{ github.workspace }}\src\net\engine\JCOReflectorEngine.csproj).Replace('<Version>${{ inputs.CurrentVersion }}.0</Version>', '<Version>${{ inputs.NewVersion }}.0</Version>') | Set-Content ${{ github.workspace }}\src\net\engine\JCOReflectorEngine.csproj
-      - run: (Get-Content ${{ github.workspace }}\src\net\GUI\JCOReflectorGUI.csproj).Replace('<Version>${{ inputs.CurrentVersion }}.0</Version>', '<Version>${{ inputs.NewVersion }}.0</Version>') | Set-Content ${{ github.workspace }}\src\net\GUI\JCOReflectorGUI.csproj
+      - run: (Get-Content ${{ github.workspace }}\src\net\Common\Common.props).Replace('<Version>${{ inputs.CurrentVersion }}.0</Version>', '<Version>${{ inputs.NewVersion }}.0</Version>') | Set-Content ${{ github.workspace }}\src\net\Common\Common.props
 
       - run: (Get-Content ${{ github.workspace }}\src\net\CLI\JCOReflectorCLI.nuspec).Replace('<version>${{ inputs.CurrentVersion }}</version>', '<version>${{ inputs.NewVersion }}</version>') | Set-Content ${{ github.workspace }}\src\net\CLI\JCOReflectorCLI.nuspec
 

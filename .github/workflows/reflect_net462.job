@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ReflectorEventArgs xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <LogLevel>Error</LogLevel>
+  <InterfaceListeners>
+    <string>System.Collections.Generic.IComparer`1</string>
+    <string>System.Collections.Generic.IEqualityComparer`1</string>
+    <string>System.IDisposable</string>
+  </InterfaceListeners>
   <AssemblyNames>
     <string>PresentationFramework,Version=4.0.0.0,Culture=neutral,PublicKeyToken=31bf3856ad364e35</string>
     <string>System.ServiceModel, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</string>

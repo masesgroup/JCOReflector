@@ -393,7 +393,7 @@ jobs:
 
       - name: Build Java test source file for ${{ matrix.framework }}
         continue-on-error: ${{ inputs.ForceExecution == true }}
-        run: javac -cp "${{ env.RT_DIR }}/JCOBridge.jar;./bin/${{ matrix.framework }}/JCOReflector.jar" ./tests/jvm/java/src/generics/*.java ./tests/jvm/java/src/hierarchy/*.java ./tests/jvm/java/src/mscorlib/*.java ./tests/jvm/java/src/nettest/*.java ./tests/jvm/java/src/refout/*.java
+        run: javac -cp "${{ env.RT_DIR }}/JCOBridge.jar;./bin/${{ matrix.framework }}/JCOReflector.jar" ./tests/jvm/java/src/generics/*.java ./tests/jvm/java/src/hierarchy/*.java ./tests/jvm/java/src/mscorlib/*.java ./tests/jvm/java/src/nettest/*.java ./tests/jvm/java/src/proxy/*.java ./tests/jvm/java/src/refout/*.java
 
       - name: Prepare extra argument
         if: matrix.framework == 'net11.0'
@@ -530,7 +530,7 @@ jobs:
         run: |
           cd ./tests/jvm/scala
           mkdir output
-          ..\..\..\bin\scala-${{ env.SCALARELEASE }}\bin\scalac -toolcp "../../../bin/${{ matrix.framework }}/*;${{ env.RT_DIR }}/*" -d ./output ./src/main/scala/generics/* ./src/main/scala/hierarchy/* ./src/main/scala/mscorlib/* ./src/main/scala/nettest/* ./src/main/scala/refout/*
+          ..\..\..\bin\scala-${{ env.SCALARELEASE }}\bin\scalac -toolcp "../../../bin/${{ matrix.framework }}/*;${{ env.RT_DIR }}/*" -d ./output ./src/main/scala/generics/* ./src/main/scala/hierarchy/* ./src/main/scala/mscorlib/* ./src/main/scala/nettest/* ./src/main/scala/proxy/* ./src/main/scala/refout/*
 
       - name: Run Scala tests
         env:
@@ -899,7 +899,7 @@ jobs:
 
       - name: Build Java test source file
         continue-on-error: ${{ inputs.ForceExecution == true }}
-        run: javac -cp ./bin/${{ matrix.framework }}/JCOReflector.jar:${{ env.RT_DIR }}/JCOBridge.jar ./tests/jvm/java/src/generics/*.java ./tests/jvm/java/src/hierarchy/*.java ./tests/jvm/java/src/mscorlib/*.java ./tests/jvm/java/src/nettest/*.java ./tests/jvm/java/src/refout/*.java
+        run: javac -cp ./bin/${{ matrix.framework }}/JCOReflector.jar:${{ env.RT_DIR }}/JCOBridge.jar ./tests/jvm/java/src/generics/*.java ./tests/jvm/java/src/hierarchy/*.java ./tests/jvm/java/src/mscorlib/*.java ./tests/jvm/java/src/nettest/*.java ./tests/jvm/java/src/proxy/*.java ./tests/jvm/java/src/refout/*.java
 
       - name: Run Java tests
         env:
@@ -999,7 +999,7 @@ jobs:
         run: |
           source "$HOME/.sdkman/bin/sdkman-init.sh"
           mkdir ./tests/jvm/scala/output
-          scalac -cp "./bin/${{ matrix.framework }}/*:${{ env.RT_DIR }}/*" -d ./tests/jvm/scala/output ./tests/jvm/scala/src/main/scala/generics/* ./tests/jvm/scala/src/main/scala/hierarchy/* ./tests/jvm/scala/src/main/scala/mscorlib/* ./tests/jvm/scala/src/main/scala/nettest/* ./tests/jvm/scala/src/main/scala/refout/*
+          scalac -cp "./bin/${{ matrix.framework }}/*:${{ env.RT_DIR }}/*" -d ./tests/jvm/scala/output ./tests/jvm/scala/src/main/scala/generics/* ./tests/jvm/scala/src/main/scala/hierarchy/* ./tests/jvm/scala/src/main/scala/mscorlib/* ./tests/jvm/scala/src/main/scala/nettest/* ./tests/jvm/scala/src/main/scala/proxy/* ./tests/jvm/scala/src/main/scala/refout/*
         
       - name: Run Scala tests
         env:
@@ -1090,6 +1090,7 @@ jobs:
             ./tests/jvm/kotlin/src/main/kotlin/hierarchy/* \
             ./tests/jvm/kotlin/src/main/kotlin/mscorlib/* \
             ./tests/jvm/kotlin/src/main/kotlin/nettest/* \
+            ./tests/jvm/kotlin/src/main/kotlin/proxy/* \
             ./tests/jvm/kotlin/src/main/kotlin/refout/*
       
       - name: Run Kotlin tests
@@ -1303,7 +1304,7 @@ jobs:
 
       - name: Build Java test source file
         continue-on-error: ${{ inputs.ForceExecution == true }}
-        run: javac -cp ./bin/${{ matrix.framework }}/JCOReflector.jar:${{ env.RT_DIR }}/JCOBridge.jar ./tests/jvm/java/src/generics/*.java ./tests/jvm/java/src/hierarchy/*.java ./tests/jvm/java/src/mscorlib/*.java ./tests/jvm/java/src/nettest/*.java ./tests/jvm/java/src/refout/*.java
+        run: javac -cp ./bin/${{ matrix.framework }}/JCOReflector.jar:${{ env.RT_DIR }}/JCOBridge.jar ./tests/jvm/java/src/generics/*.java ./tests/jvm/java/src/hierarchy/*.java ./tests/jvm/java/src/mscorlib/*.java ./tests/jvm/java/src/nettest/*.java ./tests/jvm/java/src/proxy/*.java ./tests/jvm/java/src/refout/*.java
 
       - name: Run Java tests
         env:
@@ -1409,7 +1410,7 @@ jobs:
         continue-on-error: ${{ inputs.ForceExecution == true }}
         run: |
           mkdir ./tests/jvm/scala/output
-          ${{ env.SCALA_BIN }}/scalac -cp "./bin/${{ matrix.framework }}/*:${{ env.RT_DIR }}/*" -d ./tests/jvm/scala/output ./tests/jvm/scala/src/main/scala/generics/* ./tests/jvm/scala/src/main/scala/hierarchy/* ./tests/jvm/scala/src/main/scala/mscorlib/* ./tests/jvm/scala/src/main/scala/nettest/* ./tests/jvm/scala/src/main/scala/refout/*
+          ${{ env.SCALA_BIN }}/scalac -cp "./bin/${{ matrix.framework }}/*:${{ env.RT_DIR }}/*" -d ./tests/jvm/scala/output ./tests/jvm/scala/src/main/scala/generics/* ./tests/jvm/scala/src/main/scala/hierarchy/* ./tests/jvm/scala/src/main/scala/mscorlib/* ./tests/jvm/scala/src/main/scala/nettest/* ./tests/jvm/scala/src/main/scala/proxy/* ./tests/jvm/scala/src/main/scala/refout/*
 
       - name: Run Scala tests
         env:
@@ -1506,6 +1507,7 @@ jobs:
             ./tests/jvm/kotlin/src/main/kotlin/hierarchy/* \
             ./tests/jvm/kotlin/src/main/kotlin/mscorlib/* \
             ./tests/jvm/kotlin/src/main/kotlin/nettest/* \
+            ./tests/jvm/kotlin/src/main/kotlin/proxy/* \
             ./tests/jvm/kotlin/src/main/kotlin/refout/*
 
       - name: Run Kotlin tests

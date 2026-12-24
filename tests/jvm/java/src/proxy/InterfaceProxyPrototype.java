@@ -26,6 +26,7 @@ package proxy;
 
 import org.mases.jcobridge.JCObject;
 import org.mases.jcobridge.netreflection.JCOReflector;
+import org.mases.jcobridge.netreflection.JavaInterfaceHandler;
 
 import system.Console;
 import system.Environment;

@@ -370,6 +370,7 @@ namespace MASES.JCOReflector.Engine
                 ReflectorClassObjectArrayMethodTemplate,
                 ReflectorClassObjectArrayGenericMethodTemplate,
                 ReflectorClassGenericFactoryMethodTemplate,
+                ReflectorInterfaceListenerTemplate,
 
                 ReflectorClassVoidMethodDeprecatedTemplate,
                 ReflectorClassNativeMethodDeprecatedTemplate,
@@ -473,6 +474,7 @@ namespace MASES.JCOReflector.Engine
             public const string ReflectorClassNativeArrayMethodTemplate = "JCObjectReflectorClassNativeMethodArray.template";
             public const string ReflectorClassObjectMethodTemplate = "JCObjectReflectorClassObjectMethod.template";
             public const string ReflectorClassGenericFactoryMethodTemplate = "JCObjectReflectorClassGenericFactoryMethod.template";
+            public const string ReflectorInterfaceListenerTemplate = "JCObjectReflectorInterfaceListener.template";
             public const string ReflectorClassObjectMethodGenericTemplate = "JCObjectReflectorClassObjectMethodGeneric.template";
             public const string ReflectorClassObjectArrayMethodTemplate = "JCObjectReflectorClassObjectMethodArray.template";
             public const string ReflectorClassObjectArrayGenericMethodTemplate = "JCObjectReflectorClassObjectMethodArrayGeneric.template";

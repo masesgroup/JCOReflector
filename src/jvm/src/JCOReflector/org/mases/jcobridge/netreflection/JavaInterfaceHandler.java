@@ -22,13 +22,12 @@
  *  SOFTWARE.
  */
 
-package proxy;
+package org.mases.jcobridge.netreflection;
 
 import org.mases.jcobridge.*;
-import org.mases.jcobridge.netreflection.*;
 
 /**
- * Prototype (issue #496): the Java side of {@code MASES.JCOReflector.Proxy.JCOReflectorProxy}.
+ * The Java side of {@code MASES.JCOReflector.Proxy.JCOReflectorProxy}.
  * The assembly is read from the runtime folder.
  */
 public abstract class JavaInterfaceHandler extends JCDelegate implements IJCEventEmit, AutoCloseable {

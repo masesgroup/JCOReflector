@@ -248,6 +248,8 @@ namespace MASES.JCOReflector.Engine
                     await ExportAssemblyWithReferences(assemblyReferenced, assemblyParsed, assembly, new AssemblyName(assembly.FullName), SourceDestinationFolder, SplitByAssembly, ForceRebuild);
                 }
 
+                ExportListeners(args.InterfaceListeners);
+
                 if (!args.AvoidReportAndStatistics)
                 {
                     reportStr = args.AssemblyNames.GetReport();

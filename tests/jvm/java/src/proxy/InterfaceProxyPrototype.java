@@ -80,7 +80,7 @@ public class InterfaceProxyPrototype {
                 return null;
             }
         };
-        handler.createProxy("System.IDisposable, mscorlib")).Invoke("Dispose");
+        handler.createProxy("System.IDisposable, mscorlib").Invoke("Dispose");
         if (calls.get() != 1) throw new AssertionError("Expected 1 call of Dispose, got " + calls.get());
     }
 }

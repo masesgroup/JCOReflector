@@ -196,10 +196,9 @@ public class PublicKey extends NetObject  {
         java.lang.Object retObjectEncodedKeyValue = null;
         try {
             retObjectEncodedKeyValue = classInstance.Get("EncodedKeyValue");
-            JCObject val = (JCObject)retObjectEncodedKeyValue;
-            return new AsnEncodedData(val);
+            return new AsnEncodedData(retObjectEncodedKeyValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEncodedKeyValue != null ? retObjectEncodedKeyValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncodedKeyValue != null ? retObjectEncodedKeyValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -218,10 +217,9 @@ public class PublicKey extends NetObject  {
         java.lang.Object retObjectEncodedParameters = null;
         try {
             retObjectEncodedParameters = classInstance.Get("EncodedParameters");
-            JCObject val = (JCObject)retObjectEncodedParameters;
-            return new AsnEncodedData(val);
+            return new AsnEncodedData(retObjectEncodedParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEncodedParameters != null ? retObjectEncodedParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncodedParameters != null ? retObjectEncodedParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -257,10 +255,9 @@ public class PublicKey extends NetObject  {
         java.lang.Object retObjectKey = null;
         try {
             retObjectKey = classInstance.Get("Key");
-            JCObject val = (JCObject)retObjectKey;
-            return new AsymmetricAlgorithm(val);
+            return new AsymmetricAlgorithm(retObjectKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKey != null ? retObjectKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKey != null ? retObjectKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -280,10 +277,9 @@ public class PublicKey extends NetObject  {
         java.lang.Object retObjectOid = null;
         try {
             retObjectOid = classInstance.Get("Oid");
-            JCObject val = (JCObject)retObjectOid;
-            return new Oid(val);
+            return new Oid(retObjectOid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOid != null ? retObjectOid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOid != null ? retObjectOid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

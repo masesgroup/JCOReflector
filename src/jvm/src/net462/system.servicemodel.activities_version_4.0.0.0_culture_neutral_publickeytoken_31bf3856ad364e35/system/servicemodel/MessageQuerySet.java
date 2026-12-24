@@ -211,10 +211,9 @@ public class MessageQuerySet extends system.collections.generic.Dictionary_2  {
         java.lang.Object retObjectGetMessageQueryTable = null;
         try {
             retObjectGetMessageQueryTable = classInstance.Invoke("GetMessageQueryTable");
-            JCObject objGetMessageQueryTable = (JCObject)retObjectGetMessageQueryTable;
-            return new MessageQueryTable_1(objGetMessageQueryTable);
+            return new MessageQueryTable_1(retObjectGetMessageQueryTable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMessageQueryTable != null ? retObjectGetMessageQueryTable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMessageQueryTable != null ? retObjectGetMessageQueryTable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

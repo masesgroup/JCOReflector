@@ -173,10 +173,9 @@ public class Namespace extends NetObject  {
         java.lang.Object retObjectGetNamespace = null;
         try {
             retObjectGetNamespace = classType.Invoke("GetNamespace", name, engine == null ? null : engine.getJCOInstance());
-            JCObject objGetNamespace = (JCObject)retObjectGetNamespace;
-            return new Namespace(objGetNamespace);
+            return new Namespace(retObjectGetNamespace);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNamespace != null ? retObjectGetNamespace.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNamespace != null ? retObjectGetNamespace.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

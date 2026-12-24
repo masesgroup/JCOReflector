@@ -464,10 +464,9 @@ public class ManagementClass extends system.management.ManagementObject  {
         java.lang.Object retObjectGetStronglyTypedClassCode = null;
         try {
             retObjectGetStronglyTypedClassCode = classInstance.Invoke("GetStronglyTypedClassCode", includeSystemClassInClassDef, systemPropertyClass);
-            JCObject objGetStronglyTypedClassCode = (JCObject)retObjectGetStronglyTypedClassCode;
-            return new CodeTypeDeclaration(objGetStronglyTypedClassCode);
+            return new CodeTypeDeclaration(retObjectGetStronglyTypedClassCode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStronglyTypedClassCode != null ? retObjectGetStronglyTypedClassCode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStronglyTypedClassCode != null ? retObjectGetStronglyTypedClassCode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -512,10 +511,9 @@ public class ManagementClass extends system.management.ManagementObject  {
         java.lang.Object retObjectDerive = null;
         try {
             retObjectDerive = classInstance.Invoke("Derive", newClassName);
-            JCObject objDerive = (JCObject)retObjectDerive;
-            return new ManagementClass(objDerive);
+            return new ManagementClass(retObjectDerive);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDerive != null ? retObjectDerive.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDerive != null ? retObjectDerive.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -548,10 +546,9 @@ public class ManagementClass extends system.management.ManagementObject  {
         java.lang.Object retObjectCreateInstance = null;
         try {
             retObjectCreateInstance = classInstance.Invoke("CreateInstance");
-            JCObject objCreateInstance = (JCObject)retObjectCreateInstance;
-            return new ManagementObject(objCreateInstance);
+            return new ManagementObject(retObjectCreateInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateInstance != null ? retObjectCreateInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateInstance != null ? retObjectCreateInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -584,10 +581,9 @@ public class ManagementClass extends system.management.ManagementObject  {
         java.lang.Object retObjectGetInstances = null;
         try {
             retObjectGetInstances = classInstance.Invoke("GetInstances");
-            JCObject objGetInstances = (JCObject)retObjectGetInstances;
-            return new ManagementObjectCollection(objGetInstances);
+            return new ManagementObjectCollection(retObjectGetInstances);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetInstances != null ? retObjectGetInstances.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetInstances != null ? retObjectGetInstances.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -621,10 +617,9 @@ public class ManagementClass extends system.management.ManagementObject  {
         java.lang.Object retObjectGetInstances = null;
         try {
             retObjectGetInstances = classInstance.Invoke("GetInstances", options == null ? null : options.getJCOInstance());
-            JCObject objGetInstances = (JCObject)retObjectGetInstances;
-            return new ManagementObjectCollection(objGetInstances);
+            return new ManagementObjectCollection(retObjectGetInstances);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetInstances != null ? retObjectGetInstances.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetInstances != null ? retObjectGetInstances.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -656,10 +651,9 @@ public class ManagementClass extends system.management.ManagementObject  {
         java.lang.Object retObjectGetRelatedClasses = null;
         try {
             retObjectGetRelatedClasses = classInstance.Invoke("GetRelatedClasses");
-            JCObject objGetRelatedClasses = (JCObject)retObjectGetRelatedClasses;
-            return new ManagementObjectCollection(objGetRelatedClasses);
+            return new ManagementObjectCollection(retObjectGetRelatedClasses);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRelatedClasses != null ? retObjectGetRelatedClasses.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRelatedClasses != null ? retObjectGetRelatedClasses.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -693,10 +687,9 @@ public class ManagementClass extends system.management.ManagementObject  {
         java.lang.Object retObjectGetRelatedClasses = null;
         try {
             retObjectGetRelatedClasses = classInstance.Invoke("GetRelatedClasses", relatedClass);
-            JCObject objGetRelatedClasses = (JCObject)retObjectGetRelatedClasses;
-            return new ManagementObjectCollection(objGetRelatedClasses);
+            return new ManagementObjectCollection(retObjectGetRelatedClasses);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRelatedClasses != null ? retObjectGetRelatedClasses.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRelatedClasses != null ? retObjectGetRelatedClasses.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -736,10 +729,9 @@ public class ManagementClass extends system.management.ManagementObject  {
         java.lang.Object retObjectGetRelatedClasses = null;
         try {
             retObjectGetRelatedClasses = classInstance.Invoke("GetRelatedClasses", relatedClass, relationshipClass, relationshipQualifier, relatedQualifier, relatedRole, thisRole, options == null ? null : options.getJCOInstance());
-            JCObject objGetRelatedClasses = (JCObject)retObjectGetRelatedClasses;
-            return new ManagementObjectCollection(objGetRelatedClasses);
+            return new ManagementObjectCollection(retObjectGetRelatedClasses);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRelatedClasses != null ? retObjectGetRelatedClasses.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRelatedClasses != null ? retObjectGetRelatedClasses.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -771,10 +763,9 @@ public class ManagementClass extends system.management.ManagementObject  {
         java.lang.Object retObjectGetRelationshipClasses = null;
         try {
             retObjectGetRelationshipClasses = classInstance.Invoke("GetRelationshipClasses");
-            JCObject objGetRelationshipClasses = (JCObject)retObjectGetRelationshipClasses;
-            return new ManagementObjectCollection(objGetRelationshipClasses);
+            return new ManagementObjectCollection(retObjectGetRelationshipClasses);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRelationshipClasses != null ? retObjectGetRelationshipClasses.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRelationshipClasses != null ? retObjectGetRelationshipClasses.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -808,10 +799,9 @@ public class ManagementClass extends system.management.ManagementObject  {
         java.lang.Object retObjectGetRelationshipClasses = null;
         try {
             retObjectGetRelationshipClasses = classInstance.Invoke("GetRelationshipClasses", relationshipClass);
-            JCObject objGetRelationshipClasses = (JCObject)retObjectGetRelationshipClasses;
-            return new ManagementObjectCollection(objGetRelationshipClasses);
+            return new ManagementObjectCollection(retObjectGetRelationshipClasses);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRelationshipClasses != null ? retObjectGetRelationshipClasses.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRelationshipClasses != null ? retObjectGetRelationshipClasses.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -848,10 +838,9 @@ public class ManagementClass extends system.management.ManagementObject  {
         java.lang.Object retObjectGetRelationshipClasses = null;
         try {
             retObjectGetRelationshipClasses = classInstance.Invoke("GetRelationshipClasses", relationshipClass, relationshipQualifier, thisRole, options == null ? null : options.getJCOInstance());
-            JCObject objGetRelationshipClasses = (JCObject)retObjectGetRelationshipClasses;
-            return new ManagementObjectCollection(objGetRelationshipClasses);
+            return new ManagementObjectCollection(retObjectGetRelationshipClasses);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRelationshipClasses != null ? retObjectGetRelationshipClasses.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRelationshipClasses != null ? retObjectGetRelationshipClasses.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -884,10 +873,9 @@ public class ManagementClass extends system.management.ManagementObject  {
         java.lang.Object retObjectGetSubclasses = null;
         try {
             retObjectGetSubclasses = classInstance.Invoke("GetSubclasses");
-            JCObject objGetSubclasses = (JCObject)retObjectGetSubclasses;
-            return new ManagementObjectCollection(objGetSubclasses);
+            return new ManagementObjectCollection(retObjectGetSubclasses);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSubclasses != null ? retObjectGetSubclasses.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSubclasses != null ? retObjectGetSubclasses.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -921,10 +909,9 @@ public class ManagementClass extends system.management.ManagementObject  {
         java.lang.Object retObjectGetSubclasses = null;
         try {
             retObjectGetSubclasses = classInstance.Invoke("GetSubclasses", options == null ? null : options.getJCOInstance());
-            JCObject objGetSubclasses = (JCObject)retObjectGetSubclasses;
-            return new ManagementObjectCollection(objGetSubclasses);
+            return new ManagementObjectCollection(retObjectGetSubclasses);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSubclasses != null ? retObjectGetSubclasses.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSubclasses != null ? retObjectGetSubclasses.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -955,10 +942,9 @@ public class ManagementClass extends system.management.ManagementObject  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1316,10 +1302,9 @@ public class ManagementClass extends system.management.ManagementObject  {
         java.lang.Object retObjectDerivation = null;
         try {
             retObjectDerivation = classInstance.Get("Derivation");
-            JCObject val = (JCObject)retObjectDerivation;
-            return new StringCollection(val);
+            return new StringCollection(retObjectDerivation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDerivation != null ? retObjectDerivation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDerivation != null ? retObjectDerivation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1338,10 +1323,9 @@ public class ManagementClass extends system.management.ManagementObject  {
         java.lang.Object retObjectMethods = null;
         try {
             retObjectMethods = classInstance.Get("Methods");
-            JCObject val = (JCObject)retObjectMethods;
-            return new MethodDataCollection(val);
+            return new MethodDataCollection(retObjectMethods);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMethods != null ? retObjectMethods.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMethods != null ? retObjectMethods.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

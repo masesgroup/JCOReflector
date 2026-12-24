@@ -253,10 +253,9 @@ public class UdpAnySourceMulticastClient extends NetObject implements AutoClosea
         java.lang.Object retObjectBeginJoinGroup = null;
         try {
             retObjectBeginJoinGroup = classInstance.Invoke("BeginJoinGroup", callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginJoinGroup = (JCObject)retObjectBeginJoinGroup;
-            return new IAsyncResultImplementation(objBeginJoinGroup);
+            return new IAsyncResultImplementation(retObjectBeginJoinGroup);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginJoinGroup != null ? retObjectBeginJoinGroup.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginJoinGroup != null ? retObjectBeginJoinGroup.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -285,10 +284,9 @@ public class UdpAnySourceMulticastClient extends NetObject implements AutoClosea
         java.lang.Object retObjectBeginReceiveFromGroup = null;
         try {
             retObjectBeginReceiveFromGroup = classInstance.Invoke("BeginReceiveFromGroup", buffer, offset, count, callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginReceiveFromGroup = (JCObject)retObjectBeginReceiveFromGroup;
-            return new IAsyncResultImplementation(objBeginReceiveFromGroup);
+            return new IAsyncResultImplementation(retObjectBeginReceiveFromGroup);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginReceiveFromGroup != null ? retObjectBeginReceiveFromGroup.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginReceiveFromGroup != null ? retObjectBeginReceiveFromGroup.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -317,10 +315,9 @@ public class UdpAnySourceMulticastClient extends NetObject implements AutoClosea
         java.lang.Object retObjectBeginReceiveFromGroup = null;
         try {
             retObjectBeginReceiveFromGroup = classInstance.Invoke("BeginReceiveFromGroup", dupParam0.getJCRefOut(), dupParam1, dupParam2, dupParam3, dupParam4 == null ? null : dupParam4.getJCOInstance());
-            JCObject objBeginReceiveFromGroup = (JCObject)retObjectBeginReceiveFromGroup;
-            return new IAsyncResultImplementation(objBeginReceiveFromGroup);
+            return new IAsyncResultImplementation(retObjectBeginReceiveFromGroup);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginReceiveFromGroup != null ? retObjectBeginReceiveFromGroup.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginReceiveFromGroup != null ? retObjectBeginReceiveFromGroup.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -350,10 +347,9 @@ public class UdpAnySourceMulticastClient extends NetObject implements AutoClosea
         java.lang.Object retObjectBeginSendTo = null;
         try {
             retObjectBeginSendTo = classInstance.Invoke("BeginSendTo", buffer, offset, count, remoteEndPoint == null ? null : remoteEndPoint.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginSendTo = (JCObject)retObjectBeginSendTo;
-            return new IAsyncResultImplementation(objBeginSendTo);
+            return new IAsyncResultImplementation(retObjectBeginSendTo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginSendTo != null ? retObjectBeginSendTo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginSendTo != null ? retObjectBeginSendTo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -383,10 +379,9 @@ public class UdpAnySourceMulticastClient extends NetObject implements AutoClosea
         java.lang.Object retObjectBeginSendTo = null;
         try {
             retObjectBeginSendTo = classInstance.Invoke("BeginSendTo", dupParam0.getJCRefOut(), dupParam1, dupParam2, dupParam3 == null ? null : dupParam3.getJCOInstance(), dupParam4, dupParam5 == null ? null : dupParam5.getJCOInstance());
-            JCObject objBeginSendTo = (JCObject)retObjectBeginSendTo;
-            return new IAsyncResultImplementation(objBeginSendTo);
+            return new IAsyncResultImplementation(retObjectBeginSendTo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginSendTo != null ? retObjectBeginSendTo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginSendTo != null ? retObjectBeginSendTo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -415,10 +410,9 @@ public class UdpAnySourceMulticastClient extends NetObject implements AutoClosea
         java.lang.Object retObjectBeginSendToGroup = null;
         try {
             retObjectBeginSendToGroup = classInstance.Invoke("BeginSendToGroup", buffer, offset, count, callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginSendToGroup = (JCObject)retObjectBeginSendToGroup;
-            return new IAsyncResultImplementation(objBeginSendToGroup);
+            return new IAsyncResultImplementation(retObjectBeginSendToGroup);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginSendToGroup != null ? retObjectBeginSendToGroup.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginSendToGroup != null ? retObjectBeginSendToGroup.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -447,10 +441,9 @@ public class UdpAnySourceMulticastClient extends NetObject implements AutoClosea
         java.lang.Object retObjectBeginSendToGroup = null;
         try {
             retObjectBeginSendToGroup = classInstance.Invoke("BeginSendToGroup", dupParam0.getJCRefOut(), dupParam1, dupParam2, dupParam3, dupParam4 == null ? null : dupParam4.getJCOInstance());
-            JCObject objBeginSendToGroup = (JCObject)retObjectBeginSendToGroup;
-            return new IAsyncResultImplementation(objBeginSendToGroup);
+            return new IAsyncResultImplementation(retObjectBeginSendToGroup);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginSendToGroup != null ? retObjectBeginSendToGroup.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginSendToGroup != null ? retObjectBeginSendToGroup.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

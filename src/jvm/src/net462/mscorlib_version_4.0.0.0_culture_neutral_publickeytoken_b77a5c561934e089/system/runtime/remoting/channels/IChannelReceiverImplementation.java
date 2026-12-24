@@ -297,10 +297,9 @@ public class IChannelReceiverImplementation extends NetObject implements IChanne
         java.lang.Object retObjectChannelData = null;
         try {
             retObjectChannelData = classInstance.Get("ChannelData");
-            JCObject val = (JCObject)retObjectChannelData;
-            return new NetObject(val);
+            return new NetObject(retObjectChannelData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChannelData != null ? retObjectChannelData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChannelData != null ? retObjectChannelData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

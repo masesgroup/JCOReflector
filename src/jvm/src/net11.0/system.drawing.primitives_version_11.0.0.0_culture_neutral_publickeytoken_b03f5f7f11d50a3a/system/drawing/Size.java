@@ -232,10 +232,9 @@ public class Size extends system.ValueType  {
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classType.Invoke("Add", sz1 == null ? null : sz1.getJCOInstance(), sz2 == null ? null : sz2.getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new Size(objAdd);
+            return new Size(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -255,10 +254,9 @@ public class Size extends system.ValueType  {
         java.lang.Object retObjectCeiling = null;
         try {
             retObjectCeiling = classType.Invoke("Ceiling", value == null ? null : value.getJCOInstance());
-            JCObject objCeiling = (JCObject)retObjectCeiling;
-            return new Size(objCeiling);
+            return new Size(retObjectCeiling);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCeiling != null ? retObjectCeiling.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCeiling != null ? retObjectCeiling.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -280,10 +278,9 @@ public class Size extends system.ValueType  {
         java.lang.Object retObjectRound = null;
         try {
             retObjectRound = classType.Invoke("Round", value == null ? null : value.getJCOInstance());
-            JCObject objRound = (JCObject)retObjectRound;
-            return new Size(objRound);
+            return new Size(retObjectRound);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRound != null ? retObjectRound.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRound != null ? retObjectRound.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -304,10 +301,9 @@ public class Size extends system.ValueType  {
         java.lang.Object retObjectSubtract = null;
         try {
             retObjectSubtract = classType.Invoke("Subtract", sz1 == null ? null : sz1.getJCOInstance(), sz2 == null ? null : sz2.getJCOInstance());
-            JCObject objSubtract = (JCObject)retObjectSubtract;
-            return new Size(objSubtract);
+            return new Size(retObjectSubtract);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubtract != null ? retObjectSubtract.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubtract != null ? retObjectSubtract.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -327,10 +323,9 @@ public class Size extends system.ValueType  {
         java.lang.Object retObjectTruncate = null;
         try {
             retObjectTruncate = classType.Invoke("Truncate", value == null ? null : value.getJCOInstance());
-            JCObject objTruncate = (JCObject)retObjectTruncate;
-            return new Size(objTruncate);
+            return new Size(retObjectTruncate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTruncate != null ? retObjectTruncate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTruncate != null ? retObjectTruncate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

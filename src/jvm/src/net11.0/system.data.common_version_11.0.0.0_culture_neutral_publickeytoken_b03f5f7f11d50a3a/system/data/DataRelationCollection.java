@@ -365,10 +365,9 @@ public class DataRelationCollection extends system.data.InternalDataCollectionBa
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", parentColumn == null ? null : parentColumn.getJCOInstance(), childColumn == null ? null : childColumn.getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new DataRelation(objAdd);
+            return new DataRelation(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -400,10 +399,9 @@ public class DataRelationCollection extends system.data.InternalDataCollectionBa
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", toObjectFromArray(parentColumns), toObjectFromArray(childColumns));
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new DataRelation(objAdd);
+            return new DataRelation(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -436,10 +434,9 @@ public class DataRelationCollection extends system.data.InternalDataCollectionBa
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", name, parentColumn == null ? null : parentColumn.getJCOInstance(), childColumn == null ? null : childColumn.getJCOInstance(), createConstraints);
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new DataRelation(objAdd);
+            return new DataRelation(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -472,10 +469,9 @@ public class DataRelationCollection extends system.data.InternalDataCollectionBa
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", name, parentColumn == null ? null : parentColumn.getJCOInstance(), childColumn == null ? null : childColumn.getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new DataRelation(objAdd);
+            return new DataRelation(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -510,10 +506,9 @@ public class DataRelationCollection extends system.data.InternalDataCollectionBa
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", name, toObjectFromArray(parentColumns), toObjectFromArray(childColumns), createConstraints);
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new DataRelation(objAdd);
+            return new DataRelation(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -546,10 +541,9 @@ public class DataRelationCollection extends system.data.InternalDataCollectionBa
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", name, toObjectFromArray(parentColumns), toObjectFromArray(childColumns));
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new DataRelation(objAdd);
+            return new DataRelation(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

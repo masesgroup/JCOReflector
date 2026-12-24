@@ -336,10 +336,9 @@ public class HttpHeaders extends NetObjectEnumerable  {
         java.lang.Object retObjectGetValues = null;
         try {
             retObjectGetValues = classInstance.Invoke("GetValues", name);
-            JCObject objGetValues = (JCObject)retObjectGetValues;
-            return new IEnumerable_1Implementation(objGetValues);
+            return new IEnumerable_1Implementation(retObjectGetValues);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValues != null ? retObjectGetValues.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValues != null ? retObjectGetValues.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

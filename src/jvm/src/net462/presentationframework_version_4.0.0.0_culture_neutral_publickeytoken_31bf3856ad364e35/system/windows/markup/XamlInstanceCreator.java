@@ -167,10 +167,9 @@ public class XamlInstanceCreator extends NetObject  {
         java.lang.Object retObjectCreateObject = null;
         try {
             retObjectCreateObject = classInstance.Invoke("CreateObject");
-            JCObject objCreateObject = (JCObject)retObjectCreateObject;
-            return new NetObject(objCreateObject);
+            return new NetObject(retObjectCreateObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateObject != null ? retObjectCreateObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateObject != null ? retObjectCreateObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

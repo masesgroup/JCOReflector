@@ -380,10 +380,9 @@ public class Application extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectFindResource = null;
         try {
             retObjectFindResource = classInstance.Invoke("FindResource", resourceKey == null ? null : resourceKey.getJCOInstance());
-            JCObject objFindResource = (JCObject)retObjectFindResource;
-            return new NetObject(objFindResource);
+            return new NetObject(retObjectFindResource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindResource != null ? retObjectFindResource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindResource != null ? retObjectFindResource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -430,10 +429,9 @@ public class Application extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectLoadComponent = null;
         try {
             retObjectLoadComponent = classType.Invoke("LoadComponent", resourceLocator == null ? null : resourceLocator.getJCOInstance());
-            JCObject objLoadComponent = (JCObject)retObjectLoadComponent;
-            return new NetObject(objLoadComponent);
+            return new NetObject(retObjectLoadComponent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadComponent != null ? retObjectLoadComponent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadComponent != null ? retObjectLoadComponent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -479,10 +477,9 @@ public class Application extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectTryFindResource = null;
         try {
             retObjectTryFindResource = classInstance.Invoke("TryFindResource", resourceKey == null ? null : resourceKey.getJCOInstance());
-            JCObject objTryFindResource = (JCObject)retObjectTryFindResource;
-            return new NetObject(objTryFindResource);
+            return new NetObject(retObjectTryFindResource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTryFindResource != null ? retObjectTryFindResource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTryFindResource != null ? retObjectTryFindResource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -554,10 +551,9 @@ public class Application extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectGetContentStream = null;
         try {
             retObjectGetContentStream = classType.Invoke("GetContentStream", uriContent == null ? null : uriContent.getJCOInstance());
-            JCObject objGetContentStream = (JCObject)retObjectGetContentStream;
-            return new StreamResourceInfo(objGetContentStream);
+            return new StreamResourceInfo(retObjectGetContentStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetContentStream != null ? retObjectGetContentStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetContentStream != null ? retObjectGetContentStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -597,10 +593,9 @@ public class Application extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectGetRemoteStream = null;
         try {
             retObjectGetRemoteStream = classType.Invoke("GetRemoteStream", uriRemote == null ? null : uriRemote.getJCOInstance());
-            JCObject objGetRemoteStream = (JCObject)retObjectGetRemoteStream;
-            return new StreamResourceInfo(objGetRemoteStream);
+            return new StreamResourceInfo(retObjectGetRemoteStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRemoteStream != null ? retObjectGetRemoteStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRemoteStream != null ? retObjectGetRemoteStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -638,10 +633,9 @@ public class Application extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectGetResourceStream = null;
         try {
             retObjectGetResourceStream = classType.Invoke("GetResourceStream", uriResource == null ? null : uriResource.getJCOInstance());
-            JCObject objGetResourceStream = (JCObject)retObjectGetResourceStream;
-            return new StreamResourceInfo(objGetResourceStream);
+            return new StreamResourceInfo(retObjectGetResourceStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetResourceStream != null ? retObjectGetResourceStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetResourceStream != null ? retObjectGetResourceStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -822,10 +816,9 @@ public class Application extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectProperties = null;
         try {
             retObjectProperties = classInstance.Get("Properties");
-            JCObject val = (JCObject)retObjectProperties;
-            return new IDictionaryImplementation(val);
+            return new IDictionaryImplementation(retObjectProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -852,10 +845,9 @@ public class Application extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectResourceAssembly = null;
         try {
             retObjectResourceAssembly = classType.Get("ResourceAssembly");
-            JCObject val = (JCObject)retObjectResourceAssembly;
-            return new Assembly(val);
+            return new Assembly(retObjectResourceAssembly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResourceAssembly != null ? retObjectResourceAssembly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResourceAssembly != null ? retObjectResourceAssembly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -903,10 +895,9 @@ public class Application extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectStartupUri = null;
         try {
             retObjectStartupUri = classInstance.Get("StartupUri");
-            JCObject val = (JCObject)retObjectStartupUri;
-            return new Uri(val);
+            return new Uri(retObjectStartupUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartupUri != null ? retObjectStartupUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartupUri != null ? retObjectStartupUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -949,10 +940,9 @@ public class Application extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectCurrent = null;
         try {
             retObjectCurrent = classType.Get("Current");
-            JCObject val = (JCObject)retObjectCurrent;
-            return new Application(val);
+            return new Application(retObjectCurrent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrent != null ? retObjectCurrent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrent != null ? retObjectCurrent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -980,10 +970,9 @@ public class Application extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectResources = null;
         try {
             retObjectResources = classInstance.Get("Resources");
-            JCObject val = (JCObject)retObjectResources;
-            return new ResourceDictionary(val);
+            return new ResourceDictionary(retObjectResources);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResources != null ? retObjectResources.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResources != null ? retObjectResources.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1034,10 +1023,9 @@ public class Application extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectShutdownMode = null;
         try {
             retObjectShutdownMode = classInstance.Get("ShutdownMode");
-            JCObject val = (JCObject)retObjectShutdownMode;
-            return new ShutdownMode(val);
+            return new ShutdownMode(retObjectShutdownMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShutdownMode != null ? retObjectShutdownMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShutdownMode != null ? retObjectShutdownMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1091,10 +1079,9 @@ public class Application extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectMainWindow = null;
         try {
             retObjectMainWindow = classInstance.Get("MainWindow");
-            JCObject val = (JCObject)retObjectMainWindow;
-            return new Window(val);
+            return new Window(retObjectMainWindow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMainWindow != null ? retObjectMainWindow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMainWindow != null ? retObjectMainWindow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1145,10 +1132,9 @@ public class Application extends system.windows.threading.DispatcherObject  {
         java.lang.Object retObjectWindows = null;
         try {
             retObjectWindows = classInstance.Get("Windows");
-            JCObject val = (JCObject)retObjectWindows;
-            return new WindowCollection(val);
+            return new WindowCollection(retObjectWindows);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWindows != null ? retObjectWindows.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWindows != null ? retObjectWindows.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

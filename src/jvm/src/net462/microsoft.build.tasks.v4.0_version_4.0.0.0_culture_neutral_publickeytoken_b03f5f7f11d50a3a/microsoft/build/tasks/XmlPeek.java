@@ -227,10 +227,9 @@ public class XmlPeek extends microsoft.build.tasks.TaskExtension  {
         java.lang.Object retObjectXmlInputPath = null;
         try {
             retObjectXmlInputPath = classInstance.Get("XmlInputPath");
-            JCObject val = (JCObject)retObjectXmlInputPath;
-            return new ITaskItemImplementation(val);
+            return new ITaskItemImplementation(retObjectXmlInputPath);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXmlInputPath != null ? retObjectXmlInputPath.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXmlInputPath != null ? retObjectXmlInputPath.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

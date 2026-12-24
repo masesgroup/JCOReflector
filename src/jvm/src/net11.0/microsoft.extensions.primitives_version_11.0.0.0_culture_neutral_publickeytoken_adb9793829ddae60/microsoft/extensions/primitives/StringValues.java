@@ -549,10 +549,9 @@ public class StringValues extends system.ValueType  {
         java.lang.Object retObjectConcat = null;
         try {
             retObjectConcat = classType.Invoke("Concat", values.getJCRefOut(), value);
-            JCObject objConcat = (JCObject)retObjectConcat;
-            return new StringValues(objConcat);
+            return new StringValues(retObjectConcat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConcat != null ? retObjectConcat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConcat != null ? retObjectConcat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -579,10 +578,9 @@ public class StringValues extends system.ValueType  {
         java.lang.Object retObjectConcat = null;
         try {
             retObjectConcat = classType.Invoke("Concat", values1 == null ? null : values1.getJCOInstance(), values2 == null ? null : values2.getJCOInstance());
-            JCObject objConcat = (JCObject)retObjectConcat;
-            return new StringValues(objConcat);
+            return new StringValues(retObjectConcat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConcat != null ? retObjectConcat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConcat != null ? retObjectConcat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -609,10 +607,9 @@ public class StringValues extends system.ValueType  {
         java.lang.Object retObjectConcat = null;
         try {
             retObjectConcat = classType.Invoke("Concat", value, values.getJCRefOut());
-            JCObject objConcat = (JCObject)retObjectConcat;
-            return new StringValues(objConcat);
+            return new StringValues(retObjectConcat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConcat != null ? retObjectConcat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConcat != null ? retObjectConcat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

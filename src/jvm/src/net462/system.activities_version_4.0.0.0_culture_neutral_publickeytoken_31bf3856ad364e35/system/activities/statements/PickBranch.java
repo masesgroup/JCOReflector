@@ -188,10 +188,9 @@ public class PickBranch extends NetObject  {
         java.lang.Object retObjectAction = null;
         try {
             retObjectAction = classInstance.Get("Action");
-            JCObject val = (JCObject)retObjectAction;
-            return new Activity(val);
+            return new Activity(retObjectAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAction != null ? retObjectAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAction != null ? retObjectAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -227,10 +226,9 @@ public class PickBranch extends NetObject  {
         java.lang.Object retObjectTrigger = null;
         try {
             retObjectTrigger = classInstance.Get("Trigger");
-            JCObject val = (JCObject)retObjectTrigger;
-            return new Activity(val);
+            return new Activity(retObjectTrigger);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrigger != null ? retObjectTrigger.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrigger != null ? retObjectTrigger.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -270,10 +268,9 @@ public class PickBranch extends NetObject  {
         java.lang.Object retObjectVariables = null;
         try {
             retObjectVariables = classInstance.Get("Variables");
-            JCObject val = (JCObject)retObjectVariables;
-            return new Collection_1(val);
+            return new Collection_1(retObjectVariables);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVariables != null ? retObjectVariables.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVariables != null ? retObjectVariables.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

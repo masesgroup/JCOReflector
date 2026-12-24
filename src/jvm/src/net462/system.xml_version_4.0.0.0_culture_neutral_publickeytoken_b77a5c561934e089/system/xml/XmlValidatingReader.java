@@ -970,10 +970,9 @@ public class XmlValidatingReader extends system.xml.XmlReader  {
         java.lang.Object retObjectReadTypedValue = null;
         try {
             retObjectReadTypedValue = classInstance.Invoke("ReadTypedValue");
-            JCObject objReadTypedValue = (JCObject)retObjectReadTypedValue;
-            return new NetObject(objReadTypedValue);
+            return new NetObject(retObjectReadTypedValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadTypedValue != null ? retObjectReadTypedValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadTypedValue != null ? retObjectReadTypedValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1336,10 +1335,9 @@ public class XmlValidatingReader extends system.xml.XmlReader  {
         java.lang.Object retObjectSchemaType = null;
         try {
             retObjectSchemaType = classInstance.Get("SchemaType");
-            JCObject val = (JCObject)retObjectSchemaType;
-            return new NetObject(val);
+            return new NetObject(retObjectSchemaType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSchemaType != null ? retObjectSchemaType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSchemaType != null ? retObjectSchemaType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1358,10 +1356,9 @@ public class XmlValidatingReader extends system.xml.XmlReader  {
         java.lang.Object retObjectEncoding = null;
         try {
             retObjectEncoding = classInstance.Get("Encoding");
-            JCObject val = (JCObject)retObjectEncoding;
-            return new Encoding(val);
+            return new Encoding(retObjectEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEncoding != null ? retObjectEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncoding != null ? retObjectEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1380,10 +1377,9 @@ public class XmlValidatingReader extends system.xml.XmlReader  {
         java.lang.Object retObjectEntityHandling = null;
         try {
             retObjectEntityHandling = classInstance.Get("EntityHandling");
-            JCObject val = (JCObject)retObjectEntityHandling;
-            return new EntityHandling(val);
+            return new EntityHandling(retObjectEntityHandling);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEntityHandling != null ? retObjectEntityHandling.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEntityHandling != null ? retObjectEntityHandling.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1427,10 +1423,9 @@ public class XmlValidatingReader extends system.xml.XmlReader  {
         java.lang.Object retObjectSchemas = null;
         try {
             retObjectSchemas = classInstance.Get("Schemas");
-            JCObject val = (JCObject)retObjectSchemas;
-            return new XmlSchemaCollection(val);
+            return new XmlSchemaCollection(retObjectSchemas);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSchemas != null ? retObjectSchemas.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSchemas != null ? retObjectSchemas.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1449,10 +1444,9 @@ public class XmlValidatingReader extends system.xml.XmlReader  {
         java.lang.Object retObjectValidationType = null;
         try {
             retObjectValidationType = classInstance.Get("ValidationType");
-            JCObject val = (JCObject)retObjectValidationType;
-            return new ValidationType(val);
+            return new ValidationType(retObjectValidationType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidationType != null ? retObjectValidationType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidationType != null ? retObjectValidationType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1507,10 +1501,9 @@ public class XmlValidatingReader extends system.xml.XmlReader  {
         java.lang.Object retObjectReader = null;
         try {
             retObjectReader = classInstance.Get("Reader");
-            JCObject val = (JCObject)retObjectReader;
-            return new XmlReader(val);
+            return new XmlReader(retObjectReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReader != null ? retObjectReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReader != null ? retObjectReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

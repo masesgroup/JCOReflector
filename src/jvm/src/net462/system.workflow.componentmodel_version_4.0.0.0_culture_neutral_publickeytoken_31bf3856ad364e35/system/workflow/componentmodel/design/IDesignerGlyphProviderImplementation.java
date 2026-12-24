@@ -159,10 +159,9 @@ public class IDesignerGlyphProviderImplementation extends NetObject implements I
         java.lang.Object retObjectGetGlyphs = null;
         try {
             retObjectGetGlyphs = classInstance.Invoke("GetGlyphs", activityDesigner == null ? null : activityDesigner.getJCOInstance());
-            JCObject objGetGlyphs = (JCObject)retObjectGetGlyphs;
-            return new ActivityDesignerGlyphCollection(objGetGlyphs);
+            return new ActivityDesignerGlyphCollection(retObjectGetGlyphs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetGlyphs != null ? retObjectGetGlyphs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetGlyphs != null ? retObjectGetGlyphs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

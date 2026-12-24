@@ -385,10 +385,9 @@ public class WSTrustChannelFactory extends system.servicemodel.ChannelFactory_1<
         java.lang.Object retObjectCreateChannel = null;
         try {
             retObjectCreateChannel = classInstance.Invoke("CreateChannel", address == null ? null : address.getJCOInstance(), via == null ? null : via.getJCOInstance());
-            JCObject objCreateChannel = (JCObject)retObjectCreateChannel;
-            return new IWSTrustChannelContractImplementation(objCreateChannel);
+            return new IWSTrustChannelContractImplementation(retObjectCreateChannel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateChannel != null ? retObjectCreateChannel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateChannel != null ? retObjectCreateChannel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -411,10 +410,9 @@ public class WSTrustChannelFactory extends system.servicemodel.ChannelFactory_1<
         java.lang.Object retObjectWSTrustRequestSerializer = null;
         try {
             retObjectWSTrustRequestSerializer = classInstance.Get("WSTrustRequestSerializer");
-            JCObject val = (JCObject)retObjectWSTrustRequestSerializer;
-            return new WSTrustRequestSerializer(val);
+            return new WSTrustRequestSerializer(retObjectWSTrustRequestSerializer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWSTrustRequestSerializer != null ? retObjectWSTrustRequestSerializer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWSTrustRequestSerializer != null ? retObjectWSTrustRequestSerializer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -467,10 +465,9 @@ public class WSTrustChannelFactory extends system.servicemodel.ChannelFactory_1<
         java.lang.Object retObjectWSTrustResponseSerializer = null;
         try {
             retObjectWSTrustResponseSerializer = classInstance.Get("WSTrustResponseSerializer");
-            JCObject val = (JCObject)retObjectWSTrustResponseSerializer;
-            return new WSTrustResponseSerializer(val);
+            return new WSTrustResponseSerializer(retObjectWSTrustResponseSerializer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWSTrustResponseSerializer != null ? retObjectWSTrustResponseSerializer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWSTrustResponseSerializer != null ? retObjectWSTrustResponseSerializer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -523,10 +520,9 @@ public class WSTrustChannelFactory extends system.servicemodel.ChannelFactory_1<
         java.lang.Object retObjectSecurityTokenResolver = null;
         try {
             retObjectSecurityTokenResolver = classInstance.Get("SecurityTokenResolver");
-            JCObject val = (JCObject)retObjectSecurityTokenResolver;
-            return new SecurityTokenResolver(val);
+            return new SecurityTokenResolver(retObjectSecurityTokenResolver);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurityTokenResolver != null ? retObjectSecurityTokenResolver.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurityTokenResolver != null ? retObjectSecurityTokenResolver.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -579,10 +575,9 @@ public class WSTrustChannelFactory extends system.servicemodel.ChannelFactory_1<
         java.lang.Object retObjectUseKeyTokenResolver = null;
         try {
             retObjectUseKeyTokenResolver = classInstance.Get("UseKeyTokenResolver");
-            JCObject val = (JCObject)retObjectUseKeyTokenResolver;
-            return new SecurityTokenResolver(val);
+            return new SecurityTokenResolver(retObjectUseKeyTokenResolver);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUseKeyTokenResolver != null ? retObjectUseKeyTokenResolver.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUseKeyTokenResolver != null ? retObjectUseKeyTokenResolver.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -635,10 +630,9 @@ public class WSTrustChannelFactory extends system.servicemodel.ChannelFactory_1<
         java.lang.Object retObjectSecurityTokenHandlerCollectionManager = null;
         try {
             retObjectSecurityTokenHandlerCollectionManager = classInstance.Get("SecurityTokenHandlerCollectionManager");
-            JCObject val = (JCObject)retObjectSecurityTokenHandlerCollectionManager;
-            return new SecurityTokenHandlerCollectionManager(val);
+            return new SecurityTokenHandlerCollectionManager(retObjectSecurityTokenHandlerCollectionManager);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurityTokenHandlerCollectionManager != null ? retObjectSecurityTokenHandlerCollectionManager.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurityTokenHandlerCollectionManager != null ? retObjectSecurityTokenHandlerCollectionManager.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -685,10 +679,9 @@ public class WSTrustChannelFactory extends system.servicemodel.ChannelFactory_1<
         java.lang.Object retObjectTrustVersion = null;
         try {
             retObjectTrustVersion = classInstance.Get("TrustVersion");
-            JCObject val = (JCObject)retObjectTrustVersion;
-            return new TrustVersion(val);
+            return new TrustVersion(retObjectTrustVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrustVersion != null ? retObjectTrustVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrustVersion != null ? retObjectTrustVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -108,8 +108,8 @@ public class CmsRecipientEnumerator extends NetObject implements Iterator<CmsRec
      *
      * @param instance the underlying bridge object: it must be a {@code JCObject}
      */
-    public CmsRecipientEnumerator(JCObject instance) {
-        classInstance = instance.iterator();
+    public CmsRecipientEnumerator(java.lang.Object instance) {
+        classInstance = ((JCObject) instance).iterator();
     }
 
     public String getJCOAssemblyName() {

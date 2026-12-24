@@ -185,10 +185,9 @@ public class DbTransaction extends system.MarshalByRefObject implements AutoClos
         java.lang.Object retObjectCommitAsync = null;
         try {
             retObjectCommitAsync = classInstance.Invoke("CommitAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objCommitAsync = (JCObject)retObjectCommitAsync;
-            return new Task(objCommitAsync);
+            return new Task(retObjectCommitAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCommitAsync != null ? retObjectCommitAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCommitAsync != null ? retObjectCommitAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -220,10 +219,9 @@ public class DbTransaction extends system.MarshalByRefObject implements AutoClos
         java.lang.Object retObjectReleaseAsync = null;
         try {
             retObjectReleaseAsync = classInstance.Invoke("ReleaseAsync", savepointName, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objReleaseAsync = (JCObject)retObjectReleaseAsync;
-            return new Task(objReleaseAsync);
+            return new Task(retObjectReleaseAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReleaseAsync != null ? retObjectReleaseAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReleaseAsync != null ? retObjectReleaseAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -255,10 +253,9 @@ public class DbTransaction extends system.MarshalByRefObject implements AutoClos
         java.lang.Object retObjectRollbackAsync = null;
         try {
             retObjectRollbackAsync = classInstance.Invoke("RollbackAsync", savepointName, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objRollbackAsync = (JCObject)retObjectRollbackAsync;
-            return new Task(objRollbackAsync);
+            return new Task(retObjectRollbackAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRollbackAsync != null ? retObjectRollbackAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRollbackAsync != null ? retObjectRollbackAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -289,10 +286,9 @@ public class DbTransaction extends system.MarshalByRefObject implements AutoClos
         java.lang.Object retObjectRollbackAsync = null;
         try {
             retObjectRollbackAsync = classInstance.Invoke("RollbackAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objRollbackAsync = (JCObject)retObjectRollbackAsync;
-            return new Task(objRollbackAsync);
+            return new Task(retObjectRollbackAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRollbackAsync != null ? retObjectRollbackAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRollbackAsync != null ? retObjectRollbackAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -324,10 +320,9 @@ public class DbTransaction extends system.MarshalByRefObject implements AutoClos
         java.lang.Object retObjectSaveAsync = null;
         try {
             retObjectSaveAsync = classInstance.Invoke("SaveAsync", savepointName, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objSaveAsync = (JCObject)retObjectSaveAsync;
-            return new Task(objSaveAsync);
+            return new Task(retObjectSaveAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSaveAsync != null ? retObjectSaveAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSaveAsync != null ? retObjectSaveAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -346,10 +341,9 @@ public class DbTransaction extends system.MarshalByRefObject implements AutoClos
         java.lang.Object retObjectDisposeAsync = null;
         try {
             retObjectDisposeAsync = classInstance.Invoke("DisposeAsync");
-            JCObject objDisposeAsync = (JCObject)retObjectDisposeAsync;
-            return new ValueTask(objDisposeAsync);
+            return new ValueTask(retObjectDisposeAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisposeAsync != null ? retObjectDisposeAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisposeAsync != null ? retObjectDisposeAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -523,10 +517,9 @@ public class DbTransaction extends system.MarshalByRefObject implements AutoClos
         java.lang.Object retObjectConnection = null;
         try {
             retObjectConnection = classInstance.Get("Connection");
-            JCObject val = (JCObject)retObjectConnection;
-            return new DbConnection(val);
+            return new DbConnection(retObjectConnection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnection != null ? retObjectConnection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnection != null ? retObjectConnection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -545,10 +538,9 @@ public class DbTransaction extends system.MarshalByRefObject implements AutoClos
         java.lang.Object retObjectIsolationLevel = null;
         try {
             retObjectIsolationLevel = classInstance.Get("IsolationLevel");
-            JCObject val = (JCObject)retObjectIsolationLevel;
-            return new IsolationLevel(val);
+            return new IsolationLevel(retObjectIsolationLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIsolationLevel != null ? retObjectIsolationLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsolationLevel != null ? retObjectIsolationLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

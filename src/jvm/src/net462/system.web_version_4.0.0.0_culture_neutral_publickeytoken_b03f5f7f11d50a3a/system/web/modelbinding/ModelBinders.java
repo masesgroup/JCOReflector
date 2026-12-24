@@ -172,10 +172,9 @@ public class ModelBinders extends NetObject  {
         java.lang.Object retObjectBinders = null;
         try {
             retObjectBinders = classType.Get("Binders");
-            JCObject val = (JCObject)retObjectBinders;
-            return new ModelBinderDictionary(val);
+            return new ModelBinderDictionary(retObjectBinders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBinders != null ? retObjectBinders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBinders != null ? retObjectBinders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

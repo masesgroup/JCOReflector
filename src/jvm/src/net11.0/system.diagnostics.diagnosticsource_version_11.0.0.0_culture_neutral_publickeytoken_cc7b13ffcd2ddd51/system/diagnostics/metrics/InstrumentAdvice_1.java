@@ -197,10 +197,9 @@ public class InstrumentAdvice_1<T extends IJCOBridgeReflected> extends NetObject
         java.lang.Object retObjectHistogramBucketBoundaries = null;
         try {
             retObjectHistogramBucketBoundaries = classInstance.Get("HistogramBucketBoundaries");
-            JCObject val = (JCObject)retObjectHistogramBucketBoundaries;
-            return new IReadOnlyList_1Implementation(val);
+            return new IReadOnlyList_1Implementation(retObjectHistogramBucketBoundaries);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHistogramBucketBoundaries != null ? retObjectHistogramBucketBoundaries.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHistogramBucketBoundaries != null ? retObjectHistogramBucketBoundaries.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

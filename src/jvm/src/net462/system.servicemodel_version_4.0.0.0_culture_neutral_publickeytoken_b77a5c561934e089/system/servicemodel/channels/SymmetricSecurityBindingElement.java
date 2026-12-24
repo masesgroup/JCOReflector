@@ -230,10 +230,9 @@ public class SymmetricSecurityBindingElement extends system.servicemodel.channel
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new BindingElement(objClone);
+            return new BindingElement(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -325,10 +324,9 @@ public class SymmetricSecurityBindingElement extends system.servicemodel.channel
         java.lang.Object retObjectMessageProtectionOrder = null;
         try {
             retObjectMessageProtectionOrder = classInstance.Get("MessageProtectionOrder");
-            JCObject val = (JCObject)retObjectMessageProtectionOrder;
-            return new MessageProtectionOrder(val);
+            return new MessageProtectionOrder(retObjectMessageProtectionOrder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMessageProtectionOrder != null ? retObjectMessageProtectionOrder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMessageProtectionOrder != null ? retObjectMessageProtectionOrder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -375,10 +373,9 @@ public class SymmetricSecurityBindingElement extends system.servicemodel.channel
         java.lang.Object retObjectProtectionTokenParameters = null;
         try {
             retObjectProtectionTokenParameters = classInstance.Get("ProtectionTokenParameters");
-            JCObject val = (JCObject)retObjectProtectionTokenParameters;
-            return new SecurityTokenParameters(val);
+            return new SecurityTokenParameters(retObjectProtectionTokenParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProtectionTokenParameters != null ? retObjectProtectionTokenParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProtectionTokenParameters != null ? retObjectProtectionTokenParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

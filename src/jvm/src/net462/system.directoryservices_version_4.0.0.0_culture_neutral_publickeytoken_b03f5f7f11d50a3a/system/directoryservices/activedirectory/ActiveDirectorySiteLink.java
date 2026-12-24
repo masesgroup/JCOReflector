@@ -310,10 +310,9 @@ public class ActiveDirectorySiteLink extends NetObject implements AutoCloseable 
         java.lang.Object retObjectFindByName = null;
         try {
             retObjectFindByName = classType.Invoke("FindByName", context == null ? null : context.getJCOInstance(), siteLinkName);
-            JCObject objFindByName = (JCObject)retObjectFindByName;
-            return new ActiveDirectorySiteLink(objFindByName);
+            return new ActiveDirectorySiteLink(retObjectFindByName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindByName != null ? retObjectFindByName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindByName != null ? retObjectFindByName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -356,10 +355,9 @@ public class ActiveDirectorySiteLink extends NetObject implements AutoCloseable 
         java.lang.Object retObjectFindByName = null;
         try {
             retObjectFindByName = classType.Invoke("FindByName", context == null ? null : context.getJCOInstance(), siteLinkName, transport == null ? null : transport.getJCOInstance());
-            JCObject objFindByName = (JCObject)retObjectFindByName;
-            return new ActiveDirectorySiteLink(objFindByName);
+            return new ActiveDirectorySiteLink(retObjectFindByName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindByName != null ? retObjectFindByName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindByName != null ? retObjectFindByName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -391,10 +389,9 @@ public class ActiveDirectorySiteLink extends NetObject implements AutoCloseable 
         java.lang.Object retObjectGetDirectoryEntry = null;
         try {
             retObjectGetDirectoryEntry = classInstance.Invoke("GetDirectoryEntry");
-            JCObject objGetDirectoryEntry = (JCObject)retObjectGetDirectoryEntry;
-            return new DirectoryEntry(objGetDirectoryEntry);
+            return new DirectoryEntry(retObjectGetDirectoryEntry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDirectoryEntry != null ? retObjectGetDirectoryEntry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDirectoryEntry != null ? retObjectGetDirectoryEntry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -865,10 +862,9 @@ public class ActiveDirectorySiteLink extends NetObject implements AutoCloseable 
         java.lang.Object retObjectInterSiteReplicationSchedule = null;
         try {
             retObjectInterSiteReplicationSchedule = classInstance.Get("InterSiteReplicationSchedule");
-            JCObject val = (JCObject)retObjectInterSiteReplicationSchedule;
-            return new ActiveDirectorySchedule(val);
+            return new ActiveDirectorySchedule(retObjectInterSiteReplicationSchedule);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInterSiteReplicationSchedule != null ? retObjectInterSiteReplicationSchedule.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInterSiteReplicationSchedule != null ? retObjectInterSiteReplicationSchedule.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -935,10 +931,9 @@ public class ActiveDirectorySiteLink extends NetObject implements AutoCloseable 
         java.lang.Object retObjectSites = null;
         try {
             retObjectSites = classInstance.Get("Sites");
-            JCObject val = (JCObject)retObjectSites;
-            return new ActiveDirectorySiteCollection(val);
+            return new ActiveDirectorySiteCollection(retObjectSites);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSites != null ? retObjectSites.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSites != null ? retObjectSites.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -958,10 +953,9 @@ public class ActiveDirectorySiteLink extends NetObject implements AutoCloseable 
         java.lang.Object retObjectTransportType = null;
         try {
             retObjectTransportType = classInstance.Get("TransportType");
-            JCObject val = (JCObject)retObjectTransportType;
-            return new ActiveDirectoryTransportType(val);
+            return new ActiveDirectoryTransportType(retObjectTransportType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransportType != null ? retObjectTransportType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransportType != null ? retObjectTransportType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1020,10 +1014,9 @@ public class ActiveDirectorySiteLink extends NetObject implements AutoCloseable 
         java.lang.Object retObjectReplicationInterval = null;
         try {
             retObjectReplicationInterval = classInstance.Get("ReplicationInterval");
-            JCObject val = (JCObject)retObjectReplicationInterval;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectReplicationInterval);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReplicationInterval != null ? retObjectReplicationInterval.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReplicationInterval != null ? retObjectReplicationInterval.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

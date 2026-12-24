@@ -223,10 +223,9 @@ public class IBufferDistributedCacheImplementation extends NetObject implements 
         java.lang.Object retObjectRefreshAsync = null;
         try {
             retObjectRefreshAsync = classInstance.Invoke("RefreshAsync", key, token == null ? null : token.getJCOInstance());
-            JCObject objRefreshAsync = (JCObject)retObjectRefreshAsync;
-            return new Task(objRefreshAsync);
+            return new Task(retObjectRefreshAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRefreshAsync != null ? retObjectRefreshAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRefreshAsync != null ? retObjectRefreshAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -247,10 +246,9 @@ public class IBufferDistributedCacheImplementation extends NetObject implements 
         java.lang.Object retObjectRemoveAsync = null;
         try {
             retObjectRemoveAsync = classInstance.Invoke("RemoveAsync", key, token == null ? null : token.getJCOInstance());
-            JCObject objRemoveAsync = (JCObject)retObjectRemoveAsync;
-            return new Task(objRemoveAsync);
+            return new Task(retObjectRemoveAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveAsync != null ? retObjectRemoveAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveAsync != null ? retObjectRemoveAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -273,10 +271,9 @@ public class IBufferDistributedCacheImplementation extends NetObject implements 
         java.lang.Object retObjectSetAsync = null;
         try {
             retObjectSetAsync = classInstance.Invoke("SetAsync", key, value, options == null ? null : options.getJCOInstance(), token == null ? null : token.getJCOInstance());
-            JCObject objSetAsync = (JCObject)retObjectSetAsync;
-            return new Task(objSetAsync);
+            return new Task(retObjectSetAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSetAsync != null ? retObjectSetAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSetAsync != null ? retObjectSetAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -299,10 +296,9 @@ public class IBufferDistributedCacheImplementation extends NetObject implements 
         java.lang.Object retObjectSetAsync = null;
         try {
             retObjectSetAsync = classInstance.Invoke("SetAsync", dupParam0, dupParam1.getJCRefOut(), dupParam2 == null ? null : dupParam2.getJCOInstance(), dupParam3 == null ? null : dupParam3.getJCOInstance());
-            JCObject objSetAsync = (JCObject)retObjectSetAsync;
-            return new Task(objSetAsync);
+            return new Task(retObjectSetAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSetAsync != null ? retObjectSetAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSetAsync != null ? retObjectSetAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -323,10 +319,9 @@ public class IBufferDistributedCacheImplementation extends NetObject implements 
         java.lang.Object retObjectGetAsync = null;
         try {
             retObjectGetAsync = classInstance.Invoke("GetAsync", key, token == null ? null : token.getJCOInstance());
-            JCObject objGetAsync = (JCObject)retObjectGetAsync;
-            return new Task_1(objGetAsync);
+            return new Task_1(retObjectGetAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAsync != null ? retObjectGetAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAsync != null ? retObjectGetAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -349,10 +344,9 @@ public class IBufferDistributedCacheImplementation extends NetObject implements 
         java.lang.Object retObjectSetAsync = null;
         try {
             retObjectSetAsync = classInstance.Invoke("SetAsync", key, value == null ? null : value.getJCOInstance(), options == null ? null : options.getJCOInstance(), token == null ? null : token.getJCOInstance());
-            JCObject objSetAsync = (JCObject)retObjectSetAsync;
-            return new ValueTask(objSetAsync);
+            return new ValueTask(retObjectSetAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSetAsync != null ? retObjectSetAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSetAsync != null ? retObjectSetAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -374,10 +368,9 @@ public class IBufferDistributedCacheImplementation extends NetObject implements 
         java.lang.Object retObjectTryGetAsync = null;
         try {
             retObjectTryGetAsync = classInstance.Invoke("TryGetAsync", key, destination == null ? null : destination.getJCOInstance(), token == null ? null : token.getJCOInstance());
-            JCObject objTryGetAsync = (JCObject)retObjectTryGetAsync;
-            return new ValueTask_1(objTryGetAsync);
+            return new ValueTask_1(retObjectTryGetAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTryGetAsync != null ? retObjectTryGetAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTryGetAsync != null ? retObjectTryGetAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

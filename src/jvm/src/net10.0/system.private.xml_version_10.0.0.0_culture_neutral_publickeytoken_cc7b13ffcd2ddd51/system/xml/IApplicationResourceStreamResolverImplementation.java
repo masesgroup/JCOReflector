@@ -159,10 +159,9 @@ public class IApplicationResourceStreamResolverImplementation extends NetObject 
         java.lang.Object retObjectGetApplicationResourceStream = null;
         try {
             retObjectGetApplicationResourceStream = classInstance.Invoke("GetApplicationResourceStream", relativeUri == null ? null : relativeUri.getJCOInstance());
-            JCObject objGetApplicationResourceStream = (JCObject)retObjectGetApplicationResourceStream;
-            return new Stream(objGetApplicationResourceStream);
+            return new Stream(retObjectGetApplicationResourceStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetApplicationResourceStream != null ? retObjectGetApplicationResourceStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetApplicationResourceStream != null ? retObjectGetApplicationResourceStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

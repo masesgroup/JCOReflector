@@ -232,10 +232,9 @@ public class IUIServiceImplementation extends NetObject implements IUIService {
         java.lang.Object retObjectShowDialog = null;
         try {
             retObjectShowDialog = classInstance.Invoke("ShowDialog", form == null ? null : form.getJCOInstance());
-            JCObject objShowDialog = (JCObject)retObjectShowDialog;
-            return new DialogResult(objShowDialog);
+            return new DialogResult(retObjectShowDialog);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShowDialog != null ? retObjectShowDialog.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShowDialog != null ? retObjectShowDialog.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -257,10 +256,9 @@ public class IUIServiceImplementation extends NetObject implements IUIService {
         java.lang.Object retObjectShowMessage = null;
         try {
             retObjectShowMessage = classInstance.Invoke("ShowMessage", message, caption, buttons == null ? null : buttons.getJCOInstance());
-            JCObject objShowMessage = (JCObject)retObjectShowMessage;
-            return new DialogResult(objShowMessage);
+            return new DialogResult(retObjectShowMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShowMessage != null ? retObjectShowMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShowMessage != null ? retObjectShowMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -279,10 +277,9 @@ public class IUIServiceImplementation extends NetObject implements IUIService {
         java.lang.Object retObjectGetDialogOwnerWindow = null;
         try {
             retObjectGetDialogOwnerWindow = classInstance.Invoke("GetDialogOwnerWindow");
-            JCObject objGetDialogOwnerWindow = (JCObject)retObjectGetDialogOwnerWindow;
-            return new IWin32WindowImplementation(objGetDialogOwnerWindow);
+            return new IWin32WindowImplementation(retObjectGetDialogOwnerWindow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDialogOwnerWindow != null ? retObjectGetDialogOwnerWindow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDialogOwnerWindow != null ? retObjectGetDialogOwnerWindow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -408,10 +405,9 @@ public class IUIServiceImplementation extends NetObject implements IUIService {
         java.lang.Object retObjectStyles = null;
         try {
             retObjectStyles = classInstance.Get("Styles");
-            JCObject val = (JCObject)retObjectStyles;
-            return new IDictionaryImplementation(val);
+            return new IDictionaryImplementation(retObjectStyles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStyles != null ? retObjectStyles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStyles != null ? retObjectStyles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

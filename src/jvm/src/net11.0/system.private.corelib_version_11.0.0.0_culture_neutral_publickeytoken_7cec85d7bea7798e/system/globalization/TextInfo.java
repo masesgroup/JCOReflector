@@ -241,10 +241,9 @@ public class TextInfo extends NetObject  {
         java.lang.Object retObjectReadOnly = null;
         try {
             retObjectReadOnly = classType.Invoke("ReadOnly", textInfo == null ? null : textInfo.getJCOInstance());
-            JCObject objReadOnly = (JCObject)retObjectReadOnly;
-            return new TextInfo(objReadOnly);
+            return new TextInfo(retObjectReadOnly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadOnly != null ? retObjectReadOnly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadOnly != null ? retObjectReadOnly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -268,10 +267,9 @@ public class TextInfo extends NetObject  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -403,10 +401,9 @@ public class TextInfo extends NetObject  {
         java.lang.Object retObjectToLower = null;
         try {
             retObjectToLower = classInstance.Invoke("ToLower", value == null ? null : value.getJCOInstance());
-            JCObject objToLower = (JCObject)retObjectToLower;
-            return new Rune(objToLower);
+            return new Rune(retObjectToLower);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToLower != null ? retObjectToLower.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToLower != null ? retObjectToLower.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -439,10 +436,9 @@ public class TextInfo extends NetObject  {
         java.lang.Object retObjectToUpper = null;
         try {
             retObjectToUpper = classInstance.Invoke("ToUpper", value == null ? null : value.getJCOInstance());
-            JCObject objToUpper = (JCObject)retObjectToUpper;
-            return new Rune(objToUpper);
+            return new Rune(retObjectToUpper);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUpper != null ? retObjectToUpper.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUpper != null ? retObjectToUpper.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

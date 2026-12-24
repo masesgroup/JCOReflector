@@ -232,10 +232,9 @@ public class ElementHost extends system.windows.forms.Control  {
         java.lang.Object retObjectGetPreferredSize = null;
         try {
             retObjectGetPreferredSize = classInstance.Invoke("GetPreferredSize", proposedSize == null ? null : proposedSize.getJCOInstance());
-            JCObject objGetPreferredSize = (JCObject)retObjectGetPreferredSize;
-            return new Size(objGetPreferredSize);
+            return new Size(retObjectGetPreferredSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPreferredSize != null ? retObjectGetPreferredSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPreferredSize != null ? retObjectGetPreferredSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -348,10 +347,9 @@ public class ElementHost extends system.windows.forms.Control  {
         java.lang.Object retObjectHostContainer = null;
         try {
             retObjectHostContainer = classInstance.Get("HostContainer");
-            JCObject val = (JCObject)retObjectHostContainer;
-            return new Panel(val);
+            return new Panel(retObjectHostContainer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHostContainer != null ? retObjectHostContainer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHostContainer != null ? retObjectHostContainer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -370,10 +368,9 @@ public class ElementHost extends system.windows.forms.Control  {
         java.lang.Object retObjectPropertyMap = null;
         try {
             retObjectPropertyMap = classInstance.Get("PropertyMap");
-            JCObject val = (JCObject)retObjectPropertyMap;
-            return new PropertyMap(val);
+            return new PropertyMap(retObjectPropertyMap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPropertyMap != null ? retObjectPropertyMap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPropertyMap != null ? retObjectPropertyMap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -392,10 +389,9 @@ public class ElementHost extends system.windows.forms.Control  {
         java.lang.Object retObjectChild = null;
         try {
             retObjectChild = classInstance.Get("Child");
-            JCObject val = (JCObject)retObjectChild;
-            return new UIElement(val);
+            return new UIElement(retObjectChild);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChild != null ? retObjectChild.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChild != null ? retObjectChild.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

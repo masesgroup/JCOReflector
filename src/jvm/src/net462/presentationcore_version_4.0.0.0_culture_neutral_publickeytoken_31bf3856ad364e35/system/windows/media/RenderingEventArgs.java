@@ -175,10 +175,9 @@ public class RenderingEventArgs extends system.EventArgs  {
         java.lang.Object retObjectRenderingTime = null;
         try {
             retObjectRenderingTime = classInstance.Get("RenderingTime");
-            JCObject val = (JCObject)retObjectRenderingTime;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectRenderingTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRenderingTime != null ? retObjectRenderingTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRenderingTime != null ? retObjectRenderingTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

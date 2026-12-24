@@ -229,10 +229,9 @@ public class Component extends system.MarshalByRefObject implements AutoCloseabl
         java.lang.Object retObjectContainer = null;
         try {
             retObjectContainer = classInstance.Get("Container");
-            JCObject val = (JCObject)retObjectContainer;
-            return new IContainerImplementation(val);
+            return new IContainerImplementation(retObjectContainer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContainer != null ? retObjectContainer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContainer != null ? retObjectContainer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -251,10 +250,9 @@ public class Component extends system.MarshalByRefObject implements AutoCloseabl
         java.lang.Object retObjectSite = null;
         try {
             retObjectSite = classInstance.Get("Site");
-            JCObject val = (JCObject)retObjectSite;
-            return new ISiteImplementation(val);
+            return new ISiteImplementation(retObjectSite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSite != null ? retObjectSite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSite != null ? retObjectSite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

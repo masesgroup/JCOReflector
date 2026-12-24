@@ -160,10 +160,9 @@ public class IContentResolutionServiceImplementation extends NetObject implement
         java.lang.Object retObjectGetContentDesignerState = null;
         try {
             retObjectGetContentDesignerState = classInstance.Invoke("GetContentDesignerState", identifier);
-            JCObject objGetContentDesignerState = (JCObject)retObjectGetContentDesignerState;
-            return new ContentDesignerState(objGetContentDesignerState);
+            return new ContentDesignerState(retObjectGetContentDesignerState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetContentDesignerState != null ? retObjectGetContentDesignerState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetContentDesignerState != null ? retObjectGetContentDesignerState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -204,10 +203,9 @@ public class IContentResolutionServiceImplementation extends NetObject implement
         java.lang.Object retObjectContentDefinitions = null;
         try {
             retObjectContentDefinitions = classInstance.Get("ContentDefinitions");
-            JCObject val = (JCObject)retObjectContentDefinitions;
-            return new IDictionaryImplementation(val);
+            return new IDictionaryImplementation(retObjectContentDefinitions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContentDefinitions != null ? retObjectContentDefinitions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContentDefinitions != null ? retObjectContentDefinitions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

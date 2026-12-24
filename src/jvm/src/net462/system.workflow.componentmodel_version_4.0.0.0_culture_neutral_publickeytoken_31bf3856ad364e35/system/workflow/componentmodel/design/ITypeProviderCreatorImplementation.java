@@ -163,10 +163,9 @@ public class ITypeProviderCreatorImplementation extends NetObject implements ITy
         java.lang.Object retObjectGetTypeResolutionService = null;
         try {
             retObjectGetTypeResolutionService = classInstance.Invoke("GetTypeResolutionService", obj == null ? null : obj.getJCOInstance());
-            JCObject objGetTypeResolutionService = (JCObject)retObjectGetTypeResolutionService;
-            return new ITypeResolutionServiceImplementation(objGetTypeResolutionService);
+            return new ITypeResolutionServiceImplementation(retObjectGetTypeResolutionService);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTypeResolutionService != null ? retObjectGetTypeResolutionService.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTypeResolutionService != null ? retObjectGetTypeResolutionService.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -186,10 +185,9 @@ public class ITypeProviderCreatorImplementation extends NetObject implements ITy
         java.lang.Object retObjectGetLocalAssembly = null;
         try {
             retObjectGetLocalAssembly = classInstance.Invoke("GetLocalAssembly", obj == null ? null : obj.getJCOInstance());
-            JCObject objGetLocalAssembly = (JCObject)retObjectGetLocalAssembly;
-            return new Assembly(objGetLocalAssembly);
+            return new Assembly(retObjectGetLocalAssembly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLocalAssembly != null ? retObjectGetLocalAssembly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLocalAssembly != null ? retObjectGetLocalAssembly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -209,10 +207,9 @@ public class ITypeProviderCreatorImplementation extends NetObject implements ITy
         java.lang.Object retObjectGetTransientAssembly = null;
         try {
             retObjectGetTransientAssembly = classInstance.Invoke("GetTransientAssembly", assemblyName == null ? null : assemblyName.getJCOInstance());
-            JCObject objGetTransientAssembly = (JCObject)retObjectGetTransientAssembly;
-            return new Assembly(objGetTransientAssembly);
+            return new Assembly(retObjectGetTransientAssembly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTransientAssembly != null ? retObjectGetTransientAssembly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTransientAssembly != null ? retObjectGetTransientAssembly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -232,10 +229,9 @@ public class ITypeProviderCreatorImplementation extends NetObject implements ITy
         java.lang.Object retObjectGetTypeProvider = null;
         try {
             retObjectGetTypeProvider = classInstance.Invoke("GetTypeProvider", obj == null ? null : obj.getJCOInstance());
-            JCObject objGetTypeProvider = (JCObject)retObjectGetTypeProvider;
-            return new ITypeProviderImplementation(objGetTypeProvider);
+            return new ITypeProviderImplementation(retObjectGetTypeProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTypeProvider != null ? retObjectGetTypeProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTypeProvider != null ? retObjectGetTypeProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

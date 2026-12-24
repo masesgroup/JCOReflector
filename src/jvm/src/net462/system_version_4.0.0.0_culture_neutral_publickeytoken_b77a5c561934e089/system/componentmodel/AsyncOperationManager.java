@@ -180,10 +180,9 @@ public class AsyncOperationManager extends NetObject  {
         java.lang.Object retObjectCreateOperation = null;
         try {
             retObjectCreateOperation = classType.Invoke("CreateOperation", userSuppliedState == null ? null : userSuppliedState.getJCOInstance());
-            JCObject objCreateOperation = (JCObject)retObjectCreateOperation;
-            return new AsyncOperation(objCreateOperation);
+            return new AsyncOperation(retObjectCreateOperation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateOperation != null ? retObjectCreateOperation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateOperation != null ? retObjectCreateOperation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +215,9 @@ public class AsyncOperationManager extends NetObject  {
         java.lang.Object retObjectSynchronizationContext = null;
         try {
             retObjectSynchronizationContext = classType.Get("SynchronizationContext");
-            JCObject val = (JCObject)retObjectSynchronizationContext;
-            return new SynchronizationContext(val);
+            return new SynchronizationContext(retObjectSynchronizationContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSynchronizationContext != null ? retObjectSynchronizationContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSynchronizationContext != null ? retObjectSynchronizationContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

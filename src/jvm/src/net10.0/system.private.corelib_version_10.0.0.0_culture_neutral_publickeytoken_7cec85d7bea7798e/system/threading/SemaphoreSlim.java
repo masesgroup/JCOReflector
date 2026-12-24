@@ -513,10 +513,9 @@ public class SemaphoreSlim extends NetObject implements AutoCloseable {
         java.lang.Object retObjectWaitAsync = null;
         try {
             retObjectWaitAsync = classInstance.Invoke("WaitAsync");
-            JCObject objWaitAsync = (JCObject)retObjectWaitAsync;
-            return new Task(objWaitAsync);
+            return new Task(retObjectWaitAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitAsync != null ? retObjectWaitAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitAsync != null ? retObjectWaitAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -546,10 +545,9 @@ public class SemaphoreSlim extends NetObject implements AutoCloseable {
         java.lang.Object retObjectWaitAsync = null;
         try {
             retObjectWaitAsync = classInstance.Invoke("WaitAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objWaitAsync = (JCObject)retObjectWaitAsync;
-            return new Task(objWaitAsync);
+            return new Task(retObjectWaitAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitAsync != null ? retObjectWaitAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitAsync != null ? retObjectWaitAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -582,10 +580,9 @@ public class SemaphoreSlim extends NetObject implements AutoCloseable {
         java.lang.Object retObjectWaitAsync = null;
         try {
             retObjectWaitAsync = classInstance.Invoke("WaitAsync", millisecondsTimeout, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objWaitAsync = (JCObject)retObjectWaitAsync;
-            return new Task_1(objWaitAsync);
+            return new Task_1(retObjectWaitAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitAsync != null ? retObjectWaitAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitAsync != null ? retObjectWaitAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -615,10 +612,9 @@ public class SemaphoreSlim extends NetObject implements AutoCloseable {
         java.lang.Object retObjectWaitAsync = null;
         try {
             retObjectWaitAsync = classInstance.Invoke("WaitAsync", millisecondsTimeout);
-            JCObject objWaitAsync = (JCObject)retObjectWaitAsync;
-            return new Task_1(objWaitAsync);
+            return new Task_1(retObjectWaitAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitAsync != null ? retObjectWaitAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitAsync != null ? retObjectWaitAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -651,10 +647,9 @@ public class SemaphoreSlim extends NetObject implements AutoCloseable {
         java.lang.Object retObjectWaitAsync = null;
         try {
             retObjectWaitAsync = classInstance.Invoke("WaitAsync", timeout == null ? null : timeout.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objWaitAsync = (JCObject)retObjectWaitAsync;
-            return new Task_1(objWaitAsync);
+            return new Task_1(retObjectWaitAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitAsync != null ? retObjectWaitAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitAsync != null ? retObjectWaitAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -686,10 +681,9 @@ public class SemaphoreSlim extends NetObject implements AutoCloseable {
         java.lang.Object retObjectWaitAsync = null;
         try {
             retObjectWaitAsync = classInstance.Invoke("WaitAsync", timeout == null ? null : timeout.getJCOInstance());
-            JCObject objWaitAsync = (JCObject)retObjectWaitAsync;
-            return new Task_1(objWaitAsync);
+            return new Task_1(retObjectWaitAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitAsync != null ? retObjectWaitAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitAsync != null ? retObjectWaitAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -860,10 +854,9 @@ public class SemaphoreSlim extends NetObject implements AutoCloseable {
         java.lang.Object retObjectAvailableWaitHandle = null;
         try {
             retObjectAvailableWaitHandle = classInstance.Get("AvailableWaitHandle");
-            JCObject val = (JCObject)retObjectAvailableWaitHandle;
-            return new WaitHandle(val);
+            return new WaitHandle(retObjectAvailableWaitHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAvailableWaitHandle != null ? retObjectAvailableWaitHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAvailableWaitHandle != null ? retObjectAvailableWaitHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

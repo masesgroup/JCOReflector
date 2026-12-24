@@ -195,10 +195,9 @@ public class ToolStripRenderer extends NetObject  {
         java.lang.Object retObjectCreateDisabledImage = null;
         try {
             retObjectCreateDisabledImage = classType.Invoke("CreateDisabledImage", normalImage == null ? null : normalImage.getJCOInstance());
-            JCObject objCreateDisabledImage = (JCObject)retObjectCreateDisabledImage;
-            return new Image(objCreateDisabledImage);
+            return new Image(retObjectCreateDisabledImage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDisabledImage != null ? retObjectCreateDisabledImage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDisabledImage != null ? retObjectCreateDisabledImage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

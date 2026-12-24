@@ -170,10 +170,9 @@ public class MemoryPool_1<T extends IJCOBridgeReflected> extends NetObject imple
         java.lang.Object retObjectRent = null;
         try {
             retObjectRent = classInstance.Invoke("Rent", minBufferSize);
-            JCObject objRent = (JCObject)retObjectRent;
-            return new IMemoryOwner_1Implementation(objRent);
+            return new IMemoryOwner_1Implementation(retObjectRent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRent != null ? retObjectRent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRent != null ? retObjectRent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -183,10 +183,9 @@ public class RSACertificateExtensions extends NetObject  {
         java.lang.Object retObjectGetRSAPrivateKey = null;
         try {
             retObjectGetRSAPrivateKey = classType.Invoke("GetRSAPrivateKey", certificate == null ? null : certificate.getJCOInstance());
-            JCObject objGetRSAPrivateKey = (JCObject)retObjectGetRSAPrivateKey;
-            return new RSA(objGetRSAPrivateKey);
+            return new RSA(retObjectGetRSAPrivateKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRSAPrivateKey != null ? retObjectGetRSAPrivateKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRSAPrivateKey != null ? retObjectGetRSAPrivateKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -219,10 +218,9 @@ public class RSACertificateExtensions extends NetObject  {
         java.lang.Object retObjectGetRSAPublicKey = null;
         try {
             retObjectGetRSAPublicKey = classType.Invoke("GetRSAPublicKey", certificate == null ? null : certificate.getJCOInstance());
-            JCObject objGetRSAPublicKey = (JCObject)retObjectGetRSAPublicKey;
-            return new RSA(objGetRSAPublicKey);
+            return new RSA(retObjectGetRSAPublicKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRSAPublicKey != null ? retObjectGetRSAPublicKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRSAPublicKey != null ? retObjectGetRSAPublicKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -253,10 +251,9 @@ public class RSACertificateExtensions extends NetObject  {
         java.lang.Object retObjectCopyWithPrivateKey = null;
         try {
             retObjectCopyWithPrivateKey = classType.Invoke("CopyWithPrivateKey", certificate == null ? null : certificate.getJCOInstance(), privateKey == null ? null : privateKey.getJCOInstance());
-            JCObject objCopyWithPrivateKey = (JCObject)retObjectCopyWithPrivateKey;
-            return new X509Certificate2(objCopyWithPrivateKey);
+            return new X509Certificate2(retObjectCopyWithPrivateKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCopyWithPrivateKey != null ? retObjectCopyWithPrivateKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCopyWithPrivateKey != null ? retObjectCopyWithPrivateKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

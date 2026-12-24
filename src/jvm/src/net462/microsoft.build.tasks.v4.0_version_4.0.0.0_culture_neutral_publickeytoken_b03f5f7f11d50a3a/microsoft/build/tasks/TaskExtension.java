@@ -173,10 +173,9 @@ public class TaskExtension extends microsoft.build.utilities.Task  {
         java.lang.Object retObjectLog = null;
         try {
             retObjectLog = classInstance.Get("Log");
-            JCObject val = (JCObject)retObjectLog;
-            return new TaskLoggingHelper(val);
+            return new TaskLoggingHelper(retObjectLog);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLog != null ? retObjectLog.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLog != null ? retObjectLog.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

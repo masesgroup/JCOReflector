@@ -186,10 +186,9 @@ public class IRuleExpressionImplementation extends NetObject implements IRuleExp
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new CodeExpression(objClone);
+            return new CodeExpression(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -210,10 +209,9 @@ public class IRuleExpressionImplementation extends NetObject implements IRuleExp
         java.lang.Object retObjectValidate = null;
         try {
             retObjectValidate = classInstance.Invoke("Validate", validation == null ? null : validation.getJCOInstance(), isWritten);
-            JCObject objValidate = (JCObject)retObjectValidate;
-            return new RuleExpressionInfo(objValidate);
+            return new RuleExpressionInfo(retObjectValidate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidate != null ? retObjectValidate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidate != null ? retObjectValidate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -233,10 +231,9 @@ public class IRuleExpressionImplementation extends NetObject implements IRuleExp
         java.lang.Object retObjectEvaluate = null;
         try {
             retObjectEvaluate = classInstance.Invoke("Evaluate", execution == null ? null : execution.getJCOInstance());
-            JCObject objEvaluate = (JCObject)retObjectEvaluate;
-            return new RuleExpressionResult(objEvaluate);
+            return new RuleExpressionResult(retObjectEvaluate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEvaluate != null ? retObjectEvaluate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEvaluate != null ? retObjectEvaluate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

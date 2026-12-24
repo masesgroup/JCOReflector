@@ -793,10 +793,9 @@ public class FileDialog extends system.windows.forms.CommonDialog  {
         java.lang.Object retObjectClientGuid = null;
         try {
             retObjectClientGuid = classInstance.Get("ClientGuid");
-            JCObject val = (JCObject)retObjectClientGuid;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectClientGuid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientGuid != null ? retObjectClientGuid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientGuid != null ? retObjectClientGuid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1069,10 +1068,9 @@ public class FileDialog extends system.windows.forms.CommonDialog  {
         java.lang.Object retObjectCustomPlaces = null;
         try {
             retObjectCustomPlaces = classInstance.Get("CustomPlaces");
-            JCObject val = (JCObject)retObjectCustomPlaces;
-            return new FileDialogCustomPlacesCollection(val);
+            return new FileDialogCustomPlacesCollection(retObjectCustomPlaces);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCustomPlaces != null ? retObjectCustomPlaces.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCustomPlaces != null ? retObjectCustomPlaces.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

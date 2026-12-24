@@ -183,10 +183,9 @@ public class ScrollBarRenderer extends NetObject  {
         java.lang.Object retObjectGetSizeBoxSize = null;
         try {
             retObjectGetSizeBoxSize = classType.Invoke("GetSizeBoxSize", g == null ? null : g.getJCOInstance(), state == null ? null : state.getJCOInstance());
-            JCObject objGetSizeBoxSize = (JCObject)retObjectGetSizeBoxSize;
-            return new Size(objGetSizeBoxSize);
+            return new Size(retObjectGetSizeBoxSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSizeBoxSize != null ? retObjectGetSizeBoxSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSizeBoxSize != null ? retObjectGetSizeBoxSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -215,10 +214,9 @@ public class ScrollBarRenderer extends NetObject  {
         java.lang.Object retObjectGetThumbGripSize = null;
         try {
             retObjectGetThumbGripSize = classType.Invoke("GetThumbGripSize", g == null ? null : g.getJCOInstance(), state == null ? null : state.getJCOInstance());
-            JCObject objGetThumbGripSize = (JCObject)retObjectGetThumbGripSize;
-            return new Size(objGetThumbGripSize);
+            return new Size(retObjectGetThumbGripSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetThumbGripSize != null ? retObjectGetThumbGripSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetThumbGripSize != null ? retObjectGetThumbGripSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

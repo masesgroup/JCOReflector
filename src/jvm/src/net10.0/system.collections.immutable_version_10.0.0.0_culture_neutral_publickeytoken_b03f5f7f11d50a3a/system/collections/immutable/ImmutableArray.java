@@ -413,10 +413,9 @@ public class ImmutableArray extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create");
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new ImmutableArray_1(objCreate);
+            return new ImmutableArray_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -448,10 +447,9 @@ public class ImmutableArray extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", items == null ? null : items.getJCOInstance(), start, length);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new ImmutableArray_1(objCreate);
+            return new ImmutableArray_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -475,10 +473,9 @@ public class ImmutableArray extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", item1 == null ? null : ((IJCOBridgeReflected)item1).getJCOInstance(), item2 == null ? null : ((IJCOBridgeReflected)item2).getJCOInstance(), item3 == null ? null : ((IJCOBridgeReflected)item3).getJCOInstance(), item4 == null ? null : ((IJCOBridgeReflected)item4).getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new ImmutableArray_1(objCreate);
+            return new ImmutableArray_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -501,10 +498,9 @@ public class ImmutableArray extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", item1 == null ? null : ((IJCOBridgeReflected)item1).getJCOInstance(), item2 == null ? null : ((IJCOBridgeReflected)item2).getJCOInstance(), item3 == null ? null : ((IJCOBridgeReflected)item3).getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new ImmutableArray_1(objCreate);
+            return new ImmutableArray_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -526,10 +522,9 @@ public class ImmutableArray extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", item1 == null ? null : ((IJCOBridgeReflected)item1).getJCOInstance(), item2 == null ? null : ((IJCOBridgeReflected)item2).getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new ImmutableArray_1(objCreate);
+            return new ImmutableArray_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -550,10 +545,9 @@ public class ImmutableArray extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new ImmutableArray_1(objCreate);
+            return new ImmutableArray_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -585,10 +579,9 @@ public class ImmutableArray extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", items == null ? null : toObjectFromArray(items), start, length);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new ImmutableArray_1(objCreate);
+            return new ImmutableArray_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -615,10 +608,9 @@ public class ImmutableArray extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", items == null ? null : toObjectFromArray(items));
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new ImmutableArray_1(objCreate);
+            return new ImmutableArray_1(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -650,10 +642,9 @@ public class ImmutableArray extends NetObject  {
         java.lang.Object retObjectCreateRange = null;
         try {
             retObjectCreateRange = classType.Invoke("CreateRange", items == null ? null : items.getJCOInstance());
-            JCObject objCreateRange = (JCObject)retObjectCreateRange;
-            return new ImmutableArray_1(objCreateRange);
+            return new ImmutableArray_1(retObjectCreateRange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -689,10 +680,9 @@ public class ImmutableArray extends NetObject  {
         java.lang.Object retObjectCreateRange = null;
         try {
             retObjectCreateRange = classType.Invoke("CreateRange", items == null ? null : items.getJCOInstance(), start, length, selector, arg == null ? null : ((IJCOBridgeReflected)arg).getJCOInstance());
-            JCObject objCreateRange = (JCObject)retObjectCreateRange;
-            return new ImmutableArray_1(objCreateRange);
+            return new ImmutableArray_1(retObjectCreateRange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -726,10 +716,9 @@ public class ImmutableArray extends NetObject  {
         java.lang.Object retObjectCreateRange = null;
         try {
             retObjectCreateRange = classType.Invoke("CreateRange", items == null ? null : items.getJCOInstance(), selector, arg == null ? null : ((IJCOBridgeReflected)arg).getJCOInstance());
-            JCObject objCreateRange = (JCObject)retObjectCreateRange;
-            return new ImmutableArray_1(objCreateRange);
+            return new ImmutableArray_1(retObjectCreateRange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -763,10 +752,9 @@ public class ImmutableArray extends NetObject  {
         java.lang.Object retObjectCreateRange = null;
         try {
             retObjectCreateRange = classType.Invoke("CreateRange", items == null ? null : items.getJCOInstance(), start, length, selector);
-            JCObject objCreateRange = (JCObject)retObjectCreateRange;
-            return new ImmutableArray_1(objCreateRange);
+            return new ImmutableArray_1(retObjectCreateRange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -798,10 +786,9 @@ public class ImmutableArray extends NetObject  {
         java.lang.Object retObjectCreateRange = null;
         try {
             retObjectCreateRange = classType.Invoke("CreateRange", items == null ? null : items.getJCOInstance(), selector);
-            JCObject objCreateRange = (JCObject)retObjectCreateRange;
-            return new ImmutableArray_1(objCreateRange);
+            return new ImmutableArray_1(retObjectCreateRange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -831,10 +818,9 @@ public class ImmutableArray extends NetObject  {
         java.lang.Object retObjectToImmutableArray = null;
         try {
             retObjectToImmutableArray = classType.Invoke("ToImmutableArray", items == null ? null : items.getJCOInstance());
-            JCObject objToImmutableArray = (JCObject)retObjectToImmutableArray;
-            return new ImmutableArray_1(objToImmutableArray);
+            return new ImmutableArray_1(retObjectToImmutableArray);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToImmutableArray != null ? retObjectToImmutableArray.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToImmutableArray != null ? retObjectToImmutableArray.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

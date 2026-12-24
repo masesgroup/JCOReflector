@@ -196,10 +196,9 @@ public class OutputCacheUtility extends NetObject  {
         java.lang.Object retObjectGetContentBuffers = null;
         try {
             retObjectGetContentBuffers = classType.Invoke("GetContentBuffers", response == null ? null : response.getJCOInstance());
-            JCObject objGetContentBuffers = (JCObject)retObjectGetContentBuffers;
-            return new NetArrayList(objGetContentBuffers);
+            return new NetArrayList(retObjectGetContentBuffers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetContentBuffers != null ? retObjectGetContentBuffers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetContentBuffers != null ? retObjectGetContentBuffers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -220,10 +219,9 @@ public class OutputCacheUtility extends NetObject  {
         java.lang.Object retObjectGetValidationCallbacks = null;
         try {
             retObjectGetValidationCallbacks = classType.Invoke("GetValidationCallbacks", response == null ? null : response.getJCOInstance());
-            JCObject objGetValidationCallbacks = (JCObject)retObjectGetValidationCallbacks;
-            return new IEnumerable_1Implementation(objGetValidationCallbacks);
+            return new IEnumerable_1Implementation(retObjectGetValidationCallbacks);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValidationCallbacks != null ? retObjectGetValidationCallbacks.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValidationCallbacks != null ? retObjectGetValidationCallbacks.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -296,10 +294,9 @@ public class OutputCacheUtility extends NetObject  {
         java.lang.Object retObjectCreateCacheDependency = null;
         try {
             retObjectCreateCacheDependency = classType.Invoke("CreateCacheDependency", response == null ? null : response.getJCOInstance());
-            JCObject objCreateCacheDependency = (JCObject)retObjectCreateCacheDependency;
-            return new CacheDependency(objCreateCacheDependency);
+            return new CacheDependency(retObjectCreateCacheDependency);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateCacheDependency != null ? retObjectCreateCacheDependency.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateCacheDependency != null ? retObjectCreateCacheDependency.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

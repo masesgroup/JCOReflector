@@ -311,10 +311,9 @@ public class ServiceMetadataBehavior extends NetObject  {
         java.lang.Object retObjectHttpGetBinding = null;
         try {
             retObjectHttpGetBinding = classInstance.Get("HttpGetBinding");
-            JCObject val = (JCObject)retObjectHttpGetBinding;
-            return new system.servicemodel.channels.Binding(val);
+            return new system.servicemodel.channels.Binding(retObjectHttpGetBinding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHttpGetBinding != null ? retObjectHttpGetBinding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHttpGetBinding != null ? retObjectHttpGetBinding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -366,10 +365,9 @@ public class ServiceMetadataBehavior extends NetObject  {
         java.lang.Object retObjectHttpsGetBinding = null;
         try {
             retObjectHttpsGetBinding = classInstance.Get("HttpsGetBinding");
-            JCObject val = (JCObject)retObjectHttpsGetBinding;
-            return new system.servicemodel.channels.Binding(val);
+            return new system.servicemodel.channels.Binding(retObjectHttpsGetBinding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHttpsGetBinding != null ? retObjectHttpsGetBinding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHttpsGetBinding != null ? retObjectHttpsGetBinding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -428,10 +426,9 @@ public class ServiceMetadataBehavior extends NetObject  {
         java.lang.Object retObjectMetadataExporter = null;
         try {
             retObjectMetadataExporter = classInstance.Get("MetadataExporter");
-            JCObject val = (JCObject)retObjectMetadataExporter;
-            return new MetadataExporter(val);
+            return new MetadataExporter(retObjectMetadataExporter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMetadataExporter != null ? retObjectMetadataExporter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMetadataExporter != null ? retObjectMetadataExporter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -467,10 +464,9 @@ public class ServiceMetadataBehavior extends NetObject  {
         java.lang.Object retObjectExternalMetadataLocation = null;
         try {
             retObjectExternalMetadataLocation = classInstance.Get("ExternalMetadataLocation");
-            JCObject val = (JCObject)retObjectExternalMetadataLocation;
-            return new Uri(val);
+            return new Uri(retObjectExternalMetadataLocation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExternalMetadataLocation != null ? retObjectExternalMetadataLocation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExternalMetadataLocation != null ? retObjectExternalMetadataLocation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -519,10 +515,9 @@ public class ServiceMetadataBehavior extends NetObject  {
         java.lang.Object retObjectHttpGetUrl = null;
         try {
             retObjectHttpGetUrl = classInstance.Get("HttpGetUrl");
-            JCObject val = (JCObject)retObjectHttpGetUrl;
-            return new Uri(val);
+            return new Uri(retObjectHttpGetUrl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHttpGetUrl != null ? retObjectHttpGetUrl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHttpGetUrl != null ? retObjectHttpGetUrl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -571,10 +566,9 @@ public class ServiceMetadataBehavior extends NetObject  {
         java.lang.Object retObjectHttpsGetUrl = null;
         try {
             retObjectHttpsGetUrl = classInstance.Get("HttpsGetUrl");
-            JCObject val = (JCObject)retObjectHttpsGetUrl;
-            return new Uri(val);
+            return new Uri(retObjectHttpsGetUrl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHttpsGetUrl != null ? retObjectHttpsGetUrl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHttpsGetUrl != null ? retObjectHttpsGetUrl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

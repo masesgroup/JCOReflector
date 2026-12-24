@@ -210,10 +210,9 @@ public class WorkflowTrackingRecord extends system.workflow.runtime.tracking.Tra
         java.lang.Object retObjectTrackingWorkflowEvent = null;
         try {
             retObjectTrackingWorkflowEvent = classInstance.Get("TrackingWorkflowEvent");
-            JCObject val = (JCObject)retObjectTrackingWorkflowEvent;
-            return new TrackingWorkflowEvent(val);
+            return new TrackingWorkflowEvent(retObjectTrackingWorkflowEvent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrackingWorkflowEvent != null ? retObjectTrackingWorkflowEvent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrackingWorkflowEvent != null ? retObjectTrackingWorkflowEvent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

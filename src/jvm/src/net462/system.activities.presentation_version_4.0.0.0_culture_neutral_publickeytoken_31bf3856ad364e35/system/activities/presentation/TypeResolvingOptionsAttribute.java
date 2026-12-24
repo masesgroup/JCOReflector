@@ -204,10 +204,9 @@ public class TypeResolvingOptionsAttribute extends system.Attribute  {
         java.lang.Object retObjectTypeResolvingOptions = null;
         try {
             retObjectTypeResolvingOptions = classInstance.Get("TypeResolvingOptions");
-            JCObject val = (JCObject)retObjectTypeResolvingOptions;
-            return new TypeResolvingOptions(val);
+            return new TypeResolvingOptions(retObjectTypeResolvingOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTypeResolvingOptions != null ? retObjectTypeResolvingOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTypeResolvingOptions != null ? retObjectTypeResolvingOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

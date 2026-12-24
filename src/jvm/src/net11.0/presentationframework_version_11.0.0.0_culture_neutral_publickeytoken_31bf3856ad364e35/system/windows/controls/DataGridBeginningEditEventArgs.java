@@ -234,10 +234,9 @@ public class DataGridBeginningEditEventArgs extends system.EventArgs  {
         java.lang.Object retObjectColumn = null;
         try {
             retObjectColumn = classInstance.Get("Column");
-            JCObject val = (JCObject)retObjectColumn;
-            return new DataGridColumn(val);
+            return new DataGridColumn(retObjectColumn);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColumn != null ? retObjectColumn.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColumn != null ? retObjectColumn.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -256,10 +255,9 @@ public class DataGridBeginningEditEventArgs extends system.EventArgs  {
         java.lang.Object retObjectRow = null;
         try {
             retObjectRow = classInstance.Get("Row");
-            JCObject val = (JCObject)retObjectRow;
-            return new DataGridRow(val);
+            return new DataGridRow(retObjectRow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRow != null ? retObjectRow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRow != null ? retObjectRow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -278,10 +276,9 @@ public class DataGridBeginningEditEventArgs extends system.EventArgs  {
         java.lang.Object retObjectEditingEventArgs = null;
         try {
             retObjectEditingEventArgs = classInstance.Get("EditingEventArgs");
-            JCObject val = (JCObject)retObjectEditingEventArgs;
-            return new RoutedEventArgs(val);
+            return new RoutedEventArgs(retObjectEditingEventArgs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEditingEventArgs != null ? retObjectEditingEventArgs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEditingEventArgs != null ? retObjectEditingEventArgs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

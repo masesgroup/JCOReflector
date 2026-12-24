@@ -316,10 +316,9 @@ public class MulticastIPAddressInformation extends system.net.networkinformation
         java.lang.Object retObjectDuplicateAddressDetectionState = null;
         try {
             retObjectDuplicateAddressDetectionState = classInstance.Get("DuplicateAddressDetectionState");
-            JCObject val = (JCObject)retObjectDuplicateAddressDetectionState;
-            return new DuplicateAddressDetectionState(val);
+            return new DuplicateAddressDetectionState(retObjectDuplicateAddressDetectionState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDuplicateAddressDetectionState != null ? retObjectDuplicateAddressDetectionState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDuplicateAddressDetectionState != null ? retObjectDuplicateAddressDetectionState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -338,10 +337,9 @@ public class MulticastIPAddressInformation extends system.net.networkinformation
         java.lang.Object retObjectPrefixOrigin = null;
         try {
             retObjectPrefixOrigin = classInstance.Get("PrefixOrigin");
-            JCObject val = (JCObject)retObjectPrefixOrigin;
-            return new PrefixOrigin(val);
+            return new PrefixOrigin(retObjectPrefixOrigin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrefixOrigin != null ? retObjectPrefixOrigin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrefixOrigin != null ? retObjectPrefixOrigin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -360,10 +358,9 @@ public class MulticastIPAddressInformation extends system.net.networkinformation
         java.lang.Object retObjectSuffixOrigin = null;
         try {
             retObjectSuffixOrigin = classInstance.Get("SuffixOrigin");
-            JCObject val = (JCObject)retObjectSuffixOrigin;
-            return new SuffixOrigin(val);
+            return new SuffixOrigin(retObjectSuffixOrigin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSuffixOrigin != null ? retObjectSuffixOrigin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSuffixOrigin != null ? retObjectSuffixOrigin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

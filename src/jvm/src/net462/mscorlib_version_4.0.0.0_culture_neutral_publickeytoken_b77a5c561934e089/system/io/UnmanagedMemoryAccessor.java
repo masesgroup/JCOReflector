@@ -41,7 +41,6 @@ import java.util.ArrayList;
 import system.runtime.interopservices.SafeBuffer;
 import system.io.FileAccess;
 import system.SByte;
-import system.Single;
 import system.Decimal;
 import system.UInt16;
 import system.UInt32;
@@ -607,10 +606,9 @@ public class UnmanagedMemoryAccessor extends NetObject implements AutoCloseable 
         java.lang.Object retObjectReadSByte = null;
         try {
             retObjectReadSByte = classInstance.Invoke("ReadSByte", position);
-            JCObject objReadSByte = (JCObject)retObjectReadSByte;
-            return new SByte(objReadSByte);
+            return new SByte(retObjectReadSByte);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadSByte != null ? retObjectReadSByte.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadSByte != null ? retObjectReadSByte.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -629,16 +627,41 @@ public class UnmanagedMemoryAccessor extends NetObject implements AutoCloseable 
      * @throws system.InvalidOperationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.IO.UnmanagedMemoryAccessor.ReadSingle" target="_top">.NET documentation</a>
      */
-    public Single ReadSingle(long position) throws Throwable, system.ObjectDisposedException, system.NotSupportedException, system.ArgumentOutOfRangeException, system.ArgumentException, system.InvalidOperationException {
+    public float ReadSingle(long position) throws Throwable, system.ObjectDisposedException, system.NotSupportedException, system.ArgumentOutOfRangeException, system.ArgumentException, system.InvalidOperationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectReadSingle = null;
         try {
             retObjectReadSingle = classInstance.Invoke("ReadSingle", position);
-            JCObject objReadSingle = (JCObject)retObjectReadSingle;
-            return new Single(objReadSingle);
+            return (float)retObjectReadSingle;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadSingle != null ? retObjectReadSingle.getClass() : "null"), cce);
+            boolean reportReadSingleError = true;
+            java.lang.String retObjectReadSingle_ToString = retObjectReadSingle == null ? "null" : retObjectReadSingle.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectReadSingle != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectReadSingleClass = retObjectReadSingle.getClass();
+                    // java.lang.reflect.Method retObjectReadSingleMethod = retObjectReadSingleClass.getMethod("floatValue");
+                    // return (float)retObjectReadSingleMethod.invoke(retObjectReadSingle);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectReadSingleNumber = java.text.NumberFormat.getInstance().parse(retObjectReadSingle_ToString);
+                    return retObjectReadSingleNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportReadSingleError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectReadSingle != null ? retObjectReadSingle.getClass() : "null", retObjectReadSingle_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportReadSingleError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -664,10 +687,9 @@ public class UnmanagedMemoryAccessor extends NetObject implements AutoCloseable 
         java.lang.Object retObjectReadDecimal = null;
         try {
             retObjectReadDecimal = classInstance.Invoke("ReadDecimal", position);
-            JCObject objReadDecimal = (JCObject)retObjectReadDecimal;
-            return new Decimal(objReadDecimal);
+            return new Decimal(retObjectReadDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadDecimal != null ? retObjectReadDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadDecimal != null ? retObjectReadDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -692,10 +714,9 @@ public class UnmanagedMemoryAccessor extends NetObject implements AutoCloseable 
         java.lang.Object retObjectReadUInt16 = null;
         try {
             retObjectReadUInt16 = classInstance.Invoke("ReadUInt16", position);
-            JCObject objReadUInt16 = (JCObject)retObjectReadUInt16;
-            return new UInt16(objReadUInt16);
+            return new UInt16(retObjectReadUInt16);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadUInt16 != null ? retObjectReadUInt16.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadUInt16 != null ? retObjectReadUInt16.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -720,10 +741,9 @@ public class UnmanagedMemoryAccessor extends NetObject implements AutoCloseable 
         java.lang.Object retObjectReadUInt32 = null;
         try {
             retObjectReadUInt32 = classInstance.Invoke("ReadUInt32", position);
-            JCObject objReadUInt32 = (JCObject)retObjectReadUInt32;
-            return new UInt32(objReadUInt32);
+            return new UInt32(retObjectReadUInt32);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadUInt32 != null ? retObjectReadUInt32.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadUInt32 != null ? retObjectReadUInt32.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -748,10 +768,9 @@ public class UnmanagedMemoryAccessor extends NetObject implements AutoCloseable 
         java.lang.Object retObjectReadUInt64 = null;
         try {
             retObjectReadUInt64 = classInstance.Invoke("ReadUInt64", position);
-            JCObject objReadUInt64 = (JCObject)retObjectReadUInt64;
-            return new UInt64(objReadUInt64);
+            return new UInt64(retObjectReadUInt64);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadUInt64 != null ? retObjectReadUInt64.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadUInt64 != null ? retObjectReadUInt64.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1041,7 +1060,7 @@ public class UnmanagedMemoryAccessor extends NetObject implements AutoCloseable 
      * Invokes the .NET member Write.
      *
      * @param position the argument of type {@code long}
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ObjectDisposedException if the .NET member raises it
      * @throws system.NotSupportedException if the .NET member raises it
@@ -1056,11 +1075,11 @@ public class UnmanagedMemoryAccessor extends NetObject implements AutoCloseable 
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.IO.UnmanagedMemoryAccessor.Write" target="_top">.NET documentation</a>
      */
-    public void Write(long position, Single value) throws Throwable, system.ObjectDisposedException, system.NotSupportedException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.globalization.CultureNotFoundException, system.OutOfMemoryException, system.FormatException {
+    public void Write(long position, float value) throws Throwable, system.ObjectDisposedException, system.NotSupportedException, system.ArgumentOutOfRangeException, system.ArgumentNullException, system.ArgumentException, system.InvalidOperationException, system.MissingMethodException, system.reflection.TargetInvocationException, system.globalization.CultureNotFoundException, system.OutOfMemoryException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("Write", position, value == null ? null : value.getJCOInstance());
+            classInstance.Invoke("Write", position, value);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

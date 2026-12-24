@@ -214,10 +214,9 @@ public class SmtpSection extends system.configuration.ConfigurationSection  {
         java.lang.Object retObjectNetwork = null;
         try {
             retObjectNetwork = classInstance.Get("Network");
-            JCObject val = (JCObject)retObjectNetwork;
-            return new SmtpNetworkElement(val);
+            return new SmtpNetworkElement(retObjectNetwork);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNetwork != null ? retObjectNetwork.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNetwork != null ? retObjectNetwork.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -249,10 +248,9 @@ public class SmtpSection extends system.configuration.ConfigurationSection  {
         java.lang.Object retObjectSpecifiedPickupDirectory = null;
         try {
             retObjectSpecifiedPickupDirectory = classInstance.Get("SpecifiedPickupDirectory");
-            JCObject val = (JCObject)retObjectSpecifiedPickupDirectory;
-            return new SmtpSpecifiedPickupDirectoryElement(val);
+            return new SmtpSpecifiedPickupDirectoryElement(retObjectSpecifiedPickupDirectory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSpecifiedPickupDirectory != null ? retObjectSpecifiedPickupDirectory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSpecifiedPickupDirectory != null ? retObjectSpecifiedPickupDirectory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -284,10 +282,9 @@ public class SmtpSection extends system.configuration.ConfigurationSection  {
         java.lang.Object retObjectDeliveryFormat = null;
         try {
             retObjectDeliveryFormat = classInstance.Get("DeliveryFormat");
-            JCObject val = (JCObject)retObjectDeliveryFormat;
-            return new SmtpDeliveryFormat(val);
+            return new SmtpDeliveryFormat(retObjectDeliveryFormat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeliveryFormat != null ? retObjectDeliveryFormat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeliveryFormat != null ? retObjectDeliveryFormat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -348,10 +345,9 @@ public class SmtpSection extends system.configuration.ConfigurationSection  {
         java.lang.Object retObjectDeliveryMethod = null;
         try {
             retObjectDeliveryMethod = classInstance.Get("DeliveryMethod");
-            JCObject val = (JCObject)retObjectDeliveryMethod;
-            return new SmtpDeliveryMethod(val);
+            return new SmtpDeliveryMethod(retObjectDeliveryMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeliveryMethod != null ? retObjectDeliveryMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeliveryMethod != null ? retObjectDeliveryMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

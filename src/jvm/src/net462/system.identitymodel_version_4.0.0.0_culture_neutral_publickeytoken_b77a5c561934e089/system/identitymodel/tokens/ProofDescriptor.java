@@ -190,10 +190,9 @@ public class ProofDescriptor extends NetObject  {
         java.lang.Object retObjectKeyIdentifier = null;
         try {
             retObjectKeyIdentifier = classInstance.Get("KeyIdentifier");
-            JCObject val = (JCObject)retObjectKeyIdentifier;
-            return new SecurityKeyIdentifier(val);
+            return new SecurityKeyIdentifier(retObjectKeyIdentifier);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyIdentifier != null ? retObjectKeyIdentifier.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyIdentifier != null ? retObjectKeyIdentifier.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

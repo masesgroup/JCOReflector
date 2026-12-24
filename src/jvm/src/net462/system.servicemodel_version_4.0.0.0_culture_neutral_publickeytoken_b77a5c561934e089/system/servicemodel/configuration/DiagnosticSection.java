@@ -283,10 +283,9 @@ public class DiagnosticSection extends system.configuration.ConfigurationSection
         java.lang.Object retObjectEndToEndTracing = null;
         try {
             retObjectEndToEndTracing = classInstance.Get("EndToEndTracing");
-            JCObject val = (JCObject)retObjectEndToEndTracing;
-            return new EndToEndTracingElement(val);
+            return new EndToEndTracingElement(retObjectEndToEndTracing);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndToEndTracing != null ? retObjectEndToEndTracing.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndToEndTracing != null ? retObjectEndToEndTracing.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -322,10 +321,9 @@ public class DiagnosticSection extends system.configuration.ConfigurationSection
         java.lang.Object retObjectMessageLogging = null;
         try {
             retObjectMessageLogging = classInstance.Get("MessageLogging");
-            JCObject val = (JCObject)retObjectMessageLogging;
-            return new MessageLoggingElement(val);
+            return new MessageLoggingElement(retObjectMessageLogging);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMessageLogging != null ? retObjectMessageLogging.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMessageLogging != null ? retObjectMessageLogging.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -361,10 +359,9 @@ public class DiagnosticSection extends system.configuration.ConfigurationSection
         java.lang.Object retObjectPerformanceCounters = null;
         try {
             retObjectPerformanceCounters = classInstance.Get("PerformanceCounters");
-            JCObject val = (JCObject)retObjectPerformanceCounters;
-            return new PerformanceCounterScope(val);
+            return new PerformanceCounterScope(retObjectPerformanceCounters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPerformanceCounters != null ? retObjectPerformanceCounters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPerformanceCounters != null ? retObjectPerformanceCounters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

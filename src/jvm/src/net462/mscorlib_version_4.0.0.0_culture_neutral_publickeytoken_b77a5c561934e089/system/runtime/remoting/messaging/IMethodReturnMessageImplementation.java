@@ -165,10 +165,9 @@ public class IMethodReturnMessageImplementation extends NetObject implements IMe
         java.lang.Object retObjectGetArg = null;
         try {
             retObjectGetArg = classInstance.Invoke("GetArg", argNum);
-            JCObject objGetArg = (JCObject)retObjectGetArg;
-            return new NetObject(objGetArg);
+            return new NetObject(retObjectGetArg);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetArg != null ? retObjectGetArg.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetArg != null ? retObjectGetArg.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -188,10 +187,9 @@ public class IMethodReturnMessageImplementation extends NetObject implements IMe
         java.lang.Object retObjectGetOutArg = null;
         try {
             retObjectGetOutArg = classInstance.Invoke("GetOutArg", argNum);
-            JCObject objGetOutArg = (JCObject)retObjectGetOutArg;
-            return new NetObject(objGetOutArg);
+            return new NetObject(retObjectGetOutArg);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetOutArg != null ? retObjectGetOutArg.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetOutArg != null ? retObjectGetOutArg.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -373,10 +371,9 @@ public class IMethodReturnMessageImplementation extends NetObject implements IMe
         java.lang.Object retObjectProperties = null;
         try {
             retObjectProperties = classInstance.Get("Properties");
-            JCObject val = (JCObject)retObjectProperties;
-            return new IDictionaryImplementation(val);
+            return new IDictionaryImplementation(retObjectProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -395,10 +392,9 @@ public class IMethodReturnMessageImplementation extends NetObject implements IMe
         java.lang.Object retObjectException = null;
         try {
             retObjectException = classInstance.Get("Exception");
-            JCObject val = (JCObject)retObjectException;
-            return new NetException(val);
+            return new NetException(retObjectException);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectException != null ? retObjectException.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectException != null ? retObjectException.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -417,10 +413,9 @@ public class IMethodReturnMessageImplementation extends NetObject implements IMe
         java.lang.Object retObjectMethodSignature = null;
         try {
             retObjectMethodSignature = classInstance.Get("MethodSignature");
-            JCObject val = (JCObject)retObjectMethodSignature;
-            return new NetObject(val);
+            return new NetObject(retObjectMethodSignature);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMethodSignature != null ? retObjectMethodSignature.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMethodSignature != null ? retObjectMethodSignature.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -439,10 +434,9 @@ public class IMethodReturnMessageImplementation extends NetObject implements IMe
         java.lang.Object retObjectReturnValue = null;
         try {
             retObjectReturnValue = classInstance.Get("ReturnValue");
-            JCObject val = (JCObject)retObjectReturnValue;
-            return new NetObject(val);
+            return new NetObject(retObjectReturnValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReturnValue != null ? retObjectReturnValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReturnValue != null ? retObjectReturnValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -517,10 +511,9 @@ public class IMethodReturnMessageImplementation extends NetObject implements IMe
         java.lang.Object retObjectMethodBase = null;
         try {
             retObjectMethodBase = classInstance.Get("MethodBase");
-            JCObject val = (JCObject)retObjectMethodBase;
-            return new MethodBase(val);
+            return new MethodBase(retObjectMethodBase);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMethodBase != null ? retObjectMethodBase.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMethodBase != null ? retObjectMethodBase.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -539,10 +532,9 @@ public class IMethodReturnMessageImplementation extends NetObject implements IMe
         java.lang.Object retObjectLogicalCallContext = null;
         try {
             retObjectLogicalCallContext = classInstance.Get("LogicalCallContext");
-            JCObject val = (JCObject)retObjectLogicalCallContext;
-            return new LogicalCallContext(val);
+            return new LogicalCallContext(retObjectLogicalCallContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLogicalCallContext != null ? retObjectLogicalCallContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLogicalCallContext != null ? retObjectLogicalCallContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

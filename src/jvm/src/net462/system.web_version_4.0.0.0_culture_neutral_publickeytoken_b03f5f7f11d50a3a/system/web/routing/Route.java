@@ -315,10 +315,9 @@ public class Route extends system.web.routing.RouteBase  {
         java.lang.Object retObjectGetRouteData = null;
         try {
             retObjectGetRouteData = classInstance.Invoke("GetRouteData", httpContext == null ? null : httpContext.getJCOInstance());
-            JCObject objGetRouteData = (JCObject)retObjectGetRouteData;
-            return new RouteData(objGetRouteData);
+            return new RouteData(retObjectGetRouteData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRouteData != null ? retObjectGetRouteData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRouteData != null ? retObjectGetRouteData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -351,10 +350,9 @@ public class Route extends system.web.routing.RouteBase  {
         java.lang.Object retObjectGetVirtualPath = null;
         try {
             retObjectGetVirtualPath = classInstance.Invoke("GetVirtualPath", requestContext == null ? null : requestContext.getJCOInstance(), values == null ? null : values.getJCOInstance());
-            JCObject objGetVirtualPath = (JCObject)retObjectGetVirtualPath;
-            return new VirtualPathData(objGetVirtualPath);
+            return new VirtualPathData(retObjectGetVirtualPath);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetVirtualPath != null ? retObjectGetVirtualPath.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetVirtualPath != null ? retObjectGetVirtualPath.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -426,10 +424,9 @@ public class Route extends system.web.routing.RouteBase  {
         java.lang.Object retObjectRouteHandler = null;
         try {
             retObjectRouteHandler = classInstance.Get("RouteHandler");
-            JCObject val = (JCObject)retObjectRouteHandler;
-            return new IRouteHandlerImplementation(val);
+            return new IRouteHandlerImplementation(retObjectRouteHandler);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRouteHandler != null ? retObjectRouteHandler.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRouteHandler != null ? retObjectRouteHandler.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -465,10 +462,9 @@ public class Route extends system.web.routing.RouteBase  {
         java.lang.Object retObjectConstraints = null;
         try {
             retObjectConstraints = classInstance.Get("Constraints");
-            JCObject val = (JCObject)retObjectConstraints;
-            return new RouteValueDictionary(val);
+            return new RouteValueDictionary(retObjectConstraints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConstraints != null ? retObjectConstraints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConstraints != null ? retObjectConstraints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -504,10 +500,9 @@ public class Route extends system.web.routing.RouteBase  {
         java.lang.Object retObjectDataTokens = null;
         try {
             retObjectDataTokens = classInstance.Get("DataTokens");
-            JCObject val = (JCObject)retObjectDataTokens;
-            return new RouteValueDictionary(val);
+            return new RouteValueDictionary(retObjectDataTokens);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataTokens != null ? retObjectDataTokens.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataTokens != null ? retObjectDataTokens.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -543,10 +538,9 @@ public class Route extends system.web.routing.RouteBase  {
         java.lang.Object retObjectDefaults = null;
         try {
             retObjectDefaults = classInstance.Get("Defaults");
-            JCObject val = (JCObject)retObjectDefaults;
-            return new RouteValueDictionary(val);
+            return new RouteValueDictionary(retObjectDefaults);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaults != null ? retObjectDefaults.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaults != null ? retObjectDefaults.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

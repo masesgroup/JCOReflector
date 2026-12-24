@@ -359,10 +359,9 @@ public class DynamicActivity extends system.activities.Activity  {
         java.lang.Object retObjectConstraints = null;
         try {
             retObjectConstraints = classInstance.Get("Constraints");
-            JCObject val = (JCObject)retObjectConstraints;
-            return new Collection_1(val);
+            return new Collection_1(retObjectConstraints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConstraints != null ? retObjectConstraints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConstraints != null ? retObjectConstraints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -381,10 +380,9 @@ public class DynamicActivity extends system.activities.Activity  {
         java.lang.Object retObjectAttributes = null;
         try {
             retObjectAttributes = classInstance.Get("Attributes");
-            JCObject val = (JCObject)retObjectAttributes;
-            return new Collection_1(val);
+            return new Collection_1(retObjectAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -403,10 +401,9 @@ public class DynamicActivity extends system.activities.Activity  {
         java.lang.Object retObjectProperties = null;
         try {
             retObjectProperties = classInstance.Get("Properties");
-            JCObject val = (JCObject)retObjectProperties;
-            return new KeyedCollection_2(val);
+            return new KeyedCollection_2(retObjectProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -501,10 +498,9 @@ public class DynamicActivity extends system.activities.Activity  {
         java.lang.Object retObjectImplementationVersion = null;
         try {
             retObjectImplementationVersion = classInstance.Get("ImplementationVersion");
-            JCObject val = (JCObject)retObjectImplementationVersion;
-            return new Version(val);
+            return new Version(retObjectImplementationVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImplementationVersion != null ? retObjectImplementationVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImplementationVersion != null ? retObjectImplementationVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

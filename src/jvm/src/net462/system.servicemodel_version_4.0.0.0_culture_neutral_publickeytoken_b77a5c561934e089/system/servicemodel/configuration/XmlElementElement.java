@@ -277,10 +277,9 @@ public class XmlElementElement extends system.configuration.ConfigurationElement
         java.lang.Object retObjectXmlElement = null;
         try {
             retObjectXmlElement = classInstance.Get("XmlElement");
-            JCObject val = (JCObject)retObjectXmlElement;
-            return new XmlElement(val);
+            return new XmlElement(retObjectXmlElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXmlElement != null ? retObjectXmlElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXmlElement != null ? retObjectXmlElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

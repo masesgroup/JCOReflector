@@ -202,10 +202,9 @@ public class MetadataResolver extends NetObject  {
         java.lang.Object retObjectBeginResolve = null;
         try {
             retObjectBeginResolve = classType.Invoke("BeginResolve", contracts == null ? null : contracts.getJCOInstance(), address == null ? null : address.getJCOInstance(), callback, asyncState == null ? null : asyncState.getJCOInstance());
-            JCObject objBeginResolve = (JCObject)retObjectBeginResolve;
-            return new IAsyncResultImplementation(objBeginResolve);
+            return new IAsyncResultImplementation(retObjectBeginResolve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginResolve != null ? retObjectBeginResolve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginResolve != null ? retObjectBeginResolve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -248,10 +247,9 @@ public class MetadataResolver extends NetObject  {
         java.lang.Object retObjectBeginResolve = null;
         try {
             retObjectBeginResolve = classType.Invoke("BeginResolve", contracts == null ? null : contracts.getJCOInstance(), address == null ? null : address.getJCOInstance(), client == null ? null : client.getJCOInstance(), callback, asyncState == null ? null : asyncState.getJCOInstance());
-            JCObject objBeginResolve = (JCObject)retObjectBeginResolve;
-            return new IAsyncResultImplementation(objBeginResolve);
+            return new IAsyncResultImplementation(retObjectBeginResolve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginResolve != null ? retObjectBeginResolve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginResolve != null ? retObjectBeginResolve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -293,10 +291,9 @@ public class MetadataResolver extends NetObject  {
         java.lang.Object retObjectBeginResolve = null;
         try {
             retObjectBeginResolve = classType.Invoke("BeginResolve", contracts == null ? null : contracts.getJCOInstance(), address == null ? null : address.getJCOInstance(), mode == null ? null : mode.getJCOInstance(), callback, asyncState == null ? null : asyncState.getJCOInstance());
-            JCObject objBeginResolve = (JCObject)retObjectBeginResolve;
-            return new IAsyncResultImplementation(objBeginResolve);
+            return new IAsyncResultImplementation(retObjectBeginResolve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginResolve != null ? retObjectBeginResolve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginResolve != null ? retObjectBeginResolve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -340,10 +337,9 @@ public class MetadataResolver extends NetObject  {
         java.lang.Object retObjectBeginResolve = null;
         try {
             retObjectBeginResolve = classType.Invoke("BeginResolve", contracts == null ? null : contracts.getJCOInstance(), address == null ? null : address.getJCOInstance(), mode == null ? null : mode.getJCOInstance(), client == null ? null : client.getJCOInstance(), callback, asyncState == null ? null : asyncState.getJCOInstance());
-            JCObject objBeginResolve = (JCObject)retObjectBeginResolve;
-            return new IAsyncResultImplementation(objBeginResolve);
+            return new IAsyncResultImplementation(retObjectBeginResolve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginResolve != null ? retObjectBeginResolve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginResolve != null ? retObjectBeginResolve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -380,10 +376,9 @@ public class MetadataResolver extends NetObject  {
         java.lang.Object retObjectBeginResolve = null;
         try {
             retObjectBeginResolve = classType.Invoke("BeginResolve", contract == null ? null : contract.getJCOInstance(), address == null ? null : address.getJCOInstance(), callback, asyncState == null ? null : asyncState.getJCOInstance());
-            JCObject objBeginResolve = (JCObject)retObjectBeginResolve;
-            return new IAsyncResultImplementation(objBeginResolve);
+            return new IAsyncResultImplementation(retObjectBeginResolve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginResolve != null ? retObjectBeginResolve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginResolve != null ? retObjectBeginResolve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -421,10 +416,9 @@ public class MetadataResolver extends NetObject  {
         java.lang.Object retObjectBeginResolve = null;
         try {
             retObjectBeginResolve = classType.Invoke("BeginResolve", contract == null ? null : contract.getJCOInstance(), address == null ? null : address.getJCOInstance(), mode == null ? null : mode.getJCOInstance(), callback, asyncState == null ? null : asyncState.getJCOInstance());
-            JCObject objBeginResolve = (JCObject)retObjectBeginResolve;
-            return new IAsyncResultImplementation(objBeginResolve);
+            return new IAsyncResultImplementation(retObjectBeginResolve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginResolve != null ? retObjectBeginResolve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginResolve != null ? retObjectBeginResolve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -463,10 +457,9 @@ public class MetadataResolver extends NetObject  {
         java.lang.Object retObjectEndResolve = null;
         try {
             retObjectEndResolve = classType.Invoke("EndResolve", result == null ? null : result.getJCOInstance());
-            JCObject objEndResolve = (JCObject)retObjectEndResolve;
-            return new ServiceEndpointCollection(objEndResolve);
+            return new ServiceEndpointCollection(retObjectEndResolve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndResolve != null ? retObjectEndResolve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndResolve != null ? retObjectEndResolve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -500,10 +493,9 @@ public class MetadataResolver extends NetObject  {
         java.lang.Object retObjectResolve = null;
         try {
             retObjectResolve = classType.Invoke("Resolve", contracts == null ? null : contracts.getJCOInstance(), address == null ? null : address.getJCOInstance());
-            JCObject objResolve = (JCObject)retObjectResolve;
-            return new ServiceEndpointCollection(objResolve);
+            return new ServiceEndpointCollection(retObjectResolve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -540,10 +532,9 @@ public class MetadataResolver extends NetObject  {
         java.lang.Object retObjectResolve = null;
         try {
             retObjectResolve = classType.Invoke("Resolve", contracts == null ? null : contracts.getJCOInstance(), address == null ? null : address.getJCOInstance(), client == null ? null : client.getJCOInstance());
-            JCObject objResolve = (JCObject)retObjectResolve;
-            return new ServiceEndpointCollection(objResolve);
+            return new ServiceEndpointCollection(retObjectResolve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -576,10 +567,9 @@ public class MetadataResolver extends NetObject  {
         java.lang.Object retObjectResolve = null;
         try {
             retObjectResolve = classType.Invoke("Resolve", contracts == null ? null : contracts.getJCOInstance(), address == null ? null : address.getJCOInstance(), mode == null ? null : mode.getJCOInstance());
-            JCObject objResolve = (JCObject)retObjectResolve;
-            return new ServiceEndpointCollection(objResolve);
+            return new ServiceEndpointCollection(retObjectResolve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -617,10 +607,9 @@ public class MetadataResolver extends NetObject  {
         java.lang.Object retObjectResolve = null;
         try {
             retObjectResolve = classType.Invoke("Resolve", contracts == null ? null : contracts.getJCOInstance(), address == null ? null : address.getJCOInstance(), mode == null ? null : mode.getJCOInstance(), client == null ? null : client.getJCOInstance());
-            JCObject objResolve = (JCObject)retObjectResolve;
-            return new ServiceEndpointCollection(objResolve);
+            return new ServiceEndpointCollection(retObjectResolve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -657,10 +646,9 @@ public class MetadataResolver extends NetObject  {
         java.lang.Object retObjectResolve = null;
         try {
             retObjectResolve = classType.Invoke("Resolve", contract == null ? null : contract.getJCOInstance(), address == null ? null : address.getJCOInstance());
-            JCObject objResolve = (JCObject)retObjectResolve;
-            return new ServiceEndpointCollection(objResolve);
+            return new ServiceEndpointCollection(retObjectResolve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -698,10 +686,9 @@ public class MetadataResolver extends NetObject  {
         java.lang.Object retObjectResolve = null;
         try {
             retObjectResolve = classType.Invoke("Resolve", contract == null ? null : contract.getJCOInstance(), address == null ? null : address.getJCOInstance(), mode == null ? null : mode.getJCOInstance());
-            JCObject objResolve = (JCObject)retObjectResolve;
-            return new ServiceEndpointCollection(objResolve);
+            return new ServiceEndpointCollection(retObjectResolve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -186,10 +186,9 @@ public class AddingNewItemEventArgs extends system.EventArgs  {
         java.lang.Object retObjectNewItem = null;
         try {
             retObjectNewItem = classInstance.Get("NewItem");
-            JCObject val = (JCObject)retObjectNewItem;
-            return new NetObject(val);
+            return new NetObject(retObjectNewItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewItem != null ? retObjectNewItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewItem != null ? retObjectNewItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

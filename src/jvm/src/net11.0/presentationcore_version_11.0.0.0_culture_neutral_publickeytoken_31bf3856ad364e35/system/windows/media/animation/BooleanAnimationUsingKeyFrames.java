@@ -210,10 +210,9 @@ public class BooleanAnimationUsingKeyFrames extends system.windows.media.animati
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new BooleanAnimationUsingKeyFrames(objClone);
+            return new BooleanAnimationUsingKeyFrames(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -242,10 +241,9 @@ public class BooleanAnimationUsingKeyFrames extends system.windows.media.animati
         java.lang.Object retObjectCloneCurrentValue = null;
         try {
             retObjectCloneCurrentValue = classInstance.Invoke("CloneCurrentValue");
-            JCObject objCloneCurrentValue = (JCObject)retObjectCloneCurrentValue;
-            return new BooleanAnimationUsingKeyFrames(objCloneCurrentValue);
+            return new BooleanAnimationUsingKeyFrames(retObjectCloneCurrentValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -302,10 +300,9 @@ public class BooleanAnimationUsingKeyFrames extends system.windows.media.animati
         java.lang.Object retObjectKeyFrames = null;
         try {
             retObjectKeyFrames = classInstance.Get("KeyFrames");
-            JCObject val = (JCObject)retObjectKeyFrames;
-            return new BooleanKeyFrameCollection(val);
+            return new BooleanKeyFrameCollection(retObjectKeyFrames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyFrames != null ? retObjectKeyFrames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyFrames != null ? retObjectKeyFrames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

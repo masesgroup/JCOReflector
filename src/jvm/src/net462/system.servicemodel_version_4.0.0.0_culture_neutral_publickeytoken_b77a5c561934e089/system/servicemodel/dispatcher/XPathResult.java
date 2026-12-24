@@ -317,10 +317,9 @@ public class XPathResult extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetResultAsNodeset = null;
         try {
             retObjectGetResultAsNodeset = classInstance.Invoke("GetResultAsNodeset");
-            JCObject objGetResultAsNodeset = (JCObject)retObjectGetResultAsNodeset;
-            return new XPathNodeIterator(objGetResultAsNodeset);
+            return new XPathNodeIterator(retObjectGetResultAsNodeset);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetResultAsNodeset != null ? retObjectGetResultAsNodeset.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetResultAsNodeset != null ? retObjectGetResultAsNodeset.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -373,10 +372,9 @@ public class XPathResult extends NetObject implements AutoCloseable {
         java.lang.Object retObjectResultType = null;
         try {
             retObjectResultType = classInstance.Get("ResultType");
-            JCObject val = (JCObject)retObjectResultType;
-            return new XPathResultType(val);
+            return new XPathResultType(retObjectResultType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResultType != null ? retObjectResultType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResultType != null ? retObjectResultType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

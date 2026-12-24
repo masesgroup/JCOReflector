@@ -158,10 +158,9 @@ public class IDataGridViewEditingCellImplementation extends NetObject implements
         java.lang.Object retObjectGetEditingCellFormattedValue = null;
         try {
             retObjectGetEditingCellFormattedValue = classInstance.Invoke("GetEditingCellFormattedValue", context == null ? null : context.getJCOInstance());
-            JCObject objGetEditingCellFormattedValue = (JCObject)retObjectGetEditingCellFormattedValue;
-            return new NetObject(objGetEditingCellFormattedValue);
+            return new NetObject(retObjectGetEditingCellFormattedValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEditingCellFormattedValue != null ? retObjectGetEditingCellFormattedValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEditingCellFormattedValue != null ? retObjectGetEditingCellFormattedValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -239,10 +238,9 @@ public class IDataGridViewEditingCellImplementation extends NetObject implements
         java.lang.Object retObjectEditingCellFormattedValue = null;
         try {
             retObjectEditingCellFormattedValue = classInstance.Get("EditingCellFormattedValue");
-            JCObject val = (JCObject)retObjectEditingCellFormattedValue;
-            return new NetObject(val);
+            return new NetObject(retObjectEditingCellFormattedValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEditingCellFormattedValue != null ? retObjectEditingCellFormattedValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEditingCellFormattedValue != null ? retObjectEditingCellFormattedValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

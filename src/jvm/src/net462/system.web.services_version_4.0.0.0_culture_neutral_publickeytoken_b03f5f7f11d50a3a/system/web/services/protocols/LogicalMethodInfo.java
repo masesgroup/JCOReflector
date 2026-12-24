@@ -272,10 +272,9 @@ public class LogicalMethodInfo extends NetObject  {
         java.lang.Object retObjectBeginInvoke = null;
         try {
             retObjectBeginInvoke = classInstance.Invoke("BeginInvoke", target == null ? null : target.getJCOInstance(), toObjectFromArray(values), callback, asyncState == null ? null : asyncState.getJCOInstance());
-            JCObject objBeginInvoke = (JCObject)retObjectBeginInvoke;
-            return new IAsyncResultImplementation(objBeginInvoke);
+            return new IAsyncResultImplementation(retObjectBeginInvoke);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginInvoke != null ? retObjectBeginInvoke.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginInvoke != null ? retObjectBeginInvoke.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -308,10 +307,9 @@ public class LogicalMethodInfo extends NetObject  {
         java.lang.Object retObjectGetCustomAttribute = null;
         try {
             retObjectGetCustomAttribute = classInstance.Invoke("GetCustomAttribute", type == null ? null : type.getJCOInstance());
-            JCObject objGetCustomAttribute = (JCObject)retObjectGetCustomAttribute;
-            return new NetObject(objGetCustomAttribute);
+            return new NetObject(retObjectGetCustomAttribute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCustomAttribute != null ? retObjectGetCustomAttribute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCustomAttribute != null ? retObjectGetCustomAttribute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -557,10 +555,9 @@ public class LogicalMethodInfo extends NetObject  {
         java.lang.Object retObjectCustomAttributeProvider = null;
         try {
             retObjectCustomAttributeProvider = classInstance.Get("CustomAttributeProvider");
-            JCObject val = (JCObject)retObjectCustomAttributeProvider;
-            return new ICustomAttributeProviderImplementation(val);
+            return new ICustomAttributeProviderImplementation(retObjectCustomAttributeProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCustomAttributeProvider != null ? retObjectCustomAttributeProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCustomAttributeProvider != null ? retObjectCustomAttributeProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -579,10 +576,9 @@ public class LogicalMethodInfo extends NetObject  {
         java.lang.Object retObjectReturnTypeCustomAttributeProvider = null;
         try {
             retObjectReturnTypeCustomAttributeProvider = classInstance.Get("ReturnTypeCustomAttributeProvider");
-            JCObject val = (JCObject)retObjectReturnTypeCustomAttributeProvider;
-            return new ICustomAttributeProviderImplementation(val);
+            return new ICustomAttributeProviderImplementation(retObjectReturnTypeCustomAttributeProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReturnTypeCustomAttributeProvider != null ? retObjectReturnTypeCustomAttributeProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReturnTypeCustomAttributeProvider != null ? retObjectReturnTypeCustomAttributeProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -601,10 +597,9 @@ public class LogicalMethodInfo extends NetObject  {
         java.lang.Object retObjectBeginMethodInfo = null;
         try {
             retObjectBeginMethodInfo = classInstance.Get("BeginMethodInfo");
-            JCObject val = (JCObject)retObjectBeginMethodInfo;
-            return new MethodInfo(val);
+            return new MethodInfo(retObjectBeginMethodInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginMethodInfo != null ? retObjectBeginMethodInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginMethodInfo != null ? retObjectBeginMethodInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -623,10 +618,9 @@ public class LogicalMethodInfo extends NetObject  {
         java.lang.Object retObjectEndMethodInfo = null;
         try {
             retObjectEndMethodInfo = classInstance.Get("EndMethodInfo");
-            JCObject val = (JCObject)retObjectEndMethodInfo;
-            return new MethodInfo(val);
+            return new MethodInfo(retObjectEndMethodInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndMethodInfo != null ? retObjectEndMethodInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndMethodInfo != null ? retObjectEndMethodInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -645,10 +639,9 @@ public class LogicalMethodInfo extends NetObject  {
         java.lang.Object retObjectMethodInfo = null;
         try {
             retObjectMethodInfo = classInstance.Get("MethodInfo");
-            JCObject val = (JCObject)retObjectMethodInfo;
-            return new MethodInfo(val);
+            return new MethodInfo(retObjectMethodInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMethodInfo != null ? retObjectMethodInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMethodInfo != null ? retObjectMethodInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -667,10 +660,9 @@ public class LogicalMethodInfo extends NetObject  {
         java.lang.Object retObjectAsyncCallbackParameter = null;
         try {
             retObjectAsyncCallbackParameter = classInstance.Get("AsyncCallbackParameter");
-            JCObject val = (JCObject)retObjectAsyncCallbackParameter;
-            return new ParameterInfo(val);
+            return new ParameterInfo(retObjectAsyncCallbackParameter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsyncCallbackParameter != null ? retObjectAsyncCallbackParameter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsyncCallbackParameter != null ? retObjectAsyncCallbackParameter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -689,10 +681,9 @@ public class LogicalMethodInfo extends NetObject  {
         java.lang.Object retObjectAsyncResultParameter = null;
         try {
             retObjectAsyncResultParameter = classInstance.Get("AsyncResultParameter");
-            JCObject val = (JCObject)retObjectAsyncResultParameter;
-            return new ParameterInfo(val);
+            return new ParameterInfo(retObjectAsyncResultParameter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsyncResultParameter != null ? retObjectAsyncResultParameter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsyncResultParameter != null ? retObjectAsyncResultParameter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -711,10 +702,9 @@ public class LogicalMethodInfo extends NetObject  {
         java.lang.Object retObjectAsyncStateParameter = null;
         try {
             retObjectAsyncStateParameter = classInstance.Get("AsyncStateParameter");
-            JCObject val = (JCObject)retObjectAsyncStateParameter;
-            return new ParameterInfo(val);
+            return new ParameterInfo(retObjectAsyncStateParameter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsyncStateParameter != null ? retObjectAsyncStateParameter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsyncStateParameter != null ? retObjectAsyncStateParameter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -838,10 +828,9 @@ public class LogicalMethodInfo extends NetObject  {
         java.lang.Object retObjectDeclaringType = null;
         try {
             retObjectDeclaringType = classInstance.Get("DeclaringType");
-            JCObject val = (JCObject)retObjectDeclaringType;
-            return new NetType(val);
+            return new NetType(retObjectDeclaringType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeclaringType != null ? retObjectDeclaringType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeclaringType != null ? retObjectDeclaringType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -860,10 +849,9 @@ public class LogicalMethodInfo extends NetObject  {
         java.lang.Object retObjectReturnType = null;
         try {
             retObjectReturnType = classInstance.Get("ReturnType");
-            JCObject val = (JCObject)retObjectReturnType;
-            return new NetType(val);
+            return new NetType(retObjectReturnType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReturnType != null ? retObjectReturnType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReturnType != null ? retObjectReturnType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

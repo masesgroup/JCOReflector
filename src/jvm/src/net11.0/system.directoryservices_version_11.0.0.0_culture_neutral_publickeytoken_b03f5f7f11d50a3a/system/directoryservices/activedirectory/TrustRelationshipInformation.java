@@ -175,10 +175,9 @@ public class TrustRelationshipInformation extends NetObject  {
         java.lang.Object retObjectTrustDirection = null;
         try {
             retObjectTrustDirection = classInstance.Get("TrustDirection");
-            JCObject val = (JCObject)retObjectTrustDirection;
-            return new TrustDirection(val);
+            return new TrustDirection(retObjectTrustDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrustDirection != null ? retObjectTrustDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrustDirection != null ? retObjectTrustDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -197,10 +196,9 @@ public class TrustRelationshipInformation extends NetObject  {
         java.lang.Object retObjectTrustType = null;
         try {
             retObjectTrustType = classInstance.Get("TrustType");
-            JCObject val = (JCObject)retObjectTrustType;
-            return new TrustType(val);
+            return new TrustType(retObjectTrustType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrustType != null ? retObjectTrustType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrustType != null ? retObjectTrustType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

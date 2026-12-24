@@ -281,10 +281,9 @@ public class ContextBindingElementExtensionElement extends system.servicemodel.c
         java.lang.Object retObjectProtectionLevel = null;
         try {
             retObjectProtectionLevel = classInstance.Get("ProtectionLevel");
-            JCObject val = (JCObject)retObjectProtectionLevel;
-            return new ProtectionLevel(val);
+            return new ProtectionLevel(retObjectProtectionLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProtectionLevel != null ? retObjectProtectionLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProtectionLevel != null ? retObjectProtectionLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -355,10 +354,9 @@ public class ContextBindingElementExtensionElement extends system.servicemodel.c
         java.lang.Object retObjectContextExchangeMechanism = null;
         try {
             retObjectContextExchangeMechanism = classInstance.Get("ContextExchangeMechanism");
-            JCObject val = (JCObject)retObjectContextExchangeMechanism;
-            return new ContextExchangeMechanism(val);
+            return new ContextExchangeMechanism(retObjectContextExchangeMechanism);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextExchangeMechanism != null ? retObjectContextExchangeMechanism.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextExchangeMechanism != null ? retObjectContextExchangeMechanism.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -429,10 +427,9 @@ public class ContextBindingElementExtensionElement extends system.servicemodel.c
         java.lang.Object retObjectClientCallbackAddress = null;
         try {
             retObjectClientCallbackAddress = classInstance.Get("ClientCallbackAddress");
-            JCObject val = (JCObject)retObjectClientCallbackAddress;
-            return new Uri(val);
+            return new Uri(retObjectClientCallbackAddress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientCallbackAddress != null ? retObjectClientCallbackAddress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientCallbackAddress != null ? retObjectClientCallbackAddress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

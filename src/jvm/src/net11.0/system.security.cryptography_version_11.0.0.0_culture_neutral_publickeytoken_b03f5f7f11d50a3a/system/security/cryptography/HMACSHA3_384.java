@@ -551,10 +551,9 @@ public class HMACSHA3_384 extends system.security.cryptography.HMAC  {
         java.lang.Object retObjectVerifyAsync = null;
         try {
             retObjectVerifyAsync = classType.Invoke("VerifyAsync", key, source == null ? null : source.getJCOInstance(), hash, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objVerifyAsync = (JCObject)retObjectVerifyAsync;
-            return new ValueTask_1(objVerifyAsync);
+            return new ValueTask_1(retObjectVerifyAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerifyAsync != null ? retObjectVerifyAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerifyAsync != null ? retObjectVerifyAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -588,10 +587,9 @@ public class HMACSHA3_384 extends system.security.cryptography.HMAC  {
         java.lang.Object retObjectVerifyAsync = null;
         try {
             retObjectVerifyAsync = classType.Invoke("VerifyAsync", dupParam0.getJCRefOut(), dupParam1 == null ? null : dupParam1.getJCOInstance(), dupParam2.getJCRefOut(), dupParam3 == null ? null : dupParam3.getJCOInstance());
-            JCObject objVerifyAsync = (JCObject)retObjectVerifyAsync;
-            return new ValueTask_1(objVerifyAsync);
+            return new ValueTask_1(retObjectVerifyAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerifyAsync != null ? retObjectVerifyAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerifyAsync != null ? retObjectVerifyAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -627,10 +625,9 @@ public class HMACSHA3_384 extends system.security.cryptography.HMAC  {
         java.lang.Object retObjectVerifyAsync = null;
         try {
             retObjectVerifyAsync = classType.Invoke("VerifyAsync", key == null ? null : key.getJCOInstance(), source == null ? null : source.getJCOInstance(), hash == null ? null : hash.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objVerifyAsync = (JCObject)retObjectVerifyAsync;
-            return new ValueTask_1(objVerifyAsync);
+            return new ValueTask_1(retObjectVerifyAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerifyAsync != null ? retObjectVerifyAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerifyAsync != null ? retObjectVerifyAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -663,10 +660,9 @@ public class HMACSHA3_384 extends system.security.cryptography.HMAC  {
         java.lang.Object retObjectHashDataAsync = null;
         try {
             retObjectHashDataAsync = classType.Invoke("HashDataAsync", key, source == null ? null : source.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objHashDataAsync = (JCObject)retObjectHashDataAsync;
-            return new ValueTask_1(objHashDataAsync);
+            return new ValueTask_1(retObjectHashDataAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHashDataAsync != null ? retObjectHashDataAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHashDataAsync != null ? retObjectHashDataAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -699,10 +695,9 @@ public class HMACSHA3_384 extends system.security.cryptography.HMAC  {
         java.lang.Object retObjectHashDataAsync = null;
         try {
             retObjectHashDataAsync = classType.Invoke("HashDataAsync", dupParam0.getJCRefOut(), dupParam1 == null ? null : dupParam1.getJCOInstance(), dupParam2 == null ? null : dupParam2.getJCOInstance());
-            JCObject objHashDataAsync = (JCObject)retObjectHashDataAsync;
-            return new ValueTask_1(objHashDataAsync);
+            return new ValueTask_1(retObjectHashDataAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHashDataAsync != null ? retObjectHashDataAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHashDataAsync != null ? retObjectHashDataAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -733,10 +728,9 @@ public class HMACSHA3_384 extends system.security.cryptography.HMAC  {
         java.lang.Object retObjectHashDataAsync = null;
         try {
             retObjectHashDataAsync = classType.Invoke("HashDataAsync", key == null ? null : key.getJCOInstance(), source == null ? null : source.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objHashDataAsync = (JCObject)retObjectHashDataAsync;
-            return new ValueTask_1(objHashDataAsync);
+            return new ValueTask_1(retObjectHashDataAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHashDataAsync != null ? retObjectHashDataAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHashDataAsync != null ? retObjectHashDataAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -768,10 +762,9 @@ public class HMACSHA3_384 extends system.security.cryptography.HMAC  {
         java.lang.Object retObjectHashDataAsync = null;
         try {
             retObjectHashDataAsync = classType.Invoke("HashDataAsync", key == null ? null : key.getJCOInstance(), source == null ? null : source.getJCOInstance(), destination == null ? null : destination.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objHashDataAsync = (JCObject)retObjectHashDataAsync;
-            return new ValueTask_1(objHashDataAsync);
+            return new ValueTask_1(retObjectHashDataAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHashDataAsync != null ? retObjectHashDataAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHashDataAsync != null ? retObjectHashDataAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

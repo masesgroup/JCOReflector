@@ -194,10 +194,9 @@ public class DataGridViewEditingControlShowingEventArgs extends system.EventArgs
         java.lang.Object retObjectControl = null;
         try {
             retObjectControl = classInstance.Get("Control");
-            JCObject val = (JCObject)retObjectControl;
-            return new Control(val);
+            return new Control(retObjectControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectControl != null ? retObjectControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectControl != null ? retObjectControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +215,9 @@ public class DataGridViewEditingControlShowingEventArgs extends system.EventArgs
         java.lang.Object retObjectCellStyle = null;
         try {
             retObjectCellStyle = classInstance.Get("CellStyle");
-            JCObject val = (JCObject)retObjectCellStyle;
-            return new DataGridViewCellStyle(val);
+            return new DataGridViewCellStyle(retObjectCellStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCellStyle != null ? retObjectCellStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCellStyle != null ? retObjectCellStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

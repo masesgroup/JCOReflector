@@ -194,10 +194,9 @@ public class SafeSerializationEventArgs extends system.EventArgs  {
         java.lang.Object retObjectStreamingContext = null;
         try {
             retObjectStreamingContext = classInstance.Get("StreamingContext");
-            JCObject val = (JCObject)retObjectStreamingContext;
-            return new StreamingContext(val);
+            return new StreamingContext(retObjectStreamingContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStreamingContext != null ? retObjectStreamingContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStreamingContext != null ? retObjectStreamingContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

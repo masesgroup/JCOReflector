@@ -204,10 +204,9 @@ public class UpdateMapMetadata extends NetObject  {
         java.lang.Object retObjectGetMatch = null;
         try {
             retObjectGetMatch = classInstance.Invoke("GetMatch", updatedChild == null ? null : updatedChild.getJCOInstance());
-            JCObject objGetMatch = (JCObject)retObjectGetMatch;
-            return new Activity(objGetMatch);
+            return new Activity(retObjectGetMatch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMatch != null ? retObjectGetMatch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMatch != null ? retObjectGetMatch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -232,10 +231,9 @@ public class UpdateMapMetadata extends NetObject  {
         java.lang.Object retObjectGetMatch = null;
         try {
             retObjectGetMatch = classInstance.Invoke("GetMatch", updatedVariable == null ? null : updatedVariable.getJCOInstance());
-            JCObject objGetMatch = (JCObject)retObjectGetMatch;
-            return new Variable(objGetMatch);
+            return new Variable(retObjectGetMatch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMatch != null ? retObjectGetMatch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMatch != null ? retObjectGetMatch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

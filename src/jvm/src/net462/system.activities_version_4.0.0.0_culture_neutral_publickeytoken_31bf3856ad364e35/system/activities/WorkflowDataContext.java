@@ -172,10 +172,9 @@ public class WorkflowDataContext extends system.componentmodel.CustomTypeDescrip
         java.lang.Object retObjectGetProperties = null;
         try {
             retObjectGetProperties = classInstance.Invoke("GetProperties");
-            JCObject objGetProperties = (JCObject)retObjectGetProperties;
-            return new PropertyDescriptorCollection(objGetProperties);
+            return new PropertyDescriptorCollection(retObjectGetProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetProperties != null ? retObjectGetProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetProperties != null ? retObjectGetProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

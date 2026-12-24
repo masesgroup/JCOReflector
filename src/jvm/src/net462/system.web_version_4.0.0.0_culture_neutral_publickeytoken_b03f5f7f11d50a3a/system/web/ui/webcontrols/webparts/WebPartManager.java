@@ -412,10 +412,9 @@ public class WebPartManager extends system.web.ui.Control implements system.web.
         java.lang.Object retObjectGetConsumerConnectionPoints = null;
         try {
             retObjectGetConsumerConnectionPoints = classInstance.Invoke("GetConsumerConnectionPoints", webPart == null ? null : webPart.getJCOInstance());
-            JCObject objGetConsumerConnectionPoints = (JCObject)retObjectGetConsumerConnectionPoints;
-            return new ConsumerConnectionPointCollection(objGetConsumerConnectionPoints);
+            return new ConsumerConnectionPointCollection(retObjectGetConsumerConnectionPoints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetConsumerConnectionPoints != null ? retObjectGetConsumerConnectionPoints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetConsumerConnectionPoints != null ? retObjectGetConsumerConnectionPoints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -449,10 +448,9 @@ public class WebPartManager extends system.web.ui.Control implements system.web.
         java.lang.Object retObjectCreateWebPart = null;
         try {
             retObjectCreateWebPart = classInstance.Invoke("CreateWebPart", control == null ? null : control.getJCOInstance());
-            JCObject objCreateWebPart = (JCObject)retObjectCreateWebPart;
-            return new GenericWebPart(objCreateWebPart);
+            return new GenericWebPart(retObjectCreateWebPart);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateWebPart != null ? retObjectCreateWebPart.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateWebPart != null ? retObjectCreateWebPart.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -473,10 +471,9 @@ public class WebPartManager extends system.web.ui.Control implements system.web.
         java.lang.Object retObjectGetGenericWebPart = null;
         try {
             retObjectGetGenericWebPart = classInstance.Invoke("GetGenericWebPart", control == null ? null : control.getJCOInstance());
-            JCObject objGetGenericWebPart = (JCObject)retObjectGetGenericWebPart;
-            return new GenericWebPart(objGetGenericWebPart);
+            return new GenericWebPart(retObjectGetGenericWebPart);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetGenericWebPart != null ? retObjectGetGenericWebPart.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetGenericWebPart != null ? retObjectGetGenericWebPart.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -508,10 +505,9 @@ public class WebPartManager extends system.web.ui.Control implements system.web.
         java.lang.Object retObjectGetProviderConnectionPoints = null;
         try {
             retObjectGetProviderConnectionPoints = classInstance.Invoke("GetProviderConnectionPoints", webPart == null ? null : webPart.getJCOInstance());
-            JCObject objGetProviderConnectionPoints = (JCObject)retObjectGetProviderConnectionPoints;
-            return new ProviderConnectionPointCollection(objGetProviderConnectionPoints);
+            return new ProviderConnectionPointCollection(retObjectGetProviderConnectionPoints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetProviderConnectionPoints != null ? retObjectGetProviderConnectionPoints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetProviderConnectionPoints != null ? retObjectGetProviderConnectionPoints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -549,10 +545,9 @@ public class WebPartManager extends system.web.ui.Control implements system.web.
         java.lang.Object retObjectAddWebPart = null;
         try {
             retObjectAddWebPart = classInstance.Invoke("AddWebPart", webPart == null ? null : webPart.getJCOInstance(), zone == null ? null : zone.getJCOInstance(), zoneIndex);
-            JCObject objAddWebPart = (JCObject)retObjectAddWebPart;
-            return new WebPart(objAddWebPart);
+            return new WebPart(retObjectAddWebPart);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddWebPart != null ? retObjectAddWebPart.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddWebPart != null ? retObjectAddWebPart.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -600,10 +595,9 @@ public class WebPartManager extends system.web.ui.Control implements system.web.
         java.lang.Object retObjectImportWebPart = null;
         try {
             retObjectImportWebPart = classInstance.Invoke("ImportWebPart", reader == null ? null : reader.getJCOInstance(), errorMessage.getJCRefOut());
-            JCObject objImportWebPart = (JCObject)retObjectImportWebPart;
-            return new WebPart(objImportWebPart);
+            return new WebPart(retObjectImportWebPart);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportWebPart != null ? retObjectImportWebPart.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportWebPart != null ? retObjectImportWebPart.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -638,10 +632,9 @@ public class WebPartManager extends system.web.ui.Control implements system.web.
         java.lang.Object retObjectConnectWebParts = null;
         try {
             retObjectConnectWebParts = classInstance.Invoke("ConnectWebParts", provider == null ? null : provider.getJCOInstance(), providerConnectionPoint == null ? null : providerConnectionPoint.getJCOInstance(), consumer == null ? null : consumer.getJCOInstance(), consumerConnectionPoint == null ? null : consumerConnectionPoint.getJCOInstance());
-            JCObject objConnectWebParts = (JCObject)retObjectConnectWebParts;
-            return new WebPartConnection(objConnectWebParts);
+            return new WebPartConnection(retObjectConnectWebParts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnectWebParts != null ? retObjectConnectWebParts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnectWebParts != null ? retObjectConnectWebParts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -679,10 +672,9 @@ public class WebPartManager extends system.web.ui.Control implements system.web.
         java.lang.Object retObjectConnectWebParts = null;
         try {
             retObjectConnectWebParts = classInstance.Invoke("ConnectWebParts", provider == null ? null : provider.getJCOInstance(), providerConnectionPoint == null ? null : providerConnectionPoint.getJCOInstance(), consumer == null ? null : consumer.getJCOInstance(), consumerConnectionPoint == null ? null : consumerConnectionPoint.getJCOInstance(), transformer == null ? null : transformer.getJCOInstance());
-            JCObject objConnectWebParts = (JCObject)retObjectConnectWebParts;
-            return new WebPartConnection(objConnectWebParts);
+            return new WebPartConnection(retObjectConnectWebParts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnectWebParts != null ? retObjectConnectWebParts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnectWebParts != null ? retObjectConnectWebParts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -703,10 +695,9 @@ public class WebPartManager extends system.web.ui.Control implements system.web.
         java.lang.Object retObjectGetCurrentWebPartManager = null;
         try {
             retObjectGetCurrentWebPartManager = classType.Invoke("GetCurrentWebPartManager", page == null ? null : page.getJCOInstance());
-            JCObject objGetCurrentWebPartManager = (JCObject)retObjectGetCurrentWebPartManager;
-            return new WebPartManager(objGetCurrentWebPartManager);
+            return new WebPartManager(retObjectGetCurrentWebPartManager);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCurrentWebPartManager != null ? retObjectGetCurrentWebPartManager.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCurrentWebPartManager != null ? retObjectGetCurrentWebPartManager.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1279,10 +1270,9 @@ public class WebPartManager extends system.web.ui.Control implements system.web.
         java.lang.Object retObjectAvailableTransformers = null;
         try {
             retObjectAvailableTransformers = classInstance.Get("AvailableTransformers");
-            JCObject val = (JCObject)retObjectAvailableTransformers;
-            return new TransformerTypeCollection(val);
+            return new TransformerTypeCollection(retObjectAvailableTransformers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAvailableTransformers != null ? retObjectAvailableTransformers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAvailableTransformers != null ? retObjectAvailableTransformers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1301,10 +1291,9 @@ public class WebPartManager extends system.web.ui.Control implements system.web.
         java.lang.Object retObjectSelectedWebPart = null;
         try {
             retObjectSelectedWebPart = classInstance.Get("SelectedWebPart");
-            JCObject val = (JCObject)retObjectSelectedWebPart;
-            return new WebPart(val);
+            return new WebPart(retObjectSelectedWebPart);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectedWebPart != null ? retObjectSelectedWebPart.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectedWebPart != null ? retObjectSelectedWebPart.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1334,10 +1323,9 @@ public class WebPartManager extends system.web.ui.Control implements system.web.
         java.lang.Object retObjectWebParts = null;
         try {
             retObjectWebParts = classInstance.Get("WebParts");
-            JCObject val = (JCObject)retObjectWebParts;
-            return new WebPartCollection(val);
+            return new WebPartCollection(retObjectWebParts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWebParts != null ? retObjectWebParts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWebParts != null ? retObjectWebParts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1356,10 +1344,9 @@ public class WebPartManager extends system.web.ui.Control implements system.web.
         java.lang.Object retObjectConnections = null;
         try {
             retObjectConnections = classInstance.Get("Connections");
-            JCObject val = (JCObject)retObjectConnections;
-            return new WebPartConnectionCollection(val);
+            return new WebPartConnectionCollection(retObjectConnections);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnections != null ? retObjectConnections.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnections != null ? retObjectConnections.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1378,10 +1365,9 @@ public class WebPartManager extends system.web.ui.Control implements system.web.
         java.lang.Object retObjectStaticConnections = null;
         try {
             retObjectStaticConnections = classInstance.Get("StaticConnections");
-            JCObject val = (JCObject)retObjectStaticConnections;
-            return new WebPartConnectionCollection(val);
+            return new WebPartConnectionCollection(retObjectStaticConnections);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStaticConnections != null ? retObjectStaticConnections.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStaticConnections != null ? retObjectStaticConnections.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1400,10 +1386,9 @@ public class WebPartManager extends system.web.ui.Control implements system.web.
         java.lang.Object retObjectDisplayMode = null;
         try {
             retObjectDisplayMode = classInstance.Get("DisplayMode");
-            JCObject val = (JCObject)retObjectDisplayMode;
-            return new WebPartDisplayMode(val);
+            return new WebPartDisplayMode(retObjectDisplayMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisplayMode != null ? retObjectDisplayMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisplayMode != null ? retObjectDisplayMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1450,10 +1435,9 @@ public class WebPartManager extends system.web.ui.Control implements system.web.
         java.lang.Object retObjectDisplayModes = null;
         try {
             retObjectDisplayModes = classInstance.Get("DisplayModes");
-            JCObject val = (JCObject)retObjectDisplayModes;
-            return new WebPartDisplayModeCollection(val);
+            return new WebPartDisplayModeCollection(retObjectDisplayModes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisplayModes != null ? retObjectDisplayModes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisplayModes != null ? retObjectDisplayModes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1472,10 +1456,9 @@ public class WebPartManager extends system.web.ui.Control implements system.web.
         java.lang.Object retObjectSupportedDisplayModes = null;
         try {
             retObjectSupportedDisplayModes = classInstance.Get("SupportedDisplayModes");
-            JCObject val = (JCObject)retObjectSupportedDisplayModes;
-            return new WebPartDisplayModeCollection(val);
+            return new WebPartDisplayModeCollection(retObjectSupportedDisplayModes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSupportedDisplayModes != null ? retObjectSupportedDisplayModes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSupportedDisplayModes != null ? retObjectSupportedDisplayModes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1495,10 +1478,9 @@ public class WebPartManager extends system.web.ui.Control implements system.web.
         java.lang.Object retObjectPersonalization = null;
         try {
             retObjectPersonalization = classInstance.Get("Personalization");
-            JCObject val = (JCObject)retObjectPersonalization;
-            return new WebPartPersonalization(val);
+            return new WebPartPersonalization(retObjectPersonalization);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPersonalization != null ? retObjectPersonalization.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPersonalization != null ? retObjectPersonalization.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1517,10 +1499,9 @@ public class WebPartManager extends system.web.ui.Control implements system.web.
         java.lang.Object retObjectZones = null;
         try {
             retObjectZones = classInstance.Get("Zones");
-            JCObject val = (JCObject)retObjectZones;
-            return new WebPartZoneCollection(val);
+            return new WebPartZoneCollection(retObjectZones);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectZones != null ? retObjectZones.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectZones != null ? retObjectZones.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

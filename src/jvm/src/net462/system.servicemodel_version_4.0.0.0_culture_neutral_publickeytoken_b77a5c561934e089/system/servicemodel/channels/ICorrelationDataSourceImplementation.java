@@ -163,10 +163,9 @@ public class ICorrelationDataSourceImplementation extends NetObject implements I
         java.lang.Object retObjectDataSources = null;
         try {
             retObjectDataSources = classInstance.Get("DataSources");
-            JCObject val = (JCObject)retObjectDataSources;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectDataSources);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataSources != null ? retObjectDataSources.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataSources != null ? retObjectDataSources.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

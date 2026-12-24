@@ -374,10 +374,9 @@ public class SearchRequest extends system.directoryservices.protocols.DirectoryR
         java.lang.Object retObjectAttributes = null;
         try {
             retObjectAttributes = classInstance.Get("Attributes");
-            JCObject val = (JCObject)retObjectAttributes;
-            return new StringCollection(val);
+            return new StringCollection(retObjectAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAttributes != null ? retObjectAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -396,10 +395,9 @@ public class SearchRequest extends system.directoryservices.protocols.DirectoryR
         java.lang.Object retObjectAliases = null;
         try {
             retObjectAliases = classInstance.Get("Aliases");
-            JCObject val = (JCObject)retObjectAliases;
-            return new DereferenceAlias(val);
+            return new DereferenceAlias(retObjectAliases);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAliases != null ? retObjectAliases.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAliases != null ? retObjectAliases.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -450,10 +448,9 @@ public class SearchRequest extends system.directoryservices.protocols.DirectoryR
         java.lang.Object retObjectScope = null;
         try {
             retObjectScope = classInstance.Get("Scope");
-            JCObject val = (JCObject)retObjectScope;
-            return new SearchScope(val);
+            return new SearchScope(retObjectScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScope != null ? retObjectScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScope != null ? retObjectScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -504,10 +501,9 @@ public class SearchRequest extends system.directoryservices.protocols.DirectoryR
         java.lang.Object retObjectFilter = null;
         try {
             retObjectFilter = classInstance.Get("Filter");
-            JCObject val = (JCObject)retObjectFilter;
-            return new NetObject(val);
+            return new NetObject(retObjectFilter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFilter != null ? retObjectFilter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFilter != null ? retObjectFilter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -592,10 +588,9 @@ public class SearchRequest extends system.directoryservices.protocols.DirectoryR
         java.lang.Object retObjectTimeLimit = null;
         try {
             retObjectTimeLimit = classInstance.Get("TimeLimit");
-            JCObject val = (JCObject)retObjectTimeLimit;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectTimeLimit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTimeLimit != null ? retObjectTimeLimit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTimeLimit != null ? retObjectTimeLimit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

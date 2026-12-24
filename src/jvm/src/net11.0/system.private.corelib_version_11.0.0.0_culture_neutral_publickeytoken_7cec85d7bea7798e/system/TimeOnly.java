@@ -880,10 +880,9 @@ public class TimeOnly extends system.ValueType  {
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", value == null ? null : value.getJCOInstance(), wrappedDays.getJCRefOut());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new TimeOnly(objAdd);
+            return new TimeOnly(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -903,10 +902,9 @@ public class TimeOnly extends system.ValueType  {
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", value == null ? null : value.getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new TimeOnly(objAdd);
+            return new TimeOnly(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -927,10 +925,9 @@ public class TimeOnly extends system.ValueType  {
         java.lang.Object retObjectAddHours = null;
         try {
             retObjectAddHours = classInstance.Invoke("AddHours", value, wrappedDays.getJCRefOut());
-            JCObject objAddHours = (JCObject)retObjectAddHours;
-            return new TimeOnly(objAddHours);
+            return new TimeOnly(retObjectAddHours);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddHours != null ? retObjectAddHours.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddHours != null ? retObjectAddHours.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -950,10 +947,9 @@ public class TimeOnly extends system.ValueType  {
         java.lang.Object retObjectAddHours = null;
         try {
             retObjectAddHours = classInstance.Invoke("AddHours", value);
-            JCObject objAddHours = (JCObject)retObjectAddHours;
-            return new TimeOnly(objAddHours);
+            return new TimeOnly(retObjectAddHours);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddHours != null ? retObjectAddHours.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddHours != null ? retObjectAddHours.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -974,10 +970,9 @@ public class TimeOnly extends system.ValueType  {
         java.lang.Object retObjectAddMinutes = null;
         try {
             retObjectAddMinutes = classInstance.Invoke("AddMinutes", value, wrappedDays.getJCRefOut());
-            JCObject objAddMinutes = (JCObject)retObjectAddMinutes;
-            return new TimeOnly(objAddMinutes);
+            return new TimeOnly(retObjectAddMinutes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddMinutes != null ? retObjectAddMinutes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddMinutes != null ? retObjectAddMinutes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -997,10 +992,9 @@ public class TimeOnly extends system.ValueType  {
         java.lang.Object retObjectAddMinutes = null;
         try {
             retObjectAddMinutes = classInstance.Invoke("AddMinutes", value);
-            JCObject objAddMinutes = (JCObject)retObjectAddMinutes;
-            return new TimeOnly(objAddMinutes);
+            return new TimeOnly(retObjectAddMinutes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddMinutes != null ? retObjectAddMinutes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddMinutes != null ? retObjectAddMinutes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1020,10 +1014,9 @@ public class TimeOnly extends system.ValueType  {
         java.lang.Object retObjectFromDateTime = null;
         try {
             retObjectFromDateTime = classType.Invoke("FromDateTime", dateTime == null ? null : dateTime.getJCOInstance());
-            JCObject objFromDateTime = (JCObject)retObjectFromDateTime;
-            return new TimeOnly(objFromDateTime);
+            return new TimeOnly(retObjectFromDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromDateTime != null ? retObjectFromDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromDateTime != null ? retObjectFromDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1052,10 +1045,9 @@ public class TimeOnly extends system.ValueType  {
         java.lang.Object retObjectFromTimeSpan = null;
         try {
             retObjectFromTimeSpan = classType.Invoke("FromTimeSpan", timeSpan == null ? null : timeSpan.getJCOInstance());
-            JCObject objFromTimeSpan = (JCObject)retObjectFromTimeSpan;
-            return new TimeOnly(objFromTimeSpan);
+            return new TimeOnly(retObjectFromTimeSpan);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromTimeSpan != null ? retObjectFromTimeSpan.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromTimeSpan != null ? retObjectFromTimeSpan.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1092,10 +1084,9 @@ public class TimeOnly extends system.ValueType  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", s, provider == null ? null : provider.getJCOInstance(), style == null ? null : style.getJCOInstance());
-            JCObject objParse = (JCObject)retObjectParse;
-            return new TimeOnly(objParse);
+            return new TimeOnly(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1125,10 +1116,9 @@ public class TimeOnly extends system.ValueType  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", s, provider == null ? null : provider.getJCOInstance());
-            JCObject objParse = (JCObject)retObjectParse;
-            return new TimeOnly(objParse);
+            return new TimeOnly(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1157,10 +1147,9 @@ public class TimeOnly extends system.ValueType  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", s);
-            JCObject objParse = (JCObject)retObjectParse;
-            return new TimeOnly(objParse);
+            return new TimeOnly(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1196,10 +1185,9 @@ public class TimeOnly extends system.ValueType  {
         java.lang.Object retObjectParseExact = null;
         try {
             retObjectParseExact = classType.Invoke("ParseExact", s, format, provider == null ? null : provider.getJCOInstance(), style == null ? null : style.getJCOInstance());
-            JCObject objParseExact = (JCObject)retObjectParseExact;
-            return new TimeOnly(objParseExact);
+            return new TimeOnly(retObjectParseExact);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParseExact != null ? retObjectParseExact.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParseExact != null ? retObjectParseExact.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1230,10 +1218,9 @@ public class TimeOnly extends system.ValueType  {
         java.lang.Object retObjectParseExact = null;
         try {
             retObjectParseExact = classType.Invoke("ParseExact", s, format);
-            JCObject objParseExact = (JCObject)retObjectParseExact;
-            return new TimeOnly(objParseExact);
+            return new TimeOnly(retObjectParseExact);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParseExact != null ? retObjectParseExact.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParseExact != null ? retObjectParseExact.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1269,10 +1256,9 @@ public class TimeOnly extends system.ValueType  {
         java.lang.Object retObjectParseExact = null;
         try {
             retObjectParseExact = classType.Invoke("ParseExact", s, formats, provider == null ? null : provider.getJCOInstance(), style == null ? null : style.getJCOInstance());
-            JCObject objParseExact = (JCObject)retObjectParseExact;
-            return new TimeOnly(objParseExact);
+            return new TimeOnly(retObjectParseExact);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParseExact != null ? retObjectParseExact.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParseExact != null ? retObjectParseExact.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1308,10 +1294,9 @@ public class TimeOnly extends system.ValueType  {
         java.lang.Object retObjectParseExact = null;
         try {
             retObjectParseExact = classType.Invoke("ParseExact", dupParam0, dupParam1.getJCRefOut(), dupParam2 == null ? null : dupParam2.getJCOInstance(), dupParam3 == null ? null : dupParam3.getJCOInstance());
-            JCObject objParseExact = (JCObject)retObjectParseExact;
-            return new TimeOnly(objParseExact);
+            return new TimeOnly(retObjectParseExact);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParseExact != null ? retObjectParseExact.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParseExact != null ? retObjectParseExact.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1342,10 +1327,9 @@ public class TimeOnly extends system.ValueType  {
         java.lang.Object retObjectParseExact = null;
         try {
             retObjectParseExact = classType.Invoke("ParseExact", s, formats);
-            JCObject objParseExact = (JCObject)retObjectParseExact;
-            return new TimeOnly(objParseExact);
+            return new TimeOnly(retObjectParseExact);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParseExact != null ? retObjectParseExact.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParseExact != null ? retObjectParseExact.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1376,10 +1360,9 @@ public class TimeOnly extends system.ValueType  {
         java.lang.Object retObjectParseExact = null;
         try {
             retObjectParseExact = classType.Invoke("ParseExact", dupParam0, dupParam1.getJCRefOut());
-            JCObject objParseExact = (JCObject)retObjectParseExact;
-            return new TimeOnly(objParseExact);
+            return new TimeOnly(retObjectParseExact);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParseExact != null ? retObjectParseExact.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParseExact != null ? retObjectParseExact.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1398,10 +1381,9 @@ public class TimeOnly extends system.ValueType  {
         java.lang.Object retObjectToTimeSpan = null;
         try {
             retObjectToTimeSpan = classInstance.Invoke("ToTimeSpan");
-            JCObject objToTimeSpan = (JCObject)retObjectToTimeSpan;
-            return new TimeSpan(objToTimeSpan);
+            return new TimeSpan(retObjectToTimeSpan);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToTimeSpan != null ? retObjectToTimeSpan.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToTimeSpan != null ? retObjectToTimeSpan.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1831,10 +1813,9 @@ public class TimeOnly extends system.ValueType  {
         java.lang.Object retObjectMaxValue = null;
         try {
             retObjectMaxValue = classType.Get("MaxValue");
-            JCObject val = (JCObject)retObjectMaxValue;
-            return new TimeOnly(val);
+            return new TimeOnly(retObjectMaxValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaxValue != null ? retObjectMaxValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaxValue != null ? retObjectMaxValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1853,10 +1834,9 @@ public class TimeOnly extends system.ValueType  {
         java.lang.Object retObjectMinValue = null;
         try {
             retObjectMinValue = classType.Get("MinValue");
-            JCObject val = (JCObject)retObjectMinValue;
-            return new TimeOnly(val);
+            return new TimeOnly(retObjectMinValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinValue != null ? retObjectMinValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinValue != null ? retObjectMinValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

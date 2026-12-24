@@ -479,10 +479,9 @@ public class MetadataReaderExtensions extends NetObject  {
         java.lang.Object retObjectGetEditAndContinueLogEntries = null;
         try {
             retObjectGetEditAndContinueLogEntries = classType.Invoke("GetEditAndContinueLogEntries", reader == null ? null : reader.getJCOInstance());
-            JCObject objGetEditAndContinueLogEntries = (JCObject)retObjectGetEditAndContinueLogEntries;
-            return new IEnumerable_1Implementation(objGetEditAndContinueLogEntries);
+            return new IEnumerable_1Implementation(retObjectGetEditAndContinueLogEntries);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEditAndContinueLogEntries != null ? retObjectGetEditAndContinueLogEntries.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEditAndContinueLogEntries != null ? retObjectGetEditAndContinueLogEntries.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -511,10 +510,9 @@ public class MetadataReaderExtensions extends NetObject  {
         java.lang.Object retObjectGetEditAndContinueMapEntries = null;
         try {
             retObjectGetEditAndContinueMapEntries = classType.Invoke("GetEditAndContinueMapEntries", reader == null ? null : reader.getJCOInstance());
-            JCObject objGetEditAndContinueMapEntries = (JCObject)retObjectGetEditAndContinueMapEntries;
-            return new IEnumerable_1Implementation(objGetEditAndContinueMapEntries);
+            return new IEnumerable_1Implementation(retObjectGetEditAndContinueMapEntries);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEditAndContinueMapEntries != null ? retObjectGetEditAndContinueMapEntries.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEditAndContinueMapEntries != null ? retObjectGetEditAndContinueMapEntries.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -543,10 +541,9 @@ public class MetadataReaderExtensions extends NetObject  {
         java.lang.Object retObjectGetTypesWithEvents = null;
         try {
             retObjectGetTypesWithEvents = classType.Invoke("GetTypesWithEvents", reader == null ? null : reader.getJCOInstance());
-            JCObject objGetTypesWithEvents = (JCObject)retObjectGetTypesWithEvents;
-            return new IEnumerable_1Implementation(objGetTypesWithEvents);
+            return new IEnumerable_1Implementation(retObjectGetTypesWithEvents);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTypesWithEvents != null ? retObjectGetTypesWithEvents.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTypesWithEvents != null ? retObjectGetTypesWithEvents.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -575,10 +572,9 @@ public class MetadataReaderExtensions extends NetObject  {
         java.lang.Object retObjectGetTypesWithProperties = null;
         try {
             retObjectGetTypesWithProperties = classType.Invoke("GetTypesWithProperties", reader == null ? null : reader.getJCOInstance());
-            JCObject objGetTypesWithProperties = (JCObject)retObjectGetTypesWithProperties;
-            return new IEnumerable_1Implementation(objGetTypesWithProperties);
+            return new IEnumerable_1Implementation(retObjectGetTypesWithProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTypesWithProperties != null ? retObjectGetTypesWithProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTypesWithProperties != null ? retObjectGetTypesWithProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -609,10 +605,9 @@ public class MetadataReaderExtensions extends NetObject  {
         java.lang.Object retObjectGetNextHandle = null;
         try {
             retObjectGetNextHandle = classType.Invoke("GetNextHandle", reader == null ? null : reader.getJCOInstance(), handle == null ? null : handle.getJCOInstance());
-            JCObject objGetNextHandle = (JCObject)retObjectGetNextHandle;
-            return new BlobHandle(objGetNextHandle);
+            return new BlobHandle(retObjectGetNextHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNextHandle != null ? retObjectGetNextHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNextHandle != null ? retObjectGetNextHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -647,10 +642,9 @@ public class MetadataReaderExtensions extends NetObject  {
         java.lang.Object retObjectResolveSignatureTypeKind = null;
         try {
             retObjectResolveSignatureTypeKind = classType.Invoke("ResolveSignatureTypeKind", reader == null ? null : reader.getJCOInstance(), typeHandle == null ? null : typeHandle.getJCOInstance(), rawTypeKind);
-            JCObject objResolveSignatureTypeKind = (JCObject)retObjectResolveSignatureTypeKind;
-            return new SignatureTypeKind(objResolveSignatureTypeKind);
+            return new SignatureTypeKind(retObjectResolveSignatureTypeKind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveSignatureTypeKind != null ? retObjectResolveSignatureTypeKind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveSignatureTypeKind != null ? retObjectResolveSignatureTypeKind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -681,10 +675,9 @@ public class MetadataReaderExtensions extends NetObject  {
         java.lang.Object retObjectGetNextHandle = null;
         try {
             retObjectGetNextHandle = classType.Invoke("GetNextHandle", reader == null ? null : reader.getJCOInstance(), handle == null ? null : handle.getJCOInstance());
-            JCObject objGetNextHandle = (JCObject)retObjectGetNextHandle;
-            return new StringHandle(objGetNextHandle);
+            return new StringHandle(retObjectGetNextHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNextHandle != null ? retObjectGetNextHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNextHandle != null ? retObjectGetNextHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -715,10 +708,9 @@ public class MetadataReaderExtensions extends NetObject  {
         java.lang.Object retObjectGetNextHandle = null;
         try {
             retObjectGetNextHandle = classType.Invoke("GetNextHandle", reader == null ? null : reader.getJCOInstance(), handle == null ? null : handle.getJCOInstance());
-            JCObject objGetNextHandle = (JCObject)retObjectGetNextHandle;
-            return new UserStringHandle(objGetNextHandle);
+            return new UserStringHandle(retObjectGetNextHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNextHandle != null ? retObjectGetNextHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNextHandle != null ? retObjectGetNextHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

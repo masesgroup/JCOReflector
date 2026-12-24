@@ -555,10 +555,9 @@ public class RadioButtonList extends system.web.ui.webcontrols.ListControl imple
         java.lang.Object retObjectRepeatDirection = null;
         try {
             retObjectRepeatDirection = classInstance.Get("RepeatDirection");
-            JCObject val = (JCObject)retObjectRepeatDirection;
-            return new RepeatDirection(val);
+            return new RepeatDirection(retObjectRepeatDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRepeatDirection != null ? retObjectRepeatDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRepeatDirection != null ? retObjectRepeatDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -611,10 +610,9 @@ public class RadioButtonList extends system.web.ui.webcontrols.ListControl imple
         java.lang.Object retObjectRepeatLayout = null;
         try {
             retObjectRepeatLayout = classInstance.Get("RepeatLayout");
-            JCObject val = (JCObject)retObjectRepeatLayout;
-            return new RepeatLayout(val);
+            return new RepeatLayout(retObjectRepeatLayout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRepeatLayout != null ? retObjectRepeatLayout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRepeatLayout != null ? retObjectRepeatLayout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -667,10 +665,9 @@ public class RadioButtonList extends system.web.ui.webcontrols.ListControl imple
         java.lang.Object retObjectTextAlign = null;
         try {
             retObjectTextAlign = classInstance.Get("TextAlign");
-            JCObject val = (JCObject)retObjectTextAlign;
-            return new TextAlign(val);
+            return new TextAlign(retObjectTextAlign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextAlign != null ? retObjectTextAlign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextAlign != null ? retObjectTextAlign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -204,10 +204,9 @@ public class Peer extends NetObject implements AutoCloseable {
         java.lang.Object retObjectInvite = null;
         try {
             retObjectInvite = classInstance.Invoke("Invite");
-            JCObject objInvite = (JCObject)retObjectInvite;
-            return new PeerInvitationResponse(objInvite);
+            return new PeerInvitationResponse(retObjectInvite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvite != null ? retObjectInvite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvite != null ? retObjectInvite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -229,10 +228,9 @@ public class Peer extends NetObject implements AutoCloseable {
         java.lang.Object retObjectInvite = null;
         try {
             retObjectInvite = classInstance.Invoke("Invite", applicationToInvite == null ? null : applicationToInvite.getJCOInstance(), message, invitationData);
-            JCObject objInvite = (JCObject)retObjectInvite;
-            return new PeerInvitationResponse(objInvite);
+            return new PeerInvitationResponse(retObjectInvite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvite != null ? retObjectInvite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvite != null ? retObjectInvite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -254,10 +252,9 @@ public class Peer extends NetObject implements AutoCloseable {
         java.lang.Object retObjectInvite = null;
         try {
             retObjectInvite = classInstance.Invoke("Invite", dupParam0 == null ? null : dupParam0.getJCOInstance(), dupParam1, dupParam2.getJCRefOut());
-            JCObject objInvite = (JCObject)retObjectInvite;
-            return new PeerInvitationResponse(objInvite);
+            return new PeerInvitationResponse(retObjectInvite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvite != null ? retObjectInvite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvite != null ? retObjectInvite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -298,10 +295,9 @@ public class Peer extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetObjects = null;
         try {
             retObjectGetObjects = classInstance.Invoke("GetObjects");
-            JCObject objGetObjects = (JCObject)retObjectGetObjects;
-            return new PeerObjectCollection(objGetObjects);
+            return new PeerObjectCollection(retObjectGetObjects);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetObjects != null ? retObjectGetObjects.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetObjects != null ? retObjectGetObjects.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -343,10 +339,9 @@ public class Peer extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetObjects = null;
         try {
             retObjectGetObjects = classInstance.Invoke("GetObjects", objectId == null ? null : objectId.getJCOInstance());
-            JCObject objGetObjects = (JCObject)retObjectGetObjects;
-            return new PeerObjectCollection(objGetObjects);
+            return new PeerObjectCollection(retObjectGetObjects);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetObjects != null ? retObjectGetObjects.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetObjects != null ? retObjectGetObjects.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,10 +384,9 @@ public class Peer extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetPresenceInfo = null;
         try {
             retObjectGetPresenceInfo = classInstance.Invoke("GetPresenceInfo", peerEndPoint == null ? null : peerEndPoint.getJCOInstance());
-            JCObject objGetPresenceInfo = (JCObject)retObjectGetPresenceInfo;
-            return new PeerPresenceInfo(objGetPresenceInfo);
+            return new PeerPresenceInfo(retObjectGetPresenceInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPresenceInfo != null ? retObjectGetPresenceInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPresenceInfo != null ? retObjectGetPresenceInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -598,10 +592,9 @@ public class Peer extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSynchronizingObject = null;
         try {
             retObjectSynchronizingObject = classInstance.Get("SynchronizingObject");
-            JCObject val = (JCObject)retObjectSynchronizingObject;
-            return new ISynchronizeInvokeImplementation(val);
+            return new ISynchronizeInvokeImplementation(retObjectSynchronizingObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSynchronizingObject != null ? retObjectSynchronizingObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSynchronizingObject != null ? retObjectSynchronizingObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -639,10 +632,9 @@ public class Peer extends NetObject implements AutoCloseable {
         java.lang.Object retObjectPeerEndPoints = null;
         try {
             retObjectPeerEndPoints = classInstance.Get("PeerEndPoints");
-            JCObject val = (JCObject)retObjectPeerEndPoints;
-            return new PeerEndPointCollection(val);
+            return new PeerEndPointCollection(retObjectPeerEndPoints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPeerEndPoints != null ? retObjectPeerEndPoints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPeerEndPoints != null ? retObjectPeerEndPoints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

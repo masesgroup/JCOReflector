@@ -180,10 +180,9 @@ public class GetMemberBinder extends system.dynamic.DynamicMetaObjectBinder  {
         java.lang.Object retObjectBind = null;
         try {
             retObjectBind = classInstance.Invoke("Bind", target == null ? null : target.getJCOInstance(), toObjectFromArray(args));
-            JCObject objBind = (JCObject)retObjectBind;
-            return new DynamicMetaObject(objBind);
+            return new DynamicMetaObject(retObjectBind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBind != null ? retObjectBind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBind != null ? retObjectBind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -204,10 +203,9 @@ public class GetMemberBinder extends system.dynamic.DynamicMetaObjectBinder  {
         java.lang.Object retObjectFallbackGetMember = null;
         try {
             retObjectFallbackGetMember = classInstance.Invoke("FallbackGetMember", target == null ? null : target.getJCOInstance(), errorSuggestion == null ? null : errorSuggestion.getJCOInstance());
-            JCObject objFallbackGetMember = (JCObject)retObjectFallbackGetMember;
-            return new DynamicMetaObject(objFallbackGetMember);
+            return new DynamicMetaObject(retObjectFallbackGetMember);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFallbackGetMember != null ? retObjectFallbackGetMember.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFallbackGetMember != null ? retObjectFallbackGetMember.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -227,10 +225,9 @@ public class GetMemberBinder extends system.dynamic.DynamicMetaObjectBinder  {
         java.lang.Object retObjectFallbackGetMember = null;
         try {
             retObjectFallbackGetMember = classInstance.Invoke("FallbackGetMember", target == null ? null : target.getJCOInstance());
-            JCObject objFallbackGetMember = (JCObject)retObjectFallbackGetMember;
-            return new DynamicMetaObject(objFallbackGetMember);
+            return new DynamicMetaObject(retObjectFallbackGetMember);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFallbackGetMember != null ? retObjectFallbackGetMember.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFallbackGetMember != null ? retObjectFallbackGetMember.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

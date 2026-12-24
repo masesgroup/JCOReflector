@@ -169,10 +169,9 @@ public class ContainerFilterService extends NetObject  {
         java.lang.Object retObjectFilterComponents = null;
         try {
             retObjectFilterComponents = classInstance.Invoke("FilterComponents", components == null ? null : components.getJCOInstance());
-            JCObject objFilterComponents = (JCObject)retObjectFilterComponents;
-            return new ComponentCollection(objFilterComponents);
+            return new ComponentCollection(retObjectFilterComponents);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFilterComponents != null ? retObjectFilterComponents.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFilterComponents != null ? retObjectFilterComponents.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

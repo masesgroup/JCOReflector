@@ -189,10 +189,9 @@ public class Delay extends system.activities.NativeActivity  {
         java.lang.Object retObjectDuration = null;
         try {
             retObjectDuration = classInstance.Get("Duration");
-            JCObject val = (JCObject)retObjectDuration;
-            return new InArgument_1(val);
+            return new InArgument_1(retObjectDuration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDuration != null ? retObjectDuration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDuration != null ? retObjectDuration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

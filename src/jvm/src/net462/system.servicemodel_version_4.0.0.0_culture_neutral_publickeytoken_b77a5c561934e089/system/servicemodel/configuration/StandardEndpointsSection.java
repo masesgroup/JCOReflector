@@ -205,10 +205,9 @@ public class StandardEndpointsSection extends system.configuration.Configuration
         java.lang.Object retObjectGetSection = null;
         try {
             retObjectGetSection = classType.Invoke("GetSection", config == null ? null : config.getJCOInstance());
-            JCObject objGetSection = (JCObject)retObjectGetSection;
-            return new StandardEndpointsSection(objGetSection);
+            return new StandardEndpointsSection(retObjectGetSection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSection != null ? retObjectGetSection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSection != null ? retObjectGetSection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -249,10 +248,9 @@ public class StandardEndpointsSection extends system.configuration.Configuration
         java.lang.Object retObjectEndpointCollections = null;
         try {
             retObjectEndpointCollections = classInstance.Get("EndpointCollections");
-            JCObject val = (JCObject)retObjectEndpointCollections;
-            return new List_1(val);
+            return new List_1(retObjectEndpointCollections);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndpointCollections != null ? retObjectEndpointCollections.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndpointCollections != null ? retObjectEndpointCollections.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -288,10 +286,9 @@ public class StandardEndpointsSection extends system.configuration.Configuration
         java.lang.Object retObjectMexEndpoint = null;
         try {
             retObjectMexEndpoint = classInstance.Get("MexEndpoint");
-            JCObject val = (JCObject)retObjectMexEndpoint;
-            return new ServiceMetadataEndpointCollectionElement(val);
+            return new ServiceMetadataEndpointCollectionElement(retObjectMexEndpoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMexEndpoint != null ? retObjectMexEndpoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMexEndpoint != null ? retObjectMexEndpoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

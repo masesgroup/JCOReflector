@@ -178,10 +178,9 @@ public class NavigationProperty extends system.data.metadata.edm.EdmMember  {
         java.lang.Object retObjectGetDependentProperties = null;
         try {
             retObjectGetDependentProperties = classInstance.Invoke("GetDependentProperties");
-            JCObject objGetDependentProperties = (JCObject)retObjectGetDependentProperties;
-            return new IEnumerable_1Implementation(objGetDependentProperties);
+            return new IEnumerable_1Implementation(retObjectGetDependentProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDependentProperties != null ? retObjectGetDependentProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDependentProperties != null ? retObjectGetDependentProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -204,10 +203,9 @@ public class NavigationProperty extends system.data.metadata.edm.EdmMember  {
         java.lang.Object retObjectFromEndMember = null;
         try {
             retObjectFromEndMember = classInstance.Get("FromEndMember");
-            JCObject val = (JCObject)retObjectFromEndMember;
-            return new RelationshipEndMember(val);
+            return new RelationshipEndMember(retObjectFromEndMember);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromEndMember != null ? retObjectFromEndMember.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromEndMember != null ? retObjectFromEndMember.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -243,10 +241,9 @@ public class NavigationProperty extends system.data.metadata.edm.EdmMember  {
         java.lang.Object retObjectToEndMember = null;
         try {
             retObjectToEndMember = classInstance.Get("ToEndMember");
-            JCObject val = (JCObject)retObjectToEndMember;
-            return new RelationshipEndMember(val);
+            return new RelationshipEndMember(retObjectToEndMember);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToEndMember != null ? retObjectToEndMember.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToEndMember != null ? retObjectToEndMember.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -282,10 +279,9 @@ public class NavigationProperty extends system.data.metadata.edm.EdmMember  {
         java.lang.Object retObjectRelationshipType = null;
         try {
             retObjectRelationshipType = classInstance.Get("RelationshipType");
-            JCObject val = (JCObject)retObjectRelationshipType;
-            return new RelationshipType(val);
+            return new RelationshipType(retObjectRelationshipType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRelationshipType != null ? retObjectRelationshipType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRelationshipType != null ? retObjectRelationshipType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

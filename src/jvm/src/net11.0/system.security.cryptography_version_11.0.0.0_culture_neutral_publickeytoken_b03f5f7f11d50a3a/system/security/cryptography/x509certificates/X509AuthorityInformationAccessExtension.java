@@ -271,10 +271,9 @@ public class X509AuthorityInformationAccessExtension extends system.security.cry
         java.lang.Object retObjectEnumerateCAIssuersUris = null;
         try {
             retObjectEnumerateCAIssuersUris = classInstance.Invoke("EnumerateCAIssuersUris");
-            JCObject objEnumerateCAIssuersUris = (JCObject)retObjectEnumerateCAIssuersUris;
-            return new IEnumerable_1Implementation(objEnumerateCAIssuersUris);
+            return new IEnumerable_1Implementation(retObjectEnumerateCAIssuersUris);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnumerateCAIssuersUris != null ? retObjectEnumerateCAIssuersUris.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnumerateCAIssuersUris != null ? retObjectEnumerateCAIssuersUris.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -303,10 +302,9 @@ public class X509AuthorityInformationAccessExtension extends system.security.cry
         java.lang.Object retObjectEnumerateOcspUris = null;
         try {
             retObjectEnumerateOcspUris = classInstance.Invoke("EnumerateOcspUris");
-            JCObject objEnumerateOcspUris = (JCObject)retObjectEnumerateOcspUris;
-            return new IEnumerable_1Implementation(objEnumerateOcspUris);
+            return new IEnumerable_1Implementation(retObjectEnumerateOcspUris);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnumerateOcspUris != null ? retObjectEnumerateOcspUris.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnumerateOcspUris != null ? retObjectEnumerateOcspUris.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -337,10 +335,9 @@ public class X509AuthorityInformationAccessExtension extends system.security.cry
         java.lang.Object retObjectEnumerateUris = null;
         try {
             retObjectEnumerateUris = classInstance.Invoke("EnumerateUris", accessMethodOid == null ? null : accessMethodOid.getJCOInstance());
-            JCObject objEnumerateUris = (JCObject)retObjectEnumerateUris;
-            return new IEnumerable_1Implementation(objEnumerateUris);
+            return new IEnumerable_1Implementation(retObjectEnumerateUris);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnumerateUris != null ? retObjectEnumerateUris.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnumerateUris != null ? retObjectEnumerateUris.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -372,10 +369,9 @@ public class X509AuthorityInformationAccessExtension extends system.security.cry
         java.lang.Object retObjectEnumerateUris = null;
         try {
             retObjectEnumerateUris = classInstance.Invoke("EnumerateUris", accessMethodOid);
-            JCObject objEnumerateUris = (JCObject)retObjectEnumerateUris;
-            return new IEnumerable_1Implementation(objEnumerateUris);
+            return new IEnumerable_1Implementation(retObjectEnumerateUris);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnumerateUris != null ? retObjectEnumerateUris.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnumerateUris != null ? retObjectEnumerateUris.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

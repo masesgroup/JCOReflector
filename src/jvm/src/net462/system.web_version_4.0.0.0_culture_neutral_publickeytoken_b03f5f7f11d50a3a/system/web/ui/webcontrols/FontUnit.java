@@ -400,10 +400,9 @@ public class FontUnit extends system.ValueType  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", s);
-            JCObject objParse = (JCObject)retObjectParse;
-            return new FontUnit(objParse);
+            return new FontUnit(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -436,10 +435,9 @@ public class FontUnit extends system.ValueType  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", s, culture == null ? null : culture.getJCOInstance());
-            JCObject objParse = (JCObject)retObjectParse;
-            return new FontUnit(objParse);
+            return new FontUnit(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -460,10 +458,9 @@ public class FontUnit extends system.ValueType  {
         java.lang.Object retObjectPoint = null;
         try {
             retObjectPoint = classType.Invoke("Point", n);
-            JCObject objPoint = (JCObject)retObjectPoint;
-            return new FontUnit(objPoint);
+            return new FontUnit(retObjectPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPoint != null ? retObjectPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPoint != null ? retObjectPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -507,10 +504,9 @@ public class FontUnit extends system.ValueType  {
         java.lang.Object retObjectType = null;
         try {
             retObjectType = classInstance.Get("Type");
-            JCObject val = (JCObject)retObjectType;
-            return new FontSize(val);
+            return new FontSize(retObjectType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectType != null ? retObjectType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectType != null ? retObjectType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -529,10 +525,9 @@ public class FontUnit extends system.ValueType  {
         java.lang.Object retObjectUnit = null;
         try {
             retObjectUnit = classInstance.Get("Unit");
-            JCObject val = (JCObject)retObjectUnit;
-            return new Unit(val);
+            return new Unit(retObjectUnit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnit != null ? retObjectUnit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnit != null ? retObjectUnit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

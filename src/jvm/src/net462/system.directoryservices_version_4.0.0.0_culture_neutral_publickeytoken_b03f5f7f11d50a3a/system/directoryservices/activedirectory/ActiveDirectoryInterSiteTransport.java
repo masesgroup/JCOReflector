@@ -198,10 +198,9 @@ public class ActiveDirectoryInterSiteTransport extends NetObject implements Auto
         java.lang.Object retObjectFindByTransportType = null;
         try {
             retObjectFindByTransportType = classType.Invoke("FindByTransportType", context == null ? null : context.getJCOInstance(), transport == null ? null : transport.getJCOInstance());
-            JCObject objFindByTransportType = (JCObject)retObjectFindByTransportType;
-            return new ActiveDirectoryInterSiteTransport(objFindByTransportType);
+            return new ActiveDirectoryInterSiteTransport(retObjectFindByTransportType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindByTransportType != null ? retObjectFindByTransportType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindByTransportType != null ? retObjectFindByTransportType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -228,10 +227,9 @@ public class ActiveDirectoryInterSiteTransport extends NetObject implements Auto
         java.lang.Object retObjectGetDirectoryEntry = null;
         try {
             retObjectGetDirectoryEntry = classInstance.Invoke("GetDirectoryEntry");
-            JCObject objGetDirectoryEntry = (JCObject)retObjectGetDirectoryEntry;
-            return new DirectoryEntry(objGetDirectoryEntry);
+            return new DirectoryEntry(retObjectGetDirectoryEntry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDirectoryEntry != null ? retObjectGetDirectoryEntry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDirectoryEntry != null ? retObjectGetDirectoryEntry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -467,10 +465,9 @@ public class ActiveDirectoryInterSiteTransport extends NetObject implements Auto
         java.lang.Object retObjectTransportType = null;
         try {
             retObjectTransportType = classInstance.Get("TransportType");
-            JCObject val = (JCObject)retObjectTransportType;
-            return new ActiveDirectoryTransportType(val);
+            return new ActiveDirectoryTransportType(retObjectTransportType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransportType != null ? retObjectTransportType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransportType != null ? retObjectTransportType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -507,10 +504,9 @@ public class ActiveDirectoryInterSiteTransport extends NetObject implements Auto
         java.lang.Object retObjectSiteLinkBridges = null;
         try {
             retObjectSiteLinkBridges = classInstance.Get("SiteLinkBridges");
-            JCObject val = (JCObject)retObjectSiteLinkBridges;
-            return new ReadOnlySiteLinkBridgeCollection(val);
+            return new ReadOnlySiteLinkBridgeCollection(retObjectSiteLinkBridges);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSiteLinkBridges != null ? retObjectSiteLinkBridges.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSiteLinkBridges != null ? retObjectSiteLinkBridges.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -547,10 +543,9 @@ public class ActiveDirectoryInterSiteTransport extends NetObject implements Auto
         java.lang.Object retObjectSiteLinks = null;
         try {
             retObjectSiteLinks = classInstance.Get("SiteLinks");
-            JCObject val = (JCObject)retObjectSiteLinks;
-            return new ReadOnlySiteLinkCollection(val);
+            return new ReadOnlySiteLinkCollection(retObjectSiteLinks);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSiteLinks != null ? retObjectSiteLinks.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSiteLinks != null ? retObjectSiteLinks.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

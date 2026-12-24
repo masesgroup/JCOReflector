@@ -228,10 +228,9 @@ public class ToolStripItemImageRenderEventArgs extends system.windows.forms.Tool
         java.lang.Object retObjectImage = null;
         try {
             retObjectImage = classInstance.Get("Image");
-            JCObject val = (JCObject)retObjectImage;
-            return new Image(val);
+            return new Image(retObjectImage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImage != null ? retObjectImage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImage != null ? retObjectImage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -250,10 +249,9 @@ public class ToolStripItemImageRenderEventArgs extends system.windows.forms.Tool
         java.lang.Object retObjectImageRectangle = null;
         try {
             retObjectImageRectangle = classInstance.Get("ImageRectangle");
-            JCObject val = (JCObject)retObjectImageRectangle;
-            return new Rectangle(val);
+            return new Rectangle(retObjectImageRectangle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImageRectangle != null ? retObjectImageRectangle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImageRectangle != null ? retObjectImageRectangle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

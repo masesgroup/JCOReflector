@@ -196,10 +196,9 @@ public class ReferenceHandler_1<T extends IJCOBridgeReflected> extends system.te
         java.lang.Object retObjectCreateResolver = null;
         try {
             retObjectCreateResolver = classInstance.Invoke("CreateResolver");
-            JCObject objCreateResolver = (JCObject)retObjectCreateResolver;
-            return new ReferenceResolver(objCreateResolver);
+            return new ReferenceResolver(retObjectCreateResolver);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateResolver != null ? retObjectCreateResolver.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateResolver != null ? retObjectCreateResolver.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

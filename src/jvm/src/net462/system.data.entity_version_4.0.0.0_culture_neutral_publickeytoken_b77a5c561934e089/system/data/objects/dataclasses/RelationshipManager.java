@@ -179,10 +179,9 @@ public class RelationshipManager extends NetObject  {
         java.lang.Object retObjectGetAllRelatedEnds = null;
         try {
             retObjectGetAllRelatedEnds = classInstance.Invoke("GetAllRelatedEnds");
-            JCObject objGetAllRelatedEnds = (JCObject)retObjectGetAllRelatedEnds;
-            return new IEnumerable_1Implementation(objGetAllRelatedEnds);
+            return new IEnumerable_1Implementation(retObjectGetAllRelatedEnds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAllRelatedEnds != null ? retObjectGetAllRelatedEnds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAllRelatedEnds != null ? retObjectGetAllRelatedEnds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +215,9 @@ public class RelationshipManager extends NetObject  {
         java.lang.Object retObjectGetRelatedCollection = null;
         try {
             retObjectGetRelatedCollection = classInstance.Invoke("GetRelatedCollection", relationshipName, targetRoleName);
-            JCObject objGetRelatedCollection = (JCObject)retObjectGetRelatedCollection;
-            return new EntityCollection_1(objGetRelatedCollection);
+            return new EntityCollection_1(retObjectGetRelatedCollection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRelatedCollection != null ? retObjectGetRelatedCollection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRelatedCollection != null ? retObjectGetRelatedCollection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -253,10 +251,9 @@ public class RelationshipManager extends NetObject  {
         java.lang.Object retObjectGetRelatedReference = null;
         try {
             retObjectGetRelatedReference = classInstance.Invoke("GetRelatedReference", relationshipName, targetRoleName);
-            JCObject objGetRelatedReference = (JCObject)retObjectGetRelatedReference;
-            return new EntityReference_1(objGetRelatedReference);
+            return new EntityReference_1(retObjectGetRelatedReference);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRelatedReference != null ? retObjectGetRelatedReference.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRelatedReference != null ? retObjectGetRelatedReference.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -289,10 +286,9 @@ public class RelationshipManager extends NetObject  {
         java.lang.Object retObjectGetRelatedEnd = null;
         try {
             retObjectGetRelatedEnd = classInstance.Invoke("GetRelatedEnd", relationshipName, targetRoleName);
-            JCObject objGetRelatedEnd = (JCObject)retObjectGetRelatedEnd;
-            return new IRelatedEndImplementation(objGetRelatedEnd);
+            return new IRelatedEndImplementation(retObjectGetRelatedEnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRelatedEnd != null ? retObjectGetRelatedEnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRelatedEnd != null ? retObjectGetRelatedEnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -313,10 +309,9 @@ public class RelationshipManager extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", owner == null ? null : owner.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new RelationshipManager(objCreate);
+            return new RelationshipManager(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

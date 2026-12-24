@@ -174,10 +174,9 @@ public class TextEmbeddedObject extends system.windows.media.textformatting.Text
         java.lang.Object retObjectFormat = null;
         try {
             retObjectFormat = classInstance.Invoke("Format", remainingParagraphWidth);
-            JCObject objFormat = (JCObject)retObjectFormat;
-            return new TextEmbeddedObjectMetrics(objFormat);
+            return new TextEmbeddedObjectMetrics(retObjectFormat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFormat != null ? retObjectFormat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFormat != null ? retObjectFormat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -198,10 +197,9 @@ public class TextEmbeddedObject extends system.windows.media.textformatting.Text
         java.lang.Object retObjectComputeBoundingBox = null;
         try {
             retObjectComputeBoundingBox = classInstance.Invoke("ComputeBoundingBox", rightToLeft, sideways);
-            JCObject objComputeBoundingBox = (JCObject)retObjectComputeBoundingBox;
-            return new Rect(objComputeBoundingBox);
+            return new Rect(retObjectComputeBoundingBox);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectComputeBoundingBox != null ? retObjectComputeBoundingBox.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectComputeBoundingBox != null ? retObjectComputeBoundingBox.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -265,10 +263,9 @@ public class TextEmbeddedObject extends system.windows.media.textformatting.Text
         java.lang.Object retObjectBreakAfter = null;
         try {
             retObjectBreakAfter = classInstance.Get("BreakAfter");
-            JCObject val = (JCObject)retObjectBreakAfter;
-            return new LineBreakCondition(val);
+            return new LineBreakCondition(retObjectBreakAfter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBreakAfter != null ? retObjectBreakAfter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBreakAfter != null ? retObjectBreakAfter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -287,10 +284,9 @@ public class TextEmbeddedObject extends system.windows.media.textformatting.Text
         java.lang.Object retObjectBreakBefore = null;
         try {
             retObjectBreakBefore = classInstance.Get("BreakBefore");
-            JCObject val = (JCObject)retObjectBreakBefore;
-            return new LineBreakCondition(val);
+            return new LineBreakCondition(retObjectBreakBefore);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBreakBefore != null ? retObjectBreakBefore.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBreakBefore != null ? retObjectBreakBefore.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

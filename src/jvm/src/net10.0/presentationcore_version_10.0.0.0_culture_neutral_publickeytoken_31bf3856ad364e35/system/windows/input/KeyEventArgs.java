@@ -315,10 +315,9 @@ public class KeyEventArgs extends system.windows.input.KeyboardEventArgs  {
         java.lang.Object retObjectDeadCharProcessedKey = null;
         try {
             retObjectDeadCharProcessedKey = classInstance.Get("DeadCharProcessedKey");
-            JCObject val = (JCObject)retObjectDeadCharProcessedKey;
-            return new Key(val);
+            return new Key(retObjectDeadCharProcessedKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeadCharProcessedKey != null ? retObjectDeadCharProcessedKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeadCharProcessedKey != null ? retObjectDeadCharProcessedKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -337,10 +336,9 @@ public class KeyEventArgs extends system.windows.input.KeyboardEventArgs  {
         java.lang.Object retObjectImeProcessedKey = null;
         try {
             retObjectImeProcessedKey = classInstance.Get("ImeProcessedKey");
-            JCObject val = (JCObject)retObjectImeProcessedKey;
-            return new Key(val);
+            return new Key(retObjectImeProcessedKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImeProcessedKey != null ? retObjectImeProcessedKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImeProcessedKey != null ? retObjectImeProcessedKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -359,10 +357,9 @@ public class KeyEventArgs extends system.windows.input.KeyboardEventArgs  {
         java.lang.Object retObjectKey = null;
         try {
             retObjectKey = classInstance.Get("Key");
-            JCObject val = (JCObject)retObjectKey;
-            return new Key(val);
+            return new Key(retObjectKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKey != null ? retObjectKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKey != null ? retObjectKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -381,10 +378,9 @@ public class KeyEventArgs extends system.windows.input.KeyboardEventArgs  {
         java.lang.Object retObjectSystemKey = null;
         try {
             retObjectSystemKey = classInstance.Get("SystemKey");
-            JCObject val = (JCObject)retObjectSystemKey;
-            return new Key(val);
+            return new Key(retObjectSystemKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSystemKey != null ? retObjectSystemKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSystemKey != null ? retObjectSystemKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -410,10 +406,9 @@ public class KeyEventArgs extends system.windows.input.KeyboardEventArgs  {
         java.lang.Object retObjectKeyStates = null;
         try {
             retObjectKeyStates = classInstance.Get("KeyStates");
-            JCObject val = (JCObject)retObjectKeyStates;
-            return new KeyStates(val);
+            return new KeyStates(retObjectKeyStates);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyStates != null ? retObjectKeyStates.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyStates != null ? retObjectKeyStates.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -432,10 +427,9 @@ public class KeyEventArgs extends system.windows.input.KeyboardEventArgs  {
         java.lang.Object retObjectInputSource = null;
         try {
             retObjectInputSource = classInstance.Get("InputSource");
-            JCObject val = (JCObject)retObjectInputSource;
-            return new PresentationSource(val);
+            return new PresentationSource(retObjectInputSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInputSource != null ? retObjectInputSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInputSource != null ? retObjectInputSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

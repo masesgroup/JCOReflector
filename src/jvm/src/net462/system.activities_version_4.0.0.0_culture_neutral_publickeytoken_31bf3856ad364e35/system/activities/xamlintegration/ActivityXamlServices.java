@@ -196,10 +196,9 @@ public class ActivityXamlServices extends NetObject  {
         java.lang.Object retObjectLoad = null;
         try {
             retObjectLoad = classType.Invoke("Load", stream == null ? null : stream.getJCOInstance());
-            JCObject objLoad = (JCObject)retObjectLoad;
-            return new Activity(objLoad);
+            return new Activity(retObjectLoad);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -242,10 +241,9 @@ public class ActivityXamlServices extends NetObject  {
         java.lang.Object retObjectLoad = null;
         try {
             retObjectLoad = classType.Invoke("Load", stream == null ? null : stream.getJCOInstance(), settings == null ? null : settings.getJCOInstance());
-            JCObject objLoad = (JCObject)retObjectLoad;
-            return new Activity(objLoad);
+            return new Activity(retObjectLoad);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -286,10 +284,9 @@ public class ActivityXamlServices extends NetObject  {
         java.lang.Object retObjectLoad = null;
         try {
             retObjectLoad = classType.Invoke("Load", textReader == null ? null : textReader.getJCOInstance());
-            JCObject objLoad = (JCObject)retObjectLoad;
-            return new Activity(objLoad);
+            return new Activity(retObjectLoad);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -332,10 +329,9 @@ public class ActivityXamlServices extends NetObject  {
         java.lang.Object retObjectLoad = null;
         try {
             retObjectLoad = classType.Invoke("Load", textReader == null ? null : textReader.getJCOInstance(), settings == null ? null : settings.getJCOInstance());
-            JCObject objLoad = (JCObject)retObjectLoad;
-            return new Activity(objLoad);
+            return new Activity(retObjectLoad);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -377,10 +373,9 @@ public class ActivityXamlServices extends NetObject  {
         java.lang.Object retObjectLoad = null;
         try {
             retObjectLoad = classType.Invoke("Load", fileName);
-            JCObject objLoad = (JCObject)retObjectLoad;
-            return new Activity(objLoad);
+            return new Activity(retObjectLoad);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -426,10 +421,9 @@ public class ActivityXamlServices extends NetObject  {
         java.lang.Object retObjectLoad = null;
         try {
             retObjectLoad = classType.Invoke("Load", fileName, settings == null ? null : settings.getJCOInstance());
-            JCObject objLoad = (JCObject)retObjectLoad;
-            return new Activity(objLoad);
+            return new Activity(retObjectLoad);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -467,10 +461,9 @@ public class ActivityXamlServices extends NetObject  {
         java.lang.Object retObjectLoad = null;
         try {
             retObjectLoad = classType.Invoke("Load", xmlReader == null ? null : xmlReader.getJCOInstance());
-            JCObject objLoad = (JCObject)retObjectLoad;
-            return new Activity(objLoad);
+            return new Activity(retObjectLoad);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -513,10 +506,9 @@ public class ActivityXamlServices extends NetObject  {
         java.lang.Object retObjectLoad = null;
         try {
             retObjectLoad = classType.Invoke("Load", xmlReader == null ? null : xmlReader.getJCOInstance(), settings == null ? null : settings.getJCOInstance());
-            JCObject objLoad = (JCObject)retObjectLoad;
-            return new Activity(objLoad);
+            return new Activity(retObjectLoad);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -543,10 +535,9 @@ public class ActivityXamlServices extends NetObject  {
         java.lang.Object retObjectCreateBuilderWriter = null;
         try {
             retObjectCreateBuilderWriter = classType.Invoke("CreateBuilderWriter", innerWriter == null ? null : innerWriter.getJCOInstance());
-            JCObject objCreateBuilderWriter = (JCObject)retObjectCreateBuilderWriter;
-            return new XamlWriter(objCreateBuilderWriter);
+            return new XamlWriter(retObjectCreateBuilderWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBuilderWriter != null ? retObjectCreateBuilderWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBuilderWriter != null ? retObjectCreateBuilderWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

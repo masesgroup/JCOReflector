@@ -389,10 +389,9 @@ public class ServiceAuthorizationBehavior extends NetObject  {
         java.lang.Object retObjectExternalAuthorizationPolicies = null;
         try {
             retObjectExternalAuthorizationPolicies = classInstance.Get("ExternalAuthorizationPolicies");
-            JCObject val = (JCObject)retObjectExternalAuthorizationPolicies;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectExternalAuthorizationPolicies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExternalAuthorizationPolicies != null ? retObjectExternalAuthorizationPolicies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExternalAuthorizationPolicies != null ? retObjectExternalAuthorizationPolicies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -444,10 +443,9 @@ public class ServiceAuthorizationBehavior extends NetObject  {
         java.lang.Object retObjectPrincipalPermissionMode = null;
         try {
             retObjectPrincipalPermissionMode = classInstance.Get("PrincipalPermissionMode");
-            JCObject val = (JCObject)retObjectPrincipalPermissionMode;
-            return new PrincipalPermissionMode(val);
+            return new PrincipalPermissionMode(retObjectPrincipalPermissionMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrincipalPermissionMode != null ? retObjectPrincipalPermissionMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrincipalPermissionMode != null ? retObjectPrincipalPermissionMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -495,10 +493,9 @@ public class ServiceAuthorizationBehavior extends NetObject  {
         java.lang.Object retObjectServiceAuthorizationManager = null;
         try {
             retObjectServiceAuthorizationManager = classInstance.Get("ServiceAuthorizationManager");
-            JCObject val = (JCObject)retObjectServiceAuthorizationManager;
-            return new ServiceAuthorizationManager(val);
+            return new ServiceAuthorizationManager(retObjectServiceAuthorizationManager);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServiceAuthorizationManager != null ? retObjectServiceAuthorizationManager.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServiceAuthorizationManager != null ? retObjectServiceAuthorizationManager.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -550,10 +547,9 @@ public class ServiceAuthorizationBehavior extends NetObject  {
         java.lang.Object retObjectRoleProvider = null;
         try {
             retObjectRoleProvider = classInstance.Get("RoleProvider");
-            JCObject val = (JCObject)retObjectRoleProvider;
-            return new RoleProvider(val);
+            return new RoleProvider(retObjectRoleProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRoleProvider != null ? retObjectRoleProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRoleProvider != null ? retObjectRoleProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -241,10 +241,9 @@ public class AssociatedMetadataTypeTypeDescriptionProvider extends system.compon
         java.lang.Object retObjectGetTypeDescriptor = null;
         try {
             retObjectGetTypeDescriptor = classInstance.Invoke("GetTypeDescriptor", objectType == null ? null : objectType.getJCOInstance(), instance == null ? null : instance.getJCOInstance());
-            JCObject objGetTypeDescriptor = (JCObject)retObjectGetTypeDescriptor;
-            return new ICustomTypeDescriptorImplementation(objGetTypeDescriptor);
+            return new ICustomTypeDescriptorImplementation(retObjectGetTypeDescriptor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTypeDescriptor != null ? retObjectGetTypeDescriptor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTypeDescriptor != null ? retObjectGetTypeDescriptor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

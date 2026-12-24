@@ -256,10 +256,9 @@ public class DataSource extends NetObject  {
         java.lang.Object retObjectSourceOfDefaultValue = null;
         try {
             retObjectSourceOfDefaultValue = classInstance.Get("SourceOfDefaultValue");
-            JCObject val = (JCObject)retObjectSourceOfDefaultValue;
-            return new DefaultValueSourceLocation(val);
+            return new DefaultValueSourceLocation(retObjectSourceOfDefaultValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSourceOfDefaultValue != null ? retObjectSourceOfDefaultValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSourceOfDefaultValue != null ? retObjectSourceOfDefaultValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

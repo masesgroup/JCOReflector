@@ -193,10 +193,9 @@ public class ReplicatorChildEventArgs extends system.EventArgs  {
         java.lang.Object retObjectInstanceData = null;
         try {
             retObjectInstanceData = classInstance.Get("InstanceData");
-            JCObject val = (JCObject)retObjectInstanceData;
-            return new NetObject(val);
+            return new NetObject(retObjectInstanceData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInstanceData != null ? retObjectInstanceData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInstanceData != null ? retObjectInstanceData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -215,10 +214,9 @@ public class ReplicatorChildEventArgs extends system.EventArgs  {
         java.lang.Object retObjectActivity = null;
         try {
             retObjectActivity = classInstance.Get("Activity");
-            JCObject val = (JCObject)retObjectActivity;
-            return new Activity(val);
+            return new Activity(retObjectActivity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivity != null ? retObjectActivity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivity != null ? retObjectActivity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

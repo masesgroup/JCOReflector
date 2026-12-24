@@ -224,10 +224,9 @@ public class ChannelWriter_1<T extends IJCOBridgeReflected> extends NetObject  {
         java.lang.Object retObjectWriteAsync = null;
         try {
             retObjectWriteAsync = classInstance.Invoke("WriteAsync", item == null ? null : ((IJCOBridgeReflected)item).getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objWriteAsync = (JCObject)retObjectWriteAsync;
-            return new ValueTask(objWriteAsync);
+            return new ValueTask(retObjectWriteAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriteAsync != null ? retObjectWriteAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriteAsync != null ? retObjectWriteAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -247,10 +246,9 @@ public class ChannelWriter_1<T extends IJCOBridgeReflected> extends NetObject  {
         java.lang.Object retObjectWaitToWriteAsync = null;
         try {
             retObjectWaitToWriteAsync = classInstance.Invoke("WaitToWriteAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objWaitToWriteAsync = (JCObject)retObjectWaitToWriteAsync;
-            return new ValueTask_1(objWaitToWriteAsync);
+            return new ValueTask_1(retObjectWaitToWriteAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitToWriteAsync != null ? retObjectWaitToWriteAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitToWriteAsync != null ? retObjectWaitToWriteAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

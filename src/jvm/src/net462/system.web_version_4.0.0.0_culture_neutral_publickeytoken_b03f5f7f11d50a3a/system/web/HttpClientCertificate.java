@@ -527,10 +527,9 @@ public class HttpClientCertificate extends system.collections.specialized.NameVa
         java.lang.Object retObjectValidFrom = null;
         try {
             retObjectValidFrom = classInstance.Get("ValidFrom");
-            JCObject val = (JCObject)retObjectValidFrom;
-            return new DateTime(val);
+            return new DateTime(retObjectValidFrom);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidFrom != null ? retObjectValidFrom.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidFrom != null ? retObjectValidFrom.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -549,10 +548,9 @@ public class HttpClientCertificate extends system.collections.specialized.NameVa
         java.lang.Object retObjectValidUntil = null;
         try {
             retObjectValidUntil = classInstance.Get("ValidUntil");
-            JCObject val = (JCObject)retObjectValidUntil;
-            return new DateTime(val);
+            return new DateTime(retObjectValidUntil);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidUntil != null ? retObjectValidUntil.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidUntil != null ? retObjectValidUntil.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

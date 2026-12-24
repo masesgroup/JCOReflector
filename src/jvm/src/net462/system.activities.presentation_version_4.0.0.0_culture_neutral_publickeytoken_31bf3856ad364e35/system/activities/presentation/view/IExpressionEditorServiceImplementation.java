@@ -167,10 +167,9 @@ public class IExpressionEditorServiceImplementation extends NetObject implements
         java.lang.Object retObjectCreateExpressionEditor = null;
         try {
             retObjectCreateExpressionEditor = classInstance.Invoke("CreateExpressionEditor", assemblies == null ? null : assemblies.getJCOInstance(), importedNamespaces == null ? null : importedNamespaces.getJCOInstance(), variables == null ? null : variables.getJCOInstance(), text);
-            JCObject objCreateExpressionEditor = (JCObject)retObjectCreateExpressionEditor;
-            return new IExpressionEditorInstanceImplementation(objCreateExpressionEditor);
+            return new IExpressionEditorInstanceImplementation(retObjectCreateExpressionEditor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateExpressionEditor != null ? retObjectCreateExpressionEditor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateExpressionEditor != null ? retObjectCreateExpressionEditor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -194,10 +193,9 @@ public class IExpressionEditorServiceImplementation extends NetObject implements
         java.lang.Object retObjectCreateExpressionEditor = null;
         try {
             retObjectCreateExpressionEditor = classInstance.Invoke("CreateExpressionEditor", assemblies == null ? null : assemblies.getJCOInstance(), importedNamespaces == null ? null : importedNamespaces.getJCOInstance(), variables == null ? null : variables.getJCOInstance(), text, expressionType == null ? null : expressionType.getJCOInstance());
-            JCObject objCreateExpressionEditor = (JCObject)retObjectCreateExpressionEditor;
-            return new IExpressionEditorInstanceImplementation(objCreateExpressionEditor);
+            return new IExpressionEditorInstanceImplementation(retObjectCreateExpressionEditor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateExpressionEditor != null ? retObjectCreateExpressionEditor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateExpressionEditor != null ? retObjectCreateExpressionEditor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -222,10 +220,9 @@ public class IExpressionEditorServiceImplementation extends NetObject implements
         java.lang.Object retObjectCreateExpressionEditor = null;
         try {
             retObjectCreateExpressionEditor = classInstance.Invoke("CreateExpressionEditor", assemblies == null ? null : assemblies.getJCOInstance(), importedNamespaces == null ? null : importedNamespaces.getJCOInstance(), variables == null ? null : variables.getJCOInstance(), text, expressionType == null ? null : expressionType.getJCOInstance(), initialSize == null ? null : initialSize.getJCOInstance());
-            JCObject objCreateExpressionEditor = (JCObject)retObjectCreateExpressionEditor;
-            return new IExpressionEditorInstanceImplementation(objCreateExpressionEditor);
+            return new IExpressionEditorInstanceImplementation(retObjectCreateExpressionEditor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateExpressionEditor != null ? retObjectCreateExpressionEditor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateExpressionEditor != null ? retObjectCreateExpressionEditor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -249,10 +246,9 @@ public class IExpressionEditorServiceImplementation extends NetObject implements
         java.lang.Object retObjectCreateExpressionEditor = null;
         try {
             retObjectCreateExpressionEditor = classInstance.Invoke("CreateExpressionEditor", assemblies == null ? null : assemblies.getJCOInstance(), importedNamespaces == null ? null : importedNamespaces.getJCOInstance(), variables == null ? null : variables.getJCOInstance(), text, initialSize == null ? null : initialSize.getJCOInstance());
-            JCObject objCreateExpressionEditor = (JCObject)retObjectCreateExpressionEditor;
-            return new IExpressionEditorInstanceImplementation(objCreateExpressionEditor);
+            return new IExpressionEditorInstanceImplementation(retObjectCreateExpressionEditor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateExpressionEditor != null ? retObjectCreateExpressionEditor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateExpressionEditor != null ? retObjectCreateExpressionEditor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -172,10 +172,9 @@ public class ResourceKey extends system.windows.markup.MarkupExtension  {
         java.lang.Object retObjectProvideValue = null;
         try {
             retObjectProvideValue = classInstance.Invoke("ProvideValue", serviceProvider == null ? null : serviceProvider.getJCOInstance());
-            JCObject objProvideValue = (JCObject)retObjectProvideValue;
-            return new NetObject(objProvideValue);
+            return new NetObject(retObjectProvideValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProvideValue != null ? retObjectProvideValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProvideValue != null ? retObjectProvideValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -198,10 +197,9 @@ public class ResourceKey extends system.windows.markup.MarkupExtension  {
         java.lang.Object retObjectAssembly = null;
         try {
             retObjectAssembly = classInstance.Get("Assembly");
-            JCObject val = (JCObject)retObjectAssembly;
-            return new Assembly(val);
+            return new Assembly(retObjectAssembly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAssembly != null ? retObjectAssembly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAssembly != null ? retObjectAssembly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

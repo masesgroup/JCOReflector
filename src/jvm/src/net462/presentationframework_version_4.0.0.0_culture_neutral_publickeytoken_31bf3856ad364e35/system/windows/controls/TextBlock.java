@@ -503,10 +503,9 @@ public class TextBlock extends system.windows.FrameworkElement  {
         java.lang.Object retObjectGetPositionFromPoint = null;
         try {
             retObjectGetPositionFromPoint = classInstance.Invoke("GetPositionFromPoint", point == null ? null : point.getJCOInstance(), snapToText);
-            JCObject objGetPositionFromPoint = (JCObject)retObjectGetPositionFromPoint;
-            return new TextPointer(objGetPositionFromPoint);
+            return new TextPointer(retObjectGetPositionFromPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPositionFromPoint != null ? retObjectGetPositionFromPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPositionFromPoint != null ? retObjectGetPositionFromPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -534,10 +533,9 @@ public class TextBlock extends system.windows.FrameworkElement  {
         java.lang.Object retObjectGetFontStretch = null;
         try {
             retObjectGetFontStretch = classType.Invoke("GetFontStretch", element == null ? null : element.getJCOInstance());
-            JCObject objGetFontStretch = (JCObject)retObjectGetFontStretch;
-            return new FontStretch(objGetFontStretch);
+            return new FontStretch(retObjectGetFontStretch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFontStretch != null ? retObjectGetFontStretch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFontStretch != null ? retObjectGetFontStretch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -565,10 +563,9 @@ public class TextBlock extends system.windows.FrameworkElement  {
         java.lang.Object retObjectGetFontStyle = null;
         try {
             retObjectGetFontStyle = classType.Invoke("GetFontStyle", element == null ? null : element.getJCOInstance());
-            JCObject objGetFontStyle = (JCObject)retObjectGetFontStyle;
-            return new FontStyle(objGetFontStyle);
+            return new FontStyle(retObjectGetFontStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFontStyle != null ? retObjectGetFontStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFontStyle != null ? retObjectGetFontStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -596,10 +593,9 @@ public class TextBlock extends system.windows.FrameworkElement  {
         java.lang.Object retObjectGetFontWeight = null;
         try {
             retObjectGetFontWeight = classType.Invoke("GetFontWeight", element == null ? null : element.getJCOInstance());
-            JCObject objGetFontWeight = (JCObject)retObjectGetFontWeight;
-            return new FontWeight(objGetFontWeight);
+            return new FontWeight(retObjectGetFontWeight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFontWeight != null ? retObjectGetFontWeight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFontWeight != null ? retObjectGetFontWeight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -627,10 +623,9 @@ public class TextBlock extends system.windows.FrameworkElement  {
         java.lang.Object retObjectGetLineStackingStrategy = null;
         try {
             retObjectGetLineStackingStrategy = classType.Invoke("GetLineStackingStrategy", element == null ? null : element.getJCOInstance());
-            JCObject objGetLineStackingStrategy = (JCObject)retObjectGetLineStackingStrategy;
-            return new LineStackingStrategy(objGetLineStackingStrategy);
+            return new LineStackingStrategy(retObjectGetLineStackingStrategy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLineStackingStrategy != null ? retObjectGetLineStackingStrategy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLineStackingStrategy != null ? retObjectGetLineStackingStrategy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -658,10 +653,9 @@ public class TextBlock extends system.windows.FrameworkElement  {
         java.lang.Object retObjectGetForeground = null;
         try {
             retObjectGetForeground = classType.Invoke("GetForeground", element == null ? null : element.getJCOInstance());
-            JCObject objGetForeground = (JCObject)retObjectGetForeground;
-            return new Brush(objGetForeground);
+            return new Brush(retObjectGetForeground);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetForeground != null ? retObjectGetForeground.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetForeground != null ? retObjectGetForeground.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -689,10 +683,9 @@ public class TextBlock extends system.windows.FrameworkElement  {
         java.lang.Object retObjectGetFontFamily = null;
         try {
             retObjectGetFontFamily = classType.Invoke("GetFontFamily", element == null ? null : element.getJCOInstance());
-            JCObject objGetFontFamily = (JCObject)retObjectGetFontFamily;
-            return new FontFamily(objGetFontFamily);
+            return new FontFamily(retObjectGetFontFamily);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFontFamily != null ? retObjectGetFontFamily.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFontFamily != null ? retObjectGetFontFamily.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -720,10 +713,9 @@ public class TextBlock extends system.windows.FrameworkElement  {
         java.lang.Object retObjectGetTextAlignment = null;
         try {
             retObjectGetTextAlignment = classType.Invoke("GetTextAlignment", element == null ? null : element.getJCOInstance());
-            JCObject objGetTextAlignment = (JCObject)retObjectGetTextAlignment;
-            return new TextAlignment(objGetTextAlignment);
+            return new TextAlignment(retObjectGetTextAlignment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTextAlignment != null ? retObjectGetTextAlignment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTextAlignment != null ? retObjectGetTextAlignment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1444,10 +1436,9 @@ public class TextBlock extends system.windows.FrameworkElement  {
         java.lang.Object retObjectInlines = null;
         try {
             retObjectInlines = classInstance.Get("Inlines");
-            JCObject val = (JCObject)retObjectInlines;
-            return new InlineCollection(val);
+            return new InlineCollection(retObjectInlines);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInlines != null ? retObjectInlines.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInlines != null ? retObjectInlines.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1474,10 +1465,9 @@ public class TextBlock extends system.windows.FrameworkElement  {
         java.lang.Object retObjectContentEnd = null;
         try {
             retObjectContentEnd = classInstance.Get("ContentEnd");
-            JCObject val = (JCObject)retObjectContentEnd;
-            return new TextPointer(val);
+            return new TextPointer(retObjectContentEnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContentEnd != null ? retObjectContentEnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContentEnd != null ? retObjectContentEnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1504,10 +1494,9 @@ public class TextBlock extends system.windows.FrameworkElement  {
         java.lang.Object retObjectContentStart = null;
         try {
             retObjectContentStart = classInstance.Get("ContentStart");
-            JCObject val = (JCObject)retObjectContentStart;
-            return new TextPointer(val);
+            return new TextPointer(retObjectContentStart);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContentStart != null ? retObjectContentStart.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContentStart != null ? retObjectContentStart.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1527,10 +1516,9 @@ public class TextBlock extends system.windows.FrameworkElement  {
         java.lang.Object retObjectTypography = null;
         try {
             retObjectTypography = classInstance.Get("Typography");
-            JCObject val = (JCObject)retObjectTypography;
-            return new Typography(val);
+            return new Typography(retObjectTypography);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTypography != null ? retObjectTypography.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTypography != null ? retObjectTypography.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1557,10 +1545,9 @@ public class TextBlock extends system.windows.FrameworkElement  {
         java.lang.Object retObjectFontStretch = null;
         try {
             retObjectFontStretch = classInstance.Get("FontStretch");
-            JCObject val = (JCObject)retObjectFontStretch;
-            return new FontStretch(val);
+            return new FontStretch(retObjectFontStretch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFontStretch != null ? retObjectFontStretch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFontStretch != null ? retObjectFontStretch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1612,10 +1599,9 @@ public class TextBlock extends system.windows.FrameworkElement  {
         java.lang.Object retObjectFontStyle = null;
         try {
             retObjectFontStyle = classInstance.Get("FontStyle");
-            JCObject val = (JCObject)retObjectFontStyle;
-            return new FontStyle(val);
+            return new FontStyle(retObjectFontStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFontStyle != null ? retObjectFontStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFontStyle != null ? retObjectFontStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1667,10 +1653,9 @@ public class TextBlock extends system.windows.FrameworkElement  {
         java.lang.Object retObjectFontWeight = null;
         try {
             retObjectFontWeight = classInstance.Get("FontWeight");
-            JCObject val = (JCObject)retObjectFontWeight;
-            return new FontWeight(val);
+            return new FontWeight(retObjectFontWeight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFontWeight != null ? retObjectFontWeight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFontWeight != null ? retObjectFontWeight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1714,10 +1699,9 @@ public class TextBlock extends system.windows.FrameworkElement  {
         java.lang.Object retObjectBreakAfter = null;
         try {
             retObjectBreakAfter = classInstance.Get("BreakAfter");
-            JCObject val = (JCObject)retObjectBreakAfter;
-            return new LineBreakCondition(val);
+            return new LineBreakCondition(retObjectBreakAfter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBreakAfter != null ? retObjectBreakAfter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBreakAfter != null ? retObjectBreakAfter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1736,10 +1720,9 @@ public class TextBlock extends system.windows.FrameworkElement  {
         java.lang.Object retObjectBreakBefore = null;
         try {
             retObjectBreakBefore = classInstance.Get("BreakBefore");
-            JCObject val = (JCObject)retObjectBreakBefore;
-            return new LineBreakCondition(val);
+            return new LineBreakCondition(retObjectBreakBefore);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBreakBefore != null ? retObjectBreakBefore.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBreakBefore != null ? retObjectBreakBefore.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1766,10 +1749,9 @@ public class TextBlock extends system.windows.FrameworkElement  {
         java.lang.Object retObjectLineStackingStrategy = null;
         try {
             retObjectLineStackingStrategy = classInstance.Get("LineStackingStrategy");
-            JCObject val = (JCObject)retObjectLineStackingStrategy;
-            return new LineStackingStrategy(val);
+            return new LineStackingStrategy(retObjectLineStackingStrategy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLineStackingStrategy != null ? retObjectLineStackingStrategy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLineStackingStrategy != null ? retObjectLineStackingStrategy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1821,10 +1803,9 @@ public class TextBlock extends system.windows.FrameworkElement  {
         java.lang.Object retObjectBackground = null;
         try {
             retObjectBackground = classInstance.Get("Background");
-            JCObject val = (JCObject)retObjectBackground;
-            return new Brush(val);
+            return new Brush(retObjectBackground);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBackground != null ? retObjectBackground.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBackground != null ? retObjectBackground.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1876,10 +1857,9 @@ public class TextBlock extends system.windows.FrameworkElement  {
         java.lang.Object retObjectForeground = null;
         try {
             retObjectForeground = classInstance.Get("Foreground");
-            JCObject val = (JCObject)retObjectForeground;
-            return new Brush(val);
+            return new Brush(retObjectForeground);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForeground != null ? retObjectForeground.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForeground != null ? retObjectForeground.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1931,10 +1911,9 @@ public class TextBlock extends system.windows.FrameworkElement  {
         java.lang.Object retObjectFontFamily = null;
         try {
             retObjectFontFamily = classInstance.Get("FontFamily");
-            JCObject val = (JCObject)retObjectFontFamily;
-            return new FontFamily(val);
+            return new FontFamily(retObjectFontFamily);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFontFamily != null ? retObjectFontFamily.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFontFamily != null ? retObjectFontFamily.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1986,10 +1965,9 @@ public class TextBlock extends system.windows.FrameworkElement  {
         java.lang.Object retObjectTextEffects = null;
         try {
             retObjectTextEffects = classInstance.Get("TextEffects");
-            JCObject val = (JCObject)retObjectTextEffects;
-            return new TextEffectCollection(val);
+            return new TextEffectCollection(retObjectTextEffects);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextEffects != null ? retObjectTextEffects.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextEffects != null ? retObjectTextEffects.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2041,10 +2019,9 @@ public class TextBlock extends system.windows.FrameworkElement  {
         java.lang.Object retObjectTextAlignment = null;
         try {
             retObjectTextAlignment = classInstance.Get("TextAlignment");
-            JCObject val = (JCObject)retObjectTextAlignment;
-            return new TextAlignment(val);
+            return new TextAlignment(retObjectTextAlignment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextAlignment != null ? retObjectTextAlignment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextAlignment != null ? retObjectTextAlignment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2096,10 +2073,9 @@ public class TextBlock extends system.windows.FrameworkElement  {
         java.lang.Object retObjectTextDecorations = null;
         try {
             retObjectTextDecorations = classInstance.Get("TextDecorations");
-            JCObject val = (JCObject)retObjectTextDecorations;
-            return new TextDecorationCollection(val);
+            return new TextDecorationCollection(retObjectTextDecorations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextDecorations != null ? retObjectTextDecorations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextDecorations != null ? retObjectTextDecorations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2151,10 +2127,9 @@ public class TextBlock extends system.windows.FrameworkElement  {
         java.lang.Object retObjectTextTrimming = null;
         try {
             retObjectTextTrimming = classInstance.Get("TextTrimming");
-            JCObject val = (JCObject)retObjectTextTrimming;
-            return new TextTrimming(val);
+            return new TextTrimming(retObjectTextTrimming);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextTrimming != null ? retObjectTextTrimming.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextTrimming != null ? retObjectTextTrimming.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2206,10 +2181,9 @@ public class TextBlock extends system.windows.FrameworkElement  {
         java.lang.Object retObjectTextWrapping = null;
         try {
             retObjectTextWrapping = classInstance.Get("TextWrapping");
-            JCObject val = (JCObject)retObjectTextWrapping;
-            return new TextWrapping(val);
+            return new TextWrapping(retObjectTextWrapping);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextWrapping != null ? retObjectTextWrapping.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextWrapping != null ? retObjectTextWrapping.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2261,10 +2235,9 @@ public class TextBlock extends system.windows.FrameworkElement  {
         java.lang.Object retObjectPadding = null;
         try {
             retObjectPadding = classInstance.Get("Padding");
-            JCObject val = (JCObject)retObjectPadding;
-            return new Thickness(val);
+            return new Thickness(retObjectPadding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

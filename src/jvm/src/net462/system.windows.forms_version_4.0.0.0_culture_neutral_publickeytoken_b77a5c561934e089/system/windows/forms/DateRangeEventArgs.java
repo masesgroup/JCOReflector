@@ -193,10 +193,9 @@ public class DateRangeEventArgs extends system.EventArgs  {
         java.lang.Object retObjectEnd = null;
         try {
             retObjectEnd = classInstance.Get("End");
-            JCObject val = (JCObject)retObjectEnd;
-            return new DateTime(val);
+            return new DateTime(retObjectEnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnd != null ? retObjectEnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnd != null ? retObjectEnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -215,10 +214,9 @@ public class DateRangeEventArgs extends system.EventArgs  {
         java.lang.Object retObjectStart = null;
         try {
             retObjectStart = classInstance.Get("Start");
-            JCObject val = (JCObject)retObjectStart;
-            return new DateTime(val);
+            return new DateTime(retObjectStart);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStart != null ? retObjectStart.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStart != null ? retObjectStart.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -237,10 +237,9 @@ public class ToolStripContentPanelRenderEventArgs extends system.EventArgs  {
         java.lang.Object retObjectGraphics = null;
         try {
             retObjectGraphics = classInstance.Get("Graphics");
-            JCObject val = (JCObject)retObjectGraphics;
-            return new Graphics(val);
+            return new Graphics(retObjectGraphics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGraphics != null ? retObjectGraphics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGraphics != null ? retObjectGraphics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -259,10 +258,9 @@ public class ToolStripContentPanelRenderEventArgs extends system.EventArgs  {
         java.lang.Object retObjectToolStripContentPanel = null;
         try {
             retObjectToolStripContentPanel = classInstance.Get("ToolStripContentPanel");
-            JCObject val = (JCObject)retObjectToolStripContentPanel;
-            return new ToolStripContentPanel(val);
+            return new ToolStripContentPanel(retObjectToolStripContentPanel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToolStripContentPanel != null ? retObjectToolStripContentPanel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToolStripContentPanel != null ? retObjectToolStripContentPanel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

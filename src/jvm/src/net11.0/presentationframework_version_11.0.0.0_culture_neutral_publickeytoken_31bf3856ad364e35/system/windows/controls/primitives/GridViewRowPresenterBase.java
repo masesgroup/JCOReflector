@@ -198,10 +198,9 @@ public class GridViewRowPresenterBase extends system.windows.FrameworkElement  {
         java.lang.Object retObjectColumns = null;
         try {
             retObjectColumns = classInstance.Get("Columns");
-            JCObject val = (JCObject)retObjectColumns;
-            return new GridViewColumnCollection(val);
+            return new GridViewColumnCollection(retObjectColumns);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColumns != null ? retObjectColumns.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColumns != null ? retObjectColumns.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

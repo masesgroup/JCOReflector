@@ -176,10 +176,9 @@ public class DistributedCacheEntryExtensions extends NetObject  {
         java.lang.Object retObjectSetAbsoluteExpiration = null;
         try {
             retObjectSetAbsoluteExpiration = classType.Invoke("SetAbsoluteExpiration", options == null ? null : options.getJCOInstance(), absolute == null ? null : absolute.getJCOInstance());
-            JCObject objSetAbsoluteExpiration = (JCObject)retObjectSetAbsoluteExpiration;
-            return new DistributedCacheEntryOptions(objSetAbsoluteExpiration);
+            return new DistributedCacheEntryOptions(retObjectSetAbsoluteExpiration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSetAbsoluteExpiration != null ? retObjectSetAbsoluteExpiration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSetAbsoluteExpiration != null ? retObjectSetAbsoluteExpiration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -209,10 +208,9 @@ public class DistributedCacheEntryExtensions extends NetObject  {
         java.lang.Object retObjectSetAbsoluteExpiration = null;
         try {
             retObjectSetAbsoluteExpiration = classType.Invoke("SetAbsoluteExpiration", options == null ? null : options.getJCOInstance(), relative == null ? null : relative.getJCOInstance());
-            JCObject objSetAbsoluteExpiration = (JCObject)retObjectSetAbsoluteExpiration;
-            return new DistributedCacheEntryOptions(objSetAbsoluteExpiration);
+            return new DistributedCacheEntryOptions(retObjectSetAbsoluteExpiration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSetAbsoluteExpiration != null ? retObjectSetAbsoluteExpiration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSetAbsoluteExpiration != null ? retObjectSetAbsoluteExpiration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -242,10 +240,9 @@ public class DistributedCacheEntryExtensions extends NetObject  {
         java.lang.Object retObjectSetSlidingExpiration = null;
         try {
             retObjectSetSlidingExpiration = classType.Invoke("SetSlidingExpiration", options == null ? null : options.getJCOInstance(), offset == null ? null : offset.getJCOInstance());
-            JCObject objSetSlidingExpiration = (JCObject)retObjectSetSlidingExpiration;
-            return new DistributedCacheEntryOptions(objSetSlidingExpiration);
+            return new DistributedCacheEntryOptions(retObjectSetSlidingExpiration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSetSlidingExpiration != null ? retObjectSetSlidingExpiration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSetSlidingExpiration != null ? retObjectSetSlidingExpiration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

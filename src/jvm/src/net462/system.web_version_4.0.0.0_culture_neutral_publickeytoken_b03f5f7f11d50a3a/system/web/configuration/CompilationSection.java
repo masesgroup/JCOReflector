@@ -1386,10 +1386,9 @@ public class CompilationSection extends system.configuration.ConfigurationSectio
         java.lang.Object retObjectBatchTimeout = null;
         try {
             retObjectBatchTimeout = classInstance.Get("BatchTimeout");
-            JCObject val = (JCObject)retObjectBatchTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectBatchTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBatchTimeout != null ? retObjectBatchTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBatchTimeout != null ? retObjectBatchTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1451,10 +1450,9 @@ public class CompilationSection extends system.configuration.ConfigurationSectio
         java.lang.Object retObjectAssemblies = null;
         try {
             retObjectAssemblies = classInstance.Get("Assemblies");
-            JCObject val = (JCObject)retObjectAssemblies;
-            return new AssemblyCollection(val);
+            return new AssemblyCollection(retObjectAssemblies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAssemblies != null ? retObjectAssemblies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAssemblies != null ? retObjectAssemblies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1486,10 +1484,9 @@ public class CompilationSection extends system.configuration.ConfigurationSectio
         java.lang.Object retObjectBuildProviders = null;
         try {
             retObjectBuildProviders = classInstance.Get("BuildProviders");
-            JCObject val = (JCObject)retObjectBuildProviders;
-            return new BuildProviderCollection(val);
+            return new BuildProviderCollection(retObjectBuildProviders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuildProviders != null ? retObjectBuildProviders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuildProviders != null ? retObjectBuildProviders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1521,10 +1518,9 @@ public class CompilationSection extends system.configuration.ConfigurationSectio
         java.lang.Object retObjectCodeSubDirectories = null;
         try {
             retObjectCodeSubDirectories = classInstance.Get("CodeSubDirectories");
-            JCObject val = (JCObject)retObjectCodeSubDirectories;
-            return new CodeSubDirectoriesCollection(val);
+            return new CodeSubDirectoriesCollection(retObjectCodeSubDirectories);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCodeSubDirectories != null ? retObjectCodeSubDirectories.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCodeSubDirectories != null ? retObjectCodeSubDirectories.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1556,10 +1552,9 @@ public class CompilationSection extends system.configuration.ConfigurationSectio
         java.lang.Object retObjectCompilers = null;
         try {
             retObjectCompilers = classInstance.Get("Compilers");
-            JCObject val = (JCObject)retObjectCompilers;
-            return new CompilerCollection(val);
+            return new CompilerCollection(retObjectCompilers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompilers != null ? retObjectCompilers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompilers != null ? retObjectCompilers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1591,10 +1586,9 @@ public class CompilationSection extends system.configuration.ConfigurationSectio
         java.lang.Object retObjectExpressionBuilders = null;
         try {
             retObjectExpressionBuilders = classInstance.Get("ExpressionBuilders");
-            JCObject val = (JCObject)retObjectExpressionBuilders;
-            return new ExpressionBuilderCollection(val);
+            return new ExpressionBuilderCollection(retObjectExpressionBuilders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpressionBuilders != null ? retObjectExpressionBuilders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpressionBuilders != null ? retObjectExpressionBuilders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1627,10 +1621,9 @@ public class CompilationSection extends system.configuration.ConfigurationSectio
         java.lang.Object retObjectFolderLevelBuildProviders = null;
         try {
             retObjectFolderLevelBuildProviders = classInstance.Get("FolderLevelBuildProviders");
-            JCObject val = (JCObject)retObjectFolderLevelBuildProviders;
-            return new FolderLevelBuildProviderCollection(val);
+            return new FolderLevelBuildProviderCollection(retObjectFolderLevelBuildProviders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFolderLevelBuildProviders != null ? retObjectFolderLevelBuildProviders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFolderLevelBuildProviders != null ? retObjectFolderLevelBuildProviders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1662,10 +1655,9 @@ public class CompilationSection extends system.configuration.ConfigurationSectio
         java.lang.Object retObjectProfileGuidedOptimizations = null;
         try {
             retObjectProfileGuidedOptimizations = classInstance.Get("ProfileGuidedOptimizations");
-            JCObject val = (JCObject)retObjectProfileGuidedOptimizations;
-            return new ProfileGuidedOptimizationsFlags(val);
+            return new ProfileGuidedOptimizationsFlags(retObjectProfileGuidedOptimizations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProfileGuidedOptimizations != null ? retObjectProfileGuidedOptimizations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProfileGuidedOptimizations != null ? retObjectProfileGuidedOptimizations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -170,10 +170,9 @@ public class LightLambda extends NetObject  {
         java.lang.Object retObjectRun = null;
         try {
             retObjectRun = classInstance.Invoke("Run", (java.lang.Object)toObjectFromArray(arguments));
-            JCObject objRun = (JCObject)retObjectRun;
-            return new NetObject(objRun);
+            return new NetObject(retObjectRun);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRun != null ? retObjectRun.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRun != null ? retObjectRun.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -193,10 +192,9 @@ public class LightLambda extends NetObject  {
         java.lang.Object retObjectRunVoid = null;
         try {
             retObjectRunVoid = classInstance.Invoke("RunVoid", (java.lang.Object)toObjectFromArray(arguments));
-            JCObject objRunVoid = (JCObject)retObjectRunVoid;
-            return new NetObject(objRunVoid);
+            return new NetObject(retObjectRunVoid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRunVoid != null ? retObjectRunVoid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRunVoid != null ? retObjectRunVoid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

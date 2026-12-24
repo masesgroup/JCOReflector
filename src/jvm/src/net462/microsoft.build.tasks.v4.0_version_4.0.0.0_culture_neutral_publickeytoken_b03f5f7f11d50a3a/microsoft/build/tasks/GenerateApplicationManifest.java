@@ -309,10 +309,9 @@ public class GenerateApplicationManifest extends microsoft.build.tasks.GenerateM
         java.lang.Object retObjectConfigFile = null;
         try {
             retObjectConfigFile = classInstance.Get("ConfigFile");
-            JCObject val = (JCObject)retObjectConfigFile;
-            return new ITaskItemImplementation(val);
+            return new ITaskItemImplementation(retObjectConfigFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConfigFile != null ? retObjectConfigFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConfigFile != null ? retObjectConfigFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -348,10 +347,9 @@ public class GenerateApplicationManifest extends microsoft.build.tasks.GenerateM
         java.lang.Object retObjectIconFile = null;
         try {
             retObjectIconFile = classInstance.Get("IconFile");
-            JCObject val = (JCObject)retObjectIconFile;
-            return new ITaskItemImplementation(val);
+            return new ITaskItemImplementation(retObjectIconFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIconFile != null ? retObjectIconFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIconFile != null ? retObjectIconFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -387,10 +385,9 @@ public class GenerateApplicationManifest extends microsoft.build.tasks.GenerateM
         java.lang.Object retObjectTrustInfoFile = null;
         try {
             retObjectTrustInfoFile = classInstance.Get("TrustInfoFile");
-            JCObject val = (JCObject)retObjectTrustInfoFile;
-            return new ITaskItemImplementation(val);
+            return new ITaskItemImplementation(retObjectTrustInfoFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrustInfoFile != null ? retObjectTrustInfoFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrustInfoFile != null ? retObjectTrustInfoFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

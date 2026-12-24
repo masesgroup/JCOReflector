@@ -191,10 +191,9 @@ public class IPGlobalProperties extends NetObject  {
         java.lang.Object retObjectBeginGetUnicastAddresses = null;
         try {
             retObjectBeginGetUnicastAddresses = classInstance.Invoke("BeginGetUnicastAddresses", callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginGetUnicastAddresses = (JCObject)retObjectBeginGetUnicastAddresses;
-            return new IAsyncResultImplementation(objBeginGetUnicastAddresses);
+            return new IAsyncResultImplementation(retObjectBeginGetUnicastAddresses);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginGetUnicastAddresses != null ? retObjectBeginGetUnicastAddresses.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginGetUnicastAddresses != null ? retObjectBeginGetUnicastAddresses.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -269,10 +268,9 @@ public class IPGlobalProperties extends NetObject  {
         java.lang.Object retObjectGetIcmpV4Statistics = null;
         try {
             retObjectGetIcmpV4Statistics = classInstance.Invoke("GetIcmpV4Statistics");
-            JCObject objGetIcmpV4Statistics = (JCObject)retObjectGetIcmpV4Statistics;
-            return new IcmpV4Statistics(objGetIcmpV4Statistics);
+            return new IcmpV4Statistics(retObjectGetIcmpV4Statistics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetIcmpV4Statistics != null ? retObjectGetIcmpV4Statistics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetIcmpV4Statistics != null ? retObjectGetIcmpV4Statistics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -291,10 +289,9 @@ public class IPGlobalProperties extends NetObject  {
         java.lang.Object retObjectGetIcmpV6Statistics = null;
         try {
             retObjectGetIcmpV6Statistics = classInstance.Invoke("GetIcmpV6Statistics");
-            JCObject objGetIcmpV6Statistics = (JCObject)retObjectGetIcmpV6Statistics;
-            return new IcmpV6Statistics(objGetIcmpV6Statistics);
+            return new IcmpV6Statistics(retObjectGetIcmpV6Statistics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetIcmpV6Statistics != null ? retObjectGetIcmpV6Statistics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetIcmpV6Statistics != null ? retObjectGetIcmpV6Statistics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -313,10 +310,9 @@ public class IPGlobalProperties extends NetObject  {
         java.lang.Object retObjectGetIPGlobalProperties = null;
         try {
             retObjectGetIPGlobalProperties = classType.Invoke("GetIPGlobalProperties");
-            JCObject objGetIPGlobalProperties = (JCObject)retObjectGetIPGlobalProperties;
-            return new IPGlobalProperties(objGetIPGlobalProperties);
+            return new IPGlobalProperties(retObjectGetIPGlobalProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetIPGlobalProperties != null ? retObjectGetIPGlobalProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetIPGlobalProperties != null ? retObjectGetIPGlobalProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -335,10 +331,9 @@ public class IPGlobalProperties extends NetObject  {
         java.lang.Object retObjectGetIPv4GlobalStatistics = null;
         try {
             retObjectGetIPv4GlobalStatistics = classInstance.Invoke("GetIPv4GlobalStatistics");
-            JCObject objGetIPv4GlobalStatistics = (JCObject)retObjectGetIPv4GlobalStatistics;
-            return new IPGlobalStatistics(objGetIPv4GlobalStatistics);
+            return new IPGlobalStatistics(retObjectGetIPv4GlobalStatistics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetIPv4GlobalStatistics != null ? retObjectGetIPv4GlobalStatistics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetIPv4GlobalStatistics != null ? retObjectGetIPv4GlobalStatistics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -357,10 +352,9 @@ public class IPGlobalProperties extends NetObject  {
         java.lang.Object retObjectGetIPv6GlobalStatistics = null;
         try {
             retObjectGetIPv6GlobalStatistics = classInstance.Invoke("GetIPv6GlobalStatistics");
-            JCObject objGetIPv6GlobalStatistics = (JCObject)retObjectGetIPv6GlobalStatistics;
-            return new IPGlobalStatistics(objGetIPv6GlobalStatistics);
+            return new IPGlobalStatistics(retObjectGetIPv6GlobalStatistics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetIPv6GlobalStatistics != null ? retObjectGetIPv6GlobalStatistics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetIPv6GlobalStatistics != null ? retObjectGetIPv6GlobalStatistics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -407,10 +401,9 @@ public class IPGlobalProperties extends NetObject  {
         java.lang.Object retObjectGetTcpIPv4Statistics = null;
         try {
             retObjectGetTcpIPv4Statistics = classInstance.Invoke("GetTcpIPv4Statistics");
-            JCObject objGetTcpIPv4Statistics = (JCObject)retObjectGetTcpIPv4Statistics;
-            return new TcpStatistics(objGetTcpIPv4Statistics);
+            return new TcpStatistics(retObjectGetTcpIPv4Statistics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTcpIPv4Statistics != null ? retObjectGetTcpIPv4Statistics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTcpIPv4Statistics != null ? retObjectGetTcpIPv4Statistics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -429,10 +422,9 @@ public class IPGlobalProperties extends NetObject  {
         java.lang.Object retObjectGetTcpIPv6Statistics = null;
         try {
             retObjectGetTcpIPv6Statistics = classInstance.Invoke("GetTcpIPv6Statistics");
-            JCObject objGetTcpIPv6Statistics = (JCObject)retObjectGetTcpIPv6Statistics;
-            return new TcpStatistics(objGetTcpIPv6Statistics);
+            return new TcpStatistics(retObjectGetTcpIPv6Statistics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTcpIPv6Statistics != null ? retObjectGetTcpIPv6Statistics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTcpIPv6Statistics != null ? retObjectGetTcpIPv6Statistics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -451,10 +443,9 @@ public class IPGlobalProperties extends NetObject  {
         java.lang.Object retObjectGetUdpIPv4Statistics = null;
         try {
             retObjectGetUdpIPv4Statistics = classInstance.Invoke("GetUdpIPv4Statistics");
-            JCObject objGetUdpIPv4Statistics = (JCObject)retObjectGetUdpIPv4Statistics;
-            return new UdpStatistics(objGetUdpIPv4Statistics);
+            return new UdpStatistics(retObjectGetUdpIPv4Statistics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUdpIPv4Statistics != null ? retObjectGetUdpIPv4Statistics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUdpIPv4Statistics != null ? retObjectGetUdpIPv4Statistics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -473,10 +464,9 @@ public class IPGlobalProperties extends NetObject  {
         java.lang.Object retObjectGetUdpIPv6Statistics = null;
         try {
             retObjectGetUdpIPv6Statistics = classInstance.Invoke("GetUdpIPv6Statistics");
-            JCObject objGetUdpIPv6Statistics = (JCObject)retObjectGetUdpIPv6Statistics;
-            return new UdpStatistics(objGetUdpIPv6Statistics);
+            return new UdpStatistics(retObjectGetUdpIPv6Statistics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUdpIPv6Statistics != null ? retObjectGetUdpIPv6Statistics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUdpIPv6Statistics != null ? retObjectGetUdpIPv6Statistics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -504,10 +494,9 @@ public class IPGlobalProperties extends NetObject  {
         java.lang.Object retObjectEndGetUnicastAddresses = null;
         try {
             retObjectEndGetUnicastAddresses = classInstance.Invoke("EndGetUnicastAddresses", asyncResult == null ? null : asyncResult.getJCOInstance());
-            JCObject objEndGetUnicastAddresses = (JCObject)retObjectEndGetUnicastAddresses;
-            return new UnicastIPAddressInformationCollection(objEndGetUnicastAddresses);
+            return new UnicastIPAddressInformationCollection(retObjectEndGetUnicastAddresses);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndGetUnicastAddresses != null ? retObjectEndGetUnicastAddresses.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndGetUnicastAddresses != null ? retObjectEndGetUnicastAddresses.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -534,10 +523,9 @@ public class IPGlobalProperties extends NetObject  {
         java.lang.Object retObjectGetUnicastAddresses = null;
         try {
             retObjectGetUnicastAddresses = classInstance.Invoke("GetUnicastAddresses");
-            JCObject objGetUnicastAddresses = (JCObject)retObjectGetUnicastAddresses;
-            return new UnicastIPAddressInformationCollection(objGetUnicastAddresses);
+            return new UnicastIPAddressInformationCollection(retObjectGetUnicastAddresses);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUnicastAddresses != null ? retObjectGetUnicastAddresses.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUnicastAddresses != null ? retObjectGetUnicastAddresses.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -564,10 +552,9 @@ public class IPGlobalProperties extends NetObject  {
         java.lang.Object retObjectGetUnicastAddressesAsync = null;
         try {
             retObjectGetUnicastAddressesAsync = classInstance.Invoke("GetUnicastAddressesAsync");
-            JCObject objGetUnicastAddressesAsync = (JCObject)retObjectGetUnicastAddressesAsync;
-            return new Task_1(objGetUnicastAddressesAsync);
+            return new Task_1(retObjectGetUnicastAddressesAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUnicastAddressesAsync != null ? retObjectGetUnicastAddressesAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUnicastAddressesAsync != null ? retObjectGetUnicastAddressesAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -611,10 +598,9 @@ public class IPGlobalProperties extends NetObject  {
         java.lang.Object retObjectNodeType = null;
         try {
             retObjectNodeType = classInstance.Get("NodeType");
-            JCObject val = (JCObject)retObjectNodeType;
-            return new NetBiosNodeType(val);
+            return new NetBiosNodeType(retObjectNodeType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNodeType != null ? retObjectNodeType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNodeType != null ? retObjectNodeType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

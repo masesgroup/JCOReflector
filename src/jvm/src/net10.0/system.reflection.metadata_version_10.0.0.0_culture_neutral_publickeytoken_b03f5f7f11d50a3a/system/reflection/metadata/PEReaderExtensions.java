@@ -188,10 +188,9 @@ public class PEReaderExtensions extends NetObject  {
         java.lang.Object retObjectGetMetadataReader = null;
         try {
             retObjectGetMetadataReader = classType.Invoke("GetMetadataReader", peReader == null ? null : peReader.getJCOInstance(), options == null ? null : options.getJCOInstance(), utf8Decoder == null ? null : utf8Decoder.getJCOInstance());
-            JCObject objGetMetadataReader = (JCObject)retObjectGetMetadataReader;
-            return new MetadataReader(objGetMetadataReader);
+            return new MetadataReader(retObjectGetMetadataReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMetadataReader != null ? retObjectGetMetadataReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMetadataReader != null ? retObjectGetMetadataReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -224,10 +223,9 @@ public class PEReaderExtensions extends NetObject  {
         java.lang.Object retObjectGetMetadataReader = null;
         try {
             retObjectGetMetadataReader = classType.Invoke("GetMetadataReader", peReader == null ? null : peReader.getJCOInstance(), options == null ? null : options.getJCOInstance());
-            JCObject objGetMetadataReader = (JCObject)retObjectGetMetadataReader;
-            return new MetadataReader(objGetMetadataReader);
+            return new MetadataReader(retObjectGetMetadataReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMetadataReader != null ? retObjectGetMetadataReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMetadataReader != null ? retObjectGetMetadataReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -259,10 +257,9 @@ public class PEReaderExtensions extends NetObject  {
         java.lang.Object retObjectGetMetadataReader = null;
         try {
             retObjectGetMetadataReader = classType.Invoke("GetMetadataReader", peReader == null ? null : peReader.getJCOInstance());
-            JCObject objGetMetadataReader = (JCObject)retObjectGetMetadataReader;
-            return new MetadataReader(objGetMetadataReader);
+            return new MetadataReader(retObjectGetMetadataReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMetadataReader != null ? retObjectGetMetadataReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMetadataReader != null ? retObjectGetMetadataReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -296,10 +293,9 @@ public class PEReaderExtensions extends NetObject  {
         java.lang.Object retObjectGetMethodBody = null;
         try {
             retObjectGetMethodBody = classType.Invoke("GetMethodBody", peReader == null ? null : peReader.getJCOInstance(), relativeVirtualAddress);
-            JCObject objGetMethodBody = (JCObject)retObjectGetMethodBody;
-            return new MethodBodyBlock(objGetMethodBody);
+            return new MethodBodyBlock(retObjectGetMethodBody);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMethodBody != null ? retObjectGetMethodBody.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMethodBody != null ? retObjectGetMethodBody.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -222,10 +222,9 @@ public class DynamicDocumentPaginator extends system.windows.documents.DocumentP
         java.lang.Object retObjectGetObjectPosition = null;
         try {
             retObjectGetObjectPosition = classInstance.Invoke("GetObjectPosition", value == null ? null : value.getJCOInstance());
-            JCObject objGetObjectPosition = (JCObject)retObjectGetObjectPosition;
-            return new ContentPosition(objGetObjectPosition);
+            return new ContentPosition(retObjectGetObjectPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetObjectPosition != null ? retObjectGetObjectPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetObjectPosition != null ? retObjectGetObjectPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -245,10 +244,9 @@ public class DynamicDocumentPaginator extends system.windows.documents.DocumentP
         java.lang.Object retObjectGetPagePosition = null;
         try {
             retObjectGetPagePosition = classInstance.Invoke("GetPagePosition", page == null ? null : page.getJCOInstance());
-            JCObject objGetPagePosition = (JCObject)retObjectGetPagePosition;
-            return new ContentPosition(objGetPagePosition);
+            return new ContentPosition(retObjectGetPagePosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPagePosition != null ? retObjectGetPagePosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPagePosition != null ? retObjectGetPagePosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

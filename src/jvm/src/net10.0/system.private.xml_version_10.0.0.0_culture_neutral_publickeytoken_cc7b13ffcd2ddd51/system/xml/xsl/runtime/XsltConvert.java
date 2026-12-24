@@ -642,10 +642,9 @@ public class XsltConvert extends NetObject  {
         java.lang.Object retObjectEnsureNodeSet = null;
         try {
             retObjectEnsureNodeSet = classType.Invoke("EnsureNodeSet", listItems == null ? null : listItems.getJCOInstance());
-            JCObject objEnsureNodeSet = (JCObject)retObjectEnsureNodeSet;
-            return new IList_1Implementation(objEnsureNodeSet);
+            return new IList_1Implementation(retObjectEnsureNodeSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnsureNodeSet != null ? retObjectEnsureNodeSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnsureNodeSet != null ? retObjectEnsureNodeSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -670,10 +669,9 @@ public class XsltConvert extends NetObject  {
         java.lang.Object retObjectToNodeSet = null;
         try {
             retObjectToNodeSet = classType.Invoke("ToNodeSet", listItems == null ? null : listItems.getJCOInstance());
-            JCObject objToNodeSet = (JCObject)retObjectToNodeSet;
-            return new IList_1Implementation(objToNodeSet);
+            return new IList_1Implementation(retObjectToNodeSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToNodeSet != null ? retObjectToNodeSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToNodeSet != null ? retObjectToNodeSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -698,10 +696,9 @@ public class XsltConvert extends NetObject  {
         java.lang.Object retObjectToNodeSet = null;
         try {
             retObjectToNodeSet = classType.Invoke("ToNodeSet", item == null ? null : item.getJCOInstance());
-            JCObject objToNodeSet = (JCObject)retObjectToNodeSet;
-            return new IList_1Implementation(objToNodeSet);
+            return new IList_1Implementation(retObjectToNodeSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToNodeSet != null ? retObjectToNodeSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToNodeSet != null ? retObjectToNodeSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -730,10 +727,9 @@ public class XsltConvert extends NetObject  {
         java.lang.Object retObjectToDateTime = null;
         try {
             retObjectToDateTime = classType.Invoke("ToDateTime", value);
-            JCObject objToDateTime = (JCObject)retObjectToDateTime;
-            return new DateTime(objToDateTime);
+            return new DateTime(retObjectToDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDateTime != null ? retObjectToDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -758,10 +754,9 @@ public class XsltConvert extends NetObject  {
         java.lang.Object retObjectToDecimal = null;
         try {
             retObjectToDecimal = classType.Invoke("ToDecimal", value);
-            JCObject objToDecimal = (JCObject)retObjectToDecimal;
-            return new Decimal(objToDecimal);
+            return new Decimal(retObjectToDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToDecimal != null ? retObjectToDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -912,10 +907,9 @@ public class XsltConvert extends NetObject  {
         java.lang.Object retObjectToNode = null;
         try {
             retObjectToNode = classType.Invoke("ToNode", listItems == null ? null : listItems.getJCOInstance());
-            JCObject objToNode = (JCObject)retObjectToNode;
-            return new XPathNavigator(objToNode);
+            return new XPathNavigator(retObjectToNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToNode != null ? retObjectToNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToNode != null ? retObjectToNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -942,10 +936,9 @@ public class XsltConvert extends NetObject  {
         java.lang.Object retObjectToNode = null;
         try {
             retObjectToNode = classType.Invoke("ToNode", item == null ? null : item.getJCOInstance());
-            JCObject objToNode = (JCObject)retObjectToNode;
-            return new XPathNavigator(objToNode);
+            return new XPathNavigator(retObjectToNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToNode != null ? retObjectToNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToNode != null ? retObjectToNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

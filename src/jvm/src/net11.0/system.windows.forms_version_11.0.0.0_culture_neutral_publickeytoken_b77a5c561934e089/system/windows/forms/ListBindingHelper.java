@@ -180,10 +180,9 @@ public class ListBindingHelper extends NetObject  {
         java.lang.Object retObjectGetListItemProperties = null;
         try {
             retObjectGetListItemProperties = classType.Invoke("GetListItemProperties", list == null ? null : list.getJCOInstance(), toObjectFromArray(listAccessors));
-            JCObject objGetListItemProperties = (JCObject)retObjectGetListItemProperties;
-            return new PropertyDescriptorCollection(objGetListItemProperties);
+            return new PropertyDescriptorCollection(retObjectGetListItemProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetListItemProperties != null ? retObjectGetListItemProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetListItemProperties != null ? retObjectGetListItemProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -217,10 +216,9 @@ public class ListBindingHelper extends NetObject  {
         java.lang.Object retObjectGetListItemProperties = null;
         try {
             retObjectGetListItemProperties = classType.Invoke("GetListItemProperties", dataSource == null ? null : dataSource.getJCOInstance(), dataMember, toObjectFromArray(listAccessors));
-            JCObject objGetListItemProperties = (JCObject)retObjectGetListItemProperties;
-            return new PropertyDescriptorCollection(objGetListItemProperties);
+            return new PropertyDescriptorCollection(retObjectGetListItemProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetListItemProperties != null ? retObjectGetListItemProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetListItemProperties != null ? retObjectGetListItemProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -250,10 +248,9 @@ public class ListBindingHelper extends NetObject  {
         java.lang.Object retObjectGetListItemProperties = null;
         try {
             retObjectGetListItemProperties = classType.Invoke("GetListItemProperties", list == null ? null : list.getJCOInstance());
-            JCObject objGetListItemProperties = (JCObject)retObjectGetListItemProperties;
-            return new PropertyDescriptorCollection(objGetListItemProperties);
+            return new PropertyDescriptorCollection(retObjectGetListItemProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetListItemProperties != null ? retObjectGetListItemProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetListItemProperties != null ? retObjectGetListItemProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -286,10 +283,9 @@ public class ListBindingHelper extends NetObject  {
         java.lang.Object retObjectGetList = null;
         try {
             retObjectGetList = classType.Invoke("GetList", dataSource == null ? null : dataSource.getJCOInstance(), dataMember);
-            JCObject objGetList = (JCObject)retObjectGetList;
-            return new NetObject(objGetList);
+            return new NetObject(retObjectGetList);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetList != null ? retObjectGetList.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetList != null ? retObjectGetList.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -309,10 +305,9 @@ public class ListBindingHelper extends NetObject  {
         java.lang.Object retObjectGetList = null;
         try {
             retObjectGetList = classType.Invoke("GetList", list == null ? null : list.getJCOInstance());
-            JCObject objGetList = (JCObject)retObjectGetList;
-            return new NetObject(objGetList);
+            return new NetObject(retObjectGetList);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetList != null ? retObjectGetList.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetList != null ? retObjectGetList.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -373,10 +368,9 @@ public class ListBindingHelper extends NetObject  {
         java.lang.Object retObjectGetListItemType = null;
         try {
             retObjectGetListItemType = classType.Invoke("GetListItemType", dataSource == null ? null : dataSource.getJCOInstance(), dataMember);
-            JCObject objGetListItemType = (JCObject)retObjectGetListItemType;
-            return new NetType(objGetListItemType);
+            return new NetType(retObjectGetListItemType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetListItemType != null ? retObjectGetListItemType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetListItemType != null ? retObjectGetListItemType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -407,10 +401,9 @@ public class ListBindingHelper extends NetObject  {
         java.lang.Object retObjectGetListItemType = null;
         try {
             retObjectGetListItemType = classType.Invoke("GetListItemType", list == null ? null : list.getJCOInstance());
-            JCObject objGetListItemType = (JCObject)retObjectGetListItemType;
-            return new NetType(objGetListItemType);
+            return new NetType(retObjectGetListItemType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetListItemType != null ? retObjectGetListItemType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetListItemType != null ? retObjectGetListItemType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

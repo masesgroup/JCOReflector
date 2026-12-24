@@ -222,10 +222,9 @@ public class DefaultHttpHandler extends NetObject  {
         java.lang.Object retObjectBeginProcessRequest = null;
         try {
             retObjectBeginProcessRequest = classInstance.Invoke("BeginProcessRequest", context == null ? null : context.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginProcessRequest = (JCObject)retObjectBeginProcessRequest;
-            return new IAsyncResultImplementation(objBeginProcessRequest);
+            return new IAsyncResultImplementation(retObjectBeginProcessRequest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginProcessRequest != null ? retObjectBeginProcessRequest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginProcessRequest != null ? retObjectBeginProcessRequest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

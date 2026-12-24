@@ -177,10 +177,9 @@ public class ContentOperations extends NetObject  {
         java.lang.Object retObjectGetParent = null;
         try {
             retObjectGetParent = classType.Invoke("GetParent", reference == null ? null : reference.getJCOInstance());
-            JCObject objGetParent = (JCObject)retObjectGetParent;
-            return new DependencyObject(objGetParent);
+            return new DependencyObject(retObjectGetParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetParent != null ? retObjectGetParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetParent != null ? retObjectGetParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -194,10 +194,9 @@ public class JsonNamingPolicy extends NetObject  {
         java.lang.Object retObjectCamelCase = null;
         try {
             retObjectCamelCase = classType.Get("CamelCase");
-            JCObject val = (JCObject)retObjectCamelCase;
-            return new JsonNamingPolicy(val);
+            return new JsonNamingPolicy(retObjectCamelCase);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCamelCase != null ? retObjectCamelCase.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCamelCase != null ? retObjectCamelCase.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +215,9 @@ public class JsonNamingPolicy extends NetObject  {
         java.lang.Object retObjectKebabCaseLower = null;
         try {
             retObjectKebabCaseLower = classType.Get("KebabCaseLower");
-            JCObject val = (JCObject)retObjectKebabCaseLower;
-            return new JsonNamingPolicy(val);
+            return new JsonNamingPolicy(retObjectKebabCaseLower);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKebabCaseLower != null ? retObjectKebabCaseLower.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKebabCaseLower != null ? retObjectKebabCaseLower.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -238,10 +236,9 @@ public class JsonNamingPolicy extends NetObject  {
         java.lang.Object retObjectKebabCaseUpper = null;
         try {
             retObjectKebabCaseUpper = classType.Get("KebabCaseUpper");
-            JCObject val = (JCObject)retObjectKebabCaseUpper;
-            return new JsonNamingPolicy(val);
+            return new JsonNamingPolicy(retObjectKebabCaseUpper);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKebabCaseUpper != null ? retObjectKebabCaseUpper.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKebabCaseUpper != null ? retObjectKebabCaseUpper.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -260,10 +257,9 @@ public class JsonNamingPolicy extends NetObject  {
         java.lang.Object retObjectPascalCase = null;
         try {
             retObjectPascalCase = classType.Get("PascalCase");
-            JCObject val = (JCObject)retObjectPascalCase;
-            return new JsonNamingPolicy(val);
+            return new JsonNamingPolicy(retObjectPascalCase);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPascalCase != null ? retObjectPascalCase.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPascalCase != null ? retObjectPascalCase.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -282,10 +278,9 @@ public class JsonNamingPolicy extends NetObject  {
         java.lang.Object retObjectSnakeCaseLower = null;
         try {
             retObjectSnakeCaseLower = classType.Get("SnakeCaseLower");
-            JCObject val = (JCObject)retObjectSnakeCaseLower;
-            return new JsonNamingPolicy(val);
+            return new JsonNamingPolicy(retObjectSnakeCaseLower);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSnakeCaseLower != null ? retObjectSnakeCaseLower.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSnakeCaseLower != null ? retObjectSnakeCaseLower.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -304,10 +299,9 @@ public class JsonNamingPolicy extends NetObject  {
         java.lang.Object retObjectSnakeCaseUpper = null;
         try {
             retObjectSnakeCaseUpper = classType.Get("SnakeCaseUpper");
-            JCObject val = (JCObject)retObjectSnakeCaseUpper;
-            return new JsonNamingPolicy(val);
+            return new JsonNamingPolicy(retObjectSnakeCaseUpper);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSnakeCaseUpper != null ? retObjectSnakeCaseUpper.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSnakeCaseUpper != null ? retObjectSnakeCaseUpper.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

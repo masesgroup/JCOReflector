@@ -456,10 +456,9 @@ public class StackTrace extends NetObject  {
         java.lang.Object retObjectGetFrame = null;
         try {
             retObjectGetFrame = classInstance.Invoke("GetFrame", index);
-            JCObject objGetFrame = (JCObject)retObjectGetFrame;
-            return new StackFrame(objGetFrame);
+            return new StackFrame(retObjectGetFrame);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFrame != null ? retObjectGetFrame.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFrame != null ? retObjectGetFrame.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

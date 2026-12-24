@@ -196,10 +196,9 @@ public class EtwTrackingParticipant extends system.activities.tracking.TrackingP
         java.lang.Object retObjectEtwProviderId = null;
         try {
             retObjectEtwProviderId = classInstance.Get("EtwProviderId");
-            JCObject val = (JCObject)retObjectEtwProviderId;
-            return new Guid(val);
+            return new Guid(retObjectEtwProviderId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEtwProviderId != null ? retObjectEtwProviderId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEtwProviderId != null ? retObjectEtwProviderId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

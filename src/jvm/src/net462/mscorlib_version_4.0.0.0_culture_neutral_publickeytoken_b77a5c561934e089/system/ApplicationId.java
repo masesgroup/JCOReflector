@@ -196,10 +196,9 @@ public class ApplicationId extends NetObject  {
         java.lang.Object retObjectCopy = null;
         try {
             retObjectCopy = classInstance.Invoke("Copy");
-            JCObject objCopy = (JCObject)retObjectCopy;
-            return new ApplicationId(objCopy);
+            return new ApplicationId(retObjectCopy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCopy != null ? retObjectCopy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCopy != null ? retObjectCopy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -315,10 +314,9 @@ public class ApplicationId extends NetObject  {
         java.lang.Object retObjectVersion = null;
         try {
             retObjectVersion = classInstance.Get("Version");
-            JCObject val = (JCObject)retObjectVersion;
-            return new Version(val);
+            return new Version(retObjectVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVersion != null ? retObjectVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVersion != null ? retObjectVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

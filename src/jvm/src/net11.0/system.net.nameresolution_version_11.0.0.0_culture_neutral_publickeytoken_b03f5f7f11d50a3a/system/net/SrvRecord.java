@@ -179,10 +179,9 @@ public class SrvRecord extends system.ValueType  {
         java.lang.Object retObjectAddresses = null;
         try {
             retObjectAddresses = classInstance.Get("Addresses");
-            JCObject val = (JCObject)retObjectAddresses;
-            return new IReadOnlyList_1Implementation(val);
+            return new IReadOnlyList_1Implementation(retObjectAddresses);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddresses != null ? retObjectAddresses.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddresses != null ? retObjectAddresses.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -222,10 +221,9 @@ public class SrvRecord extends system.ValueType  {
         java.lang.Object retObjectTtl = null;
         try {
             retObjectTtl = classInstance.Get("Ttl");
-            JCObject val = (JCObject)retObjectTtl;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectTtl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTtl != null ? retObjectTtl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTtl != null ? retObjectTtl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -244,10 +242,9 @@ public class SrvRecord extends system.ValueType  {
         java.lang.Object retObjectPort = null;
         try {
             retObjectPort = classInstance.Get("Port");
-            JCObject val = (JCObject)retObjectPort;
-            return new UInt16(val);
+            return new UInt16(retObjectPort);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPort != null ? retObjectPort.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPort != null ? retObjectPort.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -266,10 +263,9 @@ public class SrvRecord extends system.ValueType  {
         java.lang.Object retObjectPriority = null;
         try {
             retObjectPriority = classInstance.Get("Priority");
-            JCObject val = (JCObject)retObjectPriority;
-            return new UInt16(val);
+            return new UInt16(retObjectPriority);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPriority != null ? retObjectPriority.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPriority != null ? retObjectPriority.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -288,10 +284,9 @@ public class SrvRecord extends system.ValueType  {
         java.lang.Object retObjectWeight = null;
         try {
             retObjectWeight = classInstance.Get("Weight");
-            JCObject val = (JCObject)retObjectWeight;
-            return new UInt16(val);
+            return new UInt16(retObjectWeight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWeight != null ? retObjectWeight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWeight != null ? retObjectWeight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

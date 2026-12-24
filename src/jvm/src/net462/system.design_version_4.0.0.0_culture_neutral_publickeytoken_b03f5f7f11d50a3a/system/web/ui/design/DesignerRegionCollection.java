@@ -600,10 +600,9 @@ public class DesignerRegionCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectSyncRoot = null;
         try {
             retObjectSyncRoot = classInstance.Get("SyncRoot");
-            JCObject val = (JCObject)retObjectSyncRoot;
-            return new NetObject(val);
+            return new NetObject(retObjectSyncRoot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSyncRoot != null ? retObjectSyncRoot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSyncRoot != null ? retObjectSyncRoot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -622,10 +621,9 @@ public class DesignerRegionCollection extends NetObjectEnumerable  {
         java.lang.Object retObjectOwner = null;
         try {
             retObjectOwner = classInstance.Get("Owner");
-            JCObject val = (JCObject)retObjectOwner;
-            return new ControlDesigner(val);
+            return new ControlDesigner(retObjectOwner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOwner != null ? retObjectOwner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOwner != null ? retObjectOwner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

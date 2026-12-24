@@ -217,10 +217,9 @@ public class SamlSerializer extends NetObject  {
         java.lang.Object retObjectLoadAdvice = null;
         try {
             retObjectLoadAdvice = classInstance.Invoke("LoadAdvice", reader == null ? null : reader.getJCOInstance(), keyInfoSerializer == null ? null : keyInfoSerializer.getJCOInstance(), outOfBandTokenResolver == null ? null : outOfBandTokenResolver.getJCOInstance());
-            JCObject objLoadAdvice = (JCObject)retObjectLoadAdvice;
-            return new SamlAdvice(objLoadAdvice);
+            return new SamlAdvice(retObjectLoadAdvice);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadAdvice != null ? retObjectLoadAdvice.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadAdvice != null ? retObjectLoadAdvice.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -261,10 +260,9 @@ public class SamlSerializer extends NetObject  {
         java.lang.Object retObjectLoadAssertion = null;
         try {
             retObjectLoadAssertion = classInstance.Invoke("LoadAssertion", reader == null ? null : reader.getJCOInstance(), keyInfoSerializer == null ? null : keyInfoSerializer.getJCOInstance(), outOfBandTokenResolver == null ? null : outOfBandTokenResolver.getJCOInstance());
-            JCObject objLoadAssertion = (JCObject)retObjectLoadAssertion;
-            return new SamlAssertion(objLoadAssertion);
+            return new SamlAssertion(retObjectLoadAssertion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadAssertion != null ? retObjectLoadAssertion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadAssertion != null ? retObjectLoadAssertion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -302,10 +300,9 @@ public class SamlSerializer extends NetObject  {
         java.lang.Object retObjectLoadAttribute = null;
         try {
             retObjectLoadAttribute = classInstance.Invoke("LoadAttribute", reader == null ? null : reader.getJCOInstance(), keyInfoSerializer == null ? null : keyInfoSerializer.getJCOInstance(), outOfBandTokenResolver == null ? null : outOfBandTokenResolver.getJCOInstance());
-            JCObject objLoadAttribute = (JCObject)retObjectLoadAttribute;
-            return new SamlAttribute(objLoadAttribute);
+            return new SamlAttribute(retObjectLoadAttribute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadAttribute != null ? retObjectLoadAttribute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadAttribute != null ? retObjectLoadAttribute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -338,10 +335,9 @@ public class SamlSerializer extends NetObject  {
         java.lang.Object retObjectLoadCondition = null;
         try {
             retObjectLoadCondition = classInstance.Invoke("LoadCondition", reader == null ? null : reader.getJCOInstance(), keyInfoSerializer == null ? null : keyInfoSerializer.getJCOInstance(), outOfBandTokenResolver == null ? null : outOfBandTokenResolver.getJCOInstance());
-            JCObject objLoadCondition = (JCObject)retObjectLoadCondition;
-            return new SamlCondition(objLoadCondition);
+            return new SamlCondition(retObjectLoadCondition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadCondition != null ? retObjectLoadCondition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadCondition != null ? retObjectLoadCondition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -377,10 +373,9 @@ public class SamlSerializer extends NetObject  {
         java.lang.Object retObjectLoadConditions = null;
         try {
             retObjectLoadConditions = classInstance.Invoke("LoadConditions", reader == null ? null : reader.getJCOInstance(), keyInfoSerializer == null ? null : keyInfoSerializer.getJCOInstance(), outOfBandTokenResolver == null ? null : outOfBandTokenResolver.getJCOInstance());
-            JCObject objLoadConditions = (JCObject)retObjectLoadConditions;
-            return new SamlConditions(objLoadConditions);
+            return new SamlConditions(retObjectLoadConditions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadConditions != null ? retObjectLoadConditions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadConditions != null ? retObjectLoadConditions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -421,10 +416,9 @@ public class SamlSerializer extends NetObject  {
         java.lang.Object retObjectReadToken = null;
         try {
             retObjectReadToken = classInstance.Invoke("ReadToken", reader == null ? null : reader.getJCOInstance(), keyInfoSerializer == null ? null : keyInfoSerializer.getJCOInstance(), outOfBandTokenResolver == null ? null : outOfBandTokenResolver.getJCOInstance());
-            JCObject objReadToken = (JCObject)retObjectReadToken;
-            return new SamlSecurityToken(objReadToken);
+            return new SamlSecurityToken(retObjectReadToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadToken != null ? retObjectReadToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadToken != null ? retObjectReadToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -459,10 +453,9 @@ public class SamlSerializer extends NetObject  {
         java.lang.Object retObjectLoadStatement = null;
         try {
             retObjectLoadStatement = classInstance.Invoke("LoadStatement", reader == null ? null : reader.getJCOInstance(), keyInfoSerializer == null ? null : keyInfoSerializer.getJCOInstance(), outOfBandTokenResolver == null ? null : outOfBandTokenResolver.getJCOInstance());
-            JCObject objLoadStatement = (JCObject)retObjectLoadStatement;
-            return new SamlStatement(objLoadStatement);
+            return new SamlStatement(retObjectLoadStatement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoadStatement != null ? retObjectLoadStatement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoadStatement != null ? retObjectLoadStatement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

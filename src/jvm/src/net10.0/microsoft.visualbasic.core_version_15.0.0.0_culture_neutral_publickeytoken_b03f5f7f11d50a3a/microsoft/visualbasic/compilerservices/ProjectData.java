@@ -183,10 +183,9 @@ public class ProjectData extends NetObject  {
         java.lang.Object retObjectCreateProjectError = null;
         try {
             retObjectCreateProjectError = classType.Invoke("CreateProjectError", hr);
-            JCObject objCreateProjectError = (JCObject)retObjectCreateProjectError;
-            return new NetException(objCreateProjectError);
+            return new NetException(retObjectCreateProjectError);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateProjectError != null ? retObjectCreateProjectError.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateProjectError != null ? retObjectCreateProjectError.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

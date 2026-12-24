@@ -234,10 +234,9 @@ public class DependencyProperty extends NetObject  {
         java.lang.Object retObjectAddOwner = null;
         try {
             retObjectAddOwner = classInstance.Invoke("AddOwner", ownerType == null ? null : ownerType.getJCOInstance());
-            JCObject objAddOwner = (JCObject)retObjectAddOwner;
-            return new DependencyProperty(objAddOwner);
+            return new DependencyProperty(retObjectAddOwner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddOwner != null ? retObjectAddOwner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddOwner != null ? retObjectAddOwner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -273,10 +272,9 @@ public class DependencyProperty extends NetObject  {
         java.lang.Object retObjectAddOwner = null;
         try {
             retObjectAddOwner = classInstance.Invoke("AddOwner", ownerType == null ? null : ownerType.getJCOInstance(), typeMetadata == null ? null : typeMetadata.getJCOInstance());
-            JCObject objAddOwner = (JCObject)retObjectAddOwner;
-            return new DependencyProperty(objAddOwner);
+            return new DependencyProperty(retObjectAddOwner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddOwner != null ? retObjectAddOwner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddOwner != null ? retObjectAddOwner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -313,10 +311,9 @@ public class DependencyProperty extends NetObject  {
         java.lang.Object retObjectRegister = null;
         try {
             retObjectRegister = classType.Invoke("Register", name, propertyType == null ? null : propertyType.getJCOInstance(), ownerType == null ? null : ownerType.getJCOInstance());
-            JCObject objRegister = (JCObject)retObjectRegister;
-            return new DependencyProperty(objRegister);
+            return new DependencyProperty(retObjectRegister);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegister != null ? retObjectRegister.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegister != null ? retObjectRegister.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -354,10 +351,9 @@ public class DependencyProperty extends NetObject  {
         java.lang.Object retObjectRegister = null;
         try {
             retObjectRegister = classType.Invoke("Register", name, propertyType == null ? null : propertyType.getJCOInstance(), ownerType == null ? null : ownerType.getJCOInstance(), typeMetadata == null ? null : typeMetadata.getJCOInstance());
-            JCObject objRegister = (JCObject)retObjectRegister;
-            return new DependencyProperty(objRegister);
+            return new DependencyProperty(retObjectRegister);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegister != null ? retObjectRegister.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegister != null ? retObjectRegister.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -397,10 +393,9 @@ public class DependencyProperty extends NetObject  {
         java.lang.Object retObjectRegister = null;
         try {
             retObjectRegister = classType.Invoke("Register", name, propertyType == null ? null : propertyType.getJCOInstance(), ownerType == null ? null : ownerType.getJCOInstance(), typeMetadata == null ? null : typeMetadata.getJCOInstance(), validateValueCallback);
-            JCObject objRegister = (JCObject)retObjectRegister;
-            return new DependencyProperty(objRegister);
+            return new DependencyProperty(retObjectRegister);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegister != null ? retObjectRegister.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegister != null ? retObjectRegister.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -436,10 +431,9 @@ public class DependencyProperty extends NetObject  {
         java.lang.Object retObjectRegisterAttached = null;
         try {
             retObjectRegisterAttached = classType.Invoke("RegisterAttached", name, propertyType == null ? null : propertyType.getJCOInstance(), ownerType == null ? null : ownerType.getJCOInstance());
-            JCObject objRegisterAttached = (JCObject)retObjectRegisterAttached;
-            return new DependencyProperty(objRegisterAttached);
+            return new DependencyProperty(retObjectRegisterAttached);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegisterAttached != null ? retObjectRegisterAttached.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegisterAttached != null ? retObjectRegisterAttached.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -476,10 +470,9 @@ public class DependencyProperty extends NetObject  {
         java.lang.Object retObjectRegisterAttached = null;
         try {
             retObjectRegisterAttached = classType.Invoke("RegisterAttached", name, propertyType == null ? null : propertyType.getJCOInstance(), ownerType == null ? null : ownerType.getJCOInstance(), defaultMetadata == null ? null : defaultMetadata.getJCOInstance());
-            JCObject objRegisterAttached = (JCObject)retObjectRegisterAttached;
-            return new DependencyProperty(objRegisterAttached);
+            return new DependencyProperty(retObjectRegisterAttached);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegisterAttached != null ? retObjectRegisterAttached.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegisterAttached != null ? retObjectRegisterAttached.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -518,10 +511,9 @@ public class DependencyProperty extends NetObject  {
         java.lang.Object retObjectRegisterAttached = null;
         try {
             retObjectRegisterAttached = classType.Invoke("RegisterAttached", name, propertyType == null ? null : propertyType.getJCOInstance(), ownerType == null ? null : ownerType.getJCOInstance(), defaultMetadata == null ? null : defaultMetadata.getJCOInstance(), validateValueCallback);
-            JCObject objRegisterAttached = (JCObject)retObjectRegisterAttached;
-            return new DependencyProperty(objRegisterAttached);
+            return new DependencyProperty(retObjectRegisterAttached);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegisterAttached != null ? retObjectRegisterAttached.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegisterAttached != null ? retObjectRegisterAttached.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -558,10 +550,9 @@ public class DependencyProperty extends NetObject  {
         java.lang.Object retObjectRegisterAttachedReadOnly = null;
         try {
             retObjectRegisterAttachedReadOnly = classType.Invoke("RegisterAttachedReadOnly", name, propertyType == null ? null : propertyType.getJCOInstance(), ownerType == null ? null : ownerType.getJCOInstance(), defaultMetadata == null ? null : defaultMetadata.getJCOInstance());
-            JCObject objRegisterAttachedReadOnly = (JCObject)retObjectRegisterAttachedReadOnly;
-            return new DependencyPropertyKey(objRegisterAttachedReadOnly);
+            return new DependencyPropertyKey(retObjectRegisterAttachedReadOnly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegisterAttachedReadOnly != null ? retObjectRegisterAttachedReadOnly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegisterAttachedReadOnly != null ? retObjectRegisterAttachedReadOnly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -600,10 +591,9 @@ public class DependencyProperty extends NetObject  {
         java.lang.Object retObjectRegisterAttachedReadOnly = null;
         try {
             retObjectRegisterAttachedReadOnly = classType.Invoke("RegisterAttachedReadOnly", name, propertyType == null ? null : propertyType.getJCOInstance(), ownerType == null ? null : ownerType.getJCOInstance(), defaultMetadata == null ? null : defaultMetadata.getJCOInstance(), validateValueCallback);
-            JCObject objRegisterAttachedReadOnly = (JCObject)retObjectRegisterAttachedReadOnly;
-            return new DependencyPropertyKey(objRegisterAttachedReadOnly);
+            return new DependencyPropertyKey(retObjectRegisterAttachedReadOnly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegisterAttachedReadOnly != null ? retObjectRegisterAttachedReadOnly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegisterAttachedReadOnly != null ? retObjectRegisterAttachedReadOnly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -641,10 +631,9 @@ public class DependencyProperty extends NetObject  {
         java.lang.Object retObjectRegisterReadOnly = null;
         try {
             retObjectRegisterReadOnly = classType.Invoke("RegisterReadOnly", name, propertyType == null ? null : propertyType.getJCOInstance(), ownerType == null ? null : ownerType.getJCOInstance(), typeMetadata == null ? null : typeMetadata.getJCOInstance());
-            JCObject objRegisterReadOnly = (JCObject)retObjectRegisterReadOnly;
-            return new DependencyPropertyKey(objRegisterReadOnly);
+            return new DependencyPropertyKey(retObjectRegisterReadOnly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegisterReadOnly != null ? retObjectRegisterReadOnly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegisterReadOnly != null ? retObjectRegisterReadOnly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -684,10 +673,9 @@ public class DependencyProperty extends NetObject  {
         java.lang.Object retObjectRegisterReadOnly = null;
         try {
             retObjectRegisterReadOnly = classType.Invoke("RegisterReadOnly", name, propertyType == null ? null : propertyType.getJCOInstance(), ownerType == null ? null : ownerType.getJCOInstance(), typeMetadata == null ? null : typeMetadata.getJCOInstance(), validateValueCallback);
-            JCObject objRegisterReadOnly = (JCObject)retObjectRegisterReadOnly;
-            return new DependencyPropertyKey(objRegisterReadOnly);
+            return new DependencyPropertyKey(retObjectRegisterReadOnly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegisterReadOnly != null ? retObjectRegisterReadOnly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegisterReadOnly != null ? retObjectRegisterReadOnly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -715,10 +703,9 @@ public class DependencyProperty extends NetObject  {
         java.lang.Object retObjectGetMetadata = null;
         try {
             retObjectGetMetadata = classInstance.Invoke("GetMetadata", forType == null ? null : forType.getJCOInstance());
-            JCObject objGetMetadata = (JCObject)retObjectGetMetadata;
-            return new PropertyMetadata(objGetMetadata);
+            return new PropertyMetadata(retObjectGetMetadata);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMetadata != null ? retObjectGetMetadata.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMetadata != null ? retObjectGetMetadata.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -741,10 +728,9 @@ public class DependencyProperty extends NetObject  {
         java.lang.Object retObjectGetMetadata = null;
         try {
             retObjectGetMetadata = classInstance.Invoke("GetMetadata", dependencyObject == null ? null : dependencyObject.getJCOInstance());
-            JCObject objGetMetadata = (JCObject)retObjectGetMetadata;
-            return new PropertyMetadata(objGetMetadata);
+            return new PropertyMetadata(retObjectGetMetadata);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMetadata != null ? retObjectGetMetadata.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMetadata != null ? retObjectGetMetadata.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -765,10 +751,9 @@ public class DependencyProperty extends NetObject  {
         java.lang.Object retObjectGetMetadata = null;
         try {
             retObjectGetMetadata = classInstance.Invoke("GetMetadata", dependencyObjectType == null ? null : dependencyObjectType.getJCOInstance());
-            JCObject objGetMetadata = (JCObject)retObjectGetMetadata;
-            return new PropertyMetadata(objGetMetadata);
+            return new PropertyMetadata(retObjectGetMetadata);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMetadata != null ? retObjectGetMetadata.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMetadata != null ? retObjectGetMetadata.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -943,10 +928,9 @@ public class DependencyProperty extends NetObject  {
         java.lang.Object retObjectOwnerType = null;
         try {
             retObjectOwnerType = classInstance.Get("OwnerType");
-            JCObject val = (JCObject)retObjectOwnerType;
-            return new NetType(val);
+            return new NetType(retObjectOwnerType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOwnerType != null ? retObjectOwnerType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOwnerType != null ? retObjectOwnerType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -965,10 +949,9 @@ public class DependencyProperty extends NetObject  {
         java.lang.Object retObjectPropertyType = null;
         try {
             retObjectPropertyType = classInstance.Get("PropertyType");
-            JCObject val = (JCObject)retObjectPropertyType;
-            return new NetType(val);
+            return new NetType(retObjectPropertyType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPropertyType != null ? retObjectPropertyType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPropertyType != null ? retObjectPropertyType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -987,10 +970,9 @@ public class DependencyProperty extends NetObject  {
         java.lang.Object retObjectDefaultMetadata = null;
         try {
             retObjectDefaultMetadata = classInstance.Get("DefaultMetadata");
-            JCObject val = (JCObject)retObjectDefaultMetadata;
-            return new PropertyMetadata(val);
+            return new PropertyMetadata(retObjectDefaultMetadata);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultMetadata != null ? retObjectDefaultMetadata.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultMetadata != null ? retObjectDefaultMetadata.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

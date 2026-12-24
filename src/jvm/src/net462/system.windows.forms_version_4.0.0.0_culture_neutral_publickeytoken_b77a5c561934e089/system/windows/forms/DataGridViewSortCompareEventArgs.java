@@ -354,10 +354,9 @@ public class DataGridViewSortCompareEventArgs extends system.componentmodel.Hand
         java.lang.Object retObjectCellValue1 = null;
         try {
             retObjectCellValue1 = classInstance.Get("CellValue1");
-            JCObject val = (JCObject)retObjectCellValue1;
-            return new NetObject(val);
+            return new NetObject(retObjectCellValue1);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCellValue1 != null ? retObjectCellValue1.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCellValue1 != null ? retObjectCellValue1.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -376,10 +375,9 @@ public class DataGridViewSortCompareEventArgs extends system.componentmodel.Hand
         java.lang.Object retObjectCellValue2 = null;
         try {
             retObjectCellValue2 = classInstance.Get("CellValue2");
-            JCObject val = (JCObject)retObjectCellValue2;
-            return new NetObject(val);
+            return new NetObject(retObjectCellValue2);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCellValue2 != null ? retObjectCellValue2.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCellValue2 != null ? retObjectCellValue2.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -398,10 +396,9 @@ public class DataGridViewSortCompareEventArgs extends system.componentmodel.Hand
         java.lang.Object retObjectColumn = null;
         try {
             retObjectColumn = classInstance.Get("Column");
-            JCObject val = (JCObject)retObjectColumn;
-            return new DataGridViewColumn(val);
+            return new DataGridViewColumn(retObjectColumn);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColumn != null ? retObjectColumn.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColumn != null ? retObjectColumn.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

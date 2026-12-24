@@ -39,7 +39,6 @@ import java.util.ArrayList;
 
 // Import section
 import system.componentmodel.Component;
-import system.Single;
 import system.diagnostics.CounterSample;
 import system.diagnostics.PerformanceCounterInstanceLifetime;
 import system.diagnostics.PerformanceCounterType;
@@ -596,16 +595,41 @@ public class PerformanceCounter extends system.componentmodel.Component  {
      * @throws system.ApplicationException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Diagnostics.PerformanceCounter.NextValue" target="_top">.NET documentation</a>
      */
-    public Single NextValue() throws Throwable, system.PlatformNotSupportedException, system.NullReferenceException, system.ArgumentException, system.ArgumentNullException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.OutOfMemoryException, system.componentmodel.Win32Exception, system.IndexOutOfRangeException, system.RankException, system.ArrayTypeMismatchException, system.NotSupportedException, system.FormatException, system.security.SecurityException, system.threading.WaitHandleCannotBeOpenedException, system.ApplicationException {
+    public float NextValue() throws Throwable, system.PlatformNotSupportedException, system.NullReferenceException, system.ArgumentException, system.ArgumentNullException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.OutOfMemoryException, system.componentmodel.Win32Exception, system.IndexOutOfRangeException, system.RankException, system.ArrayTypeMismatchException, system.NotSupportedException, system.FormatException, system.security.SecurityException, system.threading.WaitHandleCannotBeOpenedException, system.ApplicationException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectNextValue = null;
         try {
             retObjectNextValue = classInstance.Invoke("NextValue");
-            JCObject objNextValue = (JCObject)retObjectNextValue;
-            return new Single(objNextValue);
+            return (float)retObjectNextValue;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNextValue != null ? retObjectNextValue.getClass() : "null"), cce);
+            boolean reportNextValueError = true;
+            java.lang.String retObjectNextValue_ToString = retObjectNextValue == null ? "null" : retObjectNextValue.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectNextValue != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectNextValueClass = retObjectNextValue.getClass();
+                    // java.lang.reflect.Method retObjectNextValueMethod = retObjectNextValueClass.getMethod("floatValue");
+                    // return (float)retObjectNextValueMethod.invoke(retObjectNextValue);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectNextValueNumber = java.text.NumberFormat.getInstance().parse(retObjectNextValue_ToString);
+                    return retObjectNextValueNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportNextValueError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectNextValue != null ? retObjectNextValue.getClass() : "null", retObjectNextValue_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportNextValueError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -647,10 +671,9 @@ public class PerformanceCounter extends system.componentmodel.Component  {
         java.lang.Object retObjectNextSample = null;
         try {
             retObjectNextSample = classInstance.Invoke("NextSample");
-            JCObject objNextSample = (JCObject)retObjectNextSample;
-            return new CounterSample(objNextSample);
+            return new CounterSample(retObjectNextSample);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNextSample != null ? retObjectNextSample.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNextSample != null ? retObjectNextSample.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -950,10 +973,9 @@ public class PerformanceCounter extends system.componentmodel.Component  {
         java.lang.Object retObjectInstanceLifetime = null;
         try {
             retObjectInstanceLifetime = classInstance.Get("InstanceLifetime");
-            JCObject val = (JCObject)retObjectInstanceLifetime;
-            return new PerformanceCounterInstanceLifetime(val);
+            return new PerformanceCounterInstanceLifetime(retObjectInstanceLifetime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInstanceLifetime != null ? retObjectInstanceLifetime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInstanceLifetime != null ? retObjectInstanceLifetime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1021,10 +1043,9 @@ public class PerformanceCounter extends system.componentmodel.Component  {
         java.lang.Object retObjectCounterType = null;
         try {
             retObjectCounterType = classInstance.Get("CounterType");
-            JCObject val = (JCObject)retObjectCounterType;
-            return new PerformanceCounterType(val);
+            return new PerformanceCounterType(retObjectCounterType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCounterType != null ? retObjectCounterType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCounterType != null ? retObjectCounterType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -193,10 +193,9 @@ public class DesignerActionUIStateChangeEventArgs extends system.EventArgs  {
         java.lang.Object retObjectChangeType = null;
         try {
             retObjectChangeType = classInstance.Get("ChangeType");
-            JCObject val = (JCObject)retObjectChangeType;
-            return new DesignerActionUIStateChangeType(val);
+            return new DesignerActionUIStateChangeType(retObjectChangeType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChangeType != null ? retObjectChangeType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChangeType != null ? retObjectChangeType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -215,10 +214,9 @@ public class DesignerActionUIStateChangeEventArgs extends system.EventArgs  {
         java.lang.Object retObjectRelatedObject = null;
         try {
             retObjectRelatedObject = classInstance.Get("RelatedObject");
-            JCObject val = (JCObject)retObjectRelatedObject;
-            return new NetObject(val);
+            return new NetObject(retObjectRelatedObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRelatedObject != null ? retObjectRelatedObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRelatedObject != null ? retObjectRelatedObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

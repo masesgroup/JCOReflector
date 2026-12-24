@@ -202,10 +202,9 @@ public class XamlBuildProvider extends system.web.compilation.BuildProvider  {
         java.lang.Object retObjectGetGeneratedType = null;
         try {
             retObjectGetGeneratedType = classInstance.Invoke("GetGeneratedType", results == null ? null : results.getJCOInstance());
-            JCObject objGetGeneratedType = (JCObject)retObjectGetGeneratedType;
-            return new NetType(objGetGeneratedType);
+            return new NetType(retObjectGetGeneratedType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetGeneratedType != null ? retObjectGetGeneratedType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetGeneratedType != null ? retObjectGetGeneratedType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -225,10 +224,9 @@ public class XamlBuildProvider extends system.web.compilation.BuildProvider  {
         java.lang.Object retObjectGetResultFlags = null;
         try {
             retObjectGetResultFlags = classInstance.Invoke("GetResultFlags", results == null ? null : results.getJCOInstance());
-            JCObject objGetResultFlags = (JCObject)retObjectGetResultFlags;
-            return new BuildProviderResultFlags(objGetResultFlags);
+            return new BuildProviderResultFlags(retObjectGetResultFlags);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetResultFlags != null ? retObjectGetResultFlags.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetResultFlags != null ? retObjectGetResultFlags.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

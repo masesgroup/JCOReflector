@@ -201,10 +201,9 @@ public class WebPartTransformerAttribute extends system.Attribute  {
         java.lang.Object retObjectGetConsumerType = null;
         try {
             retObjectGetConsumerType = classType.Invoke("GetConsumerType", transformerType == null ? null : transformerType.getJCOInstance());
-            JCObject objGetConsumerType = (JCObject)retObjectGetConsumerType;
-            return new NetType(objGetConsumerType);
+            return new NetType(retObjectGetConsumerType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetConsumerType != null ? retObjectGetConsumerType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetConsumerType != null ? retObjectGetConsumerType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -235,10 +234,9 @@ public class WebPartTransformerAttribute extends system.Attribute  {
         java.lang.Object retObjectGetProviderType = null;
         try {
             retObjectGetProviderType = classType.Invoke("GetProviderType", transformerType == null ? null : transformerType.getJCOInstance());
-            JCObject objGetProviderType = (JCObject)retObjectGetProviderType;
-            return new NetType(objGetProviderType);
+            return new NetType(retObjectGetProviderType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetProviderType != null ? retObjectGetProviderType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetProviderType != null ? retObjectGetProviderType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -261,10 +259,9 @@ public class WebPartTransformerAttribute extends system.Attribute  {
         java.lang.Object retObjectConsumerType = null;
         try {
             retObjectConsumerType = classInstance.Get("ConsumerType");
-            JCObject val = (JCObject)retObjectConsumerType;
-            return new NetType(val);
+            return new NetType(retObjectConsumerType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConsumerType != null ? retObjectConsumerType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConsumerType != null ? retObjectConsumerType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -283,10 +280,9 @@ public class WebPartTransformerAttribute extends system.Attribute  {
         java.lang.Object retObjectProviderType = null;
         try {
             retObjectProviderType = classInstance.Get("ProviderType");
-            JCObject val = (JCObject)retObjectProviderType;
-            return new NetType(val);
+            return new NetType(retObjectProviderType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProviderType != null ? retObjectProviderType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProviderType != null ? retObjectProviderType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

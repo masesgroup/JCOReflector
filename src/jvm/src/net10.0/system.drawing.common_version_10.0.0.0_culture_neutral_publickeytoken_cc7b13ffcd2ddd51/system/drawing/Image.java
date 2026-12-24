@@ -54,7 +54,6 @@ import system.drawing.imaging.ImageCodecInfo;
 import system.drawing.imaging.ImageFormat;
 import system.runtime.serialization.SerializationInfo;
 import system.runtime.serialization.StreamingContext;
-import system.Single;
 import system.drawing.imaging.ColorPalette;
 import system.drawing.Size;
 import system.drawing.SizeF;
@@ -435,10 +434,9 @@ public class Image extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectFromFile = null;
         try {
             retObjectFromFile = classType.Invoke("FromFile", filename, useEmbeddedColorManagement);
-            JCObject objFromFile = (JCObject)retObjectFromFile;
-            return new Image(objFromFile);
+            return new Image(retObjectFromFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromFile != null ? retObjectFromFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromFile != null ? retObjectFromFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -472,10 +470,9 @@ public class Image extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectFromFile = null;
         try {
             retObjectFromFile = classType.Invoke("FromFile", filename);
-            JCObject objFromFile = (JCObject)retObjectFromFile;
-            return new Image(objFromFile);
+            return new Image(retObjectFromFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromFile != null ? retObjectFromFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromFile != null ? retObjectFromFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -509,10 +506,9 @@ public class Image extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectFromStream = null;
         try {
             retObjectFromStream = classType.Invoke("FromStream", stream == null ? null : stream.getJCOInstance(), useEmbeddedColorManagement, validateImageData);
-            JCObject objFromStream = (JCObject)retObjectFromStream;
-            return new Image(objFromStream);
+            return new Image(retObjectFromStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromStream != null ? retObjectFromStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromStream != null ? retObjectFromStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -543,10 +539,9 @@ public class Image extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectFromStream = null;
         try {
             retObjectFromStream = classType.Invoke("FromStream", stream == null ? null : stream.getJCOInstance(), useEmbeddedColorManagement);
-            JCObject objFromStream = (JCObject)retObjectFromStream;
-            return new Image(objFromStream);
+            return new Image(retObjectFromStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromStream != null ? retObjectFromStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromStream != null ? retObjectFromStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -577,10 +572,9 @@ public class Image extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectFromStream = null;
         try {
             retObjectFromStream = classType.Invoke("FromStream", stream == null ? null : stream.getJCOInstance());
-            JCObject objFromStream = (JCObject)retObjectFromStream;
-            return new Image(objFromStream);
+            return new Image(retObjectFromStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromStream != null ? retObjectFromStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromStream != null ? retObjectFromStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -611,10 +605,9 @@ public class Image extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectGetEncoderParameterList = null;
         try {
             retObjectGetEncoderParameterList = classInstance.Invoke("GetEncoderParameterList", encoder == null ? null : encoder.getJCOInstance());
-            JCObject objGetEncoderParameterList = (JCObject)retObjectGetEncoderParameterList;
-            return new EncoderParameters(objGetEncoderParameterList);
+            return new EncoderParameters(retObjectGetEncoderParameterList);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEncoderParameterList != null ? retObjectGetEncoderParameterList.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEncoderParameterList != null ? retObjectGetEncoderParameterList.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -644,10 +637,9 @@ public class Image extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectGetPropertyItem = null;
         try {
             retObjectGetPropertyItem = classInstance.Invoke("GetPropertyItem", propid);
-            JCObject objGetPropertyItem = (JCObject)retObjectGetPropertyItem;
-            return new PropertyItem(objGetPropertyItem);
+            return new PropertyItem(retObjectGetPropertyItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPropertyItem != null ? retObjectGetPropertyItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPropertyItem != null ? retObjectGetPropertyItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -675,10 +667,9 @@ public class Image extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectGetBounds = null;
         try {
             retObjectGetBounds = classInstance.Invoke("GetBounds", pageUnit.getJCRefOut());
-            JCObject objGetBounds = (JCObject)retObjectGetBounds;
-            return new RectangleF(objGetBounds);
+            return new RectangleF(retObjectGetBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBounds != null ? retObjectGetBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBounds != null ? retObjectGetBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -707,10 +698,9 @@ public class Image extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1284,16 +1274,41 @@ public class Image extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Image.HorizontalResolution" target="_top">.NET documentation</a>
      */
-    public Single getHorizontalResolution() throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
+    public float getHorizontalResolution() throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectHorizontalResolution = null;
         try {
             retObjectHorizontalResolution = classInstance.Get("HorizontalResolution");
-            JCObject val = (JCObject)retObjectHorizontalResolution;
-            return new Single(val);
+            return (float)retObjectHorizontalResolution;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHorizontalResolution != null ? retObjectHorizontalResolution.getClass() : "null"), cce);
+            boolean reportHorizontalResolutionError = true;
+            java.lang.String retObjectHorizontalResolution_ToString = retObjectHorizontalResolution == null ? "null" : retObjectHorizontalResolution.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectHorizontalResolution != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectHorizontalResolutionClass = retObjectHorizontalResolution.getClass();
+                    // java.lang.reflect.Method retObjectHorizontalResolutionMethod = retObjectHorizontalResolutionClass.getMethod("floatValue");
+                    // return (float)retObjectHorizontalResolutionMethod.invoke(retObjectHorizontalResolution);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectHorizontalResolutionNumber = java.text.NumberFormat.getInstance().parse(retObjectHorizontalResolution_ToString);
+                    return retObjectHorizontalResolutionNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportHorizontalResolutionError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectHorizontalResolution != null ? retObjectHorizontalResolution.getClass() : "null", retObjectHorizontalResolution_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportHorizontalResolutionError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1316,16 +1331,41 @@ public class Image extends system.MarshalByRefObject implements AutoCloseable {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Image.VerticalResolution" target="_top">.NET documentation</a>
      */
-    public Single getVerticalResolution() throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
+    public float getVerticalResolution() throws Throwable, system.ArgumentNullException, system.ArgumentException, system.PlatformNotSupportedException, system.ArgumentOutOfRangeException, system.globalization.CultureNotFoundException, system.ArrayTypeMismatchException, system.NotSupportedException, system.InvalidOperationException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectVerticalResolution = null;
         try {
             retObjectVerticalResolution = classInstance.Get("VerticalResolution");
-            JCObject val = (JCObject)retObjectVerticalResolution;
-            return new Single(val);
+            return (float)retObjectVerticalResolution;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerticalResolution != null ? retObjectVerticalResolution.getClass() : "null"), cce);
+            boolean reportVerticalResolutionError = true;
+            java.lang.String retObjectVerticalResolution_ToString = retObjectVerticalResolution == null ? "null" : retObjectVerticalResolution.toString();
+            try {
+                if (!org.mases.jcobridge.netreflection.JCOReflector.getFallbackOnNativeParse()) {
+                    throw new java.lang.RuntimeException("Application encountered an exception currently not managed since FallbackOnNativeParse is false. To automatically try to manage this kind of conditions use JCOReflector.setFallbackOnNativeParse and set the value to true; in any case you can opt-in to open an issue on GitHub.");
+                }
+                if (retObjectVerticalResolution != null) {
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453728706
+                    // java.lang.Class<?> retObjectVerticalResolutionClass = retObjectVerticalResolution.getClass();
+                    // java.lang.reflect.Method retObjectVerticalResolutionMethod = retObjectVerticalResolutionClass.getMethod("floatValue");
+                    // return (float)retObjectVerticalResolutionMethod.invoke(retObjectVerticalResolution);
+
+                    // https://github.com/masesgroup/JCOReflector/issues/246#issuecomment-3281199723
+                    // https://github.com/masesgroup/JCOReflector/issues/253#issuecomment-3453924465
+                    java.lang.Number retObjectVerticalResolutionNumber = java.text.NumberFormat.getInstance().parse(retObjectVerticalResolution_ToString);
+                    return retObjectVerticalResolutionNumber.floatValue();
+                }
+                else throw new java.lang.NullPointerException("Return value is null and this is not expected");
+            } catch (java.lang.Exception cceInner) {
+                reportVerticalResolutionError = false;
+                throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s (%s) into float and, as fallback solution, using java.lang.Number with exception %s (%s)", retObjectVerticalResolution != null ? retObjectVerticalResolution.getClass() : "null", retObjectVerticalResolution_ToString, cceInner.getClass(), cceInner.getMessage()), cce);
+            }
+            finally {
+                if (reportVerticalResolutionError) {
+                    java.lang.System.err.println("Output returned from a fallback solution.");
+                }
+            }
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1354,10 +1394,9 @@ public class Image extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectPalette = null;
         try {
             retObjectPalette = classInstance.Get("Palette");
-            JCObject val = (JCObject)retObjectPalette;
-            return new ColorPalette(val);
+            return new ColorPalette(retObjectPalette);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPalette != null ? retObjectPalette.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPalette != null ? retObjectPalette.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1413,10 +1452,9 @@ public class Image extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectRawFormat = null;
         try {
             retObjectRawFormat = classInstance.Get("RawFormat");
-            JCObject val = (JCObject)retObjectRawFormat;
-            return new ImageFormat(val);
+            return new ImageFormat(retObjectRawFormat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRawFormat != null ? retObjectRawFormat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRawFormat != null ? retObjectRawFormat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1435,10 +1473,9 @@ public class Image extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectPixelFormat = null;
         try {
             retObjectPixelFormat = classInstance.Get("PixelFormat");
-            JCObject val = (JCObject)retObjectPixelFormat;
-            return new PixelFormat(val);
+            return new PixelFormat(retObjectPixelFormat);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPixelFormat != null ? retObjectPixelFormat.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPixelFormat != null ? retObjectPixelFormat.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1503,10 +1540,9 @@ public class Image extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectSize = null;
         try {
             retObjectSize = classInstance.Get("Size");
-            JCObject val = (JCObject)retObjectSize;
-            return new Size(val);
+            return new Size(retObjectSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSize != null ? retObjectSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSize != null ? retObjectSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1535,10 +1571,9 @@ public class Image extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectPhysicalDimension = null;
         try {
             retObjectPhysicalDimension = classInstance.Get("PhysicalDimension");
-            JCObject val = (JCObject)retObjectPhysicalDimension;
-            return new SizeF(val);
+            return new SizeF(retObjectPhysicalDimension);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPhysicalDimension != null ? retObjectPhysicalDimension.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPhysicalDimension != null ? retObjectPhysicalDimension.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1595,10 +1630,9 @@ public class Image extends system.MarshalByRefObject implements AutoCloseable {
         java.lang.Object retObjectTag = null;
         try {
             retObjectTag = classInstance.Get("Tag");
-            JCObject val = (JCObject)retObjectTag;
-            return new NetObject(val);
+            return new NetObject(retObjectTag);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTag != null ? retObjectTag.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTag != null ? retObjectTag.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -266,10 +266,9 @@ public class IReplySessionChannelImplementation extends NetObject implements IRe
         java.lang.Object retObjectBeginClose = null;
         try {
             retObjectBeginClose = classInstance.Invoke("BeginClose", callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginClose = (JCObject)retObjectBeginClose;
-            return new IAsyncResultImplementation(objBeginClose);
+            return new IAsyncResultImplementation(retObjectBeginClose);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginClose != null ? retObjectBeginClose.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginClose != null ? retObjectBeginClose.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -291,10 +290,9 @@ public class IReplySessionChannelImplementation extends NetObject implements IRe
         java.lang.Object retObjectBeginClose = null;
         try {
             retObjectBeginClose = classInstance.Invoke("BeginClose", timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginClose = (JCObject)retObjectBeginClose;
-            return new IAsyncResultImplementation(objBeginClose);
+            return new IAsyncResultImplementation(retObjectBeginClose);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginClose != null ? retObjectBeginClose.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginClose != null ? retObjectBeginClose.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -315,10 +313,9 @@ public class IReplySessionChannelImplementation extends NetObject implements IRe
         java.lang.Object retObjectBeginOpen = null;
         try {
             retObjectBeginOpen = classInstance.Invoke("BeginOpen", callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginOpen = (JCObject)retObjectBeginOpen;
-            return new IAsyncResultImplementation(objBeginOpen);
+            return new IAsyncResultImplementation(retObjectBeginOpen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginOpen != null ? retObjectBeginOpen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginOpen != null ? retObjectBeginOpen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -340,10 +337,9 @@ public class IReplySessionChannelImplementation extends NetObject implements IRe
         java.lang.Object retObjectBeginOpen = null;
         try {
             retObjectBeginOpen = classInstance.Invoke("BeginOpen", timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginOpen = (JCObject)retObjectBeginOpen;
-            return new IAsyncResultImplementation(objBeginOpen);
+            return new IAsyncResultImplementation(retObjectBeginOpen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginOpen != null ? retObjectBeginOpen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginOpen != null ? retObjectBeginOpen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -364,10 +360,9 @@ public class IReplySessionChannelImplementation extends NetObject implements IRe
         java.lang.Object retObjectBeginReceiveRequest = null;
         try {
             retObjectBeginReceiveRequest = classInstance.Invoke("BeginReceiveRequest", callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginReceiveRequest = (JCObject)retObjectBeginReceiveRequest;
-            return new IAsyncResultImplementation(objBeginReceiveRequest);
+            return new IAsyncResultImplementation(retObjectBeginReceiveRequest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginReceiveRequest != null ? retObjectBeginReceiveRequest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginReceiveRequest != null ? retObjectBeginReceiveRequest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,10 +384,9 @@ public class IReplySessionChannelImplementation extends NetObject implements IRe
         java.lang.Object retObjectBeginReceiveRequest = null;
         try {
             retObjectBeginReceiveRequest = classInstance.Invoke("BeginReceiveRequest", timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginReceiveRequest = (JCObject)retObjectBeginReceiveRequest;
-            return new IAsyncResultImplementation(objBeginReceiveRequest);
+            return new IAsyncResultImplementation(retObjectBeginReceiveRequest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginReceiveRequest != null ? retObjectBeginReceiveRequest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginReceiveRequest != null ? retObjectBeginReceiveRequest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -414,10 +408,9 @@ public class IReplySessionChannelImplementation extends NetObject implements IRe
         java.lang.Object retObjectBeginTryReceiveRequest = null;
         try {
             retObjectBeginTryReceiveRequest = classInstance.Invoke("BeginTryReceiveRequest", timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginTryReceiveRequest = (JCObject)retObjectBeginTryReceiveRequest;
-            return new IAsyncResultImplementation(objBeginTryReceiveRequest);
+            return new IAsyncResultImplementation(retObjectBeginTryReceiveRequest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginTryReceiveRequest != null ? retObjectBeginTryReceiveRequest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginTryReceiveRequest != null ? retObjectBeginTryReceiveRequest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -439,10 +432,9 @@ public class IReplySessionChannelImplementation extends NetObject implements IRe
         java.lang.Object retObjectBeginWaitForRequest = null;
         try {
             retObjectBeginWaitForRequest = classInstance.Invoke("BeginWaitForRequest", timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginWaitForRequest = (JCObject)retObjectBeginWaitForRequest;
-            return new IAsyncResultImplementation(objBeginWaitForRequest);
+            return new IAsyncResultImplementation(retObjectBeginWaitForRequest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginWaitForRequest != null ? retObjectBeginWaitForRequest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginWaitForRequest != null ? retObjectBeginWaitForRequest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -462,10 +454,9 @@ public class IReplySessionChannelImplementation extends NetObject implements IRe
         java.lang.Object retObjectEndReceiveRequest = null;
         try {
             retObjectEndReceiveRequest = classInstance.Invoke("EndReceiveRequest", result == null ? null : result.getJCOInstance());
-            JCObject objEndReceiveRequest = (JCObject)retObjectEndReceiveRequest;
-            return new RequestContext(objEndReceiveRequest);
+            return new RequestContext(retObjectEndReceiveRequest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndReceiveRequest != null ? retObjectEndReceiveRequest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndReceiveRequest != null ? retObjectEndReceiveRequest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -484,10 +475,9 @@ public class IReplySessionChannelImplementation extends NetObject implements IRe
         java.lang.Object retObjectReceiveRequest = null;
         try {
             retObjectReceiveRequest = classInstance.Invoke("ReceiveRequest");
-            JCObject objReceiveRequest = (JCObject)retObjectReceiveRequest;
-            return new RequestContext(objReceiveRequest);
+            return new RequestContext(retObjectReceiveRequest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReceiveRequest != null ? retObjectReceiveRequest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReceiveRequest != null ? retObjectReceiveRequest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -507,10 +497,9 @@ public class IReplySessionChannelImplementation extends NetObject implements IRe
         java.lang.Object retObjectReceiveRequest = null;
         try {
             retObjectReceiveRequest = classInstance.Invoke("ReceiveRequest", timeout == null ? null : timeout.getJCOInstance());
-            JCObject objReceiveRequest = (JCObject)retObjectReceiveRequest;
-            return new RequestContext(objReceiveRequest);
+            return new RequestContext(retObjectReceiveRequest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReceiveRequest != null ? retObjectReceiveRequest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReceiveRequest != null ? retObjectReceiveRequest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -649,10 +638,9 @@ public class IReplySessionChannelImplementation extends NetObject implements IRe
         java.lang.Object retObjectSession = null;
         try {
             retObjectSession = classInstance.Get("Session");
-            JCObject val = (JCObject)retObjectSession;
-            return new IInputSessionImplementation(val);
+            return new IInputSessionImplementation(retObjectSession);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSession != null ? retObjectSession.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSession != null ? retObjectSession.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -671,10 +659,9 @@ public class IReplySessionChannelImplementation extends NetObject implements IRe
         java.lang.Object retObjectState = null;
         try {
             retObjectState = classInstance.Get("State");
-            JCObject val = (JCObject)retObjectState;
-            return new CommunicationState(val);
+            return new CommunicationState(retObjectState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectState != null ? retObjectState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectState != null ? retObjectState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -693,10 +680,9 @@ public class IReplySessionChannelImplementation extends NetObject implements IRe
         java.lang.Object retObjectLocalAddress = null;
         try {
             retObjectLocalAddress = classInstance.Get("LocalAddress");
-            JCObject val = (JCObject)retObjectLocalAddress;
-            return new EndpointAddress(val);
+            return new EndpointAddress(retObjectLocalAddress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocalAddress != null ? retObjectLocalAddress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocalAddress != null ? retObjectLocalAddress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -179,10 +179,9 @@ public class IWebPartRowImplementation extends NetObject implements IWebPartRow 
         java.lang.Object retObjectSchema = null;
         try {
             retObjectSchema = classInstance.Get("Schema");
-            JCObject val = (JCObject)retObjectSchema;
-            return new PropertyDescriptorCollection(val);
+            return new PropertyDescriptorCollection(retObjectSchema);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSchema != null ? retObjectSchema.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSchema != null ? retObjectSchema.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -158,10 +158,9 @@ public class IAccessibleImplementation extends NetObject implements IAccessible 
         java.lang.Object retObjectaccHitTest = null;
         try {
             retObjectaccHitTest = classInstance.Invoke("accHitTest", xLeft, yTop);
-            JCObject objaccHitTest = (JCObject)retObjectaccHitTest;
-            return new NetObject(objaccHitTest);
+            return new NetObject(retObjectaccHitTest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectaccHitTest != null ? retObjectaccHitTest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectaccHitTest != null ? retObjectaccHitTest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -182,10 +181,9 @@ public class IAccessibleImplementation extends NetObject implements IAccessible 
         java.lang.Object retObjectaccNavigate = null;
         try {
             retObjectaccNavigate = classInstance.Invoke("accNavigate", navDir, varStart == null ? null : varStart.getJCOInstance());
-            JCObject objaccNavigate = (JCObject)retObjectaccNavigate;
-            return new NetObject(objaccNavigate);
+            return new NetObject(retObjectaccNavigate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectaccNavigate != null ? retObjectaccNavigate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectaccNavigate != null ? retObjectaccNavigate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -311,10 +309,9 @@ public class IAccessibleImplementation extends NetObject implements IAccessible 
         java.lang.Object retObjectaccFocus = null;
         try {
             retObjectaccFocus = classInstance.Get("accFocus");
-            JCObject val = (JCObject)retObjectaccFocus;
-            return new NetObject(val);
+            return new NetObject(retObjectaccFocus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectaccFocus != null ? retObjectaccFocus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectaccFocus != null ? retObjectaccFocus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -333,10 +330,9 @@ public class IAccessibleImplementation extends NetObject implements IAccessible 
         java.lang.Object retObjectaccParent = null;
         try {
             retObjectaccParent = classInstance.Get("accParent");
-            JCObject val = (JCObject)retObjectaccParent;
-            return new NetObject(val);
+            return new NetObject(retObjectaccParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectaccParent != null ? retObjectaccParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectaccParent != null ? retObjectaccParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -355,10 +351,9 @@ public class IAccessibleImplementation extends NetObject implements IAccessible 
         java.lang.Object retObjectaccSelection = null;
         try {
             retObjectaccSelection = classInstance.Get("accSelection");
-            JCObject val = (JCObject)retObjectaccSelection;
-            return new NetObject(val);
+            return new NetObject(retObjectaccSelection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectaccSelection != null ? retObjectaccSelection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectaccSelection != null ? retObjectaccSelection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

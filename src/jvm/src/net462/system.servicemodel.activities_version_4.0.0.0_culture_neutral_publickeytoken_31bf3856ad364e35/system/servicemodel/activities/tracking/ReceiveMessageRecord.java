@@ -201,10 +201,9 @@ public class ReceiveMessageRecord extends system.activities.tracking.CustomTrack
         java.lang.Object retObjectE2EActivityId = null;
         try {
             retObjectE2EActivityId = classInstance.Get("E2EActivityId");
-            JCObject val = (JCObject)retObjectE2EActivityId;
-            return new Guid(val);
+            return new Guid(retObjectE2EActivityId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectE2EActivityId != null ? retObjectE2EActivityId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectE2EActivityId != null ? retObjectE2EActivityId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -244,10 +243,9 @@ public class ReceiveMessageRecord extends system.activities.tracking.CustomTrack
         java.lang.Object retObjectMessageId = null;
         try {
             retObjectMessageId = classInstance.Get("MessageId");
-            JCObject val = (JCObject)retObjectMessageId;
-            return new Guid(val);
+            return new Guid(retObjectMessageId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMessageId != null ? retObjectMessageId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMessageId != null ? retObjectMessageId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

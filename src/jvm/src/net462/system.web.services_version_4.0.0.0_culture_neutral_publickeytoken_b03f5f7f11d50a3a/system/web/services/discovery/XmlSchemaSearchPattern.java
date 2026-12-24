@@ -184,10 +184,9 @@ public class XmlSchemaSearchPattern extends system.web.services.discovery.Discov
         java.lang.Object retObjectGetDiscoveryReference = null;
         try {
             retObjectGetDiscoveryReference = classInstance.Invoke("GetDiscoveryReference", filename);
-            JCObject objGetDiscoveryReference = (JCObject)retObjectGetDiscoveryReference;
-            return new DiscoveryReference(objGetDiscoveryReference);
+            return new DiscoveryReference(retObjectGetDiscoveryReference);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDiscoveryReference != null ? retObjectGetDiscoveryReference.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDiscoveryReference != null ? retObjectGetDiscoveryReference.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

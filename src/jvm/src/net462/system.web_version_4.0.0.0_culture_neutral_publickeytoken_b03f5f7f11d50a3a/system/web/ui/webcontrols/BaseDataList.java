@@ -435,10 +435,9 @@ public class BaseDataList extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectDataSource = null;
         try {
             retObjectDataSource = classInstance.Get("DataSource");
-            JCObject val = (JCObject)retObjectDataSource;
-            return new NetObject(val);
+            return new NetObject(retObjectDataSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataSource != null ? retObjectDataSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataSource != null ? retObjectDataSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -716,10 +715,9 @@ public class BaseDataList extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectDataKeys = null;
         try {
             retObjectDataKeys = classInstance.Get("DataKeys");
-            JCObject val = (JCObject)retObjectDataKeys;
-            return new DataKeyCollection(val);
+            return new DataKeyCollection(retObjectDataKeys);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataKeys != null ? retObjectDataKeys.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataKeys != null ? retObjectDataKeys.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -745,10 +743,9 @@ public class BaseDataList extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectGridLines = null;
         try {
             retObjectGridLines = classInstance.Get("GridLines");
-            JCObject val = (JCObject)retObjectGridLines;
-            return new GridLines(val);
+            return new GridLines(retObjectGridLines);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGridLines != null ? retObjectGridLines.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGridLines != null ? retObjectGridLines.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -798,10 +795,9 @@ public class BaseDataList extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectHorizontalAlign = null;
         try {
             retObjectHorizontalAlign = classInstance.Get("HorizontalAlign");
-            JCObject val = (JCObject)retObjectHorizontalAlign;
-            return new HorizontalAlign(val);
+            return new HorizontalAlign(retObjectHorizontalAlign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHorizontalAlign != null ? retObjectHorizontalAlign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHorizontalAlign != null ? retObjectHorizontalAlign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -853,10 +849,9 @@ public class BaseDataList extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectCaptionAlign = null;
         try {
             retObjectCaptionAlign = classInstance.Get("CaptionAlign");
-            JCObject val = (JCObject)retObjectCaptionAlign;
-            return new TableCaptionAlign(val);
+            return new TableCaptionAlign(retObjectCaptionAlign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCaptionAlign != null ? retObjectCaptionAlign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCaptionAlign != null ? retObjectCaptionAlign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

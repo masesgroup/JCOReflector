@@ -227,10 +227,9 @@ public class KeyTime extends system.ValueType  {
         java.lang.Object retObjectFromPercent = null;
         try {
             retObjectFromPercent = classType.Invoke("FromPercent", percent);
-            JCObject objFromPercent = (JCObject)retObjectFromPercent;
-            return new KeyTime(objFromPercent);
+            return new KeyTime(retObjectFromPercent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromPercent != null ? retObjectFromPercent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromPercent != null ? retObjectFromPercent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -258,10 +257,9 @@ public class KeyTime extends system.ValueType  {
         java.lang.Object retObjectFromTimeSpan = null;
         try {
             retObjectFromTimeSpan = classType.Invoke("FromTimeSpan", timeSpan == null ? null : timeSpan.getJCOInstance());
-            JCObject objFromTimeSpan = (JCObject)retObjectFromTimeSpan;
-            return new KeyTime(objFromTimeSpan);
+            return new KeyTime(retObjectFromTimeSpan);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromTimeSpan != null ? retObjectFromTimeSpan.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromTimeSpan != null ? retObjectFromTimeSpan.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -349,10 +347,9 @@ public class KeyTime extends system.ValueType  {
         java.lang.Object retObjectTimeSpan = null;
         try {
             retObjectTimeSpan = classInstance.Get("TimeSpan");
-            JCObject val = (JCObject)retObjectTimeSpan;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectTimeSpan);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTimeSpan != null ? retObjectTimeSpan.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTimeSpan != null ? retObjectTimeSpan.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -371,10 +368,9 @@ public class KeyTime extends system.ValueType  {
         java.lang.Object retObjectPaced = null;
         try {
             retObjectPaced = classType.Get("Paced");
-            JCObject val = (JCObject)retObjectPaced;
-            return new KeyTime(val);
+            return new KeyTime(retObjectPaced);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPaced != null ? retObjectPaced.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPaced != null ? retObjectPaced.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -393,10 +389,9 @@ public class KeyTime extends system.ValueType  {
         java.lang.Object retObjectUniform = null;
         try {
             retObjectUniform = classType.Get("Uniform");
-            JCObject val = (JCObject)retObjectUniform;
-            return new KeyTime(val);
+            return new KeyTime(retObjectUniform);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUniform != null ? retObjectUniform.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUniform != null ? retObjectUniform.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -415,10 +410,9 @@ public class KeyTime extends system.ValueType  {
         java.lang.Object retObjectType = null;
         try {
             retObjectType = classInstance.Get("Type");
-            JCObject val = (JCObject)retObjectType;
-            return new KeyTimeType(val);
+            return new KeyTimeType(retObjectType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectType != null ? retObjectType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectType != null ? retObjectType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

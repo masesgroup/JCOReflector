@@ -281,10 +281,9 @@ public class TokenReplayDetectionElement extends system.configuration.Configurat
         java.lang.Object retObjectExpirationPeriod = null;
         try {
             retObjectExpirationPeriod = classInstance.Get("ExpirationPeriod");
-            JCObject val = (JCObject)retObjectExpirationPeriod;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectExpirationPeriod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpirationPeriod != null ? retObjectExpirationPeriod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpirationPeriod != null ? retObjectExpirationPeriod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

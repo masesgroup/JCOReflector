@@ -267,10 +267,9 @@ public class XmlSchemaInfo extends NetObject  {
         java.lang.Object retObjectSchemaAttribute = null;
         try {
             retObjectSchemaAttribute = classInstance.Get("SchemaAttribute");
-            JCObject val = (JCObject)retObjectSchemaAttribute;
-            return new XmlSchemaAttribute(val);
+            return new XmlSchemaAttribute(retObjectSchemaAttribute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSchemaAttribute != null ? retObjectSchemaAttribute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSchemaAttribute != null ? retObjectSchemaAttribute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -306,10 +305,9 @@ public class XmlSchemaInfo extends NetObject  {
         java.lang.Object retObjectContentType = null;
         try {
             retObjectContentType = classInstance.Get("ContentType");
-            JCObject val = (JCObject)retObjectContentType;
-            return new XmlSchemaContentType(val);
+            return new XmlSchemaContentType(retObjectContentType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContentType != null ? retObjectContentType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContentType != null ? retObjectContentType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -345,10 +343,9 @@ public class XmlSchemaInfo extends NetObject  {
         java.lang.Object retObjectSchemaElement = null;
         try {
             retObjectSchemaElement = classInstance.Get("SchemaElement");
-            JCObject val = (JCObject)retObjectSchemaElement;
-            return new XmlSchemaElement(val);
+            return new XmlSchemaElement(retObjectSchemaElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSchemaElement != null ? retObjectSchemaElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSchemaElement != null ? retObjectSchemaElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -384,10 +381,9 @@ public class XmlSchemaInfo extends NetObject  {
         java.lang.Object retObjectMemberType = null;
         try {
             retObjectMemberType = classInstance.Get("MemberType");
-            JCObject val = (JCObject)retObjectMemberType;
-            return new XmlSchemaSimpleType(val);
+            return new XmlSchemaSimpleType(retObjectMemberType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMemberType != null ? retObjectMemberType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMemberType != null ? retObjectMemberType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -423,10 +419,9 @@ public class XmlSchemaInfo extends NetObject  {
         java.lang.Object retObjectSchemaType = null;
         try {
             retObjectSchemaType = classInstance.Get("SchemaType");
-            JCObject val = (JCObject)retObjectSchemaType;
-            return new XmlSchemaType(val);
+            return new XmlSchemaType(retObjectSchemaType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSchemaType != null ? retObjectSchemaType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSchemaType != null ? retObjectSchemaType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -462,10 +457,9 @@ public class XmlSchemaInfo extends NetObject  {
         java.lang.Object retObjectValidity = null;
         try {
             retObjectValidity = classInstance.Get("Validity");
-            JCObject val = (JCObject)retObjectValidity;
-            return new XmlSchemaValidity(val);
+            return new XmlSchemaValidity(retObjectValidity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidity != null ? retObjectValidity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidity != null ? retObjectValidity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

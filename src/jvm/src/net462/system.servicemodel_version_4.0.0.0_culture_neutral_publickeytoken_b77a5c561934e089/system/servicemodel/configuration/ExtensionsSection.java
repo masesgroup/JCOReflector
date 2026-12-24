@@ -208,10 +208,9 @@ public class ExtensionsSection extends system.configuration.ConfigurationSection
         java.lang.Object retObjectBehaviorExtensions = null;
         try {
             retObjectBehaviorExtensions = classInstance.Get("BehaviorExtensions");
-            JCObject val = (JCObject)retObjectBehaviorExtensions;
-            return new ExtensionElementCollection(val);
+            return new ExtensionElementCollection(retObjectBehaviorExtensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBehaviorExtensions != null ? retObjectBehaviorExtensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBehaviorExtensions != null ? retObjectBehaviorExtensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -247,10 +246,9 @@ public class ExtensionsSection extends system.configuration.ConfigurationSection
         java.lang.Object retObjectBindingElementExtensions = null;
         try {
             retObjectBindingElementExtensions = classInstance.Get("BindingElementExtensions");
-            JCObject val = (JCObject)retObjectBindingElementExtensions;
-            return new ExtensionElementCollection(val);
+            return new ExtensionElementCollection(retObjectBindingElementExtensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBindingElementExtensions != null ? retObjectBindingElementExtensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBindingElementExtensions != null ? retObjectBindingElementExtensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -286,10 +284,9 @@ public class ExtensionsSection extends system.configuration.ConfigurationSection
         java.lang.Object retObjectBindingExtensions = null;
         try {
             retObjectBindingExtensions = classInstance.Get("BindingExtensions");
-            JCObject val = (JCObject)retObjectBindingExtensions;
-            return new ExtensionElementCollection(val);
+            return new ExtensionElementCollection(retObjectBindingExtensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBindingExtensions != null ? retObjectBindingExtensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBindingExtensions != null ? retObjectBindingExtensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -325,10 +322,9 @@ public class ExtensionsSection extends system.configuration.ConfigurationSection
         java.lang.Object retObjectEndpointExtensions = null;
         try {
             retObjectEndpointExtensions = classInstance.Get("EndpointExtensions");
-            JCObject val = (JCObject)retObjectEndpointExtensions;
-            return new ExtensionElementCollection(val);
+            return new ExtensionElementCollection(retObjectEndpointExtensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndpointExtensions != null ? retObjectEndpointExtensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndpointExtensions != null ? retObjectEndpointExtensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

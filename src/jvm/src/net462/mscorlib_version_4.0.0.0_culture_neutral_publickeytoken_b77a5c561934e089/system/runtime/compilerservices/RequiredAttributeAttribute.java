@@ -191,10 +191,9 @@ public class RequiredAttributeAttribute extends system.Attribute  {
         java.lang.Object retObjectRequiredContract = null;
         try {
             retObjectRequiredContract = classInstance.Get("RequiredContract");
-            JCObject val = (JCObject)retObjectRequiredContract;
-            return new NetType(val);
+            return new NetType(retObjectRequiredContract);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRequiredContract != null ? retObjectRequiredContract.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRequiredContract != null ? retObjectRequiredContract.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

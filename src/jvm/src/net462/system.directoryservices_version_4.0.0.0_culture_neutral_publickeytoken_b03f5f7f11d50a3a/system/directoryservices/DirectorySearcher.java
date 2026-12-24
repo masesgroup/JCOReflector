@@ -423,10 +423,9 @@ public class DirectorySearcher extends system.componentmodel.Component  {
         java.lang.Object retObjectFindOne = null;
         try {
             retObjectFindOne = classInstance.Invoke("FindOne");
-            JCObject objFindOne = (JCObject)retObjectFindOne;
-            return new SearchResult(objFindOne);
+            return new SearchResult(retObjectFindOne);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindOne != null ? retObjectFindOne.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindOne != null ? retObjectFindOne.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -455,10 +454,9 @@ public class DirectorySearcher extends system.componentmodel.Component  {
         java.lang.Object retObjectFindAll = null;
         try {
             retObjectFindAll = classInstance.Invoke("FindAll");
-            JCObject objFindAll = (JCObject)retObjectFindAll;
-            return new SearchResultCollection(objFindAll);
+            return new SearchResultCollection(retObjectFindAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindAll != null ? retObjectFindAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindAll != null ? retObjectFindAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -794,10 +792,9 @@ public class DirectorySearcher extends system.componentmodel.Component  {
         java.lang.Object retObjectPropertiesToLoad = null;
         try {
             retObjectPropertiesToLoad = classInstance.Get("PropertiesToLoad");
-            JCObject val = (JCObject)retObjectPropertiesToLoad;
-            return new StringCollection(val);
+            return new StringCollection(retObjectPropertiesToLoad);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPropertiesToLoad != null ? retObjectPropertiesToLoad.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPropertiesToLoad != null ? retObjectPropertiesToLoad.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -816,10 +813,9 @@ public class DirectorySearcher extends system.componentmodel.Component  {
         java.lang.Object retObjectDerefAlias = null;
         try {
             retObjectDerefAlias = classInstance.Get("DerefAlias");
-            JCObject val = (JCObject)retObjectDerefAlias;
-            return new DereferenceAlias(val);
+            return new DereferenceAlias(retObjectDerefAlias);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDerefAlias != null ? retObjectDerefAlias.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDerefAlias != null ? retObjectDerefAlias.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -883,10 +879,9 @@ public class DirectorySearcher extends system.componentmodel.Component  {
         java.lang.Object retObjectSearchRoot = null;
         try {
             retObjectSearchRoot = classInstance.Get("SearchRoot");
-            JCObject val = (JCObject)retObjectSearchRoot;
-            return new DirectoryEntry(val);
+            return new DirectoryEntry(retObjectSearchRoot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSearchRoot != null ? retObjectSearchRoot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSearchRoot != null ? retObjectSearchRoot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -933,10 +928,9 @@ public class DirectorySearcher extends system.componentmodel.Component  {
         java.lang.Object retObjectDirectorySynchronization = null;
         try {
             retObjectDirectorySynchronization = classInstance.Get("DirectorySynchronization");
-            JCObject val = (JCObject)retObjectDirectorySynchronization;
-            return new DirectorySynchronization(val);
+            return new DirectorySynchronization(retObjectDirectorySynchronization);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDirectorySynchronization != null ? retObjectDirectorySynchronization.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDirectorySynchronization != null ? retObjectDirectorySynchronization.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -989,10 +983,9 @@ public class DirectorySearcher extends system.componentmodel.Component  {
         java.lang.Object retObjectVirtualListView = null;
         try {
             retObjectVirtualListView = classInstance.Get("VirtualListView");
-            JCObject val = (JCObject)retObjectVirtualListView;
-            return new DirectoryVirtualListView(val);
+            return new DirectoryVirtualListView(retObjectVirtualListView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVirtualListView != null ? retObjectVirtualListView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVirtualListView != null ? retObjectVirtualListView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1039,10 +1032,9 @@ public class DirectorySearcher extends system.componentmodel.Component  {
         java.lang.Object retObjectExtendedDN = null;
         try {
             retObjectExtendedDN = classInstance.Get("ExtendedDN");
-            JCObject val = (JCObject)retObjectExtendedDN;
-            return new ExtendedDN(val);
+            return new ExtendedDN(retObjectExtendedDN);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtendedDN != null ? retObjectExtendedDN.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtendedDN != null ? retObjectExtendedDN.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1093,10 +1085,9 @@ public class DirectorySearcher extends system.componentmodel.Component  {
         java.lang.Object retObjectReferralChasing = null;
         try {
             retObjectReferralChasing = classInstance.Get("ReferralChasing");
-            JCObject val = (JCObject)retObjectReferralChasing;
-            return new ReferralChasingOption(val);
+            return new ReferralChasingOption(retObjectReferralChasing);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReferralChasing != null ? retObjectReferralChasing.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReferralChasing != null ? retObjectReferralChasing.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1147,10 +1138,9 @@ public class DirectorySearcher extends system.componentmodel.Component  {
         java.lang.Object retObjectSearchScope = null;
         try {
             retObjectSearchScope = classInstance.Get("SearchScope");
-            JCObject val = (JCObject)retObjectSearchScope;
-            return new SearchScope(val);
+            return new SearchScope(retObjectSearchScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSearchScope != null ? retObjectSearchScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSearchScope != null ? retObjectSearchScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1201,10 +1191,9 @@ public class DirectorySearcher extends system.componentmodel.Component  {
         java.lang.Object retObjectSecurityMasks = null;
         try {
             retObjectSecurityMasks = classInstance.Get("SecurityMasks");
-            JCObject val = (JCObject)retObjectSecurityMasks;
-            return new SecurityMasks(val);
+            return new SecurityMasks(retObjectSecurityMasks);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurityMasks != null ? retObjectSecurityMasks.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurityMasks != null ? retObjectSecurityMasks.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1255,10 +1244,9 @@ public class DirectorySearcher extends system.componentmodel.Component  {
         java.lang.Object retObjectSort = null;
         try {
             retObjectSort = classInstance.Get("Sort");
-            JCObject val = (JCObject)retObjectSort;
-            return new SortOption(val);
+            return new SortOption(retObjectSort);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSort != null ? retObjectSort.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSort != null ? retObjectSort.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1382,10 +1370,9 @@ public class DirectorySearcher extends system.componentmodel.Component  {
         java.lang.Object retObjectClientTimeout = null;
         try {
             retObjectClientTimeout = classInstance.Get("ClientTimeout");
-            JCObject val = (JCObject)retObjectClientTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectClientTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientTimeout != null ? retObjectClientTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientTimeout != null ? retObjectClientTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1432,10 +1419,9 @@ public class DirectorySearcher extends system.componentmodel.Component  {
         java.lang.Object retObjectServerPageTimeLimit = null;
         try {
             retObjectServerPageTimeLimit = classInstance.Get("ServerPageTimeLimit");
-            JCObject val = (JCObject)retObjectServerPageTimeLimit;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectServerPageTimeLimit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServerPageTimeLimit != null ? retObjectServerPageTimeLimit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServerPageTimeLimit != null ? retObjectServerPageTimeLimit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1482,10 +1468,9 @@ public class DirectorySearcher extends system.componentmodel.Component  {
         java.lang.Object retObjectServerTimeLimit = null;
         try {
             retObjectServerTimeLimit = classInstance.Get("ServerTimeLimit");
-            JCObject val = (JCObject)retObjectServerTimeLimit;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectServerTimeLimit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServerTimeLimit != null ? retObjectServerTimeLimit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServerTimeLimit != null ? retObjectServerTimeLimit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

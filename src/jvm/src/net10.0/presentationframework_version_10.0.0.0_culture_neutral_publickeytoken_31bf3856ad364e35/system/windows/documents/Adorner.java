@@ -171,10 +171,9 @@ public class Adorner extends system.windows.FrameworkElement  {
         java.lang.Object retObjectGetDesiredTransform = null;
         try {
             retObjectGetDesiredTransform = classInstance.Invoke("GetDesiredTransform", transform == null ? null : transform.getJCOInstance());
-            JCObject objGetDesiredTransform = (JCObject)retObjectGetDesiredTransform;
-            return new GeneralTransform(objGetDesiredTransform);
+            return new GeneralTransform(retObjectGetDesiredTransform);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDesiredTransform != null ? retObjectGetDesiredTransform.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDesiredTransform != null ? retObjectGetDesiredTransform.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -250,10 +249,9 @@ public class Adorner extends system.windows.FrameworkElement  {
         java.lang.Object retObjectAdornedElement = null;
         try {
             retObjectAdornedElement = classInstance.Get("AdornedElement");
-            JCObject val = (JCObject)retObjectAdornedElement;
-            return new UIElement(val);
+            return new UIElement(retObjectAdornedElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdornedElement != null ? retObjectAdornedElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdornedElement != null ? retObjectAdornedElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

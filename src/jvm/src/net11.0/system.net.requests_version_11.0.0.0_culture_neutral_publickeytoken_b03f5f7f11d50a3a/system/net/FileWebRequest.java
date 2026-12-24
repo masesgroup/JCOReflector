@@ -200,10 +200,9 @@ public class FileWebRequest extends system.net.WebRequest  {
         java.lang.Object retObjectBeginGetRequestStream = null;
         try {
             retObjectBeginGetRequestStream = classInstance.Invoke("BeginGetRequestStream", callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginGetRequestStream = (JCObject)retObjectBeginGetRequestStream;
-            return new IAsyncResultImplementation(objBeginGetRequestStream);
+            return new IAsyncResultImplementation(retObjectBeginGetRequestStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginGetRequestStream != null ? retObjectBeginGetRequestStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginGetRequestStream != null ? retObjectBeginGetRequestStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -243,10 +242,9 @@ public class FileWebRequest extends system.net.WebRequest  {
         java.lang.Object retObjectBeginGetResponse = null;
         try {
             retObjectBeginGetResponse = classInstance.Invoke("BeginGetResponse", callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginGetResponse = (JCObject)retObjectBeginGetResponse;
-            return new IAsyncResultImplementation(objBeginGetResponse);
+            return new IAsyncResultImplementation(retObjectBeginGetResponse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginGetResponse != null ? retObjectBeginGetResponse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginGetResponse != null ? retObjectBeginGetResponse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -275,10 +273,9 @@ public class FileWebRequest extends system.net.WebRequest  {
         java.lang.Object retObjectEndGetRequestStream = null;
         try {
             retObjectEndGetRequestStream = classInstance.Invoke("EndGetRequestStream", asyncResult == null ? null : asyncResult.getJCOInstance());
-            JCObject objEndGetRequestStream = (JCObject)retObjectEndGetRequestStream;
-            return new Stream(objEndGetRequestStream);
+            return new Stream(retObjectEndGetRequestStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndGetRequestStream != null ? retObjectEndGetRequestStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndGetRequestStream != null ? retObjectEndGetRequestStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -312,10 +309,9 @@ public class FileWebRequest extends system.net.WebRequest  {
         java.lang.Object retObjectGetRequestStream = null;
         try {
             retObjectGetRequestStream = classInstance.Invoke("GetRequestStream");
-            JCObject objGetRequestStream = (JCObject)retObjectGetRequestStream;
-            return new Stream(objGetRequestStream);
+            return new Stream(retObjectGetRequestStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRequestStream != null ? retObjectGetRequestStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRequestStream != null ? retObjectGetRequestStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -344,10 +340,9 @@ public class FileWebRequest extends system.net.WebRequest  {
         java.lang.Object retObjectEndGetResponse = null;
         try {
             retObjectEndGetResponse = classInstance.Invoke("EndGetResponse", asyncResult == null ? null : asyncResult.getJCOInstance());
-            JCObject objEndGetResponse = (JCObject)retObjectEndGetResponse;
-            return new WebResponse(objEndGetResponse);
+            return new WebResponse(retObjectEndGetResponse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndGetResponse != null ? retObjectEndGetResponse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndGetResponse != null ? retObjectEndGetResponse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -381,10 +376,9 @@ public class FileWebRequest extends system.net.WebRequest  {
         java.lang.Object retObjectGetResponse = null;
         try {
             retObjectGetResponse = classInstance.Invoke("GetResponse");
-            JCObject objGetResponse = (JCObject)retObjectGetResponse;
-            return new WebResponse(objGetResponse);
+            return new WebResponse(retObjectGetResponse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetResponse != null ? retObjectGetResponse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetResponse != null ? retObjectGetResponse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -419,10 +413,9 @@ public class FileWebRequest extends system.net.WebRequest  {
         java.lang.Object retObjectGetRequestStreamAsync = null;
         try {
             retObjectGetRequestStreamAsync = classInstance.Invoke("GetRequestStreamAsync");
-            JCObject objGetRequestStreamAsync = (JCObject)retObjectGetRequestStreamAsync;
-            return new Task_1(objGetRequestStreamAsync);
+            return new Task_1(retObjectGetRequestStreamAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRequestStreamAsync != null ? retObjectGetRequestStreamAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRequestStreamAsync != null ? retObjectGetRequestStreamAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -460,10 +453,9 @@ public class FileWebRequest extends system.net.WebRequest  {
         java.lang.Object retObjectGetResponseAsync = null;
         try {
             retObjectGetResponseAsync = classInstance.Invoke("GetResponseAsync");
-            JCObject objGetResponseAsync = (JCObject)retObjectGetResponseAsync;
-            return new Task_1(objGetResponseAsync);
+            return new Task_1(retObjectGetResponseAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetResponseAsync != null ? retObjectGetResponseAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetResponseAsync != null ? retObjectGetResponseAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

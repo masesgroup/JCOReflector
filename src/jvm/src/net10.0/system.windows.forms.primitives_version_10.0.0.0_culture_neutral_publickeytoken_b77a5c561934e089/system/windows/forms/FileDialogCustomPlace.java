@@ -208,10 +208,9 @@ public class FileDialogCustomPlace extends NetObject  {
         java.lang.Object retObjectKnownFolderGuid = null;
         try {
             retObjectKnownFolderGuid = classInstance.Get("KnownFolderGuid");
-            JCObject val = (JCObject)retObjectKnownFolderGuid;
-            return new Guid(val);
+            return new Guid(retObjectKnownFolderGuid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKnownFolderGuid != null ? retObjectKnownFolderGuid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKnownFolderGuid != null ? retObjectKnownFolderGuid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

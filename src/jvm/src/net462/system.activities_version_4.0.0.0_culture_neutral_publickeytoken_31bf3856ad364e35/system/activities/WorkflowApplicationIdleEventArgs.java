@@ -187,10 +187,9 @@ public class WorkflowApplicationIdleEventArgs extends system.activities.Workflow
         java.lang.Object retObjectBookmarks = null;
         try {
             retObjectBookmarks = classInstance.Get("Bookmarks");
-            JCObject val = (JCObject)retObjectBookmarks;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectBookmarks);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBookmarks != null ? retObjectBookmarks.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBookmarks != null ? retObjectBookmarks.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

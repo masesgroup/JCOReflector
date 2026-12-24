@@ -414,10 +414,9 @@ public class ClockController extends system.windows.threading.DispatcherObject  
         java.lang.Object retObjectClock = null;
         try {
             retObjectClock = classInstance.Get("Clock");
-            JCObject val = (JCObject)retObjectClock;
-            return new Clock(val);
+            return new Clock(retObjectClock);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClock != null ? retObjectClock.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClock != null ? retObjectClock.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

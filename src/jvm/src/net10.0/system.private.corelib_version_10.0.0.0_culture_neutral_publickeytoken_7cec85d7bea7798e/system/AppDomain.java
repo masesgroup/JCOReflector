@@ -890,10 +890,9 @@ public class AppDomain extends system.MarshalByRefObject  {
         java.lang.Object retObjectCreateDomain = null;
         try {
             retObjectCreateDomain = classType.Invoke("CreateDomain", friendlyName);
-            JCObject objCreateDomain = (JCObject)retObjectCreateDomain;
-            return new AppDomain(objCreateDomain);
+            return new AppDomain(retObjectCreateDomain);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDomain != null ? retObjectCreateDomain.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDomain != null ? retObjectCreateDomain.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -920,10 +919,9 @@ public class AppDomain extends system.MarshalByRefObject  {
         java.lang.Object retObjectIsCompatibilitySwitchSet = null;
         try {
             retObjectIsCompatibilitySwitchSet = classInstance.Invoke("IsCompatibilitySwitchSet", value);
-            JCObject objIsCompatibilitySwitchSet = (JCObject)retObjectIsCompatibilitySwitchSet;
-            return new Nullable_1(objIsCompatibilitySwitchSet);
+            return new Nullable_1(retObjectIsCompatibilitySwitchSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIsCompatibilitySwitchSet != null ? retObjectIsCompatibilitySwitchSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsCompatibilitySwitchSet != null ? retObjectIsCompatibilitySwitchSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -963,10 +961,9 @@ public class AppDomain extends system.MarshalByRefObject  {
         java.lang.Object retObjectCreateInstanceAndUnwrap = null;
         try {
             retObjectCreateInstanceAndUnwrap = classInstance.Invoke("CreateInstanceAndUnwrap", assemblyName, typeName, ignoreCase, bindingAttr == null ? null : bindingAttr.getJCOInstance(), binder == null ? null : binder.getJCOInstance(), toObjectFromArray(args), culture == null ? null : culture.getJCOInstance(), toObjectFromArray(activationAttributes));
-            JCObject objCreateInstanceAndUnwrap = (JCObject)retObjectCreateInstanceAndUnwrap;
-            return new NetObject(objCreateInstanceAndUnwrap);
+            return new NetObject(retObjectCreateInstanceAndUnwrap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateInstanceAndUnwrap != null ? retObjectCreateInstanceAndUnwrap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateInstanceAndUnwrap != null ? retObjectCreateInstanceAndUnwrap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1001,10 +998,9 @@ public class AppDomain extends system.MarshalByRefObject  {
         java.lang.Object retObjectCreateInstanceAndUnwrap = null;
         try {
             retObjectCreateInstanceAndUnwrap = classInstance.Invoke("CreateInstanceAndUnwrap", assemblyName, typeName, toObjectFromArray(activationAttributes));
-            JCObject objCreateInstanceAndUnwrap = (JCObject)retObjectCreateInstanceAndUnwrap;
-            return new NetObject(objCreateInstanceAndUnwrap);
+            return new NetObject(retObjectCreateInstanceAndUnwrap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateInstanceAndUnwrap != null ? retObjectCreateInstanceAndUnwrap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateInstanceAndUnwrap != null ? retObjectCreateInstanceAndUnwrap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1038,10 +1034,9 @@ public class AppDomain extends system.MarshalByRefObject  {
         java.lang.Object retObjectCreateInstanceAndUnwrap = null;
         try {
             retObjectCreateInstanceAndUnwrap = classInstance.Invoke("CreateInstanceAndUnwrap", assemblyName, typeName);
-            JCObject objCreateInstanceAndUnwrap = (JCObject)retObjectCreateInstanceAndUnwrap;
-            return new NetObject(objCreateInstanceAndUnwrap);
+            return new NetObject(retObjectCreateInstanceAndUnwrap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateInstanceAndUnwrap != null ? retObjectCreateInstanceAndUnwrap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateInstanceAndUnwrap != null ? retObjectCreateInstanceAndUnwrap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1081,10 +1076,9 @@ public class AppDomain extends system.MarshalByRefObject  {
         java.lang.Object retObjectCreateInstanceFromAndUnwrap = null;
         try {
             retObjectCreateInstanceFromAndUnwrap = classInstance.Invoke("CreateInstanceFromAndUnwrap", assemblyFile, typeName, ignoreCase, bindingAttr == null ? null : bindingAttr.getJCOInstance(), binder == null ? null : binder.getJCOInstance(), toObjectFromArray(args), culture == null ? null : culture.getJCOInstance(), toObjectFromArray(activationAttributes));
-            JCObject objCreateInstanceFromAndUnwrap = (JCObject)retObjectCreateInstanceFromAndUnwrap;
-            return new NetObject(objCreateInstanceFromAndUnwrap);
+            return new NetObject(retObjectCreateInstanceFromAndUnwrap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateInstanceFromAndUnwrap != null ? retObjectCreateInstanceFromAndUnwrap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateInstanceFromAndUnwrap != null ? retObjectCreateInstanceFromAndUnwrap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1119,10 +1113,9 @@ public class AppDomain extends system.MarshalByRefObject  {
         java.lang.Object retObjectCreateInstanceFromAndUnwrap = null;
         try {
             retObjectCreateInstanceFromAndUnwrap = classInstance.Invoke("CreateInstanceFromAndUnwrap", assemblyFile, typeName, toObjectFromArray(activationAttributes));
-            JCObject objCreateInstanceFromAndUnwrap = (JCObject)retObjectCreateInstanceFromAndUnwrap;
-            return new NetObject(objCreateInstanceFromAndUnwrap);
+            return new NetObject(retObjectCreateInstanceFromAndUnwrap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateInstanceFromAndUnwrap != null ? retObjectCreateInstanceFromAndUnwrap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateInstanceFromAndUnwrap != null ? retObjectCreateInstanceFromAndUnwrap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1156,10 +1149,9 @@ public class AppDomain extends system.MarshalByRefObject  {
         java.lang.Object retObjectCreateInstanceFromAndUnwrap = null;
         try {
             retObjectCreateInstanceFromAndUnwrap = classInstance.Invoke("CreateInstanceFromAndUnwrap", assemblyFile, typeName);
-            JCObject objCreateInstanceFromAndUnwrap = (JCObject)retObjectCreateInstanceFromAndUnwrap;
-            return new NetObject(objCreateInstanceFromAndUnwrap);
+            return new NetObject(retObjectCreateInstanceFromAndUnwrap);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateInstanceFromAndUnwrap != null ? retObjectCreateInstanceFromAndUnwrap.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateInstanceFromAndUnwrap != null ? retObjectCreateInstanceFromAndUnwrap.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1185,10 +1177,9 @@ public class AppDomain extends system.MarshalByRefObject  {
         java.lang.Object retObjectGetData = null;
         try {
             retObjectGetData = classInstance.Invoke("GetData", name);
-            JCObject objGetData = (JCObject)retObjectGetData;
-            return new NetObject(objGetData);
+            return new NetObject(retObjectGetData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetData != null ? retObjectGetData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetData != null ? retObjectGetData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1221,10 +1212,9 @@ public class AppDomain extends system.MarshalByRefObject  {
         java.lang.Object retObjectLoad = null;
         try {
             retObjectLoad = classInstance.Invoke("Load", rawAssembly, rawSymbolStore);
-            JCObject objLoad = (JCObject)retObjectLoad;
-            return new Assembly(objLoad);
+            return new Assembly(retObjectLoad);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1257,10 +1247,9 @@ public class AppDomain extends system.MarshalByRefObject  {
         java.lang.Object retObjectLoad = null;
         try {
             retObjectLoad = classInstance.Invoke("Load", dupParam0.getJCRefOut(), dupParam1.getJCRefOut());
-            JCObject objLoad = (JCObject)retObjectLoad;
-            return new Assembly(objLoad);
+            return new Assembly(retObjectLoad);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1291,10 +1280,9 @@ public class AppDomain extends system.MarshalByRefObject  {
         java.lang.Object retObjectLoad = null;
         try {
             retObjectLoad = classInstance.Invoke("Load", (java.lang.Object)rawAssembly);
-            JCObject objLoad = (JCObject)retObjectLoad;
-            return new Assembly(objLoad);
+            return new Assembly(retObjectLoad);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1325,10 +1313,9 @@ public class AppDomain extends system.MarshalByRefObject  {
         java.lang.Object retObjectLoad = null;
         try {
             retObjectLoad = classInstance.Invoke("Load", (java.lang.Object)dupParam0.getJCRefOut());
-            JCObject objLoad = (JCObject)retObjectLoad;
-            return new Assembly(objLoad);
+            return new Assembly(retObjectLoad);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1354,10 +1341,9 @@ public class AppDomain extends system.MarshalByRefObject  {
         java.lang.Object retObjectLoad = null;
         try {
             retObjectLoad = classInstance.Invoke("Load", assemblyRef == null ? null : assemblyRef.getJCOInstance());
-            JCObject objLoad = (JCObject)retObjectLoad;
-            return new Assembly(objLoad);
+            return new Assembly(retObjectLoad);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1386,10 +1372,9 @@ public class AppDomain extends system.MarshalByRefObject  {
         java.lang.Object retObjectLoad = null;
         try {
             retObjectLoad = classInstance.Invoke("Load", assemblyString);
-            JCObject objLoad = (JCObject)retObjectLoad;
-            return new Assembly(objLoad);
+            return new Assembly(retObjectLoad);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLoad != null ? retObjectLoad.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1493,10 +1478,9 @@ public class AppDomain extends system.MarshalByRefObject  {
         java.lang.Object retObjectCreateInstance = null;
         try {
             retObjectCreateInstance = classInstance.Invoke("CreateInstance", assemblyName, typeName, ignoreCase, bindingAttr == null ? null : bindingAttr.getJCOInstance(), binder == null ? null : binder.getJCOInstance(), toObjectFromArray(args), culture == null ? null : culture.getJCOInstance(), toObjectFromArray(activationAttributes));
-            JCObject objCreateInstance = (JCObject)retObjectCreateInstance;
-            return new ObjectHandle(objCreateInstance);
+            return new ObjectHandle(retObjectCreateInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateInstance != null ? retObjectCreateInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateInstance != null ? retObjectCreateInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1534,10 +1518,9 @@ public class AppDomain extends system.MarshalByRefObject  {
         java.lang.Object retObjectCreateInstance = null;
         try {
             retObjectCreateInstance = classInstance.Invoke("CreateInstance", assemblyName, typeName, toObjectFromArray(activationAttributes));
-            JCObject objCreateInstance = (JCObject)retObjectCreateInstance;
-            return new ObjectHandle(objCreateInstance);
+            return new ObjectHandle(retObjectCreateInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateInstance != null ? retObjectCreateInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateInstance != null ? retObjectCreateInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1574,10 +1557,9 @@ public class AppDomain extends system.MarshalByRefObject  {
         java.lang.Object retObjectCreateInstance = null;
         try {
             retObjectCreateInstance = classInstance.Invoke("CreateInstance", assemblyName, typeName);
-            JCObject objCreateInstance = (JCObject)retObjectCreateInstance;
-            return new ObjectHandle(objCreateInstance);
+            return new ObjectHandle(retObjectCreateInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateInstance != null ? retObjectCreateInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateInstance != null ? retObjectCreateInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1616,10 +1598,9 @@ public class AppDomain extends system.MarshalByRefObject  {
         java.lang.Object retObjectCreateInstanceFrom = null;
         try {
             retObjectCreateInstanceFrom = classInstance.Invoke("CreateInstanceFrom", assemblyFile, typeName, ignoreCase, bindingAttr == null ? null : bindingAttr.getJCOInstance(), binder == null ? null : binder.getJCOInstance(), toObjectFromArray(args), culture == null ? null : culture.getJCOInstance(), toObjectFromArray(activationAttributes));
-            JCObject objCreateInstanceFrom = (JCObject)retObjectCreateInstanceFrom;
-            return new ObjectHandle(objCreateInstanceFrom);
+            return new ObjectHandle(retObjectCreateInstanceFrom);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateInstanceFrom != null ? retObjectCreateInstanceFrom.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateInstanceFrom != null ? retObjectCreateInstanceFrom.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1654,10 +1635,9 @@ public class AppDomain extends system.MarshalByRefObject  {
         java.lang.Object retObjectCreateInstanceFrom = null;
         try {
             retObjectCreateInstanceFrom = classInstance.Invoke("CreateInstanceFrom", assemblyFile, typeName, toObjectFromArray(activationAttributes));
-            JCObject objCreateInstanceFrom = (JCObject)retObjectCreateInstanceFrom;
-            return new ObjectHandle(objCreateInstanceFrom);
+            return new ObjectHandle(retObjectCreateInstanceFrom);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateInstanceFrom != null ? retObjectCreateInstanceFrom.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateInstanceFrom != null ? retObjectCreateInstanceFrom.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1691,10 +1671,9 @@ public class AppDomain extends system.MarshalByRefObject  {
         java.lang.Object retObjectCreateInstanceFrom = null;
         try {
             retObjectCreateInstanceFrom = classInstance.Invoke("CreateInstanceFrom", assemblyFile, typeName);
-            JCObject objCreateInstanceFrom = (JCObject)retObjectCreateInstanceFrom;
-            return new ObjectHandle(objCreateInstanceFrom);
+            return new ObjectHandle(retObjectCreateInstanceFrom);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateInstanceFrom != null ? retObjectCreateInstanceFrom.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateInstanceFrom != null ? retObjectCreateInstanceFrom.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2289,10 +2268,9 @@ public class AppDomain extends system.MarshalByRefObject  {
         java.lang.Object retObjectCurrentDomain = null;
         try {
             retObjectCurrentDomain = classType.Get("CurrentDomain");
-            JCObject val = (JCObject)retObjectCurrentDomain;
-            return new AppDomain(val);
+            return new AppDomain(retObjectCurrentDomain);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentDomain != null ? retObjectCurrentDomain.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentDomain != null ? retObjectCurrentDomain.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2311,10 +2289,9 @@ public class AppDomain extends system.MarshalByRefObject  {
         java.lang.Object retObjectSetupInformation = null;
         try {
             retObjectSetupInformation = classInstance.Get("SetupInformation");
-            JCObject val = (JCObject)retObjectSetupInformation;
-            return new AppDomainSetup(val);
+            return new AppDomainSetup(retObjectSetupInformation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSetupInformation != null ? retObjectSetupInformation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSetupInformation != null ? retObjectSetupInformation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2333,10 +2310,9 @@ public class AppDomain extends system.MarshalByRefObject  {
         java.lang.Object retObjectPermissionSet = null;
         try {
             retObjectPermissionSet = classInstance.Get("PermissionSet");
-            JCObject val = (JCObject)retObjectPermissionSet;
-            return new PermissionSet(val);
+            return new PermissionSet(retObjectPermissionSet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPermissionSet != null ? retObjectPermissionSet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPermissionSet != null ? retObjectPermissionSet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2450,10 +2426,9 @@ public class AppDomain extends system.MarshalByRefObject  {
         java.lang.Object retObjectMonitoringTotalProcessorTime = null;
         try {
             retObjectMonitoringTotalProcessorTime = classInstance.Get("MonitoringTotalProcessorTime");
-            JCObject val = (JCObject)retObjectMonitoringTotalProcessorTime;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectMonitoringTotalProcessorTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMonitoringTotalProcessorTime != null ? retObjectMonitoringTotalProcessorTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMonitoringTotalProcessorTime != null ? retObjectMonitoringTotalProcessorTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

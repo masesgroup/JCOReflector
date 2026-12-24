@@ -47,7 +47,6 @@ import system.DateTime;
 import system.Decimal;
 import system.Guid;
 import system.SByte;
-import system.Single;
 import system.UInt16;
 import system.UInt32;
 import system.UInt64;
@@ -379,10 +378,9 @@ public class BlobBuilder extends NetObject  {
         java.lang.Object retObjectToImmutableArray = null;
         try {
             retObjectToImmutableArray = classInstance.Invoke("ToImmutableArray");
-            JCObject objToImmutableArray = (JCObject)retObjectToImmutableArray;
-            return new ImmutableArray_1(objToImmutableArray);
+            return new ImmutableArray_1(retObjectToImmutableArray);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToImmutableArray != null ? retObjectToImmutableArray.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToImmutableArray != null ? retObjectToImmutableArray.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -407,10 +405,9 @@ public class BlobBuilder extends NetObject  {
         java.lang.Object retObjectToImmutableArray = null;
         try {
             retObjectToImmutableArray = classInstance.Invoke("ToImmutableArray", start, byteCount);
-            JCObject objToImmutableArray = (JCObject)retObjectToImmutableArray;
-            return new ImmutableArray_1(objToImmutableArray);
+            return new ImmutableArray_1(retObjectToImmutableArray);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToImmutableArray != null ? retObjectToImmutableArray.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToImmutableArray != null ? retObjectToImmutableArray.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -441,10 +438,9 @@ public class BlobBuilder extends NetObject  {
         java.lang.Object retObjectReserveBytes = null;
         try {
             retObjectReserveBytes = classInstance.Invoke("ReserveBytes", byteCount);
-            JCObject objReserveBytes = (JCObject)retObjectReserveBytes;
-            return new Blob(objReserveBytes);
+            return new Blob(retObjectReserveBytes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReserveBytes != null ? retObjectReserveBytes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReserveBytes != null ? retObjectReserveBytes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1258,7 +1254,7 @@ public class BlobBuilder extends NetObject  {
     /**
      * Invokes the .NET member WriteSingle.
      *
-     * @param value the argument of type {@code Single}
+     * @param value the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.ArgumentException if the .NET member raises it
      * @throws system.InvalidOperationException if the .NET member raises it
@@ -1268,11 +1264,11 @@ public class BlobBuilder extends NetObject  {
      * @throws system.FormatException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Reflection.Metadata.BlobBuilder.WriteSingle" target="_top">.NET documentation</a>
      */
-    public void WriteSingle(Single value) throws Throwable, system.ArgumentException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.FormatException {
+    public void WriteSingle(float value) throws Throwable, system.ArgumentException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.IndexOutOfRangeException, system.FormatException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("WriteSingle", value == null ? null : value.getJCOInstance());
+            classInstance.Invoke("WriteSingle", value);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

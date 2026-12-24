@@ -253,10 +253,9 @@ public class WSTrustSerializationContext extends NetObject  {
         java.lang.Object retObjectTokenResolver = null;
         try {
             retObjectTokenResolver = classInstance.Get("TokenResolver");
-            JCObject val = (JCObject)retObjectTokenResolver;
-            return new SecurityTokenResolver(val);
+            return new SecurityTokenResolver(retObjectTokenResolver);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTokenResolver != null ? retObjectTokenResolver.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTokenResolver != null ? retObjectTokenResolver.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -292,10 +291,9 @@ public class WSTrustSerializationContext extends NetObject  {
         java.lang.Object retObjectUseKeyTokenResolver = null;
         try {
             retObjectUseKeyTokenResolver = classInstance.Get("UseKeyTokenResolver");
-            JCObject val = (JCObject)retObjectUseKeyTokenResolver;
-            return new SecurityTokenResolver(val);
+            return new SecurityTokenResolver(retObjectUseKeyTokenResolver);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUseKeyTokenResolver != null ? retObjectUseKeyTokenResolver.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUseKeyTokenResolver != null ? retObjectUseKeyTokenResolver.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -343,10 +341,9 @@ public class WSTrustSerializationContext extends NetObject  {
         java.lang.Object retObjectSecurityTokenHandlers = null;
         try {
             retObjectSecurityTokenHandlers = classInstance.Get("SecurityTokenHandlers");
-            JCObject val = (JCObject)retObjectSecurityTokenHandlers;
-            return new SecurityTokenHandlerCollection(val);
+            return new SecurityTokenHandlerCollection(retObjectSecurityTokenHandlers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurityTokenHandlers != null ? retObjectSecurityTokenHandlers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurityTokenHandlers != null ? retObjectSecurityTokenHandlers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -365,10 +362,9 @@ public class WSTrustSerializationContext extends NetObject  {
         java.lang.Object retObjectSecurityTokenHandlerCollectionManager = null;
         try {
             retObjectSecurityTokenHandlerCollectionManager = classInstance.Get("SecurityTokenHandlerCollectionManager");
-            JCObject val = (JCObject)retObjectSecurityTokenHandlerCollectionManager;
-            return new SecurityTokenHandlerCollectionManager(val);
+            return new SecurityTokenHandlerCollectionManager(retObjectSecurityTokenHandlerCollectionManager);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurityTokenHandlerCollectionManager != null ? retObjectSecurityTokenHandlerCollectionManager.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurityTokenHandlerCollectionManager != null ? retObjectSecurityTokenHandlerCollectionManager.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

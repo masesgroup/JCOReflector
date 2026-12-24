@@ -247,10 +247,9 @@ public class CacheStoreProvider extends system.configuration.provider.ProviderBa
         java.lang.Object retObjectGetEnumerator = null;
         try {
             retObjectGetEnumerator = classInstance.Invoke("GetEnumerator");
-            JCObject objGetEnumerator = (JCObject)retObjectGetEnumerator;
-            return new IDictionaryEnumeratorImplementation(objGetEnumerator);
+            return new IDictionaryEnumeratorImplementation(retObjectGetEnumerator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEnumerator != null ? retObjectGetEnumerator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEnumerator != null ? retObjectGetEnumerator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -272,10 +271,9 @@ public class CacheStoreProvider extends system.configuration.provider.ProviderBa
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", key, item == null ? null : item.getJCOInstance(), options == null ? null : options.getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new NetObject(objAdd);
+            return new NetObject(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -295,10 +293,9 @@ public class CacheStoreProvider extends system.configuration.provider.ProviderBa
         java.lang.Object retObjectGet = null;
         try {
             retObjectGet = classInstance.Invoke("Get", key);
-            JCObject objGet = (JCObject)retObjectGet;
-            return new NetObject(objGet);
+            return new NetObject(retObjectGet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -318,10 +315,9 @@ public class CacheStoreProvider extends system.configuration.provider.ProviderBa
         java.lang.Object retObjectRemove = null;
         try {
             retObjectRemove = classInstance.Invoke("Remove", key);
-            JCObject objRemove = (JCObject)retObjectRemove;
-            return new NetObject(objRemove);
+            return new NetObject(retObjectRemove);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemove != null ? retObjectRemove.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemove != null ? retObjectRemove.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -342,10 +338,9 @@ public class CacheStoreProvider extends system.configuration.provider.ProviderBa
         java.lang.Object retObjectRemove = null;
         try {
             retObjectRemove = classInstance.Invoke("Remove", key, reason == null ? null : reason.getJCOInstance());
-            JCObject objRemove = (JCObject)retObjectRemove;
-            return new NetObject(objRemove);
+            return new NetObject(retObjectRemove);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemove != null ? retObjectRemove.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemove != null ? retObjectRemove.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

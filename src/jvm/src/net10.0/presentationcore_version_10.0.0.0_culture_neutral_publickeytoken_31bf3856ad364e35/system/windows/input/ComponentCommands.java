@@ -180,10 +180,9 @@ public class ComponentCommands extends NetObject  {
         java.lang.Object retObjectExtendSelectionDown = null;
         try {
             retObjectExtendSelectionDown = classType.Get("ExtendSelectionDown");
-            JCObject val = (JCObject)retObjectExtendSelectionDown;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectExtendSelectionDown);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtendSelectionDown != null ? retObjectExtendSelectionDown.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtendSelectionDown != null ? retObjectExtendSelectionDown.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -210,10 +209,9 @@ public class ComponentCommands extends NetObject  {
         java.lang.Object retObjectExtendSelectionLeft = null;
         try {
             retObjectExtendSelectionLeft = classType.Get("ExtendSelectionLeft");
-            JCObject val = (JCObject)retObjectExtendSelectionLeft;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectExtendSelectionLeft);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtendSelectionLeft != null ? retObjectExtendSelectionLeft.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtendSelectionLeft != null ? retObjectExtendSelectionLeft.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -240,10 +238,9 @@ public class ComponentCommands extends NetObject  {
         java.lang.Object retObjectExtendSelectionRight = null;
         try {
             retObjectExtendSelectionRight = classType.Get("ExtendSelectionRight");
-            JCObject val = (JCObject)retObjectExtendSelectionRight;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectExtendSelectionRight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtendSelectionRight != null ? retObjectExtendSelectionRight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtendSelectionRight != null ? retObjectExtendSelectionRight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -270,10 +267,9 @@ public class ComponentCommands extends NetObject  {
         java.lang.Object retObjectExtendSelectionUp = null;
         try {
             retObjectExtendSelectionUp = classType.Get("ExtendSelectionUp");
-            JCObject val = (JCObject)retObjectExtendSelectionUp;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectExtendSelectionUp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtendSelectionUp != null ? retObjectExtendSelectionUp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtendSelectionUp != null ? retObjectExtendSelectionUp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -300,10 +296,9 @@ public class ComponentCommands extends NetObject  {
         java.lang.Object retObjectMoveDown = null;
         try {
             retObjectMoveDown = classType.Get("MoveDown");
-            JCObject val = (JCObject)retObjectMoveDown;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectMoveDown);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMoveDown != null ? retObjectMoveDown.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMoveDown != null ? retObjectMoveDown.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -330,10 +325,9 @@ public class ComponentCommands extends NetObject  {
         java.lang.Object retObjectMoveFocusBack = null;
         try {
             retObjectMoveFocusBack = classType.Get("MoveFocusBack");
-            JCObject val = (JCObject)retObjectMoveFocusBack;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectMoveFocusBack);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMoveFocusBack != null ? retObjectMoveFocusBack.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMoveFocusBack != null ? retObjectMoveFocusBack.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -360,10 +354,9 @@ public class ComponentCommands extends NetObject  {
         java.lang.Object retObjectMoveFocusDown = null;
         try {
             retObjectMoveFocusDown = classType.Get("MoveFocusDown");
-            JCObject val = (JCObject)retObjectMoveFocusDown;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectMoveFocusDown);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMoveFocusDown != null ? retObjectMoveFocusDown.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMoveFocusDown != null ? retObjectMoveFocusDown.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -390,10 +383,9 @@ public class ComponentCommands extends NetObject  {
         java.lang.Object retObjectMoveFocusForward = null;
         try {
             retObjectMoveFocusForward = classType.Get("MoveFocusForward");
-            JCObject val = (JCObject)retObjectMoveFocusForward;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectMoveFocusForward);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMoveFocusForward != null ? retObjectMoveFocusForward.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMoveFocusForward != null ? retObjectMoveFocusForward.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -420,10 +412,9 @@ public class ComponentCommands extends NetObject  {
         java.lang.Object retObjectMoveFocusPageDown = null;
         try {
             retObjectMoveFocusPageDown = classType.Get("MoveFocusPageDown");
-            JCObject val = (JCObject)retObjectMoveFocusPageDown;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectMoveFocusPageDown);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMoveFocusPageDown != null ? retObjectMoveFocusPageDown.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMoveFocusPageDown != null ? retObjectMoveFocusPageDown.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -450,10 +441,9 @@ public class ComponentCommands extends NetObject  {
         java.lang.Object retObjectMoveFocusPageUp = null;
         try {
             retObjectMoveFocusPageUp = classType.Get("MoveFocusPageUp");
-            JCObject val = (JCObject)retObjectMoveFocusPageUp;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectMoveFocusPageUp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMoveFocusPageUp != null ? retObjectMoveFocusPageUp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMoveFocusPageUp != null ? retObjectMoveFocusPageUp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -480,10 +470,9 @@ public class ComponentCommands extends NetObject  {
         java.lang.Object retObjectMoveFocusUp = null;
         try {
             retObjectMoveFocusUp = classType.Get("MoveFocusUp");
-            JCObject val = (JCObject)retObjectMoveFocusUp;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectMoveFocusUp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMoveFocusUp != null ? retObjectMoveFocusUp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMoveFocusUp != null ? retObjectMoveFocusUp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -510,10 +499,9 @@ public class ComponentCommands extends NetObject  {
         java.lang.Object retObjectMoveLeft = null;
         try {
             retObjectMoveLeft = classType.Get("MoveLeft");
-            JCObject val = (JCObject)retObjectMoveLeft;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectMoveLeft);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMoveLeft != null ? retObjectMoveLeft.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMoveLeft != null ? retObjectMoveLeft.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -540,10 +528,9 @@ public class ComponentCommands extends NetObject  {
         java.lang.Object retObjectMoveRight = null;
         try {
             retObjectMoveRight = classType.Get("MoveRight");
-            JCObject val = (JCObject)retObjectMoveRight;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectMoveRight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMoveRight != null ? retObjectMoveRight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMoveRight != null ? retObjectMoveRight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -570,10 +557,9 @@ public class ComponentCommands extends NetObject  {
         java.lang.Object retObjectMoveToEnd = null;
         try {
             retObjectMoveToEnd = classType.Get("MoveToEnd");
-            JCObject val = (JCObject)retObjectMoveToEnd;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectMoveToEnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMoveToEnd != null ? retObjectMoveToEnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMoveToEnd != null ? retObjectMoveToEnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -600,10 +586,9 @@ public class ComponentCommands extends NetObject  {
         java.lang.Object retObjectMoveToHome = null;
         try {
             retObjectMoveToHome = classType.Get("MoveToHome");
-            JCObject val = (JCObject)retObjectMoveToHome;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectMoveToHome);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMoveToHome != null ? retObjectMoveToHome.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMoveToHome != null ? retObjectMoveToHome.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -630,10 +615,9 @@ public class ComponentCommands extends NetObject  {
         java.lang.Object retObjectMoveToPageDown = null;
         try {
             retObjectMoveToPageDown = classType.Get("MoveToPageDown");
-            JCObject val = (JCObject)retObjectMoveToPageDown;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectMoveToPageDown);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMoveToPageDown != null ? retObjectMoveToPageDown.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMoveToPageDown != null ? retObjectMoveToPageDown.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -660,10 +644,9 @@ public class ComponentCommands extends NetObject  {
         java.lang.Object retObjectMoveToPageUp = null;
         try {
             retObjectMoveToPageUp = classType.Get("MoveToPageUp");
-            JCObject val = (JCObject)retObjectMoveToPageUp;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectMoveToPageUp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMoveToPageUp != null ? retObjectMoveToPageUp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMoveToPageUp != null ? retObjectMoveToPageUp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -690,10 +673,9 @@ public class ComponentCommands extends NetObject  {
         java.lang.Object retObjectMoveUp = null;
         try {
             retObjectMoveUp = classType.Get("MoveUp");
-            JCObject val = (JCObject)retObjectMoveUp;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectMoveUp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMoveUp != null ? retObjectMoveUp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMoveUp != null ? retObjectMoveUp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -720,10 +702,9 @@ public class ComponentCommands extends NetObject  {
         java.lang.Object retObjectScrollByLine = null;
         try {
             retObjectScrollByLine = classType.Get("ScrollByLine");
-            JCObject val = (JCObject)retObjectScrollByLine;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectScrollByLine);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScrollByLine != null ? retObjectScrollByLine.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScrollByLine != null ? retObjectScrollByLine.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -750,10 +731,9 @@ public class ComponentCommands extends NetObject  {
         java.lang.Object retObjectScrollPageDown = null;
         try {
             retObjectScrollPageDown = classType.Get("ScrollPageDown");
-            JCObject val = (JCObject)retObjectScrollPageDown;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectScrollPageDown);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScrollPageDown != null ? retObjectScrollPageDown.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScrollPageDown != null ? retObjectScrollPageDown.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -780,10 +760,9 @@ public class ComponentCommands extends NetObject  {
         java.lang.Object retObjectScrollPageLeft = null;
         try {
             retObjectScrollPageLeft = classType.Get("ScrollPageLeft");
-            JCObject val = (JCObject)retObjectScrollPageLeft;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectScrollPageLeft);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScrollPageLeft != null ? retObjectScrollPageLeft.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScrollPageLeft != null ? retObjectScrollPageLeft.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -810,10 +789,9 @@ public class ComponentCommands extends NetObject  {
         java.lang.Object retObjectScrollPageRight = null;
         try {
             retObjectScrollPageRight = classType.Get("ScrollPageRight");
-            JCObject val = (JCObject)retObjectScrollPageRight;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectScrollPageRight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScrollPageRight != null ? retObjectScrollPageRight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScrollPageRight != null ? retObjectScrollPageRight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -840,10 +818,9 @@ public class ComponentCommands extends NetObject  {
         java.lang.Object retObjectScrollPageUp = null;
         try {
             retObjectScrollPageUp = classType.Get("ScrollPageUp");
-            JCObject val = (JCObject)retObjectScrollPageUp;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectScrollPageUp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScrollPageUp != null ? retObjectScrollPageUp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScrollPageUp != null ? retObjectScrollPageUp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -870,10 +847,9 @@ public class ComponentCommands extends NetObject  {
         java.lang.Object retObjectSelectToEnd = null;
         try {
             retObjectSelectToEnd = classType.Get("SelectToEnd");
-            JCObject val = (JCObject)retObjectSelectToEnd;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectSelectToEnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectToEnd != null ? retObjectSelectToEnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectToEnd != null ? retObjectSelectToEnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -900,10 +876,9 @@ public class ComponentCommands extends NetObject  {
         java.lang.Object retObjectSelectToHome = null;
         try {
             retObjectSelectToHome = classType.Get("SelectToHome");
-            JCObject val = (JCObject)retObjectSelectToHome;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectSelectToHome);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectToHome != null ? retObjectSelectToHome.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectToHome != null ? retObjectSelectToHome.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -930,10 +905,9 @@ public class ComponentCommands extends NetObject  {
         java.lang.Object retObjectSelectToPageDown = null;
         try {
             retObjectSelectToPageDown = classType.Get("SelectToPageDown");
-            JCObject val = (JCObject)retObjectSelectToPageDown;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectSelectToPageDown);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectToPageDown != null ? retObjectSelectToPageDown.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectToPageDown != null ? retObjectSelectToPageDown.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -960,10 +934,9 @@ public class ComponentCommands extends NetObject  {
         java.lang.Object retObjectSelectToPageUp = null;
         try {
             retObjectSelectToPageUp = classType.Get("SelectToPageUp");
-            JCObject val = (JCObject)retObjectSelectToPageUp;
-            return new RoutedUICommand(val);
+            return new RoutedUICommand(retObjectSelectToPageUp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectToPageUp != null ? retObjectSelectToPageUp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectToPageUp != null ? retObjectSelectToPageUp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

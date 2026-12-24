@@ -228,10 +228,9 @@ public class ColorPalette extends NetObject  {
         java.lang.Object retObjectCreateOptimalPalette = null;
         try {
             retObjectCreateOptimalPalette = classType.Invoke("CreateOptimalPalette", colors, useTransparentColor, bitmap == null ? null : bitmap.getJCOInstance());
-            JCObject objCreateOptimalPalette = (JCObject)retObjectCreateOptimalPalette;
-            return new ColorPalette(objCreateOptimalPalette);
+            return new ColorPalette(retObjectCreateOptimalPalette);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateOptimalPalette != null ? retObjectCreateOptimalPalette.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateOptimalPalette != null ? retObjectCreateOptimalPalette.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

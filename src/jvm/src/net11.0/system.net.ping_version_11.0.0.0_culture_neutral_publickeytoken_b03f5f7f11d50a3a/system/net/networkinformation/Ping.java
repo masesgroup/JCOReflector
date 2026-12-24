@@ -218,10 +218,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSend = null;
         try {
             retObjectSend = classInstance.Invoke("Send", address == null ? null : address.getJCOInstance(), timeout, buffer, options == null ? null : options.getJCOInstance());
-            JCObject objSend = (JCObject)retObjectSend;
-            return new PingReply(objSend);
+            return new PingReply(retObjectSend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -266,10 +265,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSend = null;
         try {
             retObjectSend = classInstance.Invoke("Send", dupParam0 == null ? null : dupParam0.getJCOInstance(), dupParam1, dupParam2.getJCRefOut(), dupParam3 == null ? null : dupParam3.getJCOInstance());
-            JCObject objSend = (JCObject)retObjectSend;
-            return new PingReply(objSend);
+            return new PingReply(retObjectSend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -312,10 +310,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSend = null;
         try {
             retObjectSend = classInstance.Invoke("Send", address == null ? null : address.getJCOInstance(), timeout, buffer);
-            JCObject objSend = (JCObject)retObjectSend;
-            return new PingReply(objSend);
+            return new PingReply(retObjectSend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -358,10 +355,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSend = null;
         try {
             retObjectSend = classInstance.Invoke("Send", dupParam0 == null ? null : dupParam0.getJCOInstance(), dupParam1, dupParam2.getJCRefOut());
-            JCObject objSend = (JCObject)retObjectSend;
-            return new PingReply(objSend);
+            return new PingReply(retObjectSend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -402,10 +398,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSend = null;
         try {
             retObjectSend = classInstance.Invoke("Send", address == null ? null : address.getJCOInstance(), timeout);
-            JCObject objSend = (JCObject)retObjectSend;
-            return new PingReply(objSend);
+            return new PingReply(retObjectSend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -448,10 +443,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSend = null;
         try {
             retObjectSend = classInstance.Invoke("Send", address == null ? null : address.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance(), buffer, options == null ? null : options.getJCOInstance());
-            JCObject objSend = (JCObject)retObjectSend;
-            return new PingReply(objSend);
+            return new PingReply(retObjectSend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -494,10 +488,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSend = null;
         try {
             retObjectSend = classInstance.Invoke("Send", dupParam0 == null ? null : dupParam0.getJCOInstance(), dupParam1 == null ? null : dupParam1.getJCOInstance(), dupParam2.getJCRefOut(), dupParam3 == null ? null : dupParam3.getJCOInstance());
-            JCObject objSend = (JCObject)retObjectSend;
-            return new PingReply(objSend);
+            return new PingReply(retObjectSend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -537,10 +530,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSend = null;
         try {
             retObjectSend = classInstance.Invoke("Send", address == null ? null : address.getJCOInstance());
-            JCObject objSend = (JCObject)retObjectSend;
-            return new PingReply(objSend);
+            return new PingReply(retObjectSend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -585,10 +577,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSend = null;
         try {
             retObjectSend = classInstance.Invoke("Send", hostNameOrAddress, timeout, buffer, options == null ? null : options.getJCOInstance());
-            JCObject objSend = (JCObject)retObjectSend;
-            return new PingReply(objSend);
+            return new PingReply(retObjectSend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -633,10 +624,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSend = null;
         try {
             retObjectSend = classInstance.Invoke("Send", dupParam0, dupParam1, dupParam2.getJCRefOut(), dupParam3 == null ? null : dupParam3.getJCOInstance());
-            JCObject objSend = (JCObject)retObjectSend;
-            return new PingReply(objSend);
+            return new PingReply(retObjectSend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -680,10 +670,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSend = null;
         try {
             retObjectSend = classInstance.Invoke("Send", hostNameOrAddress, timeout, buffer);
-            JCObject objSend = (JCObject)retObjectSend;
-            return new PingReply(objSend);
+            return new PingReply(retObjectSend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -727,10 +716,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSend = null;
         try {
             retObjectSend = classInstance.Invoke("Send", dupParam0, dupParam1, dupParam2.getJCRefOut());
-            JCObject objSend = (JCObject)retObjectSend;
-            return new PingReply(objSend);
+            return new PingReply(retObjectSend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -767,10 +755,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSend = null;
         try {
             retObjectSend = classInstance.Invoke("Send", hostNameOrAddress, timeout);
-            JCObject objSend = (JCObject)retObjectSend;
-            return new PingReply(objSend);
+            return new PingReply(retObjectSend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -814,10 +801,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSend = null;
         try {
             retObjectSend = classInstance.Invoke("Send", hostNameOrAddress, timeout == null ? null : timeout.getJCOInstance(), buffer, options == null ? null : options.getJCOInstance());
-            JCObject objSend = (JCObject)retObjectSend;
-            return new PingReply(objSend);
+            return new PingReply(retObjectSend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -861,10 +847,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSend = null;
         try {
             retObjectSend = classInstance.Invoke("Send", dupParam0, dupParam1 == null ? null : dupParam1.getJCOInstance(), dupParam2.getJCRefOut(), dupParam3 == null ? null : dupParam3.getJCOInstance());
-            JCObject objSend = (JCObject)retObjectSend;
-            return new PingReply(objSend);
+            return new PingReply(retObjectSend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -900,10 +885,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSend = null;
         try {
             retObjectSend = classInstance.Invoke("Send", hostNameOrAddress);
-            JCObject objSend = (JCObject)retObjectSend;
-            return new PingReply(objSend);
+            return new PingReply(retObjectSend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSend != null ? retObjectSend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -948,10 +932,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSendPingAsync = null;
         try {
             retObjectSendPingAsync = classInstance.Invoke("SendPingAsync", address == null ? null : address.getJCOInstance(), timeout, buffer, options == null ? null : options.getJCOInstance());
-            JCObject objSendPingAsync = (JCObject)retObjectSendPingAsync;
-            return new Task_1(objSendPingAsync);
+            return new Task_1(retObjectSendPingAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -996,10 +979,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSendPingAsync = null;
         try {
             retObjectSendPingAsync = classInstance.Invoke("SendPingAsync", dupParam0 == null ? null : dupParam0.getJCOInstance(), dupParam1, dupParam2.getJCRefOut(), dupParam3 == null ? null : dupParam3.getJCOInstance());
-            JCObject objSendPingAsync = (JCObject)retObjectSendPingAsync;
-            return new Task_1(objSendPingAsync);
+            return new Task_1(retObjectSendPingAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1040,10 +1022,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSendPingAsync = null;
         try {
             retObjectSendPingAsync = classInstance.Invoke("SendPingAsync", address == null ? null : address.getJCOInstance(), timeout, buffer);
-            JCObject objSendPingAsync = (JCObject)retObjectSendPingAsync;
-            return new Task_1(objSendPingAsync);
+            return new Task_1(retObjectSendPingAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1084,10 +1065,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSendPingAsync = null;
         try {
             retObjectSendPingAsync = classInstance.Invoke("SendPingAsync", dupParam0 == null ? null : dupParam0.getJCOInstance(), dupParam1, dupParam2.getJCRefOut());
-            JCObject objSendPingAsync = (JCObject)retObjectSendPingAsync;
-            return new Task_1(objSendPingAsync);
+            return new Task_1(retObjectSendPingAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1127,10 +1107,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSendPingAsync = null;
         try {
             retObjectSendPingAsync = classInstance.Invoke("SendPingAsync", address == null ? null : address.getJCOInstance(), timeout);
-            JCObject objSendPingAsync = (JCObject)retObjectSendPingAsync;
-            return new Task_1(objSendPingAsync);
+            return new Task_1(retObjectSendPingAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1175,10 +1154,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSendPingAsync = null;
         try {
             retObjectSendPingAsync = classInstance.Invoke("SendPingAsync", address == null ? null : address.getJCOInstance(), timeout == null ? null : timeout.getJCOInstance(), buffer, options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objSendPingAsync = (JCObject)retObjectSendPingAsync;
-            return new Task_1(objSendPingAsync);
+            return new Task_1(retObjectSendPingAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1223,10 +1201,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSendPingAsync = null;
         try {
             retObjectSendPingAsync = classInstance.Invoke("SendPingAsync", dupParam0 == null ? null : dupParam0.getJCOInstance(), dupParam1 == null ? null : dupParam1.getJCOInstance(), dupParam2.getJCRefOut(), dupParam3 == null ? null : dupParam3.getJCOInstance(), dupParam4 == null ? null : dupParam4.getJCOInstance());
-            JCObject objSendPingAsync = (JCObject)retObjectSendPingAsync;
-            return new Task_1(objSendPingAsync);
+            return new Task_1(retObjectSendPingAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1265,10 +1242,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSendPingAsync = null;
         try {
             retObjectSendPingAsync = classInstance.Invoke("SendPingAsync", address == null ? null : address.getJCOInstance());
-            JCObject objSendPingAsync = (JCObject)retObjectSendPingAsync;
-            return new Task_1(objSendPingAsync);
+            return new Task_1(retObjectSendPingAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1314,10 +1290,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSendPingAsync = null;
         try {
             retObjectSendPingAsync = classInstance.Invoke("SendPingAsync", hostNameOrAddress, timeout, buffer, options == null ? null : options.getJCOInstance());
-            JCObject objSendPingAsync = (JCObject)retObjectSendPingAsync;
-            return new Task_1(objSendPingAsync);
+            return new Task_1(retObjectSendPingAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1363,10 +1338,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSendPingAsync = null;
         try {
             retObjectSendPingAsync = classInstance.Invoke("SendPingAsync", dupParam0, dupParam1, dupParam2.getJCRefOut(), dupParam3 == null ? null : dupParam3.getJCOInstance());
-            JCObject objSendPingAsync = (JCObject)retObjectSendPingAsync;
-            return new Task_1(objSendPingAsync);
+            return new Task_1(retObjectSendPingAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1407,10 +1381,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSendPingAsync = null;
         try {
             retObjectSendPingAsync = classInstance.Invoke("SendPingAsync", hostNameOrAddress, timeout, buffer);
-            JCObject objSendPingAsync = (JCObject)retObjectSendPingAsync;
-            return new Task_1(objSendPingAsync);
+            return new Task_1(retObjectSendPingAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1451,10 +1424,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSendPingAsync = null;
         try {
             retObjectSendPingAsync = classInstance.Invoke("SendPingAsync", dupParam0, dupParam1, dupParam2.getJCRefOut());
-            JCObject objSendPingAsync = (JCObject)retObjectSendPingAsync;
-            return new Task_1(objSendPingAsync);
+            return new Task_1(retObjectSendPingAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1494,10 +1466,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSendPingAsync = null;
         try {
             retObjectSendPingAsync = classInstance.Invoke("SendPingAsync", hostNameOrAddress, timeout);
-            JCObject objSendPingAsync = (JCObject)retObjectSendPingAsync;
-            return new Task_1(objSendPingAsync);
+            return new Task_1(retObjectSendPingAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1542,10 +1513,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSendPingAsync = null;
         try {
             retObjectSendPingAsync = classInstance.Invoke("SendPingAsync", hostNameOrAddress, timeout == null ? null : timeout.getJCOInstance(), buffer, options == null ? null : options.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objSendPingAsync = (JCObject)retObjectSendPingAsync;
-            return new Task_1(objSendPingAsync);
+            return new Task_1(retObjectSendPingAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1590,10 +1560,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSendPingAsync = null;
         try {
             retObjectSendPingAsync = classInstance.Invoke("SendPingAsync", dupParam0, dupParam1 == null ? null : dupParam1.getJCOInstance(), dupParam2.getJCRefOut(), dupParam3 == null ? null : dupParam3.getJCOInstance(), dupParam4 == null ? null : dupParam4.getJCOInstance());
-            JCObject objSendPingAsync = (JCObject)retObjectSendPingAsync;
-            return new Task_1(objSendPingAsync);
+            return new Task_1(retObjectSendPingAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1632,10 +1601,9 @@ public class Ping extends system.componentmodel.Component  {
         java.lang.Object retObjectSendPingAsync = null;
         try {
             retObjectSendPingAsync = classInstance.Invoke("SendPingAsync", hostNameOrAddress);
-            JCObject objSendPingAsync = (JCObject)retObjectSendPingAsync;
-            return new Task_1(objSendPingAsync);
+            return new Task_1(retObjectSendPingAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendPingAsync != null ? retObjectSendPingAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

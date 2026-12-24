@@ -409,10 +409,9 @@ public class ClientBase_1<TChannel extends IJCOBridgeReflected> extends NetObjec
         java.lang.Object retObjectCacheSetting = null;
         try {
             retObjectCacheSetting = classType.Get("CacheSetting");
-            JCObject val = (JCObject)retObjectCacheSetting;
-            return new CacheSetting(val);
+            return new CacheSetting(retObjectCacheSetting);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCacheSetting != null ? retObjectCacheSetting.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCacheSetting != null ? retObjectCacheSetting.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -476,10 +475,9 @@ public class ClientBase_1<TChannel extends IJCOBridgeReflected> extends NetObjec
         java.lang.Object retObjectChannelFactory = null;
         try {
             retObjectChannelFactory = classInstance.Get("ChannelFactory");
-            JCObject val = (JCObject)retObjectChannelFactory;
-            return new ChannelFactory_1(val);
+            return new ChannelFactory_1(retObjectChannelFactory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChannelFactory != null ? retObjectChannelFactory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChannelFactory != null ? retObjectChannelFactory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -498,10 +496,9 @@ public class ClientBase_1<TChannel extends IJCOBridgeReflected> extends NetObjec
         java.lang.Object retObjectState = null;
         try {
             retObjectState = classInstance.Get("State");
-            JCObject val = (JCObject)retObjectState;
-            return new CommunicationState(val);
+            return new CommunicationState(retObjectState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectState != null ? retObjectState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectState != null ? retObjectState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -533,10 +530,9 @@ public class ClientBase_1<TChannel extends IJCOBridgeReflected> extends NetObjec
         java.lang.Object retObjectClientCredentials = null;
         try {
             retObjectClientCredentials = classInstance.Get("ClientCredentials");
-            JCObject val = (JCObject)retObjectClientCredentials;
-            return new ClientCredentials(val);
+            return new ClientCredentials(retObjectClientCredentials);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientCredentials != null ? retObjectClientCredentials.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientCredentials != null ? retObjectClientCredentials.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -568,10 +564,9 @@ public class ClientBase_1<TChannel extends IJCOBridgeReflected> extends NetObjec
         java.lang.Object retObjectEndpoint = null;
         try {
             retObjectEndpoint = classInstance.Get("Endpoint");
-            JCObject val = (JCObject)retObjectEndpoint;
-            return new ServiceEndpoint(val);
+            return new ServiceEndpoint(retObjectEndpoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndpoint != null ? retObjectEndpoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndpoint != null ? retObjectEndpoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -597,10 +592,9 @@ public class ClientBase_1<TChannel extends IJCOBridgeReflected> extends NetObjec
         java.lang.Object retObjectInnerChannel = null;
         try {
             retObjectInnerChannel = classInstance.Get("InnerChannel");
-            JCObject val = (JCObject)retObjectInnerChannel;
-            return new IClientChannelImplementation(val);
+            return new IClientChannelImplementation(retObjectInnerChannel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInnerChannel != null ? retObjectInnerChannel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInnerChannel != null ? retObjectInnerChannel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

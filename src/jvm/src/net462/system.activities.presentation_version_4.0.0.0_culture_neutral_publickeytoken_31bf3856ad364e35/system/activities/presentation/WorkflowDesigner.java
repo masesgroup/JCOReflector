@@ -443,10 +443,9 @@ public class WorkflowDesigner extends NetObject  {
         java.lang.Object retObjectDebugManagerView = null;
         try {
             retObjectDebugManagerView = classInstance.Get("DebugManagerView");
-            JCObject val = (JCObject)retObjectDebugManagerView;
-            return new IDesignerDebugViewImplementation(val);
+            return new IDesignerDebugViewImplementation(retObjectDebugManagerView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDebugManagerView != null ? retObjectDebugManagerView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDebugManagerView != null ? retObjectDebugManagerView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -465,10 +464,9 @@ public class WorkflowDesigner extends NetObject  {
         java.lang.Object retObjectContext = null;
         try {
             retObjectContext = classInstance.Get("Context");
-            JCObject val = (JCObject)retObjectContext;
-            return new EditingContext(val);
+            return new EditingContext(retObjectContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContext != null ? retObjectContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContext != null ? retObjectContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -575,10 +573,9 @@ public class WorkflowDesigner extends NetObject  {
         java.lang.Object retObjectContextMenu = null;
         try {
             retObjectContextMenu = classInstance.Get("ContextMenu");
-            JCObject val = (JCObject)retObjectContextMenu;
-            return new ContextMenu(val);
+            return new ContextMenu(retObjectContextMenu);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextMenu != null ? retObjectContextMenu.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextMenu != null ? retObjectContextMenu.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -616,10 +613,9 @@ public class WorkflowDesigner extends NetObject  {
         java.lang.Object retObjectOutlineView = null;
         try {
             retObjectOutlineView = classInstance.Get("OutlineView");
-            JCObject val = (JCObject)retObjectOutlineView;
-            return new UIElement(val);
+            return new UIElement(retObjectOutlineView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutlineView != null ? retObjectOutlineView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutlineView != null ? retObjectOutlineView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -659,10 +655,9 @@ public class WorkflowDesigner extends NetObject  {
         java.lang.Object retObjectPropertyInspectorView = null;
         try {
             retObjectPropertyInspectorView = classInstance.Get("PropertyInspectorView");
-            JCObject val = (JCObject)retObjectPropertyInspectorView;
-            return new UIElement(val);
+            return new UIElement(retObjectPropertyInspectorView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPropertyInspectorView != null ? retObjectPropertyInspectorView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPropertyInspectorView != null ? retObjectPropertyInspectorView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -681,10 +676,9 @@ public class WorkflowDesigner extends NetObject  {
         java.lang.Object retObjectView = null;
         try {
             retObjectView = classInstance.Get("View");
-            JCObject val = (JCObject)retObjectView;
-            return new UIElement(val);
+            return new UIElement(retObjectView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectView != null ? retObjectView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectView != null ? retObjectView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

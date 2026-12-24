@@ -492,10 +492,9 @@ public class CheckBox extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectInputAttributes = null;
         try {
             retObjectInputAttributes = classInstance.Get("InputAttributes");
-            JCObject val = (JCObject)retObjectInputAttributes;
-            return new AttributeCollection(val);
+            return new AttributeCollection(retObjectInputAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInputAttributes != null ? retObjectInputAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInputAttributes != null ? retObjectInputAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -514,10 +513,9 @@ public class CheckBox extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectLabelAttributes = null;
         try {
             retObjectLabelAttributes = classInstance.Get("LabelAttributes");
-            JCObject val = (JCObject)retObjectLabelAttributes;
-            return new AttributeCollection(val);
+            return new AttributeCollection(retObjectLabelAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLabelAttributes != null ? retObjectLabelAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLabelAttributes != null ? retObjectLabelAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -545,10 +543,9 @@ public class CheckBox extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectTextAlign = null;
         try {
             retObjectTextAlign = classInstance.Get("TextAlign");
-            JCObject val = (JCObject)retObjectTextAlign;
-            return new TextAlign(val);
+            return new TextAlign(retObjectTextAlign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextAlign != null ? retObjectTextAlign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextAlign != null ? retObjectTextAlign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

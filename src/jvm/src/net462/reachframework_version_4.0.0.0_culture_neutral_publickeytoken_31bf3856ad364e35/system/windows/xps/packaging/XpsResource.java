@@ -178,10 +178,9 @@ public class XpsResource extends system.windows.xps.packaging.XpsPartBase implem
         java.lang.Object retObjectGetStream = null;
         try {
             retObjectGetStream = classInstance.Invoke("GetStream");
-            JCObject objGetStream = (JCObject)retObjectGetStream;
-            return new Stream(objGetStream);
+            return new Stream(retObjectGetStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStream != null ? retObjectGetStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStream != null ? retObjectGetStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -214,10 +213,9 @@ public class XpsResource extends system.windows.xps.packaging.XpsPartBase implem
         java.lang.Object retObjectRelativeUri = null;
         try {
             retObjectRelativeUri = classInstance.Invoke("RelativeUri", inUri == null ? null : inUri.getJCOInstance());
-            JCObject objRelativeUri = (JCObject)retObjectRelativeUri;
-            return new Uri(objRelativeUri);
+            return new Uri(retObjectRelativeUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRelativeUri != null ? retObjectRelativeUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRelativeUri != null ? retObjectRelativeUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

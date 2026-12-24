@@ -399,10 +399,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectGetMenuFontForDpi = null;
         try {
             retObjectGetMenuFontForDpi = classType.Invoke("GetMenuFontForDpi", dpi);
-            JCObject objGetMenuFontForDpi = (JCObject)retObjectGetMenuFontForDpi;
-            return new Font(objGetMenuFontForDpi);
+            return new Font(retObjectGetMenuFontForDpi);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMenuFontForDpi != null ? retObjectGetMenuFontForDpi.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMenuFontForDpi != null ? retObjectGetMenuFontForDpi.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -427,10 +426,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectGetBorderSizeForDpi = null;
         try {
             retObjectGetBorderSizeForDpi = classType.Invoke("GetBorderSizeForDpi", dpi);
-            JCObject objGetBorderSizeForDpi = (JCObject)retObjectGetBorderSizeForDpi;
-            return new Size(objGetBorderSizeForDpi);
+            return new Size(retObjectGetBorderSizeForDpi);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBorderSizeForDpi != null ? retObjectGetBorderSizeForDpi.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBorderSizeForDpi != null ? retObjectGetBorderSizeForDpi.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2757,10 +2755,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectMenuFont = null;
         try {
             retObjectMenuFont = classType.Get("MenuFont");
-            JCObject val = (JCObject)retObjectMenuFont;
-            return new Font(val);
+            return new Font(retObjectMenuFont);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMenuFont != null ? retObjectMenuFont.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMenuFont != null ? retObjectMenuFont.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2779,10 +2776,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectVirtualScreen = null;
         try {
             retObjectVirtualScreen = classType.Get("VirtualScreen");
-            JCObject val = (JCObject)retObjectVirtualScreen;
-            return new Rectangle(val);
+            return new Rectangle(retObjectVirtualScreen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVirtualScreen != null ? retObjectVirtualScreen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVirtualScreen != null ? retObjectVirtualScreen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2801,10 +2797,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectWorkingArea = null;
         try {
             retObjectWorkingArea = classType.Get("WorkingArea");
-            JCObject val = (JCObject)retObjectWorkingArea;
-            return new Rectangle(val);
+            return new Rectangle(retObjectWorkingArea);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWorkingArea != null ? retObjectWorkingArea.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWorkingArea != null ? retObjectWorkingArea.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2823,10 +2818,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectBorder3DSize = null;
         try {
             retObjectBorder3DSize = classType.Get("Border3DSize");
-            JCObject val = (JCObject)retObjectBorder3DSize;
-            return new Size(val);
+            return new Size(retObjectBorder3DSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBorder3DSize != null ? retObjectBorder3DSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBorder3DSize != null ? retObjectBorder3DSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2845,10 +2839,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectBorderSize = null;
         try {
             retObjectBorderSize = classType.Get("BorderSize");
-            JCObject val = (JCObject)retObjectBorderSize;
-            return new Size(val);
+            return new Size(retObjectBorderSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBorderSize != null ? retObjectBorderSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBorderSize != null ? retObjectBorderSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2867,10 +2860,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectCaptionButtonSize = null;
         try {
             retObjectCaptionButtonSize = classType.Get("CaptionButtonSize");
-            JCObject val = (JCObject)retObjectCaptionButtonSize;
-            return new Size(val);
+            return new Size(retObjectCaptionButtonSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCaptionButtonSize != null ? retObjectCaptionButtonSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCaptionButtonSize != null ? retObjectCaptionButtonSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2889,10 +2881,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectCursorSize = null;
         try {
             retObjectCursorSize = classType.Get("CursorSize");
-            JCObject val = (JCObject)retObjectCursorSize;
-            return new Size(val);
+            return new Size(retObjectCursorSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCursorSize != null ? retObjectCursorSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCursorSize != null ? retObjectCursorSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2911,10 +2902,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectDoubleClickSize = null;
         try {
             retObjectDoubleClickSize = classType.Get("DoubleClickSize");
-            JCObject val = (JCObject)retObjectDoubleClickSize;
-            return new Size(val);
+            return new Size(retObjectDoubleClickSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDoubleClickSize != null ? retObjectDoubleClickSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDoubleClickSize != null ? retObjectDoubleClickSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2933,10 +2923,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectDragSize = null;
         try {
             retObjectDragSize = classType.Get("DragSize");
-            JCObject val = (JCObject)retObjectDragSize;
-            return new Size(val);
+            return new Size(retObjectDragSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDragSize != null ? retObjectDragSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDragSize != null ? retObjectDragSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2955,10 +2944,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectFixedFrameBorderSize = null;
         try {
             retObjectFixedFrameBorderSize = classType.Get("FixedFrameBorderSize");
-            JCObject val = (JCObject)retObjectFixedFrameBorderSize;
-            return new Size(val);
+            return new Size(retObjectFixedFrameBorderSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFixedFrameBorderSize != null ? retObjectFixedFrameBorderSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFixedFrameBorderSize != null ? retObjectFixedFrameBorderSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2977,10 +2965,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectFrameBorderSize = null;
         try {
             retObjectFrameBorderSize = classType.Get("FrameBorderSize");
-            JCObject val = (JCObject)retObjectFrameBorderSize;
-            return new Size(val);
+            return new Size(retObjectFrameBorderSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFrameBorderSize != null ? retObjectFrameBorderSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFrameBorderSize != null ? retObjectFrameBorderSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2999,10 +2986,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectIconSize = null;
         try {
             retObjectIconSize = classType.Get("IconSize");
-            JCObject val = (JCObject)retObjectIconSize;
-            return new Size(val);
+            return new Size(retObjectIconSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIconSize != null ? retObjectIconSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIconSize != null ? retObjectIconSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3021,10 +3007,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectIconSpacingSize = null;
         try {
             retObjectIconSpacingSize = classType.Get("IconSpacingSize");
-            JCObject val = (JCObject)retObjectIconSpacingSize;
-            return new Size(val);
+            return new Size(retObjectIconSpacingSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIconSpacingSize != null ? retObjectIconSpacingSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIconSpacingSize != null ? retObjectIconSpacingSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3043,10 +3028,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectMaxWindowTrackSize = null;
         try {
             retObjectMaxWindowTrackSize = classType.Get("MaxWindowTrackSize");
-            JCObject val = (JCObject)retObjectMaxWindowTrackSize;
-            return new Size(val);
+            return new Size(retObjectMaxWindowTrackSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaxWindowTrackSize != null ? retObjectMaxWindowTrackSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaxWindowTrackSize != null ? retObjectMaxWindowTrackSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3065,10 +3049,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectMenuBarButtonSize = null;
         try {
             retObjectMenuBarButtonSize = classType.Get("MenuBarButtonSize");
-            JCObject val = (JCObject)retObjectMenuBarButtonSize;
-            return new Size(val);
+            return new Size(retObjectMenuBarButtonSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMenuBarButtonSize != null ? retObjectMenuBarButtonSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMenuBarButtonSize != null ? retObjectMenuBarButtonSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3087,10 +3070,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectMenuButtonSize = null;
         try {
             retObjectMenuButtonSize = classType.Get("MenuButtonSize");
-            JCObject val = (JCObject)retObjectMenuButtonSize;
-            return new Size(val);
+            return new Size(retObjectMenuButtonSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMenuButtonSize != null ? retObjectMenuButtonSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMenuButtonSize != null ? retObjectMenuButtonSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3109,10 +3091,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectMenuCheckSize = null;
         try {
             retObjectMenuCheckSize = classType.Get("MenuCheckSize");
-            JCObject val = (JCObject)retObjectMenuCheckSize;
-            return new Size(val);
+            return new Size(retObjectMenuCheckSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMenuCheckSize != null ? retObjectMenuCheckSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMenuCheckSize != null ? retObjectMenuCheckSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3131,10 +3112,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectMinimizedWindowSize = null;
         try {
             retObjectMinimizedWindowSize = classType.Get("MinimizedWindowSize");
-            JCObject val = (JCObject)retObjectMinimizedWindowSize;
-            return new Size(val);
+            return new Size(retObjectMinimizedWindowSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinimizedWindowSize != null ? retObjectMinimizedWindowSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinimizedWindowSize != null ? retObjectMinimizedWindowSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3153,10 +3133,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectMinimizedWindowSpacingSize = null;
         try {
             retObjectMinimizedWindowSpacingSize = classType.Get("MinimizedWindowSpacingSize");
-            JCObject val = (JCObject)retObjectMinimizedWindowSpacingSize;
-            return new Size(val);
+            return new Size(retObjectMinimizedWindowSpacingSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinimizedWindowSpacingSize != null ? retObjectMinimizedWindowSpacingSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinimizedWindowSpacingSize != null ? retObjectMinimizedWindowSpacingSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3175,10 +3154,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectMinimumWindowSize = null;
         try {
             retObjectMinimumWindowSize = classType.Get("MinimumWindowSize");
-            JCObject val = (JCObject)retObjectMinimumWindowSize;
-            return new Size(val);
+            return new Size(retObjectMinimumWindowSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinimumWindowSize != null ? retObjectMinimumWindowSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinimumWindowSize != null ? retObjectMinimumWindowSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3197,10 +3175,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectMinWindowTrackSize = null;
         try {
             retObjectMinWindowTrackSize = classType.Get("MinWindowTrackSize");
-            JCObject val = (JCObject)retObjectMinWindowTrackSize;
-            return new Size(val);
+            return new Size(retObjectMinWindowTrackSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinWindowTrackSize != null ? retObjectMinWindowTrackSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinWindowTrackSize != null ? retObjectMinWindowTrackSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3219,10 +3196,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectMouseHoverSize = null;
         try {
             retObjectMouseHoverSize = classType.Get("MouseHoverSize");
-            JCObject val = (JCObject)retObjectMouseHoverSize;
-            return new Size(val);
+            return new Size(retObjectMouseHoverSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMouseHoverSize != null ? retObjectMouseHoverSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMouseHoverSize != null ? retObjectMouseHoverSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3241,10 +3217,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectPrimaryMonitorMaximizedWindowSize = null;
         try {
             retObjectPrimaryMonitorMaximizedWindowSize = classType.Get("PrimaryMonitorMaximizedWindowSize");
-            JCObject val = (JCObject)retObjectPrimaryMonitorMaximizedWindowSize;
-            return new Size(val);
+            return new Size(retObjectPrimaryMonitorMaximizedWindowSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrimaryMonitorMaximizedWindowSize != null ? retObjectPrimaryMonitorMaximizedWindowSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrimaryMonitorMaximizedWindowSize != null ? retObjectPrimaryMonitorMaximizedWindowSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3263,10 +3238,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectPrimaryMonitorSize = null;
         try {
             retObjectPrimaryMonitorSize = classType.Get("PrimaryMonitorSize");
-            JCObject val = (JCObject)retObjectPrimaryMonitorSize;
-            return new Size(val);
+            return new Size(retObjectPrimaryMonitorSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrimaryMonitorSize != null ? retObjectPrimaryMonitorSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrimaryMonitorSize != null ? retObjectPrimaryMonitorSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3285,10 +3259,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectSmallCaptionButtonSize = null;
         try {
             retObjectSmallCaptionButtonSize = classType.Get("SmallCaptionButtonSize");
-            JCObject val = (JCObject)retObjectSmallCaptionButtonSize;
-            return new Size(val);
+            return new Size(retObjectSmallCaptionButtonSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSmallCaptionButtonSize != null ? retObjectSmallCaptionButtonSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSmallCaptionButtonSize != null ? retObjectSmallCaptionButtonSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3307,10 +3280,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectSmallIconSize = null;
         try {
             retObjectSmallIconSize = classType.Get("SmallIconSize");
-            JCObject val = (JCObject)retObjectSmallIconSize;
-            return new Size(val);
+            return new Size(retObjectSmallIconSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSmallIconSize != null ? retObjectSmallIconSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSmallIconSize != null ? retObjectSmallIconSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3329,10 +3301,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectToolWindowCaptionButtonSize = null;
         try {
             retObjectToolWindowCaptionButtonSize = classType.Get("ToolWindowCaptionButtonSize");
-            JCObject val = (JCObject)retObjectToolWindowCaptionButtonSize;
-            return new Size(val);
+            return new Size(retObjectToolWindowCaptionButtonSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToolWindowCaptionButtonSize != null ? retObjectToolWindowCaptionButtonSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToolWindowCaptionButtonSize != null ? retObjectToolWindowCaptionButtonSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3439,10 +3410,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectArrangeDirection = null;
         try {
             retObjectArrangeDirection = classType.Get("ArrangeDirection");
-            JCObject val = (JCObject)retObjectArrangeDirection;
-            return new ArrangeDirection(val);
+            return new ArrangeDirection(retObjectArrangeDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectArrangeDirection != null ? retObjectArrangeDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectArrangeDirection != null ? retObjectArrangeDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3461,10 +3431,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectArrangeStartingPosition = null;
         try {
             retObjectArrangeStartingPosition = classType.Get("ArrangeStartingPosition");
-            JCObject val = (JCObject)retObjectArrangeStartingPosition;
-            return new ArrangeStartingPosition(val);
+            return new ArrangeStartingPosition(retObjectArrangeStartingPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectArrangeStartingPosition != null ? retObjectArrangeStartingPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectArrangeStartingPosition != null ? retObjectArrangeStartingPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3483,10 +3452,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectBootMode = null;
         try {
             retObjectBootMode = classType.Get("BootMode");
-            JCObject val = (JCObject)retObjectBootMode;
-            return new BootMode(val);
+            return new BootMode(retObjectBootMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBootMode != null ? retObjectBootMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBootMode != null ? retObjectBootMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3505,10 +3473,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectPopupMenuAlignment = null;
         try {
             retObjectPopupMenuAlignment = classType.Get("PopupMenuAlignment");
-            JCObject val = (JCObject)retObjectPopupMenuAlignment;
-            return new LeftRightAlignment(val);
+            return new LeftRightAlignment(retObjectPopupMenuAlignment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPopupMenuAlignment != null ? retObjectPopupMenuAlignment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPopupMenuAlignment != null ? retObjectPopupMenuAlignment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3527,10 +3494,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectPowerStatus = null;
         try {
             retObjectPowerStatus = classType.Get("PowerStatus");
-            JCObject val = (JCObject)retObjectPowerStatus;
-            return new PowerStatus(val);
+            return new PowerStatus(retObjectPowerStatus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPowerStatus != null ? retObjectPowerStatus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPowerStatus != null ? retObjectPowerStatus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3549,10 +3515,9 @@ public class SystemInformation extends NetObject  {
         java.lang.Object retObjectScreenOrientation = null;
         try {
             retObjectScreenOrientation = classType.Get("ScreenOrientation");
-            JCObject val = (JCObject)retObjectScreenOrientation;
-            return new ScreenOrientation(val);
+            return new ScreenOrientation(retObjectScreenOrientation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScreenOrientation != null ? retObjectScreenOrientation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScreenOrientation != null ? retObjectScreenOrientation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

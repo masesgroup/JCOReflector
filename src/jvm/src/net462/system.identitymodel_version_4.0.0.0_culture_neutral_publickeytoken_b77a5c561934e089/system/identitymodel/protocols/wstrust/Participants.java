@@ -187,10 +187,9 @@ public class Participants extends NetObject  {
         java.lang.Object retObjectParticipant = null;
         try {
             retObjectParticipant = classInstance.Get("Participant");
-            JCObject val = (JCObject)retObjectParticipant;
-            return new List_1(val);
+            return new List_1(retObjectParticipant);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParticipant != null ? retObjectParticipant.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParticipant != null ? retObjectParticipant.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -209,10 +208,9 @@ public class Participants extends NetObject  {
         java.lang.Object retObjectPrimary = null;
         try {
             retObjectPrimary = classInstance.Get("Primary");
-            JCObject val = (JCObject)retObjectPrimary;
-            return new EndpointReference(val);
+            return new EndpointReference(retObjectPrimary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrimary != null ? retObjectPrimary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrimary != null ? retObjectPrimary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

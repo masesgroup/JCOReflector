@@ -218,10 +218,9 @@ public class WorkflowInspectionServices extends NetObject  {
         java.lang.Object retObjectResolve = null;
         try {
             retObjectResolve = classType.Invoke("Resolve", root == null ? null : root.getJCOInstance(), id);
-            JCObject objResolve = (JCObject)retObjectResolve;
-            return new Activity(objResolve);
+            return new Activity(retObjectResolve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -241,10 +240,9 @@ public class WorkflowInspectionServices extends NetObject  {
         java.lang.Object retObjectGetActivities = null;
         try {
             retObjectGetActivities = classType.Invoke("GetActivities", activity == null ? null : activity.getJCOInstance());
-            JCObject objGetActivities = (JCObject)retObjectGetActivities;
-            return new IEnumerable_1Implementation(objGetActivities);
+            return new IEnumerable_1Implementation(retObjectGetActivities);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetActivities != null ? retObjectGetActivities.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetActivities != null ? retObjectGetActivities.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -271,10 +269,9 @@ public class WorkflowInspectionServices extends NetObject  {
         java.lang.Object retObjectGetImplementationVersion = null;
         try {
             retObjectGetImplementationVersion = classType.Invoke("GetImplementationVersion", activity == null ? null : activity.getJCOInstance());
-            JCObject objGetImplementationVersion = (JCObject)retObjectGetImplementationVersion;
-            return new Version(objGetImplementationVersion);
+            return new Version(retObjectGetImplementationVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetImplementationVersion != null ? retObjectGetImplementationVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetImplementationVersion != null ? retObjectGetImplementationVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

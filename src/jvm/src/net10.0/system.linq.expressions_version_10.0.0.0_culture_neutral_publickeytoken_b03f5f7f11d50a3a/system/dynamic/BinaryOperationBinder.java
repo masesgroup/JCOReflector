@@ -181,10 +181,9 @@ public class BinaryOperationBinder extends system.dynamic.DynamicMetaObjectBinde
         java.lang.Object retObjectBind = null;
         try {
             retObjectBind = classInstance.Invoke("Bind", target == null ? null : target.getJCOInstance(), toObjectFromArray(args));
-            JCObject objBind = (JCObject)retObjectBind;
-            return new DynamicMetaObject(objBind);
+            return new DynamicMetaObject(retObjectBind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBind != null ? retObjectBind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBind != null ? retObjectBind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -206,10 +205,9 @@ public class BinaryOperationBinder extends system.dynamic.DynamicMetaObjectBinde
         java.lang.Object retObjectFallbackBinaryOperation = null;
         try {
             retObjectFallbackBinaryOperation = classInstance.Invoke("FallbackBinaryOperation", target == null ? null : target.getJCOInstance(), arg == null ? null : arg.getJCOInstance(), errorSuggestion == null ? null : errorSuggestion.getJCOInstance());
-            JCObject objFallbackBinaryOperation = (JCObject)retObjectFallbackBinaryOperation;
-            return new DynamicMetaObject(objFallbackBinaryOperation);
+            return new DynamicMetaObject(retObjectFallbackBinaryOperation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFallbackBinaryOperation != null ? retObjectFallbackBinaryOperation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFallbackBinaryOperation != null ? retObjectFallbackBinaryOperation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -230,10 +228,9 @@ public class BinaryOperationBinder extends system.dynamic.DynamicMetaObjectBinde
         java.lang.Object retObjectFallbackBinaryOperation = null;
         try {
             retObjectFallbackBinaryOperation = classInstance.Invoke("FallbackBinaryOperation", target == null ? null : target.getJCOInstance(), arg == null ? null : arg.getJCOInstance());
-            JCObject objFallbackBinaryOperation = (JCObject)retObjectFallbackBinaryOperation;
-            return new DynamicMetaObject(objFallbackBinaryOperation);
+            return new DynamicMetaObject(retObjectFallbackBinaryOperation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFallbackBinaryOperation != null ? retObjectFallbackBinaryOperation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFallbackBinaryOperation != null ? retObjectFallbackBinaryOperation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -256,10 +253,9 @@ public class BinaryOperationBinder extends system.dynamic.DynamicMetaObjectBinde
         java.lang.Object retObjectOperation = null;
         try {
             retObjectOperation = classInstance.Get("Operation");
-            JCObject val = (JCObject)retObjectOperation;
-            return new ExpressionType(val);
+            return new ExpressionType(retObjectOperation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOperation != null ? retObjectOperation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOperation != null ? retObjectOperation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

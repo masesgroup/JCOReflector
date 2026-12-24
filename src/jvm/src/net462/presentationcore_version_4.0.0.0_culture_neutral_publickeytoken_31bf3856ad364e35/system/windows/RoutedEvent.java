@@ -181,10 +181,9 @@ public class RoutedEvent extends NetObject  {
         java.lang.Object retObjectAddOwner = null;
         try {
             retObjectAddOwner = classInstance.Invoke("AddOwner", ownerType == null ? null : ownerType.getJCOInstance());
-            JCObject objAddOwner = (JCObject)retObjectAddOwner;
-            return new RoutedEvent(objAddOwner);
+            return new RoutedEvent(retObjectAddOwner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddOwner != null ? retObjectAddOwner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddOwner != null ? retObjectAddOwner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -228,10 +227,9 @@ public class RoutedEvent extends NetObject  {
         java.lang.Object retObjectHandlerType = null;
         try {
             retObjectHandlerType = classInstance.Get("HandlerType");
-            JCObject val = (JCObject)retObjectHandlerType;
-            return new NetType(val);
+            return new NetType(retObjectHandlerType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHandlerType != null ? retObjectHandlerType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHandlerType != null ? retObjectHandlerType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -250,10 +248,9 @@ public class RoutedEvent extends NetObject  {
         java.lang.Object retObjectOwnerType = null;
         try {
             retObjectOwnerType = classInstance.Get("OwnerType");
-            JCObject val = (JCObject)retObjectOwnerType;
-            return new NetType(val);
+            return new NetType(retObjectOwnerType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOwnerType != null ? retObjectOwnerType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOwnerType != null ? retObjectOwnerType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -272,10 +269,9 @@ public class RoutedEvent extends NetObject  {
         java.lang.Object retObjectRoutingStrategy = null;
         try {
             retObjectRoutingStrategy = classInstance.Get("RoutingStrategy");
-            JCObject val = (JCObject)retObjectRoutingStrategy;
-            return new RoutingStrategy(val);
+            return new RoutingStrategy(retObjectRoutingStrategy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRoutingStrategy != null ? retObjectRoutingStrategy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRoutingStrategy != null ? retObjectRoutingStrategy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

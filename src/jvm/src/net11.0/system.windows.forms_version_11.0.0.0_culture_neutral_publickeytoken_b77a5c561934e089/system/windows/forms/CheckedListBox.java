@@ -243,10 +243,9 @@ public class CheckedListBox extends system.windows.forms.ListBox  {
         java.lang.Object retObjectGetItemCheckState = null;
         try {
             retObjectGetItemCheckState = classInstance.Invoke("GetItemCheckState", index);
-            JCObject objGetItemCheckState = (JCObject)retObjectGetItemCheckState;
-            return new CheckState(objGetItemCheckState);
+            return new CheckState(retObjectGetItemCheckState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetItemCheckState != null ? retObjectGetItemCheckState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetItemCheckState != null ? retObjectGetItemCheckState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -475,10 +474,9 @@ public class CheckedListBox extends system.windows.forms.ListBox  {
         java.lang.Object retObjectDataSource = null;
         try {
             retObjectDataSource = classInstance.Get("DataSource");
-            JCObject val = (JCObject)retObjectDataSource;
-            return new NetObject(val);
+            return new NetObject(retObjectDataSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataSource != null ? retObjectDataSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataSource != null ? retObjectDataSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -645,10 +643,9 @@ public class CheckedListBox extends system.windows.forms.ListBox  {
         java.lang.Object retObjectPadding = null;
         try {
             retObjectPadding = classInstance.Get("Padding");
-            JCObject val = (JCObject)retObjectPadding;
-            return new Padding(val);
+            return new Padding(retObjectPadding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

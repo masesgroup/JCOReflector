@@ -194,10 +194,9 @@ public class DataGridCellClipboardEventArgs extends system.EventArgs  {
         java.lang.Object retObjectContent = null;
         try {
             retObjectContent = classInstance.Get("Content");
-            JCObject val = (JCObject)retObjectContent;
-            return new NetObject(val);
+            return new NetObject(retObjectContent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContent != null ? retObjectContent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContent != null ? retObjectContent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -233,10 +232,9 @@ public class DataGridCellClipboardEventArgs extends system.EventArgs  {
         java.lang.Object retObjectItem = null;
         try {
             retObjectItem = classInstance.Get("Item");
-            JCObject val = (JCObject)retObjectItem;
-            return new NetObject(val);
+            return new NetObject(retObjectItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItem != null ? retObjectItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItem != null ? retObjectItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -255,10 +253,9 @@ public class DataGridCellClipboardEventArgs extends system.EventArgs  {
         java.lang.Object retObjectColumn = null;
         try {
             retObjectColumn = classInstance.Get("Column");
-            JCObject val = (JCObject)retObjectColumn;
-            return new DataGridColumn(val);
+            return new DataGridColumn(retObjectColumn);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColumn != null ? retObjectColumn.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColumn != null ? retObjectColumn.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

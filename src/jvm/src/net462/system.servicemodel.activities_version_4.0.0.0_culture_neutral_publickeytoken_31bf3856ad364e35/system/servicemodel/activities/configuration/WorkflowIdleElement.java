@@ -206,10 +206,9 @@ public class WorkflowIdleElement extends system.servicemodel.configuration.Behav
         java.lang.Object retObjectTimeToPersist = null;
         try {
             retObjectTimeToPersist = classInstance.Get("TimeToPersist");
-            JCObject val = (JCObject)retObjectTimeToPersist;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectTimeToPersist);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTimeToPersist != null ? retObjectTimeToPersist.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTimeToPersist != null ? retObjectTimeToPersist.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -280,10 +279,9 @@ public class WorkflowIdleElement extends system.servicemodel.configuration.Behav
         java.lang.Object retObjectTimeToUnload = null;
         try {
             retObjectTimeToUnload = classInstance.Get("TimeToUnload");
-            JCObject val = (JCObject)retObjectTimeToUnload;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectTimeToUnload);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTimeToUnload != null ? retObjectTimeToUnload.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTimeToUnload != null ? retObjectTimeToUnload.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

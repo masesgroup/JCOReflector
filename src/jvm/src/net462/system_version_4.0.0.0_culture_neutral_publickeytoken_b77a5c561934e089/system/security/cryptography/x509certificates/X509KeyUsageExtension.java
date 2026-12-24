@@ -294,10 +294,9 @@ public class X509KeyUsageExtension extends system.security.cryptography.x509cert
         java.lang.Object retObjectKeyUsages = null;
         try {
             retObjectKeyUsages = classInstance.Get("KeyUsages");
-            JCObject val = (JCObject)retObjectKeyUsages;
-            return new X509KeyUsageFlags(val);
+            return new X509KeyUsageFlags(retObjectKeyUsages);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyUsages != null ? retObjectKeyUsages.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyUsages != null ? retObjectKeyUsages.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

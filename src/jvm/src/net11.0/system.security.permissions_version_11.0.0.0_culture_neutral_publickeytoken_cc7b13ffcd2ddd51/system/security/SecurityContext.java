@@ -238,10 +238,9 @@ public class SecurityContext extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCapture = null;
         try {
             retObjectCapture = classType.Invoke("Capture");
-            JCObject objCapture = (JCObject)retObjectCapture;
-            return new SecurityContext(objCapture);
+            return new SecurityContext(retObjectCapture);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCapture != null ? retObjectCapture.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCapture != null ? retObjectCapture.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -268,10 +267,9 @@ public class SecurityContext extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateCopy = null;
         try {
             retObjectCreateCopy = classInstance.Invoke("CreateCopy");
-            JCObject objCreateCopy = (JCObject)retObjectCreateCopy;
-            return new SecurityContext(objCreateCopy);
+            return new SecurityContext(retObjectCreateCopy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateCopy != null ? retObjectCreateCopy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateCopy != null ? retObjectCreateCopy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -298,10 +296,9 @@ public class SecurityContext extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSuppressFlow = null;
         try {
             retObjectSuppressFlow = classType.Invoke("SuppressFlow");
-            JCObject objSuppressFlow = (JCObject)retObjectSuppressFlow;
-            return new AsyncFlowControl(objSuppressFlow);
+            return new AsyncFlowControl(retObjectSuppressFlow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSuppressFlow != null ? retObjectSuppressFlow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSuppressFlow != null ? retObjectSuppressFlow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -328,10 +325,9 @@ public class SecurityContext extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSuppressFlowWindowsIdentity = null;
         try {
             retObjectSuppressFlowWindowsIdentity = classType.Invoke("SuppressFlowWindowsIdentity");
-            JCObject objSuppressFlowWindowsIdentity = (JCObject)retObjectSuppressFlowWindowsIdentity;
-            return new AsyncFlowControl(objSuppressFlowWindowsIdentity);
+            return new AsyncFlowControl(retObjectSuppressFlowWindowsIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSuppressFlowWindowsIdentity != null ? retObjectSuppressFlowWindowsIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSuppressFlowWindowsIdentity != null ? retObjectSuppressFlowWindowsIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

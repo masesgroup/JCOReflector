@@ -189,10 +189,9 @@ public class ECDsaCertificateExtensions extends NetObject  {
         java.lang.Object retObjectGetECDsaPrivateKey = null;
         try {
             retObjectGetECDsaPrivateKey = classType.Invoke("GetECDsaPrivateKey", certificate == null ? null : certificate.getJCOInstance());
-            JCObject objGetECDsaPrivateKey = (JCObject)retObjectGetECDsaPrivateKey;
-            return new ECDsa(objGetECDsaPrivateKey);
+            return new ECDsa(retObjectGetECDsaPrivateKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetECDsaPrivateKey != null ? retObjectGetECDsaPrivateKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetECDsaPrivateKey != null ? retObjectGetECDsaPrivateKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -229,10 +228,9 @@ public class ECDsaCertificateExtensions extends NetObject  {
         java.lang.Object retObjectGetECDsaPublicKey = null;
         try {
             retObjectGetECDsaPublicKey = classType.Invoke("GetECDsaPublicKey", certificate == null ? null : certificate.getJCOInstance());
-            JCObject objGetECDsaPublicKey = (JCObject)retObjectGetECDsaPublicKey;
-            return new ECDsa(objGetECDsaPublicKey);
+            return new ECDsa(retObjectGetECDsaPublicKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetECDsaPublicKey != null ? retObjectGetECDsaPublicKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetECDsaPublicKey != null ? retObjectGetECDsaPublicKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -272,10 +270,9 @@ public class ECDsaCertificateExtensions extends NetObject  {
         java.lang.Object retObjectCopyWithPrivateKey = null;
         try {
             retObjectCopyWithPrivateKey = classType.Invoke("CopyWithPrivateKey", certificate == null ? null : certificate.getJCOInstance(), privateKey == null ? null : privateKey.getJCOInstance());
-            JCObject objCopyWithPrivateKey = (JCObject)retObjectCopyWithPrivateKey;
-            return new X509Certificate2(objCopyWithPrivateKey);
+            return new X509Certificate2(retObjectCopyWithPrivateKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCopyWithPrivateKey != null ? retObjectCopyWithPrivateKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCopyWithPrivateKey != null ? retObjectCopyWithPrivateKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

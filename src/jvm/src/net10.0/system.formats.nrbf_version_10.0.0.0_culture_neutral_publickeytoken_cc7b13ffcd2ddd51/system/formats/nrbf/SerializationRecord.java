@@ -206,10 +206,9 @@ public class SerializationRecord extends NetObject  {
         java.lang.Object retObjectId = null;
         try {
             retObjectId = classInstance.Get("Id");
-            JCObject val = (JCObject)retObjectId;
-            return new SerializationRecordId(val);
+            return new SerializationRecordId(retObjectId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectId != null ? retObjectId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectId != null ? retObjectId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -228,10 +227,9 @@ public class SerializationRecord extends NetObject  {
         java.lang.Object retObjectRecordType = null;
         try {
             retObjectRecordType = classInstance.Get("RecordType");
-            JCObject val = (JCObject)retObjectRecordType;
-            return new SerializationRecordType(val);
+            return new SerializationRecordType(retObjectRecordType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRecordType != null ? retObjectRecordType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRecordType != null ? retObjectRecordType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -250,10 +248,9 @@ public class SerializationRecord extends NetObject  {
         java.lang.Object retObjectTypeName = null;
         try {
             retObjectTypeName = classInstance.Get("TypeName");
-            JCObject val = (JCObject)retObjectTypeName;
-            return new TypeName(val);
+            return new TypeName(retObjectTypeName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTypeName != null ? retObjectTypeName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTypeName != null ? retObjectTypeName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

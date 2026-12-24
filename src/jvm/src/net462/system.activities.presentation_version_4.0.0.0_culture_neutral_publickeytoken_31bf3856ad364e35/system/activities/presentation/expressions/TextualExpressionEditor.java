@@ -684,10 +684,9 @@ public class TextualExpressionEditor extends system.activities.presentation.expr
         java.lang.Object retObjectExpressionEditorService = null;
         try {
             retObjectExpressionEditorService = classInstance.Get("ExpressionEditorService");
-            JCObject val = (JCObject)retObjectExpressionEditorService;
-            return new IExpressionEditorServiceImplementation(val);
+            return new IExpressionEditorServiceImplementation(retObjectExpressionEditorService);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpressionEditorService != null ? retObjectExpressionEditorService.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpressionEditorService != null ? retObjectExpressionEditorService.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

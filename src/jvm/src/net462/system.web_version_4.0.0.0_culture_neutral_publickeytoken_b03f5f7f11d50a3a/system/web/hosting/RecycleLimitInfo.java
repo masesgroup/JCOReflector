@@ -325,10 +325,9 @@ public class RecycleLimitInfo extends NetObject  {
         java.lang.Object retObjectTrimFrequency = null;
         try {
             retObjectTrimFrequency = classInstance.Get("TrimFrequency");
-            JCObject val = (JCObject)retObjectTrimFrequency;
-            return new RecycleLimitNotificationFrequency(val);
+            return new RecycleLimitNotificationFrequency(retObjectTrimFrequency);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrimFrequency != null ? retObjectTrimFrequency.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrimFrequency != null ? retObjectTrimFrequency.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

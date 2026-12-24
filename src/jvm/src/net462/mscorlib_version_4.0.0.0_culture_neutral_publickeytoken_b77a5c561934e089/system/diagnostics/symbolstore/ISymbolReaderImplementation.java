@@ -202,10 +202,9 @@ public class ISymbolReaderImplementation extends NetObject implements ISymbolRea
         java.lang.Object retObjectGetDocument = null;
         try {
             retObjectGetDocument = classInstance.Invoke("GetDocument", url, language == null ? null : language.getJCOInstance(), languageVendor == null ? null : languageVendor.getJCOInstance(), documentType == null ? null : documentType.getJCOInstance());
-            JCObject objGetDocument = (JCObject)retObjectGetDocument;
-            return new ISymbolDocumentImplementation(objGetDocument);
+            return new ISymbolDocumentImplementation(retObjectGetDocument);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDocument != null ? retObjectGetDocument.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDocument != null ? retObjectGetDocument.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -253,10 +252,9 @@ public class ISymbolReaderImplementation extends NetObject implements ISymbolRea
         java.lang.Object retObjectGetMethod = null;
         try {
             retObjectGetMethod = classInstance.Invoke("GetMethod", method == null ? null : method.getJCOInstance());
-            JCObject objGetMethod = (JCObject)retObjectGetMethod;
-            return new ISymbolMethodImplementation(objGetMethod);
+            return new ISymbolMethodImplementation(retObjectGetMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMethod != null ? retObjectGetMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMethod != null ? retObjectGetMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -277,10 +275,9 @@ public class ISymbolReaderImplementation extends NetObject implements ISymbolRea
         java.lang.Object retObjectGetMethod = null;
         try {
             retObjectGetMethod = classInstance.Invoke("GetMethod", method == null ? null : method.getJCOInstance(), version);
-            JCObject objGetMethod = (JCObject)retObjectGetMethod;
-            return new ISymbolMethodImplementation(objGetMethod);
+            return new ISymbolMethodImplementation(retObjectGetMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMethod != null ? retObjectGetMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMethod != null ? retObjectGetMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -302,10 +299,9 @@ public class ISymbolReaderImplementation extends NetObject implements ISymbolRea
         java.lang.Object retObjectGetMethodFromDocumentPosition = null;
         try {
             retObjectGetMethodFromDocumentPosition = classInstance.Invoke("GetMethodFromDocumentPosition", document == null ? null : document.getJCOInstance(), line, column);
-            JCObject objGetMethodFromDocumentPosition = (JCObject)retObjectGetMethodFromDocumentPosition;
-            return new ISymbolMethodImplementation(objGetMethodFromDocumentPosition);
+            return new ISymbolMethodImplementation(retObjectGetMethodFromDocumentPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMethodFromDocumentPosition != null ? retObjectGetMethodFromDocumentPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMethodFromDocumentPosition != null ? retObjectGetMethodFromDocumentPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -413,10 +409,9 @@ public class ISymbolReaderImplementation extends NetObject implements ISymbolRea
         java.lang.Object retObjectUserEntryPoint = null;
         try {
             retObjectUserEntryPoint = classInstance.Get("UserEntryPoint");
-            JCObject val = (JCObject)retObjectUserEntryPoint;
-            return new SymbolToken(val);
+            return new SymbolToken(retObjectUserEntryPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUserEntryPoint != null ? retObjectUserEntryPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUserEntryPoint != null ? retObjectUserEntryPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

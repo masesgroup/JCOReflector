@@ -316,10 +316,9 @@ public class WorkflowCompilerParameters extends system.codedom.compiler.Compiler
         java.lang.Object retObjectUserCodeCompileUnits = null;
         try {
             retObjectUserCodeCompileUnits = classInstance.Get("UserCodeCompileUnits");
-            JCObject val = (JCObject)retObjectUserCodeCompileUnits;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectUserCodeCompileUnits);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUserCodeCompileUnits != null ? retObjectUserCodeCompileUnits.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUserCodeCompileUnits != null ? retObjectUserCodeCompileUnits.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -338,10 +337,9 @@ public class WorkflowCompilerParameters extends system.codedom.compiler.Compiler
         java.lang.Object retObjectLibraryPaths = null;
         try {
             retObjectLibraryPaths = classInstance.Get("LibraryPaths");
-            JCObject val = (JCObject)retObjectLibraryPaths;
-            return new StringCollection(val);
+            return new StringCollection(retObjectLibraryPaths);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLibraryPaths != null ? retObjectLibraryPaths.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLibraryPaths != null ? retObjectLibraryPaths.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

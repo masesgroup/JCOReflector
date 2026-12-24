@@ -204,10 +204,9 @@ public class AdCreatedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectAdProperties = null;
         try {
             retObjectAdProperties = classInstance.Get("AdProperties");
-            JCObject val = (JCObject)retObjectAdProperties;
-            return new IDictionaryImplementation(val);
+            return new IDictionaryImplementation(retObjectAdProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdProperties != null ? retObjectAdProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdProperties != null ? retObjectAdProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

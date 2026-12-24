@@ -264,10 +264,9 @@ public class SqlFunctionAttribute extends system.Attribute  {
         java.lang.Object retObjectDataAccess = null;
         try {
             retObjectDataAccess = classInstance.Get("DataAccess");
-            JCObject val = (JCObject)retObjectDataAccess;
-            return new DataAccessKind(val);
+            return new DataAccessKind(retObjectDataAccess);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataAccess != null ? retObjectDataAccess.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataAccess != null ? retObjectDataAccess.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -303,10 +302,9 @@ public class SqlFunctionAttribute extends system.Attribute  {
         java.lang.Object retObjectSystemDataAccess = null;
         try {
             retObjectSystemDataAccess = classInstance.Get("SystemDataAccess");
-            JCObject val = (JCObject)retObjectSystemDataAccess;
-            return new SystemDataAccessKind(val);
+            return new SystemDataAccessKind(retObjectSystemDataAccess);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSystemDataAccess != null ? retObjectSystemDataAccess.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSystemDataAccess != null ? retObjectSystemDataAccess.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

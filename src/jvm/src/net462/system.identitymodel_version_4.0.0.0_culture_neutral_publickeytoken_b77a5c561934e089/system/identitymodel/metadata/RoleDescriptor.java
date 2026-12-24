@@ -178,10 +178,9 @@ public class RoleDescriptor extends NetObject  {
         java.lang.Object retObjectContacts = null;
         try {
             retObjectContacts = classInstance.Get("Contacts");
-            JCObject val = (JCObject)retObjectContacts;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectContacts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContacts != null ? retObjectContacts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContacts != null ? retObjectContacts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -200,10 +199,9 @@ public class RoleDescriptor extends NetObject  {
         java.lang.Object retObjectKeys = null;
         try {
             retObjectKeys = classInstance.Get("Keys");
-            JCObject val = (JCObject)retObjectKeys;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectKeys);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeys != null ? retObjectKeys.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeys != null ? retObjectKeys.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -222,10 +220,9 @@ public class RoleDescriptor extends NetObject  {
         java.lang.Object retObjectProtocolsSupported = null;
         try {
             retObjectProtocolsSupported = classInstance.Get("ProtocolsSupported");
-            JCObject val = (JCObject)retObjectProtocolsSupported;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectProtocolsSupported);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProtocolsSupported != null ? retObjectProtocolsSupported.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProtocolsSupported != null ? retObjectProtocolsSupported.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -244,10 +241,9 @@ public class RoleDescriptor extends NetObject  {
         java.lang.Object retObjectValidUntil = null;
         try {
             retObjectValidUntil = classInstance.Get("ValidUntil");
-            JCObject val = (JCObject)retObjectValidUntil;
-            return new DateTime(val);
+            return new DateTime(retObjectValidUntil);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidUntil != null ? retObjectValidUntil.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidUntil != null ? retObjectValidUntil.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -283,10 +279,9 @@ public class RoleDescriptor extends NetObject  {
         java.lang.Object retObjectOrganization = null;
         try {
             retObjectOrganization = classInstance.Get("Organization");
-            JCObject val = (JCObject)retObjectOrganization;
-            return new Organization(val);
+            return new Organization(retObjectOrganization);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOrganization != null ? retObjectOrganization.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrganization != null ? retObjectOrganization.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -322,10 +317,9 @@ public class RoleDescriptor extends NetObject  {
         java.lang.Object retObjectErrorUrl = null;
         try {
             retObjectErrorUrl = classInstance.Get("ErrorUrl");
-            JCObject val = (JCObject)retObjectErrorUrl;
-            return new Uri(val);
+            return new Uri(retObjectErrorUrl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectErrorUrl != null ? retObjectErrorUrl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectErrorUrl != null ? retObjectErrorUrl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

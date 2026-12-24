@@ -182,10 +182,9 @@ public class Freezable extends system.windows.DependencyObject  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new Freezable(objClone);
+            return new Freezable(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +215,9 @@ public class Freezable extends system.windows.DependencyObject  {
         java.lang.Object retObjectCloneCurrentValue = null;
         try {
             retObjectCloneCurrentValue = classInstance.Invoke("CloneCurrentValue");
-            JCObject objCloneCurrentValue = (JCObject)retObjectCloneCurrentValue;
-            return new Freezable(objCloneCurrentValue);
+            return new Freezable(retObjectCloneCurrentValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -250,10 +248,9 @@ public class Freezable extends system.windows.DependencyObject  {
         java.lang.Object retObjectGetAsFrozen = null;
         try {
             retObjectGetAsFrozen = classInstance.Invoke("GetAsFrozen");
-            JCObject objGetAsFrozen = (JCObject)retObjectGetAsFrozen;
-            return new Freezable(objGetAsFrozen);
+            return new Freezable(retObjectGetAsFrozen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAsFrozen != null ? retObjectGetAsFrozen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAsFrozen != null ? retObjectGetAsFrozen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -284,10 +281,9 @@ public class Freezable extends system.windows.DependencyObject  {
         java.lang.Object retObjectGetCurrentValueAsFrozen = null;
         try {
             retObjectGetCurrentValueAsFrozen = classInstance.Invoke("GetCurrentValueAsFrozen");
-            JCObject objGetCurrentValueAsFrozen = (JCObject)retObjectGetCurrentValueAsFrozen;
-            return new Freezable(objGetCurrentValueAsFrozen);
+            return new Freezable(retObjectGetCurrentValueAsFrozen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCurrentValueAsFrozen != null ? retObjectGetCurrentValueAsFrozen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCurrentValueAsFrozen != null ? retObjectGetCurrentValueAsFrozen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

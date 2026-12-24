@@ -183,10 +183,9 @@ public class RedirectionType extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", type, ns);
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new RedirectionType(objCreate);
+            return new RedirectionType(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -209,10 +208,9 @@ public class RedirectionType extends NetObject  {
         java.lang.Object retObjectCache = null;
         try {
             retObjectCache = classType.Get("Cache");
-            JCObject val = (JCObject)retObjectCache;
-            return new RedirectionType(val);
+            return new RedirectionType(retObjectCache);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCache != null ? retObjectCache.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCache != null ? retObjectCache.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -231,10 +229,9 @@ public class RedirectionType extends NetObject  {
         java.lang.Object retObjectResource = null;
         try {
             retObjectResource = classType.Get("Resource");
-            JCObject val = (JCObject)retObjectResource;
-            return new RedirectionType(val);
+            return new RedirectionType(retObjectResource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResource != null ? retObjectResource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResource != null ? retObjectResource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -253,10 +250,9 @@ public class RedirectionType extends NetObject  {
         java.lang.Object retObjectUseIntermediary = null;
         try {
             retObjectUseIntermediary = classType.Get("UseIntermediary");
-            JCObject val = (JCObject)retObjectUseIntermediary;
-            return new RedirectionType(val);
+            return new RedirectionType(retObjectUseIntermediary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUseIntermediary != null ? retObjectUseIntermediary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUseIntermediary != null ? retObjectUseIntermediary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

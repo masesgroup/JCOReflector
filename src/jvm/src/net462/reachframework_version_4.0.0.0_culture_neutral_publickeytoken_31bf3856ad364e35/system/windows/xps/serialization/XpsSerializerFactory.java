@@ -198,10 +198,9 @@ public class XpsSerializerFactory extends NetObject  {
         java.lang.Object retObjectCreateSerializerWriter = null;
         try {
             retObjectCreateSerializerWriter = classInstance.Invoke("CreateSerializerWriter", stream == null ? null : stream.getJCOInstance());
-            JCObject objCreateSerializerWriter = (JCObject)retObjectCreateSerializerWriter;
-            return new SerializerWriter(objCreateSerializerWriter);
+            return new SerializerWriter(retObjectCreateSerializerWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSerializerWriter != null ? retObjectCreateSerializerWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSerializerWriter != null ? retObjectCreateSerializerWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -327,10 +326,9 @@ public class XpsSerializerFactory extends NetObject  {
         java.lang.Object retObjectManufacturerWebsite = null;
         try {
             retObjectManufacturerWebsite = classInstance.Get("ManufacturerWebsite");
-            JCObject val = (JCObject)retObjectManufacturerWebsite;
-            return new Uri(val);
+            return new Uri(retObjectManufacturerWebsite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectManufacturerWebsite != null ? retObjectManufacturerWebsite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectManufacturerWebsite != null ? retObjectManufacturerWebsite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

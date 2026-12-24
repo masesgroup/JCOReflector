@@ -268,10 +268,9 @@ public class HwndTarget extends system.windows.media.CompositionTarget  {
         java.lang.Object retObjectRenderMode = null;
         try {
             retObjectRenderMode = classInstance.Get("RenderMode");
-            JCObject val = (JCObject)retObjectRenderMode;
-            return new RenderMode(val);
+            return new RenderMode(retObjectRenderMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRenderMode != null ? retObjectRenderMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRenderMode != null ? retObjectRenderMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -335,10 +334,9 @@ public class HwndTarget extends system.windows.media.CompositionTarget  {
         java.lang.Object retObjectBackgroundColor = null;
         try {
             retObjectBackgroundColor = classInstance.Get("BackgroundColor");
-            JCObject val = (JCObject)retObjectBackgroundColor;
-            return new Color(val);
+            return new Color(retObjectBackgroundColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBackgroundColor != null ? retObjectBackgroundColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBackgroundColor != null ? retObjectBackgroundColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -239,10 +239,9 @@ public class TabletDevice extends system.windows.input.InputDevice  {
         java.lang.Object retObjectSupportedStylusPointProperties = null;
         try {
             retObjectSupportedStylusPointProperties = classInstance.Get("SupportedStylusPointProperties");
-            JCObject val = (JCObject)retObjectSupportedStylusPointProperties;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectSupportedStylusPointProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSupportedStylusPointProperties != null ? retObjectSupportedStylusPointProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSupportedStylusPointProperties != null ? retObjectSupportedStylusPointProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -318,10 +317,9 @@ public class TabletDevice extends system.windows.input.InputDevice  {
         java.lang.Object retObjectStylusDevices = null;
         try {
             retObjectStylusDevices = classInstance.Get("StylusDevices");
-            JCObject val = (JCObject)retObjectStylusDevices;
-            return new StylusDeviceCollection(val);
+            return new StylusDeviceCollection(retObjectStylusDevices);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStylusDevices != null ? retObjectStylusDevices.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStylusDevices != null ? retObjectStylusDevices.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -345,10 +343,9 @@ public class TabletDevice extends system.windows.input.InputDevice  {
         java.lang.Object retObjectType = null;
         try {
             retObjectType = classInstance.Get("Type");
-            JCObject val = (JCObject)retObjectType;
-            return new TabletDeviceType(val);
+            return new TabletDeviceType(retObjectType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectType != null ? retObjectType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectType != null ? retObjectType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -372,10 +369,9 @@ public class TabletDevice extends system.windows.input.InputDevice  {
         java.lang.Object retObjectTabletHardwareCapabilities = null;
         try {
             retObjectTabletHardwareCapabilities = classInstance.Get("TabletHardwareCapabilities");
-            JCObject val = (JCObject)retObjectTabletHardwareCapabilities;
-            return new TabletHardwareCapabilities(val);
+            return new TabletHardwareCapabilities(retObjectTabletHardwareCapabilities);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTabletHardwareCapabilities != null ? retObjectTabletHardwareCapabilities.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTabletHardwareCapabilities != null ? retObjectTabletHardwareCapabilities.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

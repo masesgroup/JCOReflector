@@ -163,10 +163,9 @@ public class ITextProviderImplementation extends NetObject implements ITextProvi
         java.lang.Object retObjectRangeFromChild = null;
         try {
             retObjectRangeFromChild = classInstance.Invoke("RangeFromChild", childElement == null ? null : childElement.getJCOInstance());
-            JCObject objRangeFromChild = (JCObject)retObjectRangeFromChild;
-            return new ITextRangeProviderImplementation(objRangeFromChild);
+            return new ITextRangeProviderImplementation(retObjectRangeFromChild);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRangeFromChild != null ? retObjectRangeFromChild.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRangeFromChild != null ? retObjectRangeFromChild.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -186,10 +185,9 @@ public class ITextProviderImplementation extends NetObject implements ITextProvi
         java.lang.Object retObjectRangeFromPoint = null;
         try {
             retObjectRangeFromPoint = classInstance.Invoke("RangeFromPoint", screenLocation == null ? null : screenLocation.getJCOInstance());
-            JCObject objRangeFromPoint = (JCObject)retObjectRangeFromPoint;
-            return new ITextRangeProviderImplementation(objRangeFromPoint);
+            return new ITextRangeProviderImplementation(retObjectRangeFromPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRangeFromPoint != null ? retObjectRangeFromPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRangeFromPoint != null ? retObjectRangeFromPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -268,10 +266,9 @@ public class ITextProviderImplementation extends NetObject implements ITextProvi
         java.lang.Object retObjectDocumentRange = null;
         try {
             retObjectDocumentRange = classInstance.Get("DocumentRange");
-            JCObject val = (JCObject)retObjectDocumentRange;
-            return new ITextRangeProviderImplementation(val);
+            return new ITextRangeProviderImplementation(retObjectDocumentRange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDocumentRange != null ? retObjectDocumentRange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDocumentRange != null ? retObjectDocumentRange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -290,10 +287,9 @@ public class ITextProviderImplementation extends NetObject implements ITextProvi
         java.lang.Object retObjectSupportedTextSelection = null;
         try {
             retObjectSupportedTextSelection = classInstance.Get("SupportedTextSelection");
-            JCObject val = (JCObject)retObjectSupportedTextSelection;
-            return new SupportedTextSelection(val);
+            return new SupportedTextSelection(retObjectSupportedTextSelection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSupportedTextSelection != null ? retObjectSupportedTextSelection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSupportedTextSelection != null ? retObjectSupportedTextSelection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

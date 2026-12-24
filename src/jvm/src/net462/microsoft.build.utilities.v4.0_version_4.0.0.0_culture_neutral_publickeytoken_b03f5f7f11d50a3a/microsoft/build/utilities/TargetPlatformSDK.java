@@ -307,10 +307,9 @@ public class TargetPlatformSDK extends NetObject  {
         java.lang.Object retObjectTargetPlatformVersion = null;
         try {
             retObjectTargetPlatformVersion = classInstance.Get("TargetPlatformVersion");
-            JCObject val = (JCObject)retObjectTargetPlatformVersion;
-            return new Version(val);
+            return new Version(retObjectTargetPlatformVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTargetPlatformVersion != null ? retObjectTargetPlatformVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTargetPlatformVersion != null ? retObjectTargetPlatformVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

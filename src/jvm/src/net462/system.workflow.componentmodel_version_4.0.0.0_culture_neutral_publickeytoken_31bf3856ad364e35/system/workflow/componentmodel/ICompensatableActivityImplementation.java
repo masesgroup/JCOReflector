@@ -159,10 +159,9 @@ public class ICompensatableActivityImplementation extends NetObject implements I
         java.lang.Object retObjectCompensate = null;
         try {
             retObjectCompensate = classInstance.Invoke("Compensate", executionContext == null ? null : executionContext.getJCOInstance());
-            JCObject objCompensate = (JCObject)retObjectCompensate;
-            return new ActivityExecutionStatus(objCompensate);
+            return new ActivityExecutionStatus(retObjectCompensate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompensate != null ? retObjectCompensate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompensate != null ? retObjectCompensate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

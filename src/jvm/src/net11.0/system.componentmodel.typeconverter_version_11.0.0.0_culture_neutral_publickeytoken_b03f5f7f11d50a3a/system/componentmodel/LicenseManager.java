@@ -299,10 +299,9 @@ public class LicenseManager extends NetObject  {
         java.lang.Object retObjectValidate = null;
         try {
             retObjectValidate = classType.Invoke("Validate", type == null ? null : type.getJCOInstance(), instance == null ? null : instance.getJCOInstance());
-            JCObject objValidate = (JCObject)retObjectValidate;
-            return new License(objValidate);
+            return new License(retObjectValidate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidate != null ? retObjectValidate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidate != null ? retObjectValidate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -341,10 +340,9 @@ public class LicenseManager extends NetObject  {
         java.lang.Object retObjectCreateWithContext = null;
         try {
             retObjectCreateWithContext = classType.Invoke("CreateWithContext", type == null ? null : type.getJCOInstance(), creationContext == null ? null : creationContext.getJCOInstance(), toObjectFromArray(args));
-            JCObject objCreateWithContext = (JCObject)retObjectCreateWithContext;
-            return new NetObject(objCreateWithContext);
+            return new NetObject(retObjectCreateWithContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateWithContext != null ? retObjectCreateWithContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateWithContext != null ? retObjectCreateWithContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -378,10 +376,9 @@ public class LicenseManager extends NetObject  {
         java.lang.Object retObjectCreateWithContext = null;
         try {
             retObjectCreateWithContext = classType.Invoke("CreateWithContext", type == null ? null : type.getJCOInstance(), creationContext == null ? null : creationContext.getJCOInstance());
-            JCObject objCreateWithContext = (JCObject)retObjectCreateWithContext;
-            return new NetObject(objCreateWithContext);
+            return new NetObject(retObjectCreateWithContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateWithContext != null ? retObjectCreateWithContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateWithContext != null ? retObjectCreateWithContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -512,10 +509,9 @@ public class LicenseManager extends NetObject  {
         java.lang.Object retObjectCurrentContext = null;
         try {
             retObjectCurrentContext = classType.Get("CurrentContext");
-            JCObject val = (JCObject)retObjectCurrentContext;
-            return new LicenseContext(val);
+            return new LicenseContext(retObjectCurrentContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentContext != null ? retObjectCurrentContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentContext != null ? retObjectCurrentContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -565,10 +561,9 @@ public class LicenseManager extends NetObject  {
         java.lang.Object retObjectUsageMode = null;
         try {
             retObjectUsageMode = classType.Get("UsageMode");
-            JCObject val = (JCObject)retObjectUsageMode;
-            return new LicenseUsageMode(val);
+            return new LicenseUsageMode(retObjectUsageMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUsageMode != null ? retObjectUsageMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUsageMode != null ? retObjectUsageMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

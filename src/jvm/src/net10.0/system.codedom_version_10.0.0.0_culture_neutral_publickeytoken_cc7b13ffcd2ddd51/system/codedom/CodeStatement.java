@@ -188,10 +188,9 @@ public class CodeStatement extends system.codedom.CodeObject  {
         java.lang.Object retObjectEndDirectives = null;
         try {
             retObjectEndDirectives = classInstance.Get("EndDirectives");
-            JCObject val = (JCObject)retObjectEndDirectives;
-            return new CodeDirectiveCollection(val);
+            return new CodeDirectiveCollection(retObjectEndDirectives);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndDirectives != null ? retObjectEndDirectives.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndDirectives != null ? retObjectEndDirectives.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -210,10 +209,9 @@ public class CodeStatement extends system.codedom.CodeObject  {
         java.lang.Object retObjectStartDirectives = null;
         try {
             retObjectStartDirectives = classInstance.Get("StartDirectives");
-            JCObject val = (JCObject)retObjectStartDirectives;
-            return new CodeDirectiveCollection(val);
+            return new CodeDirectiveCollection(retObjectStartDirectives);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartDirectives != null ? retObjectStartDirectives.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartDirectives != null ? retObjectStartDirectives.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -232,10 +230,9 @@ public class CodeStatement extends system.codedom.CodeObject  {
         java.lang.Object retObjectLinePragma = null;
         try {
             retObjectLinePragma = classInstance.Get("LinePragma");
-            JCObject val = (JCObject)retObjectLinePragma;
-            return new CodeLinePragma(val);
+            return new CodeLinePragma(retObjectLinePragma);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLinePragma != null ? retObjectLinePragma.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLinePragma != null ? retObjectLinePragma.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

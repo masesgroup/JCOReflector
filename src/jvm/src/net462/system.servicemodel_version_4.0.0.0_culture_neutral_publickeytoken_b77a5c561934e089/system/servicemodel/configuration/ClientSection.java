@@ -209,10 +209,9 @@ public class ClientSection extends system.configuration.ConfigurationSection  {
         java.lang.Object retObjectEndpoints = null;
         try {
             retObjectEndpoints = classInstance.Get("Endpoints");
-            JCObject val = (JCObject)retObjectEndpoints;
-            return new ChannelEndpointElementCollection(val);
+            return new ChannelEndpointElementCollection(retObjectEndpoints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndpoints != null ? retObjectEndpoints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndpoints != null ? retObjectEndpoints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -248,10 +247,9 @@ public class ClientSection extends system.configuration.ConfigurationSection  {
         java.lang.Object retObjectMetadata = null;
         try {
             retObjectMetadata = classInstance.Get("Metadata");
-            JCObject val = (JCObject)retObjectMetadata;
-            return new MetadataElement(val);
+            return new MetadataElement(retObjectMetadata);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMetadata != null ? retObjectMetadata.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMetadata != null ? retObjectMetadata.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

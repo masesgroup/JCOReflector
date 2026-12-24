@@ -194,10 +194,9 @@ public class StylusPointsReplacedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectNewStylusPoints = null;
         try {
             retObjectNewStylusPoints = classInstance.Get("NewStylusPoints");
-            JCObject val = (JCObject)retObjectNewStylusPoints;
-            return new StylusPointCollection(val);
+            return new StylusPointCollection(retObjectNewStylusPoints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewStylusPoints != null ? retObjectNewStylusPoints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewStylusPoints != null ? retObjectNewStylusPoints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +215,9 @@ public class StylusPointsReplacedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectPreviousStylusPoints = null;
         try {
             retObjectPreviousStylusPoints = classInstance.Get("PreviousStylusPoints");
-            JCObject val = (JCObject)retObjectPreviousStylusPoints;
-            return new StylusPointCollection(val);
+            return new StylusPointCollection(retObjectPreviousStylusPoints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreviousStylusPoints != null ? retObjectPreviousStylusPoints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreviousStylusPoints != null ? retObjectPreviousStylusPoints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

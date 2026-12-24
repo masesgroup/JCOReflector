@@ -215,10 +215,9 @@ public class HtmlHeadBuilder extends system.web.ui.ControlBuilder  {
         java.lang.Object retObjectGetChildControlType = null;
         try {
             retObjectGetChildControlType = classInstance.Invoke("GetChildControlType", tagName, attribs == null ? null : attribs.getJCOInstance());
-            JCObject objGetChildControlType = (JCObject)retObjectGetChildControlType;
-            return new NetType(objGetChildControlType);
+            return new NetType(retObjectGetChildControlType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetChildControlType != null ? retObjectGetChildControlType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetChildControlType != null ? retObjectGetChildControlType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

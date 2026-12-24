@@ -184,10 +184,9 @@ public class DbCommandBuilder extends system.componentmodel.Component  {
         java.lang.Object retObjectGetDeleteCommand = null;
         try {
             retObjectGetDeleteCommand = classInstance.Invoke("GetDeleteCommand");
-            JCObject objGetDeleteCommand = (JCObject)retObjectGetDeleteCommand;
-            return new DbCommand(objGetDeleteCommand);
+            return new DbCommand(retObjectGetDeleteCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDeleteCommand != null ? retObjectGetDeleteCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDeleteCommand != null ? retObjectGetDeleteCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -219,10 +218,9 @@ public class DbCommandBuilder extends system.componentmodel.Component  {
         java.lang.Object retObjectGetDeleteCommand = null;
         try {
             retObjectGetDeleteCommand = classInstance.Invoke("GetDeleteCommand", useColumnsForParameterNames);
-            JCObject objGetDeleteCommand = (JCObject)retObjectGetDeleteCommand;
-            return new DbCommand(objGetDeleteCommand);
+            return new DbCommand(retObjectGetDeleteCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDeleteCommand != null ? retObjectGetDeleteCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDeleteCommand != null ? retObjectGetDeleteCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -253,10 +251,9 @@ public class DbCommandBuilder extends system.componentmodel.Component  {
         java.lang.Object retObjectGetInsertCommand = null;
         try {
             retObjectGetInsertCommand = classInstance.Invoke("GetInsertCommand");
-            JCObject objGetInsertCommand = (JCObject)retObjectGetInsertCommand;
-            return new DbCommand(objGetInsertCommand);
+            return new DbCommand(retObjectGetInsertCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetInsertCommand != null ? retObjectGetInsertCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetInsertCommand != null ? retObjectGetInsertCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -288,10 +285,9 @@ public class DbCommandBuilder extends system.componentmodel.Component  {
         java.lang.Object retObjectGetInsertCommand = null;
         try {
             retObjectGetInsertCommand = classInstance.Invoke("GetInsertCommand", useColumnsForParameterNames);
-            JCObject objGetInsertCommand = (JCObject)retObjectGetInsertCommand;
-            return new DbCommand(objGetInsertCommand);
+            return new DbCommand(retObjectGetInsertCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetInsertCommand != null ? retObjectGetInsertCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetInsertCommand != null ? retObjectGetInsertCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -322,10 +318,9 @@ public class DbCommandBuilder extends system.componentmodel.Component  {
         java.lang.Object retObjectGetUpdateCommand = null;
         try {
             retObjectGetUpdateCommand = classInstance.Invoke("GetUpdateCommand");
-            JCObject objGetUpdateCommand = (JCObject)retObjectGetUpdateCommand;
-            return new DbCommand(objGetUpdateCommand);
+            return new DbCommand(retObjectGetUpdateCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUpdateCommand != null ? retObjectGetUpdateCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUpdateCommand != null ? retObjectGetUpdateCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -357,10 +352,9 @@ public class DbCommandBuilder extends system.componentmodel.Component  {
         java.lang.Object retObjectGetUpdateCommand = null;
         try {
             retObjectGetUpdateCommand = classInstance.Invoke("GetUpdateCommand", useColumnsForParameterNames);
-            JCObject objGetUpdateCommand = (JCObject)retObjectGetUpdateCommand;
-            return new DbCommand(objGetUpdateCommand);
+            return new DbCommand(retObjectGetUpdateCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUpdateCommand != null ? retObjectGetUpdateCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUpdateCommand != null ? retObjectGetUpdateCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -510,10 +504,9 @@ public class DbCommandBuilder extends system.componentmodel.Component  {
         java.lang.Object retObjectCatalogLocation = null;
         try {
             retObjectCatalogLocation = classInstance.Get("CatalogLocation");
-            JCObject val = (JCObject)retObjectCatalogLocation;
-            return new CatalogLocation(val);
+            return new CatalogLocation(retObjectCatalogLocation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCatalogLocation != null ? retObjectCatalogLocation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCatalogLocation != null ? retObjectCatalogLocation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -560,10 +553,9 @@ public class DbCommandBuilder extends system.componentmodel.Component  {
         java.lang.Object retObjectDataAdapter = null;
         try {
             retObjectDataAdapter = classInstance.Get("DataAdapter");
-            JCObject val = (JCObject)retObjectDataAdapter;
-            return new DbDataAdapter(val);
+            return new DbDataAdapter(retObjectDataAdapter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataAdapter != null ? retObjectDataAdapter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataAdapter != null ? retObjectDataAdapter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -602,10 +594,9 @@ public class DbCommandBuilder extends system.componentmodel.Component  {
         java.lang.Object retObjectConflictOption = null;
         try {
             retObjectConflictOption = classInstance.Get("ConflictOption");
-            JCObject val = (JCObject)retObjectConflictOption;
-            return new ConflictOption(val);
+            return new ConflictOption(retObjectConflictOption);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConflictOption != null ? retObjectConflictOption.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConflictOption != null ? retObjectConflictOption.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

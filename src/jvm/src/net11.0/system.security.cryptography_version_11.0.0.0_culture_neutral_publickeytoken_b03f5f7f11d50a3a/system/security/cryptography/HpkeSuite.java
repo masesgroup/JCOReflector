@@ -470,10 +470,9 @@ public class HpkeSuite extends NetObject  {
         java.lang.Object retObjectAeadAlgorithm = null;
         try {
             retObjectAeadAlgorithm = classInstance.Get("AeadAlgorithm");
-            JCObject val = (JCObject)retObjectAeadAlgorithm;
-            return new HpkeAead(val);
+            return new HpkeAead(retObjectAeadAlgorithm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAeadAlgorithm != null ? retObjectAeadAlgorithm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAeadAlgorithm != null ? retObjectAeadAlgorithm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -492,10 +491,9 @@ public class HpkeSuite extends NetObject  {
         java.lang.Object retObjectKdfAlgorithm = null;
         try {
             retObjectKdfAlgorithm = classInstance.Get("KdfAlgorithm");
-            JCObject val = (JCObject)retObjectKdfAlgorithm;
-            return new HpkeKdf(val);
+            return new HpkeKdf(retObjectKdfAlgorithm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKdfAlgorithm != null ? retObjectKdfAlgorithm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKdfAlgorithm != null ? retObjectKdfAlgorithm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -514,10 +512,9 @@ public class HpkeSuite extends NetObject  {
         java.lang.Object retObjectKemAlgorithm = null;
         try {
             retObjectKemAlgorithm = classInstance.Get("KemAlgorithm");
-            JCObject val = (JCObject)retObjectKemAlgorithm;
-            return new HpkeKem(val);
+            return new HpkeKem(retObjectKemAlgorithm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKemAlgorithm != null ? retObjectKemAlgorithm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKemAlgorithm != null ? retObjectKemAlgorithm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

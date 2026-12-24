@@ -560,10 +560,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectFontWeight = null;
         try {
             retObjectFontWeight = classType.Get("FontWeight");
-            JCObject val = (JCObject)retObjectFontWeight;
-            return new FontWeight(val);
+            return new FontWeight(retObjectFontWeight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFontWeight != null ? retObjectFontWeight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFontWeight != null ? retObjectFontWeight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -601,10 +600,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectDesignerViewExpandAllCollapseAllButtonBrush = null;
         try {
             retObjectDesignerViewExpandAllCollapseAllButtonBrush = classType.Get("DesignerViewExpandAllCollapseAllButtonBrush");
-            JCObject val = (JCObject)retObjectDesignerViewExpandAllCollapseAllButtonBrush;
-            return new Brush(val);
+            return new Brush(retObjectDesignerViewExpandAllCollapseAllButtonBrush);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesignerViewExpandAllCollapseAllButtonBrush != null ? retObjectDesignerViewExpandAllCollapseAllButtonBrush.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesignerViewExpandAllCollapseAllButtonBrush != null ? retObjectDesignerViewExpandAllCollapseAllButtonBrush.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -642,10 +640,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectDesignerViewExpandAllCollapseAllButtonMouseOverBrush = null;
         try {
             retObjectDesignerViewExpandAllCollapseAllButtonMouseOverBrush = classType.Get("DesignerViewExpandAllCollapseAllButtonMouseOverBrush");
-            JCObject val = (JCObject)retObjectDesignerViewExpandAllCollapseAllButtonMouseOverBrush;
-            return new Brush(val);
+            return new Brush(retObjectDesignerViewExpandAllCollapseAllButtonMouseOverBrush);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesignerViewExpandAllCollapseAllButtonMouseOverBrush != null ? retObjectDesignerViewExpandAllCollapseAllButtonMouseOverBrush.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesignerViewExpandAllCollapseAllButtonMouseOverBrush != null ? retObjectDesignerViewExpandAllCollapseAllButtonMouseOverBrush.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -683,10 +680,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectDesignerViewExpandAllCollapseAllPressedBrush = null;
         try {
             retObjectDesignerViewExpandAllCollapseAllPressedBrush = classType.Get("DesignerViewExpandAllCollapseAllPressedBrush");
-            JCObject val = (JCObject)retObjectDesignerViewExpandAllCollapseAllPressedBrush;
-            return new Brush(val);
+            return new Brush(retObjectDesignerViewExpandAllCollapseAllPressedBrush);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesignerViewExpandAllCollapseAllPressedBrush != null ? retObjectDesignerViewExpandAllCollapseAllPressedBrush.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesignerViewExpandAllCollapseAllPressedBrush != null ? retObjectDesignerViewExpandAllCollapseAllPressedBrush.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -724,10 +720,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectFlowchartExpressionButtonBrush = null;
         try {
             retObjectFlowchartExpressionButtonBrush = classType.Get("FlowchartExpressionButtonBrush");
-            JCObject val = (JCObject)retObjectFlowchartExpressionButtonBrush;
-            return new Brush(val);
+            return new Brush(retObjectFlowchartExpressionButtonBrush);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlowchartExpressionButtonBrush != null ? retObjectFlowchartExpressionButtonBrush.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlowchartExpressionButtonBrush != null ? retObjectFlowchartExpressionButtonBrush.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -765,10 +760,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectFlowchartExpressionButtonMouseOverBrush = null;
         try {
             retObjectFlowchartExpressionButtonMouseOverBrush = classType.Get("FlowchartExpressionButtonMouseOverBrush");
-            JCObject val = (JCObject)retObjectFlowchartExpressionButtonMouseOverBrush;
-            return new Brush(val);
+            return new Brush(retObjectFlowchartExpressionButtonMouseOverBrush);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlowchartExpressionButtonMouseOverBrush != null ? retObjectFlowchartExpressionButtonMouseOverBrush.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlowchartExpressionButtonMouseOverBrush != null ? retObjectFlowchartExpressionButtonMouseOverBrush.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -806,10 +800,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectFlowchartExpressionButtonPressedBrush = null;
         try {
             retObjectFlowchartExpressionButtonPressedBrush = classType.Get("FlowchartExpressionButtonPressedBrush");
-            JCObject val = (JCObject)retObjectFlowchartExpressionButtonPressedBrush;
-            return new Brush(val);
+            return new Brush(retObjectFlowchartExpressionButtonPressedBrush);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlowchartExpressionButtonPressedBrush != null ? retObjectFlowchartExpressionButtonPressedBrush.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlowchartExpressionButtonPressedBrush != null ? retObjectFlowchartExpressionButtonPressedBrush.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -842,10 +835,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectActivityDesignerSelectedTitleForegroundColor = null;
         try {
             retObjectActivityDesignerSelectedTitleForegroundColor = classType.Get("ActivityDesignerSelectedTitleForegroundColor");
-            JCObject val = (JCObject)retObjectActivityDesignerSelectedTitleForegroundColor;
-            return new Color(val);
+            return new Color(retObjectActivityDesignerSelectedTitleForegroundColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivityDesignerSelectedTitleForegroundColor != null ? retObjectActivityDesignerSelectedTitleForegroundColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivityDesignerSelectedTitleForegroundColor != null ? retObjectActivityDesignerSelectedTitleForegroundColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -878,10 +870,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectAnnotationBackgroundGradientBeginColor = null;
         try {
             retObjectAnnotationBackgroundGradientBeginColor = classType.Get("AnnotationBackgroundGradientBeginColor");
-            JCObject val = (JCObject)retObjectAnnotationBackgroundGradientBeginColor;
-            return new Color(val);
+            return new Color(retObjectAnnotationBackgroundGradientBeginColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAnnotationBackgroundGradientBeginColor != null ? retObjectAnnotationBackgroundGradientBeginColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAnnotationBackgroundGradientBeginColor != null ? retObjectAnnotationBackgroundGradientBeginColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -914,10 +905,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectAnnotationBackgroundGradientEndColor = null;
         try {
             retObjectAnnotationBackgroundGradientEndColor = classType.Get("AnnotationBackgroundGradientEndColor");
-            JCObject val = (JCObject)retObjectAnnotationBackgroundGradientEndColor;
-            return new Color(val);
+            return new Color(retObjectAnnotationBackgroundGradientEndColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAnnotationBackgroundGradientEndColor != null ? retObjectAnnotationBackgroundGradientEndColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAnnotationBackgroundGradientEndColor != null ? retObjectAnnotationBackgroundGradientEndColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -950,10 +940,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectAnnotationBackgroundGradientMiddleColor = null;
         try {
             retObjectAnnotationBackgroundGradientMiddleColor = classType.Get("AnnotationBackgroundGradientMiddleColor");
-            JCObject val = (JCObject)retObjectAnnotationBackgroundGradientMiddleColor;
-            return new Color(val);
+            return new Color(retObjectAnnotationBackgroundGradientMiddleColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAnnotationBackgroundGradientMiddleColor != null ? retObjectAnnotationBackgroundGradientMiddleColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAnnotationBackgroundGradientMiddleColor != null ? retObjectAnnotationBackgroundGradientMiddleColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -986,10 +975,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectAnnotationBorderColor = null;
         try {
             retObjectAnnotationBorderColor = classType.Get("AnnotationBorderColor");
-            JCObject val = (JCObject)retObjectAnnotationBorderColor;
-            return new Color(val);
+            return new Color(retObjectAnnotationBorderColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAnnotationBorderColor != null ? retObjectAnnotationBorderColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAnnotationBorderColor != null ? retObjectAnnotationBorderColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1022,10 +1010,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectAnnotationDockButtonColor = null;
         try {
             retObjectAnnotationDockButtonColor = classType.Get("AnnotationDockButtonColor");
-            JCObject val = (JCObject)retObjectAnnotationDockButtonColor;
-            return new Color(val);
+            return new Color(retObjectAnnotationDockButtonColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAnnotationDockButtonColor != null ? retObjectAnnotationDockButtonColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAnnotationDockButtonColor != null ? retObjectAnnotationDockButtonColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1058,10 +1045,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectAnnotationDockButtonHoverBackgroundColor = null;
         try {
             retObjectAnnotationDockButtonHoverBackgroundColor = classType.Get("AnnotationDockButtonHoverBackgroundColor");
-            JCObject val = (JCObject)retObjectAnnotationDockButtonHoverBackgroundColor;
-            return new Color(val);
+            return new Color(retObjectAnnotationDockButtonHoverBackgroundColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAnnotationDockButtonHoverBackgroundColor != null ? retObjectAnnotationDockButtonHoverBackgroundColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAnnotationDockButtonHoverBackgroundColor != null ? retObjectAnnotationDockButtonHoverBackgroundColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1094,10 +1080,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectAnnotationDockButtonHoverBorderColor = null;
         try {
             retObjectAnnotationDockButtonHoverBorderColor = classType.Get("AnnotationDockButtonHoverBorderColor");
-            JCObject val = (JCObject)retObjectAnnotationDockButtonHoverBorderColor;
-            return new Color(val);
+            return new Color(retObjectAnnotationDockButtonHoverBorderColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAnnotationDockButtonHoverBorderColor != null ? retObjectAnnotationDockButtonHoverBorderColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAnnotationDockButtonHoverBorderColor != null ? retObjectAnnotationDockButtonHoverBorderColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1130,10 +1115,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectAnnotationDockButtonHoverColor = null;
         try {
             retObjectAnnotationDockButtonHoverColor = classType.Get("AnnotationDockButtonHoverColor");
-            JCObject val = (JCObject)retObjectAnnotationDockButtonHoverColor;
-            return new Color(val);
+            return new Color(retObjectAnnotationDockButtonHoverColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAnnotationDockButtonHoverColor != null ? retObjectAnnotationDockButtonHoverColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAnnotationDockButtonHoverColor != null ? retObjectAnnotationDockButtonHoverColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1166,10 +1150,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectAnnotationDockTextColor = null;
         try {
             retObjectAnnotationDockTextColor = classType.Get("AnnotationDockTextColor");
-            JCObject val = (JCObject)retObjectAnnotationDockTextColor;
-            return new Color(val);
+            return new Color(retObjectAnnotationDockTextColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAnnotationDockTextColor != null ? retObjectAnnotationDockTextColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAnnotationDockTextColor != null ? retObjectAnnotationDockTextColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1202,10 +1185,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectAnnotationUndockTextColor = null;
         try {
             retObjectAnnotationUndockTextColor = classType.Get("AnnotationUndockTextColor");
-            JCObject val = (JCObject)retObjectAnnotationUndockTextColor;
-            return new Color(val);
+            return new Color(retObjectAnnotationUndockTextColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAnnotationUndockTextColor != null ? retObjectAnnotationUndockTextColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAnnotationUndockTextColor != null ? retObjectAnnotationUndockTextColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1238,10 +1220,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectContextMenuBackgroundGradientBeginColor = null;
         try {
             retObjectContextMenuBackgroundGradientBeginColor = classType.Get("ContextMenuBackgroundGradientBeginColor");
-            JCObject val = (JCObject)retObjectContextMenuBackgroundGradientBeginColor;
-            return new Color(val);
+            return new Color(retObjectContextMenuBackgroundGradientBeginColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextMenuBackgroundGradientBeginColor != null ? retObjectContextMenuBackgroundGradientBeginColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextMenuBackgroundGradientBeginColor != null ? retObjectContextMenuBackgroundGradientBeginColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1274,10 +1255,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectContextMenuBackgroundGradientEndColor = null;
         try {
             retObjectContextMenuBackgroundGradientEndColor = classType.Get("ContextMenuBackgroundGradientEndColor");
-            JCObject val = (JCObject)retObjectContextMenuBackgroundGradientEndColor;
-            return new Color(val);
+            return new Color(retObjectContextMenuBackgroundGradientEndColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextMenuBackgroundGradientEndColor != null ? retObjectContextMenuBackgroundGradientEndColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextMenuBackgroundGradientEndColor != null ? retObjectContextMenuBackgroundGradientEndColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1310,10 +1290,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectContextMenuBorderColor = null;
         try {
             retObjectContextMenuBorderColor = classType.Get("ContextMenuBorderColor");
-            JCObject val = (JCObject)retObjectContextMenuBorderColor;
-            return new Color(val);
+            return new Color(retObjectContextMenuBorderColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextMenuBorderColor != null ? retObjectContextMenuBorderColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextMenuBorderColor != null ? retObjectContextMenuBorderColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1346,10 +1325,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectContextMenuIconAreaColor = null;
         try {
             retObjectContextMenuIconAreaColor = classType.Get("ContextMenuIconAreaColor");
-            JCObject val = (JCObject)retObjectContextMenuIconAreaColor;
-            return new Color(val);
+            return new Color(retObjectContextMenuIconAreaColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextMenuIconAreaColor != null ? retObjectContextMenuIconAreaColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextMenuIconAreaColor != null ? retObjectContextMenuIconAreaColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1382,10 +1360,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectContextMenuItemTextColor = null;
         try {
             retObjectContextMenuItemTextColor = classType.Get("ContextMenuItemTextColor");
-            JCObject val = (JCObject)retObjectContextMenuItemTextColor;
-            return new Color(val);
+            return new Color(retObjectContextMenuItemTextColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextMenuItemTextColor != null ? retObjectContextMenuItemTextColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextMenuItemTextColor != null ? retObjectContextMenuItemTextColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1418,10 +1395,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectContextMenuItemTextDisabledColor = null;
         try {
             retObjectContextMenuItemTextDisabledColor = classType.Get("ContextMenuItemTextDisabledColor");
-            JCObject val = (JCObject)retObjectContextMenuItemTextDisabledColor;
-            return new Color(val);
+            return new Color(retObjectContextMenuItemTextDisabledColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextMenuItemTextDisabledColor != null ? retObjectContextMenuItemTextDisabledColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextMenuItemTextDisabledColor != null ? retObjectContextMenuItemTextDisabledColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1454,10 +1430,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectContextMenuItemTextHoverColor = null;
         try {
             retObjectContextMenuItemTextHoverColor = classType.Get("ContextMenuItemTextHoverColor");
-            JCObject val = (JCObject)retObjectContextMenuItemTextHoverColor;
-            return new Color(val);
+            return new Color(retObjectContextMenuItemTextHoverColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextMenuItemTextHoverColor != null ? retObjectContextMenuItemTextHoverColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextMenuItemTextHoverColor != null ? retObjectContextMenuItemTextHoverColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1487,10 +1462,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectContextMenuItemTextHoverQuirkedColor = null;
         try {
             retObjectContextMenuItemTextHoverQuirkedColor = classType.Get("ContextMenuItemTextHoverQuirkedColor");
-            JCObject val = (JCObject)retObjectContextMenuItemTextHoverQuirkedColor;
-            return new Color(val);
+            return new Color(retObjectContextMenuItemTextHoverQuirkedColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextMenuItemTextHoverQuirkedColor != null ? retObjectContextMenuItemTextHoverQuirkedColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextMenuItemTextHoverQuirkedColor != null ? retObjectContextMenuItemTextHoverQuirkedColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1523,10 +1497,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectContextMenuItemTextSelectedColor = null;
         try {
             retObjectContextMenuItemTextSelectedColor = classType.Get("ContextMenuItemTextSelectedColor");
-            JCObject val = (JCObject)retObjectContextMenuItemTextSelectedColor;
-            return new Color(val);
+            return new Color(retObjectContextMenuItemTextSelectedColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextMenuItemTextSelectedColor != null ? retObjectContextMenuItemTextSelectedColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextMenuItemTextSelectedColor != null ? retObjectContextMenuItemTextSelectedColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1559,10 +1532,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectContextMenuMouseOverBeginColor = null;
         try {
             retObjectContextMenuMouseOverBeginColor = classType.Get("ContextMenuMouseOverBeginColor");
-            JCObject val = (JCObject)retObjectContextMenuMouseOverBeginColor;
-            return new Color(val);
+            return new Color(retObjectContextMenuMouseOverBeginColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextMenuMouseOverBeginColor != null ? retObjectContextMenuMouseOverBeginColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextMenuMouseOverBeginColor != null ? retObjectContextMenuMouseOverBeginColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1595,10 +1567,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectContextMenuMouseOverBorderColor = null;
         try {
             retObjectContextMenuMouseOverBorderColor = classType.Get("ContextMenuMouseOverBorderColor");
-            JCObject val = (JCObject)retObjectContextMenuMouseOverBorderColor;
-            return new Color(val);
+            return new Color(retObjectContextMenuMouseOverBorderColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextMenuMouseOverBorderColor != null ? retObjectContextMenuMouseOverBorderColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextMenuMouseOverBorderColor != null ? retObjectContextMenuMouseOverBorderColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1631,10 +1602,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectContextMenuMouseOverEndColor = null;
         try {
             retObjectContextMenuMouseOverEndColor = classType.Get("ContextMenuMouseOverEndColor");
-            JCObject val = (JCObject)retObjectContextMenuMouseOverEndColor;
-            return new Color(val);
+            return new Color(retObjectContextMenuMouseOverEndColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextMenuMouseOverEndColor != null ? retObjectContextMenuMouseOverEndColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextMenuMouseOverEndColor != null ? retObjectContextMenuMouseOverEndColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1667,10 +1637,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectContextMenuMouseOverMiddle1Color = null;
         try {
             retObjectContextMenuMouseOverMiddle1Color = classType.Get("ContextMenuMouseOverMiddle1Color");
-            JCObject val = (JCObject)retObjectContextMenuMouseOverMiddle1Color;
-            return new Color(val);
+            return new Color(retObjectContextMenuMouseOverMiddle1Color);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextMenuMouseOverMiddle1Color != null ? retObjectContextMenuMouseOverMiddle1Color.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextMenuMouseOverMiddle1Color != null ? retObjectContextMenuMouseOverMiddle1Color.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1703,10 +1672,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectContextMenuMouseOverMiddle2Color = null;
         try {
             retObjectContextMenuMouseOverMiddle2Color = classType.Get("ContextMenuMouseOverMiddle2Color");
-            JCObject val = (JCObject)retObjectContextMenuMouseOverMiddle2Color;
-            return new Color(val);
+            return new Color(retObjectContextMenuMouseOverMiddle2Color);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextMenuMouseOverMiddle2Color != null ? retObjectContextMenuMouseOverMiddle2Color.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextMenuMouseOverMiddle2Color != null ? retObjectContextMenuMouseOverMiddle2Color.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1739,10 +1707,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectContextMenuSeparatorColor = null;
         try {
             retObjectContextMenuSeparatorColor = classType.Get("ContextMenuSeparatorColor");
-            JCObject val = (JCObject)retObjectContextMenuSeparatorColor;
-            return new Color(val);
+            return new Color(retObjectContextMenuSeparatorColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextMenuSeparatorColor != null ? retObjectContextMenuSeparatorColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextMenuSeparatorColor != null ? retObjectContextMenuSeparatorColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1775,10 +1742,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectDesignerViewBackgroundColor = null;
         try {
             retObjectDesignerViewBackgroundColor = classType.Get("DesignerViewBackgroundColor");
-            JCObject val = (JCObject)retObjectDesignerViewBackgroundColor;
-            return new Color(val);
+            return new Color(retObjectDesignerViewBackgroundColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesignerViewBackgroundColor != null ? retObjectDesignerViewBackgroundColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesignerViewBackgroundColor != null ? retObjectDesignerViewBackgroundColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1811,10 +1777,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectDesignerViewShellBarCaptionActiveColor = null;
         try {
             retObjectDesignerViewShellBarCaptionActiveColor = classType.Get("DesignerViewShellBarCaptionActiveColor");
-            JCObject val = (JCObject)retObjectDesignerViewShellBarCaptionActiveColor;
-            return new Color(val);
+            return new Color(retObjectDesignerViewShellBarCaptionActiveColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesignerViewShellBarCaptionActiveColor != null ? retObjectDesignerViewShellBarCaptionActiveColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesignerViewShellBarCaptionActiveColor != null ? retObjectDesignerViewShellBarCaptionActiveColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1847,10 +1812,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectDesignerViewShellBarCaptionColor = null;
         try {
             retObjectDesignerViewShellBarCaptionColor = classType.Get("DesignerViewShellBarCaptionColor");
-            JCObject val = (JCObject)retObjectDesignerViewShellBarCaptionColor;
-            return new Color(val);
+            return new Color(retObjectDesignerViewShellBarCaptionColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesignerViewShellBarCaptionColor != null ? retObjectDesignerViewShellBarCaptionColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesignerViewShellBarCaptionColor != null ? retObjectDesignerViewShellBarCaptionColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1883,10 +1847,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectDesignerViewShellBarColorGradientBeginColor = null;
         try {
             retObjectDesignerViewShellBarColorGradientBeginColor = classType.Get("DesignerViewShellBarColorGradientBeginColor");
-            JCObject val = (JCObject)retObjectDesignerViewShellBarColorGradientBeginColor;
-            return new Color(val);
+            return new Color(retObjectDesignerViewShellBarColorGradientBeginColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesignerViewShellBarColorGradientBeginColor != null ? retObjectDesignerViewShellBarColorGradientBeginColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesignerViewShellBarColorGradientBeginColor != null ? retObjectDesignerViewShellBarColorGradientBeginColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1919,10 +1882,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectDesignerViewShellBarColorGradientEndColor = null;
         try {
             retObjectDesignerViewShellBarColorGradientEndColor = classType.Get("DesignerViewShellBarColorGradientEndColor");
-            JCObject val = (JCObject)retObjectDesignerViewShellBarColorGradientEndColor;
-            return new Color(val);
+            return new Color(retObjectDesignerViewShellBarColorGradientEndColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesignerViewShellBarColorGradientEndColor != null ? retObjectDesignerViewShellBarColorGradientEndColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesignerViewShellBarColorGradientEndColor != null ? retObjectDesignerViewShellBarColorGradientEndColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1955,10 +1917,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectDesignerViewShellBarControlBackgroundColor = null;
         try {
             retObjectDesignerViewShellBarControlBackgroundColor = classType.Get("DesignerViewShellBarControlBackgroundColor");
-            JCObject val = (JCObject)retObjectDesignerViewShellBarControlBackgroundColor;
-            return new Color(val);
+            return new Color(retObjectDesignerViewShellBarControlBackgroundColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesignerViewShellBarControlBackgroundColor != null ? retObjectDesignerViewShellBarControlBackgroundColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesignerViewShellBarControlBackgroundColor != null ? retObjectDesignerViewShellBarControlBackgroundColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1991,10 +1952,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectDesignerViewShellBarHoverColorGradientBeginColor = null;
         try {
             retObjectDesignerViewShellBarHoverColorGradientBeginColor = classType.Get("DesignerViewShellBarHoverColorGradientBeginColor");
-            JCObject val = (JCObject)retObjectDesignerViewShellBarHoverColorGradientBeginColor;
-            return new Color(val);
+            return new Color(retObjectDesignerViewShellBarHoverColorGradientBeginColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesignerViewShellBarHoverColorGradientBeginColor != null ? retObjectDesignerViewShellBarHoverColorGradientBeginColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesignerViewShellBarHoverColorGradientBeginColor != null ? retObjectDesignerViewShellBarHoverColorGradientBeginColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2027,10 +1987,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectDesignerViewShellBarHoverColorGradientEndColor = null;
         try {
             retObjectDesignerViewShellBarHoverColorGradientEndColor = classType.Get("DesignerViewShellBarHoverColorGradientEndColor");
-            JCObject val = (JCObject)retObjectDesignerViewShellBarHoverColorGradientEndColor;
-            return new Color(val);
+            return new Color(retObjectDesignerViewShellBarHoverColorGradientEndColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesignerViewShellBarHoverColorGradientEndColor != null ? retObjectDesignerViewShellBarHoverColorGradientEndColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesignerViewShellBarHoverColorGradientEndColor != null ? retObjectDesignerViewShellBarHoverColorGradientEndColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2063,10 +2022,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectDesignerViewShellBarSelectedColorGradientBeginColor = null;
         try {
             retObjectDesignerViewShellBarSelectedColorGradientBeginColor = classType.Get("DesignerViewShellBarSelectedColorGradientBeginColor");
-            JCObject val = (JCObject)retObjectDesignerViewShellBarSelectedColorGradientBeginColor;
-            return new Color(val);
+            return new Color(retObjectDesignerViewShellBarSelectedColorGradientBeginColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesignerViewShellBarSelectedColorGradientBeginColor != null ? retObjectDesignerViewShellBarSelectedColorGradientBeginColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesignerViewShellBarSelectedColorGradientBeginColor != null ? retObjectDesignerViewShellBarSelectedColorGradientBeginColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2099,10 +2057,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectDesignerViewShellBarSelectedColorGradientEndColor = null;
         try {
             retObjectDesignerViewShellBarSelectedColorGradientEndColor = classType.Get("DesignerViewShellBarSelectedColorGradientEndColor");
-            JCObject val = (JCObject)retObjectDesignerViewShellBarSelectedColorGradientEndColor;
-            return new Color(val);
+            return new Color(retObjectDesignerViewShellBarSelectedColorGradientEndColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesignerViewShellBarSelectedColorGradientEndColor != null ? retObjectDesignerViewShellBarSelectedColorGradientEndColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesignerViewShellBarSelectedColorGradientEndColor != null ? retObjectDesignerViewShellBarSelectedColorGradientEndColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2135,10 +2092,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectDesignerViewStatusBarBackgroundColor = null;
         try {
             retObjectDesignerViewStatusBarBackgroundColor = classType.Get("DesignerViewStatusBarBackgroundColor");
-            JCObject val = (JCObject)retObjectDesignerViewStatusBarBackgroundColor;
-            return new Color(val);
+            return new Color(retObjectDesignerViewStatusBarBackgroundColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDesignerViewStatusBarBackgroundColor != null ? retObjectDesignerViewStatusBarBackgroundColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDesignerViewStatusBarBackgroundColor != null ? retObjectDesignerViewStatusBarBackgroundColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2168,10 +2124,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectFlowchartConnectorColor = null;
         try {
             retObjectFlowchartConnectorColor = classType.Get("FlowchartConnectorColor");
-            JCObject val = (JCObject)retObjectFlowchartConnectorColor;
-            return new Color(val);
+            return new Color(retObjectFlowchartConnectorColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlowchartConnectorColor != null ? retObjectFlowchartConnectorColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlowchartConnectorColor != null ? retObjectFlowchartConnectorColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2201,10 +2156,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectGridViewRowHoverColor = null;
         try {
             retObjectGridViewRowHoverColor = classType.Get("GridViewRowHoverColor");
-            JCObject val = (JCObject)retObjectGridViewRowHoverColor;
-            return new Color(val);
+            return new Color(retObjectGridViewRowHoverColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGridViewRowHoverColor != null ? retObjectGridViewRowHoverColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGridViewRowHoverColor != null ? retObjectGridViewRowHoverColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2237,10 +2191,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectOutlineViewBackgroundColor = null;
         try {
             retObjectOutlineViewBackgroundColor = classType.Get("OutlineViewBackgroundColor");
-            JCObject val = (JCObject)retObjectOutlineViewBackgroundColor;
-            return new Color(val);
+            return new Color(retObjectOutlineViewBackgroundColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutlineViewBackgroundColor != null ? retObjectOutlineViewBackgroundColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutlineViewBackgroundColor != null ? retObjectOutlineViewBackgroundColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2273,10 +2226,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectOutlineViewCollapsedArrowBorderColor = null;
         try {
             retObjectOutlineViewCollapsedArrowBorderColor = classType.Get("OutlineViewCollapsedArrowBorderColor");
-            JCObject val = (JCObject)retObjectOutlineViewCollapsedArrowBorderColor;
-            return new Color(val);
+            return new Color(retObjectOutlineViewCollapsedArrowBorderColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutlineViewCollapsedArrowBorderColor != null ? retObjectOutlineViewCollapsedArrowBorderColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutlineViewCollapsedArrowBorderColor != null ? retObjectOutlineViewCollapsedArrowBorderColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2309,10 +2261,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectOutlineViewCollapsedArrowHoverBorderColor = null;
         try {
             retObjectOutlineViewCollapsedArrowHoverBorderColor = classType.Get("OutlineViewCollapsedArrowHoverBorderColor");
-            JCObject val = (JCObject)retObjectOutlineViewCollapsedArrowHoverBorderColor;
-            return new Color(val);
+            return new Color(retObjectOutlineViewCollapsedArrowHoverBorderColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutlineViewCollapsedArrowHoverBorderColor != null ? retObjectOutlineViewCollapsedArrowHoverBorderColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutlineViewCollapsedArrowHoverBorderColor != null ? retObjectOutlineViewCollapsedArrowHoverBorderColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2345,10 +2296,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectOutlineViewExpandedArrowBorderColor = null;
         try {
             retObjectOutlineViewExpandedArrowBorderColor = classType.Get("OutlineViewExpandedArrowBorderColor");
-            JCObject val = (JCObject)retObjectOutlineViewExpandedArrowBorderColor;
-            return new Color(val);
+            return new Color(retObjectOutlineViewExpandedArrowBorderColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutlineViewExpandedArrowBorderColor != null ? retObjectOutlineViewExpandedArrowBorderColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutlineViewExpandedArrowBorderColor != null ? retObjectOutlineViewExpandedArrowBorderColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2381,10 +2331,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectOutlineViewExpandedArrowColor = null;
         try {
             retObjectOutlineViewExpandedArrowColor = classType.Get("OutlineViewExpandedArrowColor");
-            JCObject val = (JCObject)retObjectOutlineViewExpandedArrowColor;
-            return new Color(val);
+            return new Color(retObjectOutlineViewExpandedArrowColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutlineViewExpandedArrowColor != null ? retObjectOutlineViewExpandedArrowColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutlineViewExpandedArrowColor != null ? retObjectOutlineViewExpandedArrowColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2417,10 +2366,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectOutlineViewItemHighlightBackgroundColor = null;
         try {
             retObjectOutlineViewItemHighlightBackgroundColor = classType.Get("OutlineViewItemHighlightBackgroundColor");
-            JCObject val = (JCObject)retObjectOutlineViewItemHighlightBackgroundColor;
-            return new Color(val);
+            return new Color(retObjectOutlineViewItemHighlightBackgroundColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutlineViewItemHighlightBackgroundColor != null ? retObjectOutlineViewItemHighlightBackgroundColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutlineViewItemHighlightBackgroundColor != null ? retObjectOutlineViewItemHighlightBackgroundColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2453,10 +2401,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectOutlineViewItemSelectedTextColor = null;
         try {
             retObjectOutlineViewItemSelectedTextColor = classType.Get("OutlineViewItemSelectedTextColor");
-            JCObject val = (JCObject)retObjectOutlineViewItemSelectedTextColor;
-            return new Color(val);
+            return new Color(retObjectOutlineViewItemSelectedTextColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutlineViewItemSelectedTextColor != null ? retObjectOutlineViewItemSelectedTextColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutlineViewItemSelectedTextColor != null ? retObjectOutlineViewItemSelectedTextColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2489,10 +2436,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectOutlineViewItemTextColor = null;
         try {
             retObjectOutlineViewItemTextColor = classType.Get("OutlineViewItemTextColor");
-            JCObject val = (JCObject)retObjectOutlineViewItemTextColor;
-            return new Color(val);
+            return new Color(retObjectOutlineViewItemTextColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutlineViewItemTextColor != null ? retObjectOutlineViewItemTextColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutlineViewItemTextColor != null ? retObjectOutlineViewItemTextColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2525,10 +2471,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectPropertyToolBarHightlightedButtonForegroundColor = null;
         try {
             retObjectPropertyToolBarHightlightedButtonForegroundColor = classType.Get("PropertyToolBarHightlightedButtonForegroundColor");
-            JCObject val = (JCObject)retObjectPropertyToolBarHightlightedButtonForegroundColor;
-            return new Color(val);
+            return new Color(retObjectPropertyToolBarHightlightedButtonForegroundColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPropertyToolBarHightlightedButtonForegroundColor != null ? retObjectPropertyToolBarHightlightedButtonForegroundColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPropertyToolBarHightlightedButtonForegroundColor != null ? retObjectPropertyToolBarHightlightedButtonForegroundColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2561,10 +2506,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectWorkflowViewElementBackgroundColor = null;
         try {
             retObjectWorkflowViewElementBackgroundColor = classType.Get("WorkflowViewElementBackgroundColor");
-            JCObject val = (JCObject)retObjectWorkflowViewElementBackgroundColor;
-            return new Color(val);
+            return new Color(retObjectWorkflowViewElementBackgroundColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWorkflowViewElementBackgroundColor != null ? retObjectWorkflowViewElementBackgroundColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWorkflowViewElementBackgroundColor != null ? retObjectWorkflowViewElementBackgroundColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2597,10 +2541,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectWorkflowViewElementBorderColor = null;
         try {
             retObjectWorkflowViewElementBorderColor = classType.Get("WorkflowViewElementBorderColor");
-            JCObject val = (JCObject)retObjectWorkflowViewElementBorderColor;
-            return new Color(val);
+            return new Color(retObjectWorkflowViewElementBorderColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWorkflowViewElementBorderColor != null ? retObjectWorkflowViewElementBorderColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWorkflowViewElementBorderColor != null ? retObjectWorkflowViewElementBorderColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2633,10 +2576,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectWorkflowViewElementCaptionColor = null;
         try {
             retObjectWorkflowViewElementCaptionColor = classType.Get("WorkflowViewElementCaptionColor");
-            JCObject val = (JCObject)retObjectWorkflowViewElementCaptionColor;
-            return new Color(val);
+            return new Color(retObjectWorkflowViewElementCaptionColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWorkflowViewElementCaptionColor != null ? retObjectWorkflowViewElementCaptionColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWorkflowViewElementCaptionColor != null ? retObjectWorkflowViewElementCaptionColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2669,10 +2611,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectWorkflowViewElementSelectedBackgroundColor = null;
         try {
             retObjectWorkflowViewElementSelectedBackgroundColor = classType.Get("WorkflowViewElementSelectedBackgroundColor");
-            JCObject val = (JCObject)retObjectWorkflowViewElementSelectedBackgroundColor;
-            return new Color(val);
+            return new Color(retObjectWorkflowViewElementSelectedBackgroundColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWorkflowViewElementSelectedBackgroundColor != null ? retObjectWorkflowViewElementSelectedBackgroundColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWorkflowViewElementSelectedBackgroundColor != null ? retObjectWorkflowViewElementSelectedBackgroundColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2705,10 +2646,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectWorkflowViewElementSelectedBorderColor = null;
         try {
             retObjectWorkflowViewElementSelectedBorderColor = classType.Get("WorkflowViewElementSelectedBorderColor");
-            JCObject val = (JCObject)retObjectWorkflowViewElementSelectedBorderColor;
-            return new Color(val);
+            return new Color(retObjectWorkflowViewElementSelectedBorderColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWorkflowViewElementSelectedBorderColor != null ? retObjectWorkflowViewElementSelectedBorderColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWorkflowViewElementSelectedBorderColor != null ? retObjectWorkflowViewElementSelectedBorderColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2738,10 +2678,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectWorkflowViewElementSelectedCaptionColor = null;
         try {
             retObjectWorkflowViewElementSelectedCaptionColor = classType.Get("WorkflowViewElementSelectedCaptionColor");
-            JCObject val = (JCObject)retObjectWorkflowViewElementSelectedCaptionColor;
-            return new Color(val);
+            return new Color(retObjectWorkflowViewElementSelectedCaptionColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWorkflowViewElementSelectedCaptionColor != null ? retObjectWorkflowViewElementSelectedCaptionColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWorkflowViewElementSelectedCaptionColor != null ? retObjectWorkflowViewElementSelectedCaptionColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2771,10 +2710,9 @@ public class WorkflowDesignerColors extends NetObject  {
         java.lang.Object retObjectFontFamily = null;
         try {
             retObjectFontFamily = classType.Get("FontFamily");
-            JCObject val = (JCObject)retObjectFontFamily;
-            return new FontFamily(val);
+            return new FontFamily(retObjectFontFamily);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFontFamily != null ? retObjectFontFamily.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFontFamily != null ? retObjectFontFamily.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

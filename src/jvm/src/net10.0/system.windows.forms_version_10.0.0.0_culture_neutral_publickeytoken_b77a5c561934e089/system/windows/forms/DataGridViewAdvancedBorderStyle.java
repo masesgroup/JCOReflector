@@ -199,10 +199,9 @@ public class DataGridViewAdvancedBorderStyle extends NetObject  {
         java.lang.Object retObjectAll = null;
         try {
             retObjectAll = classInstance.Get("All");
-            JCObject val = (JCObject)retObjectAll;
-            return new DataGridViewAdvancedCellBorderStyle(val);
+            return new DataGridViewAdvancedCellBorderStyle(retObjectAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAll != null ? retObjectAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAll != null ? retObjectAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -248,10 +247,9 @@ public class DataGridViewAdvancedBorderStyle extends NetObject  {
         java.lang.Object retObjectBottom = null;
         try {
             retObjectBottom = classInstance.Get("Bottom");
-            JCObject val = (JCObject)retObjectBottom;
-            return new DataGridViewAdvancedCellBorderStyle(val);
+            return new DataGridViewAdvancedCellBorderStyle(retObjectBottom);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBottom != null ? retObjectBottom.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBottom != null ? retObjectBottom.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -295,10 +293,9 @@ public class DataGridViewAdvancedBorderStyle extends NetObject  {
         java.lang.Object retObjectLeft = null;
         try {
             retObjectLeft = classInstance.Get("Left");
-            JCObject val = (JCObject)retObjectLeft;
-            return new DataGridViewAdvancedCellBorderStyle(val);
+            return new DataGridViewAdvancedCellBorderStyle(retObjectLeft);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLeft != null ? retObjectLeft.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLeft != null ? retObjectLeft.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -345,10 +342,9 @@ public class DataGridViewAdvancedBorderStyle extends NetObject  {
         java.lang.Object retObjectRight = null;
         try {
             retObjectRight = classInstance.Get("Right");
-            JCObject val = (JCObject)retObjectRight;
-            return new DataGridViewAdvancedCellBorderStyle(val);
+            return new DataGridViewAdvancedCellBorderStyle(retObjectRight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRight != null ? retObjectRight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRight != null ? retObjectRight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -395,10 +391,9 @@ public class DataGridViewAdvancedBorderStyle extends NetObject  {
         java.lang.Object retObjectTop = null;
         try {
             retObjectTop = classInstance.Get("Top");
-            JCObject val = (JCObject)retObjectTop;
-            return new DataGridViewAdvancedCellBorderStyle(val);
+            return new DataGridViewAdvancedCellBorderStyle(retObjectTop);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTop != null ? retObjectTop.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTop != null ? retObjectTop.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

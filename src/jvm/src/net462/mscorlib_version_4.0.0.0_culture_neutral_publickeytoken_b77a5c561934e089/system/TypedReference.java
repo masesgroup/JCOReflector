@@ -174,10 +174,9 @@ public class TypedReference extends system.ValueType  {
         java.lang.Object retObjectToObject = null;
         try {
             retObjectToObject = classType.Invoke("ToObject", value == null ? null : value.getJCOInstance());
-            JCObject objToObject = (JCObject)retObjectToObject;
-            return new NetObject(objToObject);
+            return new NetObject(retObjectToObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToObject != null ? retObjectToObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToObject != null ? retObjectToObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -198,10 +197,9 @@ public class TypedReference extends system.ValueType  {
         java.lang.Object retObjectTargetTypeToken = null;
         try {
             retObjectTargetTypeToken = classType.Invoke("TargetTypeToken", value == null ? null : value.getJCOInstance());
-            JCObject objTargetTypeToken = (JCObject)retObjectTargetTypeToken;
-            return new RuntimeTypeHandle(objTargetTypeToken);
+            return new RuntimeTypeHandle(retObjectTargetTypeToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTargetTypeToken != null ? retObjectTargetTypeToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTargetTypeToken != null ? retObjectTargetTypeToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -221,10 +219,9 @@ public class TypedReference extends system.ValueType  {
         java.lang.Object retObjectGetTargetType = null;
         try {
             retObjectGetTargetType = classType.Invoke("GetTargetType", value == null ? null : value.getJCOInstance());
-            JCObject objGetTargetType = (JCObject)retObjectGetTargetType;
-            return new NetType(objGetTargetType);
+            return new NetType(retObjectGetTargetType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTargetType != null ? retObjectGetTargetType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTargetType != null ? retObjectGetTargetType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -248,10 +245,9 @@ public class TypedReference extends system.ValueType  {
         java.lang.Object retObjectMakeTypedReference = null;
         try {
             retObjectMakeTypedReference = classType.Invoke("MakeTypedReference", target == null ? null : target.getJCOInstance(), toObjectFromArray(flds));
-            JCObject objMakeTypedReference = (JCObject)retObjectMakeTypedReference;
-            return new TypedReference(objMakeTypedReference);
+            return new TypedReference(retObjectMakeTypedReference);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMakeTypedReference != null ? retObjectMakeTypedReference.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMakeTypedReference != null ? retObjectMakeTypedReference.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

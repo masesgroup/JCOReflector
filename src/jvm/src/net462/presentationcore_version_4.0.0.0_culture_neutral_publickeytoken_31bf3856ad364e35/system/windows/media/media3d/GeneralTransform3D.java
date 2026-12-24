@@ -232,10 +232,9 @@ public class GeneralTransform3D extends system.windows.media.animation.Animatabl
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new GeneralTransform3D(objClone);
+            return new GeneralTransform3D(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -264,10 +263,9 @@ public class GeneralTransform3D extends system.windows.media.animation.Animatabl
         java.lang.Object retObjectCloneCurrentValue = null;
         try {
             retObjectCloneCurrentValue = classInstance.Invoke("CloneCurrentValue");
-            JCObject objCloneCurrentValue = (JCObject)retObjectCloneCurrentValue;
-            return new GeneralTransform3D(objCloneCurrentValue);
+            return new GeneralTransform3D(retObjectCloneCurrentValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloneCurrentValue != null ? retObjectCloneCurrentValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -298,10 +296,9 @@ public class GeneralTransform3D extends system.windows.media.animation.Animatabl
         java.lang.Object retObjectTransform = null;
         try {
             retObjectTransform = classInstance.Invoke("Transform", point == null ? null : point.getJCOInstance());
-            JCObject objTransform = (JCObject)retObjectTransform;
-            return new Point3D(objTransform);
+            return new Point3D(retObjectTransform);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransform != null ? retObjectTransform.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -321,10 +318,9 @@ public class GeneralTransform3D extends system.windows.media.animation.Animatabl
         java.lang.Object retObjectTransformBounds = null;
         try {
             retObjectTransformBounds = classInstance.Invoke("TransformBounds", rect == null ? null : rect.getJCOInstance());
-            JCObject objTransformBounds = (JCObject)retObjectTransformBounds;
-            return new Rect3D(objTransformBounds);
+            return new Rect3D(retObjectTransformBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransformBounds != null ? retObjectTransformBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransformBounds != null ? retObjectTransformBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -362,10 +358,9 @@ public class GeneralTransform3D extends system.windows.media.animation.Animatabl
         java.lang.Object retObjectInverse = null;
         try {
             retObjectInverse = classInstance.Get("Inverse");
-            JCObject val = (JCObject)retObjectInverse;
-            return new GeneralTransform3D(val);
+            return new GeneralTransform3D(retObjectInverse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInverse != null ? retObjectInverse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInverse != null ? retObjectInverse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

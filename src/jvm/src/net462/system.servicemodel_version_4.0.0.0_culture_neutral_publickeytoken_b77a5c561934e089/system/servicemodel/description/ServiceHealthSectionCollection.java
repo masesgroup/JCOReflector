@@ -186,10 +186,9 @@ public class ServiceHealthSectionCollection extends system.collections.objectmod
         java.lang.Object retObjectCreateSection = null;
         try {
             retObjectCreateSection = classInstance.Invoke("CreateSection", title);
-            JCObject objCreateSection = (JCObject)retObjectCreateSection;
-            return new ServiceHealthSection(objCreateSection);
+            return new ServiceHealthSection(retObjectCreateSection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSection != null ? retObjectCreateSection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSection != null ? retObjectCreateSection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -212,10 +211,9 @@ public class ServiceHealthSectionCollection extends system.collections.objectmod
         java.lang.Object retObjectCreateSection = null;
         try {
             retObjectCreateSection = classInstance.Invoke("CreateSection", title, backgroundColor);
-            JCObject objCreateSection = (JCObject)retObjectCreateSection;
-            return new ServiceHealthSection(objCreateSection);
+            return new ServiceHealthSection(retObjectCreateSection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSection != null ? retObjectCreateSection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSection != null ? retObjectCreateSection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -239,10 +237,9 @@ public class ServiceHealthSectionCollection extends system.collections.objectmod
         java.lang.Object retObjectCreateSection = null;
         try {
             retObjectCreateSection = classInstance.Invoke("CreateSection", title, backgroundColor, foregroundColor);
-            JCObject objCreateSection = (JCObject)retObjectCreateSection;
-            return new ServiceHealthSection(objCreateSection);
+            return new ServiceHealthSection(retObjectCreateSection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSection != null ? retObjectCreateSection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSection != null ? retObjectCreateSection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

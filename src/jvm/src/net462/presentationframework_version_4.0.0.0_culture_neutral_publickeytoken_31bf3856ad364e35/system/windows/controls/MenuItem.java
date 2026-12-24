@@ -661,10 +661,9 @@ public class MenuItem extends system.windows.controls.HeaderedItemsControl  {
         java.lang.Object retObjectCommandParameter = null;
         try {
             retObjectCommandParameter = classInstance.Get("CommandParameter");
-            JCObject val = (JCObject)retObjectCommandParameter;
-            return new NetObject(val);
+            return new NetObject(retObjectCommandParameter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCommandParameter != null ? retObjectCommandParameter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCommandParameter != null ? retObjectCommandParameter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -716,10 +715,9 @@ public class MenuItem extends system.windows.controls.HeaderedItemsControl  {
         java.lang.Object retObjectIcon = null;
         try {
             retObjectIcon = classInstance.Get("Icon");
-            JCObject val = (JCObject)retObjectIcon;
-            return new NetObject(val);
+            return new NetObject(retObjectIcon);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIcon != null ? retObjectIcon.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIcon != null ? retObjectIcon.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -825,10 +823,9 @@ public class MenuItem extends system.windows.controls.HeaderedItemsControl  {
         java.lang.Object retObjectItemContainerTemplateSelector = null;
         try {
             retObjectItemContainerTemplateSelector = classInstance.Get("ItemContainerTemplateSelector");
-            JCObject val = (JCObject)retObjectItemContainerTemplateSelector;
-            return new ItemContainerTemplateSelector(val);
+            return new ItemContainerTemplateSelector(retObjectItemContainerTemplateSelector);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItemContainerTemplateSelector != null ? retObjectItemContainerTemplateSelector.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItemContainerTemplateSelector != null ? retObjectItemContainerTemplateSelector.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -880,10 +877,9 @@ public class MenuItem extends system.windows.controls.HeaderedItemsControl  {
         java.lang.Object retObjectRole = null;
         try {
             retObjectRole = classInstance.Get("Role");
-            JCObject val = (JCObject)retObjectRole;
-            return new MenuItemRole(val);
+            return new MenuItemRole(retObjectRole);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRole != null ? retObjectRole.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRole != null ? retObjectRole.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -910,10 +906,9 @@ public class MenuItem extends system.windows.controls.HeaderedItemsControl  {
         java.lang.Object retObjectCommandTarget = null;
         try {
             retObjectCommandTarget = classInstance.Get("CommandTarget");
-            JCObject val = (JCObject)retObjectCommandTarget;
-            return new IInputElementImplementation(val);
+            return new IInputElementImplementation(retObjectCommandTarget);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCommandTarget != null ? retObjectCommandTarget.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCommandTarget != null ? retObjectCommandTarget.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -965,10 +960,9 @@ public class MenuItem extends system.windows.controls.HeaderedItemsControl  {
         java.lang.Object retObjectCommand = null;
         try {
             retObjectCommand = classInstance.Get("Command");
-            JCObject val = (JCObject)retObjectCommand;
-            return new ICommandImplementation(val);
+            return new ICommandImplementation(retObjectCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCommand != null ? retObjectCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCommand != null ? retObjectCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1012,10 +1006,9 @@ public class MenuItem extends system.windows.controls.HeaderedItemsControl  {
         java.lang.Object retObjectSeparatorStyleKey = null;
         try {
             retObjectSeparatorStyleKey = classType.Get("SeparatorStyleKey");
-            JCObject val = (JCObject)retObjectSeparatorStyleKey;
-            return new ResourceKey(val);
+            return new ResourceKey(retObjectSeparatorStyleKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSeparatorStyleKey != null ? retObjectSeparatorStyleKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSeparatorStyleKey != null ? retObjectSeparatorStyleKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1035,10 +1028,9 @@ public class MenuItem extends system.windows.controls.HeaderedItemsControl  {
         java.lang.Object retObjectSubmenuHeaderTemplateKey = null;
         try {
             retObjectSubmenuHeaderTemplateKey = classType.Get("SubmenuHeaderTemplateKey");
-            JCObject val = (JCObject)retObjectSubmenuHeaderTemplateKey;
-            return new ResourceKey(val);
+            return new ResourceKey(retObjectSubmenuHeaderTemplateKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubmenuHeaderTemplateKey != null ? retObjectSubmenuHeaderTemplateKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubmenuHeaderTemplateKey != null ? retObjectSubmenuHeaderTemplateKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1058,10 +1050,9 @@ public class MenuItem extends system.windows.controls.HeaderedItemsControl  {
         java.lang.Object retObjectSubmenuItemTemplateKey = null;
         try {
             retObjectSubmenuItemTemplateKey = classType.Get("SubmenuItemTemplateKey");
-            JCObject val = (JCObject)retObjectSubmenuItemTemplateKey;
-            return new ResourceKey(val);
+            return new ResourceKey(retObjectSubmenuItemTemplateKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubmenuItemTemplateKey != null ? retObjectSubmenuItemTemplateKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubmenuItemTemplateKey != null ? retObjectSubmenuItemTemplateKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1081,10 +1072,9 @@ public class MenuItem extends system.windows.controls.HeaderedItemsControl  {
         java.lang.Object retObjectTopLevelHeaderTemplateKey = null;
         try {
             retObjectTopLevelHeaderTemplateKey = classType.Get("TopLevelHeaderTemplateKey");
-            JCObject val = (JCObject)retObjectTopLevelHeaderTemplateKey;
-            return new ResourceKey(val);
+            return new ResourceKey(retObjectTopLevelHeaderTemplateKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTopLevelHeaderTemplateKey != null ? retObjectTopLevelHeaderTemplateKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTopLevelHeaderTemplateKey != null ? retObjectTopLevelHeaderTemplateKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1104,10 +1094,9 @@ public class MenuItem extends system.windows.controls.HeaderedItemsControl  {
         java.lang.Object retObjectTopLevelItemTemplateKey = null;
         try {
             retObjectTopLevelItemTemplateKey = classType.Get("TopLevelItemTemplateKey");
-            JCObject val = (JCObject)retObjectTopLevelItemTemplateKey;
-            return new ResourceKey(val);
+            return new ResourceKey(retObjectTopLevelItemTemplateKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTopLevelItemTemplateKey != null ? retObjectTopLevelItemTemplateKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTopLevelItemTemplateKey != null ? retObjectTopLevelItemTemplateKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

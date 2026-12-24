@@ -162,10 +162,9 @@ public class IBindableTemplateImplementation extends NetObject implements IBinda
         java.lang.Object retObjectExtractValues = null;
         try {
             retObjectExtractValues = classInstance.Invoke("ExtractValues", container == null ? null : container.getJCOInstance());
-            JCObject objExtractValues = (JCObject)retObjectExtractValues;
-            return new IOrderedDictionaryImplementation(objExtractValues);
+            return new IOrderedDictionaryImplementation(retObjectExtractValues);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtractValues != null ? retObjectExtractValues.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtractValues != null ? retObjectExtractValues.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

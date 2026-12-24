@@ -207,10 +207,9 @@ public class SqlTrackingQueryOptions extends NetObject  {
         java.lang.Object retObjectTrackingDataItems = null;
         try {
             retObjectTrackingDataItems = classInstance.Get("TrackingDataItems");
-            JCObject val = (JCObject)retObjectTrackingDataItems;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectTrackingDataItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrackingDataItems != null ? retObjectTrackingDataItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrackingDataItems != null ? retObjectTrackingDataItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -229,10 +228,9 @@ public class SqlTrackingQueryOptions extends NetObject  {
         java.lang.Object retObjectStatusMaxDateTime = null;
         try {
             retObjectStatusMaxDateTime = classInstance.Get("StatusMaxDateTime");
-            JCObject val = (JCObject)retObjectStatusMaxDateTime;
-            return new DateTime(val);
+            return new DateTime(retObjectStatusMaxDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStatusMaxDateTime != null ? retObjectStatusMaxDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStatusMaxDateTime != null ? retObjectStatusMaxDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -268,10 +266,9 @@ public class SqlTrackingQueryOptions extends NetObject  {
         java.lang.Object retObjectStatusMinDateTime = null;
         try {
             retObjectStatusMinDateTime = classInstance.Get("StatusMinDateTime");
-            JCObject val = (JCObject)retObjectStatusMinDateTime;
-            return new DateTime(val);
+            return new DateTime(retObjectStatusMinDateTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStatusMinDateTime != null ? retObjectStatusMinDateTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStatusMinDateTime != null ? retObjectStatusMinDateTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -307,10 +304,9 @@ public class SqlTrackingQueryOptions extends NetObject  {
         java.lang.Object retObjectWorkflowStatus = null;
         try {
             retObjectWorkflowStatus = classInstance.Get("WorkflowStatus");
-            JCObject val = (JCObject)retObjectWorkflowStatus;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectWorkflowStatus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWorkflowStatus != null ? retObjectWorkflowStatus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWorkflowStatus != null ? retObjectWorkflowStatus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -346,10 +342,9 @@ public class SqlTrackingQueryOptions extends NetObject  {
         java.lang.Object retObjectWorkflowType = null;
         try {
             retObjectWorkflowType = classInstance.Get("WorkflowType");
-            JCObject val = (JCObject)retObjectWorkflowType;
-            return new NetType(val);
+            return new NetType(retObjectWorkflowType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWorkflowType != null ? retObjectWorkflowType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWorkflowType != null ? retObjectWorkflowType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

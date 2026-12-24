@@ -230,10 +230,9 @@ public class DataGridViewImageCell extends system.windows.forms.DataGridViewCell
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -373,10 +372,9 @@ public class DataGridViewImageCell extends system.windows.forms.DataGridViewCell
         java.lang.Object retObjectImageLayout = null;
         try {
             retObjectImageLayout = classInstance.Get("ImageLayout");
-            JCObject val = (JCObject)retObjectImageLayout;
-            return new DataGridViewImageCellLayout(val);
+            return new DataGridViewImageCellLayout(retObjectImageLayout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImageLayout != null ? retObjectImageLayout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImageLayout != null ? retObjectImageLayout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -307,10 +307,9 @@ public class ModelItemCollection extends system.activities.presentation.model.Mo
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", value == null ? null : value.getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new ModelItem(objAdd);
+            return new ModelItem(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -331,10 +330,9 @@ public class ModelItemCollection extends system.activities.presentation.model.Mo
         java.lang.Object retObjectInsert = null;
         try {
             retObjectInsert = classInstance.Invoke("Insert", index, value == null ? null : value.getJCOInstance());
-            JCObject objInsert = (JCObject)retObjectInsert;
-            return new ModelItem(objInsert);
+            return new ModelItem(retObjectInsert);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInsert != null ? retObjectInsert.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInsert != null ? retObjectInsert.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -194,10 +194,9 @@ public class CustomPopupPlacement extends system.ValueType  {
         java.lang.Object retObjectPrimaryAxis = null;
         try {
             retObjectPrimaryAxis = classInstance.Get("PrimaryAxis");
-            JCObject val = (JCObject)retObjectPrimaryAxis;
-            return new PopupPrimaryAxis(val);
+            return new PopupPrimaryAxis(retObjectPrimaryAxis);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrimaryAxis != null ? retObjectPrimaryAxis.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrimaryAxis != null ? retObjectPrimaryAxis.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -233,10 +232,9 @@ public class CustomPopupPlacement extends system.ValueType  {
         java.lang.Object retObjectPoint = null;
         try {
             retObjectPoint = classInstance.Get("Point");
-            JCObject val = (JCObject)retObjectPoint;
-            return new Point(val);
+            return new Point(retObjectPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPoint != null ? retObjectPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPoint != null ? retObjectPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

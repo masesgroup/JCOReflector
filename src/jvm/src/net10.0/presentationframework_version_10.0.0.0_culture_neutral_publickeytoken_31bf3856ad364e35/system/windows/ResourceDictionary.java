@@ -234,10 +234,9 @@ public class ResourceDictionary extends NetObjectEnumerable  {
         java.lang.Object retObjectFindName = null;
         try {
             retObjectFindName = classInstance.Invoke("FindName", name);
-            JCObject objFindName = (JCObject)retObjectFindName;
-            return new NetObject(objFindName);
+            return new NetObject(retObjectFindName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindName != null ? retObjectFindName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindName != null ? retObjectFindName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -648,10 +647,9 @@ public class ResourceDictionary extends NetObjectEnumerable  {
         java.lang.Object retObjectKeys = null;
         try {
             retObjectKeys = classInstance.Get("Keys");
-            JCObject val = (JCObject)retObjectKeys;
-            return new ICollectionImplementation(val);
+            return new ICollectionImplementation(retObjectKeys);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeys != null ? retObjectKeys.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeys != null ? retObjectKeys.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -670,10 +668,9 @@ public class ResourceDictionary extends NetObjectEnumerable  {
         java.lang.Object retObjectValues = null;
         try {
             retObjectValues = classInstance.Get("Values");
-            JCObject val = (JCObject)retObjectValues;
-            return new ICollectionImplementation(val);
+            return new ICollectionImplementation(retObjectValues);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValues != null ? retObjectValues.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValues != null ? retObjectValues.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -711,10 +708,9 @@ public class ResourceDictionary extends NetObjectEnumerable  {
         java.lang.Object retObjectMergedDictionaries = null;
         try {
             retObjectMergedDictionaries = classInstance.Get("MergedDictionaries");
-            JCObject val = (JCObject)retObjectMergedDictionaries;
-            return new Collection_1(val);
+            return new Collection_1(retObjectMergedDictionaries);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMergedDictionaries != null ? retObjectMergedDictionaries.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMergedDictionaries != null ? retObjectMergedDictionaries.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -733,10 +729,9 @@ public class ResourceDictionary extends NetObjectEnumerable  {
         java.lang.Object retObjectSource = null;
         try {
             retObjectSource = classInstance.Get("Source");
-            JCObject val = (JCObject)retObjectSource;
-            return new Uri(val);
+            return new Uri(retObjectSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSource != null ? retObjectSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSource != null ? retObjectSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -796,10 +791,9 @@ public class ResourceDictionary extends NetObjectEnumerable  {
         java.lang.Object retObjectDeferrableContent = null;
         try {
             retObjectDeferrableContent = classInstance.Get("DeferrableContent");
-            JCObject val = (JCObject)retObjectDeferrableContent;
-            return new DeferrableContent(val);
+            return new DeferrableContent(retObjectDeferrableContent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeferrableContent != null ? retObjectDeferrableContent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeferrableContent != null ? retObjectDeferrableContent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -314,10 +314,9 @@ public class WizardStepBase extends system.web.ui.webcontrols.View  {
         java.lang.Object retObjectWizard = null;
         try {
             retObjectWizard = classInstance.Get("Wizard");
-            JCObject val = (JCObject)retObjectWizard;
-            return new Wizard(val);
+            return new Wizard(retObjectWizard);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWizard != null ? retObjectWizard.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWizard != null ? retObjectWizard.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -345,10 +344,9 @@ public class WizardStepBase extends system.web.ui.webcontrols.View  {
         java.lang.Object retObjectStepType = null;
         try {
             retObjectStepType = classInstance.Get("StepType");
-            JCObject val = (JCObject)retObjectStepType;
-            return new WizardStepType(val);
+            return new WizardStepType(retObjectStepType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStepType != null ? retObjectStepType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStepType != null ? retObjectStepType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -175,10 +175,9 @@ public class InkCanvasSelectionEditingEventArgs extends system.componentmodel.Ca
         java.lang.Object retObjectNewRectangle = null;
         try {
             retObjectNewRectangle = classInstance.Get("NewRectangle");
-            JCObject val = (JCObject)retObjectNewRectangle;
-            return new Rect(val);
+            return new Rect(retObjectNewRectangle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewRectangle != null ? retObjectNewRectangle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewRectangle != null ? retObjectNewRectangle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -214,10 +213,9 @@ public class InkCanvasSelectionEditingEventArgs extends system.componentmodel.Ca
         java.lang.Object retObjectOldRectangle = null;
         try {
             retObjectOldRectangle = classInstance.Get("OldRectangle");
-            JCObject val = (JCObject)retObjectOldRectangle;
-            return new Rect(val);
+            return new Rect(retObjectOldRectangle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOldRectangle != null ? retObjectOldRectangle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOldRectangle != null ? retObjectOldRectangle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -160,10 +160,9 @@ public class IRawElementProviderSimpleImplementation extends NetObject implement
         java.lang.Object retObjectGetPatternProvider = null;
         try {
             retObjectGetPatternProvider = classInstance.Invoke("GetPatternProvider", patternId);
-            JCObject objGetPatternProvider = (JCObject)retObjectGetPatternProvider;
-            return new NetObject(objGetPatternProvider);
+            return new NetObject(retObjectGetPatternProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPatternProvider != null ? retObjectGetPatternProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPatternProvider != null ? retObjectGetPatternProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -183,10 +182,9 @@ public class IRawElementProviderSimpleImplementation extends NetObject implement
         java.lang.Object retObjectGetPropertyValue = null;
         try {
             retObjectGetPropertyValue = classInstance.Invoke("GetPropertyValue", propertyId);
-            JCObject objGetPropertyValue = (JCObject)retObjectGetPropertyValue;
-            return new NetObject(objGetPropertyValue);
+            return new NetObject(retObjectGetPropertyValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPropertyValue != null ? retObjectGetPropertyValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPropertyValue != null ? retObjectGetPropertyValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -209,10 +207,9 @@ public class IRawElementProviderSimpleImplementation extends NetObject implement
         java.lang.Object retObjectHostRawElementProvider = null;
         try {
             retObjectHostRawElementProvider = classInstance.Get("HostRawElementProvider");
-            JCObject val = (JCObject)retObjectHostRawElementProvider;
-            return new IRawElementProviderSimpleImplementation(val);
+            return new IRawElementProviderSimpleImplementation(retObjectHostRawElementProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHostRawElementProvider != null ? retObjectHostRawElementProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHostRawElementProvider != null ? retObjectHostRawElementProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -231,10 +228,9 @@ public class IRawElementProviderSimpleImplementation extends NetObject implement
         java.lang.Object retObjectProviderOptions = null;
         try {
             retObjectProviderOptions = classInstance.Get("ProviderOptions");
-            JCObject val = (JCObject)retObjectProviderOptions;
-            return new ProviderOptions(val);
+            return new ProviderOptions(retObjectProviderOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProviderOptions != null ? retObjectProviderOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProviderOptions != null ? retObjectProviderOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

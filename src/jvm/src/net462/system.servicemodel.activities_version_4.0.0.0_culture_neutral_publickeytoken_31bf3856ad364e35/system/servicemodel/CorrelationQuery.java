@@ -188,10 +188,9 @@ public class CorrelationQuery extends NetObject  {
         java.lang.Object retObjectSelectAdditional = null;
         try {
             retObjectSelectAdditional = classInstance.Get("SelectAdditional");
-            JCObject val = (JCObject)retObjectSelectAdditional;
-            return new Collection_1(val);
+            return new Collection_1(retObjectSelectAdditional);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectAdditional != null ? retObjectSelectAdditional.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectAdditional != null ? retObjectSelectAdditional.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -210,10 +209,9 @@ public class CorrelationQuery extends NetObject  {
         java.lang.Object retObjectWhere = null;
         try {
             retObjectWhere = classInstance.Get("Where");
-            JCObject val = (JCObject)retObjectWhere;
-            return new MessageFilter(val);
+            return new MessageFilter(retObjectWhere);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWhere != null ? retObjectWhere.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWhere != null ? retObjectWhere.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -249,10 +247,9 @@ public class CorrelationQuery extends NetObject  {
         java.lang.Object retObjectSelect = null;
         try {
             retObjectSelect = classInstance.Get("Select");
-            JCObject val = (JCObject)retObjectSelect;
-            return new MessageQuerySet(val);
+            return new MessageQuerySet(retObjectSelect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelect != null ? retObjectSelect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelect != null ? retObjectSelect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

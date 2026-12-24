@@ -580,10 +580,9 @@ public class SoapException extends system.SystemException {
         java.lang.Object retObjectSubCode = null;
         try {
             retObjectSubCode = classInstance.Get("SubCode");
-            JCObject val = (JCObject)retObjectSubCode;
-            return new SoapFaultSubCode(val);
+            return new SoapFaultSubCode(retObjectSubCode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubCode != null ? retObjectSubCode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubCode != null ? retObjectSubCode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -602,10 +601,9 @@ public class SoapException extends system.SystemException {
         java.lang.Object retObjectDetail = null;
         try {
             retObjectDetail = classInstance.Get("Detail");
-            JCObject val = (JCObject)retObjectDetail;
-            return new XmlNode(val);
+            return new XmlNode(retObjectDetail);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDetail != null ? retObjectDetail.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDetail != null ? retObjectDetail.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -624,10 +622,9 @@ public class SoapException extends system.SystemException {
         java.lang.Object retObjectCode = null;
         try {
             retObjectCode = classInstance.Get("Code");
-            JCObject val = (JCObject)retObjectCode;
-            return new XmlQualifiedName(val);
+            return new XmlQualifiedName(retObjectCode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCode != null ? retObjectCode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCode != null ? retObjectCode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

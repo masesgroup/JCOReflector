@@ -250,10 +250,9 @@ public class StandardBindingCollectionElement_2<TStandardBinding extends IJCOBri
         java.lang.Object retObjectBindings = null;
         try {
             retObjectBindings = classInstance.Get("Bindings");
-            JCObject val = (JCObject)retObjectBindings;
-            return new StandardBindingElementCollection_1(val);
+            return new StandardBindingElementCollection_1(retObjectBindings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBindings != null ? retObjectBindings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBindings != null ? retObjectBindings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

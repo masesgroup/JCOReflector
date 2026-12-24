@@ -1179,10 +1179,9 @@ public class Debug extends NetObject  {
         java.lang.Object retObjectListeners = null;
         try {
             retObjectListeners = classType.Get("Listeners");
-            JCObject val = (JCObject)retObjectListeners;
-            return new TraceListenerCollection(val);
+            return new TraceListenerCollection(retObjectListeners);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectListeners != null ? retObjectListeners.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectListeners != null ? retObjectListeners.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -234,10 +234,9 @@ public class Clock extends NetObject  {
         java.lang.Object retObjectGmtTime = null;
         try {
             retObjectGmtTime = classInstance.Get("GmtTime");
-            JCObject val = (JCObject)retObjectGmtTime;
-            return new DateTime(val);
+            return new DateTime(retObjectGmtTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGmtTime != null ? retObjectGmtTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGmtTime != null ? retObjectGmtTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -262,10 +261,9 @@ public class Clock extends NetObject  {
         java.lang.Object retObjectLocalTime = null;
         try {
             retObjectLocalTime = classInstance.Get("LocalTime");
-            JCObject val = (JCObject)retObjectLocalTime;
-            return new DateTime(val);
+            return new DateTime(retObjectLocalTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocalTime != null ? retObjectLocalTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocalTime != null ? retObjectLocalTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

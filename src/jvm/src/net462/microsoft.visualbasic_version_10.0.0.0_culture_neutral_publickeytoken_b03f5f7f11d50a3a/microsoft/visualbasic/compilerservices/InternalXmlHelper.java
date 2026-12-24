@@ -186,10 +186,9 @@ public class InternalXmlHelper extends NetObject  {
         java.lang.Object retObjectRemoveNamespaceAttributes = null;
         try {
             retObjectRemoveNamespaceAttributes = classType.Invoke("RemoveNamespaceAttributes", inScopePrefixes, toObjectFromArray(inScopeNs), attributes == null ? null : attributes.getJCOInstance(), obj == null ? null : obj.getJCOInstance());
-            JCObject objRemoveNamespaceAttributes = (JCObject)retObjectRemoveNamespaceAttributes;
-            return new IEnumerableImplementation(objRemoveNamespaceAttributes);
+            return new IEnumerableImplementation(retObjectRemoveNamespaceAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveNamespaceAttributes != null ? retObjectRemoveNamespaceAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveNamespaceAttributes != null ? retObjectRemoveNamespaceAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -220,10 +219,9 @@ public class InternalXmlHelper extends NetObject  {
         java.lang.Object retObjectRemoveNamespaceAttributes = null;
         try {
             retObjectRemoveNamespaceAttributes = classType.Invoke("RemoveNamespaceAttributes", dupParam0.getJCRefOut(), toObjectFromArray(dupParam1), dupParam2 == null ? null : dupParam2.getJCOInstance(), dupParam3 == null ? null : dupParam3.getJCOInstance());
-            JCObject objRemoveNamespaceAttributes = (JCObject)retObjectRemoveNamespaceAttributes;
-            return new IEnumerableImplementation(objRemoveNamespaceAttributes);
+            return new IEnumerableImplementation(retObjectRemoveNamespaceAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveNamespaceAttributes != null ? retObjectRemoveNamespaceAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveNamespaceAttributes != null ? retObjectRemoveNamespaceAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -256,10 +254,9 @@ public class InternalXmlHelper extends NetObject  {
         java.lang.Object retObjectRemoveNamespaceAttributes = null;
         try {
             retObjectRemoveNamespaceAttributes = classType.Invoke("RemoveNamespaceAttributes", inScopePrefixes, toObjectFromArray(inScopeNs), attributes == null ? null : attributes.getJCOInstance(), obj == null ? null : obj.getJCOInstance());
-            JCObject objRemoveNamespaceAttributes = (JCObject)retObjectRemoveNamespaceAttributes;
-            return new NetObject(objRemoveNamespaceAttributes);
+            return new NetObject(retObjectRemoveNamespaceAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveNamespaceAttributes != null ? retObjectRemoveNamespaceAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveNamespaceAttributes != null ? retObjectRemoveNamespaceAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -292,10 +289,9 @@ public class InternalXmlHelper extends NetObject  {
         java.lang.Object retObjectRemoveNamespaceAttributes = null;
         try {
             retObjectRemoveNamespaceAttributes = classType.Invoke("RemoveNamespaceAttributes", dupParam0.getJCRefOut(), toObjectFromArray(dupParam1), dupParam2 == null ? null : dupParam2.getJCOInstance(), dupParam3 == null ? null : dupParam3.getJCOInstance());
-            JCObject objRemoveNamespaceAttributes = (JCObject)retObjectRemoveNamespaceAttributes;
-            return new NetObject(objRemoveNamespaceAttributes);
+            return new NetObject(retObjectRemoveNamespaceAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveNamespaceAttributes != null ? retObjectRemoveNamespaceAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveNamespaceAttributes != null ? retObjectRemoveNamespaceAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -325,10 +321,9 @@ public class InternalXmlHelper extends NetObject  {
         java.lang.Object retObjectCreateAttribute = null;
         try {
             retObjectCreateAttribute = classType.Invoke("CreateAttribute", name == null ? null : name.getJCOInstance(), value == null ? null : value.getJCOInstance());
-            JCObject objCreateAttribute = (JCObject)retObjectCreateAttribute;
-            return new XAttribute(objCreateAttribute);
+            return new XAttribute(retObjectCreateAttribute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateAttribute != null ? retObjectCreateAttribute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateAttribute != null ? retObjectCreateAttribute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -358,10 +353,9 @@ public class InternalXmlHelper extends NetObject  {
         java.lang.Object retObjectCreateNamespaceAttribute = null;
         try {
             retObjectCreateNamespaceAttribute = classType.Invoke("CreateNamespaceAttribute", name == null ? null : name.getJCOInstance(), ns == null ? null : ns.getJCOInstance());
-            JCObject objCreateNamespaceAttribute = (JCObject)retObjectCreateNamespaceAttribute;
-            return new XAttribute(objCreateNamespaceAttribute);
+            return new XAttribute(retObjectCreateNamespaceAttribute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateNamespaceAttribute != null ? retObjectCreateNamespaceAttribute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateNamespaceAttribute != null ? retObjectCreateNamespaceAttribute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -395,10 +389,9 @@ public class InternalXmlHelper extends NetObject  {
         java.lang.Object retObjectRemoveNamespaceAttributes = null;
         try {
             retObjectRemoveNamespaceAttributes = classType.Invoke("RemoveNamespaceAttributes", inScopePrefixes, toObjectFromArray(inScopeNs), attributes == null ? null : attributes.getJCOInstance(), e == null ? null : e.getJCOInstance());
-            JCObject objRemoveNamespaceAttributes = (JCObject)retObjectRemoveNamespaceAttributes;
-            return new XElement(objRemoveNamespaceAttributes);
+            return new XElement(retObjectRemoveNamespaceAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveNamespaceAttributes != null ? retObjectRemoveNamespaceAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveNamespaceAttributes != null ? retObjectRemoveNamespaceAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -432,10 +425,9 @@ public class InternalXmlHelper extends NetObject  {
         java.lang.Object retObjectRemoveNamespaceAttributes = null;
         try {
             retObjectRemoveNamespaceAttributes = classType.Invoke("RemoveNamespaceAttributes", dupParam0.getJCRefOut(), toObjectFromArray(dupParam1), dupParam2 == null ? null : dupParam2.getJCOInstance(), dupParam3 == null ? null : dupParam3.getJCOInstance());
-            JCObject objRemoveNamespaceAttributes = (JCObject)retObjectRemoveNamespaceAttributes;
-            return new XElement(objRemoveNamespaceAttributes);
+            return new XElement(retObjectRemoveNamespaceAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveNamespaceAttributes != null ? retObjectRemoveNamespaceAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveNamespaceAttributes != null ? retObjectRemoveNamespaceAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

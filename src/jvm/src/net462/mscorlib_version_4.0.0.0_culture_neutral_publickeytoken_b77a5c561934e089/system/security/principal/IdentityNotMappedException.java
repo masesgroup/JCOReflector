@@ -224,10 +224,9 @@ public class IdentityNotMappedException extends system.SystemException {
         java.lang.Object retObjectUnmappedIdentities = null;
         try {
             retObjectUnmappedIdentities = classInstance.Get("UnmappedIdentities");
-            JCObject val = (JCObject)retObjectUnmappedIdentities;
-            return new IdentityReferenceCollection(val);
+            return new IdentityReferenceCollection(retObjectUnmappedIdentities);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnmappedIdentities != null ? retObjectUnmappedIdentities.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnmappedIdentities != null ? retObjectUnmappedIdentities.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -396,10 +396,9 @@ public class StatusBarPanel extends system.componentmodel.Component  {
         java.lang.Object retObjectIcon = null;
         try {
             retObjectIcon = classInstance.Get("Icon");
-            JCObject val = (JCObject)retObjectIcon;
-            return new Icon(val);
+            return new Icon(retObjectIcon);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIcon != null ? retObjectIcon.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIcon != null ? retObjectIcon.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -450,10 +449,9 @@ public class StatusBarPanel extends system.componentmodel.Component  {
         java.lang.Object retObjectTag = null;
         try {
             retObjectTag = classInstance.Get("Tag");
-            JCObject val = (JCObject)retObjectTag;
-            return new NetObject(val);
+            return new NetObject(retObjectTag);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTag != null ? retObjectTag.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTag != null ? retObjectTag.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -628,10 +626,9 @@ public class StatusBarPanel extends system.componentmodel.Component  {
         java.lang.Object retObjectAlignment = null;
         try {
             retObjectAlignment = classInstance.Get("Alignment");
-            JCObject val = (JCObject)retObjectAlignment;
-            return new HorizontalAlignment(val);
+            return new HorizontalAlignment(retObjectAlignment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAlignment != null ? retObjectAlignment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAlignment != null ? retObjectAlignment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -686,10 +683,9 @@ public class StatusBarPanel extends system.componentmodel.Component  {
         java.lang.Object retObjectParent = null;
         try {
             retObjectParent = classInstance.Get("Parent");
-            JCObject val = (JCObject)retObjectParent;
-            return new StatusBar(val);
+            return new StatusBar(retObjectParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -708,10 +704,9 @@ public class StatusBarPanel extends system.componentmodel.Component  {
         java.lang.Object retObjectAutoSize = null;
         try {
             retObjectAutoSize = classInstance.Get("AutoSize");
-            JCObject val = (JCObject)retObjectAutoSize;
-            return new StatusBarPanelAutoSize(val);
+            return new StatusBarPanelAutoSize(retObjectAutoSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoSize != null ? retObjectAutoSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoSize != null ? retObjectAutoSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -765,10 +760,9 @@ public class StatusBarPanel extends system.componentmodel.Component  {
         java.lang.Object retObjectBorderStyle = null;
         try {
             retObjectBorderStyle = classInstance.Get("BorderStyle");
-            JCObject val = (JCObject)retObjectBorderStyle;
-            return new StatusBarPanelBorderStyle(val);
+            return new StatusBarPanelBorderStyle(retObjectBorderStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBorderStyle != null ? retObjectBorderStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBorderStyle != null ? retObjectBorderStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -823,10 +817,9 @@ public class StatusBarPanel extends system.componentmodel.Component  {
         java.lang.Object retObjectStyle = null;
         try {
             retObjectStyle = classInstance.Get("Style");
-            JCObject val = (JCObject)retObjectStyle;
-            return new StatusBarPanelStyle(val);
+            return new StatusBarPanelStyle(retObjectStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStyle != null ? retObjectStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStyle != null ? retObjectStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

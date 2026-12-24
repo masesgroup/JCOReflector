@@ -275,10 +275,9 @@ public class WindowsIdentity extends system.security.claims.ClaimsIdentity imple
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new ClaimsIdentity(objClone);
+            return new ClaimsIdentity(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -302,10 +301,9 @@ public class WindowsIdentity extends system.security.claims.ClaimsIdentity imple
         java.lang.Object retObjectGetAnonymous = null;
         try {
             retObjectGetAnonymous = classType.Invoke("GetAnonymous");
-            JCObject objGetAnonymous = (JCObject)retObjectGetAnonymous;
-            return new WindowsIdentity(objGetAnonymous);
+            return new WindowsIdentity(retObjectGetAnonymous);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAnonymous != null ? retObjectGetAnonymous.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAnonymous != null ? retObjectGetAnonymous.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -331,10 +329,9 @@ public class WindowsIdentity extends system.security.claims.ClaimsIdentity imple
         java.lang.Object retObjectGetCurrent = null;
         try {
             retObjectGetCurrent = classType.Invoke("GetCurrent");
-            JCObject objGetCurrent = (JCObject)retObjectGetCurrent;
-            return new WindowsIdentity(objGetCurrent);
+            return new WindowsIdentity(retObjectGetCurrent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCurrent != null ? retObjectGetCurrent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCurrent != null ? retObjectGetCurrent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -361,10 +358,9 @@ public class WindowsIdentity extends system.security.claims.ClaimsIdentity imple
         java.lang.Object retObjectGetCurrent = null;
         try {
             retObjectGetCurrent = classType.Invoke("GetCurrent", ifImpersonating);
-            JCObject objGetCurrent = (JCObject)retObjectGetCurrent;
-            return new WindowsIdentity(objGetCurrent);
+            return new WindowsIdentity(retObjectGetCurrent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCurrent != null ? retObjectGetCurrent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCurrent != null ? retObjectGetCurrent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -391,10 +387,9 @@ public class WindowsIdentity extends system.security.claims.ClaimsIdentity imple
         java.lang.Object retObjectGetCurrent = null;
         try {
             retObjectGetCurrent = classType.Invoke("GetCurrent", desiredAccess == null ? null : desiredAccess.getJCOInstance());
-            JCObject objGetCurrent = (JCObject)retObjectGetCurrent;
-            return new WindowsIdentity(objGetCurrent);
+            return new WindowsIdentity(retObjectGetCurrent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCurrent != null ? retObjectGetCurrent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCurrent != null ? retObjectGetCurrent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -420,10 +415,9 @@ public class WindowsIdentity extends system.security.claims.ClaimsIdentity imple
         java.lang.Object retObjectImpersonate = null;
         try {
             retObjectImpersonate = classInstance.Invoke("Impersonate");
-            JCObject objImpersonate = (JCObject)retObjectImpersonate;
-            return new WindowsImpersonationContext(objImpersonate);
+            return new WindowsImpersonationContext(retObjectImpersonate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImpersonate != null ? retObjectImpersonate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImpersonate != null ? retObjectImpersonate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -620,10 +614,9 @@ public class WindowsIdentity extends system.security.claims.ClaimsIdentity imple
         java.lang.Object retObjectAccessToken = null;
         try {
             retObjectAccessToken = classInstance.Get("AccessToken");
-            JCObject val = (JCObject)retObjectAccessToken;
-            return new SafeAccessTokenHandle(val);
+            return new SafeAccessTokenHandle(retObjectAccessToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAccessToken != null ? retObjectAccessToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAccessToken != null ? retObjectAccessToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -652,10 +645,9 @@ public class WindowsIdentity extends system.security.claims.ClaimsIdentity imple
         java.lang.Object retObjectDeviceClaims = null;
         try {
             retObjectDeviceClaims = classInstance.Get("DeviceClaims");
-            JCObject val = (JCObject)retObjectDeviceClaims;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectDeviceClaims);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeviceClaims != null ? retObjectDeviceClaims.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeviceClaims != null ? retObjectDeviceClaims.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -684,10 +676,9 @@ public class WindowsIdentity extends system.security.claims.ClaimsIdentity imple
         java.lang.Object retObjectUserClaims = null;
         try {
             retObjectUserClaims = classInstance.Get("UserClaims");
-            JCObject val = (JCObject)retObjectUserClaims;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectUserClaims);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUserClaims != null ? retObjectUserClaims.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUserClaims != null ? retObjectUserClaims.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -713,10 +704,9 @@ public class WindowsIdentity extends system.security.claims.ClaimsIdentity imple
         java.lang.Object retObjectGroups = null;
         try {
             retObjectGroups = classInstance.Get("Groups");
-            JCObject val = (JCObject)retObjectGroups;
-            return new IdentityReferenceCollection(val);
+            return new IdentityReferenceCollection(retObjectGroups);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGroups != null ? retObjectGroups.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroups != null ? retObjectGroups.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -742,10 +732,9 @@ public class WindowsIdentity extends system.security.claims.ClaimsIdentity imple
         java.lang.Object retObjectOwner = null;
         try {
             retObjectOwner = classInstance.Get("Owner");
-            JCObject val = (JCObject)retObjectOwner;
-            return new SecurityIdentifier(val);
+            return new SecurityIdentifier(retObjectOwner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOwner != null ? retObjectOwner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOwner != null ? retObjectOwner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -771,10 +760,9 @@ public class WindowsIdentity extends system.security.claims.ClaimsIdentity imple
         java.lang.Object retObjectUser = null;
         try {
             retObjectUser = classInstance.Get("User");
-            JCObject val = (JCObject)retObjectUser;
-            return new SecurityIdentifier(val);
+            return new SecurityIdentifier(retObjectUser);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUser != null ? retObjectUser.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUser != null ? retObjectUser.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -799,10 +787,9 @@ public class WindowsIdentity extends system.security.claims.ClaimsIdentity imple
         java.lang.Object retObjectImpersonationLevel = null;
         try {
             retObjectImpersonationLevel = classInstance.Get("ImpersonationLevel");
-            JCObject val = (JCObject)retObjectImpersonationLevel;
-            return new TokenImpersonationLevel(val);
+            return new TokenImpersonationLevel(retObjectImpersonationLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImpersonationLevel != null ? retObjectImpersonationLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImpersonationLevel != null ? retObjectImpersonationLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -441,10 +441,9 @@ public class HttpCookie extends NetObject  {
         java.lang.Object retObjectValues = null;
         try {
             retObjectValues = classInstance.Get("Values");
-            JCObject val = (JCObject)retObjectValues;
-            return new NameValueCollection(val);
+            return new NameValueCollection(retObjectValues);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValues != null ? retObjectValues.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValues != null ? retObjectValues.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -463,10 +462,9 @@ public class HttpCookie extends NetObject  {
         java.lang.Object retObjectExpires = null;
         try {
             retObjectExpires = classInstance.Get("Expires");
-            JCObject val = (JCObject)retObjectExpires;
-            return new DateTime(val);
+            return new DateTime(retObjectExpires);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpires != null ? retObjectExpires.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpires != null ? retObjectExpires.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -675,10 +673,9 @@ public class HttpCookie extends NetObject  {
         java.lang.Object retObjectSameSite = null;
         try {
             retObjectSameSite = classInstance.Get("SameSite");
-            JCObject val = (JCObject)retObjectSameSite;
-            return new SameSiteMode(val);
+            return new SameSiteMode(retObjectSameSite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSameSite != null ? retObjectSameSite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSameSite != null ? retObjectSameSite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

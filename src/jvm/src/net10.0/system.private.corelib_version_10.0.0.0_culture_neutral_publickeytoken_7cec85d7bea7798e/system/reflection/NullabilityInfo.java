@@ -175,10 +175,9 @@ public class NullabilityInfo extends NetObject  {
         java.lang.Object retObjectElementType = null;
         try {
             retObjectElementType = classInstance.Get("ElementType");
-            JCObject val = (JCObject)retObjectElementType;
-            return new NullabilityInfo(val);
+            return new NullabilityInfo(retObjectElementType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectElementType != null ? retObjectElementType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectElementType != null ? retObjectElementType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -225,10 +224,9 @@ public class NullabilityInfo extends NetObject  {
         java.lang.Object retObjectReadState = null;
         try {
             retObjectReadState = classInstance.Get("ReadState");
-            JCObject val = (JCObject)retObjectReadState;
-            return new NullabilityState(val);
+            return new NullabilityState(retObjectReadState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadState != null ? retObjectReadState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadState != null ? retObjectReadState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -264,10 +262,9 @@ public class NullabilityInfo extends NetObject  {
         java.lang.Object retObjectWriteState = null;
         try {
             retObjectWriteState = classInstance.Get("WriteState");
-            JCObject val = (JCObject)retObjectWriteState;
-            return new NullabilityState(val);
+            return new NullabilityState(retObjectWriteState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWriteState != null ? retObjectWriteState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWriteState != null ? retObjectWriteState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -303,10 +300,9 @@ public class NullabilityInfo extends NetObject  {
         java.lang.Object retObjectType = null;
         try {
             retObjectType = classInstance.Get("Type");
-            JCObject val = (JCObject)retObjectType;
-            return new NetType(val);
+            return new NetType(retObjectType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectType != null ? retObjectType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectType != null ? retObjectType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

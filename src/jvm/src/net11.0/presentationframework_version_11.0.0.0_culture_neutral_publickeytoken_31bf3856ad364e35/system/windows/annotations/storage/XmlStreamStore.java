@@ -255,10 +255,9 @@ public class XmlStreamStore extends system.windows.annotations.storage.Annotatio
         java.lang.Object retObjectGetWellKnownCompatibleNamespaces = null;
         try {
             retObjectGetWellKnownCompatibleNamespaces = classType.Invoke("GetWellKnownCompatibleNamespaces", name == null ? null : name.getJCOInstance());
-            JCObject objGetWellKnownCompatibleNamespaces = (JCObject)retObjectGetWellKnownCompatibleNamespaces;
-            return new IList_1Implementation(objGetWellKnownCompatibleNamespaces);
+            return new IList_1Implementation(retObjectGetWellKnownCompatibleNamespaces);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetWellKnownCompatibleNamespaces != null ? retObjectGetWellKnownCompatibleNamespaces.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetWellKnownCompatibleNamespaces != null ? retObjectGetWellKnownCompatibleNamespaces.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -299,10 +298,9 @@ public class XmlStreamStore extends system.windows.annotations.storage.Annotatio
         java.lang.Object retObjectGetAnnotations = null;
         try {
             retObjectGetAnnotations = classInstance.Invoke("GetAnnotations");
-            JCObject objGetAnnotations = (JCObject)retObjectGetAnnotations;
-            return new IList_1Implementation(objGetAnnotations);
+            return new IList_1Implementation(retObjectGetAnnotations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAnnotations != null ? retObjectGetAnnotations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAnnotations != null ? retObjectGetAnnotations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -341,10 +339,9 @@ public class XmlStreamStore extends system.windows.annotations.storage.Annotatio
         java.lang.Object retObjectGetAnnotations = null;
         try {
             retObjectGetAnnotations = classInstance.Invoke("GetAnnotations", anchorLocator == null ? null : anchorLocator.getJCOInstance());
-            JCObject objGetAnnotations = (JCObject)retObjectGetAnnotations;
-            return new IList_1Implementation(objGetAnnotations);
+            return new IList_1Implementation(retObjectGetAnnotations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAnnotations != null ? retObjectGetAnnotations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAnnotations != null ? retObjectGetAnnotations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -385,10 +382,9 @@ public class XmlStreamStore extends system.windows.annotations.storage.Annotatio
         java.lang.Object retObjectDeleteAnnotation = null;
         try {
             retObjectDeleteAnnotation = classInstance.Invoke("DeleteAnnotation", annotationId == null ? null : annotationId.getJCOInstance());
-            JCObject objDeleteAnnotation = (JCObject)retObjectDeleteAnnotation;
-            return new Annotation(objDeleteAnnotation);
+            return new Annotation(retObjectDeleteAnnotation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeleteAnnotation != null ? retObjectDeleteAnnotation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeleteAnnotation != null ? retObjectDeleteAnnotation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -429,10 +425,9 @@ public class XmlStreamStore extends system.windows.annotations.storage.Annotatio
         java.lang.Object retObjectGetAnnotation = null;
         try {
             retObjectGetAnnotation = classInstance.Invoke("GetAnnotation", annotationId == null ? null : annotationId.getJCOInstance());
-            JCObject objGetAnnotation = (JCObject)retObjectGetAnnotation;
-            return new Annotation(objGetAnnotation);
+            return new Annotation(retObjectGetAnnotation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAnnotation != null ? retObjectGetAnnotation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAnnotation != null ? retObjectGetAnnotation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -520,10 +515,9 @@ public class XmlStreamStore extends system.windows.annotations.storage.Annotatio
         java.lang.Object retObjectIgnoredNamespaces = null;
         try {
             retObjectIgnoredNamespaces = classInstance.Get("IgnoredNamespaces");
-            JCObject val = (JCObject)retObjectIgnoredNamespaces;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectIgnoredNamespaces);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIgnoredNamespaces != null ? retObjectIgnoredNamespaces.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIgnoredNamespaces != null ? retObjectIgnoredNamespaces.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -547,10 +541,9 @@ public class XmlStreamStore extends system.windows.annotations.storage.Annotatio
         java.lang.Object retObjectWellKnownNamespaces = null;
         try {
             retObjectWellKnownNamespaces = classType.Get("WellKnownNamespaces");
-            JCObject val = (JCObject)retObjectWellKnownNamespaces;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectWellKnownNamespaces);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWellKnownNamespaces != null ? retObjectWellKnownNamespaces.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWellKnownNamespaces != null ? retObjectWellKnownNamespaces.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

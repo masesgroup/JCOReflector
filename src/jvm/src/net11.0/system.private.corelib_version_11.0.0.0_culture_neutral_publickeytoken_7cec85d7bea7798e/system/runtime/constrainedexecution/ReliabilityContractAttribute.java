@@ -194,10 +194,9 @@ public class ReliabilityContractAttribute extends system.Attribute  {
         java.lang.Object retObjectCer = null;
         try {
             retObjectCer = classInstance.Get("Cer");
-            JCObject val = (JCObject)retObjectCer;
-            return new Cer(val);
+            return new Cer(retObjectCer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCer != null ? retObjectCer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCer != null ? retObjectCer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +215,9 @@ public class ReliabilityContractAttribute extends system.Attribute  {
         java.lang.Object retObjectConsistencyGuarantee = null;
         try {
             retObjectConsistencyGuarantee = classInstance.Get("ConsistencyGuarantee");
-            JCObject val = (JCObject)retObjectConsistencyGuarantee;
-            return new Consistency(val);
+            return new Consistency(retObjectConsistencyGuarantee);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConsistencyGuarantee != null ? retObjectConsistencyGuarantee.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConsistencyGuarantee != null ? retObjectConsistencyGuarantee.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

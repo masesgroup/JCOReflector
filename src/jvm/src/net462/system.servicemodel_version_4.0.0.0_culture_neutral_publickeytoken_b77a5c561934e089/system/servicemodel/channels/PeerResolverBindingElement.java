@@ -170,10 +170,9 @@ public class PeerResolverBindingElement extends system.servicemodel.channels.Bin
         java.lang.Object retObjectCreatePeerResolver = null;
         try {
             retObjectCreatePeerResolver = classInstance.Invoke("CreatePeerResolver");
-            JCObject objCreatePeerResolver = (JCObject)retObjectCreatePeerResolver;
-            return new PeerResolver(objCreatePeerResolver);
+            return new PeerResolver(retObjectCreatePeerResolver);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreatePeerResolver != null ? retObjectCreatePeerResolver.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreatePeerResolver != null ? retObjectCreatePeerResolver.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -196,10 +195,9 @@ public class PeerResolverBindingElement extends system.servicemodel.channels.Bin
         java.lang.Object retObjectReferralPolicy = null;
         try {
             retObjectReferralPolicy = classInstance.Get("ReferralPolicy");
-            JCObject val = (JCObject)retObjectReferralPolicy;
-            return new PeerReferralPolicy(val);
+            return new PeerReferralPolicy(retObjectReferralPolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReferralPolicy != null ? retObjectReferralPolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReferralPolicy != null ? retObjectReferralPolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

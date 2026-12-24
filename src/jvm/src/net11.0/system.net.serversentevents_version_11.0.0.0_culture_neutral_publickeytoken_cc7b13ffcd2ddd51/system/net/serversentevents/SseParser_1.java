@@ -177,10 +177,9 @@ public class SseParser_1<T extends IJCOBridgeReflected> extends NetObject  {
         java.lang.Object retObjectEnumerateAsync = null;
         try {
             retObjectEnumerateAsync = classInstance.Invoke("EnumerateAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objEnumerateAsync = (JCObject)retObjectEnumerateAsync;
-            return new IAsyncEnumerable_1Implementation(objEnumerateAsync);
+            return new IAsyncEnumerable_1Implementation(retObjectEnumerateAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnumerateAsync != null ? retObjectEnumerateAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnumerateAsync != null ? retObjectEnumerateAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -199,10 +198,9 @@ public class SseParser_1<T extends IJCOBridgeReflected> extends NetObject  {
         java.lang.Object retObjectEnumerate = null;
         try {
             retObjectEnumerate = classInstance.Invoke("Enumerate");
-            JCObject objEnumerate = (JCObject)retObjectEnumerate;
-            return new IEnumerable_1Implementation(objEnumerate);
+            return new IEnumerable_1Implementation(retObjectEnumerate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnumerate != null ? retObjectEnumerate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnumerate != null ? retObjectEnumerate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -263,10 +261,9 @@ public class SseParser_1<T extends IJCOBridgeReflected> extends NetObject  {
         java.lang.Object retObjectReconnectionInterval = null;
         try {
             retObjectReconnectionInterval = classInstance.Get("ReconnectionInterval");
-            JCObject val = (JCObject)retObjectReconnectionInterval;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectReconnectionInterval);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReconnectionInterval != null ? retObjectReconnectionInterval.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReconnectionInterval != null ? retObjectReconnectionInterval.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

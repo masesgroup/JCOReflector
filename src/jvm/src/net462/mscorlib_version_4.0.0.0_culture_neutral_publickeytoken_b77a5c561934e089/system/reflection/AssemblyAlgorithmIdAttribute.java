@@ -210,10 +210,9 @@ public class AssemblyAlgorithmIdAttribute extends system.Attribute  {
         java.lang.Object retObjectAlgorithmId = null;
         try {
             retObjectAlgorithmId = classInstance.Get("AlgorithmId");
-            JCObject val = (JCObject)retObjectAlgorithmId;
-            return new UInt32(val);
+            return new UInt32(retObjectAlgorithmId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAlgorithmId != null ? retObjectAlgorithmId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAlgorithmId != null ? retObjectAlgorithmId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -525,10 +525,9 @@ public class DataGridLength extends system.ValueType  {
         java.lang.Object retObjectAuto = null;
         try {
             retObjectAuto = classType.Get("Auto");
-            JCObject val = (JCObject)retObjectAuto;
-            return new DataGridLength(val);
+            return new DataGridLength(retObjectAuto);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuto != null ? retObjectAuto.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuto != null ? retObjectAuto.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -547,10 +546,9 @@ public class DataGridLength extends system.ValueType  {
         java.lang.Object retObjectSizeToCells = null;
         try {
             retObjectSizeToCells = classType.Get("SizeToCells");
-            JCObject val = (JCObject)retObjectSizeToCells;
-            return new DataGridLength(val);
+            return new DataGridLength(retObjectSizeToCells);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSizeToCells != null ? retObjectSizeToCells.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSizeToCells != null ? retObjectSizeToCells.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -569,10 +567,9 @@ public class DataGridLength extends system.ValueType  {
         java.lang.Object retObjectSizeToHeader = null;
         try {
             retObjectSizeToHeader = classType.Get("SizeToHeader");
-            JCObject val = (JCObject)retObjectSizeToHeader;
-            return new DataGridLength(val);
+            return new DataGridLength(retObjectSizeToHeader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSizeToHeader != null ? retObjectSizeToHeader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSizeToHeader != null ? retObjectSizeToHeader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -591,10 +588,9 @@ public class DataGridLength extends system.ValueType  {
         java.lang.Object retObjectUnitType = null;
         try {
             retObjectUnitType = classInstance.Get("UnitType");
-            JCObject val = (JCObject)retObjectUnitType;
-            return new DataGridLengthUnitType(val);
+            return new DataGridLengthUnitType(retObjectUnitType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnitType != null ? retObjectUnitType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnitType != null ? retObjectUnitType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

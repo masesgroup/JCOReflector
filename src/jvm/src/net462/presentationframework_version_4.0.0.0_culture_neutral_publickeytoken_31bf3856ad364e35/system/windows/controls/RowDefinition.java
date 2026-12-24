@@ -464,10 +464,9 @@ public class RowDefinition extends system.windows.controls.DefinitionBase  {
         java.lang.Object retObjectHeight = null;
         try {
             retObjectHeight = classInstance.Get("Height");
-            JCObject val = (JCObject)retObjectHeight;
-            return new GridLength(val);
+            return new GridLength(retObjectHeight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeight != null ? retObjectHeight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeight != null ? retObjectHeight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

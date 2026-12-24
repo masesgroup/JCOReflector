@@ -188,10 +188,9 @@ public class JsonSchemaExporter extends NetObject  {
         java.lang.Object retObjectGetJsonSchemaAsNode = null;
         try {
             retObjectGetJsonSchemaAsNode = classType.Invoke("GetJsonSchemaAsNode", options == null ? null : options.getJCOInstance(), type == null ? null : type.getJCOInstance(), exporterOptions == null ? null : exporterOptions.getJCOInstance());
-            JCObject objGetJsonSchemaAsNode = (JCObject)retObjectGetJsonSchemaAsNode;
-            return new JsonNode(objGetJsonSchemaAsNode);
+            return new JsonNode(retObjectGetJsonSchemaAsNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetJsonSchemaAsNode != null ? retObjectGetJsonSchemaAsNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetJsonSchemaAsNode != null ? retObjectGetJsonSchemaAsNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -226,10 +225,9 @@ public class JsonSchemaExporter extends NetObject  {
         java.lang.Object retObjectGetJsonSchemaAsNode = null;
         try {
             retObjectGetJsonSchemaAsNode = classType.Invoke("GetJsonSchemaAsNode", typeInfo == null ? null : typeInfo.getJCOInstance(), exporterOptions == null ? null : exporterOptions.getJCOInstance());
-            JCObject objGetJsonSchemaAsNode = (JCObject)retObjectGetJsonSchemaAsNode;
-            return new JsonNode(objGetJsonSchemaAsNode);
+            return new JsonNode(retObjectGetJsonSchemaAsNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetJsonSchemaAsNode != null ? retObjectGetJsonSchemaAsNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetJsonSchemaAsNode != null ? retObjectGetJsonSchemaAsNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

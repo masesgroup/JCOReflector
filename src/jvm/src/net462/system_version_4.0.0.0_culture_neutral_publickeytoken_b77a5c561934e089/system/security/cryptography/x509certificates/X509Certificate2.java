@@ -559,10 +559,9 @@ public class X509Certificate2 extends system.security.cryptography.x509certifica
         java.lang.Object retObjectGetCertContentType = null;
         try {
             retObjectGetCertContentType = classType.Invoke("GetCertContentType", (java.lang.Object)rawData);
-            JCObject objGetCertContentType = (JCObject)retObjectGetCertContentType;
-            return new X509ContentType(objGetCertContentType);
+            return new X509ContentType(retObjectGetCertContentType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCertContentType != null ? retObjectGetCertContentType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCertContentType != null ? retObjectGetCertContentType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -602,10 +601,9 @@ public class X509Certificate2 extends system.security.cryptography.x509certifica
         java.lang.Object retObjectGetCertContentType = null;
         try {
             retObjectGetCertContentType = classType.Invoke("GetCertContentType", (java.lang.Object)dupParam0.getJCRefOut());
-            JCObject objGetCertContentType = (JCObject)retObjectGetCertContentType;
-            return new X509ContentType(objGetCertContentType);
+            return new X509ContentType(retObjectGetCertContentType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCertContentType != null ? retObjectGetCertContentType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCertContentType != null ? retObjectGetCertContentType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -639,10 +637,9 @@ public class X509Certificate2 extends system.security.cryptography.x509certifica
         java.lang.Object retObjectGetCertContentType = null;
         try {
             retObjectGetCertContentType = classType.Invoke("GetCertContentType", fileName);
-            JCObject objGetCertContentType = (JCObject)retObjectGetCertContentType;
-            return new X509ContentType(objGetCertContentType);
+            return new X509ContentType(retObjectGetCertContentType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCertContentType != null ? retObjectGetCertContentType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCertContentType != null ? retObjectGetCertContentType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1226,10 +1223,9 @@ public class X509Certificate2 extends system.security.cryptography.x509certifica
         java.lang.Object retObjectNotAfter = null;
         try {
             retObjectNotAfter = classInstance.Get("NotAfter");
-            JCObject val = (JCObject)retObjectNotAfter;
-            return new DateTime(val);
+            return new DateTime(retObjectNotAfter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNotAfter != null ? retObjectNotAfter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNotAfter != null ? retObjectNotAfter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1262,10 +1258,9 @@ public class X509Certificate2 extends system.security.cryptography.x509certifica
         java.lang.Object retObjectNotBefore = null;
         try {
             retObjectNotBefore = classInstance.Get("NotBefore");
-            JCObject val = (JCObject)retObjectNotBefore;
-            return new DateTime(val);
+            return new DateTime(retObjectNotBefore);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNotBefore != null ? retObjectNotBefore.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNotBefore != null ? retObjectNotBefore.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1300,10 +1295,9 @@ public class X509Certificate2 extends system.security.cryptography.x509certifica
         java.lang.Object retObjectPrivateKey = null;
         try {
             retObjectPrivateKey = classInstance.Get("PrivateKey");
-            JCObject val = (JCObject)retObjectPrivateKey;
-            return new AsymmetricAlgorithm(val);
+            return new AsymmetricAlgorithm(retObjectPrivateKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrivateKey != null ? retObjectPrivateKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrivateKey != null ? retObjectPrivateKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1371,10 +1365,9 @@ public class X509Certificate2 extends system.security.cryptography.x509certifica
         java.lang.Object retObjectSignatureAlgorithm = null;
         try {
             retObjectSignatureAlgorithm = classInstance.Get("SignatureAlgorithm");
-            JCObject val = (JCObject)retObjectSignatureAlgorithm;
-            return new Oid(val);
+            return new Oid(retObjectSignatureAlgorithm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSignatureAlgorithm != null ? retObjectSignatureAlgorithm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSignatureAlgorithm != null ? retObjectSignatureAlgorithm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1407,10 +1400,9 @@ public class X509Certificate2 extends system.security.cryptography.x509certifica
         java.lang.Object retObjectPublicKey = null;
         try {
             retObjectPublicKey = classInstance.Get("PublicKey");
-            JCObject val = (JCObject)retObjectPublicKey;
-            return new PublicKey(val);
+            return new PublicKey(retObjectPublicKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPublicKey != null ? retObjectPublicKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPublicKey != null ? retObjectPublicKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1442,10 +1434,9 @@ public class X509Certificate2 extends system.security.cryptography.x509certifica
         java.lang.Object retObjectIssuerName = null;
         try {
             retObjectIssuerName = classInstance.Get("IssuerName");
-            JCObject val = (JCObject)retObjectIssuerName;
-            return new X500DistinguishedName(val);
+            return new X500DistinguishedName(retObjectIssuerName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIssuerName != null ? retObjectIssuerName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIssuerName != null ? retObjectIssuerName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1477,10 +1468,9 @@ public class X509Certificate2 extends system.security.cryptography.x509certifica
         java.lang.Object retObjectSubjectName = null;
         try {
             retObjectSubjectName = classInstance.Get("SubjectName");
-            JCObject val = (JCObject)retObjectSubjectName;
-            return new X500DistinguishedName(val);
+            return new X500DistinguishedName(retObjectSubjectName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubjectName != null ? retObjectSubjectName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubjectName != null ? retObjectSubjectName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1517,10 +1507,9 @@ public class X509Certificate2 extends system.security.cryptography.x509certifica
         java.lang.Object retObjectExtensions = null;
         try {
             retObjectExtensions = classInstance.Get("Extensions");
-            JCObject val = (JCObject)retObjectExtensions;
-            return new X509ExtensionCollection(val);
+            return new X509ExtensionCollection(retObjectExtensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtensions != null ? retObjectExtensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtensions != null ? retObjectExtensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -307,10 +307,9 @@ public class Span extends system.windows.documents.Inline  {
         java.lang.Object retObjectInlines = null;
         try {
             retObjectInlines = classInstance.Get("Inlines");
-            JCObject val = (JCObject)retObjectInlines;
-            return new InlineCollection(val);
+            return new InlineCollection(retObjectInlines);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInlines != null ? retObjectInlines.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInlines != null ? retObjectInlines.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

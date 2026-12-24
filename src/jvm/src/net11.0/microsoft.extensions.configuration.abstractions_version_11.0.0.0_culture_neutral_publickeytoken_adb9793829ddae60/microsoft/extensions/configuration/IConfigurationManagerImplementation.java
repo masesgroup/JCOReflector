@@ -175,10 +175,9 @@ public class IConfigurationManagerImplementation extends NetObject implements IC
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", source == null ? null : source.getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new IConfigurationBuilderImplementation(objAdd);
+            return new IConfigurationBuilderImplementation(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -197,10 +196,9 @@ public class IConfigurationManagerImplementation extends NetObject implements IC
         java.lang.Object retObjectBuild = null;
         try {
             retObjectBuild = classInstance.Invoke("Build");
-            JCObject objBuild = (JCObject)retObjectBuild;
-            return new IConfigurationRootImplementation(objBuild);
+            return new IConfigurationRootImplementation(retObjectBuild);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuild != null ? retObjectBuild.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuild != null ? retObjectBuild.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -220,10 +218,9 @@ public class IConfigurationManagerImplementation extends NetObject implements IC
         java.lang.Object retObjectGetSection = null;
         try {
             retObjectGetSection = classInstance.Invoke("GetSection", key);
-            JCObject objGetSection = (JCObject)retObjectGetSection;
-            return new IConfigurationSectionImplementation(objGetSection);
+            return new IConfigurationSectionImplementation(retObjectGetSection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSection != null ? retObjectGetSection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSection != null ? retObjectGetSection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -242,10 +239,9 @@ public class IConfigurationManagerImplementation extends NetObject implements IC
         java.lang.Object retObjectGetReloadToken = null;
         try {
             retObjectGetReloadToken = classInstance.Invoke("GetReloadToken");
-            JCObject objGetReloadToken = (JCObject)retObjectGetReloadToken;
-            return new IChangeTokenImplementation(objGetReloadToken);
+            return new IChangeTokenImplementation(retObjectGetReloadToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetReloadToken != null ? retObjectGetReloadToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetReloadToken != null ? retObjectGetReloadToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -264,10 +260,9 @@ public class IConfigurationManagerImplementation extends NetObject implements IC
         java.lang.Object retObjectGetChildren = null;
         try {
             retObjectGetChildren = classInstance.Invoke("GetChildren");
-            JCObject objGetChildren = (JCObject)retObjectGetChildren;
-            return new IEnumerable_1Implementation(objGetChildren);
+            return new IEnumerable_1Implementation(retObjectGetChildren);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetChildren != null ? retObjectGetChildren.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetChildren != null ? retObjectGetChildren.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -290,10 +285,9 @@ public class IConfigurationManagerImplementation extends NetObject implements IC
         java.lang.Object retObjectProperties = null;
         try {
             retObjectProperties = classInstance.Get("Properties");
-            JCObject val = (JCObject)retObjectProperties;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProperties != null ? retObjectProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -312,10 +306,9 @@ public class IConfigurationManagerImplementation extends NetObject implements IC
         java.lang.Object retObjectSources = null;
         try {
             retObjectSources = classInstance.Get("Sources");
-            JCObject val = (JCObject)retObjectSources;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectSources);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSources != null ? retObjectSources.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSources != null ? retObjectSources.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

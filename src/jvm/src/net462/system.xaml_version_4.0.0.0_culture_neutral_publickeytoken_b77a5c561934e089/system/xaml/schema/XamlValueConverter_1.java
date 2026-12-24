@@ -297,10 +297,9 @@ public class XamlValueConverter_1<TConverterBase extends IJCOBridgeReflected> ex
         java.lang.Object retObjectConverterType = null;
         try {
             retObjectConverterType = classInstance.Get("ConverterType");
-            JCObject val = (JCObject)retObjectConverterType;
-            return new NetType(val);
+            return new NetType(retObjectConverterType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConverterType != null ? retObjectConverterType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConverterType != null ? retObjectConverterType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -336,10 +335,9 @@ public class XamlValueConverter_1<TConverterBase extends IJCOBridgeReflected> ex
         java.lang.Object retObjectTargetType = null;
         try {
             retObjectTargetType = classInstance.Get("TargetType");
-            JCObject val = (JCObject)retObjectTargetType;
-            return new XamlType(val);
+            return new XamlType(retObjectTargetType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTargetType != null ? retObjectTargetType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTargetType != null ? retObjectTargetType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

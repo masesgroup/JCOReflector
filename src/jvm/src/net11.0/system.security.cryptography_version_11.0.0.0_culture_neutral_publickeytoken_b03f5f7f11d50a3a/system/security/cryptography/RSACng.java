@@ -618,10 +618,9 @@ public class RSACng extends system.security.cryptography.RSA  {
         java.lang.Object retObjectExportParameters = null;
         try {
             retObjectExportParameters = classInstance.Invoke("ExportParameters", includePrivateParameters);
-            JCObject objExportParameters = (JCObject)retObjectExportParameters;
-            return new RSAParameters(objExportParameters);
+            return new RSAParameters(retObjectExportParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExportParameters != null ? retObjectExportParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExportParameters != null ? retObjectExportParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -685,10 +684,9 @@ public class RSACng extends system.security.cryptography.RSA  {
         java.lang.Object retObjectKey = null;
         try {
             retObjectKey = classInstance.Get("Key");
-            JCObject val = (JCObject)retObjectKey;
-            return new CngKey(val);
+            return new CngKey(retObjectKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKey != null ? retObjectKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKey != null ? retObjectKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -223,10 +223,9 @@ public class DesignerSerializationManager extends NetObject  {
         java.lang.Object retObjectCreateSession = null;
         try {
             retObjectCreateSession = classInstance.Invoke("CreateSession");
-            JCObject objCreateSession = (JCObject)retObjectCreateSession;
-            return new IDisposableImplementation(objCreateSession);
+            return new IDisposableImplementation(retObjectCreateSession);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSession != null ? retObjectCreateSession.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSession != null ? retObjectCreateSession.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -257,10 +256,9 @@ public class DesignerSerializationManager extends NetObject  {
         java.lang.Object retObjectGetSerializer = null;
         try {
             retObjectGetSerializer = classInstance.Invoke("GetSerializer", objectType == null ? null : objectType.getJCOInstance(), serializerType == null ? null : serializerType.getJCOInstance());
-            JCObject objGetSerializer = (JCObject)retObjectGetSerializer;
-            return new NetObject(objGetSerializer);
+            return new NetObject(retObjectGetSerializer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSerializer != null ? retObjectGetSerializer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSerializer != null ? retObjectGetSerializer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -283,10 +281,9 @@ public class DesignerSerializationManager extends NetObject  {
         java.lang.Object retObjectGetRuntimeType = null;
         try {
             retObjectGetRuntimeType = classInstance.Invoke("GetRuntimeType", typeName);
-            JCObject objGetRuntimeType = (JCObject)retObjectGetRuntimeType;
-            return new NetType(objGetRuntimeType);
+            return new NetType(retObjectGetRuntimeType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRuntimeType != null ? retObjectGetRuntimeType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRuntimeType != null ? retObjectGetRuntimeType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -589,10 +586,9 @@ public class DesignerSerializationManager extends NetObject  {
         java.lang.Object retObjectErrors = null;
         try {
             retObjectErrors = classInstance.Get("Errors");
-            JCObject val = (JCObject)retObjectErrors;
-            return new IListImplementation(val);
+            return new IListImplementation(retObjectErrors);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectErrors != null ? retObjectErrors.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectErrors != null ? retObjectErrors.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -611,10 +607,9 @@ public class DesignerSerializationManager extends NetObject  {
         java.lang.Object retObjectContainer = null;
         try {
             retObjectContainer = classInstance.Get("Container");
-            JCObject val = (JCObject)retObjectContainer;
-            return new IContainerImplementation(val);
+            return new IContainerImplementation(retObjectContainer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContainer != null ? retObjectContainer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContainer != null ? retObjectContainer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -660,10 +655,9 @@ public class DesignerSerializationManager extends NetObject  {
         java.lang.Object retObjectPropertyProvider = null;
         try {
             retObjectPropertyProvider = classInstance.Get("PropertyProvider");
-            JCObject val = (JCObject)retObjectPropertyProvider;
-            return new NetObject(val);
+            return new NetObject(retObjectPropertyProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPropertyProvider != null ? retObjectPropertyProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPropertyProvider != null ? retObjectPropertyProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

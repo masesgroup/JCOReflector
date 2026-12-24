@@ -247,10 +247,9 @@ public class DesignerActionService extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetComponentActions = null;
         try {
             retObjectGetComponentActions = classInstance.Invoke("GetComponentActions", component == null ? null : component.getJCOInstance(), type == null ? null : type.getJCOInstance());
-            JCObject objGetComponentActions = (JCObject)retObjectGetComponentActions;
-            return new DesignerActionListCollection(objGetComponentActions);
+            return new DesignerActionListCollection(retObjectGetComponentActions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetComponentActions != null ? retObjectGetComponentActions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetComponentActions != null ? retObjectGetComponentActions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -280,10 +279,9 @@ public class DesignerActionService extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetComponentActions = null;
         try {
             retObjectGetComponentActions = classInstance.Invoke("GetComponentActions", component == null ? null : component.getJCOInstance());
-            JCObject objGetComponentActions = (JCObject)retObjectGetComponentActions;
-            return new DesignerActionListCollection(objGetComponentActions);
+            return new DesignerActionListCollection(retObjectGetComponentActions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetComponentActions != null ? retObjectGetComponentActions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetComponentActions != null ? retObjectGetComponentActions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

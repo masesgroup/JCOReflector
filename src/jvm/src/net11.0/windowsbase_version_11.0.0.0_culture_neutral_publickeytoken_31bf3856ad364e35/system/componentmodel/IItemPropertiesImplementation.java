@@ -162,10 +162,9 @@ public class IItemPropertiesImplementation extends NetObject implements IItemPro
         java.lang.Object retObjectItemProperties = null;
         try {
             retObjectItemProperties = classInstance.Get("ItemProperties");
-            JCObject val = (JCObject)retObjectItemProperties;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectItemProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItemProperties != null ? retObjectItemProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItemProperties != null ? retObjectItemProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

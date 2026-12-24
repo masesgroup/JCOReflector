@@ -180,10 +180,9 @@ public class DashStyles extends NetObject  {
         java.lang.Object retObjectDash = null;
         try {
             retObjectDash = classType.Get("Dash");
-            JCObject val = (JCObject)retObjectDash;
-            return new DashStyle(val);
+            return new DashStyle(retObjectDash);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDash != null ? retObjectDash.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDash != null ? retObjectDash.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -212,10 +211,9 @@ public class DashStyles extends NetObject  {
         java.lang.Object retObjectDashDot = null;
         try {
             retObjectDashDot = classType.Get("DashDot");
-            JCObject val = (JCObject)retObjectDashDot;
-            return new DashStyle(val);
+            return new DashStyle(retObjectDashDot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDashDot != null ? retObjectDashDot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDashDot != null ? retObjectDashDot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -244,10 +242,9 @@ public class DashStyles extends NetObject  {
         java.lang.Object retObjectDashDotDot = null;
         try {
             retObjectDashDotDot = classType.Get("DashDotDot");
-            JCObject val = (JCObject)retObjectDashDotDot;
-            return new DashStyle(val);
+            return new DashStyle(retObjectDashDotDot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDashDotDot != null ? retObjectDashDotDot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDashDotDot != null ? retObjectDashDotDot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -274,10 +271,9 @@ public class DashStyles extends NetObject  {
         java.lang.Object retObjectDot = null;
         try {
             retObjectDot = classType.Get("Dot");
-            JCObject val = (JCObject)retObjectDot;
-            return new DashStyle(val);
+            return new DashStyle(retObjectDot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDot != null ? retObjectDot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDot != null ? retObjectDot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -304,10 +300,9 @@ public class DashStyles extends NetObject  {
         java.lang.Object retObjectSolid = null;
         try {
             retObjectSolid = classType.Get("Solid");
-            JCObject val = (JCObject)retObjectSolid;
-            return new DashStyle(val);
+            return new DashStyle(retObjectSolid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSolid != null ? retObjectSolid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSolid != null ? retObjectSolid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

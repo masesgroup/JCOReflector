@@ -278,10 +278,9 @@ public class KeyInfoX509Data extends system.security.cryptography.xml.KeyInfoCla
         java.lang.Object retObjectGetXml = null;
         try {
             retObjectGetXml = classInstance.Invoke("GetXml");
-            JCObject objGetXml = (JCObject)retObjectGetXml;
-            return new XmlElement(objGetXml);
+            return new XmlElement(retObjectGetXml);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetXml != null ? retObjectGetXml.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetXml != null ? retObjectGetXml.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -516,10 +515,9 @@ public class KeyInfoX509Data extends system.security.cryptography.xml.KeyInfoCla
         java.lang.Object retObjectCertificates = null;
         try {
             retObjectCertificates = classInstance.Get("Certificates");
-            JCObject val = (JCObject)retObjectCertificates;
-            return new NetArrayList(val);
+            return new NetArrayList(retObjectCertificates);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCertificates != null ? retObjectCertificates.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCertificates != null ? retObjectCertificates.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -538,10 +536,9 @@ public class KeyInfoX509Data extends system.security.cryptography.xml.KeyInfoCla
         java.lang.Object retObjectIssuerSerials = null;
         try {
             retObjectIssuerSerials = classInstance.Get("IssuerSerials");
-            JCObject val = (JCObject)retObjectIssuerSerials;
-            return new NetArrayList(val);
+            return new NetArrayList(retObjectIssuerSerials);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIssuerSerials != null ? retObjectIssuerSerials.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIssuerSerials != null ? retObjectIssuerSerials.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -560,10 +557,9 @@ public class KeyInfoX509Data extends system.security.cryptography.xml.KeyInfoCla
         java.lang.Object retObjectSubjectKeyIds = null;
         try {
             retObjectSubjectKeyIds = classInstance.Get("SubjectKeyIds");
-            JCObject val = (JCObject)retObjectSubjectKeyIds;
-            return new NetArrayList(val);
+            return new NetArrayList(retObjectSubjectKeyIds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubjectKeyIds != null ? retObjectSubjectKeyIds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubjectKeyIds != null ? retObjectSubjectKeyIds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -582,10 +578,9 @@ public class KeyInfoX509Data extends system.security.cryptography.xml.KeyInfoCla
         java.lang.Object retObjectSubjectNames = null;
         try {
             retObjectSubjectNames = classInstance.Get("SubjectNames");
-            JCObject val = (JCObject)retObjectSubjectNames;
-            return new NetArrayList(val);
+            return new NetArrayList(retObjectSubjectNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubjectNames != null ? retObjectSubjectNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubjectNames != null ? retObjectSubjectNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -207,10 +207,9 @@ public class StackPanel extends system.windows.controls.Panel  {
         java.lang.Object retObjectMakeVisible = null;
         try {
             retObjectMakeVisible = classInstance.Invoke("MakeVisible", visual == null ? null : visual.getJCOInstance(), rectangle == null ? null : rectangle.getJCOInstance());
-            JCObject objMakeVisible = (JCObject)retObjectMakeVisible;
-            return new Rect(objMakeVisible);
+            return new Rect(retObjectMakeVisible);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMakeVisible != null ? retObjectMakeVisible.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMakeVisible != null ? retObjectMakeVisible.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1025,10 +1024,9 @@ public class StackPanel extends system.windows.controls.Panel  {
         java.lang.Object retObjectOrientation = null;
         try {
             retObjectOrientation = classInstance.Get("Orientation");
-            JCObject val = (JCObject)retObjectOrientation;
-            return new Orientation(val);
+            return new Orientation(retObjectOrientation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOrientation != null ? retObjectOrientation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrientation != null ? retObjectOrientation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1073,10 +1071,9 @@ public class StackPanel extends system.windows.controls.Panel  {
         java.lang.Object retObjectScrollOwner = null;
         try {
             retObjectScrollOwner = classInstance.Get("ScrollOwner");
-            JCObject val = (JCObject)retObjectScrollOwner;
-            return new ScrollViewer(val);
+            return new ScrollViewer(retObjectScrollOwner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScrollOwner != null ? retObjectScrollOwner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScrollOwner != null ? retObjectScrollOwner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

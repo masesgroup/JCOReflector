@@ -63,7 +63,6 @@ import system.windows.forms.IContainerControl;
 import system.windows.forms.IContainerControlImplementation;
 import system.windows.forms.PreProcessControlState;
 import system.drawing.Region;
-import system.Single;
 import system.drawing.SizeF;
 import system.windows.forms.BoundsSpecified;
 import system.windows.forms.DragEventArgs;
@@ -623,10 +622,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectCreateGraphics = null;
         try {
             retObjectCreateGraphics = classInstance.Invoke("CreateGraphics");
-            JCObject objCreateGraphics = (JCObject)retObjectCreateGraphics;
-            return new Graphics(objCreateGraphics);
+            return new Graphics(retObjectCreateGraphics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateGraphics != null ? retObjectCreateGraphics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateGraphics != null ? retObjectCreateGraphics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -646,10 +644,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectPointToClient = null;
         try {
             retObjectPointToClient = classInstance.Invoke("PointToClient", p == null ? null : p.getJCOInstance());
-            JCObject objPointToClient = (JCObject)retObjectPointToClient;
-            return new Point(objPointToClient);
+            return new Point(retObjectPointToClient);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPointToClient != null ? retObjectPointToClient.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPointToClient != null ? retObjectPointToClient.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -669,10 +666,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectPointToScreen = null;
         try {
             retObjectPointToScreen = classInstance.Invoke("PointToScreen", p == null ? null : p.getJCOInstance());
-            JCObject objPointToScreen = (JCObject)retObjectPointToScreen;
-            return new Point(objPointToScreen);
+            return new Point(retObjectPointToScreen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPointToScreen != null ? retObjectPointToScreen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPointToScreen != null ? retObjectPointToScreen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -692,10 +688,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectRectangleToClient = null;
         try {
             retObjectRectangleToClient = classInstance.Invoke("RectangleToClient", r == null ? null : r.getJCOInstance());
-            JCObject objRectangleToClient = (JCObject)retObjectRectangleToClient;
-            return new Rectangle(objRectangleToClient);
+            return new Rectangle(retObjectRectangleToClient);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRectangleToClient != null ? retObjectRectangleToClient.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRectangleToClient != null ? retObjectRectangleToClient.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -715,10 +710,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectRectangleToScreen = null;
         try {
             retObjectRectangleToScreen = classInstance.Invoke("RectangleToScreen", r == null ? null : r.getJCOInstance());
-            JCObject objRectangleToScreen = (JCObject)retObjectRectangleToScreen;
-            return new Rectangle(objRectangleToScreen);
+            return new Rectangle(retObjectRectangleToScreen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRectangleToScreen != null ? retObjectRectangleToScreen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRectangleToScreen != null ? retObjectRectangleToScreen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -747,10 +741,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectGetPreferredSize = null;
         try {
             retObjectGetPreferredSize = classInstance.Invoke("GetPreferredSize", proposedSize == null ? null : proposedSize.getJCOInstance());
-            JCObject objGetPreferredSize = (JCObject)retObjectGetPreferredSize;
-            return new Size(objGetPreferredSize);
+            return new Size(retObjectGetPreferredSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPreferredSize != null ? retObjectGetPreferredSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPreferredSize != null ? retObjectGetPreferredSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -778,10 +771,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectLogicalToDeviceUnits = null;
         try {
             retObjectLogicalToDeviceUnits = classInstance.Invoke("LogicalToDeviceUnits", value == null ? null : value.getJCOInstance());
-            JCObject objLogicalToDeviceUnits = (JCObject)retObjectLogicalToDeviceUnits;
-            return new Size(objLogicalToDeviceUnits);
+            return new Size(retObjectLogicalToDeviceUnits);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLogicalToDeviceUnits != null ? retObjectLogicalToDeviceUnits.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLogicalToDeviceUnits != null ? retObjectLogicalToDeviceUnits.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -816,10 +808,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectBeginInvoke = null;
         try {
             retObjectBeginInvoke = classInstance.Invoke("BeginInvoke", method);
-            JCObject objBeginInvoke = (JCObject)retObjectBeginInvoke;
-            return new IAsyncResultImplementation(objBeginInvoke);
+            return new IAsyncResultImplementation(retObjectBeginInvoke);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginInvoke != null ? retObjectBeginInvoke.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginInvoke != null ? retObjectBeginInvoke.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -855,10 +846,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectEndInvoke = null;
         try {
             retObjectEndInvoke = classInstance.Invoke("EndInvoke", asyncResult == null ? null : asyncResult.getJCOInstance());
-            JCObject objEndInvoke = (JCObject)retObjectEndInvoke;
-            return new NetObject(objEndInvoke);
+            return new NetObject(retObjectEndInvoke);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndInvoke != null ? retObjectEndInvoke.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndInvoke != null ? retObjectEndInvoke.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -885,10 +875,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectInvokeAsync = null;
         try {
             retObjectInvokeAsync = classInstance.Invoke("InvokeAsync", callback, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objInvokeAsync = (JCObject)retObjectInvokeAsync;
-            return new Task(objInvokeAsync);
+            return new Task(retObjectInvokeAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvokeAsync != null ? retObjectInvokeAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvokeAsync != null ? retObjectInvokeAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -915,10 +904,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectInvokeAsync = null;
         try {
             retObjectInvokeAsync = classInstance.Invoke("InvokeAsync", callback, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objInvokeAsync = (JCObject)retObjectInvokeAsync;
-            return new Task(objInvokeAsync);
+            return new Task(retObjectInvokeAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvokeAsync != null ? retObjectInvokeAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvokeAsync != null ? retObjectInvokeAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -946,10 +934,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectInvokeAsync = null;
         try {
             retObjectInvokeAsync = classInstance.Invoke("InvokeAsync", callback, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objInvokeAsync = (JCObject)retObjectInvokeAsync;
-            return new Task_1(objInvokeAsync);
+            return new Task_1(retObjectInvokeAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvokeAsync != null ? retObjectInvokeAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvokeAsync != null ? retObjectInvokeAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -981,10 +968,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectGetChildAtPoint = null;
         try {
             retObjectGetChildAtPoint = classInstance.Invoke("GetChildAtPoint", pt == null ? null : pt.getJCOInstance(), skipValue == null ? null : skipValue.getJCOInstance());
-            JCObject objGetChildAtPoint = (JCObject)retObjectGetChildAtPoint;
-            return new Control(objGetChildAtPoint);
+            return new Control(retObjectGetChildAtPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetChildAtPoint != null ? retObjectGetChildAtPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetChildAtPoint != null ? retObjectGetChildAtPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1014,10 +1000,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectGetChildAtPoint = null;
         try {
             retObjectGetChildAtPoint = classInstance.Invoke("GetChildAtPoint", pt == null ? null : pt.getJCOInstance());
-            JCObject objGetChildAtPoint = (JCObject)retObjectGetChildAtPoint;
-            return new Control(objGetChildAtPoint);
+            return new Control(retObjectGetChildAtPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetChildAtPoint != null ? retObjectGetChildAtPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetChildAtPoint != null ? retObjectGetChildAtPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1045,10 +1030,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectGetNextControl = null;
         try {
             retObjectGetNextControl = classInstance.Invoke("GetNextControl", ctl == null ? null : ctl.getJCOInstance(), forward);
-            JCObject objGetNextControl = (JCObject)retObjectGetNextControl;
-            return new Control(objGetNextControl);
+            return new Control(retObjectGetNextControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNextControl != null ? retObjectGetNextControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNextControl != null ? retObjectGetNextControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1078,10 +1062,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectDoDragDrop = null;
         try {
             retObjectDoDragDrop = classInstance.Invoke("DoDragDrop", data == null ? null : data.getJCOInstance(), allowedEffects == null ? null : allowedEffects.getJCOInstance(), dragImage == null ? null : dragImage.getJCOInstance(), cursorOffset == null ? null : cursorOffset.getJCOInstance(), useDefaultDragImage);
-            JCObject objDoDragDrop = (JCObject)retObjectDoDragDrop;
-            return new DragDropEffects(objDoDragDrop);
+            return new DragDropEffects(retObjectDoDragDrop);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDoDragDrop != null ? retObjectDoDragDrop.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDoDragDrop != null ? retObjectDoDragDrop.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1106,10 +1089,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectDoDragDrop = null;
         try {
             retObjectDoDragDrop = classInstance.Invoke("DoDragDrop", data == null ? null : data.getJCOInstance(), allowedEffects == null ? null : allowedEffects.getJCOInstance());
-            JCObject objDoDragDrop = (JCObject)retObjectDoDragDrop;
-            return new DragDropEffects(objDoDragDrop);
+            return new DragDropEffects(retObjectDoDragDrop);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDoDragDrop != null ? retObjectDoDragDrop.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDoDragDrop != null ? retObjectDoDragDrop.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1144,10 +1126,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectDoDragDropAsJson = null;
         try {
             retObjectDoDragDropAsJson = classInstance.Invoke("DoDragDropAsJson", data == null ? null : ((IJCOBridgeReflected)data).getJCOInstance(), allowedEffects == null ? null : allowedEffects.getJCOInstance(), dragImage == null ? null : dragImage.getJCOInstance(), cursorOffset == null ? null : cursorOffset.getJCOInstance(), useDefaultDragImage);
-            JCObject objDoDragDropAsJson = (JCObject)retObjectDoDragDropAsJson;
-            return new DragDropEffects(objDoDragDropAsJson);
+            return new DragDropEffects(retObjectDoDragDropAsJson);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDoDragDropAsJson != null ? retObjectDoDragDropAsJson.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDoDragDropAsJson != null ? retObjectDoDragDropAsJson.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1177,10 +1158,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectDoDragDropAsJson = null;
         try {
             retObjectDoDragDropAsJson = classInstance.Invoke("DoDragDropAsJson", data == null ? null : ((IJCOBridgeReflected)data).getJCOInstance(), allowedEffects == null ? null : allowedEffects.getJCOInstance());
-            JCObject objDoDragDropAsJson = (JCObject)retObjectDoDragDropAsJson;
-            return new DragDropEffects(objDoDragDropAsJson);
+            return new DragDropEffects(retObjectDoDragDropAsJson);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDoDragDropAsJson != null ? retObjectDoDragDropAsJson.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDoDragDropAsJson != null ? retObjectDoDragDropAsJson.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1199,10 +1179,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectFindForm = null;
         try {
             retObjectFindForm = classInstance.Invoke("FindForm");
-            JCObject objFindForm = (JCObject)retObjectFindForm;
-            return new Form(objFindForm);
+            return new Form(retObjectFindForm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindForm != null ? retObjectFindForm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindForm != null ? retObjectFindForm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1221,10 +1200,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectGetContainerControl = null;
         try {
             retObjectGetContainerControl = classInstance.Invoke("GetContainerControl");
-            JCObject objGetContainerControl = (JCObject)retObjectGetContainerControl;
-            return new IContainerControlImplementation(objGetContainerControl);
+            return new IContainerControlImplementation(retObjectGetContainerControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetContainerControl != null ? retObjectGetContainerControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetContainerControl != null ? retObjectGetContainerControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1247,10 +1225,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectPreProcessControlMessage = null;
         try {
             retObjectPreProcessControlMessage = classInstance.Invoke("PreProcessControlMessage", msg.getJCRefOut());
-            JCObject objPreProcessControlMessage = (JCObject)retObjectPreProcessControlMessage;
-            return new PreProcessControlState(objPreProcessControlMessage);
+            return new PreProcessControlState(retObjectPreProcessControlMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreProcessControlMessage != null ? retObjectPreProcessControlMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreProcessControlMessage != null ? retObjectPreProcessControlMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1921,8 +1898,8 @@ public class Control extends system.componentmodel.Component  {
     /**
      * Invokes the .NET member Scale.
      *
-     * @param dx the argument of type {@code Single}
-     * @param dy the argument of type {@code Single}
+     * @param dx the argument of type {@code float}
+     * @param dy the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.NotSupportedException if the .NET member raises it
      * @throws system.PlatformNotSupportedException if the .NET member raises it
@@ -1937,11 +1914,11 @@ public class Control extends system.componentmodel.Component  {
      * @throws system.OutOfMemoryException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Forms.Control.Scale" target="_top">.NET documentation</a>
      */
-    public void Scale(Single dx, Single dy) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArgumentException, system.ArgumentNullException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.NullReferenceException, system.InvalidCastException, system.FormatException, system.componentmodel.Win32Exception, system.OutOfMemoryException {
+    public void Scale(float dx, float dy) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArgumentException, system.ArgumentNullException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.NullReferenceException, system.InvalidCastException, system.FormatException, system.componentmodel.Win32Exception, system.OutOfMemoryException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("Scale", dx == null ? null : dx.getJCOInstance(), dy == null ? null : dy.getJCOInstance());
+            classInstance.Invoke("Scale", dx, dy);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1950,7 +1927,7 @@ public class Control extends system.componentmodel.Component  {
     /**
      * Invokes the .NET member Scale.
      *
-     * @param ratio the argument of type {@code Single}
+     * @param ratio the argument of type {@code float}
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @throws system.NotSupportedException if the .NET member raises it
      * @throws system.PlatformNotSupportedException if the .NET member raises it
@@ -1965,11 +1942,11 @@ public class Control extends system.componentmodel.Component  {
      * @throws system.OutOfMemoryException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Forms.Control.Scale" target="_top">.NET documentation</a>
      */
-    public void Scale(Single ratio) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArgumentException, system.ArgumentNullException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.NullReferenceException, system.InvalidCastException, system.FormatException, system.componentmodel.Win32Exception, system.OutOfMemoryException {
+    public void Scale(float ratio) throws Throwable, system.NotSupportedException, system.PlatformNotSupportedException, system.ArgumentException, system.ArgumentNullException, system.InvalidOperationException, system.ArgumentOutOfRangeException, system.NullReferenceException, system.InvalidCastException, system.FormatException, system.componentmodel.Win32Exception, system.OutOfMemoryException {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Invoke("Scale", ratio == null ? null : ratio.getJCOInstance());
+            classInstance.Invoke("Scale", ratio);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3625,10 +3602,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectBackColor = null;
         try {
             retObjectBackColor = classInstance.Get("BackColor");
-            JCObject val = (JCObject)retObjectBackColor;
-            return new Color(val);
+            return new Color(retObjectBackColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBackColor != null ? retObjectBackColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBackColor != null ? retObjectBackColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3677,10 +3653,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectDefaultBackColor = null;
         try {
             retObjectDefaultBackColor = classType.Get("DefaultBackColor");
-            JCObject val = (JCObject)retObjectDefaultBackColor;
-            return new Color(val);
+            return new Color(retObjectDefaultBackColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultBackColor != null ? retObjectDefaultBackColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultBackColor != null ? retObjectDefaultBackColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3702,10 +3677,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectDefaultForeColor = null;
         try {
             retObjectDefaultForeColor = classType.Get("DefaultForeColor");
-            JCObject val = (JCObject)retObjectDefaultForeColor;
-            return new Color(val);
+            return new Color(retObjectDefaultForeColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultForeColor != null ? retObjectDefaultForeColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultForeColor != null ? retObjectDefaultForeColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3733,10 +3707,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectForeColor = null;
         try {
             retObjectForeColor = classInstance.Get("ForeColor");
-            JCObject val = (JCObject)retObjectForeColor;
-            return new Color(val);
+            return new Color(retObjectForeColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForeColor != null ? retObjectForeColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForeColor != null ? retObjectForeColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3787,10 +3760,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectDefaultFont = null;
         try {
             retObjectDefaultFont = classType.Get("DefaultFont");
-            JCObject val = (JCObject)retObjectDefaultFont;
-            return new Font(val);
+            return new Font(retObjectDefaultFont);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultFont != null ? retObjectDefaultFont.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultFont != null ? retObjectDefaultFont.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3818,10 +3790,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectFont = null;
         try {
             retObjectFont = classInstance.Get("Font");
-            JCObject val = (JCObject)retObjectFont;
-            return new Font(val);
+            return new Font(retObjectFont);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFont != null ? retObjectFont.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFont != null ? retObjectFont.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3876,10 +3847,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectBackgroundImage = null;
         try {
             retObjectBackgroundImage = classInstance.Get("BackgroundImage");
-            JCObject val = (JCObject)retObjectBackgroundImage;
-            return new Image(val);
+            return new Image(retObjectBackgroundImage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBackgroundImage != null ? retObjectBackgroundImage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBackgroundImage != null ? retObjectBackgroundImage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3934,10 +3904,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectAutoScrollOffset = null;
         try {
             retObjectAutoScrollOffset = classInstance.Get("AutoScrollOffset");
-            JCObject val = (JCObject)retObjectAutoScrollOffset;
-            return new Point(val);
+            return new Point(retObjectAutoScrollOffset);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoScrollOffset != null ? retObjectAutoScrollOffset.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoScrollOffset != null ? retObjectAutoScrollOffset.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3984,10 +3953,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectLocation = null;
         try {
             retObjectLocation = classInstance.Get("Location");
-            JCObject val = (JCObject)retObjectLocation;
-            return new Point(val);
+            return new Point(retObjectLocation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocation != null ? retObjectLocation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocation != null ? retObjectLocation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4037,10 +4005,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectMousePosition = null;
         try {
             retObjectMousePosition = classType.Get("MousePosition");
-            JCObject val = (JCObject)retObjectMousePosition;
-            return new Point(val);
+            return new Point(retObjectMousePosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMousePosition != null ? retObjectMousePosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMousePosition != null ? retObjectMousePosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4059,10 +4026,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectBounds = null;
         try {
             retObjectBounds = classInstance.Get("Bounds");
-            JCObject val = (JCObject)retObjectBounds;
-            return new Rectangle(val);
+            return new Rectangle(retObjectBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBounds != null ? retObjectBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBounds != null ? retObjectBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4112,10 +4078,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectClientRectangle = null;
         try {
             retObjectClientRectangle = classInstance.Get("ClientRectangle");
-            JCObject val = (JCObject)retObjectClientRectangle;
-            return new Rectangle(val);
+            return new Rectangle(retObjectClientRectangle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientRectangle != null ? retObjectClientRectangle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientRectangle != null ? retObjectClientRectangle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4134,10 +4099,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectDisplayRectangle = null;
         try {
             retObjectDisplayRectangle = classInstance.Get("DisplayRectangle");
-            JCObject val = (JCObject)retObjectDisplayRectangle;
-            return new Rectangle(val);
+            return new Rectangle(retObjectDisplayRectangle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisplayRectangle != null ? retObjectDisplayRectangle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisplayRectangle != null ? retObjectDisplayRectangle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4164,10 +4128,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectRegion = null;
         try {
             retObjectRegion = classInstance.Get("Region");
-            JCObject val = (JCObject)retObjectRegion;
-            return new Region(val);
+            return new Region(retObjectRegion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRegion != null ? retObjectRegion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRegion != null ? retObjectRegion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4216,10 +4179,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectClientSize = null;
         try {
             retObjectClientSize = classInstance.Get("ClientSize");
-            JCObject val = (JCObject)retObjectClientSize;
-            return new Size(val);
+            return new Size(retObjectClientSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientSize != null ? retObjectClientSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientSize != null ? retObjectClientSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4274,10 +4236,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectMaximumSize = null;
         try {
             retObjectMaximumSize = classInstance.Get("MaximumSize");
-            JCObject val = (JCObject)retObjectMaximumSize;
-            return new Size(val);
+            return new Size(retObjectMaximumSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaximumSize != null ? retObjectMaximumSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaximumSize != null ? retObjectMaximumSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4332,10 +4293,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectMinimumSize = null;
         try {
             retObjectMinimumSize = classInstance.Get("MinimumSize");
-            JCObject val = (JCObject)retObjectMinimumSize;
-            return new Size(val);
+            return new Size(retObjectMinimumSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinimumSize != null ? retObjectMinimumSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinimumSize != null ? retObjectMinimumSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4391,10 +4351,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectPreferredSize = null;
         try {
             retObjectPreferredSize = classInstance.Get("PreferredSize");
-            JCObject val = (JCObject)retObjectPreferredSize;
-            return new Size(val);
+            return new Size(retObjectPreferredSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreferredSize != null ? retObjectPreferredSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreferredSize != null ? retObjectPreferredSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4413,10 +4372,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectSize = null;
         try {
             retObjectSize = classInstance.Get("Size");
-            JCObject val = (JCObject)retObjectSize;
-            return new Size(val);
+            return new Size(retObjectSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSize != null ? retObjectSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSize != null ? retObjectSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4474,10 +4432,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectDataContext = null;
         try {
             retObjectDataContext = classInstance.Get("DataContext");
-            JCObject val = (JCObject)retObjectDataContext;
-            return new NetObject(val);
+            return new NetObject(retObjectDataContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataContext != null ? retObjectDataContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataContext != null ? retObjectDataContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4533,10 +4490,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectTag = null;
         try {
             retObjectTag = classInstance.Get("Tag");
-            JCObject val = (JCObject)retObjectTag;
-            return new NetObject(val);
+            return new NetObject(retObjectTag);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTag != null ? retObjectTag.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTag != null ? retObjectTag.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4986,10 +4942,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectAccessibilityObject = null;
         try {
             retObjectAccessibilityObject = classInstance.Get("AccessibilityObject");
-            JCObject val = (JCObject)retObjectAccessibilityObject;
-            return new AccessibleObject(val);
+            return new AccessibleObject(retObjectAccessibilityObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAccessibilityObject != null ? retObjectAccessibilityObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAccessibilityObject != null ? retObjectAccessibilityObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5016,10 +4971,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectAccessibleRole = null;
         try {
             retObjectAccessibleRole = classInstance.Get("AccessibleRole");
-            JCObject val = (JCObject)retObjectAccessibleRole;
-            return new AccessibleRole(val);
+            return new AccessibleRole(retObjectAccessibleRole);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAccessibleRole != null ? retObjectAccessibleRole.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAccessibleRole != null ? retObjectAccessibleRole.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5076,10 +5030,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectAnchor = null;
         try {
             retObjectAnchor = classInstance.Get("Anchor");
-            JCObject val = (JCObject)retObjectAnchor;
-            return new AnchorStyles(val);
+            return new AnchorStyles(retObjectAnchor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAnchor != null ? retObjectAnchor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAnchor != null ? retObjectAnchor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5131,10 +5084,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectBindingContext = null;
         try {
             retObjectBindingContext = classInstance.Get("BindingContext");
-            JCObject val = (JCObject)retObjectBindingContext;
-            return new BindingContext(val);
+            return new BindingContext(retObjectBindingContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBindingContext != null ? retObjectBindingContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBindingContext != null ? retObjectBindingContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5179,10 +5131,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectContextMenu = null;
         try {
             retObjectContextMenu = classInstance.Get("ContextMenu");
-            JCObject val = (JCObject)retObjectContextMenu;
-            return new ContextMenu(val);
+            return new ContextMenu(retObjectContextMenu);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextMenu != null ? retObjectContextMenu.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextMenu != null ? retObjectContextMenu.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5226,10 +5177,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectContextMenuStrip = null;
         try {
             retObjectContextMenuStrip = classInstance.Get("ContextMenuStrip");
-            JCObject val = (JCObject)retObjectContextMenuStrip;
-            return new ContextMenuStrip(val);
+            return new ContextMenuStrip(retObjectContextMenuStrip);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextMenuStrip != null ? retObjectContextMenuStrip.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextMenuStrip != null ? retObjectContextMenuStrip.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5276,10 +5226,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectParent = null;
         try {
             retObjectParent = classInstance.Get("Parent");
-            JCObject val = (JCObject)retObjectParent;
-            return new Control(val);
+            return new Control(retObjectParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5328,10 +5277,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectTopLevelControl = null;
         try {
             retObjectTopLevelControl = classInstance.Get("TopLevelControl");
-            JCObject val = (JCObject)retObjectTopLevelControl;
-            return new Control(val);
+            return new Control(retObjectTopLevelControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTopLevelControl != null ? retObjectTopLevelControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTopLevelControl != null ? retObjectTopLevelControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5360,10 +5308,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectDataBindings = null;
         try {
             retObjectDataBindings = classInstance.Get("DataBindings");
-            JCObject val = (JCObject)retObjectDataBindings;
-            return new ControlBindingsCollection(val);
+            return new ControlBindingsCollection(retObjectDataBindings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataBindings != null ? retObjectDataBindings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataBindings != null ? retObjectDataBindings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5395,10 +5342,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectCursor = null;
         try {
             retObjectCursor = classInstance.Get("Cursor");
-            JCObject val = (JCObject)retObjectCursor;
-            return new Cursor(val);
+            return new Cursor(retObjectCursor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCursor != null ? retObjectCursor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCursor != null ? retObjectCursor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5458,10 +5404,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectDock = null;
         try {
             retObjectDock = classInstance.Get("Dock");
-            JCObject val = (JCObject)retObjectDock;
-            return new DockStyle(val);
+            return new DockStyle(retObjectDock);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDock != null ? retObjectDock.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDock != null ? retObjectDock.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5513,10 +5458,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectBackgroundImageLayout = null;
         try {
             retObjectBackgroundImageLayout = classInstance.Get("BackgroundImageLayout");
-            JCObject val = (JCObject)retObjectBackgroundImageLayout;
-            return new ImageLayout(val);
+            return new ImageLayout(retObjectBackgroundImageLayout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBackgroundImageLayout != null ? retObjectBackgroundImageLayout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBackgroundImageLayout != null ? retObjectBackgroundImageLayout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5573,10 +5517,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectImeMode = null;
         try {
             retObjectImeMode = classInstance.Get("ImeMode");
-            JCObject val = (JCObject)retObjectImeMode;
-            return new ImeMode(val);
+            return new ImeMode(retObjectImeMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImeMode != null ? retObjectImeMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImeMode != null ? retObjectImeMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5625,10 +5568,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectWindowTarget = null;
         try {
             retObjectWindowTarget = classInstance.Get("WindowTarget");
-            JCObject val = (JCObject)retObjectWindowTarget;
-            return new IWindowTargetImplementation(val);
+            return new IWindowTargetImplementation(retObjectWindowTarget);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWindowTarget != null ? retObjectWindowTarget.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWindowTarget != null ? retObjectWindowTarget.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5664,10 +5606,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectModifierKeys = null;
         try {
             retObjectModifierKeys = classType.Get("ModifierKeys");
-            JCObject val = (JCObject)retObjectModifierKeys;
-            return new Keys(val);
+            return new Keys(retObjectModifierKeys);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectModifierKeys != null ? retObjectModifierKeys.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectModifierKeys != null ? retObjectModifierKeys.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5686,10 +5627,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectLayoutEngine = null;
         try {
             retObjectLayoutEngine = classInstance.Get("LayoutEngine");
-            JCObject val = (JCObject)retObjectLayoutEngine;
-            return new LayoutEngine(val);
+            return new LayoutEngine(retObjectLayoutEngine);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLayoutEngine != null ? retObjectLayoutEngine.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLayoutEngine != null ? retObjectLayoutEngine.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5708,10 +5648,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectMouseButtons = null;
         try {
             retObjectMouseButtons = classType.Get("MouseButtons");
-            JCObject val = (JCObject)retObjectMouseButtons;
-            return new MouseButtons(val);
+            return new MouseButtons(retObjectMouseButtons);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMouseButtons != null ? retObjectMouseButtons.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMouseButtons != null ? retObjectMouseButtons.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5738,10 +5677,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectMargin = null;
         try {
             retObjectMargin = classInstance.Get("Margin");
-            JCObject val = (JCObject)retObjectMargin;
-            return new Padding(val);
+            return new Padding(retObjectMargin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMargin != null ? retObjectMargin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMargin != null ? retObjectMargin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5796,10 +5734,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectPadding = null;
         try {
             retObjectPadding = classInstance.Get("Padding");
-            JCObject val = (JCObject)retObjectPadding;
-            return new Padding(val);
+            return new Padding(retObjectPadding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5854,10 +5791,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectRightToLeft = null;
         try {
             retObjectRightToLeft = classInstance.Get("RightToLeft");
-            JCObject val = (JCObject)retObjectRightToLeft;
-            return new RightToLeft(val);
+            return new RightToLeft(retObjectRightToLeft);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRightToLeft != null ? retObjectRightToLeft.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRightToLeft != null ? retObjectRightToLeft.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -5919,10 +5855,9 @@ public class Control extends system.componentmodel.Component  {
         java.lang.Object retObjectVisualStylesMode = null;
         try {
             retObjectVisualStylesMode = classInstance.Get("VisualStylesMode");
-            JCObject val = (JCObject)retObjectVisualStylesMode;
-            return new VisualStylesMode(val);
+            return new VisualStylesMode(retObjectVisualStylesMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVisualStylesMode != null ? retObjectVisualStylesMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVisualStylesMode != null ? retObjectVisualStylesMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

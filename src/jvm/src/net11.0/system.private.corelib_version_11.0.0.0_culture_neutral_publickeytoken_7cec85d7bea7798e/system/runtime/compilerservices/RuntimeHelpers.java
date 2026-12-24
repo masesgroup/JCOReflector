@@ -360,10 +360,9 @@ public class RuntimeHelpers extends NetObject  {
         java.lang.Object retObjectBox = null;
         try {
             retObjectBox = classType.Invoke("Box", target.getJCRefOut(), type == null ? null : type.getJCOInstance());
-            JCObject objBox = (JCObject)retObjectBox;
-            return new NetObject(objBox);
+            return new NetObject(retObjectBox);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBox != null ? retObjectBox.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBox != null ? retObjectBox.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -388,10 +387,9 @@ public class RuntimeHelpers extends NetObject  {
         java.lang.Object retObjectGetObjectValue = null;
         try {
             retObjectGetObjectValue = classType.Invoke("GetObjectValue", obj == null ? null : obj.getJCOInstance());
-            JCObject objGetObjectValue = (JCObject)retObjectGetObjectValue;
-            return new NetObject(objGetObjectValue);
+            return new NetObject(retObjectGetObjectValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetObjectValue != null ? retObjectGetObjectValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetObjectValue != null ? retObjectGetObjectValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -420,10 +418,9 @@ public class RuntimeHelpers extends NetObject  {
         java.lang.Object retObjectGetUninitializedObject = null;
         try {
             retObjectGetUninitializedObject = classType.Invoke("GetUninitializedObject", type == null ? null : type.getJCOInstance());
-            JCObject objGetUninitializedObject = (JCObject)retObjectGetUninitializedObject;
-            return new NetObject(objGetUninitializedObject);
+            return new NetObject(retObjectGetUninitializedObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUninitializedObject != null ? retObjectGetUninitializedObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUninitializedObject != null ? retObjectGetUninitializedObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

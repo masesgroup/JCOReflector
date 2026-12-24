@@ -204,10 +204,9 @@ public class PersonalizationStateQuery extends NetObject  {
         java.lang.Object retObjectUserInactiveSinceDate = null;
         try {
             retObjectUserInactiveSinceDate = classInstance.Get("UserInactiveSinceDate");
-            JCObject val = (JCObject)retObjectUserInactiveSinceDate;
-            return new DateTime(val);
+            return new DateTime(retObjectUserInactiveSinceDate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUserInactiveSinceDate != null ? retObjectUserInactiveSinceDate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUserInactiveSinceDate != null ? retObjectUserInactiveSinceDate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

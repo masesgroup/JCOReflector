@@ -1852,10 +1852,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectSelectedValue = null;
         try {
             retObjectSelectedValue = classInstance.Get("SelectedValue");
-            JCObject val = (JCObject)retObjectSelectedValue;
-            return new NetObject(val);
+            return new NetObject(retObjectSelectedValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectedValue != null ? retObjectSelectedValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectedValue != null ? retObjectSelectedValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2330,10 +2329,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectColumnsGenerator = null;
         try {
             retObjectColumnsGenerator = classInstance.Get("ColumnsGenerator");
-            JCObject val = (JCObject)retObjectColumnsGenerator;
-            return new IAutoFieldGeneratorImplementation(val);
+            return new IAutoFieldGeneratorImplementation(retObjectColumnsGenerator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColumnsGenerator != null ? retObjectColumnsGenerator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColumnsGenerator != null ? retObjectColumnsGenerator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2369,10 +2367,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectEmptyDataTemplate = null;
         try {
             retObjectEmptyDataTemplate = classInstance.Get("EmptyDataTemplate");
-            JCObject val = (JCObject)retObjectEmptyDataTemplate;
-            return new ITemplateImplementation(val);
+            return new ITemplateImplementation(retObjectEmptyDataTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEmptyDataTemplate != null ? retObjectEmptyDataTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEmptyDataTemplate != null ? retObjectEmptyDataTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2408,10 +2405,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectPagerTemplate = null;
         try {
             retObjectPagerTemplate = classInstance.Get("PagerTemplate");
-            JCObject val = (JCObject)retObjectPagerTemplate;
-            return new ITemplateImplementation(val);
+            return new ITemplateImplementation(retObjectPagerTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPagerTemplate != null ? retObjectPagerTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPagerTemplate != null ? retObjectPagerTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2453,10 +2449,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectColumns = null;
         try {
             retObjectColumns = classInstance.Get("Columns");
-            JCObject val = (JCObject)retObjectColumns;
-            return new DataControlFieldCollection(val);
+            return new DataControlFieldCollection(retObjectColumns);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColumns != null ? retObjectColumns.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColumns != null ? retObjectColumns.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2487,10 +2482,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectSelectedDataKey = null;
         try {
             retObjectSelectedDataKey = classInstance.Get("SelectedDataKey");
-            JCObject val = (JCObject)retObjectSelectedDataKey;
-            return new DataKey(val);
+            return new DataKey(retObjectSelectedDataKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectedDataKey != null ? retObjectSelectedDataKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectedDataKey != null ? retObjectSelectedDataKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2509,10 +2503,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectSelectedPersistedDataKey = null;
         try {
             retObjectSelectedPersistedDataKey = classInstance.Get("SelectedPersistedDataKey");
-            JCObject val = (JCObject)retObjectSelectedPersistedDataKey;
-            return new DataKey(val);
+            return new DataKey(retObjectSelectedPersistedDataKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectedPersistedDataKey != null ? retObjectSelectedPersistedDataKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectedPersistedDataKey != null ? retObjectSelectedPersistedDataKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2548,10 +2541,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectClientIDRowSuffixDataKeys = null;
         try {
             retObjectClientIDRowSuffixDataKeys = classInstance.Get("ClientIDRowSuffixDataKeys");
-            JCObject val = (JCObject)retObjectClientIDRowSuffixDataKeys;
-            return new DataKeyArray(val);
+            return new DataKeyArray(retObjectClientIDRowSuffixDataKeys);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientIDRowSuffixDataKeys != null ? retObjectClientIDRowSuffixDataKeys.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientIDRowSuffixDataKeys != null ? retObjectClientIDRowSuffixDataKeys.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2570,10 +2562,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectDataKeys = null;
         try {
             retObjectDataKeys = classInstance.Get("DataKeys");
-            JCObject val = (JCObject)retObjectDataKeys;
-            return new DataKeyArray(val);
+            return new DataKeyArray(retObjectDataKeys);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataKeys != null ? retObjectDataKeys.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataKeys != null ? retObjectDataKeys.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2599,10 +2590,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectGridLines = null;
         try {
             retObjectGridLines = classInstance.Get("GridLines");
-            JCObject val = (JCObject)retObjectGridLines;
-            return new GridLines(val);
+            return new GridLines(retObjectGridLines);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGridLines != null ? retObjectGridLines.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGridLines != null ? retObjectGridLines.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2657,10 +2647,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectBottomPagerRow = null;
         try {
             retObjectBottomPagerRow = classInstance.Get("BottomPagerRow");
-            JCObject val = (JCObject)retObjectBottomPagerRow;
-            return new GridViewRow(val);
+            return new GridViewRow(retObjectBottomPagerRow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBottomPagerRow != null ? retObjectBottomPagerRow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBottomPagerRow != null ? retObjectBottomPagerRow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2691,10 +2680,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectFooterRow = null;
         try {
             retObjectFooterRow = classInstance.Get("FooterRow");
-            JCObject val = (JCObject)retObjectFooterRow;
-            return new GridViewRow(val);
+            return new GridViewRow(retObjectFooterRow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFooterRow != null ? retObjectFooterRow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFooterRow != null ? retObjectFooterRow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2725,10 +2713,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectHeaderRow = null;
         try {
             retObjectHeaderRow = classInstance.Get("HeaderRow");
-            JCObject val = (JCObject)retObjectHeaderRow;
-            return new GridViewRow(val);
+            return new GridViewRow(retObjectHeaderRow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaderRow != null ? retObjectHeaderRow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaderRow != null ? retObjectHeaderRow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2760,10 +2747,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectSelectedRow = null;
         try {
             retObjectSelectedRow = classInstance.Get("SelectedRow");
-            JCObject val = (JCObject)retObjectSelectedRow;
-            return new GridViewRow(val);
+            return new GridViewRow(retObjectSelectedRow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectedRow != null ? retObjectSelectedRow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectedRow != null ? retObjectSelectedRow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2794,10 +2780,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectTopPagerRow = null;
         try {
             retObjectTopPagerRow = classInstance.Get("TopPagerRow");
-            JCObject val = (JCObject)retObjectTopPagerRow;
-            return new GridViewRow(val);
+            return new GridViewRow(retObjectTopPagerRow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTopPagerRow != null ? retObjectTopPagerRow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTopPagerRow != null ? retObjectTopPagerRow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2828,10 +2813,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectRows = null;
         try {
             retObjectRows = classInstance.Get("Rows");
-            JCObject val = (JCObject)retObjectRows;
-            return new GridViewRowCollection(val);
+            return new GridViewRowCollection(retObjectRows);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRows != null ? retObjectRows.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRows != null ? retObjectRows.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2857,10 +2841,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectHorizontalAlign = null;
         try {
             retObjectHorizontalAlign = classInstance.Get("HorizontalAlign");
-            JCObject val = (JCObject)retObjectHorizontalAlign;
-            return new HorizontalAlign(val);
+            return new HorizontalAlign(retObjectHorizontalAlign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHorizontalAlign != null ? retObjectHorizontalAlign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHorizontalAlign != null ? retObjectHorizontalAlign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2909,10 +2892,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectPagerSettings = null;
         try {
             retObjectPagerSettings = classInstance.Get("PagerSettings");
-            JCObject val = (JCObject)retObjectPagerSettings;
-            return new PagerSettings(val);
+            return new PagerSettings(retObjectPagerSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPagerSettings != null ? retObjectPagerSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPagerSettings != null ? retObjectPagerSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2931,10 +2913,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectSortDirection = null;
         try {
             retObjectSortDirection = classInstance.Get("SortDirection");
-            JCObject val = (JCObject)retObjectSortDirection;
-            return new SortDirection(val);
+            return new SortDirection(retObjectSortDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSortDirection != null ? retObjectSortDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSortDirection != null ? retObjectSortDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2962,10 +2943,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectCaptionAlign = null;
         try {
             retObjectCaptionAlign = classInstance.Get("CaptionAlign");
-            JCObject val = (JCObject)retObjectCaptionAlign;
-            return new TableCaptionAlign(val);
+            return new TableCaptionAlign(retObjectCaptionAlign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCaptionAlign != null ? retObjectCaptionAlign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCaptionAlign != null ? retObjectCaptionAlign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3010,10 +2990,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectAlternatingRowStyle = null;
         try {
             retObjectAlternatingRowStyle = classInstance.Get("AlternatingRowStyle");
-            JCObject val = (JCObject)retObjectAlternatingRowStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectAlternatingRowStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAlternatingRowStyle != null ? retObjectAlternatingRowStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAlternatingRowStyle != null ? retObjectAlternatingRowStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3033,10 +3012,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectEditRowStyle = null;
         try {
             retObjectEditRowStyle = classInstance.Get("EditRowStyle");
-            JCObject val = (JCObject)retObjectEditRowStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectEditRowStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEditRowStyle != null ? retObjectEditRowStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEditRowStyle != null ? retObjectEditRowStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3056,10 +3034,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectEmptyDataRowStyle = null;
         try {
             retObjectEmptyDataRowStyle = classInstance.Get("EmptyDataRowStyle");
-            JCObject val = (JCObject)retObjectEmptyDataRowStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectEmptyDataRowStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEmptyDataRowStyle != null ? retObjectEmptyDataRowStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEmptyDataRowStyle != null ? retObjectEmptyDataRowStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3079,10 +3056,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectFooterStyle = null;
         try {
             retObjectFooterStyle = classInstance.Get("FooterStyle");
-            JCObject val = (JCObject)retObjectFooterStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectFooterStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFooterStyle != null ? retObjectFooterStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFooterStyle != null ? retObjectFooterStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3102,10 +3078,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectHeaderStyle = null;
         try {
             retObjectHeaderStyle = classInstance.Get("HeaderStyle");
-            JCObject val = (JCObject)retObjectHeaderStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectHeaderStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaderStyle != null ? retObjectHeaderStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaderStyle != null ? retObjectHeaderStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3125,10 +3100,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectPagerStyle = null;
         try {
             retObjectPagerStyle = classInstance.Get("PagerStyle");
-            JCObject val = (JCObject)retObjectPagerStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectPagerStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPagerStyle != null ? retObjectPagerStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPagerStyle != null ? retObjectPagerStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3148,10 +3122,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectRowStyle = null;
         try {
             retObjectRowStyle = classInstance.Get("RowStyle");
-            JCObject val = (JCObject)retObjectRowStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectRowStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRowStyle != null ? retObjectRowStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRowStyle != null ? retObjectRowStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3171,10 +3144,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectSelectedRowStyle = null;
         try {
             retObjectSelectedRowStyle = classInstance.Get("SelectedRowStyle");
-            JCObject val = (JCObject)retObjectSelectedRowStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectSelectedRowStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectedRowStyle != null ? retObjectSelectedRowStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectedRowStyle != null ? retObjectSelectedRowStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3194,10 +3166,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectSortedAscendingCellStyle = null;
         try {
             retObjectSortedAscendingCellStyle = classInstance.Get("SortedAscendingCellStyle");
-            JCObject val = (JCObject)retObjectSortedAscendingCellStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectSortedAscendingCellStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSortedAscendingCellStyle != null ? retObjectSortedAscendingCellStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSortedAscendingCellStyle != null ? retObjectSortedAscendingCellStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3217,10 +3188,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectSortedAscendingHeaderStyle = null;
         try {
             retObjectSortedAscendingHeaderStyle = classInstance.Get("SortedAscendingHeaderStyle");
-            JCObject val = (JCObject)retObjectSortedAscendingHeaderStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectSortedAscendingHeaderStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSortedAscendingHeaderStyle != null ? retObjectSortedAscendingHeaderStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSortedAscendingHeaderStyle != null ? retObjectSortedAscendingHeaderStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3240,10 +3210,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectSortedDescendingCellStyle = null;
         try {
             retObjectSortedDescendingCellStyle = classInstance.Get("SortedDescendingCellStyle");
-            JCObject val = (JCObject)retObjectSortedDescendingCellStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectSortedDescendingCellStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSortedDescendingCellStyle != null ? retObjectSortedDescendingCellStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSortedDescendingCellStyle != null ? retObjectSortedDescendingCellStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3263,10 +3232,9 @@ public class GridView extends system.web.ui.webcontrols.CompositeDataBoundContro
         java.lang.Object retObjectSortedDescendingHeaderStyle = null;
         try {
             retObjectSortedDescendingHeaderStyle = classInstance.Get("SortedDescendingHeaderStyle");
-            JCObject val = (JCObject)retObjectSortedDescendingHeaderStyle;
-            return new TableItemStyle(val);
+            return new TableItemStyle(retObjectSortedDescendingHeaderStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSortedDescendingHeaderStyle != null ? retObjectSortedDescendingHeaderStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSortedDescendingHeaderStyle != null ? retObjectSortedDescendingHeaderStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

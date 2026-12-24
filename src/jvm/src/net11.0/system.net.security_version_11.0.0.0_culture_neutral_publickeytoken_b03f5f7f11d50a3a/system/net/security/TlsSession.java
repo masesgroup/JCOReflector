@@ -244,10 +244,9 @@ public class TlsSession extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetAcceptableIssuers = null;
         try {
             retObjectGetAcceptableIssuers = classInstance.Invoke("GetAcceptableIssuers");
-            JCObject objGetAcceptableIssuers = (JCObject)retObjectGetAcceptableIssuers;
-            return new IReadOnlyList_1Implementation(objGetAcceptableIssuers);
+            return new IReadOnlyList_1Implementation(retObjectGetAcceptableIssuers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAcceptableIssuers != null ? retObjectGetAcceptableIssuers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAcceptableIssuers != null ? retObjectGetAcceptableIssuers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -282,10 +281,9 @@ public class TlsSession extends NetObject implements AutoCloseable {
         java.lang.Object retObjectAcceptWithDefaultValidation = null;
         try {
             retObjectAcceptWithDefaultValidation = classInstance.Invoke("AcceptWithDefaultValidation");
-            JCObject objAcceptWithDefaultValidation = (JCObject)retObjectAcceptWithDefaultValidation;
-            return new SslPolicyErrors(objAcceptWithDefaultValidation);
+            return new SslPolicyErrors(retObjectAcceptWithDefaultValidation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcceptWithDefaultValidation != null ? retObjectAcceptWithDefaultValidation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAcceptWithDefaultValidation != null ? retObjectAcceptWithDefaultValidation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -318,10 +316,9 @@ public class TlsSession extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetChannelBinding = null;
         try {
             retObjectGetChannelBinding = classInstance.Invoke("GetChannelBinding", kind == null ? null : kind.getJCOInstance());
-            JCObject objGetChannelBinding = (JCObject)retObjectGetChannelBinding;
-            return new ChannelBinding(objGetChannelBinding);
+            return new ChannelBinding(retObjectGetChannelBinding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetChannelBinding != null ? retObjectGetChannelBinding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetChannelBinding != null ? retObjectGetChannelBinding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -347,10 +344,9 @@ public class TlsSession extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetRemoteCertificate = null;
         try {
             retObjectGetRemoteCertificate = classInstance.Invoke("GetRemoteCertificate");
-            JCObject objGetRemoteCertificate = (JCObject)retObjectGetRemoteCertificate;
-            return new X509Certificate2(objGetRemoteCertificate);
+            return new X509Certificate2(retObjectGetRemoteCertificate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRemoteCertificate != null ? retObjectGetRemoteCertificate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRemoteCertificate != null ? retObjectGetRemoteCertificate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -371,10 +367,9 @@ public class TlsSession extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetRemoteCertificates = null;
         try {
             retObjectGetRemoteCertificates = classInstance.Invoke("GetRemoteCertificates");
-            JCObject objGetRemoteCertificates = (JCObject)retObjectGetRemoteCertificates;
-            return new X509Certificate2Collection(objGetRemoteCertificates);
+            return new X509Certificate2Collection(retObjectGetRemoteCertificates);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRemoteCertificates != null ? retObjectGetRemoteCertificates.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRemoteCertificates != null ? retObjectGetRemoteCertificates.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -582,10 +577,9 @@ public class TlsSession extends NetObject implements AutoCloseable {
         java.lang.Object retObjectNegotiatedApplicationProtocol = null;
         try {
             retObjectNegotiatedApplicationProtocol = classInstance.Get("NegotiatedApplicationProtocol");
-            JCObject val = (JCObject)retObjectNegotiatedApplicationProtocol;
-            return new SslApplicationProtocol(val);
+            return new SslApplicationProtocol(retObjectNegotiatedApplicationProtocol);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNegotiatedApplicationProtocol != null ? retObjectNegotiatedApplicationProtocol.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNegotiatedApplicationProtocol != null ? retObjectNegotiatedApplicationProtocol.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -604,10 +598,9 @@ public class TlsSession extends NetObject implements AutoCloseable {
         java.lang.Object retObjectNegotiatedCipherSuite = null;
         try {
             retObjectNegotiatedCipherSuite = classInstance.Get("NegotiatedCipherSuite");
-            JCObject val = (JCObject)retObjectNegotiatedCipherSuite;
-            return new TlsCipherSuite(val);
+            return new TlsCipherSuite(retObjectNegotiatedCipherSuite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNegotiatedCipherSuite != null ? retObjectNegotiatedCipherSuite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNegotiatedCipherSuite != null ? retObjectNegotiatedCipherSuite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -628,10 +621,9 @@ public class TlsSession extends NetObject implements AutoCloseable {
         java.lang.Object retObjectClientHelloInfo = null;
         try {
             retObjectClientHelloInfo = classInstance.Get("ClientHelloInfo");
-            JCObject val = (JCObject)retObjectClientHelloInfo;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectClientHelloInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientHelloInfo != null ? retObjectClientHelloInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientHelloInfo != null ? retObjectClientHelloInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -650,10 +642,9 @@ public class TlsSession extends NetObject implements AutoCloseable {
         java.lang.Object retObjectNegotiatedProtocol = null;
         try {
             retObjectNegotiatedProtocol = classInstance.Get("NegotiatedProtocol");
-            JCObject val = (JCObject)retObjectNegotiatedProtocol;
-            return new SslProtocols(val);
+            return new SslProtocols(retObjectNegotiatedProtocol);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNegotiatedProtocol != null ? retObjectNegotiatedProtocol.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNegotiatedProtocol != null ? retObjectNegotiatedProtocol.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -686,10 +677,9 @@ public class TlsSession extends NetObject implements AutoCloseable {
         java.lang.Object retObjectLocalCertificate = null;
         try {
             retObjectLocalCertificate = classInstance.Get("LocalCertificate");
-            JCObject val = (JCObject)retObjectLocalCertificate;
-            return new X509Certificate2(val);
+            return new X509Certificate2(retObjectLocalCertificate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocalCertificate != null ? retObjectLocalCertificate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocalCertificate != null ? retObjectLocalCertificate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

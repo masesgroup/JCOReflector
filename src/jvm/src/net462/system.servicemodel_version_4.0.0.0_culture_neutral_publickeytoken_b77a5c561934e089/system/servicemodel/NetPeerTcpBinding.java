@@ -275,10 +275,9 @@ public class NetPeerTcpBinding extends system.servicemodel.channels.Binding  {
         java.lang.Object retObjectCreateBindingElements = null;
         try {
             retObjectCreateBindingElements = classInstance.Invoke("CreateBindingElements");
-            JCObject objCreateBindingElements = (JCObject)retObjectCreateBindingElements;
-            return new BindingElementCollection(objCreateBindingElements);
+            return new BindingElementCollection(retObjectCreateBindingElements);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBindingElements != null ? retObjectCreateBindingElements.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBindingElements != null ? retObjectCreateBindingElements.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -557,10 +556,9 @@ public class NetPeerTcpBinding extends system.servicemodel.channels.Binding  {
         java.lang.Object retObjectListenIPAddress = null;
         try {
             retObjectListenIPAddress = classInstance.Get("ListenIPAddress");
-            JCObject val = (JCObject)retObjectListenIPAddress;
-            return new IPAddress(val);
+            return new IPAddress(retObjectListenIPAddress);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectListenIPAddress != null ? retObjectListenIPAddress.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectListenIPAddress != null ? retObjectListenIPAddress.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -607,10 +605,9 @@ public class NetPeerTcpBinding extends system.servicemodel.channels.Binding  {
         java.lang.Object retObjectEnvelopeVersion = null;
         try {
             retObjectEnvelopeVersion = classInstance.Get("EnvelopeVersion");
-            JCObject val = (JCObject)retObjectEnvelopeVersion;
-            return new EnvelopeVersion(val);
+            return new EnvelopeVersion(retObjectEnvelopeVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnvelopeVersion != null ? retObjectEnvelopeVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnvelopeVersion != null ? retObjectEnvelopeVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -629,10 +626,9 @@ public class NetPeerTcpBinding extends system.servicemodel.channels.Binding  {
         java.lang.Object retObjectResolver = null;
         try {
             retObjectResolver = classInstance.Get("Resolver");
-            JCObject val = (JCObject)retObjectResolver;
-            return new PeerResolverSettings(val);
+            return new PeerResolverSettings(retObjectResolver);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolver != null ? retObjectResolver.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolver != null ? retObjectResolver.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -651,10 +647,9 @@ public class NetPeerTcpBinding extends system.servicemodel.channels.Binding  {
         java.lang.Object retObjectSecurity = null;
         try {
             retObjectSecurity = classInstance.Get("Security");
-            JCObject val = (JCObject)retObjectSecurity;
-            return new PeerSecuritySettings(val);
+            return new PeerSecuritySettings(retObjectSecurity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurity != null ? retObjectSecurity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurity != null ? retObjectSecurity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -701,10 +696,9 @@ public class NetPeerTcpBinding extends system.servicemodel.channels.Binding  {
         java.lang.Object retObjectReaderQuotas = null;
         try {
             retObjectReaderQuotas = classInstance.Get("ReaderQuotas");
-            JCObject val = (JCObject)retObjectReaderQuotas;
-            return new XmlDictionaryReaderQuotas(val);
+            return new XmlDictionaryReaderQuotas(retObjectReaderQuotas);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReaderQuotas != null ? retObjectReaderQuotas.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReaderQuotas != null ? retObjectReaderQuotas.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

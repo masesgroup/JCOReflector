@@ -451,10 +451,9 @@ public class CodeTypeReference extends system.codedom.CodeObject  {
         java.lang.Object retObjectArrayElementType = null;
         try {
             retObjectArrayElementType = classInstance.Get("ArrayElementType");
-            JCObject val = (JCObject)retObjectArrayElementType;
-            return new CodeTypeReference(val);
+            return new CodeTypeReference(retObjectArrayElementType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectArrayElementType != null ? retObjectArrayElementType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectArrayElementType != null ? retObjectArrayElementType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -490,10 +489,9 @@ public class CodeTypeReference extends system.codedom.CodeObject  {
         java.lang.Object retObjectTypeArguments = null;
         try {
             retObjectTypeArguments = classInstance.Get("TypeArguments");
-            JCObject val = (JCObject)retObjectTypeArguments;
-            return new CodeTypeReferenceCollection(val);
+            return new CodeTypeReferenceCollection(retObjectTypeArguments);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTypeArguments != null ? retObjectTypeArguments.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTypeArguments != null ? retObjectTypeArguments.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -512,10 +510,9 @@ public class CodeTypeReference extends system.codedom.CodeObject  {
         java.lang.Object retObjectOptions = null;
         try {
             retObjectOptions = classInstance.Get("Options");
-            JCObject val = (JCObject)retObjectOptions;
-            return new CodeTypeReferenceOptions(val);
+            return new CodeTypeReferenceOptions(retObjectOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOptions != null ? retObjectOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOptions != null ? retObjectOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

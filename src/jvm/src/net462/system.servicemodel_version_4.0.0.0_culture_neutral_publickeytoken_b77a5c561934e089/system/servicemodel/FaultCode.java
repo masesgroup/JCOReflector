@@ -314,10 +314,9 @@ public class FaultCode extends NetObject  {
         java.lang.Object retObjectCreateReceiverFaultCode = null;
         try {
             retObjectCreateReceiverFaultCode = classType.Invoke("CreateReceiverFaultCode", subCode == null ? null : subCode.getJCOInstance());
-            JCObject objCreateReceiverFaultCode = (JCObject)retObjectCreateReceiverFaultCode;
-            return new FaultCode(objCreateReceiverFaultCode);
+            return new FaultCode(retObjectCreateReceiverFaultCode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateReceiverFaultCode != null ? retObjectCreateReceiverFaultCode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateReceiverFaultCode != null ? retObjectCreateReceiverFaultCode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -349,10 +348,9 @@ public class FaultCode extends NetObject  {
         java.lang.Object retObjectCreateReceiverFaultCode = null;
         try {
             retObjectCreateReceiverFaultCode = classType.Invoke("CreateReceiverFaultCode", name, ns);
-            JCObject objCreateReceiverFaultCode = (JCObject)retObjectCreateReceiverFaultCode;
-            return new FaultCode(objCreateReceiverFaultCode);
+            return new FaultCode(retObjectCreateReceiverFaultCode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateReceiverFaultCode != null ? retObjectCreateReceiverFaultCode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateReceiverFaultCode != null ? retObjectCreateReceiverFaultCode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -383,10 +381,9 @@ public class FaultCode extends NetObject  {
         java.lang.Object retObjectCreateSenderFaultCode = null;
         try {
             retObjectCreateSenderFaultCode = classType.Invoke("CreateSenderFaultCode", subCode == null ? null : subCode.getJCOInstance());
-            JCObject objCreateSenderFaultCode = (JCObject)retObjectCreateSenderFaultCode;
-            return new FaultCode(objCreateSenderFaultCode);
+            return new FaultCode(retObjectCreateSenderFaultCode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSenderFaultCode != null ? retObjectCreateSenderFaultCode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSenderFaultCode != null ? retObjectCreateSenderFaultCode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -418,10 +415,9 @@ public class FaultCode extends NetObject  {
         java.lang.Object retObjectCreateSenderFaultCode = null;
         try {
             retObjectCreateSenderFaultCode = classType.Invoke("CreateSenderFaultCode", name, ns);
-            JCObject objCreateSenderFaultCode = (JCObject)retObjectCreateSenderFaultCode;
-            return new FaultCode(objCreateSenderFaultCode);
+            return new FaultCode(retObjectCreateSenderFaultCode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSenderFaultCode != null ? retObjectCreateSenderFaultCode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSenderFaultCode != null ? retObjectCreateSenderFaultCode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -507,10 +503,9 @@ public class FaultCode extends NetObject  {
         java.lang.Object retObjectSubCode = null;
         try {
             retObjectSubCode = classInstance.Get("SubCode");
-            JCObject val = (JCObject)retObjectSubCode;
-            return new FaultCode(val);
+            return new FaultCode(retObjectSubCode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubCode != null ? retObjectSubCode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubCode != null ? retObjectSubCode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

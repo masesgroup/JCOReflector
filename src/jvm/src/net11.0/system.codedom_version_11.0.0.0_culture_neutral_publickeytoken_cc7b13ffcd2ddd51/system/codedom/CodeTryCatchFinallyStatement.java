@@ -236,10 +236,9 @@ public class CodeTryCatchFinallyStatement extends system.codedom.CodeStatement  
         java.lang.Object retObjectCatchClauses = null;
         try {
             retObjectCatchClauses = classInstance.Get("CatchClauses");
-            JCObject val = (JCObject)retObjectCatchClauses;
-            return new CodeCatchClauseCollection(val);
+            return new CodeCatchClauseCollection(retObjectCatchClauses);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCatchClauses != null ? retObjectCatchClauses.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCatchClauses != null ? retObjectCatchClauses.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -258,10 +257,9 @@ public class CodeTryCatchFinallyStatement extends system.codedom.CodeStatement  
         java.lang.Object retObjectFinallyStatements = null;
         try {
             retObjectFinallyStatements = classInstance.Get("FinallyStatements");
-            JCObject val = (JCObject)retObjectFinallyStatements;
-            return new CodeStatementCollection(val);
+            return new CodeStatementCollection(retObjectFinallyStatements);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFinallyStatements != null ? retObjectFinallyStatements.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFinallyStatements != null ? retObjectFinallyStatements.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -280,10 +278,9 @@ public class CodeTryCatchFinallyStatement extends system.codedom.CodeStatement  
         java.lang.Object retObjectTryStatements = null;
         try {
             retObjectTryStatements = classInstance.Get("TryStatements");
-            JCObject val = (JCObject)retObjectTryStatements;
-            return new CodeStatementCollection(val);
+            return new CodeStatementCollection(retObjectTryStatements);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTryStatements != null ? retObjectTryStatements.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTryStatements != null ? retObjectTryStatements.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

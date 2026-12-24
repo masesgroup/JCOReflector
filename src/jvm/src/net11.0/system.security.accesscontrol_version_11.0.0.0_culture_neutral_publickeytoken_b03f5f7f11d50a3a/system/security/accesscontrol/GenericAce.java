@@ -182,10 +182,9 @@ public class GenericAce extends NetObject  {
         java.lang.Object retObjectCopy = null;
         try {
             retObjectCopy = classInstance.Invoke("Copy");
-            JCObject objCopy = (JCObject)retObjectCopy;
-            return new GenericAce(objCopy);
+            return new GenericAce(retObjectCopy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCopy != null ? retObjectCopy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCopy != null ? retObjectCopy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -215,10 +214,9 @@ public class GenericAce extends NetObject  {
         java.lang.Object retObjectCreateFromBinaryForm = null;
         try {
             retObjectCreateFromBinaryForm = classType.Invoke("CreateFromBinaryForm", binaryForm, offset);
-            JCObject objCreateFromBinaryForm = (JCObject)retObjectCreateFromBinaryForm;
-            return new GenericAce(objCreateFromBinaryForm);
+            return new GenericAce(retObjectCreateFromBinaryForm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromBinaryForm != null ? retObjectCreateFromBinaryForm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromBinaryForm != null ? retObjectCreateFromBinaryForm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -248,10 +246,9 @@ public class GenericAce extends NetObject  {
         java.lang.Object retObjectCreateFromBinaryForm = null;
         try {
             retObjectCreateFromBinaryForm = classType.Invoke("CreateFromBinaryForm", dupParam0.getJCRefOut(), dupParam1);
-            JCObject objCreateFromBinaryForm = (JCObject)retObjectCreateFromBinaryForm;
-            return new GenericAce(objCreateFromBinaryForm);
+            return new GenericAce(retObjectCreateFromBinaryForm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromBinaryForm != null ? retObjectCreateFromBinaryForm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromBinaryForm != null ? retObjectCreateFromBinaryForm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -378,10 +375,9 @@ public class GenericAce extends NetObject  {
         java.lang.Object retObjectAceFlags = null;
         try {
             retObjectAceFlags = classInstance.Get("AceFlags");
-            JCObject val = (JCObject)retObjectAceFlags;
-            return new AceFlags(val);
+            return new AceFlags(retObjectAceFlags);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAceFlags != null ? retObjectAceFlags.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAceFlags != null ? retObjectAceFlags.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -417,10 +413,9 @@ public class GenericAce extends NetObject  {
         java.lang.Object retObjectAceType = null;
         try {
             retObjectAceType = classInstance.Get("AceType");
-            JCObject val = (JCObject)retObjectAceType;
-            return new AceType(val);
+            return new AceType(retObjectAceType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAceType != null ? retObjectAceType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAceType != null ? retObjectAceType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -439,10 +434,9 @@ public class GenericAce extends NetObject  {
         java.lang.Object retObjectAuditFlags = null;
         try {
             retObjectAuditFlags = classInstance.Get("AuditFlags");
-            JCObject val = (JCObject)retObjectAuditFlags;
-            return new AuditFlags(val);
+            return new AuditFlags(retObjectAuditFlags);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuditFlags != null ? retObjectAuditFlags.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuditFlags != null ? retObjectAuditFlags.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -461,10 +455,9 @@ public class GenericAce extends NetObject  {
         java.lang.Object retObjectInheritanceFlags = null;
         try {
             retObjectInheritanceFlags = classInstance.Get("InheritanceFlags");
-            JCObject val = (JCObject)retObjectInheritanceFlags;
-            return new InheritanceFlags(val);
+            return new InheritanceFlags(retObjectInheritanceFlags);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInheritanceFlags != null ? retObjectInheritanceFlags.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInheritanceFlags != null ? retObjectInheritanceFlags.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -483,10 +476,9 @@ public class GenericAce extends NetObject  {
         java.lang.Object retObjectPropagationFlags = null;
         try {
             retObjectPropagationFlags = classInstance.Get("PropagationFlags");
-            JCObject val = (JCObject)retObjectPropagationFlags;
-            return new PropagationFlags(val);
+            return new PropagationFlags(retObjectPropagationFlags);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPropagationFlags != null ? retObjectPropagationFlags.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPropagationFlags != null ? retObjectPropagationFlags.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

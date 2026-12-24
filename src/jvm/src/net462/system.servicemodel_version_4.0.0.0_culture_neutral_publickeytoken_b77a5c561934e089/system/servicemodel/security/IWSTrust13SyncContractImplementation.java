@@ -158,10 +158,9 @@ public class IWSTrust13SyncContractImplementation extends NetObject implements I
         java.lang.Object retObjectProcessTrust13Cancel = null;
         try {
             retObjectProcessTrust13Cancel = classInstance.Invoke("ProcessTrust13Cancel", message == null ? null : message.getJCOInstance());
-            JCObject objProcessTrust13Cancel = (JCObject)retObjectProcessTrust13Cancel;
-            return new Message(objProcessTrust13Cancel);
+            return new Message(retObjectProcessTrust13Cancel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProcessTrust13Cancel != null ? retObjectProcessTrust13Cancel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProcessTrust13Cancel != null ? retObjectProcessTrust13Cancel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -181,10 +180,9 @@ public class IWSTrust13SyncContractImplementation extends NetObject implements I
         java.lang.Object retObjectProcessTrust13CancelResponse = null;
         try {
             retObjectProcessTrust13CancelResponse = classInstance.Invoke("ProcessTrust13CancelResponse", message == null ? null : message.getJCOInstance());
-            JCObject objProcessTrust13CancelResponse = (JCObject)retObjectProcessTrust13CancelResponse;
-            return new Message(objProcessTrust13CancelResponse);
+            return new Message(retObjectProcessTrust13CancelResponse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProcessTrust13CancelResponse != null ? retObjectProcessTrust13CancelResponse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProcessTrust13CancelResponse != null ? retObjectProcessTrust13CancelResponse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -204,10 +202,9 @@ public class IWSTrust13SyncContractImplementation extends NetObject implements I
         java.lang.Object retObjectProcessTrust13Issue = null;
         try {
             retObjectProcessTrust13Issue = classInstance.Invoke("ProcessTrust13Issue", message == null ? null : message.getJCOInstance());
-            JCObject objProcessTrust13Issue = (JCObject)retObjectProcessTrust13Issue;
-            return new Message(objProcessTrust13Issue);
+            return new Message(retObjectProcessTrust13Issue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProcessTrust13Issue != null ? retObjectProcessTrust13Issue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProcessTrust13Issue != null ? retObjectProcessTrust13Issue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -227,10 +224,9 @@ public class IWSTrust13SyncContractImplementation extends NetObject implements I
         java.lang.Object retObjectProcessTrust13IssueResponse = null;
         try {
             retObjectProcessTrust13IssueResponse = classInstance.Invoke("ProcessTrust13IssueResponse", message == null ? null : message.getJCOInstance());
-            JCObject objProcessTrust13IssueResponse = (JCObject)retObjectProcessTrust13IssueResponse;
-            return new Message(objProcessTrust13IssueResponse);
+            return new Message(retObjectProcessTrust13IssueResponse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProcessTrust13IssueResponse != null ? retObjectProcessTrust13IssueResponse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProcessTrust13IssueResponse != null ? retObjectProcessTrust13IssueResponse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -250,10 +246,9 @@ public class IWSTrust13SyncContractImplementation extends NetObject implements I
         java.lang.Object retObjectProcessTrust13Renew = null;
         try {
             retObjectProcessTrust13Renew = classInstance.Invoke("ProcessTrust13Renew", message == null ? null : message.getJCOInstance());
-            JCObject objProcessTrust13Renew = (JCObject)retObjectProcessTrust13Renew;
-            return new Message(objProcessTrust13Renew);
+            return new Message(retObjectProcessTrust13Renew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProcessTrust13Renew != null ? retObjectProcessTrust13Renew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProcessTrust13Renew != null ? retObjectProcessTrust13Renew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -273,10 +268,9 @@ public class IWSTrust13SyncContractImplementation extends NetObject implements I
         java.lang.Object retObjectProcessTrust13RenewResponse = null;
         try {
             retObjectProcessTrust13RenewResponse = classInstance.Invoke("ProcessTrust13RenewResponse", message == null ? null : message.getJCOInstance());
-            JCObject objProcessTrust13RenewResponse = (JCObject)retObjectProcessTrust13RenewResponse;
-            return new Message(objProcessTrust13RenewResponse);
+            return new Message(retObjectProcessTrust13RenewResponse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProcessTrust13RenewResponse != null ? retObjectProcessTrust13RenewResponse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProcessTrust13RenewResponse != null ? retObjectProcessTrust13RenewResponse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -296,10 +290,9 @@ public class IWSTrust13SyncContractImplementation extends NetObject implements I
         java.lang.Object retObjectProcessTrust13Validate = null;
         try {
             retObjectProcessTrust13Validate = classInstance.Invoke("ProcessTrust13Validate", message == null ? null : message.getJCOInstance());
-            JCObject objProcessTrust13Validate = (JCObject)retObjectProcessTrust13Validate;
-            return new Message(objProcessTrust13Validate);
+            return new Message(retObjectProcessTrust13Validate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProcessTrust13Validate != null ? retObjectProcessTrust13Validate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProcessTrust13Validate != null ? retObjectProcessTrust13Validate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -319,10 +312,9 @@ public class IWSTrust13SyncContractImplementation extends NetObject implements I
         java.lang.Object retObjectProcessTrust13ValidateResponse = null;
         try {
             retObjectProcessTrust13ValidateResponse = classInstance.Invoke("ProcessTrust13ValidateResponse", message == null ? null : message.getJCOInstance());
-            JCObject objProcessTrust13ValidateResponse = (JCObject)retObjectProcessTrust13ValidateResponse;
-            return new Message(objProcessTrust13ValidateResponse);
+            return new Message(retObjectProcessTrust13ValidateResponse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProcessTrust13ValidateResponse != null ? retObjectProcessTrust13ValidateResponse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProcessTrust13ValidateResponse != null ? retObjectProcessTrust13ValidateResponse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -182,10 +182,9 @@ public class WorkflowCompilationContext extends NetObject  {
         java.lang.Object retObjectGetAuthorizedTypes = null;
         try {
             retObjectGetAuthorizedTypes = classInstance.Invoke("GetAuthorizedTypes");
-            JCObject objGetAuthorizedTypes = (JCObject)retObjectGetAuthorizedTypes;
-            return new IList_1Implementation(objGetAuthorizedTypes);
+            return new IList_1Implementation(retObjectGetAuthorizedTypes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAuthorizedTypes != null ? retObjectGetAuthorizedTypes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAuthorizedTypes != null ? retObjectGetAuthorizedTypes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -206,10 +205,9 @@ public class WorkflowCompilationContext extends NetObject  {
         java.lang.Object retObjectCreateScope = null;
         try {
             retObjectCreateScope = classType.Invoke("CreateScope", serviceProvider == null ? null : serviceProvider.getJCOInstance());
-            JCObject objCreateScope = (JCObject)retObjectCreateScope;
-            return new IDisposableImplementation(objCreateScope);
+            return new IDisposableImplementation(retObjectCreateScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateScope != null ? retObjectCreateScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateScope != null ? retObjectCreateScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -295,10 +293,9 @@ public class WorkflowCompilationContext extends NetObject  {
         java.lang.Object retObjectCurrent = null;
         try {
             retObjectCurrent = classType.Get("Current");
-            JCObject val = (JCObject)retObjectCurrent;
-            return new WorkflowCompilationContext(val);
+            return new WorkflowCompilationContext(retObjectCurrent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrent != null ? retObjectCurrent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrent != null ? retObjectCurrent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

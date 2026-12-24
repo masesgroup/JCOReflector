@@ -174,10 +174,9 @@ public class MetadataItem extends NetObject  {
         java.lang.Object retObjectGetGeneralFacetDescriptions = null;
         try {
             retObjectGetGeneralFacetDescriptions = classType.Invoke("GetGeneralFacetDescriptions");
-            JCObject objGetGeneralFacetDescriptions = (JCObject)retObjectGetGeneralFacetDescriptions;
-            return new ReadOnlyCollection_1(objGetGeneralFacetDescriptions);
+            return new ReadOnlyCollection_1(retObjectGetGeneralFacetDescriptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetGeneralFacetDescriptions != null ? retObjectGetGeneralFacetDescriptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetGeneralFacetDescriptions != null ? retObjectGetGeneralFacetDescriptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -197,10 +196,9 @@ public class MetadataItem extends NetObject  {
         java.lang.Object retObjectGetBuiltInType = null;
         try {
             retObjectGetBuiltInType = classType.Invoke("GetBuiltInType", builtInTypeKind == null ? null : builtInTypeKind.getJCOInstance());
-            JCObject objGetBuiltInType = (JCObject)retObjectGetBuiltInType;
-            return new EdmType(objGetBuiltInType);
+            return new EdmType(retObjectGetBuiltInType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBuiltInType != null ? retObjectGetBuiltInType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBuiltInType != null ? retObjectGetBuiltInType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -223,10 +221,9 @@ public class MetadataItem extends NetObject  {
         java.lang.Object retObjectBuiltInTypeKind = null;
         try {
             retObjectBuiltInTypeKind = classInstance.Get("BuiltInTypeKind");
-            JCObject val = (JCObject)retObjectBuiltInTypeKind;
-            return new BuiltInTypeKind(val);
+            return new BuiltInTypeKind(retObjectBuiltInTypeKind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuiltInTypeKind != null ? retObjectBuiltInTypeKind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuiltInTypeKind != null ? retObjectBuiltInTypeKind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -245,10 +242,9 @@ public class MetadataItem extends NetObject  {
         java.lang.Object retObjectDocumentation = null;
         try {
             retObjectDocumentation = classInstance.Get("Documentation");
-            JCObject val = (JCObject)retObjectDocumentation;
-            return new Documentation(val);
+            return new Documentation(retObjectDocumentation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDocumentation != null ? retObjectDocumentation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDocumentation != null ? retObjectDocumentation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -296,10 +292,9 @@ public class MetadataItem extends NetObject  {
         java.lang.Object retObjectMetadataProperties = null;
         try {
             retObjectMetadataProperties = classInstance.Get("MetadataProperties");
-            JCObject val = (JCObject)retObjectMetadataProperties;
-            return new ReadOnlyMetadataCollection_1(val);
+            return new ReadOnlyMetadataCollection_1(retObjectMetadataProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMetadataProperties != null ? retObjectMetadataProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMetadataProperties != null ? retObjectMetadataProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

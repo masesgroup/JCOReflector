@@ -447,10 +447,9 @@ public class EnumerationOptions extends NetObject  {
         java.lang.Object retObjectAttributesToSkip = null;
         try {
             retObjectAttributesToSkip = classInstance.Get("AttributesToSkip");
-            JCObject val = (JCObject)retObjectAttributesToSkip;
-            return new FileAttributes(val);
+            return new FileAttributes(retObjectAttributesToSkip);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAttributesToSkip != null ? retObjectAttributesToSkip.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAttributesToSkip != null ? retObjectAttributesToSkip.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -486,10 +485,9 @@ public class EnumerationOptions extends NetObject  {
         java.lang.Object retObjectMatchCasing = null;
         try {
             retObjectMatchCasing = classInstance.Get("MatchCasing");
-            JCObject val = (JCObject)retObjectMatchCasing;
-            return new MatchCasing(val);
+            return new MatchCasing(retObjectMatchCasing);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMatchCasing != null ? retObjectMatchCasing.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMatchCasing != null ? retObjectMatchCasing.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -525,10 +523,9 @@ public class EnumerationOptions extends NetObject  {
         java.lang.Object retObjectMatchType = null;
         try {
             retObjectMatchType = classInstance.Get("MatchType");
-            JCObject val = (JCObject)retObjectMatchType;
-            return new MatchType(val);
+            return new MatchType(retObjectMatchType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMatchType != null ? retObjectMatchType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMatchType != null ? retObjectMatchType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -239,10 +239,9 @@ public class GridView extends system.windows.controls.ViewBase  {
         java.lang.Object retObjectGetColumnCollection = null;
         try {
             retObjectGetColumnCollection = classType.Invoke("GetColumnCollection", element == null ? null : element.getJCOInstance());
-            JCObject objGetColumnCollection = (JCObject)retObjectGetColumnCollection;
-            return new GridViewColumnCollection(objGetColumnCollection);
+            return new GridViewColumnCollection(retObjectGetColumnCollection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetColumnCollection != null ? retObjectGetColumnCollection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetColumnCollection != null ? retObjectGetColumnCollection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -382,10 +381,9 @@ public class GridView extends system.windows.controls.ViewBase  {
         java.lang.Object retObjectColumnHeaderToolTip = null;
         try {
             retObjectColumnHeaderToolTip = classInstance.Get("ColumnHeaderToolTip");
-            JCObject val = (JCObject)retObjectColumnHeaderToolTip;
-            return new NetObject(val);
+            return new NetObject(retObjectColumnHeaderToolTip);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColumnHeaderToolTip != null ? retObjectColumnHeaderToolTip.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColumnHeaderToolTip != null ? retObjectColumnHeaderToolTip.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -493,10 +491,9 @@ public class GridView extends system.windows.controls.ViewBase  {
         java.lang.Object retObjectColumnHeaderContextMenu = null;
         try {
             retObjectColumnHeaderContextMenu = classInstance.Get("ColumnHeaderContextMenu");
-            JCObject val = (JCObject)retObjectColumnHeaderContextMenu;
-            return new ContextMenu(val);
+            return new ContextMenu(retObjectColumnHeaderContextMenu);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColumnHeaderContextMenu != null ? retObjectColumnHeaderContextMenu.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColumnHeaderContextMenu != null ? retObjectColumnHeaderContextMenu.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -549,10 +546,9 @@ public class GridView extends system.windows.controls.ViewBase  {
         java.lang.Object retObjectColumnHeaderTemplateSelector = null;
         try {
             retObjectColumnHeaderTemplateSelector = classInstance.Get("ColumnHeaderTemplateSelector");
-            JCObject val = (JCObject)retObjectColumnHeaderTemplateSelector;
-            return new DataTemplateSelector(val);
+            return new DataTemplateSelector(retObjectColumnHeaderTemplateSelector);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColumnHeaderTemplateSelector != null ? retObjectColumnHeaderTemplateSelector.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColumnHeaderTemplateSelector != null ? retObjectColumnHeaderTemplateSelector.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -606,10 +602,9 @@ public class GridView extends system.windows.controls.ViewBase  {
         java.lang.Object retObjectColumns = null;
         try {
             retObjectColumns = classInstance.Get("Columns");
-            JCObject val = (JCObject)retObjectColumns;
-            return new GridViewColumnCollection(val);
+            return new GridViewColumnCollection(retObjectColumns);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColumns != null ? retObjectColumns.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColumns != null ? retObjectColumns.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -636,10 +631,9 @@ public class GridView extends system.windows.controls.ViewBase  {
         java.lang.Object retObjectColumnHeaderTemplate = null;
         try {
             retObjectColumnHeaderTemplate = classInstance.Get("ColumnHeaderTemplate");
-            JCObject val = (JCObject)retObjectColumnHeaderTemplate;
-            return new DataTemplate(val);
+            return new DataTemplate(retObjectColumnHeaderTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColumnHeaderTemplate != null ? retObjectColumnHeaderTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColumnHeaderTemplate != null ? retObjectColumnHeaderTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -684,10 +678,9 @@ public class GridView extends system.windows.controls.ViewBase  {
         java.lang.Object retObjectGridViewItemContainerStyleKey = null;
         try {
             retObjectGridViewItemContainerStyleKey = classType.Get("GridViewItemContainerStyleKey");
-            JCObject val = (JCObject)retObjectGridViewItemContainerStyleKey;
-            return new ResourceKey(val);
+            return new ResourceKey(retObjectGridViewItemContainerStyleKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGridViewItemContainerStyleKey != null ? retObjectGridViewItemContainerStyleKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGridViewItemContainerStyleKey != null ? retObjectGridViewItemContainerStyleKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -706,10 +699,9 @@ public class GridView extends system.windows.controls.ViewBase  {
         java.lang.Object retObjectGridViewScrollViewerStyleKey = null;
         try {
             retObjectGridViewScrollViewerStyleKey = classType.Get("GridViewScrollViewerStyleKey");
-            JCObject val = (JCObject)retObjectGridViewScrollViewerStyleKey;
-            return new ResourceKey(val);
+            return new ResourceKey(retObjectGridViewScrollViewerStyleKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGridViewScrollViewerStyleKey != null ? retObjectGridViewScrollViewerStyleKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGridViewScrollViewerStyleKey != null ? retObjectGridViewScrollViewerStyleKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -728,10 +720,9 @@ public class GridView extends system.windows.controls.ViewBase  {
         java.lang.Object retObjectGridViewStyleKey = null;
         try {
             retObjectGridViewStyleKey = classType.Get("GridViewStyleKey");
-            JCObject val = (JCObject)retObjectGridViewStyleKey;
-            return new ResourceKey(val);
+            return new ResourceKey(retObjectGridViewStyleKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGridViewStyleKey != null ? retObjectGridViewStyleKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGridViewStyleKey != null ? retObjectGridViewStyleKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -758,10 +749,9 @@ public class GridView extends system.windows.controls.ViewBase  {
         java.lang.Object retObjectColumnHeaderContainerStyle = null;
         try {
             retObjectColumnHeaderContainerStyle = classInstance.Get("ColumnHeaderContainerStyle");
-            JCObject val = (JCObject)retObjectColumnHeaderContainerStyle;
-            return new Style(val);
+            return new Style(retObjectColumnHeaderContainerStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColumnHeaderContainerStyle != null ? retObjectColumnHeaderContainerStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColumnHeaderContainerStyle != null ? retObjectColumnHeaderContainerStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

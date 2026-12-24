@@ -185,10 +185,9 @@ public class ImportScope extends system.ValueType  {
         java.lang.Object retObjectGetImports = null;
         try {
             retObjectGetImports = classInstance.Invoke("GetImports");
-            JCObject objGetImports = (JCObject)retObjectGetImports;
-            return new ImportDefinitionCollection(objGetImports);
+            return new ImportDefinitionCollection(retObjectGetImports);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetImports != null ? retObjectGetImports.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetImports != null ? retObjectGetImports.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -214,10 +213,9 @@ public class ImportScope extends system.ValueType  {
         java.lang.Object retObjectImportsBlob = null;
         try {
             retObjectImportsBlob = classInstance.Get("ImportsBlob");
-            JCObject val = (JCObject)retObjectImportsBlob;
-            return new BlobHandle(val);
+            return new BlobHandle(retObjectImportsBlob);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportsBlob != null ? retObjectImportsBlob.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportsBlob != null ? retObjectImportsBlob.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -239,10 +237,9 @@ public class ImportScope extends system.ValueType  {
         java.lang.Object retObjectParent = null;
         try {
             retObjectParent = classInstance.Get("Parent");
-            JCObject val = (JCObject)retObjectParent;
-            return new ImportScopeHandle(val);
+            return new ImportScopeHandle(retObjectParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -693,10 +693,9 @@ public class SlhDsa extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGenerateKey = null;
         try {
             retObjectGenerateKey = classType.Invoke("GenerateKey", algorithm == null ? null : algorithm.getJCOInstance());
-            JCObject objGenerateKey = (JCObject)retObjectGenerateKey;
-            return new SlhDsa(objGenerateKey);
+            return new SlhDsa(retObjectGenerateKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGenerateKey != null ? retObjectGenerateKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGenerateKey != null ? retObjectGenerateKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -730,10 +729,9 @@ public class SlhDsa extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportEncryptedPkcs8PrivateKey = null;
         try {
             retObjectImportEncryptedPkcs8PrivateKey = classType.Invoke("ImportEncryptedPkcs8PrivateKey", password, source);
-            JCObject objImportEncryptedPkcs8PrivateKey = (JCObject)retObjectImportEncryptedPkcs8PrivateKey;
-            return new SlhDsa(objImportEncryptedPkcs8PrivateKey);
+            return new SlhDsa(retObjectImportEncryptedPkcs8PrivateKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportEncryptedPkcs8PrivateKey != null ? retObjectImportEncryptedPkcs8PrivateKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportEncryptedPkcs8PrivateKey != null ? retObjectImportEncryptedPkcs8PrivateKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -767,10 +765,9 @@ public class SlhDsa extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportEncryptedPkcs8PrivateKey = null;
         try {
             retObjectImportEncryptedPkcs8PrivateKey = classType.Invoke("ImportEncryptedPkcs8PrivateKey", dupParam0, dupParam1.getJCRefOut());
-            JCObject objImportEncryptedPkcs8PrivateKey = (JCObject)retObjectImportEncryptedPkcs8PrivateKey;
-            return new SlhDsa(objImportEncryptedPkcs8PrivateKey);
+            return new SlhDsa(retObjectImportEncryptedPkcs8PrivateKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportEncryptedPkcs8PrivateKey != null ? retObjectImportEncryptedPkcs8PrivateKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportEncryptedPkcs8PrivateKey != null ? retObjectImportEncryptedPkcs8PrivateKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -804,10 +801,9 @@ public class SlhDsa extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportFromEncryptedPem = null;
         try {
             retObjectImportFromEncryptedPem = classType.Invoke("ImportFromEncryptedPem", source, passwordBytes);
-            JCObject objImportFromEncryptedPem = (JCObject)retObjectImportFromEncryptedPem;
-            return new SlhDsa(objImportFromEncryptedPem);
+            return new SlhDsa(retObjectImportFromEncryptedPem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportFromEncryptedPem != null ? retObjectImportFromEncryptedPem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportFromEncryptedPem != null ? retObjectImportFromEncryptedPem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -841,10 +837,9 @@ public class SlhDsa extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportFromEncryptedPem = null;
         try {
             retObjectImportFromEncryptedPem = classType.Invoke("ImportFromEncryptedPem", dupParam0, dupParam1.getJCRefOut());
-            JCObject objImportFromEncryptedPem = (JCObject)retObjectImportFromEncryptedPem;
-            return new SlhDsa(objImportFromEncryptedPem);
+            return new SlhDsa(retObjectImportFromEncryptedPem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportFromEncryptedPem != null ? retObjectImportFromEncryptedPem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportFromEncryptedPem != null ? retObjectImportFromEncryptedPem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -878,10 +873,9 @@ public class SlhDsa extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportFromEncryptedPem = null;
         try {
             retObjectImportFromEncryptedPem = classType.Invoke("ImportFromEncryptedPem", source, password);
-            JCObject objImportFromEncryptedPem = (JCObject)retObjectImportFromEncryptedPem;
-            return new SlhDsa(objImportFromEncryptedPem);
+            return new SlhDsa(retObjectImportFromEncryptedPem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportFromEncryptedPem != null ? retObjectImportFromEncryptedPem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportFromEncryptedPem != null ? retObjectImportFromEncryptedPem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -914,10 +908,9 @@ public class SlhDsa extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportFromPem = null;
         try {
             retObjectImportFromPem = classType.Invoke("ImportFromPem", source);
-            JCObject objImportFromPem = (JCObject)retObjectImportFromPem;
-            return new SlhDsa(objImportFromPem);
+            return new SlhDsa(retObjectImportFromPem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportFromPem != null ? retObjectImportFromPem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportFromPem != null ? retObjectImportFromPem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -949,10 +942,9 @@ public class SlhDsa extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportPkcs8PrivateKey = null;
         try {
             retObjectImportPkcs8PrivateKey = classType.Invoke("ImportPkcs8PrivateKey", (java.lang.Object)source);
-            JCObject objImportPkcs8PrivateKey = (JCObject)retObjectImportPkcs8PrivateKey;
-            return new SlhDsa(objImportPkcs8PrivateKey);
+            return new SlhDsa(retObjectImportPkcs8PrivateKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportPkcs8PrivateKey != null ? retObjectImportPkcs8PrivateKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportPkcs8PrivateKey != null ? retObjectImportPkcs8PrivateKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -984,10 +976,9 @@ public class SlhDsa extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportPkcs8PrivateKey = null;
         try {
             retObjectImportPkcs8PrivateKey = classType.Invoke("ImportPkcs8PrivateKey", (java.lang.Object)dupParam0.getJCRefOut());
-            JCObject objImportPkcs8PrivateKey = (JCObject)retObjectImportPkcs8PrivateKey;
-            return new SlhDsa(objImportPkcs8PrivateKey);
+            return new SlhDsa(retObjectImportPkcs8PrivateKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportPkcs8PrivateKey != null ? retObjectImportPkcs8PrivateKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportPkcs8PrivateKey != null ? retObjectImportPkcs8PrivateKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1017,10 +1008,9 @@ public class SlhDsa extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportSlhDsaPrivateKey = null;
         try {
             retObjectImportSlhDsaPrivateKey = classType.Invoke("ImportSlhDsaPrivateKey", algorithm == null ? null : algorithm.getJCOInstance(), source);
-            JCObject objImportSlhDsaPrivateKey = (JCObject)retObjectImportSlhDsaPrivateKey;
-            return new SlhDsa(objImportSlhDsaPrivateKey);
+            return new SlhDsa(retObjectImportSlhDsaPrivateKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportSlhDsaPrivateKey != null ? retObjectImportSlhDsaPrivateKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportSlhDsaPrivateKey != null ? retObjectImportSlhDsaPrivateKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1050,10 +1040,9 @@ public class SlhDsa extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportSlhDsaPrivateKey = null;
         try {
             retObjectImportSlhDsaPrivateKey = classType.Invoke("ImportSlhDsaPrivateKey", dupParam0 == null ? null : dupParam0.getJCOInstance(), dupParam1.getJCRefOut());
-            JCObject objImportSlhDsaPrivateKey = (JCObject)retObjectImportSlhDsaPrivateKey;
-            return new SlhDsa(objImportSlhDsaPrivateKey);
+            return new SlhDsa(retObjectImportSlhDsaPrivateKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportSlhDsaPrivateKey != null ? retObjectImportSlhDsaPrivateKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportSlhDsaPrivateKey != null ? retObjectImportSlhDsaPrivateKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1083,10 +1072,9 @@ public class SlhDsa extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportSlhDsaPublicKey = null;
         try {
             retObjectImportSlhDsaPublicKey = classType.Invoke("ImportSlhDsaPublicKey", algorithm == null ? null : algorithm.getJCOInstance(), source);
-            JCObject objImportSlhDsaPublicKey = (JCObject)retObjectImportSlhDsaPublicKey;
-            return new SlhDsa(objImportSlhDsaPublicKey);
+            return new SlhDsa(retObjectImportSlhDsaPublicKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportSlhDsaPublicKey != null ? retObjectImportSlhDsaPublicKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportSlhDsaPublicKey != null ? retObjectImportSlhDsaPublicKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1116,10 +1104,9 @@ public class SlhDsa extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportSlhDsaPublicKey = null;
         try {
             retObjectImportSlhDsaPublicKey = classType.Invoke("ImportSlhDsaPublicKey", dupParam0 == null ? null : dupParam0.getJCOInstance(), dupParam1.getJCRefOut());
-            JCObject objImportSlhDsaPublicKey = (JCObject)retObjectImportSlhDsaPublicKey;
-            return new SlhDsa(objImportSlhDsaPublicKey);
+            return new SlhDsa(retObjectImportSlhDsaPublicKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportSlhDsaPublicKey != null ? retObjectImportSlhDsaPublicKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportSlhDsaPublicKey != null ? retObjectImportSlhDsaPublicKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1151,10 +1138,9 @@ public class SlhDsa extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportSubjectPublicKeyInfo = null;
         try {
             retObjectImportSubjectPublicKeyInfo = classType.Invoke("ImportSubjectPublicKeyInfo", (java.lang.Object)source);
-            JCObject objImportSubjectPublicKeyInfo = (JCObject)retObjectImportSubjectPublicKeyInfo;
-            return new SlhDsa(objImportSubjectPublicKeyInfo);
+            return new SlhDsa(retObjectImportSubjectPublicKeyInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportSubjectPublicKeyInfo != null ? retObjectImportSubjectPublicKeyInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportSubjectPublicKeyInfo != null ? retObjectImportSubjectPublicKeyInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1186,10 +1172,9 @@ public class SlhDsa extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportSubjectPublicKeyInfo = null;
         try {
             retObjectImportSubjectPublicKeyInfo = classType.Invoke("ImportSubjectPublicKeyInfo", (java.lang.Object)dupParam0.getJCRefOut());
-            JCObject objImportSubjectPublicKeyInfo = (JCObject)retObjectImportSubjectPublicKeyInfo;
-            return new SlhDsa(objImportSubjectPublicKeyInfo);
+            return new SlhDsa(retObjectImportSubjectPublicKeyInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportSubjectPublicKeyInfo != null ? retObjectImportSubjectPublicKeyInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportSubjectPublicKeyInfo != null ? retObjectImportSubjectPublicKeyInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1367,10 +1352,9 @@ public class SlhDsa extends NetObject implements AutoCloseable {
         java.lang.Object retObjectAlgorithm = null;
         try {
             retObjectAlgorithm = classInstance.Get("Algorithm");
-            JCObject val = (JCObject)retObjectAlgorithm;
-            return new SlhDsaAlgorithm(val);
+            return new SlhDsaAlgorithm(retObjectAlgorithm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAlgorithm != null ? retObjectAlgorithm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAlgorithm != null ? retObjectAlgorithm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

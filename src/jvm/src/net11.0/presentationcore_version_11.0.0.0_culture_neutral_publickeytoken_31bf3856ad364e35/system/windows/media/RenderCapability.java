@@ -449,10 +449,9 @@ public class RenderCapability extends NetObject  {
         java.lang.Object retObjectMaxHardwareTextureSize = null;
         try {
             retObjectMaxHardwareTextureSize = classType.Get("MaxHardwareTextureSize");
-            JCObject val = (JCObject)retObjectMaxHardwareTextureSize;
-            return new Size(val);
+            return new Size(retObjectMaxHardwareTextureSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaxHardwareTextureSize != null ? retObjectMaxHardwareTextureSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaxHardwareTextureSize != null ? retObjectMaxHardwareTextureSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

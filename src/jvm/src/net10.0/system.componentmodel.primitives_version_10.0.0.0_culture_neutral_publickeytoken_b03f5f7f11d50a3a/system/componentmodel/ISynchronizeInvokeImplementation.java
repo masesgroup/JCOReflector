@@ -159,10 +159,9 @@ public class ISynchronizeInvokeImplementation extends NetObject implements ISync
         java.lang.Object retObjectEndInvoke = null;
         try {
             retObjectEndInvoke = classInstance.Invoke("EndInvoke", result == null ? null : result.getJCOInstance());
-            JCObject objEndInvoke = (JCObject)retObjectEndInvoke;
-            return new NetObject(objEndInvoke);
+            return new NetObject(retObjectEndInvoke);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndInvoke != null ? retObjectEndInvoke.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndInvoke != null ? retObjectEndInvoke.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

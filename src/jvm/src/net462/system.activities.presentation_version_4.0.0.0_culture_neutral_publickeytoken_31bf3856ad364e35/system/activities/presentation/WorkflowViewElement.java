@@ -536,10 +536,9 @@ public class WorkflowViewElement extends system.windows.controls.ContentControl 
         java.lang.Object retObjectContext = null;
         try {
             retObjectContext = classInstance.Get("Context");
-            JCObject val = (JCObject)retObjectContext;
-            return new EditingContext(val);
+            return new EditingContext(retObjectContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContext != null ? retObjectContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContext != null ? retObjectContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -591,10 +590,9 @@ public class WorkflowViewElement extends system.windows.controls.ContentControl 
         java.lang.Object retObjectModelItem = null;
         try {
             retObjectModelItem = classInstance.Get("ModelItem");
-            JCObject val = (JCObject)retObjectModelItem;
-            return new ModelItem(val);
+            return new ModelItem(retObjectModelItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectModelItem != null ? retObjectModelItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectModelItem != null ? retObjectModelItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -638,10 +636,9 @@ public class WorkflowViewElement extends system.windows.controls.ContentControl 
         java.lang.Object retObjectDragHandle = null;
         try {
             retObjectDragHandle = classInstance.Get("DragHandle");
-            JCObject val = (JCObject)retObjectDragHandle;
-            return new FrameworkElement(val);
+            return new FrameworkElement(retObjectDragHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDragHandle != null ? retObjectDragHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDragHandle != null ? retObjectDragHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

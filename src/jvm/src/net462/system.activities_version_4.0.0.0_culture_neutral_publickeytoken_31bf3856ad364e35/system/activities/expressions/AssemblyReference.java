@@ -215,10 +215,9 @@ public class AssemblyReference extends NetObject  {
         java.lang.Object retObjectAssembly = null;
         try {
             retObjectAssembly = classInstance.Get("Assembly");
-            JCObject val = (JCObject)retObjectAssembly;
-            return new Assembly(val);
+            return new Assembly(retObjectAssembly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAssembly != null ? retObjectAssembly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAssembly != null ? retObjectAssembly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -264,10 +263,9 @@ public class AssemblyReference extends NetObject  {
         java.lang.Object retObjectAssemblyName = null;
         try {
             retObjectAssemblyName = classInstance.Get("AssemblyName");
-            JCObject val = (JCObject)retObjectAssemblyName;
-            return new AssemblyName(val);
+            return new AssemblyName(retObjectAssemblyName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAssemblyName != null ? retObjectAssemblyName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAssemblyName != null ? retObjectAssemblyName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

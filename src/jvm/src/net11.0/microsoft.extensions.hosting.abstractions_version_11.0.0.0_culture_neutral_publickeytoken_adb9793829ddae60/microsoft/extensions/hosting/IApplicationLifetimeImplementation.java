@@ -177,10 +177,9 @@ public class IApplicationLifetimeImplementation extends NetObject implements IAp
         java.lang.Object retObjectApplicationStarted = null;
         try {
             retObjectApplicationStarted = classInstance.Get("ApplicationStarted");
-            JCObject val = (JCObject)retObjectApplicationStarted;
-            return new CancellationToken(val);
+            return new CancellationToken(retObjectApplicationStarted);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectApplicationStarted != null ? retObjectApplicationStarted.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectApplicationStarted != null ? retObjectApplicationStarted.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -199,10 +198,9 @@ public class IApplicationLifetimeImplementation extends NetObject implements IAp
         java.lang.Object retObjectApplicationStopped = null;
         try {
             retObjectApplicationStopped = classInstance.Get("ApplicationStopped");
-            JCObject val = (JCObject)retObjectApplicationStopped;
-            return new CancellationToken(val);
+            return new CancellationToken(retObjectApplicationStopped);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectApplicationStopped != null ? retObjectApplicationStopped.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectApplicationStopped != null ? retObjectApplicationStopped.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -221,10 +219,9 @@ public class IApplicationLifetimeImplementation extends NetObject implements IAp
         java.lang.Object retObjectApplicationStopping = null;
         try {
             retObjectApplicationStopping = classInstance.Get("ApplicationStopping");
-            JCObject val = (JCObject)retObjectApplicationStopping;
-            return new CancellationToken(val);
+            return new CancellationToken(retObjectApplicationStopping);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectApplicationStopping != null ? retObjectApplicationStopping.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectApplicationStopping != null ? retObjectApplicationStopping.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -282,10 +282,9 @@ public class EventLogSession extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetLogNames = null;
         try {
             retObjectGetLogNames = classInstance.Invoke("GetLogNames");
-            JCObject objGetLogNames = (JCObject)retObjectGetLogNames;
-            return new IEnumerable_1Implementation(objGetLogNames);
+            return new IEnumerable_1Implementation(retObjectGetLogNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLogNames != null ? retObjectGetLogNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLogNames != null ? retObjectGetLogNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -319,10 +318,9 @@ public class EventLogSession extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetProviderNames = null;
         try {
             retObjectGetProviderNames = classInstance.Invoke("GetProviderNames");
-            JCObject objGetProviderNames = (JCObject)retObjectGetProviderNames;
-            return new IEnumerable_1Implementation(objGetProviderNames);
+            return new IEnumerable_1Implementation(retObjectGetProviderNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetProviderNames != null ? retObjectGetProviderNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetProviderNames != null ? retObjectGetProviderNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -365,10 +363,9 @@ public class EventLogSession extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetLogInformation = null;
         try {
             retObjectGetLogInformation = classInstance.Invoke("GetLogInformation", logName, pathType == null ? null : pathType.getJCOInstance());
-            JCObject objGetLogInformation = (JCObject)retObjectGetLogInformation;
-            return new EventLogInformation(objGetLogInformation);
+            return new EventLogInformation(retObjectGetLogInformation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLogInformation != null ? retObjectGetLogInformation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLogInformation != null ? retObjectGetLogInformation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -659,10 +656,9 @@ public class EventLogSession extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGlobalSession = null;
         try {
             retObjectGlobalSession = classType.Get("GlobalSession");
-            JCObject val = (JCObject)retObjectGlobalSession;
-            return new EventLogSession(val);
+            return new EventLogSession(retObjectGlobalSession);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGlobalSession != null ? retObjectGlobalSession.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGlobalSession != null ? retObjectGlobalSession.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

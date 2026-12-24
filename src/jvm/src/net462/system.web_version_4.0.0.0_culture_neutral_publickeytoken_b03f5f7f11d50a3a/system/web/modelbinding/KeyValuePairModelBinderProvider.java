@@ -198,10 +198,9 @@ public class KeyValuePairModelBinderProvider extends system.web.modelbinding.Mod
         java.lang.Object retObjectGetBinder = null;
         try {
             retObjectGetBinder = classInstance.Invoke("GetBinder", modelBindingExecutionContext == null ? null : modelBindingExecutionContext.getJCOInstance(), bindingContext == null ? null : bindingContext.getJCOInstance());
-            JCObject objGetBinder = (JCObject)retObjectGetBinder;
-            return new IModelBinderImplementation(objGetBinder);
+            return new IModelBinderImplementation(retObjectGetBinder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBinder != null ? retObjectGetBinder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBinder != null ? retObjectGetBinder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

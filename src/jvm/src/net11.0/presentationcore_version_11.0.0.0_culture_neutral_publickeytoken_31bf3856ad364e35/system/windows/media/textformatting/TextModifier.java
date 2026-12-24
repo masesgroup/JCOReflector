@@ -172,10 +172,9 @@ public class TextModifier extends system.windows.media.textformatting.TextRun  {
         java.lang.Object retObjectModifyProperties = null;
         try {
             retObjectModifyProperties = classInstance.Invoke("ModifyProperties", properties == null ? null : properties.getJCOInstance());
-            JCObject objModifyProperties = (JCObject)retObjectModifyProperties;
-            return new TextRunProperties(objModifyProperties);
+            return new TextRunProperties(retObjectModifyProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectModifyProperties != null ? retObjectModifyProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectModifyProperties != null ? retObjectModifyProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -219,10 +218,9 @@ public class TextModifier extends system.windows.media.textformatting.TextRun  {
         java.lang.Object retObjectFlowDirection = null;
         try {
             retObjectFlowDirection = classInstance.Get("FlowDirection");
-            JCObject val = (JCObject)retObjectFlowDirection;
-            return new FlowDirection(val);
+            return new FlowDirection(retObjectFlowDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlowDirection != null ? retObjectFlowDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlowDirection != null ? retObjectFlowDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

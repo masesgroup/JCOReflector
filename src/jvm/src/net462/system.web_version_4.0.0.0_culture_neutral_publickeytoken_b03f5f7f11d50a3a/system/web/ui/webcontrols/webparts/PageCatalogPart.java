@@ -204,10 +204,9 @@ public class PageCatalogPart extends system.web.ui.webcontrols.webparts.CatalogP
         java.lang.Object retObjectGetWebPart = null;
         try {
             retObjectGetWebPart = classInstance.Invoke("GetWebPart", description == null ? null : description.getJCOInstance());
-            JCObject objGetWebPart = (JCObject)retObjectGetWebPart;
-            return new WebPart(objGetWebPart);
+            return new WebPart(retObjectGetWebPart);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetWebPart != null ? retObjectGetWebPart.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetWebPart != null ? retObjectGetWebPart.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -234,10 +233,9 @@ public class PageCatalogPart extends system.web.ui.webcontrols.webparts.CatalogP
         java.lang.Object retObjectGetAvailableWebPartDescriptions = null;
         try {
             retObjectGetAvailableWebPartDescriptions = classInstance.Invoke("GetAvailableWebPartDescriptions");
-            JCObject objGetAvailableWebPartDescriptions = (JCObject)retObjectGetAvailableWebPartDescriptions;
-            return new WebPartDescriptionCollection(objGetAvailableWebPartDescriptions);
+            return new WebPartDescriptionCollection(retObjectGetAvailableWebPartDescriptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAvailableWebPartDescriptions != null ? retObjectGetAvailableWebPartDescriptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAvailableWebPartDescriptions != null ? retObjectGetAvailableWebPartDescriptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

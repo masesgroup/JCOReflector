@@ -176,10 +176,9 @@ public class StylusButton extends NetObject  {
         java.lang.Object retObjectGuid = null;
         try {
             retObjectGuid = classInstance.Get("Guid");
-            JCObject val = (JCObject)retObjectGuid;
-            return new Guid(val);
+            return new Guid(retObjectGuid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGuid != null ? retObjectGuid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGuid != null ? retObjectGuid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -226,10 +225,9 @@ public class StylusButton extends NetObject  {
         java.lang.Object retObjectStylusButtonState = null;
         try {
             retObjectStylusButtonState = classInstance.Get("StylusButtonState");
-            JCObject val = (JCObject)retObjectStylusButtonState;
-            return new StylusButtonState(val);
+            return new StylusButtonState(retObjectStylusButtonState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStylusButtonState != null ? retObjectStylusButtonState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStylusButtonState != null ? retObjectStylusButtonState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -248,10 +246,9 @@ public class StylusButton extends NetObject  {
         java.lang.Object retObjectStylusDevice = null;
         try {
             retObjectStylusDevice = classInstance.Get("StylusDevice");
-            JCObject val = (JCObject)retObjectStylusDevice;
-            return new StylusDevice(val);
+            return new StylusDevice(retObjectStylusDevice);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStylusDevice != null ? retObjectStylusDevice.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStylusDevice != null ? retObjectStylusDevice.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

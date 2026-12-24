@@ -240,10 +240,9 @@ public class AccessControlEntry extends NetObject  {
         java.lang.Object retObjectEntryType = null;
         try {
             retObjectEntryType = classInstance.Get("EntryType");
-            JCObject val = (JCObject)retObjectEntryType;
-            return new AccessControlEntryType(val);
+            return new AccessControlEntryType(retObjectEntryType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEntryType != null ? retObjectEntryType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEntryType != null ? retObjectEntryType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -294,10 +293,9 @@ public class AccessControlEntry extends NetObject  {
         java.lang.Object retObjectGenericAccessRights = null;
         try {
             retObjectGenericAccessRights = classInstance.Get("GenericAccessRights");
-            JCObject val = (JCObject)retObjectGenericAccessRights;
-            return new GenericAccessRights(val);
+            return new GenericAccessRights(retObjectGenericAccessRights);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGenericAccessRights != null ? retObjectGenericAccessRights.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGenericAccessRights != null ? retObjectGenericAccessRights.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -348,10 +346,9 @@ public class AccessControlEntry extends NetObject  {
         java.lang.Object retObjectStandardAccessRights = null;
         try {
             retObjectStandardAccessRights = classInstance.Get("StandardAccessRights");
-            JCObject val = (JCObject)retObjectStandardAccessRights;
-            return new StandardAccessRights(val);
+            return new StandardAccessRights(retObjectStandardAccessRights);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStandardAccessRights != null ? retObjectStandardAccessRights.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStandardAccessRights != null ? retObjectStandardAccessRights.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -402,10 +399,9 @@ public class AccessControlEntry extends NetObject  {
         java.lang.Object retObjectTrustee = null;
         try {
             retObjectTrustee = classInstance.Get("Trustee");
-            JCObject val = (JCObject)retObjectTrustee;
-            return new Trustee(val);
+            return new Trustee(retObjectTrustee);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrustee != null ? retObjectTrustee.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrustee != null ? retObjectTrustee.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

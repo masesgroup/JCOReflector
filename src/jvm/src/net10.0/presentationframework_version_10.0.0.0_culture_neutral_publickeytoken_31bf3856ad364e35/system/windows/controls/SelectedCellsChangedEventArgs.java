@@ -233,10 +233,9 @@ public class SelectedCellsChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectAddedCells = null;
         try {
             retObjectAddedCells = classInstance.Get("AddedCells");
-            JCObject val = (JCObject)retObjectAddedCells;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectAddedCells);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddedCells != null ? retObjectAddedCells.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddedCells != null ? retObjectAddedCells.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -255,10 +254,9 @@ public class SelectedCellsChangedEventArgs extends system.EventArgs  {
         java.lang.Object retObjectRemovedCells = null;
         try {
             retObjectRemovedCells = classInstance.Get("RemovedCells");
-            JCObject val = (JCObject)retObjectRemovedCells;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectRemovedCells);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemovedCells != null ? retObjectRemovedCells.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemovedCells != null ? retObjectRemovedCells.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

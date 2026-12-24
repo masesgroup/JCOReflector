@@ -173,10 +173,9 @@ public class Activity_1<TResult extends IJCOBridgeReflected> extends system.acti
         java.lang.Object retObjectResult = null;
         try {
             retObjectResult = classInstance.Get("Result");
-            JCObject val = (JCObject)retObjectResult;
-            return new OutArgument_1(val);
+            return new OutArgument_1(retObjectResult);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResult != null ? retObjectResult.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResult != null ? retObjectResult.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

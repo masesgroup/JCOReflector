@@ -221,10 +221,9 @@ public class CngKeyBlobFormat extends NetObject  {
         java.lang.Object retObjectEccFullPrivateBlob = null;
         try {
             retObjectEccFullPrivateBlob = classType.Get("EccFullPrivateBlob");
-            JCObject val = (JCObject)retObjectEccFullPrivateBlob;
-            return new CngKeyBlobFormat(val);
+            return new CngKeyBlobFormat(retObjectEccFullPrivateBlob);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEccFullPrivateBlob != null ? retObjectEccFullPrivateBlob.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEccFullPrivateBlob != null ? retObjectEccFullPrivateBlob.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -245,10 +244,9 @@ public class CngKeyBlobFormat extends NetObject  {
         java.lang.Object retObjectEccFullPublicBlob = null;
         try {
             retObjectEccFullPublicBlob = classType.Get("EccFullPublicBlob");
-            JCObject val = (JCObject)retObjectEccFullPublicBlob;
-            return new CngKeyBlobFormat(val);
+            return new CngKeyBlobFormat(retObjectEccFullPublicBlob);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEccFullPublicBlob != null ? retObjectEccFullPublicBlob.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEccFullPublicBlob != null ? retObjectEccFullPublicBlob.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -269,10 +267,9 @@ public class CngKeyBlobFormat extends NetObject  {
         java.lang.Object retObjectEccPrivateBlob = null;
         try {
             retObjectEccPrivateBlob = classType.Get("EccPrivateBlob");
-            JCObject val = (JCObject)retObjectEccPrivateBlob;
-            return new CngKeyBlobFormat(val);
+            return new CngKeyBlobFormat(retObjectEccPrivateBlob);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEccPrivateBlob != null ? retObjectEccPrivateBlob.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEccPrivateBlob != null ? retObjectEccPrivateBlob.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -293,10 +290,9 @@ public class CngKeyBlobFormat extends NetObject  {
         java.lang.Object retObjectEccPublicBlob = null;
         try {
             retObjectEccPublicBlob = classType.Get("EccPublicBlob");
-            JCObject val = (JCObject)retObjectEccPublicBlob;
-            return new CngKeyBlobFormat(val);
+            return new CngKeyBlobFormat(retObjectEccPublicBlob);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEccPublicBlob != null ? retObjectEccPublicBlob.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEccPublicBlob != null ? retObjectEccPublicBlob.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -317,10 +313,9 @@ public class CngKeyBlobFormat extends NetObject  {
         java.lang.Object retObjectGenericPrivateBlob = null;
         try {
             retObjectGenericPrivateBlob = classType.Get("GenericPrivateBlob");
-            JCObject val = (JCObject)retObjectGenericPrivateBlob;
-            return new CngKeyBlobFormat(val);
+            return new CngKeyBlobFormat(retObjectGenericPrivateBlob);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGenericPrivateBlob != null ? retObjectGenericPrivateBlob.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGenericPrivateBlob != null ? retObjectGenericPrivateBlob.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -341,10 +336,9 @@ public class CngKeyBlobFormat extends NetObject  {
         java.lang.Object retObjectGenericPublicBlob = null;
         try {
             retObjectGenericPublicBlob = classType.Get("GenericPublicBlob");
-            JCObject val = (JCObject)retObjectGenericPublicBlob;
-            return new CngKeyBlobFormat(val);
+            return new CngKeyBlobFormat(retObjectGenericPublicBlob);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGenericPublicBlob != null ? retObjectGenericPublicBlob.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGenericPublicBlob != null ? retObjectGenericPublicBlob.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -365,10 +359,9 @@ public class CngKeyBlobFormat extends NetObject  {
         java.lang.Object retObjectMLKemPrivateBlob = null;
         try {
             retObjectMLKemPrivateBlob = classType.Get("MLKemPrivateBlob");
-            JCObject val = (JCObject)retObjectMLKemPrivateBlob;
-            return new CngKeyBlobFormat(val);
+            return new CngKeyBlobFormat(retObjectMLKemPrivateBlob);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMLKemPrivateBlob != null ? retObjectMLKemPrivateBlob.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMLKemPrivateBlob != null ? retObjectMLKemPrivateBlob.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,10 +382,9 @@ public class CngKeyBlobFormat extends NetObject  {
         java.lang.Object retObjectMLKemPrivateSeedBlob = null;
         try {
             retObjectMLKemPrivateSeedBlob = classType.Get("MLKemPrivateSeedBlob");
-            JCObject val = (JCObject)retObjectMLKemPrivateSeedBlob;
-            return new CngKeyBlobFormat(val);
+            return new CngKeyBlobFormat(retObjectMLKemPrivateSeedBlob);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMLKemPrivateSeedBlob != null ? retObjectMLKemPrivateSeedBlob.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMLKemPrivateSeedBlob != null ? retObjectMLKemPrivateSeedBlob.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -413,10 +405,9 @@ public class CngKeyBlobFormat extends NetObject  {
         java.lang.Object retObjectMLKemPublicBlob = null;
         try {
             retObjectMLKemPublicBlob = classType.Get("MLKemPublicBlob");
-            JCObject val = (JCObject)retObjectMLKemPublicBlob;
-            return new CngKeyBlobFormat(val);
+            return new CngKeyBlobFormat(retObjectMLKemPublicBlob);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMLKemPublicBlob != null ? retObjectMLKemPublicBlob.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMLKemPublicBlob != null ? retObjectMLKemPublicBlob.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -437,10 +428,9 @@ public class CngKeyBlobFormat extends NetObject  {
         java.lang.Object retObjectOpaqueTransportBlob = null;
         try {
             retObjectOpaqueTransportBlob = classType.Get("OpaqueTransportBlob");
-            JCObject val = (JCObject)retObjectOpaqueTransportBlob;
-            return new CngKeyBlobFormat(val);
+            return new CngKeyBlobFormat(retObjectOpaqueTransportBlob);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpaqueTransportBlob != null ? retObjectOpaqueTransportBlob.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpaqueTransportBlob != null ? retObjectOpaqueTransportBlob.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -461,10 +451,9 @@ public class CngKeyBlobFormat extends NetObject  {
         java.lang.Object retObjectPkcs8PrivateBlob = null;
         try {
             retObjectPkcs8PrivateBlob = classType.Get("Pkcs8PrivateBlob");
-            JCObject val = (JCObject)retObjectPkcs8PrivateBlob;
-            return new CngKeyBlobFormat(val);
+            return new CngKeyBlobFormat(retObjectPkcs8PrivateBlob);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPkcs8PrivateBlob != null ? retObjectPkcs8PrivateBlob.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPkcs8PrivateBlob != null ? retObjectPkcs8PrivateBlob.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -485,10 +474,9 @@ public class CngKeyBlobFormat extends NetObject  {
         java.lang.Object retObjectPQDsaPrivateBlob = null;
         try {
             retObjectPQDsaPrivateBlob = classType.Get("PQDsaPrivateBlob");
-            JCObject val = (JCObject)retObjectPQDsaPrivateBlob;
-            return new CngKeyBlobFormat(val);
+            return new CngKeyBlobFormat(retObjectPQDsaPrivateBlob);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPQDsaPrivateBlob != null ? retObjectPQDsaPrivateBlob.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPQDsaPrivateBlob != null ? retObjectPQDsaPrivateBlob.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -509,10 +497,9 @@ public class CngKeyBlobFormat extends NetObject  {
         java.lang.Object retObjectPQDsaPrivateSeedBlob = null;
         try {
             retObjectPQDsaPrivateSeedBlob = classType.Get("PQDsaPrivateSeedBlob");
-            JCObject val = (JCObject)retObjectPQDsaPrivateSeedBlob;
-            return new CngKeyBlobFormat(val);
+            return new CngKeyBlobFormat(retObjectPQDsaPrivateSeedBlob);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPQDsaPrivateSeedBlob != null ? retObjectPQDsaPrivateSeedBlob.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPQDsaPrivateSeedBlob != null ? retObjectPQDsaPrivateSeedBlob.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -533,10 +520,9 @@ public class CngKeyBlobFormat extends NetObject  {
         java.lang.Object retObjectPQDsaPublicBlob = null;
         try {
             retObjectPQDsaPublicBlob = classType.Get("PQDsaPublicBlob");
-            JCObject val = (JCObject)retObjectPQDsaPublicBlob;
-            return new CngKeyBlobFormat(val);
+            return new CngKeyBlobFormat(retObjectPQDsaPublicBlob);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPQDsaPublicBlob != null ? retObjectPQDsaPublicBlob.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPQDsaPublicBlob != null ? retObjectPQDsaPublicBlob.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

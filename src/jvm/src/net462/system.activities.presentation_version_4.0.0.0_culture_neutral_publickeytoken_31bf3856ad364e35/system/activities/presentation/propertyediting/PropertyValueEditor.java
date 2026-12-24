@@ -209,10 +209,9 @@ public class PropertyValueEditor extends NetObject  {
         java.lang.Object retObjectCreateEditorAttribute = null;
         try {
             retObjectCreateEditorAttribute = classType.Invoke("CreateEditorAttribute", editor == null ? null : editor.getJCOInstance());
-            JCObject objCreateEditorAttribute = (JCObject)retObjectCreateEditorAttribute;
-            return new EditorAttribute(objCreateEditorAttribute);
+            return new EditorAttribute(retObjectCreateEditorAttribute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateEditorAttribute != null ? retObjectCreateEditorAttribute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateEditorAttribute != null ? retObjectCreateEditorAttribute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -239,10 +238,9 @@ public class PropertyValueEditor extends NetObject  {
         java.lang.Object retObjectCreateEditorAttribute = null;
         try {
             retObjectCreateEditorAttribute = classType.Invoke("CreateEditorAttribute", propertyValueEditorType == null ? null : propertyValueEditorType.getJCOInstance());
-            JCObject objCreateEditorAttribute = (JCObject)retObjectCreateEditorAttribute;
-            return new EditorAttribute(objCreateEditorAttribute);
+            return new EditorAttribute(retObjectCreateEditorAttribute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateEditorAttribute != null ? retObjectCreateEditorAttribute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateEditorAttribute != null ? retObjectCreateEditorAttribute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -265,10 +263,9 @@ public class PropertyValueEditor extends NetObject  {
         java.lang.Object retObjectInlineEditorTemplate = null;
         try {
             retObjectInlineEditorTemplate = classInstance.Get("InlineEditorTemplate");
-            JCObject val = (JCObject)retObjectInlineEditorTemplate;
-            return new DataTemplate(val);
+            return new DataTemplate(retObjectInlineEditorTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInlineEditorTemplate != null ? retObjectInlineEditorTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInlineEditorTemplate != null ? retObjectInlineEditorTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

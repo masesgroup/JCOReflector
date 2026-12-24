@@ -186,10 +186,9 @@ public class DesignerCommandSet extends NetObject  {
         java.lang.Object retObjectGetCommands = null;
         try {
             retObjectGetCommands = classInstance.Invoke("GetCommands", name);
-            JCObject objGetCommands = (JCObject)retObjectGetCommands;
-            return new ICollectionImplementation(objGetCommands);
+            return new ICollectionImplementation(retObjectGetCommands);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCommands != null ? retObjectGetCommands.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCommands != null ? retObjectGetCommands.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -212,10 +211,9 @@ public class DesignerCommandSet extends NetObject  {
         java.lang.Object retObjectActionLists = null;
         try {
             retObjectActionLists = classInstance.Get("ActionLists");
-            JCObject val = (JCObject)retObjectActionLists;
-            return new DesignerActionListCollection(val);
+            return new DesignerActionListCollection(retObjectActionLists);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActionLists != null ? retObjectActionLists.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActionLists != null ? retObjectActionLists.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -234,10 +232,9 @@ public class DesignerCommandSet extends NetObject  {
         java.lang.Object retObjectVerbs = null;
         try {
             retObjectVerbs = classInstance.Get("Verbs");
-            JCObject val = (JCObject)retObjectVerbs;
-            return new DesignerVerbCollection(val);
+            return new DesignerVerbCollection(retObjectVerbs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerbs != null ? retObjectVerbs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerbs != null ? retObjectVerbs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

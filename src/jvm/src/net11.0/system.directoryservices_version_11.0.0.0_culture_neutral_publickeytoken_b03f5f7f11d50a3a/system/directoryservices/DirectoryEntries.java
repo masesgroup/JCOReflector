@@ -185,10 +185,9 @@ public class DirectoryEntries extends NetObjectEnumerable  {
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", name, schemaClassName);
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new DirectoryEntry(objAdd);
+            return new DirectoryEntry(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -221,10 +220,9 @@ public class DirectoryEntries extends NetObjectEnumerable  {
         java.lang.Object retObjectFind = null;
         try {
             retObjectFind = classInstance.Invoke("Find", name, schemaClassName);
-            JCObject objFind = (JCObject)retObjectFind;
-            return new DirectoryEntry(objFind);
+            return new DirectoryEntry(retObjectFind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -254,10 +252,9 @@ public class DirectoryEntries extends NetObjectEnumerable  {
         java.lang.Object retObjectFind = null;
         try {
             retObjectFind = classInstance.Invoke("Find", name);
-            JCObject objFind = (JCObject)retObjectFind;
-            return new DirectoryEntry(objFind);
+            return new DirectoryEntry(retObjectFind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFind != null ? retObjectFind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -319,10 +316,9 @@ public class DirectoryEntries extends NetObjectEnumerable  {
         java.lang.Object retObjectSchemaFilter = null;
         try {
             retObjectSchemaFilter = classInstance.Get("SchemaFilter");
-            JCObject val = (JCObject)retObjectSchemaFilter;
-            return new SchemaNameCollection(val);
+            return new SchemaNameCollection(retObjectSchemaFilter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSchemaFilter != null ? retObjectSchemaFilter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSchemaFilter != null ? retObjectSchemaFilter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

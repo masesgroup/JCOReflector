@@ -160,10 +160,9 @@ public class IStartWorkflowImplementation extends NetObject implements IStartWor
         java.lang.Object retObjectStartWorkflow = null;
         try {
             retObjectStartWorkflow = classInstance.Invoke("StartWorkflow", workflowType == null ? null : workflowType.getJCOInstance(), namedArgumentValues == null ? null : namedArgumentValues.getJCOInstance());
-            JCObject objStartWorkflow = (JCObject)retObjectStartWorkflow;
-            return new Guid(objStartWorkflow);
+            return new Guid(retObjectStartWorkflow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartWorkflow != null ? retObjectStartWorkflow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartWorkflow != null ? retObjectStartWorkflow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

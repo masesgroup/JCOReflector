@@ -202,10 +202,9 @@ public class CngKeyCreationParameters extends NetObject  {
         java.lang.Object retObjectExportPolicy = null;
         try {
             retObjectExportPolicy = classInstance.Get("ExportPolicy");
-            JCObject val = (JCObject)retObjectExportPolicy;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectExportPolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExportPolicy != null ? retObjectExportPolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExportPolicy != null ? retObjectExportPolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -241,10 +240,9 @@ public class CngKeyCreationParameters extends NetObject  {
         java.lang.Object retObjectKeyUsage = null;
         try {
             retObjectKeyUsage = classInstance.Get("KeyUsage");
-            JCObject val = (JCObject)retObjectKeyUsage;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectKeyUsage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyUsage != null ? retObjectKeyUsage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyUsage != null ? retObjectKeyUsage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -280,10 +278,9 @@ public class CngKeyCreationParameters extends NetObject  {
         java.lang.Object retObjectKeyCreationOptions = null;
         try {
             retObjectKeyCreationOptions = classInstance.Get("KeyCreationOptions");
-            JCObject val = (JCObject)retObjectKeyCreationOptions;
-            return new CngKeyCreationOptions(val);
+            return new CngKeyCreationOptions(retObjectKeyCreationOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyCreationOptions != null ? retObjectKeyCreationOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyCreationOptions != null ? retObjectKeyCreationOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -319,10 +316,9 @@ public class CngKeyCreationParameters extends NetObject  {
         java.lang.Object retObjectParameters = null;
         try {
             retObjectParameters = classInstance.Get("Parameters");
-            JCObject val = (JCObject)retObjectParameters;
-            return new CngPropertyCollection(val);
+            return new CngPropertyCollection(retObjectParameters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParameters != null ? retObjectParameters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParameters != null ? retObjectParameters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -341,10 +337,9 @@ public class CngKeyCreationParameters extends NetObject  {
         java.lang.Object retObjectProvider = null;
         try {
             retObjectProvider = classInstance.Get("Provider");
-            JCObject val = (JCObject)retObjectProvider;
-            return new CngProvider(val);
+            return new CngProvider(retObjectProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProvider != null ? retObjectProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProvider != null ? retObjectProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -382,10 +377,9 @@ public class CngKeyCreationParameters extends NetObject  {
         java.lang.Object retObjectUIPolicy = null;
         try {
             retObjectUIPolicy = classInstance.Get("UIPolicy");
-            JCObject val = (JCObject)retObjectUIPolicy;
-            return new CngUIPolicy(val);
+            return new CngUIPolicy(retObjectUIPolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUIPolicy != null ? retObjectUIPolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUIPolicy != null ? retObjectUIPolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

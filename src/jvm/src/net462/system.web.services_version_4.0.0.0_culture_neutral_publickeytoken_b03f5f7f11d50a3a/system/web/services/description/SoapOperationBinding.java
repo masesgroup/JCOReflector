@@ -225,10 +225,9 @@ public class SoapOperationBinding extends system.web.services.description.Servic
         java.lang.Object retObjectStyle = null;
         try {
             retObjectStyle = classInstance.Get("Style");
-            JCObject val = (JCObject)retObjectStyle;
-            return new SoapBindingStyle(val);
+            return new SoapBindingStyle(retObjectStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStyle != null ? retObjectStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStyle != null ? retObjectStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

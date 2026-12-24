@@ -485,10 +485,9 @@ public class WebSocketException extends system.componentmodel.Win32Exception {
         java.lang.Object retObjectWebSocketErrorCode = null;
         try {
             retObjectWebSocketErrorCode = classInstance.Get("WebSocketErrorCode");
-            JCObject val = (JCObject)retObjectWebSocketErrorCode;
-            return new WebSocketError(val);
+            return new WebSocketError(retObjectWebSocketErrorCode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWebSocketErrorCode != null ? retObjectWebSocketErrorCode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWebSocketErrorCode != null ? retObjectWebSocketErrorCode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

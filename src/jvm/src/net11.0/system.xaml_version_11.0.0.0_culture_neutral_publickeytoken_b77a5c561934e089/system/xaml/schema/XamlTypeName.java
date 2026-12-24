@@ -353,10 +353,9 @@ public class XamlTypeName extends NetObject  {
         java.lang.Object retObjectParseList = null;
         try {
             retObjectParseList = classType.Invoke("ParseList", typeNameList, namespaceResolver == null ? null : namespaceResolver.getJCOInstance());
-            JCObject objParseList = (JCObject)retObjectParseList;
-            return new IList_1Implementation(objParseList);
+            return new IList_1Implementation(retObjectParseList);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParseList != null ? retObjectParseList.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParseList != null ? retObjectParseList.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -449,10 +448,9 @@ public class XamlTypeName extends NetObject  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", typeName, namespaceResolver == null ? null : namespaceResolver.getJCOInstance());
-            JCObject objParse = (JCObject)retObjectParse;
-            return new XamlTypeName(objParse);
+            return new XamlTypeName(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -475,10 +473,9 @@ public class XamlTypeName extends NetObject  {
         java.lang.Object retObjectTypeArguments = null;
         try {
             retObjectTypeArguments = classInstance.Get("TypeArguments");
-            JCObject val = (JCObject)retObjectTypeArguments;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectTypeArguments);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTypeArguments != null ? retObjectTypeArguments.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTypeArguments != null ? retObjectTypeArguments.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

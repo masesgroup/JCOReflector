@@ -168,10 +168,9 @@ public class IDuplexSessionImplementation extends NetObject implements IDuplexSe
         java.lang.Object retObjectBeginCloseOutputSession = null;
         try {
             retObjectBeginCloseOutputSession = classInstance.Invoke("BeginCloseOutputSession", callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginCloseOutputSession = (JCObject)retObjectBeginCloseOutputSession;
-            return new IAsyncResultImplementation(objBeginCloseOutputSession);
+            return new IAsyncResultImplementation(retObjectBeginCloseOutputSession);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginCloseOutputSession != null ? retObjectBeginCloseOutputSession.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginCloseOutputSession != null ? retObjectBeginCloseOutputSession.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -193,10 +192,9 @@ public class IDuplexSessionImplementation extends NetObject implements IDuplexSe
         java.lang.Object retObjectBeginCloseOutputSession = null;
         try {
             retObjectBeginCloseOutputSession = classInstance.Invoke("BeginCloseOutputSession", timeout == null ? null : timeout.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginCloseOutputSession = (JCObject)retObjectBeginCloseOutputSession;
-            return new IAsyncResultImplementation(objBeginCloseOutputSession);
+            return new IAsyncResultImplementation(retObjectBeginCloseOutputSession);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginCloseOutputSession != null ? retObjectBeginCloseOutputSession.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginCloseOutputSession != null ? retObjectBeginCloseOutputSession.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

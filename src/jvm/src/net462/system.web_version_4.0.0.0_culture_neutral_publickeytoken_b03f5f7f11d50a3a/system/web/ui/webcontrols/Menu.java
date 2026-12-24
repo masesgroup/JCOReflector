@@ -209,10 +209,9 @@ public class Menu extends system.web.ui.webcontrols.HierarchicalDataBoundControl
         java.lang.Object retObjectFindItem = null;
         try {
             retObjectFindItem = classInstance.Invoke("FindItem", valuePath);
-            JCObject objFindItem = (JCObject)retObjectFindItem;
-            return new MenuItem(objFindItem);
+            return new MenuItem(retObjectFindItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindItem != null ? retObjectFindItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindItem != null ? retObjectFindItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1898,10 +1897,9 @@ public class Menu extends system.web.ui.webcontrols.HierarchicalDataBoundControl
         java.lang.Object retObjectDynamicItemTemplate = null;
         try {
             retObjectDynamicItemTemplate = classInstance.Get("DynamicItemTemplate");
-            JCObject val = (JCObject)retObjectDynamicItemTemplate;
-            return new ITemplateImplementation(val);
+            return new ITemplateImplementation(retObjectDynamicItemTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDynamicItemTemplate != null ? retObjectDynamicItemTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDynamicItemTemplate != null ? retObjectDynamicItemTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1937,10 +1935,9 @@ public class Menu extends system.web.ui.webcontrols.HierarchicalDataBoundControl
         java.lang.Object retObjectStaticItemTemplate = null;
         try {
             retObjectStaticItemTemplate = classInstance.Get("StaticItemTemplate");
-            JCObject val = (JCObject)retObjectStaticItemTemplate;
-            return new ITemplateImplementation(val);
+            return new ITemplateImplementation(retObjectStaticItemTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStaticItemTemplate != null ? retObjectStaticItemTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStaticItemTemplate != null ? retObjectStaticItemTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1976,10 +1973,9 @@ public class Menu extends system.web.ui.webcontrols.HierarchicalDataBoundControl
         java.lang.Object retObjectSelectedItem = null;
         try {
             retObjectSelectedItem = classInstance.Get("SelectedItem");
-            JCObject val = (JCObject)retObjectSelectedItem;
-            return new MenuItem(val);
+            return new MenuItem(retObjectSelectedItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectedItem != null ? retObjectSelectedItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectedItem != null ? retObjectSelectedItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1998,10 +1994,9 @@ public class Menu extends system.web.ui.webcontrols.HierarchicalDataBoundControl
         java.lang.Object retObjectDataBindings = null;
         try {
             retObjectDataBindings = classInstance.Get("DataBindings");
-            JCObject val = (JCObject)retObjectDataBindings;
-            return new MenuItemBindingCollection(val);
+            return new MenuItemBindingCollection(retObjectDataBindings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataBindings != null ? retObjectDataBindings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataBindings != null ? retObjectDataBindings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2020,10 +2015,9 @@ public class Menu extends system.web.ui.webcontrols.HierarchicalDataBoundControl
         java.lang.Object retObjectItems = null;
         try {
             retObjectItems = classInstance.Get("Items");
-            JCObject val = (JCObject)retObjectItems;
-            return new MenuItemCollection(val);
+            return new MenuItemCollection(retObjectItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItems != null ? retObjectItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItems != null ? retObjectItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2043,10 +2037,9 @@ public class Menu extends system.web.ui.webcontrols.HierarchicalDataBoundControl
         java.lang.Object retObjectDynamicMenuItemStyle = null;
         try {
             retObjectDynamicMenuItemStyle = classInstance.Get("DynamicMenuItemStyle");
-            JCObject val = (JCObject)retObjectDynamicMenuItemStyle;
-            return new MenuItemStyle(val);
+            return new MenuItemStyle(retObjectDynamicMenuItemStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDynamicMenuItemStyle != null ? retObjectDynamicMenuItemStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDynamicMenuItemStyle != null ? retObjectDynamicMenuItemStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2066,10 +2059,9 @@ public class Menu extends system.web.ui.webcontrols.HierarchicalDataBoundControl
         java.lang.Object retObjectDynamicSelectedStyle = null;
         try {
             retObjectDynamicSelectedStyle = classInstance.Get("DynamicSelectedStyle");
-            JCObject val = (JCObject)retObjectDynamicSelectedStyle;
-            return new MenuItemStyle(val);
+            return new MenuItemStyle(retObjectDynamicSelectedStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDynamicSelectedStyle != null ? retObjectDynamicSelectedStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDynamicSelectedStyle != null ? retObjectDynamicSelectedStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2089,10 +2081,9 @@ public class Menu extends system.web.ui.webcontrols.HierarchicalDataBoundControl
         java.lang.Object retObjectStaticMenuItemStyle = null;
         try {
             retObjectStaticMenuItemStyle = classInstance.Get("StaticMenuItemStyle");
-            JCObject val = (JCObject)retObjectStaticMenuItemStyle;
-            return new MenuItemStyle(val);
+            return new MenuItemStyle(retObjectStaticMenuItemStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStaticMenuItemStyle != null ? retObjectStaticMenuItemStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStaticMenuItemStyle != null ? retObjectStaticMenuItemStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2112,10 +2103,9 @@ public class Menu extends system.web.ui.webcontrols.HierarchicalDataBoundControl
         java.lang.Object retObjectStaticSelectedStyle = null;
         try {
             retObjectStaticSelectedStyle = classInstance.Get("StaticSelectedStyle");
-            JCObject val = (JCObject)retObjectStaticSelectedStyle;
-            return new MenuItemStyle(val);
+            return new MenuItemStyle(retObjectStaticSelectedStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStaticSelectedStyle != null ? retObjectStaticSelectedStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStaticSelectedStyle != null ? retObjectStaticSelectedStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2134,10 +2124,9 @@ public class Menu extends system.web.ui.webcontrols.HierarchicalDataBoundControl
         java.lang.Object retObjectLevelMenuItemStyles = null;
         try {
             retObjectLevelMenuItemStyles = classInstance.Get("LevelMenuItemStyles");
-            JCObject val = (JCObject)retObjectLevelMenuItemStyles;
-            return new MenuItemStyleCollection(val);
+            return new MenuItemStyleCollection(retObjectLevelMenuItemStyles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLevelMenuItemStyles != null ? retObjectLevelMenuItemStyles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLevelMenuItemStyles != null ? retObjectLevelMenuItemStyles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2156,10 +2145,9 @@ public class Menu extends system.web.ui.webcontrols.HierarchicalDataBoundControl
         java.lang.Object retObjectLevelSelectedStyles = null;
         try {
             retObjectLevelSelectedStyles = classInstance.Get("LevelSelectedStyles");
-            JCObject val = (JCObject)retObjectLevelSelectedStyles;
-            return new MenuItemStyleCollection(val);
+            return new MenuItemStyleCollection(retObjectLevelSelectedStyles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLevelSelectedStyles != null ? retObjectLevelSelectedStyles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLevelSelectedStyles != null ? retObjectLevelSelectedStyles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2178,10 +2166,9 @@ public class Menu extends system.web.ui.webcontrols.HierarchicalDataBoundControl
         java.lang.Object retObjectRenderingMode = null;
         try {
             retObjectRenderingMode = classInstance.Get("RenderingMode");
-            JCObject val = (JCObject)retObjectRenderingMode;
-            return new MenuRenderingMode(val);
+            return new MenuRenderingMode(retObjectRenderingMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRenderingMode != null ? retObjectRenderingMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRenderingMode != null ? retObjectRenderingMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2237,10 +2224,9 @@ public class Menu extends system.web.ui.webcontrols.HierarchicalDataBoundControl
         java.lang.Object retObjectOrientation = null;
         try {
             retObjectOrientation = classInstance.Get("Orientation");
-            JCObject val = (JCObject)retObjectOrientation;
-            return new Orientation(val);
+            return new Orientation(retObjectOrientation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOrientation != null ? retObjectOrientation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrientation != null ? retObjectOrientation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2285,10 +2271,9 @@ public class Menu extends system.web.ui.webcontrols.HierarchicalDataBoundControl
         java.lang.Object retObjectDynamicHoverStyle = null;
         try {
             retObjectDynamicHoverStyle = classInstance.Get("DynamicHoverStyle");
-            JCObject val = (JCObject)retObjectDynamicHoverStyle;
-            return new Style(val);
+            return new Style(retObjectDynamicHoverStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDynamicHoverStyle != null ? retObjectDynamicHoverStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDynamicHoverStyle != null ? retObjectDynamicHoverStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2308,10 +2293,9 @@ public class Menu extends system.web.ui.webcontrols.HierarchicalDataBoundControl
         java.lang.Object retObjectStaticHoverStyle = null;
         try {
             retObjectStaticHoverStyle = classInstance.Get("StaticHoverStyle");
-            JCObject val = (JCObject)retObjectStaticHoverStyle;
-            return new Style(val);
+            return new Style(retObjectStaticHoverStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStaticHoverStyle != null ? retObjectStaticHoverStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStaticHoverStyle != null ? retObjectStaticHoverStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2331,10 +2315,9 @@ public class Menu extends system.web.ui.webcontrols.HierarchicalDataBoundControl
         java.lang.Object retObjectDynamicMenuStyle = null;
         try {
             retObjectDynamicMenuStyle = classInstance.Get("DynamicMenuStyle");
-            JCObject val = (JCObject)retObjectDynamicMenuStyle;
-            return new SubMenuStyle(val);
+            return new SubMenuStyle(retObjectDynamicMenuStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDynamicMenuStyle != null ? retObjectDynamicMenuStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDynamicMenuStyle != null ? retObjectDynamicMenuStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2354,10 +2337,9 @@ public class Menu extends system.web.ui.webcontrols.HierarchicalDataBoundControl
         java.lang.Object retObjectStaticMenuStyle = null;
         try {
             retObjectStaticMenuStyle = classInstance.Get("StaticMenuStyle");
-            JCObject val = (JCObject)retObjectStaticMenuStyle;
-            return new SubMenuStyle(val);
+            return new SubMenuStyle(retObjectStaticMenuStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStaticMenuStyle != null ? retObjectStaticMenuStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStaticMenuStyle != null ? retObjectStaticMenuStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2376,10 +2358,9 @@ public class Menu extends system.web.ui.webcontrols.HierarchicalDataBoundControl
         java.lang.Object retObjectLevelSubMenuStyles = null;
         try {
             retObjectLevelSubMenuStyles = classInstance.Get("LevelSubMenuStyles");
-            JCObject val = (JCObject)retObjectLevelSubMenuStyles;
-            return new SubMenuStyleCollection(val);
+            return new SubMenuStyleCollection(retObjectLevelSubMenuStyles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLevelSubMenuStyles != null ? retObjectLevelSubMenuStyles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLevelSubMenuStyles != null ? retObjectLevelSubMenuStyles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2407,10 +2388,9 @@ public class Menu extends system.web.ui.webcontrols.HierarchicalDataBoundControl
         java.lang.Object retObjectStaticSubMenuIndent = null;
         try {
             retObjectStaticSubMenuIndent = classInstance.Get("StaticSubMenuIndent");
-            JCObject val = (JCObject)retObjectStaticSubMenuIndent;
-            return new Unit(val);
+            return new Unit(retObjectStaticSubMenuIndent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStaticSubMenuIndent != null ? retObjectStaticSubMenuIndent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStaticSubMenuIndent != null ? retObjectStaticSubMenuIndent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

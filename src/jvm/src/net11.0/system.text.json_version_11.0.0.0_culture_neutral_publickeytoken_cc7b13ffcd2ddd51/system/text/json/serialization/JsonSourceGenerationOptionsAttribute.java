@@ -946,10 +946,9 @@ public class JsonSourceGenerationOptionsAttribute extends system.text.json.seria
         java.lang.Object retObjectReadCommentHandling = null;
         try {
             retObjectReadCommentHandling = classInstance.Get("ReadCommentHandling");
-            JCObject val = (JCObject)retObjectReadCommentHandling;
-            return new JsonCommentHandling(val);
+            return new JsonCommentHandling(retObjectReadCommentHandling);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadCommentHandling != null ? retObjectReadCommentHandling.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadCommentHandling != null ? retObjectReadCommentHandling.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -985,10 +984,9 @@ public class JsonSourceGenerationOptionsAttribute extends system.text.json.seria
         java.lang.Object retObjectDefaultIgnoreCondition = null;
         try {
             retObjectDefaultIgnoreCondition = classInstance.Get("DefaultIgnoreCondition");
-            JCObject val = (JCObject)retObjectDefaultIgnoreCondition;
-            return new JsonIgnoreCondition(val);
+            return new JsonIgnoreCondition(retObjectDefaultIgnoreCondition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultIgnoreCondition != null ? retObjectDefaultIgnoreCondition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultIgnoreCondition != null ? retObjectDefaultIgnoreCondition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1024,10 +1022,9 @@ public class JsonSourceGenerationOptionsAttribute extends system.text.json.seria
         java.lang.Object retObjectDictionaryKeyPolicy = null;
         try {
             retObjectDictionaryKeyPolicy = classInstance.Get("DictionaryKeyPolicy");
-            JCObject val = (JCObject)retObjectDictionaryKeyPolicy;
-            return new JsonKnownNamingPolicy(val);
+            return new JsonKnownNamingPolicy(retObjectDictionaryKeyPolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDictionaryKeyPolicy != null ? retObjectDictionaryKeyPolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDictionaryKeyPolicy != null ? retObjectDictionaryKeyPolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1063,10 +1060,9 @@ public class JsonSourceGenerationOptionsAttribute extends system.text.json.seria
         java.lang.Object retObjectPropertyNamingPolicy = null;
         try {
             retObjectPropertyNamingPolicy = classInstance.Get("PropertyNamingPolicy");
-            JCObject val = (JCObject)retObjectPropertyNamingPolicy;
-            return new JsonKnownNamingPolicy(val);
+            return new JsonKnownNamingPolicy(retObjectPropertyNamingPolicy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPropertyNamingPolicy != null ? retObjectPropertyNamingPolicy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPropertyNamingPolicy != null ? retObjectPropertyNamingPolicy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1102,10 +1098,9 @@ public class JsonSourceGenerationOptionsAttribute extends system.text.json.seria
         java.lang.Object retObjectReferenceHandler = null;
         try {
             retObjectReferenceHandler = classInstance.Get("ReferenceHandler");
-            JCObject val = (JCObject)retObjectReferenceHandler;
-            return new JsonKnownReferenceHandler(val);
+            return new JsonKnownReferenceHandler(retObjectReferenceHandler);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReferenceHandler != null ? retObjectReferenceHandler.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReferenceHandler != null ? retObjectReferenceHandler.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1141,10 +1136,9 @@ public class JsonSourceGenerationOptionsAttribute extends system.text.json.seria
         java.lang.Object retObjectNumberHandling = null;
         try {
             retObjectNumberHandling = classInstance.Get("NumberHandling");
-            JCObject val = (JCObject)retObjectNumberHandling;
-            return new JsonNumberHandling(val);
+            return new JsonNumberHandling(retObjectNumberHandling);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNumberHandling != null ? retObjectNumberHandling.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNumberHandling != null ? retObjectNumberHandling.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1180,10 +1174,9 @@ public class JsonSourceGenerationOptionsAttribute extends system.text.json.seria
         java.lang.Object retObjectPreferredObjectCreationHandling = null;
         try {
             retObjectPreferredObjectCreationHandling = classInstance.Get("PreferredObjectCreationHandling");
-            JCObject val = (JCObject)retObjectPreferredObjectCreationHandling;
-            return new JsonObjectCreationHandling(val);
+            return new JsonObjectCreationHandling(retObjectPreferredObjectCreationHandling);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreferredObjectCreationHandling != null ? retObjectPreferredObjectCreationHandling.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreferredObjectCreationHandling != null ? retObjectPreferredObjectCreationHandling.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1219,10 +1212,9 @@ public class JsonSourceGenerationOptionsAttribute extends system.text.json.seria
         java.lang.Object retObjectGenerationMode = null;
         try {
             retObjectGenerationMode = classInstance.Get("GenerationMode");
-            JCObject val = (JCObject)retObjectGenerationMode;
-            return new JsonSourceGenerationMode(val);
+            return new JsonSourceGenerationMode(retObjectGenerationMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGenerationMode != null ? retObjectGenerationMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGenerationMode != null ? retObjectGenerationMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1258,10 +1250,9 @@ public class JsonSourceGenerationOptionsAttribute extends system.text.json.seria
         java.lang.Object retObjectUnknownTypeHandling = null;
         try {
             retObjectUnknownTypeHandling = classInstance.Get("UnknownTypeHandling");
-            JCObject val = (JCObject)retObjectUnknownTypeHandling;
-            return new JsonUnknownTypeHandling(val);
+            return new JsonUnknownTypeHandling(retObjectUnknownTypeHandling);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnknownTypeHandling != null ? retObjectUnknownTypeHandling.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnknownTypeHandling != null ? retObjectUnknownTypeHandling.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1297,10 +1288,9 @@ public class JsonSourceGenerationOptionsAttribute extends system.text.json.seria
         java.lang.Object retObjectUnmappedMemberHandling = null;
         try {
             retObjectUnmappedMemberHandling = classInstance.Get("UnmappedMemberHandling");
-            JCObject val = (JCObject)retObjectUnmappedMemberHandling;
-            return new JsonUnmappedMemberHandling(val);
+            return new JsonUnmappedMemberHandling(retObjectUnmappedMemberHandling);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnmappedMemberHandling != null ? retObjectUnmappedMemberHandling.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnmappedMemberHandling != null ? retObjectUnmappedMemberHandling.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

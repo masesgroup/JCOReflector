@@ -172,10 +172,9 @@ public class SharedPropertyGroup extends NetObject  {
         java.lang.Object retObjectCreateProperty = null;
         try {
             retObjectCreateProperty = classInstance.Invoke("CreateProperty", name, fExists.getJCRefOut());
-            JCObject objCreateProperty = (JCObject)retObjectCreateProperty;
-            return new SharedProperty(objCreateProperty);
+            return new SharedProperty(retObjectCreateProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateProperty != null ? retObjectCreateProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateProperty != null ? retObjectCreateProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -196,10 +195,9 @@ public class SharedPropertyGroup extends NetObject  {
         java.lang.Object retObjectCreatePropertyByPosition = null;
         try {
             retObjectCreatePropertyByPosition = classInstance.Invoke("CreatePropertyByPosition", position, fExists.getJCRefOut());
-            JCObject objCreatePropertyByPosition = (JCObject)retObjectCreatePropertyByPosition;
-            return new SharedProperty(objCreatePropertyByPosition);
+            return new SharedProperty(retObjectCreatePropertyByPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreatePropertyByPosition != null ? retObjectCreatePropertyByPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreatePropertyByPosition != null ? retObjectCreatePropertyByPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -219,10 +217,9 @@ public class SharedPropertyGroup extends NetObject  {
         java.lang.Object retObjectProperty = null;
         try {
             retObjectProperty = classInstance.Invoke("Property", name);
-            JCObject objProperty = (JCObject)retObjectProperty;
-            return new SharedProperty(objProperty);
+            return new SharedProperty(retObjectProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProperty != null ? retObjectProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProperty != null ? retObjectProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -242,10 +239,9 @@ public class SharedPropertyGroup extends NetObject  {
         java.lang.Object retObjectPropertyByPosition = null;
         try {
             retObjectPropertyByPosition = classInstance.Invoke("PropertyByPosition", position);
-            JCObject objPropertyByPosition = (JCObject)retObjectPropertyByPosition;
-            return new SharedProperty(objPropertyByPosition);
+            return new SharedProperty(retObjectPropertyByPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPropertyByPosition != null ? retObjectPropertyByPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPropertyByPosition != null ? retObjectPropertyByPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

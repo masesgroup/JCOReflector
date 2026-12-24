@@ -189,10 +189,9 @@ public class CatalogZone extends system.web.ui.webcontrols.webparts.CatalogZoneB
         java.lang.Object retObjectZoneTemplate = null;
         try {
             retObjectZoneTemplate = classInstance.Get("ZoneTemplate");
-            JCObject val = (JCObject)retObjectZoneTemplate;
-            return new ITemplateImplementation(val);
+            return new ITemplateImplementation(retObjectZoneTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectZoneTemplate != null ? retObjectZoneTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectZoneTemplate != null ? retObjectZoneTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -215,10 +215,9 @@ public class BlobEncoder extends system.ValueType  {
         java.lang.Object retObjectField = null;
         try {
             retObjectField = classInstance.Invoke("Field");
-            JCObject objField = (JCObject)retObjectField;
-            return new FieldTypeEncoder(objField);
+            return new FieldTypeEncoder(retObjectField);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectField != null ? retObjectField.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectField != null ? retObjectField.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -249,10 +248,9 @@ public class BlobEncoder extends system.ValueType  {
         java.lang.Object retObjectMethodSpecificationSignature = null;
         try {
             retObjectMethodSpecificationSignature = classInstance.Invoke("MethodSpecificationSignature", genericArgumentCount);
-            JCObject objMethodSpecificationSignature = (JCObject)retObjectMethodSpecificationSignature;
-            return new GenericTypeArgumentsEncoder(objMethodSpecificationSignature);
+            return new GenericTypeArgumentsEncoder(retObjectMethodSpecificationSignature);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMethodSpecificationSignature != null ? retObjectMethodSpecificationSignature.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMethodSpecificationSignature != null ? retObjectMethodSpecificationSignature.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -283,10 +281,9 @@ public class BlobEncoder extends system.ValueType  {
         java.lang.Object retObjectLocalVariableSignature = null;
         try {
             retObjectLocalVariableSignature = classInstance.Invoke("LocalVariableSignature", variableCount);
-            JCObject objLocalVariableSignature = (JCObject)retObjectLocalVariableSignature;
-            return new LocalVariablesEncoder(objLocalVariableSignature);
+            return new LocalVariablesEncoder(retObjectLocalVariableSignature);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocalVariableSignature != null ? retObjectLocalVariableSignature.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocalVariableSignature != null ? retObjectLocalVariableSignature.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -319,10 +316,9 @@ public class BlobEncoder extends system.ValueType  {
         java.lang.Object retObjectMethodSignature = null;
         try {
             retObjectMethodSignature = classInstance.Invoke("MethodSignature", convention == null ? null : convention.getJCOInstance(), genericParameterCount, isInstanceMethod);
-            JCObject objMethodSignature = (JCObject)retObjectMethodSignature;
-            return new MethodSignatureEncoder(objMethodSignature);
+            return new MethodSignatureEncoder(retObjectMethodSignature);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMethodSignature != null ? retObjectMethodSignature.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMethodSignature != null ? retObjectMethodSignature.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -348,10 +344,9 @@ public class BlobEncoder extends system.ValueType  {
         java.lang.Object retObjectPropertySignature = null;
         try {
             retObjectPropertySignature = classInstance.Invoke("PropertySignature", isInstanceProperty);
-            JCObject objPropertySignature = (JCObject)retObjectPropertySignature;
-            return new MethodSignatureEncoder(objPropertySignature);
+            return new MethodSignatureEncoder(retObjectPropertySignature);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPropertySignature != null ? retObjectPropertySignature.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPropertySignature != null ? retObjectPropertySignature.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -381,10 +376,9 @@ public class BlobEncoder extends system.ValueType  {
         java.lang.Object retObjectPermissionSetArguments = null;
         try {
             retObjectPermissionSetArguments = classInstance.Invoke("PermissionSetArguments", argumentCount);
-            JCObject objPermissionSetArguments = (JCObject)retObjectPermissionSetArguments;
-            return new NamedArgumentsEncoder(objPermissionSetArguments);
+            return new NamedArgumentsEncoder(retObjectPermissionSetArguments);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPermissionSetArguments != null ? retObjectPermissionSetArguments.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPermissionSetArguments != null ? retObjectPermissionSetArguments.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -415,10 +409,9 @@ public class BlobEncoder extends system.ValueType  {
         java.lang.Object retObjectPermissionSetBlob = null;
         try {
             retObjectPermissionSetBlob = classInstance.Invoke("PermissionSetBlob", attributeCount);
-            JCObject objPermissionSetBlob = (JCObject)retObjectPermissionSetBlob;
-            return new PermissionSetEncoder(objPermissionSetBlob);
+            return new PermissionSetEncoder(retObjectPermissionSetBlob);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPermissionSetBlob != null ? retObjectPermissionSetBlob.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPermissionSetBlob != null ? retObjectPermissionSetBlob.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -440,10 +433,9 @@ public class BlobEncoder extends system.ValueType  {
         java.lang.Object retObjectFieldSignature = null;
         try {
             retObjectFieldSignature = classInstance.Invoke("FieldSignature");
-            JCObject objFieldSignature = (JCObject)retObjectFieldSignature;
-            return new SignatureTypeEncoder(objFieldSignature);
+            return new SignatureTypeEncoder(retObjectFieldSignature);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFieldSignature != null ? retObjectFieldSignature.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFieldSignature != null ? retObjectFieldSignature.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -462,10 +454,9 @@ public class BlobEncoder extends system.ValueType  {
         java.lang.Object retObjectTypeSpecificationSignature = null;
         try {
             retObjectTypeSpecificationSignature = classInstance.Invoke("TypeSpecificationSignature");
-            JCObject objTypeSpecificationSignature = (JCObject)retObjectTypeSpecificationSignature;
-            return new SignatureTypeEncoder(objTypeSpecificationSignature);
+            return new SignatureTypeEncoder(retObjectTypeSpecificationSignature);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTypeSpecificationSignature != null ? retObjectTypeSpecificationSignature.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTypeSpecificationSignature != null ? retObjectTypeSpecificationSignature.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -540,10 +531,9 @@ public class BlobEncoder extends system.ValueType  {
         java.lang.Object retObjectBuilder = null;
         try {
             retObjectBuilder = classInstance.Get("Builder");
-            JCObject val = (JCObject)retObjectBuilder;
-            return new BlobBuilder(val);
+            return new BlobBuilder(retObjectBuilder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuilder != null ? retObjectBuilder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuilder != null ? retObjectBuilder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

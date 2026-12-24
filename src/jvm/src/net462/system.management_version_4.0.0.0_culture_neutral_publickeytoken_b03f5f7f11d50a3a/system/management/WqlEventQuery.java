@@ -390,10 +390,9 @@ public class WqlEventQuery extends system.management.EventQuery  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -416,10 +415,9 @@ public class WqlEventQuery extends system.management.EventQuery  {
         java.lang.Object retObjectGroupByPropertyList = null;
         try {
             retObjectGroupByPropertyList = classInstance.Get("GroupByPropertyList");
-            JCObject val = (JCObject)retObjectGroupByPropertyList;
-            return new StringCollection(val);
+            return new StringCollection(retObjectGroupByPropertyList);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGroupByPropertyList != null ? retObjectGroupByPropertyList.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupByPropertyList != null ? retObjectGroupByPropertyList.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -605,10 +603,9 @@ public class WqlEventQuery extends system.management.EventQuery  {
         java.lang.Object retObjectGroupWithinInterval = null;
         try {
             retObjectGroupWithinInterval = classInstance.Get("GroupWithinInterval");
-            JCObject val = (JCObject)retObjectGroupWithinInterval;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectGroupWithinInterval);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGroupWithinInterval != null ? retObjectGroupWithinInterval.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupWithinInterval != null ? retObjectGroupWithinInterval.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -653,10 +650,9 @@ public class WqlEventQuery extends system.management.EventQuery  {
         java.lang.Object retObjectWithinInterval = null;
         try {
             retObjectWithinInterval = classInstance.Get("WithinInterval");
-            JCObject val = (JCObject)retObjectWithinInterval;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectWithinInterval);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWithinInterval != null ? retObjectWithinInterval.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWithinInterval != null ? retObjectWithinInterval.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

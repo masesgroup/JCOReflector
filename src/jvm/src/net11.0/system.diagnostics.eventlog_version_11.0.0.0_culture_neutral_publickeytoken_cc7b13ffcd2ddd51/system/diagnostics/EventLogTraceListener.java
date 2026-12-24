@@ -473,10 +473,9 @@ public class EventLogTraceListener extends system.diagnostics.TraceListener  {
         java.lang.Object retObjectEventLog = null;
         try {
             retObjectEventLog = classInstance.Get("EventLog");
-            JCObject val = (JCObject)retObjectEventLog;
-            return new EventLog(val);
+            return new EventLog(retObjectEventLog);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEventLog != null ? retObjectEventLog.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEventLog != null ? retObjectEventLog.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

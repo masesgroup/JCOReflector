@@ -186,10 +186,9 @@ public class ServiceCollectionDescriptorExtensions extends NetObject  {
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classType.Invoke("Add", collection == null ? null : collection.getJCOInstance(), descriptor == null ? null : descriptor.getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new IServiceCollectionImplementation(objAdd);
+            return new IServiceCollectionImplementation(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -217,10 +216,9 @@ public class ServiceCollectionDescriptorExtensions extends NetObject  {
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classType.Invoke("Add", collection == null ? null : collection.getJCOInstance(), descriptors == null ? null : descriptors.getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new IServiceCollectionImplementation(objAdd);
+            return new IServiceCollectionImplementation(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -248,10 +246,9 @@ public class ServiceCollectionDescriptorExtensions extends NetObject  {
         java.lang.Object retObjectRemoveAll = null;
         try {
             retObjectRemoveAll = classType.Invoke("RemoveAll", collection == null ? null : collection.getJCOInstance(), serviceType == null ? null : serviceType.getJCOInstance());
-            JCObject objRemoveAll = (JCObject)retObjectRemoveAll;
-            return new IServiceCollectionImplementation(objRemoveAll);
+            return new IServiceCollectionImplementation(retObjectRemoveAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveAll != null ? retObjectRemoveAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveAll != null ? retObjectRemoveAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -277,10 +274,9 @@ public class ServiceCollectionDescriptorExtensions extends NetObject  {
         java.lang.Object retObjectRemoveAll = null;
         try {
             retObjectRemoveAll = classType.Invoke("RemoveAll", collection == null ? null : collection.getJCOInstance());
-            JCObject objRemoveAll = (JCObject)retObjectRemoveAll;
-            return new IServiceCollectionImplementation(objRemoveAll);
+            return new IServiceCollectionImplementation(retObjectRemoveAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveAll != null ? retObjectRemoveAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveAll != null ? retObjectRemoveAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -309,10 +305,9 @@ public class ServiceCollectionDescriptorExtensions extends NetObject  {
         java.lang.Object retObjectRemoveAllKeyed = null;
         try {
             retObjectRemoveAllKeyed = classType.Invoke("RemoveAllKeyed", collection == null ? null : collection.getJCOInstance(), serviceType == null ? null : serviceType.getJCOInstance(), serviceKey == null ? null : serviceKey.getJCOInstance());
-            JCObject objRemoveAllKeyed = (JCObject)retObjectRemoveAllKeyed;
-            return new IServiceCollectionImplementation(objRemoveAllKeyed);
+            return new IServiceCollectionImplementation(retObjectRemoveAllKeyed);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveAllKeyed != null ? retObjectRemoveAllKeyed.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveAllKeyed != null ? retObjectRemoveAllKeyed.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -339,10 +334,9 @@ public class ServiceCollectionDescriptorExtensions extends NetObject  {
         java.lang.Object retObjectRemoveAllKeyed = null;
         try {
             retObjectRemoveAllKeyed = classType.Invoke("RemoveAllKeyed", collection == null ? null : collection.getJCOInstance(), serviceKey == null ? null : serviceKey.getJCOInstance());
-            JCObject objRemoveAllKeyed = (JCObject)retObjectRemoveAllKeyed;
-            return new IServiceCollectionImplementation(objRemoveAllKeyed);
+            return new IServiceCollectionImplementation(retObjectRemoveAllKeyed);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemoveAllKeyed != null ? retObjectRemoveAllKeyed.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemoveAllKeyed != null ? retObjectRemoveAllKeyed.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -370,10 +364,9 @@ public class ServiceCollectionDescriptorExtensions extends NetObject  {
         java.lang.Object retObjectReplace = null;
         try {
             retObjectReplace = classType.Invoke("Replace", collection == null ? null : collection.getJCOInstance(), descriptor == null ? null : descriptor.getJCOInstance());
-            JCObject objReplace = (JCObject)retObjectReplace;
-            return new IServiceCollectionImplementation(objReplace);
+            return new IServiceCollectionImplementation(retObjectReplace);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReplace != null ? retObjectReplace.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReplace != null ? retObjectReplace.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

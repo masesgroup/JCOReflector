@@ -196,10 +196,9 @@ public class StreamUpgradeAcceptor extends NetObject  {
         java.lang.Object retObjectBeginAcceptUpgrade = null;
         try {
             retObjectBeginAcceptUpgrade = classInstance.Invoke("BeginAcceptUpgrade", stream == null ? null : stream.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginAcceptUpgrade = (JCObject)retObjectBeginAcceptUpgrade;
-            return new IAsyncResultImplementation(objBeginAcceptUpgrade);
+            return new IAsyncResultImplementation(retObjectBeginAcceptUpgrade);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginAcceptUpgrade != null ? retObjectBeginAcceptUpgrade.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginAcceptUpgrade != null ? retObjectBeginAcceptUpgrade.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -219,10 +218,9 @@ public class StreamUpgradeAcceptor extends NetObject  {
         java.lang.Object retObjectAcceptUpgrade = null;
         try {
             retObjectAcceptUpgrade = classInstance.Invoke("AcceptUpgrade", stream == null ? null : stream.getJCOInstance());
-            JCObject objAcceptUpgrade = (JCObject)retObjectAcceptUpgrade;
-            return new Stream(objAcceptUpgrade);
+            return new Stream(retObjectAcceptUpgrade);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcceptUpgrade != null ? retObjectAcceptUpgrade.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAcceptUpgrade != null ? retObjectAcceptUpgrade.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -242,10 +240,9 @@ public class StreamUpgradeAcceptor extends NetObject  {
         java.lang.Object retObjectEndAcceptUpgrade = null;
         try {
             retObjectEndAcceptUpgrade = classInstance.Invoke("EndAcceptUpgrade", result == null ? null : result.getJCOInstance());
-            JCObject objEndAcceptUpgrade = (JCObject)retObjectEndAcceptUpgrade;
-            return new Stream(objEndAcceptUpgrade);
+            return new Stream(retObjectEndAcceptUpgrade);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndAcceptUpgrade != null ? retObjectEndAcceptUpgrade.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndAcceptUpgrade != null ? retObjectEndAcceptUpgrade.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

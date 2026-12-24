@@ -178,10 +178,9 @@ public class ActivityDragEventArgs extends system.windows.forms.DragEventArgs  {
         java.lang.Object retObjectActivities = null;
         try {
             retObjectActivities = classInstance.Get("Activities");
-            JCObject val = (JCObject)retObjectActivities;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectActivities);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivities != null ? retObjectActivities.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivities != null ? retObjectActivities.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -200,10 +199,9 @@ public class ActivityDragEventArgs extends system.windows.forms.DragEventArgs  {
         java.lang.Object retObjectDragImageSnapPoint = null;
         try {
             retObjectDragImageSnapPoint = classInstance.Get("DragImageSnapPoint");
-            JCObject val = (JCObject)retObjectDragImageSnapPoint;
-            return new Point(val);
+            return new Point(retObjectDragImageSnapPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDragImageSnapPoint != null ? retObjectDragImageSnapPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDragImageSnapPoint != null ? retObjectDragImageSnapPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -239,10 +237,9 @@ public class ActivityDragEventArgs extends system.windows.forms.DragEventArgs  {
         java.lang.Object retObjectDragInitiationPoint = null;
         try {
             retObjectDragInitiationPoint = classInstance.Get("DragInitiationPoint");
-            JCObject val = (JCObject)retObjectDragInitiationPoint;
-            return new Point(val);
+            return new Point(retObjectDragInitiationPoint);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDragInitiationPoint != null ? retObjectDragInitiationPoint.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDragInitiationPoint != null ? retObjectDragInitiationPoint.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

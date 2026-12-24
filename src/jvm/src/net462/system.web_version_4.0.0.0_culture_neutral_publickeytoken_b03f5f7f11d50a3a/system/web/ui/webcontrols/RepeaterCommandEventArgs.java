@@ -194,10 +194,9 @@ public class RepeaterCommandEventArgs extends system.web.ui.webcontrols.CommandE
         java.lang.Object retObjectCommandSource = null;
         try {
             retObjectCommandSource = classInstance.Get("CommandSource");
-            JCObject val = (JCObject)retObjectCommandSource;
-            return new NetObject(val);
+            return new NetObject(retObjectCommandSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCommandSource != null ? retObjectCommandSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCommandSource != null ? retObjectCommandSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +215,9 @@ public class RepeaterCommandEventArgs extends system.web.ui.webcontrols.CommandE
         java.lang.Object retObjectItem = null;
         try {
             retObjectItem = classInstance.Get("Item");
-            JCObject val = (JCObject)retObjectItem;
-            return new RepeaterItem(val);
+            return new RepeaterItem(retObjectItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItem != null ? retObjectItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItem != null ? retObjectItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

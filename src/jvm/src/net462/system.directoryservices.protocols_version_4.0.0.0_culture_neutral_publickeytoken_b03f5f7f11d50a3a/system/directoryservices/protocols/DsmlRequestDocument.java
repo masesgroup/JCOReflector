@@ -332,10 +332,9 @@ public class DsmlRequestDocument extends system.directoryservices.protocols.Dsml
         java.lang.Object retObjectToXml = null;
         try {
             retObjectToXml = classInstance.Invoke("ToXml");
-            JCObject objToXml = (JCObject)retObjectToXml;
-            return new XmlDocument(objToXml);
+            return new XmlDocument(retObjectToXml);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToXml != null ? retObjectToXml.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToXml != null ? retObjectToXml.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -582,10 +581,9 @@ public class DsmlRequestDocument extends system.directoryservices.protocols.Dsml
         java.lang.Object retObjectDocumentProcessing = null;
         try {
             retObjectDocumentProcessing = classInstance.Get("DocumentProcessing");
-            JCObject val = (JCObject)retObjectDocumentProcessing;
-            return new DsmlDocumentProcessing(val);
+            return new DsmlDocumentProcessing(retObjectDocumentProcessing);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDocumentProcessing != null ? retObjectDocumentProcessing.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDocumentProcessing != null ? retObjectDocumentProcessing.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -636,10 +634,9 @@ public class DsmlRequestDocument extends system.directoryservices.protocols.Dsml
         java.lang.Object retObjectErrorProcessing = null;
         try {
             retObjectErrorProcessing = classInstance.Get("ErrorProcessing");
-            JCObject val = (JCObject)retObjectErrorProcessing;
-            return new DsmlErrorProcessing(val);
+            return new DsmlErrorProcessing(retObjectErrorProcessing);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectErrorProcessing != null ? retObjectErrorProcessing.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectErrorProcessing != null ? retObjectErrorProcessing.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -690,10 +687,9 @@ public class DsmlRequestDocument extends system.directoryservices.protocols.Dsml
         java.lang.Object retObjectResponseOrder = null;
         try {
             retObjectResponseOrder = classInstance.Get("ResponseOrder");
-            JCObject val = (JCObject)retObjectResponseOrder;
-            return new DsmlResponseOrder(val);
+            return new DsmlResponseOrder(retObjectResponseOrder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResponseOrder != null ? retObjectResponseOrder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResponseOrder != null ? retObjectResponseOrder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

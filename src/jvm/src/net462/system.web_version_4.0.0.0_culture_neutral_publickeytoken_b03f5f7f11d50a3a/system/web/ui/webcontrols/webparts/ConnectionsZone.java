@@ -1289,10 +1289,9 @@ public class ConnectionsZone extends system.web.ui.webcontrols.webparts.ToolZone
         java.lang.Object retObjectCancelVerb = null;
         try {
             retObjectCancelVerb = classInstance.Get("CancelVerb");
-            JCObject val = (JCObject)retObjectCancelVerb;
-            return new WebPartVerb(val);
+            return new WebPartVerb(retObjectCancelVerb);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCancelVerb != null ? retObjectCancelVerb.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCancelVerb != null ? retObjectCancelVerb.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1311,10 +1310,9 @@ public class ConnectionsZone extends system.web.ui.webcontrols.webparts.ToolZone
         java.lang.Object retObjectCloseVerb = null;
         try {
             retObjectCloseVerb = classInstance.Get("CloseVerb");
-            JCObject val = (JCObject)retObjectCloseVerb;
-            return new WebPartVerb(val);
+            return new WebPartVerb(retObjectCloseVerb);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloseVerb != null ? retObjectCloseVerb.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloseVerb != null ? retObjectCloseVerb.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1333,10 +1331,9 @@ public class ConnectionsZone extends system.web.ui.webcontrols.webparts.ToolZone
         java.lang.Object retObjectConfigureVerb = null;
         try {
             retObjectConfigureVerb = classInstance.Get("ConfigureVerb");
-            JCObject val = (JCObject)retObjectConfigureVerb;
-            return new WebPartVerb(val);
+            return new WebPartVerb(retObjectConfigureVerb);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConfigureVerb != null ? retObjectConfigureVerb.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConfigureVerb != null ? retObjectConfigureVerb.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1355,10 +1352,9 @@ public class ConnectionsZone extends system.web.ui.webcontrols.webparts.ToolZone
         java.lang.Object retObjectConnectVerb = null;
         try {
             retObjectConnectVerb = classInstance.Get("ConnectVerb");
-            JCObject val = (JCObject)retObjectConnectVerb;
-            return new WebPartVerb(val);
+            return new WebPartVerb(retObjectConnectVerb);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnectVerb != null ? retObjectConnectVerb.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnectVerb != null ? retObjectConnectVerb.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1377,10 +1373,9 @@ public class ConnectionsZone extends system.web.ui.webcontrols.webparts.ToolZone
         java.lang.Object retObjectDisconnectVerb = null;
         try {
             retObjectDisconnectVerb = classInstance.Get("DisconnectVerb");
-            JCObject val = (JCObject)retObjectDisconnectVerb;
-            return new WebPartVerb(val);
+            return new WebPartVerb(retObjectDisconnectVerb);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisconnectVerb != null ? retObjectDisconnectVerb.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisconnectVerb != null ? retObjectDisconnectVerb.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

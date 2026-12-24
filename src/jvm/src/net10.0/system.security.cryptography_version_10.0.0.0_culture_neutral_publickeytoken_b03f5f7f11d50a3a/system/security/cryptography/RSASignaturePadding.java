@@ -197,10 +197,9 @@ public class RSASignaturePadding extends NetObject  {
         java.lang.Object retObjectPkcs1 = null;
         try {
             retObjectPkcs1 = classType.Get("Pkcs1");
-            JCObject val = (JCObject)retObjectPkcs1;
-            return new RSASignaturePadding(val);
+            return new RSASignaturePadding(retObjectPkcs1);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPkcs1 != null ? retObjectPkcs1.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPkcs1 != null ? retObjectPkcs1.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -219,10 +218,9 @@ public class RSASignaturePadding extends NetObject  {
         java.lang.Object retObjectPss = null;
         try {
             retObjectPss = classType.Get("Pss");
-            JCObject val = (JCObject)retObjectPss;
-            return new RSASignaturePadding(val);
+            return new RSASignaturePadding(retObjectPss);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPss != null ? retObjectPss.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPss != null ? retObjectPss.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -241,10 +239,9 @@ public class RSASignaturePadding extends NetObject  {
         java.lang.Object retObjectMode = null;
         try {
             retObjectMode = classInstance.Get("Mode");
-            JCObject val = (JCObject)retObjectMode;
-            return new RSASignaturePaddingMode(val);
+            return new RSASignaturePaddingMode(retObjectMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMode != null ? retObjectMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMode != null ? retObjectMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

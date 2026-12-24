@@ -226,10 +226,9 @@ public class SoapServerType extends system.web.services.protocols.ServerType  {
         java.lang.Object retObjectGetDuplicateMethod = null;
         try {
             retObjectGetDuplicateMethod = classInstance.Invoke("GetDuplicateMethod", key == null ? null : key.getJCOInstance());
-            JCObject objGetDuplicateMethod = (JCObject)retObjectGetDuplicateMethod;
-            return new SoapServerMethod(objGetDuplicateMethod);
+            return new SoapServerMethod(retObjectGetDuplicateMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDuplicateMethod != null ? retObjectGetDuplicateMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDuplicateMethod != null ? retObjectGetDuplicateMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -252,10 +251,9 @@ public class SoapServerType extends system.web.services.protocols.ServerType  {
         java.lang.Object retObjectGetMethod = null;
         try {
             retObjectGetMethod = classInstance.Invoke("GetMethod", key == null ? null : key.getJCOInstance());
-            JCObject objGetMethod = (JCObject)retObjectGetMethod;
-            return new SoapServerMethod(objGetMethod);
+            return new SoapServerMethod(retObjectGetMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMethod != null ? retObjectGetMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMethod != null ? retObjectGetMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

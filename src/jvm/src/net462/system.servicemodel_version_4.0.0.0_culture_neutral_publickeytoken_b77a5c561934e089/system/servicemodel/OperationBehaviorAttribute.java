@@ -361,10 +361,9 @@ public class OperationBehaviorAttribute extends system.Attribute  {
         java.lang.Object retObjectImpersonation = null;
         try {
             retObjectImpersonation = classInstance.Get("Impersonation");
-            JCObject val = (JCObject)retObjectImpersonation;
-            return new ImpersonationOption(val);
+            return new ImpersonationOption(retObjectImpersonation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImpersonation != null ? retObjectImpersonation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImpersonation != null ? retObjectImpersonation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -411,10 +410,9 @@ public class OperationBehaviorAttribute extends system.Attribute  {
         java.lang.Object retObjectReleaseInstanceMode = null;
         try {
             retObjectReleaseInstanceMode = classInstance.Get("ReleaseInstanceMode");
-            JCObject val = (JCObject)retObjectReleaseInstanceMode;
-            return new ReleaseInstanceMode(val);
+            return new ReleaseInstanceMode(retObjectReleaseInstanceMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReleaseInstanceMode != null ? retObjectReleaseInstanceMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReleaseInstanceMode != null ? retObjectReleaseInstanceMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

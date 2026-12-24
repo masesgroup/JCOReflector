@@ -189,10 +189,9 @@ public class DSACertificateExtensions extends NetObject  {
         java.lang.Object retObjectGetDSAPrivateKey = null;
         try {
             retObjectGetDSAPrivateKey = classType.Invoke("GetDSAPrivateKey", certificate == null ? null : certificate.getJCOInstance());
-            JCObject objGetDSAPrivateKey = (JCObject)retObjectGetDSAPrivateKey;
-            return new DSA(objGetDSAPrivateKey);
+            return new DSA(retObjectGetDSAPrivateKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDSAPrivateKey != null ? retObjectGetDSAPrivateKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDSAPrivateKey != null ? retObjectGetDSAPrivateKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -225,10 +224,9 @@ public class DSACertificateExtensions extends NetObject  {
         java.lang.Object retObjectGetDSAPublicKey = null;
         try {
             retObjectGetDSAPublicKey = classType.Invoke("GetDSAPublicKey", certificate == null ? null : certificate.getJCOInstance());
-            JCObject objGetDSAPublicKey = (JCObject)retObjectGetDSAPublicKey;
-            return new DSA(objGetDSAPublicKey);
+            return new DSA(retObjectGetDSAPublicKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDSAPublicKey != null ? retObjectGetDSAPublicKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDSAPublicKey != null ? retObjectGetDSAPublicKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -269,10 +267,9 @@ public class DSACertificateExtensions extends NetObject  {
         java.lang.Object retObjectCopyWithPrivateKey = null;
         try {
             retObjectCopyWithPrivateKey = classType.Invoke("CopyWithPrivateKey", certificate == null ? null : certificate.getJCOInstance(), privateKey == null ? null : privateKey.getJCOInstance());
-            JCObject objCopyWithPrivateKey = (JCObject)retObjectCopyWithPrivateKey;
-            return new X509Certificate2(objCopyWithPrivateKey);
+            return new X509Certificate2(retObjectCopyWithPrivateKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCopyWithPrivateKey != null ? retObjectCopyWithPrivateKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCopyWithPrivateKey != null ? retObjectCopyWithPrivateKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

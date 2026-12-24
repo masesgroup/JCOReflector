@@ -871,10 +871,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectAbs = null;
         try {
             retObjectAbs = classType.Invoke("Abs", value == null ? null : value.getJCOInstance());
-            JCObject objAbs = (JCObject)retObjectAbs;
-            return new Decimal32(objAbs);
+            return new Decimal32(retObjectAbs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAbs != null ? retObjectAbs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAbs != null ? retObjectAbs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -900,10 +899,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectAcos = null;
         try {
             retObjectAcos = classType.Invoke("Acos", x == null ? null : x.getJCOInstance());
-            JCObject objAcos = (JCObject)retObjectAcos;
-            return new Decimal32(objAcos);
+            return new Decimal32(retObjectAcos);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcos != null ? retObjectAcos.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAcos != null ? retObjectAcos.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -929,10 +927,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectAcosh = null;
         try {
             retObjectAcosh = classType.Invoke("Acosh", x == null ? null : x.getJCOInstance());
-            JCObject objAcosh = (JCObject)retObjectAcosh;
-            return new Decimal32(objAcosh);
+            return new Decimal32(retObjectAcosh);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcosh != null ? retObjectAcosh.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAcosh != null ? retObjectAcosh.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -958,10 +955,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectAcosPi = null;
         try {
             retObjectAcosPi = classType.Invoke("AcosPi", x == null ? null : x.getJCOInstance());
-            JCObject objAcosPi = (JCObject)retObjectAcosPi;
-            return new Decimal32(objAcosPi);
+            return new Decimal32(retObjectAcosPi);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcosPi != null ? retObjectAcosPi.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAcosPi != null ? retObjectAcosPi.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -987,10 +983,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectAsin = null;
         try {
             retObjectAsin = classType.Invoke("Asin", x == null ? null : x.getJCOInstance());
-            JCObject objAsin = (JCObject)retObjectAsin;
-            return new Decimal32(objAsin);
+            return new Decimal32(retObjectAsin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsin != null ? retObjectAsin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsin != null ? retObjectAsin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1016,10 +1011,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectAsinh = null;
         try {
             retObjectAsinh = classType.Invoke("Asinh", x == null ? null : x.getJCOInstance());
-            JCObject objAsinh = (JCObject)retObjectAsinh;
-            return new Decimal32(objAsinh);
+            return new Decimal32(retObjectAsinh);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsinh != null ? retObjectAsinh.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsinh != null ? retObjectAsinh.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1045,10 +1039,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectAsinPi = null;
         try {
             retObjectAsinPi = classType.Invoke("AsinPi", x == null ? null : x.getJCOInstance());
-            JCObject objAsinPi = (JCObject)retObjectAsinPi;
-            return new Decimal32(objAsinPi);
+            return new Decimal32(retObjectAsinPi);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsinPi != null ? retObjectAsinPi.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsinPi != null ? retObjectAsinPi.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1074,10 +1067,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectAtan = null;
         try {
             retObjectAtan = classType.Invoke("Atan", x == null ? null : x.getJCOInstance());
-            JCObject objAtan = (JCObject)retObjectAtan;
-            return new Decimal32(objAtan);
+            return new Decimal32(retObjectAtan);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAtan != null ? retObjectAtan.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAtan != null ? retObjectAtan.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1104,10 +1096,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectAtan2 = null;
         try {
             retObjectAtan2 = classType.Invoke("Atan2", y == null ? null : y.getJCOInstance(), x == null ? null : x.getJCOInstance());
-            JCObject objAtan2 = (JCObject)retObjectAtan2;
-            return new Decimal32(objAtan2);
+            return new Decimal32(retObjectAtan2);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAtan2 != null ? retObjectAtan2.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAtan2 != null ? retObjectAtan2.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1134,10 +1125,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectAtan2Pi = null;
         try {
             retObjectAtan2Pi = classType.Invoke("Atan2Pi", y == null ? null : y.getJCOInstance(), x == null ? null : x.getJCOInstance());
-            JCObject objAtan2Pi = (JCObject)retObjectAtan2Pi;
-            return new Decimal32(objAtan2Pi);
+            return new Decimal32(retObjectAtan2Pi);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAtan2Pi != null ? retObjectAtan2Pi.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAtan2Pi != null ? retObjectAtan2Pi.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1163,10 +1153,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectAtanh = null;
         try {
             retObjectAtanh = classType.Invoke("Atanh", x == null ? null : x.getJCOInstance());
-            JCObject objAtanh = (JCObject)retObjectAtanh;
-            return new Decimal32(objAtanh);
+            return new Decimal32(retObjectAtanh);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAtanh != null ? retObjectAtanh.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAtanh != null ? retObjectAtanh.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1192,10 +1181,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectAtanPi = null;
         try {
             retObjectAtanPi = classType.Invoke("AtanPi", x == null ? null : x.getJCOInstance());
-            JCObject objAtanPi = (JCObject)retObjectAtanPi;
-            return new Decimal32(objAtanPi);
+            return new Decimal32(retObjectAtanPi);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAtanPi != null ? retObjectAtanPi.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAtanPi != null ? retObjectAtanPi.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1215,10 +1203,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectBitDecrement = null;
         try {
             retObjectBitDecrement = classType.Invoke("BitDecrement", x == null ? null : x.getJCOInstance());
-            JCObject objBitDecrement = (JCObject)retObjectBitDecrement;
-            return new Decimal32(objBitDecrement);
+            return new Decimal32(retObjectBitDecrement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBitDecrement != null ? retObjectBitDecrement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBitDecrement != null ? retObjectBitDecrement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1238,10 +1225,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectBitIncrement = null;
         try {
             retObjectBitIncrement = classType.Invoke("BitIncrement", x == null ? null : x.getJCOInstance());
-            JCObject objBitIncrement = (JCObject)retObjectBitIncrement;
-            return new Decimal32(objBitIncrement);
+            return new Decimal32(retObjectBitIncrement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBitIncrement != null ? retObjectBitIncrement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBitIncrement != null ? retObjectBitIncrement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1266,10 +1252,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectCbrt = null;
         try {
             retObjectCbrt = classType.Invoke("Cbrt", x == null ? null : x.getJCOInstance());
-            JCObject objCbrt = (JCObject)retObjectCbrt;
-            return new Decimal32(objCbrt);
+            return new Decimal32(retObjectCbrt);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCbrt != null ? retObjectCbrt.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCbrt != null ? retObjectCbrt.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1299,10 +1284,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectCeiling = null;
         try {
             retObjectCeiling = classType.Invoke("Ceiling", x == null ? null : x.getJCOInstance());
-            JCObject objCeiling = (JCObject)retObjectCeiling;
-            return new Decimal32(objCeiling);
+            return new Decimal32(retObjectCeiling);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCeiling != null ? retObjectCeiling.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCeiling != null ? retObjectCeiling.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1333,10 +1317,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectClamp = null;
         try {
             retObjectClamp = classType.Invoke("Clamp", value == null ? null : value.getJCOInstance(), min == null ? null : min.getJCOInstance(), max == null ? null : max.getJCOInstance());
-            JCObject objClamp = (JCObject)retObjectClamp;
-            return new Decimal32(objClamp);
+            return new Decimal32(retObjectClamp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClamp != null ? retObjectClamp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClamp != null ? retObjectClamp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1367,10 +1350,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectClampNative = null;
         try {
             retObjectClampNative = classType.Invoke("ClampNative", value == null ? null : value.getJCOInstance(), min == null ? null : min.getJCOInstance(), max == null ? null : max.getJCOInstance());
-            JCObject objClampNative = (JCObject)retObjectClampNative;
-            return new Decimal32(objClampNative);
+            return new Decimal32(retObjectClampNative);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClampNative != null ? retObjectClampNative.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClampNative != null ? retObjectClampNative.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1391,10 +1373,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectCopySign = null;
         try {
             retObjectCopySign = classType.Invoke("CopySign", value == null ? null : value.getJCOInstance(), sign == null ? null : sign.getJCOInstance());
-            JCObject objCopySign = (JCObject)retObjectCopySign;
-            return new Decimal32(objCopySign);
+            return new Decimal32(retObjectCopySign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCopySign != null ? retObjectCopySign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCopySign != null ? retObjectCopySign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1421,10 +1402,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectCos = null;
         try {
             retObjectCos = classType.Invoke("Cos", x == null ? null : x.getJCOInstance());
-            JCObject objCos = (JCObject)retObjectCos;
-            return new Decimal32(objCos);
+            return new Decimal32(retObjectCos);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCos != null ? retObjectCos.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCos != null ? retObjectCos.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1450,10 +1430,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectCosh = null;
         try {
             retObjectCosh = classType.Invoke("Cosh", x == null ? null : x.getJCOInstance());
-            JCObject objCosh = (JCObject)retObjectCosh;
-            return new Decimal32(objCosh);
+            return new Decimal32(retObjectCosh);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCosh != null ? retObjectCosh.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCosh != null ? retObjectCosh.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1478,10 +1457,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectCosPi = null;
         try {
             retObjectCosPi = classType.Invoke("CosPi", x == null ? null : x.getJCOInstance());
-            JCObject objCosPi = (JCObject)retObjectCosPi;
-            return new Decimal32(objCosPi);
+            return new Decimal32(retObjectCosPi);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCosPi != null ? retObjectCosPi.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCosPi != null ? retObjectCosPi.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1509,10 +1487,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectCreateChecked = null;
         try {
             retObjectCreateChecked = classType.Invoke("CreateChecked", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
-            JCObject objCreateChecked = (JCObject)retObjectCreateChecked;
-            return new Decimal32(objCreateChecked);
+            return new Decimal32(retObjectCreateChecked);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateChecked != null ? retObjectCreateChecked.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateChecked != null ? retObjectCreateChecked.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1540,10 +1517,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectCreateSaturating = null;
         try {
             retObjectCreateSaturating = classType.Invoke("CreateSaturating", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
-            JCObject objCreateSaturating = (JCObject)retObjectCreateSaturating;
-            return new Decimal32(objCreateSaturating);
+            return new Decimal32(retObjectCreateSaturating);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSaturating != null ? retObjectCreateSaturating.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSaturating != null ? retObjectCreateSaturating.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1571,10 +1547,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectCreateTruncating = null;
         try {
             retObjectCreateTruncating = classType.Invoke("CreateTruncating", value == null ? null : ((IJCOBridgeReflected)value).getJCOInstance());
-            JCObject objCreateTruncating = (JCObject)retObjectCreateTruncating;
-            return new Decimal32(objCreateTruncating);
+            return new Decimal32(retObjectCreateTruncating);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateTruncating != null ? retObjectCreateTruncating.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateTruncating != null ? retObjectCreateTruncating.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1594,10 +1569,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectDecodeBinary = null;
         try {
             retObjectDecodeBinary = classType.Invoke("DecodeBinary", x == null ? null : x.getJCOInstance());
-            JCObject objDecodeBinary = (JCObject)retObjectDecodeBinary;
-            return new Decimal32(objDecodeBinary);
+            return new Decimal32(retObjectDecodeBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDecodeBinary != null ? retObjectDecodeBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDecodeBinary != null ? retObjectDecodeBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1622,10 +1596,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectDecodeDecimal = null;
         try {
             retObjectDecodeDecimal = classType.Invoke("DecodeDecimal", x == null ? null : x.getJCOInstance());
-            JCObject objDecodeDecimal = (JCObject)retObjectDecodeDecimal;
-            return new Decimal32(objDecodeDecimal);
+            return new Decimal32(retObjectDecodeDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDecodeDecimal != null ? retObjectDecodeDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDecodeDecimal != null ? retObjectDecodeDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1650,10 +1623,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectDegreesToRadians = null;
         try {
             retObjectDegreesToRadians = classType.Invoke("DegreesToRadians", degrees == null ? null : degrees.getJCOInstance());
-            JCObject objDegreesToRadians = (JCObject)retObjectDegreesToRadians;
-            return new Decimal32(objDegreesToRadians);
+            return new Decimal32(retObjectDegreesToRadians);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDegreesToRadians != null ? retObjectDegreesToRadians.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDegreesToRadians != null ? retObjectDegreesToRadians.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1679,10 +1651,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectExp = null;
         try {
             retObjectExp = classType.Invoke("Exp", x == null ? null : x.getJCOInstance());
-            JCObject objExp = (JCObject)retObjectExp;
-            return new Decimal32(objExp);
+            return new Decimal32(retObjectExp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExp != null ? retObjectExp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExp != null ? retObjectExp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1708,10 +1679,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectExp10 = null;
         try {
             retObjectExp10 = classType.Invoke("Exp10", x == null ? null : x.getJCOInstance());
-            JCObject objExp10 = (JCObject)retObjectExp10;
-            return new Decimal32(objExp10);
+            return new Decimal32(retObjectExp10);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExp10 != null ? retObjectExp10.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExp10 != null ? retObjectExp10.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1737,10 +1707,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectExp10M1 = null;
         try {
             retObjectExp10M1 = classType.Invoke("Exp10M1", x == null ? null : x.getJCOInstance());
-            JCObject objExp10M1 = (JCObject)retObjectExp10M1;
-            return new Decimal32(objExp10M1);
+            return new Decimal32(retObjectExp10M1);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExp10M1 != null ? retObjectExp10M1.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExp10M1 != null ? retObjectExp10M1.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1766,10 +1735,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectExp2 = null;
         try {
             retObjectExp2 = classType.Invoke("Exp2", x == null ? null : x.getJCOInstance());
-            JCObject objExp2 = (JCObject)retObjectExp2;
-            return new Decimal32(objExp2);
+            return new Decimal32(retObjectExp2);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExp2 != null ? retObjectExp2.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExp2 != null ? retObjectExp2.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1795,10 +1763,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectExp2M1 = null;
         try {
             retObjectExp2M1 = classType.Invoke("Exp2M1", x == null ? null : x.getJCOInstance());
-            JCObject objExp2M1 = (JCObject)retObjectExp2M1;
-            return new Decimal32(objExp2M1);
+            return new Decimal32(retObjectExp2M1);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExp2M1 != null ? retObjectExp2M1.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExp2M1 != null ? retObjectExp2M1.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1824,10 +1791,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectExpM1 = null;
         try {
             retObjectExpM1 = classType.Invoke("ExpM1", x == null ? null : x.getJCOInstance());
-            JCObject objExpM1 = (JCObject)retObjectExpM1;
-            return new Decimal32(objExpM1);
+            return new Decimal32(retObjectExpM1);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpM1 != null ? retObjectExpM1.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpM1 != null ? retObjectExpM1.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1857,10 +1823,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectFloor = null;
         try {
             retObjectFloor = classType.Invoke("Floor", x == null ? null : x.getJCOInstance());
-            JCObject objFloor = (JCObject)retObjectFloor;
-            return new Decimal32(objFloor);
+            return new Decimal32(retObjectFloor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFloor != null ? retObjectFloor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFloor != null ? retObjectFloor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1888,10 +1853,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectFusedMultiplyAdd = null;
         try {
             retObjectFusedMultiplyAdd = classType.Invoke("FusedMultiplyAdd", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance(), addend == null ? null : addend.getJCOInstance());
-            JCObject objFusedMultiplyAdd = (JCObject)retObjectFusedMultiplyAdd;
-            return new Decimal32(objFusedMultiplyAdd);
+            return new Decimal32(retObjectFusedMultiplyAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFusedMultiplyAdd != null ? retObjectFusedMultiplyAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFusedMultiplyAdd != null ? retObjectFusedMultiplyAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1911,10 +1875,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectGetQuantum = null;
         try {
             retObjectGetQuantum = classType.Invoke("GetQuantum", x == null ? null : x.getJCOInstance());
-            JCObject objGetQuantum = (JCObject)retObjectGetQuantum;
-            return new Decimal32(objGetQuantum);
+            return new Decimal32(retObjectGetQuantum);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetQuantum != null ? retObjectGetQuantum.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetQuantum != null ? retObjectGetQuantum.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1940,10 +1903,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectHypot = null;
         try {
             retObjectHypot = classType.Invoke("Hypot", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objHypot = (JCObject)retObjectHypot;
-            return new Decimal32(objHypot);
+            return new Decimal32(retObjectHypot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHypot != null ? retObjectHypot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHypot != null ? retObjectHypot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1964,10 +1926,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectIeee754Remainder = null;
         try {
             retObjectIeee754Remainder = classType.Invoke("Ieee754Remainder", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance());
-            JCObject objIeee754Remainder = (JCObject)retObjectIeee754Remainder;
-            return new Decimal32(objIeee754Remainder);
+            return new Decimal32(retObjectIeee754Remainder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIeee754Remainder != null ? retObjectIeee754Remainder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIeee754Remainder != null ? retObjectIeee754Remainder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1995,10 +1956,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectLerp = null;
         try {
             retObjectLerp = classType.Invoke("Lerp", value1 == null ? null : value1.getJCOInstance(), value2 == null ? null : value2.getJCOInstance(), amount == null ? null : amount.getJCOInstance());
-            JCObject objLerp = (JCObject)retObjectLerp;
-            return new Decimal32(objLerp);
+            return new Decimal32(retObjectLerp);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLerp != null ? retObjectLerp.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLerp != null ? retObjectLerp.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2027,10 +1987,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectLog = null;
         try {
             retObjectLog = classType.Invoke("Log", x == null ? null : x.getJCOInstance(), newBase == null ? null : newBase.getJCOInstance());
-            JCObject objLog = (JCObject)retObjectLog;
-            return new Decimal32(objLog);
+            return new Decimal32(retObjectLog);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLog != null ? retObjectLog.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLog != null ? retObjectLog.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2055,10 +2014,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectLog = null;
         try {
             retObjectLog = classType.Invoke("Log", x == null ? null : x.getJCOInstance());
-            JCObject objLog = (JCObject)retObjectLog;
-            return new Decimal32(objLog);
+            return new Decimal32(retObjectLog);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLog != null ? retObjectLog.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLog != null ? retObjectLog.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2084,10 +2042,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectLog10 = null;
         try {
             retObjectLog10 = classType.Invoke("Log10", x == null ? null : x.getJCOInstance());
-            JCObject objLog10 = (JCObject)retObjectLog10;
-            return new Decimal32(objLog10);
+            return new Decimal32(retObjectLog10);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLog10 != null ? retObjectLog10.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLog10 != null ? retObjectLog10.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2112,10 +2069,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectLog10P1 = null;
         try {
             retObjectLog10P1 = classType.Invoke("Log10P1", x == null ? null : x.getJCOInstance());
-            JCObject objLog10P1 = (JCObject)retObjectLog10P1;
-            return new Decimal32(objLog10P1);
+            return new Decimal32(retObjectLog10P1);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLog10P1 != null ? retObjectLog10P1.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLog10P1 != null ? retObjectLog10P1.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2141,10 +2097,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectLog2 = null;
         try {
             retObjectLog2 = classType.Invoke("Log2", x == null ? null : x.getJCOInstance());
-            JCObject objLog2 = (JCObject)retObjectLog2;
-            return new Decimal32(objLog2);
+            return new Decimal32(retObjectLog2);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLog2 != null ? retObjectLog2.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLog2 != null ? retObjectLog2.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2169,10 +2124,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectLog2P1 = null;
         try {
             retObjectLog2P1 = classType.Invoke("Log2P1", x == null ? null : x.getJCOInstance());
-            JCObject objLog2P1 = (JCObject)retObjectLog2P1;
-            return new Decimal32(objLog2P1);
+            return new Decimal32(retObjectLog2P1);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLog2P1 != null ? retObjectLog2P1.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLog2P1 != null ? retObjectLog2P1.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2197,10 +2151,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectLogP1 = null;
         try {
             retObjectLogP1 = classType.Invoke("LogP1", x == null ? null : x.getJCOInstance());
-            JCObject objLogP1 = (JCObject)retObjectLogP1;
-            return new Decimal32(objLogP1);
+            return new Decimal32(retObjectLogP1);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLogP1 != null ? retObjectLogP1.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLogP1 != null ? retObjectLogP1.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2221,10 +2174,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectMax = null;
         try {
             retObjectMax = classType.Invoke("Max", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objMax = (JCObject)retObjectMax;
-            return new Decimal32(objMax);
+            return new Decimal32(retObjectMax);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMax != null ? retObjectMax.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMax != null ? retObjectMax.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2245,10 +2197,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectMaxMagnitude = null;
         try {
             retObjectMaxMagnitude = classType.Invoke("MaxMagnitude", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objMaxMagnitude = (JCObject)retObjectMaxMagnitude;
-            return new Decimal32(objMaxMagnitude);
+            return new Decimal32(retObjectMaxMagnitude);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaxMagnitude != null ? retObjectMaxMagnitude.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaxMagnitude != null ? retObjectMaxMagnitude.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2269,10 +2220,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectMaxMagnitudeNumber = null;
         try {
             retObjectMaxMagnitudeNumber = classType.Invoke("MaxMagnitudeNumber", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objMaxMagnitudeNumber = (JCObject)retObjectMaxMagnitudeNumber;
-            return new Decimal32(objMaxMagnitudeNumber);
+            return new Decimal32(retObjectMaxMagnitudeNumber);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaxMagnitudeNumber != null ? retObjectMaxMagnitudeNumber.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaxMagnitudeNumber != null ? retObjectMaxMagnitudeNumber.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2293,10 +2243,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectMaxNative = null;
         try {
             retObjectMaxNative = classType.Invoke("MaxNative", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objMaxNative = (JCObject)retObjectMaxNative;
-            return new Decimal32(objMaxNative);
+            return new Decimal32(retObjectMaxNative);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaxNative != null ? retObjectMaxNative.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaxNative != null ? retObjectMaxNative.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2317,10 +2266,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectMaxNumber = null;
         try {
             retObjectMaxNumber = classType.Invoke("MaxNumber", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objMaxNumber = (JCObject)retObjectMaxNumber;
-            return new Decimal32(objMaxNumber);
+            return new Decimal32(retObjectMaxNumber);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaxNumber != null ? retObjectMaxNumber.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaxNumber != null ? retObjectMaxNumber.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2341,10 +2289,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectMin = null;
         try {
             retObjectMin = classType.Invoke("Min", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objMin = (JCObject)retObjectMin;
-            return new Decimal32(objMin);
+            return new Decimal32(retObjectMin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMin != null ? retObjectMin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMin != null ? retObjectMin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2365,10 +2312,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectMinMagnitude = null;
         try {
             retObjectMinMagnitude = classType.Invoke("MinMagnitude", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objMinMagnitude = (JCObject)retObjectMinMagnitude;
-            return new Decimal32(objMinMagnitude);
+            return new Decimal32(retObjectMinMagnitude);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinMagnitude != null ? retObjectMinMagnitude.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinMagnitude != null ? retObjectMinMagnitude.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2389,10 +2335,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectMinMagnitudeNumber = null;
         try {
             retObjectMinMagnitudeNumber = classType.Invoke("MinMagnitudeNumber", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objMinMagnitudeNumber = (JCObject)retObjectMinMagnitudeNumber;
-            return new Decimal32(objMinMagnitudeNumber);
+            return new Decimal32(retObjectMinMagnitudeNumber);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinMagnitudeNumber != null ? retObjectMinMagnitudeNumber.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinMagnitudeNumber != null ? retObjectMinMagnitudeNumber.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2413,10 +2358,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectMinNative = null;
         try {
             retObjectMinNative = classType.Invoke("MinNative", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objMinNative = (JCObject)retObjectMinNative;
-            return new Decimal32(objMinNative);
+            return new Decimal32(retObjectMinNative);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinNative != null ? retObjectMinNative.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinNative != null ? retObjectMinNative.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2437,10 +2381,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectMinNumber = null;
         try {
             retObjectMinNumber = classType.Invoke("MinNumber", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objMinNumber = (JCObject)retObjectMinNumber;
-            return new Decimal32(objMinNumber);
+            return new Decimal32(retObjectMinNumber);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinNumber != null ? retObjectMinNumber.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinNumber != null ? retObjectMinNumber.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2468,10 +2411,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectMultiplyAddEstimate = null;
         try {
             retObjectMultiplyAddEstimate = classType.Invoke("MultiplyAddEstimate", left == null ? null : left.getJCOInstance(), right == null ? null : right.getJCOInstance(), addend == null ? null : addend.getJCOInstance());
-            JCObject objMultiplyAddEstimate = (JCObject)retObjectMultiplyAddEstimate;
-            return new Decimal32(objMultiplyAddEstimate);
+            return new Decimal32(retObjectMultiplyAddEstimate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMultiplyAddEstimate != null ? retObjectMultiplyAddEstimate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMultiplyAddEstimate != null ? retObjectMultiplyAddEstimate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2505,10 +2447,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", s, style == null ? null : style.getJCOInstance(), provider == null ? null : provider.getJCOInstance());
-            JCObject objParse = (JCObject)retObjectParse;
-            return new Decimal32(objParse);
+            return new Decimal32(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2539,10 +2480,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", s, style == null ? null : style.getJCOInstance());
-            JCObject objParse = (JCObject)retObjectParse;
-            return new Decimal32(objParse);
+            return new Decimal32(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2573,10 +2513,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", s, provider == null ? null : provider.getJCOInstance());
-            JCObject objParse = (JCObject)retObjectParse;
-            return new Decimal32(objParse);
+            return new Decimal32(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2606,10 +2545,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", s);
-            JCObject objParse = (JCObject)retObjectParse;
-            return new Decimal32(objParse);
+            return new Decimal32(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2636,10 +2574,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectPow = null;
         try {
             retObjectPow = classType.Invoke("Pow", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objPow = (JCObject)retObjectPow;
-            return new Decimal32(objPow);
+            return new Decimal32(retObjectPow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPow != null ? retObjectPow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPow != null ? retObjectPow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2664,10 +2601,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectQuantize = null;
         try {
             retObjectQuantize = classType.Invoke("Quantize", x == null ? null : x.getJCOInstance(), y == null ? null : y.getJCOInstance());
-            JCObject objQuantize = (JCObject)retObjectQuantize;
-            return new Decimal32(objQuantize);
+            return new Decimal32(retObjectQuantize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectQuantize != null ? retObjectQuantize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectQuantize != null ? retObjectQuantize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2692,10 +2628,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectRadiansToDegrees = null;
         try {
             retObjectRadiansToDegrees = classType.Invoke("RadiansToDegrees", radians == null ? null : radians.getJCOInstance());
-            JCObject objRadiansToDegrees = (JCObject)retObjectRadiansToDegrees;
-            return new Decimal32(objRadiansToDegrees);
+            return new Decimal32(retObjectRadiansToDegrees);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRadiansToDegrees != null ? retObjectRadiansToDegrees.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRadiansToDegrees != null ? retObjectRadiansToDegrees.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2721,10 +2656,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectReciprocalEstimate = null;
         try {
             retObjectReciprocalEstimate = classType.Invoke("ReciprocalEstimate", x == null ? null : x.getJCOInstance());
-            JCObject objReciprocalEstimate = (JCObject)retObjectReciprocalEstimate;
-            return new Decimal32(objReciprocalEstimate);
+            return new Decimal32(retObjectReciprocalEstimate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReciprocalEstimate != null ? retObjectReciprocalEstimate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReciprocalEstimate != null ? retObjectReciprocalEstimate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2751,10 +2685,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectReciprocalSqrtEstimate = null;
         try {
             retObjectReciprocalSqrtEstimate = classType.Invoke("ReciprocalSqrtEstimate", x == null ? null : x.getJCOInstance());
-            JCObject objReciprocalSqrtEstimate = (JCObject)retObjectReciprocalSqrtEstimate;
-            return new Decimal32(objReciprocalSqrtEstimate);
+            return new Decimal32(retObjectReciprocalSqrtEstimate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReciprocalSqrtEstimate != null ? retObjectReciprocalSqrtEstimate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReciprocalSqrtEstimate != null ? retObjectReciprocalSqrtEstimate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2780,10 +2713,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectRootN = null;
         try {
             retObjectRootN = classType.Invoke("RootN", x == null ? null : x.getJCOInstance(), n);
-            JCObject objRootN = (JCObject)retObjectRootN;
-            return new Decimal32(objRootN);
+            return new Decimal32(retObjectRootN);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRootN != null ? retObjectRootN.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRootN != null ? retObjectRootN.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2815,10 +2747,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectRound = null;
         try {
             retObjectRound = classType.Invoke("Round", x == null ? null : x.getJCOInstance(), digits, mode == null ? null : mode.getJCOInstance());
-            JCObject objRound = (JCObject)retObjectRound;
-            return new Decimal32(objRound);
+            return new Decimal32(retObjectRound);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRound != null ? retObjectRound.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRound != null ? retObjectRound.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2849,10 +2780,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectRound = null;
         try {
             retObjectRound = classType.Invoke("Round", x == null ? null : x.getJCOInstance(), digits);
-            JCObject objRound = (JCObject)retObjectRound;
-            return new Decimal32(objRound);
+            return new Decimal32(retObjectRound);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRound != null ? retObjectRound.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRound != null ? retObjectRound.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2883,10 +2813,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectRound = null;
         try {
             retObjectRound = classType.Invoke("Round", x == null ? null : x.getJCOInstance(), mode == null ? null : mode.getJCOInstance());
-            JCObject objRound = (JCObject)retObjectRound;
-            return new Decimal32(objRound);
+            return new Decimal32(retObjectRound);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRound != null ? retObjectRound.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRound != null ? retObjectRound.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2916,10 +2845,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectRound = null;
         try {
             retObjectRound = classType.Invoke("Round", x == null ? null : x.getJCOInstance());
-            JCObject objRound = (JCObject)retObjectRound;
-            return new Decimal32(objRound);
+            return new Decimal32(retObjectRound);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRound != null ? retObjectRound.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRound != null ? retObjectRound.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2948,10 +2876,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectScaleB = null;
         try {
             retObjectScaleB = classType.Invoke("ScaleB", x == null ? null : x.getJCOInstance(), n);
-            JCObject objScaleB = (JCObject)retObjectScaleB;
-            return new Decimal32(objScaleB);
+            return new Decimal32(retObjectScaleB);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectScaleB != null ? retObjectScaleB.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectScaleB != null ? retObjectScaleB.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2978,10 +2905,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectSin = null;
         try {
             retObjectSin = classType.Invoke("Sin", x == null ? null : x.getJCOInstance());
-            JCObject objSin = (JCObject)retObjectSin;
-            return new Decimal32(objSin);
+            return new Decimal32(retObjectSin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSin != null ? retObjectSin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSin != null ? retObjectSin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3007,10 +2933,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectSinh = null;
         try {
             retObjectSinh = classType.Invoke("Sinh", x == null ? null : x.getJCOInstance());
-            JCObject objSinh = (JCObject)retObjectSinh;
-            return new Decimal32(objSinh);
+            return new Decimal32(retObjectSinh);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSinh != null ? retObjectSinh.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSinh != null ? retObjectSinh.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3035,10 +2960,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectSinPi = null;
         try {
             retObjectSinPi = classType.Invoke("SinPi", x == null ? null : x.getJCOInstance());
-            JCObject objSinPi = (JCObject)retObjectSinPi;
-            return new Decimal32(objSinPi);
+            return new Decimal32(retObjectSinPi);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSinPi != null ? retObjectSinPi.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSinPi != null ? retObjectSinPi.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3064,10 +2988,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectSqrt = null;
         try {
             retObjectSqrt = classType.Invoke("Sqrt", x == null ? null : x.getJCOInstance());
-            JCObject objSqrt = (JCObject)retObjectSqrt;
-            return new Decimal32(objSqrt);
+            return new Decimal32(retObjectSqrt);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSqrt != null ? retObjectSqrt.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSqrt != null ? retObjectSqrt.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3094,10 +3017,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectTan = null;
         try {
             retObjectTan = classType.Invoke("Tan", x == null ? null : x.getJCOInstance());
-            JCObject objTan = (JCObject)retObjectTan;
-            return new Decimal32(objTan);
+            return new Decimal32(retObjectTan);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTan != null ? retObjectTan.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTan != null ? retObjectTan.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3123,10 +3045,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectTanh = null;
         try {
             retObjectTanh = classType.Invoke("Tanh", x == null ? null : x.getJCOInstance());
-            JCObject objTanh = (JCObject)retObjectTanh;
-            return new Decimal32(objTanh);
+            return new Decimal32(retObjectTanh);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTanh != null ? retObjectTanh.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTanh != null ? retObjectTanh.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3151,10 +3072,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectTanPi = null;
         try {
             retObjectTanPi = classType.Invoke("TanPi", x == null ? null : x.getJCOInstance());
-            JCObject objTanPi = (JCObject)retObjectTanPi;
-            return new Decimal32(objTanPi);
+            return new Decimal32(retObjectTanPi);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTanPi != null ? retObjectTanPi.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTanPi != null ? retObjectTanPi.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3184,10 +3104,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectTruncate = null;
         try {
             retObjectTruncate = classType.Invoke("Truncate", x == null ? null : x.getJCOInstance());
-            JCObject objTruncate = (JCObject)retObjectTruncate;
-            return new Decimal32(objTruncate);
+            return new Decimal32(retObjectTruncate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTruncate != null ? retObjectTruncate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTruncate != null ? retObjectTruncate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3314,10 +3233,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectSinCos = null;
         try {
             retObjectSinCos = classType.Invoke("SinCos", x == null ? null : x.getJCOInstance());
-            JCObject objSinCos = (JCObject)retObjectSinCos;
-            return new ValueTuple_2(objSinCos);
+            return new ValueTuple_2(retObjectSinCos);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSinCos != null ? retObjectSinCos.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSinCos != null ? retObjectSinCos.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3342,10 +3260,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectSinCosPi = null;
         try {
             retObjectSinCosPi = classType.Invoke("SinCosPi", x == null ? null : x.getJCOInstance());
-            JCObject objSinCosPi = (JCObject)retObjectSinCosPi;
-            return new ValueTuple_2(objSinCosPi);
+            return new ValueTuple_2(retObjectSinCosPi);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSinCosPi != null ? retObjectSinCosPi.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSinCosPi != null ? retObjectSinCosPi.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3365,10 +3282,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectEncodeBinary = null;
         try {
             retObjectEncodeBinary = classType.Invoke("EncodeBinary", x == null ? null : x.getJCOInstance());
-            JCObject objEncodeBinary = (JCObject)retObjectEncodeBinary;
-            return new UInt32(objEncodeBinary);
+            return new UInt32(retObjectEncodeBinary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEncodeBinary != null ? retObjectEncodeBinary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncodeBinary != null ? retObjectEncodeBinary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3393,10 +3309,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectEncodeDecimal = null;
         try {
             retObjectEncodeDecimal = classType.Invoke("EncodeDecimal", x == null ? null : x.getJCOInstance());
-            JCObject objEncodeDecimal = (JCObject)retObjectEncodeDecimal;
-            return new UInt32(objEncodeDecimal);
+            return new UInt32(retObjectEncodeDecimal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEncodeDecimal != null ? retObjectEncodeDecimal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncodeDecimal != null ? retObjectEncodeDecimal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3831,10 +3746,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectE = null;
         try {
             retObjectE = classType.Get("E");
-            JCObject val = (JCObject)retObjectE;
-            return new Decimal32(val);
+            return new Decimal32(retObjectE);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectE != null ? retObjectE.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectE != null ? retObjectE.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3853,10 +3767,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectEpsilon = null;
         try {
             retObjectEpsilon = classType.Get("Epsilon");
-            JCObject val = (JCObject)retObjectEpsilon;
-            return new Decimal32(val);
+            return new Decimal32(retObjectEpsilon);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEpsilon != null ? retObjectEpsilon.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEpsilon != null ? retObjectEpsilon.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3875,10 +3788,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectMaxValue = null;
         try {
             retObjectMaxValue = classType.Get("MaxValue");
-            JCObject val = (JCObject)retObjectMaxValue;
-            return new Decimal32(val);
+            return new Decimal32(retObjectMaxValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaxValue != null ? retObjectMaxValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaxValue != null ? retObjectMaxValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3897,10 +3809,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectMinValue = null;
         try {
             retObjectMinValue = classType.Get("MinValue");
-            JCObject val = (JCObject)retObjectMinValue;
-            return new Decimal32(val);
+            return new Decimal32(retObjectMinValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinValue != null ? retObjectMinValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinValue != null ? retObjectMinValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3919,10 +3830,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectNaN = null;
         try {
             retObjectNaN = classType.Get("NaN");
-            JCObject val = (JCObject)retObjectNaN;
-            return new Decimal32(val);
+            return new Decimal32(retObjectNaN);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNaN != null ? retObjectNaN.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNaN != null ? retObjectNaN.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3941,10 +3851,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectNegativeInfinity = null;
         try {
             retObjectNegativeInfinity = classType.Get("NegativeInfinity");
-            JCObject val = (JCObject)retObjectNegativeInfinity;
-            return new Decimal32(val);
+            return new Decimal32(retObjectNegativeInfinity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNegativeInfinity != null ? retObjectNegativeInfinity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNegativeInfinity != null ? retObjectNegativeInfinity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3963,10 +3872,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectNegativeOne = null;
         try {
             retObjectNegativeOne = classType.Get("NegativeOne");
-            JCObject val = (JCObject)retObjectNegativeOne;
-            return new Decimal32(val);
+            return new Decimal32(retObjectNegativeOne);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNegativeOne != null ? retObjectNegativeOne.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNegativeOne != null ? retObjectNegativeOne.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3985,10 +3893,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectNegativeZero = null;
         try {
             retObjectNegativeZero = classType.Get("NegativeZero");
-            JCObject val = (JCObject)retObjectNegativeZero;
-            return new Decimal32(val);
+            return new Decimal32(retObjectNegativeZero);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNegativeZero != null ? retObjectNegativeZero.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNegativeZero != null ? retObjectNegativeZero.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4007,10 +3914,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectOne = null;
         try {
             retObjectOne = classType.Get("One");
-            JCObject val = (JCObject)retObjectOne;
-            return new Decimal32(val);
+            return new Decimal32(retObjectOne);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOne != null ? retObjectOne.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOne != null ? retObjectOne.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4029,10 +3935,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectPi = null;
         try {
             retObjectPi = classType.Get("Pi");
-            JCObject val = (JCObject)retObjectPi;
-            return new Decimal32(val);
+            return new Decimal32(retObjectPi);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPi != null ? retObjectPi.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPi != null ? retObjectPi.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4051,10 +3956,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectPositiveInfinity = null;
         try {
             retObjectPositiveInfinity = classType.Get("PositiveInfinity");
-            JCObject val = (JCObject)retObjectPositiveInfinity;
-            return new Decimal32(val);
+            return new Decimal32(retObjectPositiveInfinity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPositiveInfinity != null ? retObjectPositiveInfinity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPositiveInfinity != null ? retObjectPositiveInfinity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4073,10 +3977,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectTau = null;
         try {
             retObjectTau = classType.Get("Tau");
-            JCObject val = (JCObject)retObjectTau;
-            return new Decimal32(val);
+            return new Decimal32(retObjectTau);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTau != null ? retObjectTau.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTau != null ? retObjectTau.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -4095,10 +3998,9 @@ public class Decimal32 extends system.ValueType  {
         java.lang.Object retObjectZero = null;
         try {
             retObjectZero = classType.Get("Zero");
-            JCObject val = (JCObject)retObjectZero;
-            return new Decimal32(val);
+            return new Decimal32(retObjectZero);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectZero != null ? retObjectZero.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectZero != null ? retObjectZero.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

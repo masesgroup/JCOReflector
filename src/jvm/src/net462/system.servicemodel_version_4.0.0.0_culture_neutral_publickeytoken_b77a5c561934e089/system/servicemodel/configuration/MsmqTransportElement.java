@@ -442,10 +442,9 @@ public class MsmqTransportElement extends system.servicemodel.configuration.Msmq
         java.lang.Object retObjectQueueTransferProtocol = null;
         try {
             retObjectQueueTransferProtocol = classInstance.Get("QueueTransferProtocol");
-            JCObject val = (JCObject)retObjectQueueTransferProtocol;
-            return new QueueTransferProtocol(val);
+            return new QueueTransferProtocol(retObjectQueueTransferProtocol);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectQueueTransferProtocol != null ? retObjectQueueTransferProtocol.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectQueueTransferProtocol != null ? retObjectQueueTransferProtocol.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

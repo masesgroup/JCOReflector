@@ -263,10 +263,9 @@ public class AttributeTableValidationException extends NetException {
         java.lang.Object retObjectValidationErrors = null;
         try {
             retObjectValidationErrors = classInstance.Get("ValidationErrors");
-            JCObject val = (JCObject)retObjectValidationErrors;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectValidationErrors);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidationErrors != null ? retObjectValidationErrors.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidationErrors != null ? retObjectValidationErrors.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

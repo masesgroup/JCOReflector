@@ -188,10 +188,9 @@ public class SiteMapDataSource extends system.web.ui.HierarchicalDataSourceContr
         java.lang.Object retObjectGetViewNames = null;
         try {
             retObjectGetViewNames = classInstance.Invoke("GetViewNames");
-            JCObject objGetViewNames = (JCObject)retObjectGetViewNames;
-            return new ICollectionImplementation(objGetViewNames);
+            return new ICollectionImplementation(retObjectGetViewNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetViewNames != null ? retObjectGetViewNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetViewNames != null ? retObjectGetViewNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -210,10 +209,9 @@ public class SiteMapDataSource extends system.web.ui.HierarchicalDataSourceContr
         java.lang.Object retObjectGetList = null;
         try {
             retObjectGetList = classInstance.Invoke("GetList");
-            JCObject objGetList = (JCObject)retObjectGetList;
-            return new IListImplementation(objGetList);
+            return new IListImplementation(retObjectGetList);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetList != null ? retObjectGetList.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetList != null ? retObjectGetList.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -248,10 +246,9 @@ public class SiteMapDataSource extends system.web.ui.HierarchicalDataSourceContr
         java.lang.Object retObjectGetView = null;
         try {
             retObjectGetView = classInstance.Invoke("GetView", viewName);
-            JCObject objGetView = (JCObject)retObjectGetView;
-            return new DataSourceView(objGetView);
+            return new DataSourceView(retObjectGetView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetView != null ? retObjectGetView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetView != null ? retObjectGetView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -611,10 +608,9 @@ public class SiteMapDataSource extends system.web.ui.HierarchicalDataSourceContr
         java.lang.Object retObjectProvider = null;
         try {
             retObjectProvider = classInstance.Get("Provider");
-            JCObject val = (JCObject)retObjectProvider;
-            return new SiteMapProvider(val);
+            return new SiteMapProvider(retObjectProvider);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProvider != null ? retObjectProvider.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProvider != null ? retObjectProvider.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -598,10 +598,9 @@ public class XamlObjectWriterSettings extends system.xaml.XamlWriterSettings  {
         java.lang.Object retObjectRootObjectInstance = null;
         try {
             retObjectRootObjectInstance = classInstance.Get("RootObjectInstance");
-            JCObject val = (JCObject)retObjectRootObjectInstance;
-            return new NetObject(val);
+            return new NetObject(retObjectRootObjectInstance);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRootObjectInstance != null ? retObjectRootObjectInstance.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRootObjectInstance != null ? retObjectRootObjectInstance.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -637,10 +636,9 @@ public class XamlObjectWriterSettings extends system.xaml.XamlWriterSettings  {
         java.lang.Object retObjectSourceBamlUri = null;
         try {
             retObjectSourceBamlUri = classInstance.Get("SourceBamlUri");
-            JCObject val = (JCObject)retObjectSourceBamlUri;
-            return new Uri(val);
+            return new Uri(retObjectSourceBamlUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSourceBamlUri != null ? retObjectSourceBamlUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSourceBamlUri != null ? retObjectSourceBamlUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -676,10 +674,9 @@ public class XamlObjectWriterSettings extends system.xaml.XamlWriterSettings  {
         java.lang.Object retObjectExternalNameScope = null;
         try {
             retObjectExternalNameScope = classInstance.Get("ExternalNameScope");
-            JCObject val = (JCObject)retObjectExternalNameScope;
-            return new INameScopeImplementation(val);
+            return new INameScopeImplementation(retObjectExternalNameScope);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExternalNameScope != null ? retObjectExternalNameScope.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExternalNameScope != null ? retObjectExternalNameScope.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -715,10 +712,9 @@ public class XamlObjectWriterSettings extends system.xaml.XamlWriterSettings  {
         java.lang.Object retObjectAccessLevel = null;
         try {
             retObjectAccessLevel = classInstance.Get("AccessLevel");
-            JCObject val = (JCObject)retObjectAccessLevel;
-            return new XamlAccessLevel(val);
+            return new XamlAccessLevel(retObjectAccessLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAccessLevel != null ? retObjectAccessLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAccessLevel != null ? retObjectAccessLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

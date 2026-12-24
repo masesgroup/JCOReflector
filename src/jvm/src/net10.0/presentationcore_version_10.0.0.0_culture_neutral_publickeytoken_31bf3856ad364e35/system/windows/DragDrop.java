@@ -193,10 +193,9 @@ public class DragDrop extends NetObject  {
         java.lang.Object retObjectDoDragDrop = null;
         try {
             retObjectDoDragDrop = classType.Invoke("DoDragDrop", dragSource == null ? null : dragSource.getJCOInstance(), data == null ? null : data.getJCOInstance(), allowedEffects == null ? null : allowedEffects.getJCOInstance());
-            JCObject objDoDragDrop = (JCObject)retObjectDoDragDrop;
-            return new DragDropEffects(objDoDragDrop);
+            return new DragDropEffects(retObjectDoDragDrop);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDoDragDrop != null ? retObjectDoDragDrop.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDoDragDrop != null ? retObjectDoDragDrop.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

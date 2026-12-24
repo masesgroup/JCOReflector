@@ -1368,10 +1368,9 @@ public class FlowDocument extends system.windows.FrameworkContentElement  {
         java.lang.Object retObjectBlocks = null;
         try {
             retObjectBlocks = classInstance.Get("Blocks");
-            JCObject val = (JCObject)retObjectBlocks;
-            return new BlockCollection(val);
+            return new BlockCollection(retObjectBlocks);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBlocks != null ? retObjectBlocks.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBlocks != null ? retObjectBlocks.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1396,10 +1395,9 @@ public class FlowDocument extends system.windows.FrameworkContentElement  {
         java.lang.Object retObjectContentEnd = null;
         try {
             retObjectContentEnd = classInstance.Get("ContentEnd");
-            JCObject val = (JCObject)retObjectContentEnd;
-            return new TextPointer(val);
+            return new TextPointer(retObjectContentEnd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContentEnd != null ? retObjectContentEnd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContentEnd != null ? retObjectContentEnd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1424,10 +1422,9 @@ public class FlowDocument extends system.windows.FrameworkContentElement  {
         java.lang.Object retObjectContentStart = null;
         try {
             retObjectContentStart = classInstance.Get("ContentStart");
-            JCObject val = (JCObject)retObjectContentStart;
-            return new TextPointer(val);
+            return new TextPointer(retObjectContentStart);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContentStart != null ? retObjectContentStart.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContentStart != null ? retObjectContentStart.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1451,10 +1448,9 @@ public class FlowDocument extends system.windows.FrameworkContentElement  {
         java.lang.Object retObjectTypography = null;
         try {
             retObjectTypography = classInstance.Get("Typography");
-            JCObject val = (JCObject)retObjectTypography;
-            return new Typography(val);
+            return new Typography(retObjectTypography);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTypography != null ? retObjectTypography.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTypography != null ? retObjectTypography.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1481,10 +1477,9 @@ public class FlowDocument extends system.windows.FrameworkContentElement  {
         java.lang.Object retObjectFlowDirection = null;
         try {
             retObjectFlowDirection = classInstance.Get("FlowDirection");
-            JCObject val = (JCObject)retObjectFlowDirection;
-            return new FlowDirection(val);
+            return new FlowDirection(retObjectFlowDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlowDirection != null ? retObjectFlowDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlowDirection != null ? retObjectFlowDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1537,10 +1532,9 @@ public class FlowDocument extends system.windows.FrameworkContentElement  {
         java.lang.Object retObjectFontStretch = null;
         try {
             retObjectFontStretch = classInstance.Get("FontStretch");
-            JCObject val = (JCObject)retObjectFontStretch;
-            return new FontStretch(val);
+            return new FontStretch(retObjectFontStretch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFontStretch != null ? retObjectFontStretch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFontStretch != null ? retObjectFontStretch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1593,10 +1587,9 @@ public class FlowDocument extends system.windows.FrameworkContentElement  {
         java.lang.Object retObjectFontStyle = null;
         try {
             retObjectFontStyle = classInstance.Get("FontStyle");
-            JCObject val = (JCObject)retObjectFontStyle;
-            return new FontStyle(val);
+            return new FontStyle(retObjectFontStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFontStyle != null ? retObjectFontStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFontStyle != null ? retObjectFontStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1649,10 +1642,9 @@ public class FlowDocument extends system.windows.FrameworkContentElement  {
         java.lang.Object retObjectFontWeight = null;
         try {
             retObjectFontWeight = classInstance.Get("FontWeight");
-            JCObject val = (JCObject)retObjectFontWeight;
-            return new FontWeight(val);
+            return new FontWeight(retObjectFontWeight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFontWeight != null ? retObjectFontWeight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFontWeight != null ? retObjectFontWeight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1705,10 +1697,9 @@ public class FlowDocument extends system.windows.FrameworkContentElement  {
         java.lang.Object retObjectLineStackingStrategy = null;
         try {
             retObjectLineStackingStrategy = classInstance.Get("LineStackingStrategy");
-            JCObject val = (JCObject)retObjectLineStackingStrategy;
-            return new LineStackingStrategy(val);
+            return new LineStackingStrategy(retObjectLineStackingStrategy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLineStackingStrategy != null ? retObjectLineStackingStrategy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLineStackingStrategy != null ? retObjectLineStackingStrategy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1761,10 +1752,9 @@ public class FlowDocument extends system.windows.FrameworkContentElement  {
         java.lang.Object retObjectBackground = null;
         try {
             retObjectBackground = classInstance.Get("Background");
-            JCObject val = (JCObject)retObjectBackground;
-            return new Brush(val);
+            return new Brush(retObjectBackground);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBackground != null ? retObjectBackground.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBackground != null ? retObjectBackground.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1817,10 +1807,9 @@ public class FlowDocument extends system.windows.FrameworkContentElement  {
         java.lang.Object retObjectColumnRuleBrush = null;
         try {
             retObjectColumnRuleBrush = classInstance.Get("ColumnRuleBrush");
-            JCObject val = (JCObject)retObjectColumnRuleBrush;
-            return new Brush(val);
+            return new Brush(retObjectColumnRuleBrush);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColumnRuleBrush != null ? retObjectColumnRuleBrush.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColumnRuleBrush != null ? retObjectColumnRuleBrush.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1873,10 +1862,9 @@ public class FlowDocument extends system.windows.FrameworkContentElement  {
         java.lang.Object retObjectForeground = null;
         try {
             retObjectForeground = classInstance.Get("Foreground");
-            JCObject val = (JCObject)retObjectForeground;
-            return new Brush(val);
+            return new Brush(retObjectForeground);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForeground != null ? retObjectForeground.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForeground != null ? retObjectForeground.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1929,10 +1917,9 @@ public class FlowDocument extends system.windows.FrameworkContentElement  {
         java.lang.Object retObjectFontFamily = null;
         try {
             retObjectFontFamily = classInstance.Get("FontFamily");
-            JCObject val = (JCObject)retObjectFontFamily;
-            return new FontFamily(val);
+            return new FontFamily(retObjectFontFamily);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFontFamily != null ? retObjectFontFamily.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFontFamily != null ? retObjectFontFamily.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1985,10 +1972,9 @@ public class FlowDocument extends system.windows.FrameworkContentElement  {
         java.lang.Object retObjectTextEffects = null;
         try {
             retObjectTextEffects = classInstance.Get("TextEffects");
-            JCObject val = (JCObject)retObjectTextEffects;
-            return new TextEffectCollection(val);
+            return new TextEffectCollection(retObjectTextEffects);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextEffects != null ? retObjectTextEffects.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextEffects != null ? retObjectTextEffects.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2041,10 +2027,9 @@ public class FlowDocument extends system.windows.FrameworkContentElement  {
         java.lang.Object retObjectTextAlignment = null;
         try {
             retObjectTextAlignment = classInstance.Get("TextAlignment");
-            JCObject val = (JCObject)retObjectTextAlignment;
-            return new TextAlignment(val);
+            return new TextAlignment(retObjectTextAlignment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextAlignment != null ? retObjectTextAlignment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextAlignment != null ? retObjectTextAlignment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2097,10 +2082,9 @@ public class FlowDocument extends system.windows.FrameworkContentElement  {
         java.lang.Object retObjectPagePadding = null;
         try {
             retObjectPagePadding = classInstance.Get("PagePadding");
-            JCObject val = (JCObject)retObjectPagePadding;
-            return new Thickness(val);
+            return new Thickness(retObjectPagePadding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPagePadding != null ? retObjectPagePadding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPagePadding != null ? retObjectPagePadding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

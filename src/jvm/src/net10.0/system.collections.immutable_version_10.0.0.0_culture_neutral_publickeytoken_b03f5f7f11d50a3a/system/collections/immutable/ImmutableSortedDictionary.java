@@ -177,10 +177,9 @@ public class ImmutableSortedDictionary extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create");
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new ImmutableSortedDictionary_2(objCreate);
+            return new ImmutableSortedDictionary_2(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -209,10 +208,9 @@ public class ImmutableSortedDictionary extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", keyComparer == null ? null : keyComparer.getJCOInstance(), valueComparer == null ? null : valueComparer.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new ImmutableSortedDictionary_2(objCreate);
+            return new ImmutableSortedDictionary_2(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -240,10 +238,9 @@ public class ImmutableSortedDictionary extends NetObject  {
         java.lang.Object retObjectCreate = null;
         try {
             retObjectCreate = classType.Invoke("Create", keyComparer == null ? null : keyComparer.getJCOInstance());
-            JCObject objCreate = (JCObject)retObjectCreate;
-            return new ImmutableSortedDictionary_2(objCreate);
+            return new ImmutableSortedDictionary_2(retObjectCreate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreate != null ? retObjectCreate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -272,10 +269,9 @@ public class ImmutableSortedDictionary extends NetObject  {
         java.lang.Object retObjectCreateRange = null;
         try {
             retObjectCreateRange = classType.Invoke("CreateRange", keyComparer == null ? null : keyComparer.getJCOInstance(), items == null ? null : items.getJCOInstance());
-            JCObject objCreateRange = (JCObject)retObjectCreateRange;
-            return new ImmutableSortedDictionary_2(objCreateRange);
+            return new ImmutableSortedDictionary_2(retObjectCreateRange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -305,10 +301,9 @@ public class ImmutableSortedDictionary extends NetObject  {
         java.lang.Object retObjectCreateRange = null;
         try {
             retObjectCreateRange = classType.Invoke("CreateRange", keyComparer == null ? null : keyComparer.getJCOInstance(), valueComparer == null ? null : valueComparer.getJCOInstance(), items == null ? null : items.getJCOInstance());
-            JCObject objCreateRange = (JCObject)retObjectCreateRange;
-            return new ImmutableSortedDictionary_2(objCreateRange);
+            return new ImmutableSortedDictionary_2(retObjectCreateRange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -338,10 +333,9 @@ public class ImmutableSortedDictionary extends NetObject  {
         java.lang.Object retObjectCreateRange = null;
         try {
             retObjectCreateRange = classType.Invoke("CreateRange", items == null ? null : items.getJCOInstance());
-            JCObject objCreateRange = (JCObject)retObjectCreateRange;
-            return new ImmutableSortedDictionary_2(objCreateRange);
+            return new ImmutableSortedDictionary_2(retObjectCreateRange);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateRange != null ? retObjectCreateRange.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -374,10 +368,9 @@ public class ImmutableSortedDictionary extends NetObject  {
         java.lang.Object retObjectToImmutableSortedDictionary = null;
         try {
             retObjectToImmutableSortedDictionary = classType.Invoke("ToImmutableSortedDictionary", source == null ? null : source.getJCOInstance(), keyComparer == null ? null : keyComparer.getJCOInstance(), valueComparer == null ? null : valueComparer.getJCOInstance());
-            JCObject objToImmutableSortedDictionary = (JCObject)retObjectToImmutableSortedDictionary;
-            return new ImmutableSortedDictionary_2(objToImmutableSortedDictionary);
+            return new ImmutableSortedDictionary_2(retObjectToImmutableSortedDictionary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToImmutableSortedDictionary != null ? retObjectToImmutableSortedDictionary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToImmutableSortedDictionary != null ? retObjectToImmutableSortedDictionary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -408,10 +401,9 @@ public class ImmutableSortedDictionary extends NetObject  {
         java.lang.Object retObjectToImmutableSortedDictionary = null;
         try {
             retObjectToImmutableSortedDictionary = classType.Invoke("ToImmutableSortedDictionary", source == null ? null : source.getJCOInstance(), keyComparer == null ? null : keyComparer.getJCOInstance());
-            JCObject objToImmutableSortedDictionary = (JCObject)retObjectToImmutableSortedDictionary;
-            return new ImmutableSortedDictionary_2(objToImmutableSortedDictionary);
+            return new ImmutableSortedDictionary_2(retObjectToImmutableSortedDictionary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToImmutableSortedDictionary != null ? retObjectToImmutableSortedDictionary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToImmutableSortedDictionary != null ? retObjectToImmutableSortedDictionary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -441,10 +433,9 @@ public class ImmutableSortedDictionary extends NetObject  {
         java.lang.Object retObjectToImmutableSortedDictionary = null;
         try {
             retObjectToImmutableSortedDictionary = classType.Invoke("ToImmutableSortedDictionary", source == null ? null : source.getJCOInstance());
-            JCObject objToImmutableSortedDictionary = (JCObject)retObjectToImmutableSortedDictionary;
-            return new ImmutableSortedDictionary_2(objToImmutableSortedDictionary);
+            return new ImmutableSortedDictionary_2(retObjectToImmutableSortedDictionary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToImmutableSortedDictionary != null ? retObjectToImmutableSortedDictionary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToImmutableSortedDictionary != null ? retObjectToImmutableSortedDictionary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -480,10 +471,9 @@ public class ImmutableSortedDictionary extends NetObject  {
         java.lang.Object retObjectToImmutableSortedDictionary = null;
         try {
             retObjectToImmutableSortedDictionary = classType.Invoke("ToImmutableSortedDictionary", source == null ? null : source.getJCOInstance(), keySelector, elementSelector, keyComparer == null ? null : keyComparer.getJCOInstance(), valueComparer == null ? null : valueComparer.getJCOInstance());
-            JCObject objToImmutableSortedDictionary = (JCObject)retObjectToImmutableSortedDictionary;
-            return new ImmutableSortedDictionary_2(objToImmutableSortedDictionary);
+            return new ImmutableSortedDictionary_2(retObjectToImmutableSortedDictionary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToImmutableSortedDictionary != null ? retObjectToImmutableSortedDictionary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToImmutableSortedDictionary != null ? retObjectToImmutableSortedDictionary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -517,10 +507,9 @@ public class ImmutableSortedDictionary extends NetObject  {
         java.lang.Object retObjectToImmutableSortedDictionary = null;
         try {
             retObjectToImmutableSortedDictionary = classType.Invoke("ToImmutableSortedDictionary", source == null ? null : source.getJCOInstance(), keySelector, elementSelector, keyComparer == null ? null : keyComparer.getJCOInstance());
-            JCObject objToImmutableSortedDictionary = (JCObject)retObjectToImmutableSortedDictionary;
-            return new ImmutableSortedDictionary_2(objToImmutableSortedDictionary);
+            return new ImmutableSortedDictionary_2(retObjectToImmutableSortedDictionary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToImmutableSortedDictionary != null ? retObjectToImmutableSortedDictionary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToImmutableSortedDictionary != null ? retObjectToImmutableSortedDictionary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -553,10 +542,9 @@ public class ImmutableSortedDictionary extends NetObject  {
         java.lang.Object retObjectToImmutableSortedDictionary = null;
         try {
             retObjectToImmutableSortedDictionary = classType.Invoke("ToImmutableSortedDictionary", source == null ? null : source.getJCOInstance(), keySelector, elementSelector);
-            JCObject objToImmutableSortedDictionary = (JCObject)retObjectToImmutableSortedDictionary;
-            return new ImmutableSortedDictionary_2(objToImmutableSortedDictionary);
+            return new ImmutableSortedDictionary_2(retObjectToImmutableSortedDictionary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToImmutableSortedDictionary != null ? retObjectToImmutableSortedDictionary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToImmutableSortedDictionary != null ? retObjectToImmutableSortedDictionary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

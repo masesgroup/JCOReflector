@@ -334,10 +334,9 @@ public class FindInList extends microsoft.build.tasks.TaskExtension  {
         java.lang.Object retObjectItemFound = null;
         try {
             retObjectItemFound = classInstance.Get("ItemFound");
-            JCObject val = (JCObject)retObjectItemFound;
-            return new ITaskItemImplementation(val);
+            return new ITaskItemImplementation(retObjectItemFound);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItemFound != null ? retObjectItemFound.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItemFound != null ? retObjectItemFound.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -442,10 +442,9 @@ public class MemoryCacheStatistics extends NetObject  {
         java.lang.Object retObjectCurrentEstimatedSize = null;
         try {
             retObjectCurrentEstimatedSize = classInstance.Get("CurrentEstimatedSize");
-            JCObject val = (JCObject)retObjectCurrentEstimatedSize;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectCurrentEstimatedSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentEstimatedSize != null ? retObjectCurrentEstimatedSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentEstimatedSize != null ? retObjectCurrentEstimatedSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -653,10 +653,9 @@ public class EncoderParameter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectEncoder = null;
         try {
             retObjectEncoder = classInstance.Get("Encoder");
-            JCObject val = (JCObject)retObjectEncoder;
-            return new Encoder(val);
+            return new Encoder(retObjectEncoder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEncoder != null ? retObjectEncoder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncoder != null ? retObjectEncoder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -692,10 +691,9 @@ public class EncoderParameter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectType = null;
         try {
             retObjectType = classInstance.Get("Type");
-            JCObject val = (JCObject)retObjectType;
-            return new EncoderParameterValueType(val);
+            return new EncoderParameterValueType(retObjectType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectType != null ? retObjectType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectType != null ? retObjectType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -714,10 +712,9 @@ public class EncoderParameter extends NetObject implements AutoCloseable {
         java.lang.Object retObjectValueType = null;
         try {
             retObjectValueType = classInstance.Get("ValueType");
-            JCObject val = (JCObject)retObjectValueType;
-            return new EncoderParameterValueType(val);
+            return new EncoderParameterValueType(retObjectValueType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValueType != null ? retObjectValueType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValueType != null ? retObjectValueType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

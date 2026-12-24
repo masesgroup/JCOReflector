@@ -222,10 +222,9 @@ public class ReadLinesFromFile extends microsoft.build.tasks.TaskExtension  {
         java.lang.Object retObjectFile = null;
         try {
             retObjectFile = classInstance.Get("File");
-            JCObject val = (JCObject)retObjectFile;
-            return new ITaskItemImplementation(val);
+            return new ITaskItemImplementation(retObjectFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFile != null ? retObjectFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFile != null ? retObjectFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

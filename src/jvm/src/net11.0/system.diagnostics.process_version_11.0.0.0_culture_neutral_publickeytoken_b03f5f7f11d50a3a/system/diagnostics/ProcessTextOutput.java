@@ -248,10 +248,9 @@ public class ProcessTextOutput extends NetObject  {
         java.lang.Object retObjectExitStatus = null;
         try {
             retObjectExitStatus = classInstance.Get("ExitStatus");
-            JCObject val = (JCObject)retObjectExitStatus;
-            return new ProcessExitStatus(val);
+            return new ProcessExitStatus(retObjectExitStatus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExitStatus != null ? retObjectExitStatus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExitStatus != null ? retObjectExitStatus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

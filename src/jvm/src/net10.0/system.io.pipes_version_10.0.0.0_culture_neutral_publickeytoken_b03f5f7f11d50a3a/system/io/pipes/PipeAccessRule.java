@@ -228,10 +228,9 @@ public class PipeAccessRule extends system.security.accesscontrol.AccessRule  {
         java.lang.Object retObjectPipeAccessRights = null;
         try {
             retObjectPipeAccessRights = classInstance.Get("PipeAccessRights");
-            JCObject val = (JCObject)retObjectPipeAccessRights;
-            return new PipeAccessRights(val);
+            return new PipeAccessRights(retObjectPipeAccessRights);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPipeAccessRights != null ? retObjectPipeAccessRights.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPipeAccessRights != null ? retObjectPipeAccessRights.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

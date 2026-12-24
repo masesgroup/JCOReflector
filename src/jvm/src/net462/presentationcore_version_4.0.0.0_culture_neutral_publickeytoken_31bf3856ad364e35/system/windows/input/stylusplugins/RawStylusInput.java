@@ -176,10 +176,9 @@ public class RawStylusInput extends NetObject  {
         java.lang.Object retObjectGetStylusPoints = null;
         try {
             retObjectGetStylusPoints = classInstance.Invoke("GetStylusPoints");
-            JCObject objGetStylusPoints = (JCObject)retObjectGetStylusPoints;
-            return new StylusPointCollection(objGetStylusPoints);
+            return new StylusPointCollection(retObjectGetStylusPoints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStylusPoints != null ? retObjectGetStylusPoints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStylusPoints != null ? retObjectGetStylusPoints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

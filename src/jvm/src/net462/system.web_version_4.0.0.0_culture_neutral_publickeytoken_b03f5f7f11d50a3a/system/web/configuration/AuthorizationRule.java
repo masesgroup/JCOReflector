@@ -214,10 +214,9 @@ public class AuthorizationRule extends system.configuration.ConfigurationElement
         java.lang.Object retObjectRoles = null;
         try {
             retObjectRoles = classInstance.Get("Roles");
-            JCObject val = (JCObject)retObjectRoles;
-            return new StringCollection(val);
+            return new StringCollection(retObjectRoles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRoles != null ? retObjectRoles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRoles != null ? retObjectRoles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -250,10 +249,9 @@ public class AuthorizationRule extends system.configuration.ConfigurationElement
         java.lang.Object retObjectUsers = null;
         try {
             retObjectUsers = classInstance.Get("Users");
-            JCObject val = (JCObject)retObjectUsers;
-            return new StringCollection(val);
+            return new StringCollection(retObjectUsers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUsers != null ? retObjectUsers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUsers != null ? retObjectUsers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -286,10 +284,9 @@ public class AuthorizationRule extends system.configuration.ConfigurationElement
         java.lang.Object retObjectVerbs = null;
         try {
             retObjectVerbs = classInstance.Get("Verbs");
-            JCObject val = (JCObject)retObjectVerbs;
-            return new StringCollection(val);
+            return new StringCollection(retObjectVerbs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerbs != null ? retObjectVerbs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerbs != null ? retObjectVerbs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -308,10 +305,9 @@ public class AuthorizationRule extends system.configuration.ConfigurationElement
         java.lang.Object retObjectAction = null;
         try {
             retObjectAction = classInstance.Get("Action");
-            JCObject val = (JCObject)retObjectAction;
-            return new AuthorizationRuleAction(val);
+            return new AuthorizationRuleAction(retObjectAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAction != null ? retObjectAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAction != null ? retObjectAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

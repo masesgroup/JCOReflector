@@ -220,10 +220,9 @@ public class MsmqTransportSecurity extends NetObject  {
         java.lang.Object retObjectMsmqProtectionLevel = null;
         try {
             retObjectMsmqProtectionLevel = classInstance.Get("MsmqProtectionLevel");
-            JCObject val = (JCObject)retObjectMsmqProtectionLevel;
-            return new ProtectionLevel(val);
+            return new ProtectionLevel(retObjectMsmqProtectionLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMsmqProtectionLevel != null ? retObjectMsmqProtectionLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMsmqProtectionLevel != null ? retObjectMsmqProtectionLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -270,10 +269,9 @@ public class MsmqTransportSecurity extends NetObject  {
         java.lang.Object retObjectMsmqAuthenticationMode = null;
         try {
             retObjectMsmqAuthenticationMode = classInstance.Get("MsmqAuthenticationMode");
-            JCObject val = (JCObject)retObjectMsmqAuthenticationMode;
-            return new MsmqAuthenticationMode(val);
+            return new MsmqAuthenticationMode(retObjectMsmqAuthenticationMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMsmqAuthenticationMode != null ? retObjectMsmqAuthenticationMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMsmqAuthenticationMode != null ? retObjectMsmqAuthenticationMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -320,10 +318,9 @@ public class MsmqTransportSecurity extends NetObject  {
         java.lang.Object retObjectMsmqEncryptionAlgorithm = null;
         try {
             retObjectMsmqEncryptionAlgorithm = classInstance.Get("MsmqEncryptionAlgorithm");
-            JCObject val = (JCObject)retObjectMsmqEncryptionAlgorithm;
-            return new MsmqEncryptionAlgorithm(val);
+            return new MsmqEncryptionAlgorithm(retObjectMsmqEncryptionAlgorithm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMsmqEncryptionAlgorithm != null ? retObjectMsmqEncryptionAlgorithm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMsmqEncryptionAlgorithm != null ? retObjectMsmqEncryptionAlgorithm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -370,10 +367,9 @@ public class MsmqTransportSecurity extends NetObject  {
         java.lang.Object retObjectMsmqSecureHashAlgorithm = null;
         try {
             retObjectMsmqSecureHashAlgorithm = classInstance.Get("MsmqSecureHashAlgorithm");
-            JCObject val = (JCObject)retObjectMsmqSecureHashAlgorithm;
-            return new MsmqSecureHashAlgorithm(val);
+            return new MsmqSecureHashAlgorithm(retObjectMsmqSecureHashAlgorithm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMsmqSecureHashAlgorithm != null ? retObjectMsmqSecureHashAlgorithm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMsmqSecureHashAlgorithm != null ? retObjectMsmqSecureHashAlgorithm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -157,10 +157,9 @@ public class IDocumentStructureProviderImplementation extends NetObject implemen
         java.lang.Object retObjectAddDocumentStructure = null;
         try {
             retObjectAddDocumentStructure = classInstance.Invoke("AddDocumentStructure");
-            JCObject objAddDocumentStructure = (JCObject)retObjectAddDocumentStructure;
-            return new XpsStructure(objAddDocumentStructure);
+            return new XpsStructure(retObjectAddDocumentStructure);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddDocumentStructure != null ? retObjectAddDocumentStructure.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddDocumentStructure != null ? retObjectAddDocumentStructure.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

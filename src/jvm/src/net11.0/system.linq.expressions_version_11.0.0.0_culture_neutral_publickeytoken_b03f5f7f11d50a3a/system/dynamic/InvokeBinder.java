@@ -181,10 +181,9 @@ public class InvokeBinder extends system.dynamic.DynamicMetaObjectBinder  {
         java.lang.Object retObjectBind = null;
         try {
             retObjectBind = classInstance.Invoke("Bind", target == null ? null : target.getJCOInstance(), toObjectFromArray(args));
-            JCObject objBind = (JCObject)retObjectBind;
-            return new DynamicMetaObject(objBind);
+            return new DynamicMetaObject(retObjectBind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBind != null ? retObjectBind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBind != null ? retObjectBind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -206,10 +205,9 @@ public class InvokeBinder extends system.dynamic.DynamicMetaObjectBinder  {
         java.lang.Object retObjectFallbackInvoke = null;
         try {
             retObjectFallbackInvoke = classInstance.Invoke("FallbackInvoke", target == null ? null : target.getJCOInstance(), toObjectFromArray(args), errorSuggestion == null ? null : errorSuggestion.getJCOInstance());
-            JCObject objFallbackInvoke = (JCObject)retObjectFallbackInvoke;
-            return new DynamicMetaObject(objFallbackInvoke);
+            return new DynamicMetaObject(retObjectFallbackInvoke);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFallbackInvoke != null ? retObjectFallbackInvoke.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFallbackInvoke != null ? retObjectFallbackInvoke.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -230,10 +228,9 @@ public class InvokeBinder extends system.dynamic.DynamicMetaObjectBinder  {
         java.lang.Object retObjectFallbackInvoke = null;
         try {
             retObjectFallbackInvoke = classInstance.Invoke("FallbackInvoke", target == null ? null : target.getJCOInstance(), toObjectFromArray(args));
-            JCObject objFallbackInvoke = (JCObject)retObjectFallbackInvoke;
-            return new DynamicMetaObject(objFallbackInvoke);
+            return new DynamicMetaObject(retObjectFallbackInvoke);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFallbackInvoke != null ? retObjectFallbackInvoke.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFallbackInvoke != null ? retObjectFallbackInvoke.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -256,10 +253,9 @@ public class InvokeBinder extends system.dynamic.DynamicMetaObjectBinder  {
         java.lang.Object retObjectCallInfo = null;
         try {
             retObjectCallInfo = classInstance.Get("CallInfo");
-            JCObject val = (JCObject)retObjectCallInfo;
-            return new CallInfo(val);
+            return new CallInfo(retObjectCallInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCallInfo != null ? retObjectCallInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCallInfo != null ? retObjectCallInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

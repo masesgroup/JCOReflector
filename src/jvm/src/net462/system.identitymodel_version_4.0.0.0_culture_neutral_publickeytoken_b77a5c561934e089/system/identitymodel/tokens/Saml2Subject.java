@@ -234,10 +234,9 @@ public class Saml2Subject extends NetObject  {
         java.lang.Object retObjectSubjectConfirmations = null;
         try {
             retObjectSubjectConfirmations = classInstance.Get("SubjectConfirmations");
-            JCObject val = (JCObject)retObjectSubjectConfirmations;
-            return new Collection_1(val);
+            return new Collection_1(retObjectSubjectConfirmations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubjectConfirmations != null ? retObjectSubjectConfirmations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubjectConfirmations != null ? retObjectSubjectConfirmations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -256,10 +255,9 @@ public class Saml2Subject extends NetObject  {
         java.lang.Object retObjectNameId = null;
         try {
             retObjectNameId = classInstance.Get("NameId");
-            JCObject val = (JCObject)retObjectNameId;
-            return new Saml2NameIdentifier(val);
+            return new Saml2NameIdentifier(retObjectNameId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNameId != null ? retObjectNameId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNameId != null ? retObjectNameId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

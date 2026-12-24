@@ -348,10 +348,9 @@ public class SecurityCallContext extends NetObject  {
         java.lang.Object retObjectCurrentCall = null;
         try {
             retObjectCurrentCall = classType.Get("CurrentCall");
-            JCObject val = (JCObject)retObjectCurrentCall;
-            return new SecurityCallContext(val);
+            return new SecurityCallContext(retObjectCurrentCall);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentCall != null ? retObjectCurrentCall.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentCall != null ? retObjectCurrentCall.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -370,10 +369,9 @@ public class SecurityCallContext extends NetObject  {
         java.lang.Object retObjectCallers = null;
         try {
             retObjectCallers = classInstance.Get("Callers");
-            JCObject val = (JCObject)retObjectCallers;
-            return new SecurityCallers(val);
+            return new SecurityCallers(retObjectCallers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCallers != null ? retObjectCallers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCallers != null ? retObjectCallers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -392,10 +390,9 @@ public class SecurityCallContext extends NetObject  {
         java.lang.Object retObjectDirectCaller = null;
         try {
             retObjectDirectCaller = classInstance.Get("DirectCaller");
-            JCObject val = (JCObject)retObjectDirectCaller;
-            return new SecurityIdentity(val);
+            return new SecurityIdentity(retObjectDirectCaller);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDirectCaller != null ? retObjectDirectCaller.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDirectCaller != null ? retObjectDirectCaller.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -414,10 +411,9 @@ public class SecurityCallContext extends NetObject  {
         java.lang.Object retObjectOriginalCaller = null;
         try {
             retObjectOriginalCaller = classInstance.Get("OriginalCaller");
-            JCObject val = (JCObject)retObjectOriginalCaller;
-            return new SecurityIdentity(val);
+            return new SecurityIdentity(retObjectOriginalCaller);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOriginalCaller != null ? retObjectOriginalCaller.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOriginalCaller != null ? retObjectOriginalCaller.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

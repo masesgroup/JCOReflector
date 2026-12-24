@@ -259,10 +259,9 @@ public class ParallelActivityDesigner extends system.workflow.componentmodel.des
         java.lang.Object retObjectGetNextSelectableObject = null;
         try {
             retObjectGetNextSelectableObject = classInstance.Invoke("GetNextSelectableObject", obj == null ? null : obj.getJCOInstance(), direction == null ? null : direction.getJCOInstance());
-            JCObject objGetNextSelectableObject = (JCObject)retObjectGetNextSelectableObject;
-            return new NetObject(objGetNextSelectableObject);
+            return new NetObject(retObjectGetNextSelectableObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNextSelectableObject != null ? retObjectGetNextSelectableObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNextSelectableObject != null ? retObjectGetNextSelectableObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -239,10 +239,9 @@ public class TimeZone extends NetObject  {
         java.lang.Object retObjectToLocalTime = null;
         try {
             retObjectToLocalTime = classInstance.Invoke("ToLocalTime", time == null ? null : time.getJCOInstance());
-            JCObject objToLocalTime = (JCObject)retObjectToLocalTime;
-            return new DateTime(objToLocalTime);
+            return new DateTime(retObjectToLocalTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToLocalTime != null ? retObjectToLocalTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToLocalTime != null ? retObjectToLocalTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -272,10 +271,9 @@ public class TimeZone extends NetObject  {
         java.lang.Object retObjectToUniversalTime = null;
         try {
             retObjectToUniversalTime = classInstance.Invoke("ToUniversalTime", time == null ? null : time.getJCOInstance());
-            JCObject objToUniversalTime = (JCObject)retObjectToUniversalTime;
-            return new DateTime(objToUniversalTime);
+            return new DateTime(retObjectToUniversalTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToUniversalTime != null ? retObjectToUniversalTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToUniversalTime != null ? retObjectToUniversalTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -295,10 +293,9 @@ public class TimeZone extends NetObject  {
         java.lang.Object retObjectGetDaylightChanges = null;
         try {
             retObjectGetDaylightChanges = classInstance.Invoke("GetDaylightChanges", year);
-            JCObject objGetDaylightChanges = (JCObject)retObjectGetDaylightChanges;
-            return new DaylightTime(objGetDaylightChanges);
+            return new DaylightTime(retObjectGetDaylightChanges);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDaylightChanges != null ? retObjectGetDaylightChanges.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDaylightChanges != null ? retObjectGetDaylightChanges.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -318,10 +315,9 @@ public class TimeZone extends NetObject  {
         java.lang.Object retObjectGetUtcOffset = null;
         try {
             retObjectGetUtcOffset = classInstance.Invoke("GetUtcOffset", time == null ? null : time.getJCOInstance());
-            JCObject objGetUtcOffset = (JCObject)retObjectGetUtcOffset;
-            return new TimeSpan(objGetUtcOffset);
+            return new TimeSpan(retObjectGetUtcOffset);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUtcOffset != null ? retObjectGetUtcOffset.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUtcOffset != null ? retObjectGetUtcOffset.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -395,10 +391,9 @@ public class TimeZone extends NetObject  {
         java.lang.Object retObjectCurrentTimeZone = null;
         try {
             retObjectCurrentTimeZone = classType.Get("CurrentTimeZone");
-            JCObject val = (JCObject)retObjectCurrentTimeZone;
-            return new TimeZone(val);
+            return new TimeZone(retObjectCurrentTimeZone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentTimeZone != null ? retObjectCurrentTimeZone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentTimeZone != null ? retObjectCurrentTimeZone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

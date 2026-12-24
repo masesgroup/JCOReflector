@@ -194,10 +194,9 @@ public class RayHitTestParameters extends system.windows.media.media3d.HitTestPa
         java.lang.Object retObjectOrigin = null;
         try {
             retObjectOrigin = classInstance.Get("Origin");
-            JCObject val = (JCObject)retObjectOrigin;
-            return new Point3D(val);
+            return new Point3D(retObjectOrigin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOrigin != null ? retObjectOrigin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrigin != null ? retObjectOrigin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +215,9 @@ public class RayHitTestParameters extends system.windows.media.media3d.HitTestPa
         java.lang.Object retObjectDirection = null;
         try {
             retObjectDirection = classInstance.Get("Direction");
-            JCObject val = (JCObject)retObjectDirection;
-            return new Vector3D(val);
+            return new Vector3D(retObjectDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDirection != null ? retObjectDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDirection != null ? retObjectDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -250,10 +250,9 @@ public class PbeParameters extends NetObject  {
         java.lang.Object retObjectHashAlgorithm = null;
         try {
             retObjectHashAlgorithm = classInstance.Get("HashAlgorithm");
-            JCObject val = (JCObject)retObjectHashAlgorithm;
-            return new HashAlgorithmName(val);
+            return new HashAlgorithmName(retObjectHashAlgorithm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHashAlgorithm != null ? retObjectHashAlgorithm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHashAlgorithm != null ? retObjectHashAlgorithm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -272,10 +271,9 @@ public class PbeParameters extends NetObject  {
         java.lang.Object retObjectEncryptionAlgorithm = null;
         try {
             retObjectEncryptionAlgorithm = classInstance.Get("EncryptionAlgorithm");
-            JCObject val = (JCObject)retObjectEncryptionAlgorithm;
-            return new PbeEncryptionAlgorithm(val);
+            return new PbeEncryptionAlgorithm(retObjectEncryptionAlgorithm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEncryptionAlgorithm != null ? retObjectEncryptionAlgorithm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncryptionAlgorithm != null ? retObjectEncryptionAlgorithm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

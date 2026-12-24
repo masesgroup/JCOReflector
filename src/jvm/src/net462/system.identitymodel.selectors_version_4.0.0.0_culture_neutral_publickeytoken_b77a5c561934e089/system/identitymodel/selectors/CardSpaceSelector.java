@@ -198,10 +198,9 @@ public class CardSpaceSelector extends NetObject  {
         java.lang.Object retObjectGetToken = null;
         try {
             retObjectGetToken = classType.Invoke("GetToken", toObjectFromArray(policyChain), tokenSerializer == null ? null : tokenSerializer.getJCOInstance());
-            JCObject objGetToken = (JCObject)retObjectGetToken;
-            return new GenericXmlSecurityToken(objGetToken);
+            return new GenericXmlSecurityToken(retObjectGetToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetToken != null ? retObjectGetToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetToken != null ? retObjectGetToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -247,10 +246,9 @@ public class CardSpaceSelector extends NetObject  {
         java.lang.Object retObjectGetToken = null;
         try {
             retObjectGetToken = classType.Invoke("GetToken", endpoint == null ? null : endpoint.getJCOInstance(), policy == null ? null : policy.getJCOInstance(), requiredRemoteTokenIssuer == null ? null : requiredRemoteTokenIssuer.getJCOInstance(), tokenSerializer == null ? null : tokenSerializer.getJCOInstance());
-            JCObject objGetToken = (JCObject)retObjectGetToken;
-            return new GenericXmlSecurityToken(objGetToken);
+            return new GenericXmlSecurityToken(retObjectGetToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetToken != null ? retObjectGetToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetToken != null ? retObjectGetToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

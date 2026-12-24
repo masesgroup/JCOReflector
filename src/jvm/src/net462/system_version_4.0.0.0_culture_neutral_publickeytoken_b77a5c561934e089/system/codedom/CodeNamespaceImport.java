@@ -204,10 +204,9 @@ public class CodeNamespaceImport extends system.codedom.CodeObject  {
         java.lang.Object retObjectLinePragma = null;
         try {
             retObjectLinePragma = classInstance.Get("LinePragma");
-            JCObject val = (JCObject)retObjectLinePragma;
-            return new CodeLinePragma(val);
+            return new CodeLinePragma(retObjectLinePragma);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLinePragma != null ? retObjectLinePragma.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLinePragma != null ? retObjectLinePragma.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

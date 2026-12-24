@@ -218,10 +218,9 @@ public class SignatureDecoder_2<TType extends IJCOBridgeReflected, TGenericConte
         java.lang.Object retObjectDecodeLocalSignature = null;
         try {
             retObjectDecodeLocalSignature = classInstance.Invoke("DecodeLocalSignature", blobReader.getJCRefOut());
-            JCObject objDecodeLocalSignature = (JCObject)retObjectDecodeLocalSignature;
-            return new ImmutableArray_1(objDecodeLocalSignature);
+            return new ImmutableArray_1(retObjectDecodeLocalSignature);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDecodeLocalSignature != null ? retObjectDecodeLocalSignature.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDecodeLocalSignature != null ? retObjectDecodeLocalSignature.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -252,10 +251,9 @@ public class SignatureDecoder_2<TType extends IJCOBridgeReflected, TGenericConte
         java.lang.Object retObjectDecodeMethodSpecificationSignature = null;
         try {
             retObjectDecodeMethodSpecificationSignature = classInstance.Invoke("DecodeMethodSpecificationSignature", blobReader.getJCRefOut());
-            JCObject objDecodeMethodSpecificationSignature = (JCObject)retObjectDecodeMethodSpecificationSignature;
-            return new ImmutableArray_1(objDecodeMethodSpecificationSignature);
+            return new ImmutableArray_1(retObjectDecodeMethodSpecificationSignature);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDecodeMethodSpecificationSignature != null ? retObjectDecodeMethodSpecificationSignature.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDecodeMethodSpecificationSignature != null ? retObjectDecodeMethodSpecificationSignature.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -286,10 +284,9 @@ public class SignatureDecoder_2<TType extends IJCOBridgeReflected, TGenericConte
         java.lang.Object retObjectDecodeMethodSignature = null;
         try {
             retObjectDecodeMethodSignature = classInstance.Invoke("DecodeMethodSignature", blobReader.getJCRefOut());
-            JCObject objDecodeMethodSignature = (JCObject)retObjectDecodeMethodSignature;
-            return new MethodSignature_1(objDecodeMethodSignature);
+            return new MethodSignature_1(retObjectDecodeMethodSignature);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDecodeMethodSignature != null ? retObjectDecodeMethodSignature.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDecodeMethodSignature != null ? retObjectDecodeMethodSignature.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

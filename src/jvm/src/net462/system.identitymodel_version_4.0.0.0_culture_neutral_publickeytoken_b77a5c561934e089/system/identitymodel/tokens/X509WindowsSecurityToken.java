@@ -290,10 +290,9 @@ public class X509WindowsSecurityToken extends system.identitymodel.tokens.X509Se
         java.lang.Object retObjectWindowsIdentity = null;
         try {
             retObjectWindowsIdentity = classInstance.Get("WindowsIdentity");
-            JCObject val = (JCObject)retObjectWindowsIdentity;
-            return new WindowsIdentity(val);
+            return new WindowsIdentity(retObjectWindowsIdentity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWindowsIdentity != null ? retObjectWindowsIdentity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWindowsIdentity != null ? retObjectWindowsIdentity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

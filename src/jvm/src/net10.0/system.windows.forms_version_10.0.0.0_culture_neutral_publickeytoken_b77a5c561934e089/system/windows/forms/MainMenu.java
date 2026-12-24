@@ -252,10 +252,9 @@ public class MainMenu extends system.windows.forms.Menu  {
         java.lang.Object retObjectGetForm = null;
         try {
             retObjectGetForm = classInstance.Invoke("GetForm");
-            JCObject objGetForm = (JCObject)retObjectGetForm;
-            return new Form(objGetForm);
+            return new Form(retObjectGetForm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetForm != null ? retObjectGetForm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetForm != null ? retObjectGetForm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -274,10 +273,9 @@ public class MainMenu extends system.windows.forms.Menu  {
         java.lang.Object retObjectCloneMenu = null;
         try {
             retObjectCloneMenu = classInstance.Invoke("CloneMenu");
-            JCObject objCloneMenu = (JCObject)retObjectCloneMenu;
-            return new MainMenu(objCloneMenu);
+            return new MainMenu(retObjectCloneMenu);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloneMenu != null ? retObjectCloneMenu.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloneMenu != null ? retObjectCloneMenu.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -300,10 +298,9 @@ public class MainMenu extends system.windows.forms.Menu  {
         java.lang.Object retObjectRightToLeft = null;
         try {
             retObjectRightToLeft = classInstance.Get("RightToLeft");
-            JCObject val = (JCObject)retObjectRightToLeft;
-            return new RightToLeft(val);
+            return new RightToLeft(retObjectRightToLeft);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRightToLeft != null ? retObjectRightToLeft.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRightToLeft != null ? retObjectRightToLeft.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -648,10 +648,9 @@ public class DeployManifest extends microsoft.build.tasks.deployment.manifestuti
         java.lang.Object retObjectCompatibleFrameworks = null;
         try {
             retObjectCompatibleFrameworks = classInstance.Get("CompatibleFrameworks");
-            JCObject val = (JCObject)retObjectCompatibleFrameworks;
-            return new CompatibleFrameworkCollection(val);
+            return new CompatibleFrameworkCollection(retObjectCompatibleFrameworks);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompatibleFrameworks != null ? retObjectCompatibleFrameworks.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompatibleFrameworks != null ? retObjectCompatibleFrameworks.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -681,10 +680,9 @@ public class DeployManifest extends microsoft.build.tasks.deployment.manifestuti
         java.lang.Object retObjectUpdateMode = null;
         try {
             retObjectUpdateMode = classInstance.Get("UpdateMode");
-            JCObject val = (JCObject)retObjectUpdateMode;
-            return new UpdateMode(val);
+            return new UpdateMode(retObjectUpdateMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUpdateMode != null ? retObjectUpdateMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUpdateMode != null ? retObjectUpdateMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -731,10 +729,9 @@ public class DeployManifest extends microsoft.build.tasks.deployment.manifestuti
         java.lang.Object retObjectUpdateUnit = null;
         try {
             retObjectUpdateUnit = classInstance.Get("UpdateUnit");
-            JCObject val = (JCObject)retObjectUpdateUnit;
-            return new UpdateUnit(val);
+            return new UpdateUnit(retObjectUpdateUnit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUpdateUnit != null ? retObjectUpdateUnit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUpdateUnit != null ? retObjectUpdateUnit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

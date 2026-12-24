@@ -307,10 +307,9 @@ public class VisualStyleInformation extends NetObject  {
         java.lang.Object retObjectControlHighlightHot = null;
         try {
             retObjectControlHighlightHot = classType.Get("ControlHighlightHot");
-            JCObject val = (JCObject)retObjectControlHighlightHot;
-            return new Color(val);
+            return new Color(retObjectControlHighlightHot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectControlHighlightHot != null ? retObjectControlHighlightHot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectControlHighlightHot != null ? retObjectControlHighlightHot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -338,10 +337,9 @@ public class VisualStyleInformation extends NetObject  {
         java.lang.Object retObjectTextControlBorder = null;
         try {
             retObjectTextControlBorder = classType.Get("TextControlBorder");
-            JCObject val = (JCObject)retObjectTextControlBorder;
-            return new Color(val);
+            return new Color(retObjectTextControlBorder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextControlBorder != null ? retObjectTextControlBorder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextControlBorder != null ? retObjectTextControlBorder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

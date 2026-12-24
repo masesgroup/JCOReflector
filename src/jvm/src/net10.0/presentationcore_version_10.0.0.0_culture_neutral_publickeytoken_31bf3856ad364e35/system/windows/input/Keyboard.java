@@ -289,10 +289,9 @@ public class Keyboard extends NetObject  {
         java.lang.Object retObjectFocus = null;
         try {
             retObjectFocus = classType.Invoke("Focus", element == null ? null : element.getJCOInstance());
-            JCObject objFocus = (JCObject)retObjectFocus;
-            return new IInputElementImplementation(objFocus);
+            return new IInputElementImplementation(retObjectFocus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFocus != null ? retObjectFocus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFocus != null ? retObjectFocus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -323,10 +322,9 @@ public class Keyboard extends NetObject  {
         java.lang.Object retObjectGetKeyStates = null;
         try {
             retObjectGetKeyStates = classType.Invoke("GetKeyStates", key == null ? null : key.getJCOInstance());
-            JCObject objGetKeyStates = (JCObject)retObjectGetKeyStates;
-            return new KeyStates(objGetKeyStates);
+            return new KeyStates(retObjectGetKeyStates);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetKeyStates != null ? retObjectGetKeyStates.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetKeyStates != null ? retObjectGetKeyStates.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -907,10 +905,9 @@ public class Keyboard extends NetObject  {
         java.lang.Object retObjectFocusedElement = null;
         try {
             retObjectFocusedElement = classType.Get("FocusedElement");
-            JCObject val = (JCObject)retObjectFocusedElement;
-            return new IInputElementImplementation(val);
+            return new IInputElementImplementation(retObjectFocusedElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFocusedElement != null ? retObjectFocusedElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFocusedElement != null ? retObjectFocusedElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -944,10 +941,9 @@ public class Keyboard extends NetObject  {
         java.lang.Object retObjectPrimaryDevice = null;
         try {
             retObjectPrimaryDevice = classType.Get("PrimaryDevice");
-            JCObject val = (JCObject)retObjectPrimaryDevice;
-            return new KeyboardDevice(val);
+            return new KeyboardDevice(retObjectPrimaryDevice);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrimaryDevice != null ? retObjectPrimaryDevice.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrimaryDevice != null ? retObjectPrimaryDevice.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -977,10 +973,9 @@ public class Keyboard extends NetObject  {
         java.lang.Object retObjectModifiers = null;
         try {
             retObjectModifiers = classType.Get("Modifiers");
-            JCObject val = (JCObject)retObjectModifiers;
-            return new ModifierKeys(val);
+            return new ModifierKeys(retObjectModifiers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectModifiers != null ? retObjectModifiers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectModifiers != null ? retObjectModifiers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1010,10 +1005,9 @@ public class Keyboard extends NetObject  {
         java.lang.Object retObjectDefaultRestoreFocusMode = null;
         try {
             retObjectDefaultRestoreFocusMode = classType.Get("DefaultRestoreFocusMode");
-            JCObject val = (JCObject)retObjectDefaultRestoreFocusMode;
-            return new RestoreFocusMode(val);
+            return new RestoreFocusMode(retObjectDefaultRestoreFocusMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultRestoreFocusMode != null ? retObjectDefaultRestoreFocusMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultRestoreFocusMode != null ? retObjectDefaultRestoreFocusMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

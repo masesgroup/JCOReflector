@@ -185,10 +185,9 @@ public class ECCurve extends system.ValueType  {
         java.lang.Object retObjectCreateFromFriendlyName = null;
         try {
             retObjectCreateFromFriendlyName = classType.Invoke("CreateFromFriendlyName", oidFriendlyName);
-            JCObject objCreateFromFriendlyName = (JCObject)retObjectCreateFromFriendlyName;
-            return new ECCurve(objCreateFromFriendlyName);
+            return new ECCurve(retObjectCreateFromFriendlyName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromFriendlyName != null ? retObjectCreateFromFriendlyName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromFriendlyName != null ? retObjectCreateFromFriendlyName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -217,10 +216,9 @@ public class ECCurve extends system.ValueType  {
         java.lang.Object retObjectCreateFromOid = null;
         try {
             retObjectCreateFromOid = classType.Invoke("CreateFromOid", curveOid == null ? null : curveOid.getJCOInstance());
-            JCObject objCreateFromOid = (JCObject)retObjectCreateFromOid;
-            return new ECCurve(objCreateFromOid);
+            return new ECCurve(retObjectCreateFromOid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromOid != null ? retObjectCreateFromOid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromOid != null ? retObjectCreateFromOid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -252,10 +250,9 @@ public class ECCurve extends system.ValueType  {
         java.lang.Object retObjectCreateFromValue = null;
         try {
             retObjectCreateFromValue = classType.Invoke("CreateFromValue", oidValue);
-            JCObject objCreateFromValue = (JCObject)retObjectCreateFromValue;
-            return new ECCurve(objCreateFromValue);
+            return new ECCurve(retObjectCreateFromValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFromValue != null ? retObjectCreateFromValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFromValue != null ? retObjectCreateFromValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -392,10 +389,9 @@ public class ECCurve extends system.ValueType  {
         java.lang.Object retObjectOid = null;
         try {
             retObjectOid = classInstance.Get("Oid");
-            JCObject val = (JCObject)retObjectOid;
-            return new Oid(val);
+            return new Oid(retObjectOid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOid != null ? retObjectOid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOid != null ? retObjectOid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

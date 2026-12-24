@@ -194,10 +194,9 @@ public class StrategyBasedComWrappers extends system.runtime.interopservices.Com
         java.lang.Object retObjectDefaultIUnknownInterfaceDetailsStrategy = null;
         try {
             retObjectDefaultIUnknownInterfaceDetailsStrategy = classType.Get("DefaultIUnknownInterfaceDetailsStrategy");
-            JCObject val = (JCObject)retObjectDefaultIUnknownInterfaceDetailsStrategy;
-            return new IIUnknownInterfaceDetailsStrategyImplementation(val);
+            return new IIUnknownInterfaceDetailsStrategyImplementation(retObjectDefaultIUnknownInterfaceDetailsStrategy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultIUnknownInterfaceDetailsStrategy != null ? retObjectDefaultIUnknownInterfaceDetailsStrategy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultIUnknownInterfaceDetailsStrategy != null ? retObjectDefaultIUnknownInterfaceDetailsStrategy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -216,10 +215,9 @@ public class StrategyBasedComWrappers extends system.runtime.interopservices.Com
         java.lang.Object retObjectDefaultIUnknownStrategy = null;
         try {
             retObjectDefaultIUnknownStrategy = classType.Get("DefaultIUnknownStrategy");
-            JCObject val = (JCObject)retObjectDefaultIUnknownStrategy;
-            return new IIUnknownStrategyImplementation(val);
+            return new IIUnknownStrategyImplementation(retObjectDefaultIUnknownStrategy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultIUnknownStrategy != null ? retObjectDefaultIUnknownStrategy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultIUnknownStrategy != null ? retObjectDefaultIUnknownStrategy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

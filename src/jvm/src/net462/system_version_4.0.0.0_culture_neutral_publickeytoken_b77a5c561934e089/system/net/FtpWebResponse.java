@@ -184,10 +184,9 @@ public class FtpWebResponse extends system.net.WebResponse  {
         java.lang.Object retObjectGetResponseStream = null;
         try {
             retObjectGetResponseStream = classInstance.Invoke("GetResponseStream");
-            JCObject objGetResponseStream = (JCObject)retObjectGetResponseStream;
-            return new Stream(objGetResponseStream);
+            return new Stream(retObjectGetResponseStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetResponseStream != null ? retObjectGetResponseStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetResponseStream != null ? retObjectGetResponseStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -250,10 +249,9 @@ public class FtpWebResponse extends system.net.WebResponse  {
         java.lang.Object retObjectLastModified = null;
         try {
             retObjectLastModified = classInstance.Get("LastModified");
-            JCObject val = (JCObject)retObjectLastModified;
-            return new DateTime(val);
+            return new DateTime(retObjectLastModified);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLastModified != null ? retObjectLastModified.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLastModified != null ? retObjectLastModified.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -273,10 +271,9 @@ public class FtpWebResponse extends system.net.WebResponse  {
         java.lang.Object retObjectStatusCode = null;
         try {
             retObjectStatusCode = classInstance.Get("StatusCode");
-            JCObject val = (JCObject)retObjectStatusCode;
-            return new FtpStatusCode(val);
+            return new FtpStatusCode(retObjectStatusCode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStatusCode != null ? retObjectStatusCode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStatusCode != null ? retObjectStatusCode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

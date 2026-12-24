@@ -277,10 +277,9 @@ public class ConnectionOptions extends system.management.ManagementOptions  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -341,10 +340,9 @@ public class ConnectionOptions extends system.management.ManagementOptions  {
         java.lang.Object retObjectAuthentication = null;
         try {
             retObjectAuthentication = classInstance.Get("Authentication");
-            JCObject val = (JCObject)retObjectAuthentication;
-            return new AuthenticationLevel(val);
+            return new AuthenticationLevel(retObjectAuthentication);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthentication != null ? retObjectAuthentication.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthentication != null ? retObjectAuthentication.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -380,10 +378,9 @@ public class ConnectionOptions extends system.management.ManagementOptions  {
         java.lang.Object retObjectImpersonation = null;
         try {
             retObjectImpersonation = classInstance.Get("Impersonation");
-            JCObject val = (JCObject)retObjectImpersonation;
-            return new ImpersonationLevel(val);
+            return new ImpersonationLevel(retObjectImpersonation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImpersonation != null ? retObjectImpersonation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImpersonation != null ? retObjectImpersonation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

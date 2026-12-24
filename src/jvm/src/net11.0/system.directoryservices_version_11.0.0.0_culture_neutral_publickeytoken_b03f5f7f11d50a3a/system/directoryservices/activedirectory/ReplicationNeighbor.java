@@ -364,10 +364,9 @@ public class ReplicationNeighbor extends NetObject  {
         java.lang.Object retObjectLastAttemptedSync = null;
         try {
             retObjectLastAttemptedSync = classInstance.Get("LastAttemptedSync");
-            JCObject val = (JCObject)retObjectLastAttemptedSync;
-            return new DateTime(val);
+            return new DateTime(retObjectLastAttemptedSync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLastAttemptedSync != null ? retObjectLastAttemptedSync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLastAttemptedSync != null ? retObjectLastAttemptedSync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -386,10 +385,9 @@ public class ReplicationNeighbor extends NetObject  {
         java.lang.Object retObjectLastSuccessfulSync = null;
         try {
             retObjectLastSuccessfulSync = classInstance.Get("LastSuccessfulSync");
-            JCObject val = (JCObject)retObjectLastSuccessfulSync;
-            return new DateTime(val);
+            return new DateTime(retObjectLastSuccessfulSync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLastSuccessfulSync != null ? retObjectLastSuccessfulSync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLastSuccessfulSync != null ? retObjectLastSuccessfulSync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -408,10 +406,9 @@ public class ReplicationNeighbor extends NetObject  {
         java.lang.Object retObjectTransportType = null;
         try {
             retObjectTransportType = classInstance.Get("TransportType");
-            JCObject val = (JCObject)retObjectTransportType;
-            return new ActiveDirectoryTransportType(val);
+            return new ActiveDirectoryTransportType(retObjectTransportType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransportType != null ? retObjectTransportType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransportType != null ? retObjectTransportType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -430,10 +427,9 @@ public class ReplicationNeighbor extends NetObject  {
         java.lang.Object retObjectSourceInvocationId = null;
         try {
             retObjectSourceInvocationId = classInstance.Get("SourceInvocationId");
-            JCObject val = (JCObject)retObjectSourceInvocationId;
-            return new Guid(val);
+            return new Guid(retObjectSourceInvocationId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSourceInvocationId != null ? retObjectSourceInvocationId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSourceInvocationId != null ? retObjectSourceInvocationId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

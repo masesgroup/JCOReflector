@@ -247,10 +247,9 @@ public class DbProviderFactories extends NetObject  {
         java.lang.Object retObjectGetProviderInvariantNames = null;
         try {
             retObjectGetProviderInvariantNames = classType.Invoke("GetProviderInvariantNames");
-            JCObject objGetProviderInvariantNames = (JCObject)retObjectGetProviderInvariantNames;
-            return new IEnumerable_1Implementation(objGetProviderInvariantNames);
+            return new IEnumerable_1Implementation(retObjectGetProviderInvariantNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetProviderInvariantNames != null ? retObjectGetProviderInvariantNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetProviderInvariantNames != null ? retObjectGetProviderInvariantNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -279,10 +278,9 @@ public class DbProviderFactories extends NetObject  {
         java.lang.Object retObjectGetFactory = null;
         try {
             retObjectGetFactory = classType.Invoke("GetFactory", connection == null ? null : connection.getJCOInstance());
-            JCObject objGetFactory = (JCObject)retObjectGetFactory;
-            return new DbProviderFactory(objGetFactory);
+            return new DbProviderFactory(retObjectGetFactory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFactory != null ? retObjectGetFactory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFactory != null ? retObjectGetFactory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -317,10 +315,9 @@ public class DbProviderFactories extends NetObject  {
         java.lang.Object retObjectGetFactory = null;
         try {
             retObjectGetFactory = classType.Invoke("GetFactory", providerRow == null ? null : providerRow.getJCOInstance());
-            JCObject objGetFactory = (JCObject)retObjectGetFactory;
-            return new DbProviderFactory(objGetFactory);
+            return new DbProviderFactory(retObjectGetFactory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFactory != null ? retObjectGetFactory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFactory != null ? retObjectGetFactory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -353,10 +350,9 @@ public class DbProviderFactories extends NetObject  {
         java.lang.Object retObjectGetFactory = null;
         try {
             retObjectGetFactory = classType.Invoke("GetFactory", providerInvariantName);
-            JCObject objGetFactory = (JCObject)retObjectGetFactory;
-            return new DbProviderFactory(objGetFactory);
+            return new DbProviderFactory(retObjectGetFactory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFactory != null ? retObjectGetFactory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFactory != null ? retObjectGetFactory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -390,10 +386,9 @@ public class DbProviderFactories extends NetObject  {
         java.lang.Object retObjectGetFactoryClasses = null;
         try {
             retObjectGetFactoryClasses = classType.Invoke("GetFactoryClasses");
-            JCObject objGetFactoryClasses = (JCObject)retObjectGetFactoryClasses;
-            return new DataTable(objGetFactoryClasses);
+            return new DataTable(retObjectGetFactoryClasses);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetFactoryClasses != null ? retObjectGetFactoryClasses.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetFactoryClasses != null ? retObjectGetFactoryClasses.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

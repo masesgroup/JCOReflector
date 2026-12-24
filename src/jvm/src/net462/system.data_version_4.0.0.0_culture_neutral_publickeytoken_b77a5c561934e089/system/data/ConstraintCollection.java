@@ -341,10 +341,9 @@ public class ConstraintCollection extends system.data.InternalDataCollectionBase
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", name, column == null ? null : column.getJCOInstance(), primaryKey);
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new Constraint(objAdd);
+            return new Constraint(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -376,10 +375,9 @@ public class ConstraintCollection extends system.data.InternalDataCollectionBase
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", name, primaryKeyColumn == null ? null : primaryKeyColumn.getJCOInstance(), foreignKeyColumn == null ? null : foreignKeyColumn.getJCOInstance());
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new Constraint(objAdd);
+            return new Constraint(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -411,10 +409,9 @@ public class ConstraintCollection extends system.data.InternalDataCollectionBase
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", name, toObjectFromArray(columns), primaryKey);
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new Constraint(objAdd);
+            return new Constraint(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -446,10 +443,9 @@ public class ConstraintCollection extends system.data.InternalDataCollectionBase
         java.lang.Object retObjectAdd = null;
         try {
             retObjectAdd = classInstance.Invoke("Add", name, toObjectFromArray(primaryKeyColumns), toObjectFromArray(foreignKeyColumns));
-            JCObject objAdd = (JCObject)retObjectAdd;
-            return new Constraint(objAdd);
+            return new Constraint(retObjectAdd);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdd != null ? retObjectAdd.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

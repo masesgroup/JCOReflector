@@ -235,10 +235,9 @@ public class DurableInstancingOptions extends NetObject  {
         java.lang.Object retObjectInstanceStore = null;
         try {
             retObjectInstanceStore = classInstance.Get("InstanceStore");
-            JCObject val = (JCObject)retObjectInstanceStore;
-            return new InstanceStore(val);
+            return new InstanceStore(retObjectInstanceStore);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInstanceStore != null ? retObjectInstanceStore.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInstanceStore != null ? retObjectInstanceStore.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

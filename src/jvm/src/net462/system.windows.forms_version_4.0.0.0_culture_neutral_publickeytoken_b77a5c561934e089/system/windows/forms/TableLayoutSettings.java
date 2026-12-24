@@ -433,10 +433,9 @@ public class TableLayoutSettings extends system.windows.forms.LayoutSettings  {
         java.lang.Object retObjectGetCellPosition = null;
         try {
             retObjectGetCellPosition = classInstance.Invoke("GetCellPosition", control == null ? null : control.getJCOInstance());
-            JCObject objGetCellPosition = (JCObject)retObjectGetCellPosition;
-            return new TableLayoutPanelCellPosition(objGetCellPosition);
+            return new TableLayoutPanelCellPosition(retObjectGetCellPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCellPosition != null ? retObjectGetCellPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCellPosition != null ? retObjectGetCellPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -778,10 +777,9 @@ public class TableLayoutSettings extends system.windows.forms.LayoutSettings  {
         java.lang.Object retObjectColumnStyles = null;
         try {
             retObjectColumnStyles = classInstance.Get("ColumnStyles");
-            JCObject val = (JCObject)retObjectColumnStyles;
-            return new TableLayoutColumnStyleCollection(val);
+            return new TableLayoutColumnStyleCollection(retObjectColumnStyles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectColumnStyles != null ? retObjectColumnStyles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectColumnStyles != null ? retObjectColumnStyles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -800,10 +798,9 @@ public class TableLayoutSettings extends system.windows.forms.LayoutSettings  {
         java.lang.Object retObjectGrowStyle = null;
         try {
             retObjectGrowStyle = classInstance.Get("GrowStyle");
-            JCObject val = (JCObject)retObjectGrowStyle;
-            return new TableLayoutPanelGrowStyle(val);
+            return new TableLayoutPanelGrowStyle(retObjectGrowStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGrowStyle != null ? retObjectGrowStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGrowStyle != null ? retObjectGrowStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -851,10 +848,9 @@ public class TableLayoutSettings extends system.windows.forms.LayoutSettings  {
         java.lang.Object retObjectRowStyles = null;
         try {
             retObjectRowStyles = classInstance.Get("RowStyles");
-            JCObject val = (JCObject)retObjectRowStyles;
-            return new TableLayoutRowStyleCollection(val);
+            return new TableLayoutRowStyleCollection(retObjectRowStyles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRowStyles != null ? retObjectRowStyles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRowStyles != null ? retObjectRowStyles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

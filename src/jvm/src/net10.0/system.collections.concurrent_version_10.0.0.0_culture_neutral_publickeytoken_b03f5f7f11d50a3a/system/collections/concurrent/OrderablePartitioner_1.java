@@ -182,10 +182,9 @@ public class OrderablePartitioner_1<TSource extends IJCOBridgeReflected> extends
         java.lang.Object retObjectGetOrderableDynamicPartitions = null;
         try {
             retObjectGetOrderableDynamicPartitions = classInstance.Invoke("GetOrderableDynamicPartitions");
-            JCObject objGetOrderableDynamicPartitions = (JCObject)retObjectGetOrderableDynamicPartitions;
-            return new IEnumerable_1Implementation(objGetOrderableDynamicPartitions);
+            return new IEnumerable_1Implementation(retObjectGetOrderableDynamicPartitions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetOrderableDynamicPartitions != null ? retObjectGetOrderableDynamicPartitions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetOrderableDynamicPartitions != null ? retObjectGetOrderableDynamicPartitions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -212,10 +211,9 @@ public class OrderablePartitioner_1<TSource extends IJCOBridgeReflected> extends
         java.lang.Object retObjectGetDynamicPartitions = null;
         try {
             retObjectGetDynamicPartitions = classInstance.Invoke("GetDynamicPartitions");
-            JCObject objGetDynamicPartitions = (JCObject)retObjectGetDynamicPartitions;
-            return new IEnumerable_1Implementation(objGetDynamicPartitions);
+            return new IEnumerable_1Implementation(retObjectGetDynamicPartitions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDynamicPartitions != null ? retObjectGetDynamicPartitions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDynamicPartitions != null ? retObjectGetDynamicPartitions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -235,10 +233,9 @@ public class OrderablePartitioner_1<TSource extends IJCOBridgeReflected> extends
         java.lang.Object retObjectGetOrderablePartitions = null;
         try {
             retObjectGetOrderablePartitions = classInstance.Invoke("GetOrderablePartitions", partitionCount);
-            JCObject objGetOrderablePartitions = (JCObject)retObjectGetOrderablePartitions;
-            return new IList_1Implementation(objGetOrderablePartitions);
+            return new IList_1Implementation(retObjectGetOrderablePartitions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetOrderablePartitions != null ? retObjectGetOrderablePartitions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetOrderablePartitions != null ? retObjectGetOrderablePartitions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -267,10 +264,9 @@ public class OrderablePartitioner_1<TSource extends IJCOBridgeReflected> extends
         java.lang.Object retObjectGetPartitions = null;
         try {
             retObjectGetPartitions = classInstance.Invoke("GetPartitions", partitionCount);
-            JCObject objGetPartitions = (JCObject)retObjectGetPartitions;
-            return new IList_1Implementation(objGetPartitions);
+            return new IList_1Implementation(retObjectGetPartitions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPartitions != null ? retObjectGetPartitions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPartitions != null ? retObjectGetPartitions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -246,10 +246,9 @@ public class XamlDuplicateMemberException extends system.xaml.XamlException {
         java.lang.Object retObjectDuplicateMember = null;
         try {
             retObjectDuplicateMember = classInstance.Get("DuplicateMember");
-            JCObject val = (JCObject)retObjectDuplicateMember;
-            return new XamlMember(val);
+            return new XamlMember(retObjectDuplicateMember);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDuplicateMember != null ? retObjectDuplicateMember.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDuplicateMember != null ? retObjectDuplicateMember.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -285,10 +284,9 @@ public class XamlDuplicateMemberException extends system.xaml.XamlException {
         java.lang.Object retObjectParentType = null;
         try {
             retObjectParentType = classInstance.Get("ParentType");
-            JCObject val = (JCObject)retObjectParentType;
-            return new XamlType(val);
+            return new XamlType(retObjectParentType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParentType != null ? retObjectParentType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParentType != null ? retObjectParentType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

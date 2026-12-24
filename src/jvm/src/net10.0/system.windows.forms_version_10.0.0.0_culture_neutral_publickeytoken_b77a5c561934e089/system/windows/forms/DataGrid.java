@@ -300,10 +300,9 @@ public class DataGrid extends system.windows.forms.Control  {
         java.lang.Object retObjectGetCellBounds = null;
         try {
             retObjectGetCellBounds = classInstance.Invoke("GetCellBounds", row, col);
-            JCObject objGetCellBounds = (JCObject)retObjectGetCellBounds;
-            return new Rectangle(objGetCellBounds);
+            return new Rectangle(retObjectGetCellBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCellBounds != null ? retObjectGetCellBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCellBounds != null ? retObjectGetCellBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -323,10 +322,9 @@ public class DataGrid extends system.windows.forms.Control  {
         java.lang.Object retObjectGetCellBounds = null;
         try {
             retObjectGetCellBounds = classInstance.Invoke("GetCellBounds", dgc == null ? null : dgc.getJCOInstance());
-            JCObject objGetCellBounds = (JCObject)retObjectGetCellBounds;
-            return new Rectangle(objGetCellBounds);
+            return new Rectangle(retObjectGetCellBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCellBounds != null ? retObjectGetCellBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCellBounds != null ? retObjectGetCellBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -345,10 +343,9 @@ public class DataGrid extends system.windows.forms.Control  {
         java.lang.Object retObjectGetCurrentCellBounds = null;
         try {
             retObjectGetCurrentCellBounds = classInstance.Invoke("GetCurrentCellBounds");
-            JCObject objGetCurrentCellBounds = (JCObject)retObjectGetCurrentCellBounds;
-            return new Rectangle(objGetCurrentCellBounds);
+            return new Rectangle(retObjectGetCurrentCellBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCurrentCellBounds != null ? retObjectGetCurrentCellBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCurrentCellBounds != null ? retObjectGetCurrentCellBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1385,10 +1382,9 @@ public class DataGrid extends system.windows.forms.Control  {
         java.lang.Object retObjectAlternatingBackColor = null;
         try {
             retObjectAlternatingBackColor = classInstance.Get("AlternatingBackColor");
-            JCObject val = (JCObject)retObjectAlternatingBackColor;
-            return new Color(val);
+            return new Color(retObjectAlternatingBackColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAlternatingBackColor != null ? retObjectAlternatingBackColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAlternatingBackColor != null ? retObjectAlternatingBackColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1424,10 +1420,9 @@ public class DataGrid extends system.windows.forms.Control  {
         java.lang.Object retObjectBackgroundColor = null;
         try {
             retObjectBackgroundColor = classInstance.Get("BackgroundColor");
-            JCObject val = (JCObject)retObjectBackgroundColor;
-            return new Color(val);
+            return new Color(retObjectBackgroundColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBackgroundColor != null ? retObjectBackgroundColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBackgroundColor != null ? retObjectBackgroundColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1463,10 +1458,9 @@ public class DataGrid extends system.windows.forms.Control  {
         java.lang.Object retObjectCaptionBackColor = null;
         try {
             retObjectCaptionBackColor = classInstance.Get("CaptionBackColor");
-            JCObject val = (JCObject)retObjectCaptionBackColor;
-            return new Color(val);
+            return new Color(retObjectCaptionBackColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCaptionBackColor != null ? retObjectCaptionBackColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCaptionBackColor != null ? retObjectCaptionBackColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1502,10 +1496,9 @@ public class DataGrid extends system.windows.forms.Control  {
         java.lang.Object retObjectCaptionForeColor = null;
         try {
             retObjectCaptionForeColor = classInstance.Get("CaptionForeColor");
-            JCObject val = (JCObject)retObjectCaptionForeColor;
-            return new Color(val);
+            return new Color(retObjectCaptionForeColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCaptionForeColor != null ? retObjectCaptionForeColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCaptionForeColor != null ? retObjectCaptionForeColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1541,10 +1534,9 @@ public class DataGrid extends system.windows.forms.Control  {
         java.lang.Object retObjectGridLineColor = null;
         try {
             retObjectGridLineColor = classInstance.Get("GridLineColor");
-            JCObject val = (JCObject)retObjectGridLineColor;
-            return new Color(val);
+            return new Color(retObjectGridLineColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGridLineColor != null ? retObjectGridLineColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGridLineColor != null ? retObjectGridLineColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1580,10 +1572,9 @@ public class DataGrid extends system.windows.forms.Control  {
         java.lang.Object retObjectHeaderBackColor = null;
         try {
             retObjectHeaderBackColor = classInstance.Get("HeaderBackColor");
-            JCObject val = (JCObject)retObjectHeaderBackColor;
-            return new Color(val);
+            return new Color(retObjectHeaderBackColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaderBackColor != null ? retObjectHeaderBackColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaderBackColor != null ? retObjectHeaderBackColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1619,10 +1610,9 @@ public class DataGrid extends system.windows.forms.Control  {
         java.lang.Object retObjectHeaderForeColor = null;
         try {
             retObjectHeaderForeColor = classInstance.Get("HeaderForeColor");
-            JCObject val = (JCObject)retObjectHeaderForeColor;
-            return new Color(val);
+            return new Color(retObjectHeaderForeColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaderForeColor != null ? retObjectHeaderForeColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaderForeColor != null ? retObjectHeaderForeColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1658,10 +1648,9 @@ public class DataGrid extends system.windows.forms.Control  {
         java.lang.Object retObjectLinkColor = null;
         try {
             retObjectLinkColor = classInstance.Get("LinkColor");
-            JCObject val = (JCObject)retObjectLinkColor;
-            return new Color(val);
+            return new Color(retObjectLinkColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLinkColor != null ? retObjectLinkColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLinkColor != null ? retObjectLinkColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1697,10 +1686,9 @@ public class DataGrid extends system.windows.forms.Control  {
         java.lang.Object retObjectLinkHoverColor = null;
         try {
             retObjectLinkHoverColor = classInstance.Get("LinkHoverColor");
-            JCObject val = (JCObject)retObjectLinkHoverColor;
-            return new Color(val);
+            return new Color(retObjectLinkHoverColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLinkHoverColor != null ? retObjectLinkHoverColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLinkHoverColor != null ? retObjectLinkHoverColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1736,10 +1724,9 @@ public class DataGrid extends system.windows.forms.Control  {
         java.lang.Object retObjectParentRowsBackColor = null;
         try {
             retObjectParentRowsBackColor = classInstance.Get("ParentRowsBackColor");
-            JCObject val = (JCObject)retObjectParentRowsBackColor;
-            return new Color(val);
+            return new Color(retObjectParentRowsBackColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParentRowsBackColor != null ? retObjectParentRowsBackColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParentRowsBackColor != null ? retObjectParentRowsBackColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1775,10 +1762,9 @@ public class DataGrid extends system.windows.forms.Control  {
         java.lang.Object retObjectParentRowsForeColor = null;
         try {
             retObjectParentRowsForeColor = classInstance.Get("ParentRowsForeColor");
-            JCObject val = (JCObject)retObjectParentRowsForeColor;
-            return new Color(val);
+            return new Color(retObjectParentRowsForeColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParentRowsForeColor != null ? retObjectParentRowsForeColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParentRowsForeColor != null ? retObjectParentRowsForeColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1814,10 +1800,9 @@ public class DataGrid extends system.windows.forms.Control  {
         java.lang.Object retObjectSelectionBackColor = null;
         try {
             retObjectSelectionBackColor = classInstance.Get("SelectionBackColor");
-            JCObject val = (JCObject)retObjectSelectionBackColor;
-            return new Color(val);
+            return new Color(retObjectSelectionBackColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectionBackColor != null ? retObjectSelectionBackColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectionBackColor != null ? retObjectSelectionBackColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1853,10 +1838,9 @@ public class DataGrid extends system.windows.forms.Control  {
         java.lang.Object retObjectSelectionForeColor = null;
         try {
             retObjectSelectionForeColor = classInstance.Get("SelectionForeColor");
-            JCObject val = (JCObject)retObjectSelectionForeColor;
-            return new Color(val);
+            return new Color(retObjectSelectionForeColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectionForeColor != null ? retObjectSelectionForeColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectionForeColor != null ? retObjectSelectionForeColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1892,10 +1876,9 @@ public class DataGrid extends system.windows.forms.Control  {
         java.lang.Object retObjectCaptionFont = null;
         try {
             retObjectCaptionFont = classInstance.Get("CaptionFont");
-            JCObject val = (JCObject)retObjectCaptionFont;
-            return new Font(val);
+            return new Font(retObjectCaptionFont);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCaptionFont != null ? retObjectCaptionFont.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCaptionFont != null ? retObjectCaptionFont.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1931,10 +1914,9 @@ public class DataGrid extends system.windows.forms.Control  {
         java.lang.Object retObjectHeaderFont = null;
         try {
             retObjectHeaderFont = classInstance.Get("HeaderFont");
-            JCObject val = (JCObject)retObjectHeaderFont;
-            return new Font(val);
+            return new Font(retObjectHeaderFont);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaderFont != null ? retObjectHeaderFont.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaderFont != null ? retObjectHeaderFont.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1970,10 +1952,9 @@ public class DataGrid extends system.windows.forms.Control  {
         java.lang.Object retObjectDataSource = null;
         try {
             retObjectDataSource = classInstance.Get("DataSource");
-            JCObject val = (JCObject)retObjectDataSource;
-            return new NetObject(val);
+            return new NetObject(retObjectDataSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataSource != null ? retObjectDataSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataSource != null ? retObjectDataSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2085,10 +2066,9 @@ public class DataGrid extends system.windows.forms.Control  {
         java.lang.Object retObjectBorderStyle = null;
         try {
             retObjectBorderStyle = classInstance.Get("BorderStyle");
-            JCObject val = (JCObject)retObjectBorderStyle;
-            return new BorderStyle(val);
+            return new BorderStyle(retObjectBorderStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBorderStyle != null ? retObjectBorderStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBorderStyle != null ? retObjectBorderStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2124,10 +2104,9 @@ public class DataGrid extends system.windows.forms.Control  {
         java.lang.Object retObjectCurrentCell = null;
         try {
             retObjectCurrentCell = classInstance.Get("CurrentCell");
-            JCObject val = (JCObject)retObjectCurrentCell;
-            return new DataGridCell(val);
+            return new DataGridCell(retObjectCurrentCell);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentCell != null ? retObjectCurrentCell.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentCell != null ? retObjectCurrentCell.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2163,10 +2142,9 @@ public class DataGrid extends system.windows.forms.Control  {
         java.lang.Object retObjectGridLineStyle = null;
         try {
             retObjectGridLineStyle = classInstance.Get("GridLineStyle");
-            JCObject val = (JCObject)retObjectGridLineStyle;
-            return new DataGridLineStyle(val);
+            return new DataGridLineStyle(retObjectGridLineStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGridLineStyle != null ? retObjectGridLineStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGridLineStyle != null ? retObjectGridLineStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2202,10 +2180,9 @@ public class DataGrid extends system.windows.forms.Control  {
         java.lang.Object retObjectParentRowsLabelStyle = null;
         try {
             retObjectParentRowsLabelStyle = classInstance.Get("ParentRowsLabelStyle");
-            JCObject val = (JCObject)retObjectParentRowsLabelStyle;
-            return new DataGridParentRowsLabelStyle(val);
+            return new DataGridParentRowsLabelStyle(retObjectParentRowsLabelStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParentRowsLabelStyle != null ? retObjectParentRowsLabelStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParentRowsLabelStyle != null ? retObjectParentRowsLabelStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2241,10 +2218,9 @@ public class DataGrid extends system.windows.forms.Control  {
         java.lang.Object retObjectTableStyles = null;
         try {
             retObjectTableStyles = classInstance.Get("TableStyles");
-            JCObject val = (JCObject)retObjectTableStyles;
-            return new GridTableStylesCollection(val);
+            return new GridTableStylesCollection(retObjectTableStyles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTableStyles != null ? retObjectTableStyles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTableStyles != null ? retObjectTableStyles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

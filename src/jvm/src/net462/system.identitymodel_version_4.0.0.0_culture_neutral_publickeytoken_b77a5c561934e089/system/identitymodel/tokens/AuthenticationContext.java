@@ -186,10 +186,9 @@ public class AuthenticationContext extends NetObject  {
         java.lang.Object retObjectAuthorities = null;
         try {
             retObjectAuthorities = classInstance.Get("Authorities");
-            JCObject val = (JCObject)retObjectAuthorities;
-            return new Collection_1(val);
+            return new Collection_1(retObjectAuthorities);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAuthorities != null ? retObjectAuthorities.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAuthorities != null ? retObjectAuthorities.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

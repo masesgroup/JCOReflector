@@ -217,10 +217,9 @@ public class EditAndContinueLogEntry extends system.ValueType  {
         java.lang.Object retObjectOperation = null;
         try {
             retObjectOperation = classInstance.Get("Operation");
-            JCObject val = (JCObject)retObjectOperation;
-            return new EditAndContinueOperation(val);
+            return new EditAndContinueOperation(retObjectOperation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOperation != null ? retObjectOperation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOperation != null ? retObjectOperation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -239,10 +238,9 @@ public class EditAndContinueLogEntry extends system.ValueType  {
         java.lang.Object retObjectHandle = null;
         try {
             retObjectHandle = classInstance.Get("Handle");
-            JCObject val = (JCObject)retObjectHandle;
-            return new EntityHandle(val);
+            return new EntityHandle(retObjectHandle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHandle != null ? retObjectHandle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHandle != null ? retObjectHandle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

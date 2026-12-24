@@ -213,10 +213,9 @@ public class WebSocket extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateClientBuffer = null;
         try {
             retObjectCreateClientBuffer = classType.Invoke("CreateClientBuffer", receiveBufferSize, sendBufferSize);
-            JCObject objCreateClientBuffer = (JCObject)retObjectCreateClientBuffer;
-            return new ArraySegment_1(objCreateClientBuffer);
+            return new ArraySegment_1(retObjectCreateClientBuffer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateClientBuffer != null ? retObjectCreateClientBuffer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateClientBuffer != null ? retObjectCreateClientBuffer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -247,10 +246,9 @@ public class WebSocket extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateServerBuffer = null;
         try {
             retObjectCreateServerBuffer = classType.Invoke("CreateServerBuffer", receiveBufferSize);
-            JCObject objCreateServerBuffer = (JCObject)retObjectCreateServerBuffer;
-            return new ArraySegment_1(objCreateServerBuffer);
+            return new ArraySegment_1(retObjectCreateServerBuffer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateServerBuffer != null ? retObjectCreateServerBuffer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateServerBuffer != null ? retObjectCreateServerBuffer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -294,10 +292,9 @@ public class WebSocket extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCreateClientWebSocket = null;
         try {
             retObjectCreateClientWebSocket = classType.Invoke("CreateClientWebSocket", innerStream == null ? null : innerStream.getJCOInstance(), subProtocol, receiveBufferSize, sendBufferSize, keepAliveInterval == null ? null : keepAliveInterval.getJCOInstance(), useZeroMaskingKey, internalBuffer == null ? null : internalBuffer.getJCOInstance());
-            JCObject objCreateClientWebSocket = (JCObject)retObjectCreateClientWebSocket;
-            return new WebSocket(objCreateClientWebSocket);
+            return new WebSocket(retObjectCreateClientWebSocket);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateClientWebSocket != null ? retObjectCreateClientWebSocket.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateClientWebSocket != null ? retObjectCreateClientWebSocket.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -319,10 +316,9 @@ public class WebSocket extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCloseAsync = null;
         try {
             retObjectCloseAsync = classInstance.Invoke("CloseAsync", closeStatus == null ? null : closeStatus.getJCOInstance(), statusDescription, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objCloseAsync = (JCObject)retObjectCloseAsync;
-            return new Task(objCloseAsync);
+            return new Task(retObjectCloseAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloseAsync != null ? retObjectCloseAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloseAsync != null ? retObjectCloseAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -344,10 +340,9 @@ public class WebSocket extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCloseOutputAsync = null;
         try {
             retObjectCloseOutputAsync = classInstance.Invoke("CloseOutputAsync", closeStatus == null ? null : closeStatus.getJCOInstance(), statusDescription, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objCloseOutputAsync = (JCObject)retObjectCloseOutputAsync;
-            return new Task(objCloseOutputAsync);
+            return new Task(retObjectCloseOutputAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloseOutputAsync != null ? retObjectCloseOutputAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloseOutputAsync != null ? retObjectCloseOutputAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -370,10 +365,9 @@ public class WebSocket extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSendAsync = null;
         try {
             retObjectSendAsync = classInstance.Invoke("SendAsync", buffer == null ? null : buffer.getJCOInstance(), messageType == null ? null : messageType.getJCOInstance(), endOfMessage, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objSendAsync = (JCObject)retObjectSendAsync;
-            return new Task(objSendAsync);
+            return new Task(retObjectSendAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSendAsync != null ? retObjectSendAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -394,10 +388,9 @@ public class WebSocket extends NetObject implements AutoCloseable {
         java.lang.Object retObjectReceiveAsync = null;
         try {
             retObjectReceiveAsync = classInstance.Invoke("ReceiveAsync", buffer == null ? null : buffer.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objReceiveAsync = (JCObject)retObjectReceiveAsync;
-            return new Task_1(objReceiveAsync);
+            return new Task_1(retObjectReceiveAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReceiveAsync != null ? retObjectReceiveAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReceiveAsync != null ? retObjectReceiveAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -497,10 +490,9 @@ public class WebSocket extends NetObject implements AutoCloseable {
         java.lang.Object retObjectState = null;
         try {
             retObjectState = classInstance.Get("State");
-            JCObject val = (JCObject)retObjectState;
-            return new WebSocketState(val);
+            return new WebSocketState(retObjectState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectState != null ? retObjectState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectState != null ? retObjectState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -519,10 +511,9 @@ public class WebSocket extends NetObject implements AutoCloseable {
         java.lang.Object retObjectCloseStatus = null;
         try {
             retObjectCloseStatus = classInstance.Get("CloseStatus");
-            JCObject val = (JCObject)retObjectCloseStatus;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectCloseStatus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCloseStatus != null ? retObjectCloseStatus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCloseStatus != null ? retObjectCloseStatus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -586,10 +577,9 @@ public class WebSocket extends NetObject implements AutoCloseable {
         java.lang.Object retObjectDefaultKeepAliveInterval = null;
         try {
             retObjectDefaultKeepAliveInterval = classType.Get("DefaultKeepAliveInterval");
-            JCObject val = (JCObject)retObjectDefaultKeepAliveInterval;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectDefaultKeepAliveInterval);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultKeepAliveInterval != null ? retObjectDefaultKeepAliveInterval.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultKeepAliveInterval != null ? retObjectDefaultKeepAliveInterval.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

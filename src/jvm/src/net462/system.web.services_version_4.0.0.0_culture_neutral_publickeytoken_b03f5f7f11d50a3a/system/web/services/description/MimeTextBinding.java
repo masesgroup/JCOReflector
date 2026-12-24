@@ -187,10 +187,9 @@ public class MimeTextBinding extends system.web.services.description.ServiceDesc
         java.lang.Object retObjectMatches = null;
         try {
             retObjectMatches = classInstance.Get("Matches");
-            JCObject val = (JCObject)retObjectMatches;
-            return new MimeTextMatchCollection(val);
+            return new MimeTextMatchCollection(retObjectMatches);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMatches != null ? retObjectMatches.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMatches != null ? retObjectMatches.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

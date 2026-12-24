@@ -409,10 +409,9 @@ public class FileUpload extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectPostedFiles = null;
         try {
             retObjectPostedFiles = classInstance.Get("PostedFiles");
-            JCObject val = (JCObject)retObjectPostedFiles;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectPostedFiles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPostedFiles != null ? retObjectPostedFiles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPostedFiles != null ? retObjectPostedFiles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -446,10 +445,9 @@ public class FileUpload extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectFileContent = null;
         try {
             retObjectFileContent = classInstance.Get("FileContent");
-            JCObject val = (JCObject)retObjectFileContent;
-            return new Stream(val);
+            return new Stream(retObjectFileContent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFileContent != null ? retObjectFileContent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFileContent != null ? retObjectFileContent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -521,10 +519,9 @@ public class FileUpload extends system.web.ui.webcontrols.WebControl  {
         java.lang.Object retObjectPostedFile = null;
         try {
             retObjectPostedFile = classInstance.Get("PostedFile");
-            JCObject val = (JCObject)retObjectPostedFile;
-            return new HttpPostedFile(val);
+            return new HttpPostedFile(retObjectPostedFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPostedFile != null ? retObjectPostedFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPostedFile != null ? retObjectPostedFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

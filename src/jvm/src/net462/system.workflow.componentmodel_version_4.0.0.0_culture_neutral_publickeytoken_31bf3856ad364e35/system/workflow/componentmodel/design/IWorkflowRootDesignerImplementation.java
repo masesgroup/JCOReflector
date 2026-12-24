@@ -192,10 +192,9 @@ public class IWorkflowRootDesignerImplementation extends NetObject implements IW
         java.lang.Object retObjectGetView = null;
         try {
             retObjectGetView = classInstance.Invoke("GetView", technology == null ? null : technology.getJCOInstance());
-            JCObject objGetView = (JCObject)retObjectGetView;
-            return new NetObject(objGetView);
+            return new NetObject(retObjectGetView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetView != null ? retObjectGetView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetView != null ? retObjectGetView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -288,10 +287,9 @@ public class IWorkflowRootDesignerImplementation extends NetObject implements IW
         java.lang.Object retObjectMessageFilters = null;
         try {
             retObjectMessageFilters = classInstance.Get("MessageFilters");
-            JCObject val = (JCObject)retObjectMessageFilters;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectMessageFilters);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMessageFilters != null ? retObjectMessageFilters.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMessageFilters != null ? retObjectMessageFilters.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -310,10 +308,9 @@ public class IWorkflowRootDesignerImplementation extends NetObject implements IW
         java.lang.Object retObjectVerbs = null;
         try {
             retObjectVerbs = classInstance.Get("Verbs");
-            JCObject val = (JCObject)retObjectVerbs;
-            return new DesignerVerbCollection(val);
+            return new DesignerVerbCollection(retObjectVerbs);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerbs != null ? retObjectVerbs.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerbs != null ? retObjectVerbs.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -360,10 +357,9 @@ public class IWorkflowRootDesignerImplementation extends NetObject implements IW
         java.lang.Object retObjectComponent = null;
         try {
             retObjectComponent = classInstance.Get("Component");
-            JCObject val = (JCObject)retObjectComponent;
-            return new IComponentImplementation(val);
+            return new IComponentImplementation(retObjectComponent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectComponent != null ? retObjectComponent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectComponent != null ? retObjectComponent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -382,10 +378,9 @@ public class IWorkflowRootDesignerImplementation extends NetObject implements IW
         java.lang.Object retObjectInvokingDesigner = null;
         try {
             retObjectInvokingDesigner = classInstance.Get("InvokingDesigner");
-            JCObject val = (JCObject)retObjectInvokingDesigner;
-            return new CompositeActivityDesigner(val);
+            return new CompositeActivityDesigner(retObjectInvokingDesigner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInvokingDesigner != null ? retObjectInvokingDesigner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInvokingDesigner != null ? retObjectInvokingDesigner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

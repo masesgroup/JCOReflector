@@ -456,10 +456,9 @@ public class CspKeyContainerInfo extends NetObject  {
         java.lang.Object retObjectKeyNumber = null;
         try {
             retObjectKeyNumber = classInstance.Get("KeyNumber");
-            JCObject val = (JCObject)retObjectKeyNumber;
-            return new KeyNumber(val);
+            return new KeyNumber(retObjectKeyNumber);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyNumber != null ? retObjectKeyNumber.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyNumber != null ? retObjectKeyNumber.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

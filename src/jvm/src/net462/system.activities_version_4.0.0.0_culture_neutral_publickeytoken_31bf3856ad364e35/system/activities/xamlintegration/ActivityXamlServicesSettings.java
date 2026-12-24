@@ -224,10 +224,9 @@ public class ActivityXamlServicesSettings extends NetObject  {
         java.lang.Object retObjectLocationReferenceEnvironment = null;
         try {
             retObjectLocationReferenceEnvironment = classInstance.Get("LocationReferenceEnvironment");
-            JCObject val = (JCObject)retObjectLocationReferenceEnvironment;
-            return new LocationReferenceEnvironment(val);
+            return new LocationReferenceEnvironment(retObjectLocationReferenceEnvironment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocationReferenceEnvironment != null ? retObjectLocationReferenceEnvironment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocationReferenceEnvironment != null ? retObjectLocationReferenceEnvironment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

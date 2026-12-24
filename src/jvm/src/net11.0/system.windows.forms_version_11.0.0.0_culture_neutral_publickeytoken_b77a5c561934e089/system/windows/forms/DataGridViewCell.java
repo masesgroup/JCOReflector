@@ -46,7 +46,6 @@ import system.windows.forms.TextFormatFlags;
 import system.drawing.Rectangle;
 import system.windows.forms.DataGridViewCellStyle;
 import system.drawing.Size;
-import system.Single;
 import system.windows.forms.DataGridViewDataErrorContexts;
 import system.componentmodel.TypeConverter;
 import system.windows.forms.ContextMenuStrip;
@@ -406,10 +405,9 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
         java.lang.Object retObjectGetContentBounds = null;
         try {
             retObjectGetContentBounds = classInstance.Invoke("GetContentBounds", rowIndex);
-            JCObject objGetContentBounds = (JCObject)retObjectGetContentBounds;
-            return new Rectangle(objGetContentBounds);
+            return new Rectangle(retObjectGetContentBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetContentBounds != null ? retObjectGetContentBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetContentBounds != null ? retObjectGetContentBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -448,10 +446,9 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
         java.lang.Object retObjectPositionEditingPanel = null;
         try {
             retObjectPositionEditingPanel = classInstance.Invoke("PositionEditingPanel", cellBounds == null ? null : cellBounds.getJCOInstance(), cellClip == null ? null : cellClip.getJCOInstance(), cellStyle == null ? null : cellStyle.getJCOInstance(), singleVerticalBorderAdded, singleHorizontalBorderAdded, isFirstDisplayedColumn, isFirstDisplayedRow);
-            JCObject objPositionEditingPanel = (JCObject)retObjectPositionEditingPanel;
-            return new Rectangle(objPositionEditingPanel);
+            return new Rectangle(retObjectPositionEditingPanel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPositionEditingPanel != null ? retObjectPositionEditingPanel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPositionEditingPanel != null ? retObjectPositionEditingPanel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -463,7 +460,7 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
      * @param graphics the argument of type {@code Graphics}
      * @param text the argument of type {@code java.lang.String}
      * @param font the argument of type {@code Font}
-     * @param maxRatio the argument of type {@code Single}
+     * @param maxRatio the argument of type {@code float}
      * @param flags the argument of type {@code TextFormatFlags}
      * @return the value returned by the .NET member
      * @throws Throwable if the call fails in the bridge or in the CLR
@@ -479,16 +476,15 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
      * @throws system.componentmodel.InvalidEnumArgumentException if the .NET member raises it
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Windows.Forms.DataGridViewCell.MeasureTextPreferredSize" target="_top">.NET documentation</a>
      */
-    public static Size MeasureTextPreferredSize(Graphics graphics, java.lang.String text, Font font, Single maxRatio, TextFormatFlags flags) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentNullException, system.IndexOutOfRangeException, system.FormatException, system.componentmodel.InvalidEnumArgumentException {
+    public static Size MeasureTextPreferredSize(Graphics graphics, java.lang.String text, Font font, float maxRatio, TextFormatFlags flags) throws Throwable, system.ArgumentException, system.ArgumentOutOfRangeException, system.PlatformNotSupportedException, system.NotSupportedException, system.ObjectDisposedException, system.InvalidOperationException, system.ArgumentNullException, system.IndexOutOfRangeException, system.FormatException, system.componentmodel.InvalidEnumArgumentException {
         if (classType == null)
             throw new java.lang.UnsupportedOperationException("classType is null.");
         java.lang.Object retObjectMeasureTextPreferredSize = null;
         try {
-            retObjectMeasureTextPreferredSize = classType.Invoke("MeasureTextPreferredSize", graphics == null ? null : graphics.getJCOInstance(), text, font == null ? null : font.getJCOInstance(), maxRatio == null ? null : maxRatio.getJCOInstance(), flags == null ? null : flags.getJCOInstance());
-            JCObject objMeasureTextPreferredSize = (JCObject)retObjectMeasureTextPreferredSize;
-            return new Size(objMeasureTextPreferredSize);
+            retObjectMeasureTextPreferredSize = classType.Invoke("MeasureTextPreferredSize", graphics == null ? null : graphics.getJCOInstance(), text, font == null ? null : font.getJCOInstance(), maxRatio, flags == null ? null : flags.getJCOInstance());
+            return new Size(retObjectMeasureTextPreferredSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMeasureTextPreferredSize != null ? retObjectMeasureTextPreferredSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMeasureTextPreferredSize != null ? retObjectMeasureTextPreferredSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -521,10 +517,9 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
         java.lang.Object retObjectMeasureTextSize = null;
         try {
             retObjectMeasureTextSize = classType.Invoke("MeasureTextSize", graphics == null ? null : graphics.getJCOInstance(), text, font == null ? null : font.getJCOInstance(), flags == null ? null : flags.getJCOInstance());
-            JCObject objMeasureTextSize = (JCObject)retObjectMeasureTextSize;
-            return new Size(objMeasureTextSize);
+            return new Size(retObjectMeasureTextSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMeasureTextSize != null ? retObjectMeasureTextSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMeasureTextSize != null ? retObjectMeasureTextSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -560,10 +555,9 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new NetObject(objClone);
+            return new NetObject(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -601,10 +595,9 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
         java.lang.Object retObjectGetEditedFormattedValue = null;
         try {
             retObjectGetEditedFormattedValue = classInstance.Invoke("GetEditedFormattedValue", rowIndex, context == null ? null : context.getJCOInstance());
-            JCObject objGetEditedFormattedValue = (JCObject)retObjectGetEditedFormattedValue;
-            return new NetObject(objGetEditedFormattedValue);
+            return new NetObject(retObjectGetEditedFormattedValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEditedFormattedValue != null ? retObjectGetEditedFormattedValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEditedFormattedValue != null ? retObjectGetEditedFormattedValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -641,10 +634,9 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
         java.lang.Object retObjectParseFormattedValue = null;
         try {
             retObjectParseFormattedValue = classInstance.Invoke("ParseFormattedValue", formattedValue == null ? null : formattedValue.getJCOInstance(), cellStyle == null ? null : cellStyle.getJCOInstance(), formattedValueTypeConverter == null ? null : formattedValueTypeConverter.getJCOInstance(), valueTypeConverter == null ? null : valueTypeConverter.getJCOInstance());
-            JCObject objParseFormattedValue = (JCObject)retObjectParseFormattedValue;
-            return new NetObject(objParseFormattedValue);
+            return new NetObject(retObjectParseFormattedValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParseFormattedValue != null ? retObjectParseFormattedValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParseFormattedValue != null ? retObjectParseFormattedValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -677,10 +669,9 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
         java.lang.Object retObjectGetInheritedContextMenuStrip = null;
         try {
             retObjectGetInheritedContextMenuStrip = classInstance.Invoke("GetInheritedContextMenuStrip", rowIndex);
-            JCObject objGetInheritedContextMenuStrip = (JCObject)retObjectGetInheritedContextMenuStrip;
-            return new ContextMenuStrip(objGetInheritedContextMenuStrip);
+            return new ContextMenuStrip(retObjectGetInheritedContextMenuStrip);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetInheritedContextMenuStrip != null ? retObjectGetInheritedContextMenuStrip.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetInheritedContextMenuStrip != null ? retObjectGetInheritedContextMenuStrip.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -716,10 +707,9 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
         java.lang.Object retObjectAdjustCellBorderStyle = null;
         try {
             retObjectAdjustCellBorderStyle = classInstance.Invoke("AdjustCellBorderStyle", dataGridViewAdvancedBorderStyleInput == null ? null : dataGridViewAdvancedBorderStyleInput.getJCOInstance(), dataGridViewAdvancedBorderStylePlaceholder == null ? null : dataGridViewAdvancedBorderStylePlaceholder.getJCOInstance(), singleVerticalBorderAdded, singleHorizontalBorderAdded, isFirstDisplayedColumn, isFirstDisplayedRow);
-            JCObject objAdjustCellBorderStyle = (JCObject)retObjectAdjustCellBorderStyle;
-            return new DataGridViewAdvancedBorderStyle(objAdjustCellBorderStyle);
+            return new DataGridViewAdvancedBorderStyle(retObjectAdjustCellBorderStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdjustCellBorderStyle != null ? retObjectAdjustCellBorderStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdjustCellBorderStyle != null ? retObjectAdjustCellBorderStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -752,10 +742,9 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
         java.lang.Object retObjectGetInheritedStyle = null;
         try {
             retObjectGetInheritedStyle = classInstance.Invoke("GetInheritedStyle", inheritedCellStyle == null ? null : inheritedCellStyle.getJCOInstance(), rowIndex, includeColors);
-            JCObject objGetInheritedStyle = (JCObject)retObjectGetInheritedStyle;
-            return new DataGridViewCellStyle(objGetInheritedStyle);
+            return new DataGridViewCellStyle(retObjectGetInheritedStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetInheritedStyle != null ? retObjectGetInheritedStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetInheritedStyle != null ? retObjectGetInheritedStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -783,10 +772,9 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
         java.lang.Object retObjectGetInheritedState = null;
         try {
             retObjectGetInheritedState = classInstance.Invoke("GetInheritedState", rowIndex);
-            JCObject objGetInheritedState = (JCObject)retObjectGetInheritedState;
-            return new DataGridViewElementStates(objGetInheritedState);
+            return new DataGridViewElementStates(retObjectGetInheritedState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetInheritedState != null ? retObjectGetInheritedState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetInheritedState != null ? retObjectGetInheritedState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1296,10 +1284,9 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
         java.lang.Object retObjectContentBounds = null;
         try {
             retObjectContentBounds = classInstance.Get("ContentBounds");
-            JCObject val = (JCObject)retObjectContentBounds;
-            return new Rectangle(val);
+            return new Rectangle(retObjectContentBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContentBounds != null ? retObjectContentBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContentBounds != null ? retObjectContentBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1329,10 +1316,9 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
         java.lang.Object retObjectErrorIconBounds = null;
         try {
             retObjectErrorIconBounds = classInstance.Get("ErrorIconBounds");
-            JCObject val = (JCObject)retObjectErrorIconBounds;
-            return new Rectangle(val);
+            return new Rectangle(retObjectErrorIconBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectErrorIconBounds != null ? retObjectErrorIconBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectErrorIconBounds != null ? retObjectErrorIconBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1362,10 +1348,9 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
         java.lang.Object retObjectPreferredSize = null;
         try {
             retObjectPreferredSize = classInstance.Get("PreferredSize");
-            JCObject val = (JCObject)retObjectPreferredSize;
-            return new Size(val);
+            return new Size(retObjectPreferredSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreferredSize != null ? retObjectPreferredSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreferredSize != null ? retObjectPreferredSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1392,10 +1377,9 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
         java.lang.Object retObjectSize = null;
         try {
             retObjectSize = classInstance.Get("Size");
-            JCObject val = (JCObject)retObjectSize;
-            return new Size(val);
+            return new Size(retObjectSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSize != null ? retObjectSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSize != null ? retObjectSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1414,10 +1398,9 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
         java.lang.Object retObjectDefaultNewRowValue = null;
         try {
             retObjectDefaultNewRowValue = classInstance.Get("DefaultNewRowValue");
-            JCObject val = (JCObject)retObjectDefaultNewRowValue;
-            return new NetObject(val);
+            return new NetObject(retObjectDefaultNewRowValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultNewRowValue != null ? retObjectDefaultNewRowValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultNewRowValue != null ? retObjectDefaultNewRowValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1453,10 +1436,9 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
         java.lang.Object retObjectEditedFormattedValue = null;
         try {
             retObjectEditedFormattedValue = classInstance.Get("EditedFormattedValue");
-            JCObject val = (JCObject)retObjectEditedFormattedValue;
-            return new NetObject(val);
+            return new NetObject(retObjectEditedFormattedValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEditedFormattedValue != null ? retObjectEditedFormattedValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEditedFormattedValue != null ? retObjectEditedFormattedValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1490,10 +1472,9 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
         java.lang.Object retObjectFormattedValue = null;
         try {
             retObjectFormattedValue = classInstance.Get("FormattedValue");
-            JCObject val = (JCObject)retObjectFormattedValue;
-            return new NetObject(val);
+            return new NetObject(retObjectFormattedValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFormattedValue != null ? retObjectFormattedValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFormattedValue != null ? retObjectFormattedValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1520,10 +1501,9 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
         java.lang.Object retObjectTag = null;
         try {
             retObjectTag = classInstance.Get("Tag");
-            JCObject val = (JCObject)retObjectTag;
-            return new NetObject(val);
+            return new NetObject(retObjectTag);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTag != null ? retObjectTag.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTag != null ? retObjectTag.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1586,10 +1566,9 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
         java.lang.Object retObjectValue = null;
         try {
             retObjectValue = classInstance.Get("Value");
-            JCObject val = (JCObject)retObjectValue;
-            return new NetObject(val);
+            return new NetObject(retObjectValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValue != null ? retObjectValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValue != null ? retObjectValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1768,10 +1747,9 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
         java.lang.Object retObjectEditType = null;
         try {
             retObjectEditType = classInstance.Get("EditType");
-            JCObject val = (JCObject)retObjectEditType;
-            return new NetType(val);
+            return new NetType(retObjectEditType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEditType != null ? retObjectEditType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEditType != null ? retObjectEditType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1798,10 +1776,9 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
         java.lang.Object retObjectFormattedValueType = null;
         try {
             retObjectFormattedValueType = classInstance.Get("FormattedValueType");
-            JCObject val = (JCObject)retObjectFormattedValueType;
-            return new NetType(val);
+            return new NetType(retObjectFormattedValueType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFormattedValueType != null ? retObjectFormattedValueType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFormattedValueType != null ? retObjectFormattedValueType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1828,10 +1805,9 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
         java.lang.Object retObjectValueType = null;
         try {
             retObjectValueType = classInstance.Get("ValueType");
-            JCObject val = (JCObject)retObjectValueType;
-            return new NetType(val);
+            return new NetType(retObjectValueType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValueType != null ? retObjectValueType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValueType != null ? retObjectValueType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1889,10 +1865,9 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
         java.lang.Object retObjectAccessibilityObject = null;
         try {
             retObjectAccessibilityObject = classInstance.Get("AccessibilityObject");
-            JCObject val = (JCObject)retObjectAccessibilityObject;
-            return new AccessibleObject(val);
+            return new AccessibleObject(retObjectAccessibilityObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAccessibilityObject != null ? retObjectAccessibilityObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAccessibilityObject != null ? retObjectAccessibilityObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1919,10 +1894,9 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
         java.lang.Object retObjectContextMenuStrip = null;
         try {
             retObjectContextMenuStrip = classInstance.Get("ContextMenuStrip");
-            JCObject val = (JCObject)retObjectContextMenuStrip;
-            return new ContextMenuStrip(val);
+            return new ContextMenuStrip(retObjectContextMenuStrip);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextMenuStrip != null ? retObjectContextMenuStrip.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextMenuStrip != null ? retObjectContextMenuStrip.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1979,10 +1953,9 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
         java.lang.Object retObjectInheritedStyle = null;
         try {
             retObjectInheritedStyle = classInstance.Get("InheritedStyle");
-            JCObject val = (JCObject)retObjectInheritedStyle;
-            return new DataGridViewCellStyle(val);
+            return new DataGridViewCellStyle(retObjectInheritedStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInheritedStyle != null ? retObjectInheritedStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInheritedStyle != null ? retObjectInheritedStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2012,10 +1985,9 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
         java.lang.Object retObjectStyle = null;
         try {
             retObjectStyle = classInstance.Get("Style");
-            JCObject val = (JCObject)retObjectStyle;
-            return new DataGridViewCellStyle(val);
+            return new DataGridViewCellStyle(retObjectStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStyle != null ? retObjectStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStyle != null ? retObjectStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2063,10 +2035,9 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
         java.lang.Object retObjectOwningColumn = null;
         try {
             retObjectOwningColumn = classInstance.Get("OwningColumn");
-            JCObject val = (JCObject)retObjectOwningColumn;
-            return new DataGridViewColumn(val);
+            return new DataGridViewColumn(retObjectOwningColumn);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOwningColumn != null ? retObjectOwningColumn.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOwningColumn != null ? retObjectOwningColumn.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2110,10 +2081,9 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
         java.lang.Object retObjectInheritedState = null;
         try {
             retObjectInheritedState = classInstance.Get("InheritedState");
-            JCObject val = (JCObject)retObjectInheritedState;
-            return new DataGridViewElementStates(val);
+            return new DataGridViewElementStates(retObjectInheritedState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInheritedState != null ? retObjectInheritedState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInheritedState != null ? retObjectInheritedState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2132,10 +2102,9 @@ public class DataGridViewCell extends system.windows.forms.DataGridViewElement i
         java.lang.Object retObjectOwningRow = null;
         try {
             retObjectOwningRow = classInstance.Get("OwningRow");
-            JCObject val = (JCObject)retObjectOwningRow;
-            return new DataGridViewRow(val);
+            return new DataGridViewRow(retObjectOwningRow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOwningRow != null ? retObjectOwningRow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOwningRow != null ? retObjectOwningRow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

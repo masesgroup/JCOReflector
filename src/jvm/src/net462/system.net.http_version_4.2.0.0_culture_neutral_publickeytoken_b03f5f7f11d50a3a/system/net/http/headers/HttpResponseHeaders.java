@@ -193,10 +193,9 @@ public class HttpResponseHeaders extends system.net.http.headers.HttpHeaders  {
         java.lang.Object retObjectCacheControl = null;
         try {
             retObjectCacheControl = classInstance.Get("CacheControl");
-            JCObject val = (JCObject)retObjectCacheControl;
-            return new CacheControlHeaderValue(val);
+            return new CacheControlHeaderValue(retObjectCacheControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCacheControl != null ? retObjectCacheControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCacheControl != null ? retObjectCacheControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -246,10 +245,9 @@ public class HttpResponseHeaders extends system.net.http.headers.HttpHeaders  {
         java.lang.Object retObjectETag = null;
         try {
             retObjectETag = classInstance.Get("ETag");
-            JCObject val = (JCObject)retObjectETag;
-            return new EntityTagHeaderValue(val);
+            return new EntityTagHeaderValue(retObjectETag);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectETag != null ? retObjectETag.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectETag != null ? retObjectETag.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -294,10 +292,9 @@ public class HttpResponseHeaders extends system.net.http.headers.HttpHeaders  {
         java.lang.Object retObjectProxyAuthenticate = null;
         try {
             retObjectProxyAuthenticate = classInstance.Get("ProxyAuthenticate");
-            JCObject val = (JCObject)retObjectProxyAuthenticate;
-            return new HttpHeaderValueCollection_1(val);
+            return new HttpHeaderValueCollection_1(retObjectProxyAuthenticate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProxyAuthenticate != null ? retObjectProxyAuthenticate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProxyAuthenticate != null ? retObjectProxyAuthenticate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -316,10 +313,9 @@ public class HttpResponseHeaders extends system.net.http.headers.HttpHeaders  {
         java.lang.Object retObjectWwwAuthenticate = null;
         try {
             retObjectWwwAuthenticate = classInstance.Get("WwwAuthenticate");
-            JCObject val = (JCObject)retObjectWwwAuthenticate;
-            return new HttpHeaderValueCollection_1(val);
+            return new HttpHeaderValueCollection_1(retObjectWwwAuthenticate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWwwAuthenticate != null ? retObjectWwwAuthenticate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWwwAuthenticate != null ? retObjectWwwAuthenticate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -338,10 +334,9 @@ public class HttpResponseHeaders extends system.net.http.headers.HttpHeaders  {
         java.lang.Object retObjectPragma = null;
         try {
             retObjectPragma = classInstance.Get("Pragma");
-            JCObject val = (JCObject)retObjectPragma;
-            return new HttpHeaderValueCollection_1(val);
+            return new HttpHeaderValueCollection_1(retObjectPragma);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPragma != null ? retObjectPragma.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPragma != null ? retObjectPragma.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -360,10 +355,9 @@ public class HttpResponseHeaders extends system.net.http.headers.HttpHeaders  {
         java.lang.Object retObjectUpgrade = null;
         try {
             retObjectUpgrade = classInstance.Get("Upgrade");
-            JCObject val = (JCObject)retObjectUpgrade;
-            return new HttpHeaderValueCollection_1(val);
+            return new HttpHeaderValueCollection_1(retObjectUpgrade);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUpgrade != null ? retObjectUpgrade.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUpgrade != null ? retObjectUpgrade.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -382,10 +376,9 @@ public class HttpResponseHeaders extends system.net.http.headers.HttpHeaders  {
         java.lang.Object retObjectServer = null;
         try {
             retObjectServer = classInstance.Get("Server");
-            JCObject val = (JCObject)retObjectServer;
-            return new HttpHeaderValueCollection_1(val);
+            return new HttpHeaderValueCollection_1(retObjectServer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServer != null ? retObjectServer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServer != null ? retObjectServer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -404,10 +397,9 @@ public class HttpResponseHeaders extends system.net.http.headers.HttpHeaders  {
         java.lang.Object retObjectTransferEncoding = null;
         try {
             retObjectTransferEncoding = classInstance.Get("TransferEncoding");
-            JCObject val = (JCObject)retObjectTransferEncoding;
-            return new HttpHeaderValueCollection_1(val);
+            return new HttpHeaderValueCollection_1(retObjectTransferEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransferEncoding != null ? retObjectTransferEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransferEncoding != null ? retObjectTransferEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -426,10 +418,9 @@ public class HttpResponseHeaders extends system.net.http.headers.HttpHeaders  {
         java.lang.Object retObjectVia = null;
         try {
             retObjectVia = classInstance.Get("Via");
-            JCObject val = (JCObject)retObjectVia;
-            return new HttpHeaderValueCollection_1(val);
+            return new HttpHeaderValueCollection_1(retObjectVia);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVia != null ? retObjectVia.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVia != null ? retObjectVia.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -448,10 +439,9 @@ public class HttpResponseHeaders extends system.net.http.headers.HttpHeaders  {
         java.lang.Object retObjectWarning = null;
         try {
             retObjectWarning = classInstance.Get("Warning");
-            JCObject val = (JCObject)retObjectWarning;
-            return new HttpHeaderValueCollection_1(val);
+            return new HttpHeaderValueCollection_1(retObjectWarning);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWarning != null ? retObjectWarning.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWarning != null ? retObjectWarning.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -470,10 +460,9 @@ public class HttpResponseHeaders extends system.net.http.headers.HttpHeaders  {
         java.lang.Object retObjectAcceptRanges = null;
         try {
             retObjectAcceptRanges = classInstance.Get("AcceptRanges");
-            JCObject val = (JCObject)retObjectAcceptRanges;
-            return new HttpHeaderValueCollection_1(val);
+            return new HttpHeaderValueCollection_1(retObjectAcceptRanges);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcceptRanges != null ? retObjectAcceptRanges.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAcceptRanges != null ? retObjectAcceptRanges.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -492,10 +481,9 @@ public class HttpResponseHeaders extends system.net.http.headers.HttpHeaders  {
         java.lang.Object retObjectConnection = null;
         try {
             retObjectConnection = classInstance.Get("Connection");
-            JCObject val = (JCObject)retObjectConnection;
-            return new HttpHeaderValueCollection_1(val);
+            return new HttpHeaderValueCollection_1(retObjectConnection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnection != null ? retObjectConnection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnection != null ? retObjectConnection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -514,10 +502,9 @@ public class HttpResponseHeaders extends system.net.http.headers.HttpHeaders  {
         java.lang.Object retObjectTrailer = null;
         try {
             retObjectTrailer = classInstance.Get("Trailer");
-            JCObject val = (JCObject)retObjectTrailer;
-            return new HttpHeaderValueCollection_1(val);
+            return new HttpHeaderValueCollection_1(retObjectTrailer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTrailer != null ? retObjectTrailer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTrailer != null ? retObjectTrailer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -536,10 +523,9 @@ public class HttpResponseHeaders extends system.net.http.headers.HttpHeaders  {
         java.lang.Object retObjectVary = null;
         try {
             retObjectVary = classInstance.Get("Vary");
-            JCObject val = (JCObject)retObjectVary;
-            return new HttpHeaderValueCollection_1(val);
+            return new HttpHeaderValueCollection_1(retObjectVary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVary != null ? retObjectVary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVary != null ? retObjectVary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -564,10 +550,9 @@ public class HttpResponseHeaders extends system.net.http.headers.HttpHeaders  {
         java.lang.Object retObjectRetryAfter = null;
         try {
             retObjectRetryAfter = classInstance.Get("RetryAfter");
-            JCObject val = (JCObject)retObjectRetryAfter;
-            return new RetryConditionHeaderValue(val);
+            return new RetryConditionHeaderValue(retObjectRetryAfter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRetryAfter != null ? retObjectRetryAfter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRetryAfter != null ? retObjectRetryAfter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -614,10 +599,9 @@ public class HttpResponseHeaders extends system.net.http.headers.HttpHeaders  {
         java.lang.Object retObjectConnectionClose = null;
         try {
             retObjectConnectionClose = classInstance.Get("ConnectionClose");
-            JCObject val = (JCObject)retObjectConnectionClose;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectConnectionClose);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnectionClose != null ? retObjectConnectionClose.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnectionClose != null ? retObjectConnectionClose.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -660,10 +644,9 @@ public class HttpResponseHeaders extends system.net.http.headers.HttpHeaders  {
         java.lang.Object retObjectTransferEncodingChunked = null;
         try {
             retObjectTransferEncodingChunked = classInstance.Get("TransferEncodingChunked");
-            JCObject val = (JCObject)retObjectTransferEncodingChunked;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectTransferEncodingChunked);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransferEncodingChunked != null ? retObjectTransferEncodingChunked.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransferEncodingChunked != null ? retObjectTransferEncodingChunked.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -706,10 +689,9 @@ public class HttpResponseHeaders extends system.net.http.headers.HttpHeaders  {
         java.lang.Object retObjectDate = null;
         try {
             retObjectDate = classInstance.Get("Date");
-            JCObject val = (JCObject)retObjectDate;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectDate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDate != null ? retObjectDate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDate != null ? retObjectDate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -757,10 +739,9 @@ public class HttpResponseHeaders extends system.net.http.headers.HttpHeaders  {
         java.lang.Object retObjectAge = null;
         try {
             retObjectAge = classInstance.Get("Age");
-            JCObject val = (JCObject)retObjectAge;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectAge);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAge != null ? retObjectAge.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAge != null ? retObjectAge.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -811,10 +792,9 @@ public class HttpResponseHeaders extends system.net.http.headers.HttpHeaders  {
         java.lang.Object retObjectLocation = null;
         try {
             retObjectLocation = classInstance.Get("Location");
-            JCObject val = (JCObject)retObjectLocation;
-            return new Uri(val);
+            return new Uri(retObjectLocation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocation != null ? retObjectLocation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocation != null ? retObjectLocation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -161,10 +161,9 @@ public class IControlBuilderAccessorImplementation extends NetObject implements 
         java.lang.Object retObjectControlBuilder = null;
         try {
             retObjectControlBuilder = classInstance.Get("ControlBuilder");
-            JCObject val = (JCObject)retObjectControlBuilder;
-            return new ControlBuilder(val);
+            return new ControlBuilder(retObjectControlBuilder);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectControlBuilder != null ? retObjectControlBuilder.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectControlBuilder != null ? retObjectControlBuilder.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

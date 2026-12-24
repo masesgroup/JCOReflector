@@ -194,10 +194,9 @@ public class ListSourceHelper extends NetObject  {
         java.lang.Object retObjectGetList = null;
         try {
             retObjectGetList = classType.Invoke("GetList", dataSource == null ? null : dataSource.getJCOInstance());
-            JCObject objGetList = (JCObject)retObjectGetList;
-            return new IListImplementation(objGetList);
+            return new IListImplementation(retObjectGetList);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetList != null ? retObjectGetList.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetList != null ? retObjectGetList.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

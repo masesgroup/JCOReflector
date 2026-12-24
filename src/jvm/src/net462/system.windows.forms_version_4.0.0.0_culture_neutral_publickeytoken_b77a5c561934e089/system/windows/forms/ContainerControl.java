@@ -411,10 +411,9 @@ public class ContainerControl extends system.windows.forms.ScrollableControl  {
         java.lang.Object retObjectAutoScaleDimensions = null;
         try {
             retObjectAutoScaleDimensions = classInstance.Get("AutoScaleDimensions");
-            JCObject val = (JCObject)retObjectAutoScaleDimensions;
-            return new SizeF(val);
+            return new SizeF(retObjectAutoScaleDimensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoScaleDimensions != null ? retObjectAutoScaleDimensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoScaleDimensions != null ? retObjectAutoScaleDimensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -475,10 +474,9 @@ public class ContainerControl extends system.windows.forms.ScrollableControl  {
         java.lang.Object retObjectCurrentAutoScaleDimensions = null;
         try {
             retObjectCurrentAutoScaleDimensions = classInstance.Get("CurrentAutoScaleDimensions");
-            JCObject val = (JCObject)retObjectCurrentAutoScaleDimensions;
-            return new SizeF(val);
+            return new SizeF(retObjectCurrentAutoScaleDimensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentAutoScaleDimensions != null ? retObjectCurrentAutoScaleDimensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentAutoScaleDimensions != null ? retObjectCurrentAutoScaleDimensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -497,10 +495,9 @@ public class ContainerControl extends system.windows.forms.ScrollableControl  {
         java.lang.Object retObjectAutoScaleMode = null;
         try {
             retObjectAutoScaleMode = classInstance.Get("AutoScaleMode");
-            JCObject val = (JCObject)retObjectAutoScaleMode;
-            return new AutoScaleMode(val);
+            return new AutoScaleMode(retObjectAutoScaleMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoScaleMode != null ? retObjectAutoScaleMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoScaleMode != null ? retObjectAutoScaleMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -551,10 +548,9 @@ public class ContainerControl extends system.windows.forms.ScrollableControl  {
         java.lang.Object retObjectAutoValidate = null;
         try {
             retObjectAutoValidate = classInstance.Get("AutoValidate");
-            JCObject val = (JCObject)retObjectAutoValidate;
-            return new AutoValidate(val);
+            return new AutoValidate(retObjectAutoValidate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoValidate != null ? retObjectAutoValidate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoValidate != null ? retObjectAutoValidate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -605,10 +601,9 @@ public class ContainerControl extends system.windows.forms.ScrollableControl  {
         java.lang.Object retObjectActiveControl = null;
         try {
             retObjectActiveControl = classInstance.Get("ActiveControl");
-            JCObject val = (JCObject)retObjectActiveControl;
-            return new Control(val);
+            return new Control(retObjectActiveControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActiveControl != null ? retObjectActiveControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActiveControl != null ? retObjectActiveControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -660,10 +655,9 @@ public class ContainerControl extends system.windows.forms.ScrollableControl  {
         java.lang.Object retObjectParentForm = null;
         try {
             retObjectParentForm = classInstance.Get("ParentForm");
-            JCObject val = (JCObject)retObjectParentForm;
-            return new Form(val);
+            return new Form(retObjectParentForm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParentForm != null ? retObjectParentForm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParentForm != null ? retObjectParentForm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

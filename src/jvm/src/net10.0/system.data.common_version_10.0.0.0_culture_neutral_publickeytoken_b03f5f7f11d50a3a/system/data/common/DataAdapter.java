@@ -594,10 +594,9 @@ public class DataAdapter extends system.componentmodel.Component  {
         java.lang.Object retObjectTableMappings = null;
         try {
             retObjectTableMappings = classInstance.Get("TableMappings");
-            JCObject val = (JCObject)retObjectTableMappings;
-            return new DataTableMappingCollection(val);
+            return new DataTableMappingCollection(retObjectTableMappings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTableMappings != null ? retObjectTableMappings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTableMappings != null ? retObjectTableMappings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -616,10 +615,9 @@ public class DataAdapter extends system.componentmodel.Component  {
         java.lang.Object retObjectFillLoadOption = null;
         try {
             retObjectFillLoadOption = classInstance.Get("FillLoadOption");
-            JCObject val = (JCObject)retObjectFillLoadOption;
-            return new LoadOption(val);
+            return new LoadOption(retObjectFillLoadOption);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFillLoadOption != null ? retObjectFillLoadOption.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFillLoadOption != null ? retObjectFillLoadOption.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -663,10 +661,9 @@ public class DataAdapter extends system.componentmodel.Component  {
         java.lang.Object retObjectMissingMappingAction = null;
         try {
             retObjectMissingMappingAction = classInstance.Get("MissingMappingAction");
-            JCObject val = (JCObject)retObjectMissingMappingAction;
-            return new MissingMappingAction(val);
+            return new MissingMappingAction(retObjectMissingMappingAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMissingMappingAction != null ? retObjectMissingMappingAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMissingMappingAction != null ? retObjectMissingMappingAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -710,10 +707,9 @@ public class DataAdapter extends system.componentmodel.Component  {
         java.lang.Object retObjectMissingSchemaAction = null;
         try {
             retObjectMissingSchemaAction = classInstance.Get("MissingSchemaAction");
-            JCObject val = (JCObject)retObjectMissingSchemaAction;
-            return new MissingSchemaAction(val);
+            return new MissingSchemaAction(retObjectMissingSchemaAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMissingSchemaAction != null ? retObjectMissingSchemaAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMissingSchemaAction != null ? retObjectMissingSchemaAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

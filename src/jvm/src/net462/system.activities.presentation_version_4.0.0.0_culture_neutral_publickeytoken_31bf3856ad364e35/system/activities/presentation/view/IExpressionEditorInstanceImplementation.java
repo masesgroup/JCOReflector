@@ -957,10 +957,9 @@ public class IExpressionEditorInstanceImplementation extends NetObject implement
         java.lang.Object retObjectHostControl = null;
         try {
             retObjectHostControl = classInstance.Get("HostControl");
-            JCObject val = (JCObject)retObjectHostControl;
-            return new Control(val);
+            return new Control(retObjectHostControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHostControl != null ? retObjectHostControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHostControl != null ? retObjectHostControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -979,10 +978,9 @@ public class IExpressionEditorInstanceImplementation extends NetObject implement
         java.lang.Object retObjectHorizontalScrollBarVisibility = null;
         try {
             retObjectHorizontalScrollBarVisibility = classInstance.Get("HorizontalScrollBarVisibility");
-            JCObject val = (JCObject)retObjectHorizontalScrollBarVisibility;
-            return new ScrollBarVisibility(val);
+            return new ScrollBarVisibility(retObjectHorizontalScrollBarVisibility);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHorizontalScrollBarVisibility != null ? retObjectHorizontalScrollBarVisibility.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHorizontalScrollBarVisibility != null ? retObjectHorizontalScrollBarVisibility.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1018,10 +1016,9 @@ public class IExpressionEditorInstanceImplementation extends NetObject implement
         java.lang.Object retObjectVerticalScrollBarVisibility = null;
         try {
             retObjectVerticalScrollBarVisibility = classInstance.Get("VerticalScrollBarVisibility");
-            JCObject val = (JCObject)retObjectVerticalScrollBarVisibility;
-            return new ScrollBarVisibility(val);
+            return new ScrollBarVisibility(retObjectVerticalScrollBarVisibility);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerticalScrollBarVisibility != null ? retObjectVerticalScrollBarVisibility.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerticalScrollBarVisibility != null ? retObjectVerticalScrollBarVisibility.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

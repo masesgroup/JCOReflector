@@ -212,10 +212,9 @@ public class DynamicAttribute extends system.Attribute  {
         java.lang.Object retObjectTransformFlags = null;
         try {
             retObjectTransformFlags = classInstance.Get("TransformFlags");
-            JCObject val = (JCObject)retObjectTransformFlags;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectTransformFlags);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransformFlags != null ? retObjectTransformFlags.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransformFlags != null ? retObjectTransformFlags.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

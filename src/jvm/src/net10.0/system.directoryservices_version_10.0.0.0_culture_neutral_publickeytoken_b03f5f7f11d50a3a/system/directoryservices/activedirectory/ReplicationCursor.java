@@ -233,10 +233,9 @@ public class ReplicationCursor extends NetObject  {
         java.lang.Object retObjectLastSuccessfulSyncTime = null;
         try {
             retObjectLastSuccessfulSyncTime = classInstance.Get("LastSuccessfulSyncTime");
-            JCObject val = (JCObject)retObjectLastSuccessfulSyncTime;
-            return new DateTime(val);
+            return new DateTime(retObjectLastSuccessfulSyncTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLastSuccessfulSyncTime != null ? retObjectLastSuccessfulSyncTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLastSuccessfulSyncTime != null ? retObjectLastSuccessfulSyncTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -255,10 +254,9 @@ public class ReplicationCursor extends NetObject  {
         java.lang.Object retObjectSourceInvocationId = null;
         try {
             retObjectSourceInvocationId = classInstance.Get("SourceInvocationId");
-            JCObject val = (JCObject)retObjectSourceInvocationId;
-            return new Guid(val);
+            return new Guid(retObjectSourceInvocationId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSourceInvocationId != null ? retObjectSourceInvocationId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSourceInvocationId != null ? retObjectSourceInvocationId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

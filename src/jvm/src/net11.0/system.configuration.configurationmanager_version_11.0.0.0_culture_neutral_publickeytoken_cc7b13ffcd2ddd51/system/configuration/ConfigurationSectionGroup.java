@@ -325,10 +325,9 @@ public class ConfigurationSectionGroup extends NetObject  {
         java.lang.Object retObjectSections = null;
         try {
             retObjectSections = classInstance.Get("Sections");
-            JCObject val = (JCObject)retObjectSections;
-            return new ConfigurationSectionCollection(val);
+            return new ConfigurationSectionCollection(retObjectSections);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSections != null ? retObjectSections.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSections != null ? retObjectSections.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -360,10 +359,9 @@ public class ConfigurationSectionGroup extends NetObject  {
         java.lang.Object retObjectSectionGroups = null;
         try {
             retObjectSectionGroups = classInstance.Get("SectionGroups");
-            JCObject val = (JCObject)retObjectSectionGroups;
-            return new ConfigurationSectionGroupCollection(val);
+            return new ConfigurationSectionGroupCollection(retObjectSectionGroups);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSectionGroups != null ? retObjectSectionGroups.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSectionGroups != null ? retObjectSectionGroups.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

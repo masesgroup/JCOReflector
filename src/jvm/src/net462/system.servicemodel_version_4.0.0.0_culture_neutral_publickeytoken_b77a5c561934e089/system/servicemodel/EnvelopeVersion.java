@@ -204,10 +204,9 @@ public class EnvelopeVersion extends NetObject  {
         java.lang.Object retObjectNone = null;
         try {
             retObjectNone = classType.Get("None");
-            JCObject val = (JCObject)retObjectNone;
-            return new EnvelopeVersion(val);
+            return new EnvelopeVersion(retObjectNone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNone != null ? retObjectNone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNone != null ? retObjectNone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -226,10 +225,9 @@ public class EnvelopeVersion extends NetObject  {
         java.lang.Object retObjectSoap11 = null;
         try {
             retObjectSoap11 = classType.Get("Soap11");
-            JCObject val = (JCObject)retObjectSoap11;
-            return new EnvelopeVersion(val);
+            return new EnvelopeVersion(retObjectSoap11);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSoap11 != null ? retObjectSoap11.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSoap11 != null ? retObjectSoap11.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -248,10 +246,9 @@ public class EnvelopeVersion extends NetObject  {
         java.lang.Object retObjectSoap12 = null;
         try {
             retObjectSoap12 = classType.Get("Soap12");
-            JCObject val = (JCObject)retObjectSoap12;
-            return new EnvelopeVersion(val);
+            return new EnvelopeVersion(retObjectSoap12);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSoap12 != null ? retObjectSoap12.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSoap12 != null ? retObjectSoap12.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

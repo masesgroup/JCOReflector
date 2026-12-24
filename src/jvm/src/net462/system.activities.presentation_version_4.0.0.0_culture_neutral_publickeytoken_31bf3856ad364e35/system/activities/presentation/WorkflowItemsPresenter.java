@@ -235,10 +235,9 @@ public class WorkflowItemsPresenter extends system.windows.controls.ContentContr
         java.lang.Object retObjectSortSelectedItems = null;
         try {
             retObjectSortSelectedItems = classInstance.Invoke("SortSelectedItems", selectedItems == null ? null : selectedItems.getJCOInstance());
-            JCObject objSortSelectedItems = (JCObject)retObjectSortSelectedItems;
-            return new List_1(objSortSelectedItems);
+            return new List_1(retObjectSortSelectedItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSortSelectedItems != null ? retObjectSortSelectedItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSortSelectedItems != null ? retObjectSortSelectedItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -266,10 +265,9 @@ public class WorkflowItemsPresenter extends system.windows.controls.ContentContr
         java.lang.Object retObjectOnItemsCopied = null;
         try {
             retObjectOnItemsCopied = classInstance.Invoke("OnItemsCopied", itemsToCopy == null ? null : itemsToCopy.getJCOInstance());
-            JCObject objOnItemsCopied = (JCObject)retObjectOnItemsCopied;
-            return new NetObject(objOnItemsCopied);
+            return new NetObject(retObjectOnItemsCopied);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOnItemsCopied != null ? retObjectOnItemsCopied.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOnItemsCopied != null ? retObjectOnItemsCopied.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -297,10 +295,9 @@ public class WorkflowItemsPresenter extends system.windows.controls.ContentContr
         java.lang.Object retObjectOnItemsCut = null;
         try {
             retObjectOnItemsCut = classInstance.Invoke("OnItemsCut", itemsToCut == null ? null : itemsToCut.getJCOInstance());
-            JCObject objOnItemsCut = (JCObject)retObjectOnItemsCut;
-            return new NetObject(objOnItemsCut);
+            return new NetObject(retObjectOnItemsCut);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOnItemsCut != null ? retObjectOnItemsCut.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOnItemsCut != null ? retObjectOnItemsCut.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -492,10 +489,9 @@ public class WorkflowItemsPresenter extends system.windows.controls.ContentContr
         java.lang.Object retObjectItems = null;
         try {
             retObjectItems = classInstance.Get("Items");
-            JCObject val = (JCObject)retObjectItems;
-            return new ModelItemCollection(val);
+            return new ModelItemCollection(retObjectItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItems != null ? retObjectItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItems != null ? retObjectItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -547,10 +543,9 @@ public class WorkflowItemsPresenter extends system.windows.controls.ContentContr
         java.lang.Object retObjectDroppingTypeResolvingOptions = null;
         try {
             retObjectDroppingTypeResolvingOptions = classInstance.Get("DroppingTypeResolvingOptions");
-            JCObject val = (JCObject)retObjectDroppingTypeResolvingOptions;
-            return new TypeResolvingOptions(val);
+            return new TypeResolvingOptions(retObjectDroppingTypeResolvingOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDroppingTypeResolvingOptions != null ? retObjectDroppingTypeResolvingOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDroppingTypeResolvingOptions != null ? retObjectDroppingTypeResolvingOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -656,10 +651,9 @@ public class WorkflowItemsPresenter extends system.windows.controls.ContentContr
         java.lang.Object retObjectAllowedItemType = null;
         try {
             retObjectAllowedItemType = classInstance.Get("AllowedItemType");
-            JCObject val = (JCObject)retObjectAllowedItemType;
-            return new NetType(val);
+            return new NetType(retObjectAllowedItemType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAllowedItemType != null ? retObjectAllowedItemType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAllowedItemType != null ? retObjectAllowedItemType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -711,10 +705,9 @@ public class WorkflowItemsPresenter extends system.windows.controls.ContentContr
         java.lang.Object retObjectItemsPanel = null;
         try {
             retObjectItemsPanel = classInstance.Get("ItemsPanel");
-            JCObject val = (JCObject)retObjectItemsPanel;
-            return new ItemsPanelTemplate(val);
+            return new ItemsPanelTemplate(retObjectItemsPanel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItemsPanel != null ? retObjectItemsPanel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItemsPanel != null ? retObjectItemsPanel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -766,10 +759,9 @@ public class WorkflowItemsPresenter extends system.windows.controls.ContentContr
         java.lang.Object retObjectFooterTemplate = null;
         try {
             retObjectFooterTemplate = classInstance.Get("FooterTemplate");
-            JCObject val = (JCObject)retObjectFooterTemplate;
-            return new DataTemplate(val);
+            return new DataTemplate(retObjectFooterTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFooterTemplate != null ? retObjectFooterTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFooterTemplate != null ? retObjectFooterTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -821,10 +813,9 @@ public class WorkflowItemsPresenter extends system.windows.controls.ContentContr
         java.lang.Object retObjectHeaderTemplate = null;
         try {
             retObjectHeaderTemplate = classInstance.Get("HeaderTemplate");
-            JCObject val = (JCObject)retObjectHeaderTemplate;
-            return new DataTemplate(val);
+            return new DataTemplate(retObjectHeaderTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeaderTemplate != null ? retObjectHeaderTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeaderTemplate != null ? retObjectHeaderTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -876,10 +867,9 @@ public class WorkflowItemsPresenter extends system.windows.controls.ContentContr
         java.lang.Object retObjectSpacerTemplate = null;
         try {
             retObjectSpacerTemplate = classInstance.Get("SpacerTemplate");
-            JCObject val = (JCObject)retObjectSpacerTemplate;
-            return new DataTemplate(val);
+            return new DataTemplate(retObjectSpacerTemplate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSpacerTemplate != null ? retObjectSpacerTemplate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSpacerTemplate != null ? retObjectSpacerTemplate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

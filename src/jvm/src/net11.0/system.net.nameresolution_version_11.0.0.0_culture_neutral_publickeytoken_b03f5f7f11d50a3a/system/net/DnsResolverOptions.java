@@ -188,10 +188,9 @@ public class DnsResolverOptions extends NetObject  {
         java.lang.Object retObjectServers = null;
         try {
             retObjectServers = classInstance.Get("Servers");
-            JCObject val = (JCObject)retObjectServers;
-            return new IList_1Implementation(val);
+            return new IList_1Implementation(retObjectServers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServers != null ? retObjectServers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServers != null ? retObjectServers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

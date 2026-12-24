@@ -276,10 +276,9 @@ public class DataGridDesigner extends system.web.ui.design.webcontrols.BaseDataL
         java.lang.Object retObjectGetTemplatePropertyParentType = null;
         try {
             retObjectGetTemplatePropertyParentType = classInstance.Invoke("GetTemplatePropertyParentType", templateName);
-            JCObject objGetTemplatePropertyParentType = (JCObject)retObjectGetTemplatePropertyParentType;
-            return new NetType(objGetTemplatePropertyParentType);
+            return new NetType(retObjectGetTemplatePropertyParentType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetTemplatePropertyParentType != null ? retObjectGetTemplatePropertyParentType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetTemplatePropertyParentType != null ? retObjectGetTemplatePropertyParentType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

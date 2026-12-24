@@ -225,10 +225,9 @@ public class ICollectionViewLiveShapingImplementation extends NetObject implemen
         java.lang.Object retObjectLiveFilteringProperties = null;
         try {
             retObjectLiveFilteringProperties = classInstance.Get("LiveFilteringProperties");
-            JCObject val = (JCObject)retObjectLiveFilteringProperties;
-            return new ObservableCollection_1(val);
+            return new ObservableCollection_1(retObjectLiveFilteringProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLiveFilteringProperties != null ? retObjectLiveFilteringProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLiveFilteringProperties != null ? retObjectLiveFilteringProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -247,10 +246,9 @@ public class ICollectionViewLiveShapingImplementation extends NetObject implemen
         java.lang.Object retObjectLiveGroupingProperties = null;
         try {
             retObjectLiveGroupingProperties = classInstance.Get("LiveGroupingProperties");
-            JCObject val = (JCObject)retObjectLiveGroupingProperties;
-            return new ObservableCollection_1(val);
+            return new ObservableCollection_1(retObjectLiveGroupingProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLiveGroupingProperties != null ? retObjectLiveGroupingProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLiveGroupingProperties != null ? retObjectLiveGroupingProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -269,10 +267,9 @@ public class ICollectionViewLiveShapingImplementation extends NetObject implemen
         java.lang.Object retObjectLiveSortingProperties = null;
         try {
             retObjectLiveSortingProperties = classInstance.Get("LiveSortingProperties");
-            JCObject val = (JCObject)retObjectLiveSortingProperties;
-            return new ObservableCollection_1(val);
+            return new ObservableCollection_1(retObjectLiveSortingProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLiveSortingProperties != null ? retObjectLiveSortingProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLiveSortingProperties != null ? retObjectLiveSortingProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -291,10 +288,9 @@ public class ICollectionViewLiveShapingImplementation extends NetObject implemen
         java.lang.Object retObjectIsLiveFiltering = null;
         try {
             retObjectIsLiveFiltering = classInstance.Get("IsLiveFiltering");
-            JCObject val = (JCObject)retObjectIsLiveFiltering;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectIsLiveFiltering);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIsLiveFiltering != null ? retObjectIsLiveFiltering.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsLiveFiltering != null ? retObjectIsLiveFiltering.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -330,10 +326,9 @@ public class ICollectionViewLiveShapingImplementation extends NetObject implemen
         java.lang.Object retObjectIsLiveGrouping = null;
         try {
             retObjectIsLiveGrouping = classInstance.Get("IsLiveGrouping");
-            JCObject val = (JCObject)retObjectIsLiveGrouping;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectIsLiveGrouping);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIsLiveGrouping != null ? retObjectIsLiveGrouping.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsLiveGrouping != null ? retObjectIsLiveGrouping.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -369,10 +364,9 @@ public class ICollectionViewLiveShapingImplementation extends NetObject implemen
         java.lang.Object retObjectIsLiveSorting = null;
         try {
             retObjectIsLiveSorting = classInstance.Get("IsLiveSorting");
-            JCObject val = (JCObject)retObjectIsLiveSorting;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectIsLiveSorting);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIsLiveSorting != null ? retObjectIsLiveSorting.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsLiveSorting != null ? retObjectIsLiveSorting.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

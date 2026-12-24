@@ -308,10 +308,9 @@ public class ToolboxItemAttribute extends system.Attribute  {
         java.lang.Object retObjectToolboxItemType = null;
         try {
             retObjectToolboxItemType = classInstance.Get("ToolboxItemType");
-            JCObject val = (JCObject)retObjectToolboxItemType;
-            return new NetType(val);
+            return new NetType(retObjectToolboxItemType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToolboxItemType != null ? retObjectToolboxItemType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToolboxItemType != null ? retObjectToolboxItemType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

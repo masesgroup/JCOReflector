@@ -172,10 +172,9 @@ public class DelegatingHandler extends system.net.http.HttpMessageHandler  {
         java.lang.Object retObjectInnerHandler = null;
         try {
             retObjectInnerHandler = classInstance.Get("InnerHandler");
-            JCObject val = (JCObject)retObjectInnerHandler;
-            return new HttpMessageHandler(val);
+            return new HttpMessageHandler(retObjectInnerHandler);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInnerHandler != null ? retObjectInnerHandler.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInnerHandler != null ? retObjectInnerHandler.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

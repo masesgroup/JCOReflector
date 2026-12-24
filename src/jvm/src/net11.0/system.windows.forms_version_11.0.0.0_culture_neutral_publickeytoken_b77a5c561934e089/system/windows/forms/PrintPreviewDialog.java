@@ -990,10 +990,9 @@ public class PrintPreviewDialog extends system.windows.forms.Form  {
         java.lang.Object retObjectTransparencyKey = null;
         try {
             retObjectTransparencyKey = classInstance.Get("TransparencyKey");
-            JCObject val = (JCObject)retObjectTransparencyKey;
-            return new Color(val);
+            return new Color(retObjectTransparencyKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransparencyKey != null ? retObjectTransparencyKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransparencyKey != null ? retObjectTransparencyKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1056,10 +1055,9 @@ public class PrintPreviewDialog extends system.windows.forms.Form  {
         java.lang.Object retObjectIcon = null;
         try {
             retObjectIcon = classInstance.Get("Icon");
-            JCObject val = (JCObject)retObjectIcon;
-            return new Icon(val);
+            return new Icon(retObjectIcon);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIcon != null ? retObjectIcon.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIcon != null ? retObjectIcon.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1111,10 +1109,9 @@ public class PrintPreviewDialog extends system.windows.forms.Form  {
         java.lang.Object retObjectLocation = null;
         try {
             retObjectLocation = classInstance.Get("Location");
-            JCObject val = (JCObject)retObjectLocation;
-            return new Point(val);
+            return new Point(retObjectLocation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocation != null ? retObjectLocation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocation != null ? retObjectLocation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1157,10 +1154,9 @@ public class PrintPreviewDialog extends system.windows.forms.Form  {
         java.lang.Object retObjectDocument = null;
         try {
             retObjectDocument = classInstance.Get("Document");
-            JCObject val = (JCObject)retObjectDocument;
-            return new PrintDocument(val);
+            return new PrintDocument(retObjectDocument);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDocument != null ? retObjectDocument.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDocument != null ? retObjectDocument.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1202,10 +1198,9 @@ public class PrintPreviewDialog extends system.windows.forms.Form  {
         java.lang.Object retObjectAutoScrollMargin = null;
         try {
             retObjectAutoScrollMargin = classInstance.Get("AutoScrollMargin");
-            JCObject val = (JCObject)retObjectAutoScrollMargin;
-            return new Size(val);
+            return new Size(retObjectAutoScrollMargin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoScrollMargin != null ? retObjectAutoScrollMargin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoScrollMargin != null ? retObjectAutoScrollMargin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1250,10 +1245,9 @@ public class PrintPreviewDialog extends system.windows.forms.Form  {
         java.lang.Object retObjectAutoScrollMinSize = null;
         try {
             retObjectAutoScrollMinSize = classInstance.Get("AutoScrollMinSize");
-            JCObject val = (JCObject)retObjectAutoScrollMinSize;
-            return new Size(val);
+            return new Size(retObjectAutoScrollMinSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoScrollMinSize != null ? retObjectAutoScrollMinSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoScrollMinSize != null ? retObjectAutoScrollMinSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1304,10 +1298,9 @@ public class PrintPreviewDialog extends system.windows.forms.Form  {
         java.lang.Object retObjectMaximumSize = null;
         try {
             retObjectMaximumSize = classInstance.Get("MaximumSize");
-            JCObject val = (JCObject)retObjectMaximumSize;
-            return new Size(val);
+            return new Size(retObjectMaximumSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaximumSize != null ? retObjectMaximumSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaximumSize != null ? retObjectMaximumSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1360,10 +1353,9 @@ public class PrintPreviewDialog extends system.windows.forms.Form  {
         java.lang.Object retObjectMinimumSize = null;
         try {
             retObjectMinimumSize = classInstance.Get("MinimumSize");
-            JCObject val = (JCObject)retObjectMinimumSize;
-            return new Size(val);
+            return new Size(retObjectMinimumSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinimumSize != null ? retObjectMinimumSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinimumSize != null ? retObjectMinimumSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1413,10 +1405,9 @@ public class PrintPreviewDialog extends system.windows.forms.Form  {
         java.lang.Object retObjectSize = null;
         try {
             retObjectSize = classInstance.Get("Size");
-            JCObject val = (JCObject)retObjectSize;
-            return new Size(val);
+            return new Size(retObjectSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSize != null ? retObjectSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSize != null ? retObjectSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1467,10 +1458,9 @@ public class PrintPreviewDialog extends system.windows.forms.Form  {
         java.lang.Object retObjectTag = null;
         try {
             retObjectTag = classInstance.Get("Tag");
-            JCObject val = (JCObject)retObjectTag;
-            return new NetObject(val);
+            return new NetObject(retObjectTag);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTag != null ? retObjectTag.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTag != null ? retObjectTag.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1630,10 +1620,9 @@ public class PrintPreviewDialog extends system.windows.forms.Form  {
         java.lang.Object retObjectAccessibleRole = null;
         try {
             retObjectAccessibleRole = classInstance.Get("AccessibleRole");
-            JCObject val = (JCObject)retObjectAccessibleRole;
-            return new AccessibleRole(val);
+            return new AccessibleRole(retObjectAccessibleRole);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAccessibleRole != null ? retObjectAccessibleRole.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAccessibleRole != null ? retObjectAccessibleRole.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1693,10 +1682,9 @@ public class PrintPreviewDialog extends system.windows.forms.Form  {
         java.lang.Object retObjectDataBindings = null;
         try {
             retObjectDataBindings = classInstance.Get("DataBindings");
-            JCObject val = (JCObject)retObjectDataBindings;
-            return new ControlBindingsCollection(val);
+            return new ControlBindingsCollection(retObjectDataBindings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataBindings != null ? retObjectDataBindings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataBindings != null ? retObjectDataBindings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1715,10 +1703,9 @@ public class PrintPreviewDialog extends system.windows.forms.Form  {
         java.lang.Object retObjectFormBorderStyle = null;
         try {
             retObjectFormBorderStyle = classInstance.Get("FormBorderStyle");
-            JCObject val = (JCObject)retObjectFormBorderStyle;
-            return new FormBorderStyle(val);
+            return new FormBorderStyle(retObjectFormBorderStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFormBorderStyle != null ? retObjectFormBorderStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFormBorderStyle != null ? retObjectFormBorderStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1772,10 +1759,9 @@ public class PrintPreviewDialog extends system.windows.forms.Form  {
         java.lang.Object retObjectStartPosition = null;
         try {
             retObjectStartPosition = classInstance.Get("StartPosition");
-            JCObject val = (JCObject)retObjectStartPosition;
-            return new FormStartPosition(val);
+            return new FormStartPosition(retObjectStartPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartPosition != null ? retObjectStartPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartPosition != null ? retObjectStartPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1817,10 +1803,9 @@ public class PrintPreviewDialog extends system.windows.forms.Form  {
         java.lang.Object retObjectWindowState = null;
         try {
             retObjectWindowState = classInstance.Get("WindowState");
-            JCObject val = (JCObject)retObjectWindowState;
-            return new FormWindowState(val);
+            return new FormWindowState(retObjectWindowState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWindowState != null ? retObjectWindowState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWindowState != null ? retObjectWindowState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1870,10 +1855,9 @@ public class PrintPreviewDialog extends system.windows.forms.Form  {
         java.lang.Object retObjectAcceptButton = null;
         try {
             retObjectAcceptButton = classInstance.Get("AcceptButton");
-            JCObject val = (JCObject)retObjectAcceptButton;
-            return new IButtonControlImplementation(val);
+            return new IButtonControlImplementation(retObjectAcceptButton);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcceptButton != null ? retObjectAcceptButton.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAcceptButton != null ? retObjectAcceptButton.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1925,10 +1909,9 @@ public class PrintPreviewDialog extends system.windows.forms.Form  {
         java.lang.Object retObjectCancelButton = null;
         try {
             retObjectCancelButton = classInstance.Get("CancelButton");
-            JCObject val = (JCObject)retObjectCancelButton;
-            return new IButtonControlImplementation(val);
+            return new IButtonControlImplementation(retObjectCancelButton);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCancelButton != null ? retObjectCancelButton.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCancelButton != null ? retObjectCancelButton.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1980,10 +1963,9 @@ public class PrintPreviewDialog extends system.windows.forms.Form  {
         java.lang.Object retObjectImeMode = null;
         try {
             retObjectImeMode = classInstance.Get("ImeMode");
-            JCObject val = (JCObject)retObjectImeMode;
-            return new ImeMode(val);
+            return new ImeMode(retObjectImeMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImeMode != null ? retObjectImeMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImeMode != null ? retObjectImeMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2038,10 +2020,9 @@ public class PrintPreviewDialog extends system.windows.forms.Form  {
         java.lang.Object retObjectMargin = null;
         try {
             retObjectMargin = classInstance.Get("Margin");
-            JCObject val = (JCObject)retObjectMargin;
-            return new Padding(val);
+            return new Padding(retObjectMargin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMargin != null ? retObjectMargin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMargin != null ? retObjectMargin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2090,10 +2071,9 @@ public class PrintPreviewDialog extends system.windows.forms.Form  {
         java.lang.Object retObjectPadding = null;
         try {
             retObjectPadding = classInstance.Get("Padding");
-            JCObject val = (JCObject)retObjectPadding;
-            return new Padding(val);
+            return new Padding(retObjectPadding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2137,10 +2117,9 @@ public class PrintPreviewDialog extends system.windows.forms.Form  {
         java.lang.Object retObjectPrintPreviewControl = null;
         try {
             retObjectPrintPreviewControl = classInstance.Get("PrintPreviewControl");
-            JCObject val = (JCObject)retObjectPrintPreviewControl;
-            return new PrintPreviewControl(val);
+            return new PrintPreviewControl(retObjectPrintPreviewControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrintPreviewControl != null ? retObjectPrintPreviewControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrintPreviewControl != null ? retObjectPrintPreviewControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2159,10 +2138,9 @@ public class PrintPreviewDialog extends system.windows.forms.Form  {
         java.lang.Object retObjectSizeGripStyle = null;
         try {
             retObjectSizeGripStyle = classInstance.Get("SizeGripStyle");
-            JCObject val = (JCObject)retObjectSizeGripStyle;
-            return new SizeGripStyle(val);
+            return new SizeGripStyle(retObjectSizeGripStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSizeGripStyle != null ? retObjectSizeGripStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSizeGripStyle != null ? retObjectSizeGripStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

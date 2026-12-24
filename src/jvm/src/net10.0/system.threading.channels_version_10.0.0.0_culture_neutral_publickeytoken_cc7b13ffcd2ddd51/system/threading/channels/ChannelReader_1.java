@@ -217,10 +217,9 @@ public class ChannelReader_1<T extends IJCOBridgeReflected> extends NetObject  {
         java.lang.Object retObjectReadAllAsync = null;
         try {
             retObjectReadAllAsync = classInstance.Invoke("ReadAllAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objReadAllAsync = (JCObject)retObjectReadAllAsync;
-            return new IAsyncEnumerable_1Implementation(objReadAllAsync);
+            return new IAsyncEnumerable_1Implementation(retObjectReadAllAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadAllAsync != null ? retObjectReadAllAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadAllAsync != null ? retObjectReadAllAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -240,10 +239,9 @@ public class ChannelReader_1<T extends IJCOBridgeReflected> extends NetObject  {
         java.lang.Object retObjectWaitToReadAsync = null;
         try {
             retObjectWaitToReadAsync = classInstance.Invoke("WaitToReadAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objWaitToReadAsync = (JCObject)retObjectWaitToReadAsync;
-            return new ValueTask_1(objWaitToReadAsync);
+            return new ValueTask_1(retObjectWaitToReadAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWaitToReadAsync != null ? retObjectWaitToReadAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWaitToReadAsync != null ? retObjectWaitToReadAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -274,10 +272,9 @@ public class ChannelReader_1<T extends IJCOBridgeReflected> extends NetObject  {
         java.lang.Object retObjectReadAsync = null;
         try {
             retObjectReadAsync = classInstance.Invoke("ReadAsync", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objReadAsync = (JCObject)retObjectReadAsync;
-            return new ValueTask_1(objReadAsync);
+            return new ValueTask_1(retObjectReadAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReadAsync != null ? retObjectReadAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReadAsync != null ? retObjectReadAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -398,10 +395,9 @@ public class ChannelReader_1<T extends IJCOBridgeReflected> extends NetObject  {
         java.lang.Object retObjectCompletion = null;
         try {
             retObjectCompletion = classInstance.Get("Completion");
-            JCObject val = (JCObject)retObjectCompletion;
-            return new Task(val);
+            return new Task(retObjectCompletion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompletion != null ? retObjectCompletion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompletion != null ? retObjectCompletion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

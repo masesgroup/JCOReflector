@@ -257,10 +257,9 @@ public class PageContent extends system.windows.FrameworkElement  {
         java.lang.Object retObjectGetPageRoot = null;
         try {
             retObjectGetPageRoot = classInstance.Invoke("GetPageRoot", forceReload);
-            JCObject objGetPageRoot = (JCObject)retObjectGetPageRoot;
-            return new FixedPage(objGetPageRoot);
+            return new FixedPage(retObjectGetPageRoot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPageRoot != null ? retObjectGetPageRoot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPageRoot != null ? retObjectGetPageRoot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -378,10 +377,9 @@ public class PageContent extends system.windows.FrameworkElement  {
         java.lang.Object retObjectSource = null;
         try {
             retObjectSource = classInstance.Get("Source");
-            JCObject val = (JCObject)retObjectSource;
-            return new Uri(val);
+            return new Uri(retObjectSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSource != null ? retObjectSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSource != null ? retObjectSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -426,10 +424,9 @@ public class PageContent extends system.windows.FrameworkElement  {
         java.lang.Object retObjectChild = null;
         try {
             retObjectChild = classInstance.Get("Child");
-            JCObject val = (JCObject)retObjectChild;
-            return new FixedPage(val);
+            return new FixedPage(retObjectChild);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChild != null ? retObjectChild.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChild != null ? retObjectChild.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -474,10 +471,9 @@ public class PageContent extends system.windows.FrameworkElement  {
         java.lang.Object retObjectLinkTargets = null;
         try {
             retObjectLinkTargets = classInstance.Get("LinkTargets");
-            JCObject val = (JCObject)retObjectLinkTargets;
-            return new LinkTargetCollection(val);
+            return new LinkTargetCollection(retObjectLinkTargets);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLinkTargets != null ? retObjectLinkTargets.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLinkTargets != null ? retObjectLinkTargets.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

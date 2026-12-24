@@ -262,10 +262,9 @@ public class X509CertificateStoreTokenResolver extends system.identitymodel.sele
         java.lang.Object retObjectStoreLocation = null;
         try {
             retObjectStoreLocation = classInstance.Get("StoreLocation");
-            JCObject val = (JCObject)retObjectStoreLocation;
-            return new StoreLocation(val);
+            return new StoreLocation(retObjectStoreLocation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStoreLocation != null ? retObjectStoreLocation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStoreLocation != null ? retObjectStoreLocation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

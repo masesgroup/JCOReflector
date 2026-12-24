@@ -458,10 +458,9 @@ public class Stroke extends NetObject  {
         java.lang.Object retObjectGetPropertyData = null;
         try {
             retObjectGetPropertyData = classInstance.Invoke("GetPropertyData", propertyDataId == null ? null : propertyDataId.getJCOInstance());
-            JCObject objGetPropertyData = (JCObject)retObjectGetPropertyData;
-            return new NetObject(objGetPropertyData);
+            return new NetObject(retObjectGetPropertyData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPropertyData != null ? retObjectGetPropertyData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPropertyData != null ? retObjectGetPropertyData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -490,10 +489,9 @@ public class Stroke extends NetObject  {
         java.lang.Object retObjectClone = null;
         try {
             retObjectClone = classInstance.Invoke("Clone");
-            JCObject objClone = (JCObject)retObjectClone;
-            return new Stroke(objClone);
+            return new Stroke(retObjectClone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClone != null ? retObjectClone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -527,10 +525,9 @@ public class Stroke extends NetObject  {
         java.lang.Object retObjectGetClipResult = null;
         try {
             retObjectGetClipResult = classInstance.Invoke("GetClipResult", lassoPoints == null ? null : lassoPoints.getJCOInstance());
-            JCObject objGetClipResult = (JCObject)retObjectGetClipResult;
-            return new StrokeCollection(objGetClipResult);
+            return new StrokeCollection(retObjectGetClipResult);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetClipResult != null ? retObjectGetClipResult.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetClipResult != null ? retObjectGetClipResult.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -561,10 +558,9 @@ public class Stroke extends NetObject  {
         java.lang.Object retObjectGetClipResult = null;
         try {
             retObjectGetClipResult = classInstance.Invoke("GetClipResult", bounds == null ? null : bounds.getJCOInstance());
-            JCObject objGetClipResult = (JCObject)retObjectGetClipResult;
-            return new StrokeCollection(objGetClipResult);
+            return new StrokeCollection(retObjectGetClipResult);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetClipResult != null ? retObjectGetClipResult.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetClipResult != null ? retObjectGetClipResult.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -598,10 +594,9 @@ public class Stroke extends NetObject  {
         java.lang.Object retObjectGetEraseResult = null;
         try {
             retObjectGetEraseResult = classInstance.Invoke("GetEraseResult", lassoPoints == null ? null : lassoPoints.getJCOInstance());
-            JCObject objGetEraseResult = (JCObject)retObjectGetEraseResult;
-            return new StrokeCollection(objGetEraseResult);
+            return new StrokeCollection(retObjectGetEraseResult);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEraseResult != null ? retObjectGetEraseResult.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEraseResult != null ? retObjectGetEraseResult.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -630,10 +625,9 @@ public class Stroke extends NetObject  {
         java.lang.Object retObjectGetEraseResult = null;
         try {
             retObjectGetEraseResult = classInstance.Invoke("GetEraseResult", eraserPath == null ? null : eraserPath.getJCOInstance(), eraserShape == null ? null : eraserShape.getJCOInstance());
-            JCObject objGetEraseResult = (JCObject)retObjectGetEraseResult;
-            return new StrokeCollection(objGetEraseResult);
+            return new StrokeCollection(retObjectGetEraseResult);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEraseResult != null ? retObjectGetEraseResult.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEraseResult != null ? retObjectGetEraseResult.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -664,10 +658,9 @@ public class Stroke extends NetObject  {
         java.lang.Object retObjectGetEraseResult = null;
         try {
             retObjectGetEraseResult = classInstance.Invoke("GetEraseResult", bounds == null ? null : bounds.getJCOInstance());
-            JCObject objGetEraseResult = (JCObject)retObjectGetEraseResult;
-            return new StrokeCollection(objGetEraseResult);
+            return new StrokeCollection(retObjectGetEraseResult);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEraseResult != null ? retObjectGetEraseResult.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEraseResult != null ? retObjectGetEraseResult.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -695,10 +688,9 @@ public class Stroke extends NetObject  {
         java.lang.Object retObjectGetBezierStylusPoints = null;
         try {
             retObjectGetBezierStylusPoints = classInstance.Invoke("GetBezierStylusPoints");
-            JCObject objGetBezierStylusPoints = (JCObject)retObjectGetBezierStylusPoints;
-            return new StylusPointCollection(objGetBezierStylusPoints);
+            return new StylusPointCollection(retObjectGetBezierStylusPoints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBezierStylusPoints != null ? retObjectGetBezierStylusPoints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBezierStylusPoints != null ? retObjectGetBezierStylusPoints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -725,10 +717,9 @@ public class Stroke extends NetObject  {
         java.lang.Object retObjectGetGeometry = null;
         try {
             retObjectGetGeometry = classInstance.Invoke("GetGeometry");
-            JCObject objGetGeometry = (JCObject)retObjectGetGeometry;
-            return new Geometry(objGetGeometry);
+            return new Geometry(retObjectGetGeometry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetGeometry != null ? retObjectGetGeometry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetGeometry != null ? retObjectGetGeometry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -757,10 +748,9 @@ public class Stroke extends NetObject  {
         java.lang.Object retObjectGetGeometry = null;
         try {
             retObjectGetGeometry = classInstance.Invoke("GetGeometry", drawingAttributes == null ? null : drawingAttributes.getJCOInstance());
-            JCObject objGetGeometry = (JCObject)retObjectGetGeometry;
-            return new Geometry(objGetGeometry);
+            return new Geometry(retObjectGetGeometry);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetGeometry != null ? retObjectGetGeometry.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetGeometry != null ? retObjectGetGeometry.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -788,10 +778,9 @@ public class Stroke extends NetObject  {
         java.lang.Object retObjectGetBounds = null;
         try {
             retObjectGetBounds = classInstance.Invoke("GetBounds");
-            JCObject objGetBounds = (JCObject)retObjectGetBounds;
-            return new Rect(objGetBounds);
+            return new Rect(retObjectGetBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBounds != null ? retObjectGetBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBounds != null ? retObjectGetBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -951,10 +940,9 @@ public class Stroke extends NetObject  {
         java.lang.Object retObjectDrawingAttributes = null;
         try {
             retObjectDrawingAttributes = classInstance.Get("DrawingAttributes");
-            JCObject val = (JCObject)retObjectDrawingAttributes;
-            return new DrawingAttributes(val);
+            return new DrawingAttributes(retObjectDrawingAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDrawingAttributes != null ? retObjectDrawingAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDrawingAttributes != null ? retObjectDrawingAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -999,10 +987,9 @@ public class Stroke extends NetObject  {
         java.lang.Object retObjectStylusPoints = null;
         try {
             retObjectStylusPoints = classInstance.Get("StylusPoints");
-            JCObject val = (JCObject)retObjectStylusPoints;
-            return new StylusPointCollection(val);
+            return new StylusPointCollection(retObjectStylusPoints);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStylusPoints != null ? retObjectStylusPoints.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStylusPoints != null ? retObjectStylusPoints.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

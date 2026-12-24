@@ -188,10 +188,9 @@ public class TrackingProfile extends NetObject  {
         java.lang.Object retObjectImplementationVisibility = null;
         try {
             retObjectImplementationVisibility = classInstance.Get("ImplementationVisibility");
-            JCObject val = (JCObject)retObjectImplementationVisibility;
-            return new ImplementationVisibility(val);
+            return new ImplementationVisibility(retObjectImplementationVisibility);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImplementationVisibility != null ? retObjectImplementationVisibility.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImplementationVisibility != null ? retObjectImplementationVisibility.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -227,10 +226,9 @@ public class TrackingProfile extends NetObject  {
         java.lang.Object retObjectQueries = null;
         try {
             retObjectQueries = classInstance.Get("Queries");
-            JCObject val = (JCObject)retObjectQueries;
-            return new Collection_1(val);
+            return new Collection_1(retObjectQueries);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectQueries != null ? retObjectQueries.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectQueries != null ? retObjectQueries.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

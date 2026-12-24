@@ -236,10 +236,9 @@ public class ServiceDescriptionImporter extends NetObject  {
         java.lang.Object retObjectGenerateWebReferences = null;
         try {
             retObjectGenerateWebReferences = classType.Invoke("GenerateWebReferences", webReferences == null ? null : webReferences.getJCOInstance(), codeProvider == null ? null : codeProvider.getJCOInstance(), codeCompileUnit == null ? null : codeCompileUnit.getJCOInstance(), options == null ? null : options.getJCOInstance());
-            JCObject objGenerateWebReferences = (JCObject)retObjectGenerateWebReferences;
-            return new StringCollection(objGenerateWebReferences);
+            return new StringCollection(retObjectGenerateWebReferences);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGenerateWebReferences != null ? retObjectGenerateWebReferences.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGenerateWebReferences != null ? retObjectGenerateWebReferences.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -275,10 +274,9 @@ public class ServiceDescriptionImporter extends NetObject  {
         java.lang.Object retObjectImport = null;
         try {
             retObjectImport = classInstance.Invoke("Import", codeNamespace == null ? null : codeNamespace.getJCOInstance(), codeCompileUnit == null ? null : codeCompileUnit.getJCOInstance());
-            JCObject objImport = (JCObject)retObjectImport;
-            return new ServiceDescriptionImportWarnings(objImport);
+            return new ServiceDescriptionImportWarnings(retObjectImport);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImport != null ? retObjectImport.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImport != null ? retObjectImport.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -321,10 +319,9 @@ public class ServiceDescriptionImporter extends NetObject  {
         java.lang.Object retObjectCodeGenerator = null;
         try {
             retObjectCodeGenerator = classInstance.Get("CodeGenerator");
-            JCObject val = (JCObject)retObjectCodeGenerator;
-            return new CodeDomProvider(val);
+            return new CodeDomProvider(retObjectCodeGenerator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCodeGenerator != null ? retObjectCodeGenerator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCodeGenerator != null ? retObjectCodeGenerator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -398,10 +395,9 @@ public class ServiceDescriptionImporter extends NetObject  {
         java.lang.Object retObjectServiceDescriptions = null;
         try {
             retObjectServiceDescriptions = classInstance.Get("ServiceDescriptions");
-            JCObject val = (JCObject)retObjectServiceDescriptions;
-            return new ServiceDescriptionCollection(val);
+            return new ServiceDescriptionCollection(retObjectServiceDescriptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServiceDescriptions != null ? retObjectServiceDescriptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServiceDescriptions != null ? retObjectServiceDescriptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -420,10 +416,9 @@ public class ServiceDescriptionImporter extends NetObject  {
         java.lang.Object retObjectStyle = null;
         try {
             retObjectStyle = classInstance.Get("Style");
-            JCObject val = (JCObject)retObjectStyle;
-            return new ServiceDescriptionImportStyle(val);
+            return new ServiceDescriptionImportStyle(retObjectStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStyle != null ? retObjectStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStyle != null ? retObjectStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -459,10 +454,9 @@ public class ServiceDescriptionImporter extends NetObject  {
         java.lang.Object retObjectCodeGenerationOptions = null;
         try {
             retObjectCodeGenerationOptions = classInstance.Get("CodeGenerationOptions");
-            JCObject val = (JCObject)retObjectCodeGenerationOptions;
-            return new CodeGenerationOptions(val);
+            return new CodeGenerationOptions(retObjectCodeGenerationOptions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCodeGenerationOptions != null ? retObjectCodeGenerationOptions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCodeGenerationOptions != null ? retObjectCodeGenerationOptions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -498,10 +492,9 @@ public class ServiceDescriptionImporter extends NetObject  {
         java.lang.Object retObjectSchemas = null;
         try {
             retObjectSchemas = classInstance.Get("Schemas");
-            JCObject val = (JCObject)retObjectSchemas;
-            return new XmlSchemas(val);
+            return new XmlSchemas(retObjectSchemas);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSchemas != null ? retObjectSchemas.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSchemas != null ? retObjectSchemas.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

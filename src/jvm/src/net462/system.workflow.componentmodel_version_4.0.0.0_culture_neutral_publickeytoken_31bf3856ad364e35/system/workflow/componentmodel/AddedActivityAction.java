@@ -279,10 +279,9 @@ public class AddedActivityAction extends system.workflow.componentmodel.Activity
         java.lang.Object retObjectAddedActivity = null;
         try {
             retObjectAddedActivity = classInstance.Get("AddedActivity");
-            JCObject val = (JCObject)retObjectAddedActivity;
-            return new Activity(val);
+            return new Activity(retObjectAddedActivity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddedActivity != null ? retObjectAddedActivity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddedActivity != null ? retObjectAddedActivity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -228,10 +228,9 @@ public class PackageRelationshipSelector extends NetObject  {
         java.lang.Object retObjectSelect = null;
         try {
             retObjectSelect = classInstance.Invoke("Select", _package == null ? null : _package.getJCOInstance());
-            JCObject objSelect = (JCObject)retObjectSelect;
-            return new List_1(objSelect);
+            return new List_1(retObjectSelect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelect != null ? retObjectSelect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelect != null ? retObjectSelect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -254,10 +253,9 @@ public class PackageRelationshipSelector extends NetObject  {
         java.lang.Object retObjectSelectorType = null;
         try {
             retObjectSelectorType = classInstance.Get("SelectorType");
-            JCObject val = (JCObject)retObjectSelectorType;
-            return new PackageRelationshipSelectorType(val);
+            return new PackageRelationshipSelectorType(retObjectSelectorType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectorType != null ? retObjectSelectorType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectorType != null ? retObjectSelectorType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -297,10 +295,9 @@ public class PackageRelationshipSelector extends NetObject  {
         java.lang.Object retObjectSourceUri = null;
         try {
             retObjectSourceUri = classInstance.Get("SourceUri");
-            JCObject val = (JCObject)retObjectSourceUri;
-            return new Uri(val);
+            return new Uri(retObjectSourceUri);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSourceUri != null ? retObjectSourceUri.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSourceUri != null ? retObjectSourceUri.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

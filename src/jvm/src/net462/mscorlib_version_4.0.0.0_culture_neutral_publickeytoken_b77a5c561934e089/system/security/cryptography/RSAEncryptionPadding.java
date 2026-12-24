@@ -196,10 +196,9 @@ public class RSAEncryptionPadding extends NetObject  {
         java.lang.Object retObjectCreateOaep = null;
         try {
             retObjectCreateOaep = classType.Invoke("CreateOaep", hashAlgorithm == null ? null : hashAlgorithm.getJCOInstance());
-            JCObject objCreateOaep = (JCObject)retObjectCreateOaep;
-            return new RSAEncryptionPadding(objCreateOaep);
+            return new RSAEncryptionPadding(retObjectCreateOaep);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateOaep != null ? retObjectCreateOaep.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateOaep != null ? retObjectCreateOaep.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -222,10 +221,9 @@ public class RSAEncryptionPadding extends NetObject  {
         java.lang.Object retObjectOaepHashAlgorithm = null;
         try {
             retObjectOaepHashAlgorithm = classInstance.Get("OaepHashAlgorithm");
-            JCObject val = (JCObject)retObjectOaepHashAlgorithm;
-            return new HashAlgorithmName(val);
+            return new HashAlgorithmName(retObjectOaepHashAlgorithm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOaepHashAlgorithm != null ? retObjectOaepHashAlgorithm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOaepHashAlgorithm != null ? retObjectOaepHashAlgorithm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -244,10 +242,9 @@ public class RSAEncryptionPadding extends NetObject  {
         java.lang.Object retObjectOaepSHA1 = null;
         try {
             retObjectOaepSHA1 = classType.Get("OaepSHA1");
-            JCObject val = (JCObject)retObjectOaepSHA1;
-            return new RSAEncryptionPadding(val);
+            return new RSAEncryptionPadding(retObjectOaepSHA1);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOaepSHA1 != null ? retObjectOaepSHA1.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOaepSHA1 != null ? retObjectOaepSHA1.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -266,10 +263,9 @@ public class RSAEncryptionPadding extends NetObject  {
         java.lang.Object retObjectOaepSHA256 = null;
         try {
             retObjectOaepSHA256 = classType.Get("OaepSHA256");
-            JCObject val = (JCObject)retObjectOaepSHA256;
-            return new RSAEncryptionPadding(val);
+            return new RSAEncryptionPadding(retObjectOaepSHA256);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOaepSHA256 != null ? retObjectOaepSHA256.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOaepSHA256 != null ? retObjectOaepSHA256.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -288,10 +284,9 @@ public class RSAEncryptionPadding extends NetObject  {
         java.lang.Object retObjectOaepSHA384 = null;
         try {
             retObjectOaepSHA384 = classType.Get("OaepSHA384");
-            JCObject val = (JCObject)retObjectOaepSHA384;
-            return new RSAEncryptionPadding(val);
+            return new RSAEncryptionPadding(retObjectOaepSHA384);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOaepSHA384 != null ? retObjectOaepSHA384.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOaepSHA384 != null ? retObjectOaepSHA384.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -310,10 +305,9 @@ public class RSAEncryptionPadding extends NetObject  {
         java.lang.Object retObjectOaepSHA512 = null;
         try {
             retObjectOaepSHA512 = classType.Get("OaepSHA512");
-            JCObject val = (JCObject)retObjectOaepSHA512;
-            return new RSAEncryptionPadding(val);
+            return new RSAEncryptionPadding(retObjectOaepSHA512);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOaepSHA512 != null ? retObjectOaepSHA512.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOaepSHA512 != null ? retObjectOaepSHA512.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -332,10 +326,9 @@ public class RSAEncryptionPadding extends NetObject  {
         java.lang.Object retObjectPkcs1 = null;
         try {
             retObjectPkcs1 = classType.Get("Pkcs1");
-            JCObject val = (JCObject)retObjectPkcs1;
-            return new RSAEncryptionPadding(val);
+            return new RSAEncryptionPadding(retObjectPkcs1);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPkcs1 != null ? retObjectPkcs1.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPkcs1 != null ? retObjectPkcs1.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -354,10 +347,9 @@ public class RSAEncryptionPadding extends NetObject  {
         java.lang.Object retObjectMode = null;
         try {
             retObjectMode = classInstance.Get("Mode");
-            JCObject val = (JCObject)retObjectMode;
-            return new RSAEncryptionPaddingMode(val);
+            return new RSAEncryptionPaddingMode(retObjectMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMode != null ? retObjectMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMode != null ? retObjectMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

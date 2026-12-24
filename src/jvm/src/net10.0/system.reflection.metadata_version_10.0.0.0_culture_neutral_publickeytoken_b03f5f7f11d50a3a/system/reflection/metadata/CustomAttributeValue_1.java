@@ -197,10 +197,9 @@ public class CustomAttributeValue_1<TType extends IJCOBridgeReflected> extends s
         java.lang.Object retObjectNamedArguments = null;
         try {
             retObjectNamedArguments = classInstance.Get("NamedArguments");
-            JCObject val = (JCObject)retObjectNamedArguments;
-            return new ImmutableArray_1(val);
+            return new ImmutableArray_1(retObjectNamedArguments);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNamedArguments != null ? retObjectNamedArguments.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNamedArguments != null ? retObjectNamedArguments.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -219,10 +218,9 @@ public class CustomAttributeValue_1<TType extends IJCOBridgeReflected> extends s
         java.lang.Object retObjectFixedArguments = null;
         try {
             retObjectFixedArguments = classInstance.Get("FixedArguments");
-            JCObject val = (JCObject)retObjectFixedArguments;
-            return new ImmutableArray_1(val);
+            return new ImmutableArray_1(retObjectFixedArguments);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFixedArguments != null ? retObjectFixedArguments.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFixedArguments != null ? retObjectFixedArguments.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

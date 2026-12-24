@@ -228,10 +228,9 @@ public class HttpResponseWrapper extends system.web.HttpResponseBase  {
         java.lang.Object retObjectBeginFlush = null;
         try {
             retObjectBeginFlush = classInstance.Invoke("BeginFlush", callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginFlush = (JCObject)retObjectBeginFlush;
-            return new IAsyncResultImplementation(objBeginFlush);
+            return new IAsyncResultImplementation(retObjectBeginFlush);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginFlush != null ? retObjectBeginFlush.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginFlush != null ? retObjectBeginFlush.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -302,10 +301,9 @@ public class HttpResponseWrapper extends system.web.HttpResponseBase  {
         java.lang.Object retObjectFlushAsync = null;
         try {
             retObjectFlushAsync = classInstance.Invoke("FlushAsync");
-            JCObject objFlushAsync = (JCObject)retObjectFlushAsync;
-            return new Task(objFlushAsync);
+            return new Task(retObjectFlushAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlushAsync != null ? retObjectFlushAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlushAsync != null ? retObjectFlushAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -337,10 +335,9 @@ public class HttpResponseWrapper extends system.web.HttpResponseBase  {
         java.lang.Object retObjectAddOnSendingHeaders = null;
         try {
             retObjectAddOnSendingHeaders = classInstance.Invoke("AddOnSendingHeaders", callback);
-            JCObject objAddOnSendingHeaders = (JCObject)retObjectAddOnSendingHeaders;
-            return new ISubscriptionTokenImplementation(objAddOnSendingHeaders);
+            return new ISubscriptionTokenImplementation(retObjectAddOnSendingHeaders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddOnSendingHeaders != null ? retObjectAddOnSendingHeaders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddOnSendingHeaders != null ? retObjectAddOnSendingHeaders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

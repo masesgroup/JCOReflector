@@ -298,10 +298,9 @@ public class ToolboxBitmapAttribute extends system.Attribute  {
         java.lang.Object retObjectGetImage = null;
         try {
             retObjectGetImage = classInstance.Invoke("GetImage", component == null ? null : component.getJCOInstance());
-            JCObject objGetImage = (JCObject)retObjectGetImage;
-            return new Image(objGetImage);
+            return new Image(retObjectGetImage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetImage != null ? retObjectGetImage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetImage != null ? retObjectGetImage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -334,10 +333,9 @@ public class ToolboxBitmapAttribute extends system.Attribute  {
         java.lang.Object retObjectGetImage = null;
         try {
             retObjectGetImage = classInstance.Invoke("GetImage", component == null ? null : component.getJCOInstance(), large);
-            JCObject objGetImage = (JCObject)retObjectGetImage;
-            return new Image(objGetImage);
+            return new Image(retObjectGetImage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetImage != null ? retObjectGetImage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetImage != null ? retObjectGetImage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -369,10 +367,9 @@ public class ToolboxBitmapAttribute extends system.Attribute  {
         java.lang.Object retObjectGetImage = null;
         try {
             retObjectGetImage = classInstance.Invoke("GetImage", type == null ? null : type.getJCOInstance());
-            JCObject objGetImage = (JCObject)retObjectGetImage;
-            return new Image(objGetImage);
+            return new Image(retObjectGetImage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetImage != null ? retObjectGetImage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetImage != null ? retObjectGetImage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -410,10 +407,9 @@ public class ToolboxBitmapAttribute extends system.Attribute  {
         java.lang.Object retObjectGetImage = null;
         try {
             retObjectGetImage = classInstance.Invoke("GetImage", type == null ? null : type.getJCOInstance(), large);
-            JCObject objGetImage = (JCObject)retObjectGetImage;
-            return new Image(objGetImage);
+            return new Image(retObjectGetImage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetImage != null ? retObjectGetImage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetImage != null ? retObjectGetImage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -455,10 +451,9 @@ public class ToolboxBitmapAttribute extends system.Attribute  {
         java.lang.Object retObjectGetImage = null;
         try {
             retObjectGetImage = classInstance.Invoke("GetImage", type == null ? null : type.getJCOInstance(), imgName, large);
-            JCObject objGetImage = (JCObject)retObjectGetImage;
-            return new Image(objGetImage);
+            return new Image(retObjectGetImage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetImage != null ? retObjectGetImage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetImage != null ? retObjectGetImage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -506,10 +501,9 @@ public class ToolboxBitmapAttribute extends system.Attribute  {
         java.lang.Object retObjectGetImageFromResource = null;
         try {
             retObjectGetImageFromResource = classType.Invoke("GetImageFromResource", t == null ? null : t.getJCOInstance(), imageName, large);
-            JCObject objGetImageFromResource = (JCObject)retObjectGetImageFromResource;
-            return new Image(objGetImageFromResource);
+            return new Image(retObjectGetImageFromResource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetImageFromResource != null ? retObjectGetImageFromResource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetImageFromResource != null ? retObjectGetImageFromResource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

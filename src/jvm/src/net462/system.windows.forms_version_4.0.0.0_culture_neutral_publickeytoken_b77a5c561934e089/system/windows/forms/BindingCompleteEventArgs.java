@@ -258,10 +258,9 @@ public class BindingCompleteEventArgs extends system.componentmodel.CancelEventA
         java.lang.Object retObjectException = null;
         try {
             retObjectException = classInstance.Get("Exception");
-            JCObject val = (JCObject)retObjectException;
-            return new NetException(val);
+            return new NetException(retObjectException);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectException != null ? retObjectException.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectException != null ? retObjectException.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -301,10 +300,9 @@ public class BindingCompleteEventArgs extends system.componentmodel.CancelEventA
         java.lang.Object retObjectBinding = null;
         try {
             retObjectBinding = classInstance.Get("Binding");
-            JCObject val = (JCObject)retObjectBinding;
-            return new system.windows.forms.Binding(val);
+            return new system.windows.forms.Binding(retObjectBinding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBinding != null ? retObjectBinding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBinding != null ? retObjectBinding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -323,10 +321,9 @@ public class BindingCompleteEventArgs extends system.componentmodel.CancelEventA
         java.lang.Object retObjectBindingCompleteContext = null;
         try {
             retObjectBindingCompleteContext = classInstance.Get("BindingCompleteContext");
-            JCObject val = (JCObject)retObjectBindingCompleteContext;
-            return new BindingCompleteContext(val);
+            return new BindingCompleteContext(retObjectBindingCompleteContext);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBindingCompleteContext != null ? retObjectBindingCompleteContext.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBindingCompleteContext != null ? retObjectBindingCompleteContext.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -345,10 +342,9 @@ public class BindingCompleteEventArgs extends system.componentmodel.CancelEventA
         java.lang.Object retObjectBindingCompleteState = null;
         try {
             retObjectBindingCompleteState = classInstance.Get("BindingCompleteState");
-            JCObject val = (JCObject)retObjectBindingCompleteState;
-            return new BindingCompleteState(val);
+            return new BindingCompleteState(retObjectBindingCompleteState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBindingCompleteState != null ? retObjectBindingCompleteState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBindingCompleteState != null ? retObjectBindingCompleteState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

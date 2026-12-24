@@ -38,7 +38,6 @@ import org.mases.jcobridge.netreflection.*;
 import java.util.ArrayList;
 
 // Import section
-import system.Single;
 import system.drawing.Color;
 
 
@@ -198,22 +197,24 @@ public class ColorBlend extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.ColorBlend.Positions" target="_top">.NET documentation</a>
      */
-    public final Single[] getPositions() throws Throwable {
+    public float[] getPositions() throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         java.lang.Object retObjectPositions = null;
         try {
-            ArrayList<Single> resultingArrayList = new ArrayList<Single>();
+            ArrayList<java.lang.Object> resultingArrayList = new ArrayList<java.lang.Object>();
             retObjectPositions = classInstance.Get("Positions");
             JCObject resultingObjects = (JCObject)retObjectPositions;
             for (java.lang.Object resultingObject : resultingObjects) {
-			    resultingArrayList.add(new Single(resultingObject));
+			    resultingArrayList.add(resultingObject);
             }
-            Single[] resultingArray = new Single[resultingArrayList.size()];
-            resultingArray = resultingArrayList.toArray(resultingArray);
+            float[] resultingArray = new float[resultingArrayList.size()];
+			for(int indexPositions = 0; indexPositions < resultingArrayList.size(); indexPositions++ ) {
+				resultingArray[indexPositions] = (float)resultingArrayList.get(indexPositions);
+			}
             return resultingArray;
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPositions != null ? retObjectPositions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to convert %s into JCObject", retObjectPositions != null ? retObjectPositions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -226,11 +227,11 @@ public class ColorBlend extends NetObject  {
      * @throws Throwable if the call fails in the bridge or in the CLR
      * @see <a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Drawing2D.ColorBlend.Positions" target="_top">.NET documentation</a>
      */
-    public void setPositions(Single[] Positions) throws Throwable {
+    public void setPositions(float[] Positions) throws Throwable {
         if (classInstance == null)
             throw new java.lang.UnsupportedOperationException("classInstance is null.");
         try {
-            classInstance.Set("Positions", toObjectFromArray(Positions));
+            classInstance.Set("Positions", Positions);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

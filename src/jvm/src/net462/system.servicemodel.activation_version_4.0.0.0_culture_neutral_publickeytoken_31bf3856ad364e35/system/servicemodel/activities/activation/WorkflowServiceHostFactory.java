@@ -210,10 +210,9 @@ public class WorkflowServiceHostFactory extends system.servicemodel.activation.S
         java.lang.Object retObjectCreateServiceHost = null;
         try {
             retObjectCreateServiceHost = classInstance.Invoke("CreateServiceHost", constructorString, toObjectFromArray(baseAddresses));
-            JCObject objCreateServiceHost = (JCObject)retObjectCreateServiceHost;
-            return new ServiceHostBase(objCreateServiceHost);
+            return new ServiceHostBase(retObjectCreateServiceHost);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateServiceHost != null ? retObjectCreateServiceHost.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateServiceHost != null ? retObjectCreateServiceHost.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -784,10 +784,9 @@ public class TreeNode extends NetObject  {
         java.lang.Object retObjectExpanded = null;
         try {
             retObjectExpanded = classInstance.Get("Expanded");
-            JCObject val = (JCObject)retObjectExpanded;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectExpanded);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExpanded != null ? retObjectExpanded.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExpanded != null ? retObjectExpanded.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -849,10 +848,9 @@ public class TreeNode extends NetObject  {
         java.lang.Object retObjectShowCheckBox = null;
         try {
             retObjectShowCheckBox = classInstance.Get("ShowCheckBox");
-            JCObject val = (JCObject)retObjectShowCheckBox;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectShowCheckBox);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShowCheckBox != null ? retObjectShowCheckBox.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShowCheckBox != null ? retObjectShowCheckBox.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -896,10 +894,9 @@ public class TreeNode extends NetObject  {
         java.lang.Object retObjectDataItem = null;
         try {
             retObjectDataItem = classInstance.Get("DataItem");
-            JCObject val = (JCObject)retObjectDataItem;
-            return new NetObject(val);
+            return new NetObject(retObjectDataItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataItem != null ? retObjectDataItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataItem != null ? retObjectDataItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1362,10 +1359,9 @@ public class TreeNode extends NetObject  {
         java.lang.Object retObjectParent = null;
         try {
             retObjectParent = classInstance.Get("Parent");
-            JCObject val = (JCObject)retObjectParent;
-            return new TreeNode(val);
+            return new TreeNode(retObjectParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1384,10 +1380,9 @@ public class TreeNode extends NetObject  {
         java.lang.Object retObjectChildNodes = null;
         try {
             retObjectChildNodes = classInstance.Get("ChildNodes");
-            JCObject val = (JCObject)retObjectChildNodes;
-            return new TreeNodeCollection(val);
+            return new TreeNodeCollection(retObjectChildNodes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectChildNodes != null ? retObjectChildNodes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectChildNodes != null ? retObjectChildNodes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1415,10 +1410,9 @@ public class TreeNode extends NetObject  {
         java.lang.Object retObjectSelectAction = null;
         try {
             retObjectSelectAction = classInstance.Get("SelectAction");
-            JCObject val = (JCObject)retObjectSelectAction;
-            return new TreeNodeSelectAction(val);
+            return new TreeNodeSelectAction(retObjectSelectAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSelectAction != null ? retObjectSelectAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSelectAction != null ? retObjectSelectAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

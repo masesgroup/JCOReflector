@@ -209,10 +209,9 @@ public class CommonBehaviorsSection extends system.configuration.ConfigurationSe
         java.lang.Object retObjectEndpointBehaviors = null;
         try {
             retObjectEndpointBehaviors = classInstance.Get("EndpointBehaviors");
-            JCObject val = (JCObject)retObjectEndpointBehaviors;
-            return new CommonEndpointBehaviorElement(val);
+            return new CommonEndpointBehaviorElement(retObjectEndpointBehaviors);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEndpointBehaviors != null ? retObjectEndpointBehaviors.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEndpointBehaviors != null ? retObjectEndpointBehaviors.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -248,10 +247,9 @@ public class CommonBehaviorsSection extends system.configuration.ConfigurationSe
         java.lang.Object retObjectServiceBehaviors = null;
         try {
             retObjectServiceBehaviors = classInstance.Get("ServiceBehaviors");
-            JCObject val = (JCObject)retObjectServiceBehaviors;
-            return new CommonServiceBehaviorElement(val);
+            return new CommonServiceBehaviorElement(retObjectServiceBehaviors);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectServiceBehaviors != null ? retObjectServiceBehaviors.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectServiceBehaviors != null ? retObjectServiceBehaviors.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

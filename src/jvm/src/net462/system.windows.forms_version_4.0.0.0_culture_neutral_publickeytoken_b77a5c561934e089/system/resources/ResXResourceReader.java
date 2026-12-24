@@ -388,10 +388,9 @@ public class ResXResourceReader extends NetObjectEnumerable implements AutoClose
         java.lang.Object retObjectGetMetadataEnumerator = null;
         try {
             retObjectGetMetadataEnumerator = classInstance.Invoke("GetMetadataEnumerator");
-            JCObject objGetMetadataEnumerator = (JCObject)retObjectGetMetadataEnumerator;
-            return new IDictionaryEnumeratorImplementation(objGetMetadataEnumerator);
+            return new IDictionaryEnumeratorImplementation(retObjectGetMetadataEnumerator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMetadataEnumerator != null ? retObjectGetMetadataEnumerator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMetadataEnumerator != null ? retObjectGetMetadataEnumerator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -415,10 +414,9 @@ public class ResXResourceReader extends NetObjectEnumerable implements AutoClose
         java.lang.Object retObjectFromFileContents = null;
         try {
             retObjectFromFileContents = classType.Invoke("FromFileContents", fileContents);
-            JCObject objFromFileContents = (JCObject)retObjectFromFileContents;
-            return new ResXResourceReader(objFromFileContents);
+            return new ResXResourceReader(retObjectFromFileContents);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromFileContents != null ? retObjectFromFileContents.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromFileContents != null ? retObjectFromFileContents.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -443,10 +441,9 @@ public class ResXResourceReader extends NetObjectEnumerable implements AutoClose
         java.lang.Object retObjectFromFileContents = null;
         try {
             retObjectFromFileContents = classType.Invoke("FromFileContents", fileContents, typeResolver == null ? null : typeResolver.getJCOInstance());
-            JCObject objFromFileContents = (JCObject)retObjectFromFileContents;
-            return new ResXResourceReader(objFromFileContents);
+            return new ResXResourceReader(retObjectFromFileContents);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromFileContents != null ? retObjectFromFileContents.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromFileContents != null ? retObjectFromFileContents.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -471,10 +468,9 @@ public class ResXResourceReader extends NetObjectEnumerable implements AutoClose
         java.lang.Object retObjectFromFileContents = null;
         try {
             retObjectFromFileContents = classType.Invoke("FromFileContents", fileContents, toObjectFromArray(assemblyNames));
-            JCObject objFromFileContents = (JCObject)retObjectFromFileContents;
-            return new ResXResourceReader(objFromFileContents);
+            return new ResXResourceReader(retObjectFromFileContents);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromFileContents != null ? retObjectFromFileContents.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromFileContents != null ? retObjectFromFileContents.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

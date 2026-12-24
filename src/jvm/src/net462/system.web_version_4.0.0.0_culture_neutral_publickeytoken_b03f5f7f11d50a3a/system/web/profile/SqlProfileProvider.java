@@ -591,10 +591,9 @@ public class SqlProfileProvider extends system.web.profile.ProfileProvider  {
         java.lang.Object retObjectGetPropertyValues = null;
         try {
             retObjectGetPropertyValues = classInstance.Invoke("GetPropertyValues", sc == null ? null : sc.getJCOInstance(), properties == null ? null : properties.getJCOInstance());
-            JCObject objGetPropertyValues = (JCObject)retObjectGetPropertyValues;
-            return new SettingsPropertyValueCollection(objGetPropertyValues);
+            return new SettingsPropertyValueCollection(retObjectGetPropertyValues);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPropertyValues != null ? retObjectGetPropertyValues.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPropertyValues != null ? retObjectGetPropertyValues.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -653,10 +652,9 @@ public class SqlProfileProvider extends system.web.profile.ProfileProvider  {
         java.lang.Object retObjectFindInactiveProfilesByUserName = null;
         try {
             retObjectFindInactiveProfilesByUserName = classInstance.Invoke("FindInactiveProfilesByUserName", authenticationOption == null ? null : authenticationOption.getJCOInstance(), usernameToMatch, userInactiveSinceDate == null ? null : userInactiveSinceDate.getJCOInstance(), pageIndex, pageSize, totalRecords.getJCRefOut());
-            JCObject objFindInactiveProfilesByUserName = (JCObject)retObjectFindInactiveProfilesByUserName;
-            return new ProfileInfoCollection(objFindInactiveProfilesByUserName);
+            return new ProfileInfoCollection(retObjectFindInactiveProfilesByUserName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindInactiveProfilesByUserName != null ? retObjectFindInactiveProfilesByUserName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindInactiveProfilesByUserName != null ? retObjectFindInactiveProfilesByUserName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -713,10 +711,9 @@ public class SqlProfileProvider extends system.web.profile.ProfileProvider  {
         java.lang.Object retObjectFindProfilesByUserName = null;
         try {
             retObjectFindProfilesByUserName = classInstance.Invoke("FindProfilesByUserName", authenticationOption == null ? null : authenticationOption.getJCOInstance(), usernameToMatch, pageIndex, pageSize, totalRecords.getJCRefOut());
-            JCObject objFindProfilesByUserName = (JCObject)retObjectFindProfilesByUserName;
-            return new ProfileInfoCollection(objFindProfilesByUserName);
+            return new ProfileInfoCollection(retObjectFindProfilesByUserName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindProfilesByUserName != null ? retObjectFindProfilesByUserName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindProfilesByUserName != null ? retObjectFindProfilesByUserName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -770,10 +767,9 @@ public class SqlProfileProvider extends system.web.profile.ProfileProvider  {
         java.lang.Object retObjectGetAllInactiveProfiles = null;
         try {
             retObjectGetAllInactiveProfiles = classInstance.Invoke("GetAllInactiveProfiles", authenticationOption == null ? null : authenticationOption.getJCOInstance(), userInactiveSinceDate == null ? null : userInactiveSinceDate.getJCOInstance(), pageIndex, pageSize, totalRecords.getJCRefOut());
-            JCObject objGetAllInactiveProfiles = (JCObject)retObjectGetAllInactiveProfiles;
-            return new ProfileInfoCollection(objGetAllInactiveProfiles);
+            return new ProfileInfoCollection(retObjectGetAllInactiveProfiles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAllInactiveProfiles != null ? retObjectGetAllInactiveProfiles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAllInactiveProfiles != null ? retObjectGetAllInactiveProfiles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -829,10 +825,9 @@ public class SqlProfileProvider extends system.web.profile.ProfileProvider  {
         java.lang.Object retObjectGetAllProfiles = null;
         try {
             retObjectGetAllProfiles = classInstance.Invoke("GetAllProfiles", authenticationOption == null ? null : authenticationOption.getJCOInstance(), pageIndex, pageSize, totalRecords.getJCRefOut());
-            JCObject objGetAllProfiles = (JCObject)retObjectGetAllProfiles;
-            return new ProfileInfoCollection(objGetAllProfiles);
+            return new ProfileInfoCollection(retObjectGetAllProfiles);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAllProfiles != null ? retObjectGetAllProfiles.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAllProfiles != null ? retObjectGetAllProfiles.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

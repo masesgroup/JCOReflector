@@ -429,10 +429,9 @@ public class SnapLine extends NetObject  {
         java.lang.Object retObjectPriority = null;
         try {
             retObjectPriority = classInstance.Get("Priority");
-            JCObject val = (JCObject)retObjectPriority;
-            return new SnapLinePriority(val);
+            return new SnapLinePriority(retObjectPriority);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPriority != null ? retObjectPriority.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPriority != null ? retObjectPriority.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -451,10 +450,9 @@ public class SnapLine extends NetObject  {
         java.lang.Object retObjectSnapLineType = null;
         try {
             retObjectSnapLineType = classInstance.Get("SnapLineType");
-            JCObject val = (JCObject)retObjectSnapLineType;
-            return new SnapLineType(val);
+            return new SnapLineType(retObjectSnapLineType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSnapLineType != null ? retObjectSnapLineType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSnapLineType != null ? retObjectSnapLineType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

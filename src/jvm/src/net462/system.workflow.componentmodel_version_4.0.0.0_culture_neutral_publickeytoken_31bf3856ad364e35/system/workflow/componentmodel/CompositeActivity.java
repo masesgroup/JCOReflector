@@ -267,10 +267,9 @@ public class CompositeActivity extends system.workflow.componentmodel.Activity  
         java.lang.Object retObjectEnabledActivities = null;
         try {
             retObjectEnabledActivities = classInstance.Get("EnabledActivities");
-            JCObject val = (JCObject)retObjectEnabledActivities;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectEnabledActivities);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnabledActivities != null ? retObjectEnabledActivities.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnabledActivities != null ? retObjectEnabledActivities.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -289,10 +288,9 @@ public class CompositeActivity extends system.workflow.componentmodel.Activity  
         java.lang.Object retObjectActivities = null;
         try {
             retObjectActivities = classInstance.Get("Activities");
-            JCObject val = (JCObject)retObjectActivities;
-            return new ActivityCollection(val);
+            return new ActivityCollection(retObjectActivities);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivities != null ? retObjectActivities.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivities != null ? retObjectActivities.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

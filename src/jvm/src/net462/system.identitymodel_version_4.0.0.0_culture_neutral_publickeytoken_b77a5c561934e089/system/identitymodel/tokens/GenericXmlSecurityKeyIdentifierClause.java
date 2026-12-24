@@ -262,10 +262,9 @@ public class GenericXmlSecurityKeyIdentifierClause extends system.identitymodel.
         java.lang.Object retObjectReferenceXml = null;
         try {
             retObjectReferenceXml = classInstance.Get("ReferenceXml");
-            JCObject val = (JCObject)retObjectReferenceXml;
-            return new XmlElement(val);
+            return new XmlElement(retObjectReferenceXml);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReferenceXml != null ? retObjectReferenceXml.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReferenceXml != null ? retObjectReferenceXml.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

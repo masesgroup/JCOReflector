@@ -310,10 +310,9 @@ public class IsolatedStorageFile extends system.io.isolatedstorage.IsolatedStora
         java.lang.Object retObjectGetEnumerator = null;
         try {
             retObjectGetEnumerator = classType.Invoke("GetEnumerator", scope == null ? null : scope.getJCOInstance());
-            JCObject objGetEnumerator = (JCObject)retObjectGetEnumerator;
-            return new IEnumeratorImplementation(objGetEnumerator);
+            return new IEnumeratorImplementation(retObjectGetEnumerator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetEnumerator != null ? retObjectGetEnumerator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetEnumerator != null ? retObjectGetEnumerator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -352,10 +351,9 @@ public class IsolatedStorageFile extends system.io.isolatedstorage.IsolatedStora
         java.lang.Object retObjectGetCreationTime = null;
         try {
             retObjectGetCreationTime = classInstance.Invoke("GetCreationTime", path);
-            JCObject objGetCreationTime = (JCObject)retObjectGetCreationTime;
-            return new DateTimeOffset(objGetCreationTime);
+            return new DateTimeOffset(retObjectGetCreationTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCreationTime != null ? retObjectGetCreationTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCreationTime != null ? retObjectGetCreationTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -394,10 +392,9 @@ public class IsolatedStorageFile extends system.io.isolatedstorage.IsolatedStora
         java.lang.Object retObjectGetLastAccessTime = null;
         try {
             retObjectGetLastAccessTime = classInstance.Invoke("GetLastAccessTime", path);
-            JCObject objGetLastAccessTime = (JCObject)retObjectGetLastAccessTime;
-            return new DateTimeOffset(objGetLastAccessTime);
+            return new DateTimeOffset(retObjectGetLastAccessTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLastAccessTime != null ? retObjectGetLastAccessTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLastAccessTime != null ? retObjectGetLastAccessTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -436,10 +433,9 @@ public class IsolatedStorageFile extends system.io.isolatedstorage.IsolatedStora
         java.lang.Object retObjectGetLastWriteTime = null;
         try {
             retObjectGetLastWriteTime = classInstance.Invoke("GetLastWriteTime", path);
-            JCObject objGetLastWriteTime = (JCObject)retObjectGetLastWriteTime;
-            return new DateTimeOffset(objGetLastWriteTime);
+            return new DateTimeOffset(retObjectGetLastWriteTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetLastWriteTime != null ? retObjectGetLastWriteTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetLastWriteTime != null ? retObjectGetLastWriteTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -478,10 +474,9 @@ public class IsolatedStorageFile extends system.io.isolatedstorage.IsolatedStora
         java.lang.Object retObjectGetMachineStoreForApplication = null;
         try {
             retObjectGetMachineStoreForApplication = classType.Invoke("GetMachineStoreForApplication");
-            JCObject objGetMachineStoreForApplication = (JCObject)retObjectGetMachineStoreForApplication;
-            return new IsolatedStorageFile(objGetMachineStoreForApplication);
+            return new IsolatedStorageFile(retObjectGetMachineStoreForApplication);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMachineStoreForApplication != null ? retObjectGetMachineStoreForApplication.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMachineStoreForApplication != null ? retObjectGetMachineStoreForApplication.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -521,10 +516,9 @@ public class IsolatedStorageFile extends system.io.isolatedstorage.IsolatedStora
         java.lang.Object retObjectGetMachineStoreForAssembly = null;
         try {
             retObjectGetMachineStoreForAssembly = classType.Invoke("GetMachineStoreForAssembly");
-            JCObject objGetMachineStoreForAssembly = (JCObject)retObjectGetMachineStoreForAssembly;
-            return new IsolatedStorageFile(objGetMachineStoreForAssembly);
+            return new IsolatedStorageFile(retObjectGetMachineStoreForAssembly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMachineStoreForAssembly != null ? retObjectGetMachineStoreForAssembly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMachineStoreForAssembly != null ? retObjectGetMachineStoreForAssembly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -564,10 +558,9 @@ public class IsolatedStorageFile extends system.io.isolatedstorage.IsolatedStora
         java.lang.Object retObjectGetMachineStoreForDomain = null;
         try {
             retObjectGetMachineStoreForDomain = classType.Invoke("GetMachineStoreForDomain");
-            JCObject objGetMachineStoreForDomain = (JCObject)retObjectGetMachineStoreForDomain;
-            return new IsolatedStorageFile(objGetMachineStoreForDomain);
+            return new IsolatedStorageFile(retObjectGetMachineStoreForDomain);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetMachineStoreForDomain != null ? retObjectGetMachineStoreForDomain.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetMachineStoreForDomain != null ? retObjectGetMachineStoreForDomain.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -608,10 +601,9 @@ public class IsolatedStorageFile extends system.io.isolatedstorage.IsolatedStora
         java.lang.Object retObjectGetStore = null;
         try {
             retObjectGetStore = classType.Invoke("GetStore", scope == null ? null : scope.getJCOInstance(), applicationIdentity == null ? null : applicationIdentity.getJCOInstance());
-            JCObject objGetStore = (JCObject)retObjectGetStore;
-            return new IsolatedStorageFile(objGetStore);
+            return new IsolatedStorageFile(retObjectGetStore);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStore != null ? retObjectGetStore.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStore != null ? retObjectGetStore.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -653,10 +645,9 @@ public class IsolatedStorageFile extends system.io.isolatedstorage.IsolatedStora
         java.lang.Object retObjectGetStore = null;
         try {
             retObjectGetStore = classType.Invoke("GetStore", scope == null ? null : scope.getJCOInstance(), domainIdentity == null ? null : domainIdentity.getJCOInstance(), assemblyIdentity == null ? null : assemblyIdentity.getJCOInstance());
-            JCObject objGetStore = (JCObject)retObjectGetStore;
-            return new IsolatedStorageFile(objGetStore);
+            return new IsolatedStorageFile(retObjectGetStore);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStore != null ? retObjectGetStore.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStore != null ? retObjectGetStore.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -701,10 +692,9 @@ public class IsolatedStorageFile extends system.io.isolatedstorage.IsolatedStora
         java.lang.Object retObjectGetStore = null;
         try {
             retObjectGetStore = classType.Invoke("GetStore", scope == null ? null : scope.getJCOInstance(), domainEvidence == null ? null : domainEvidence.getJCOInstance(), domainEvidenceType == null ? null : domainEvidenceType.getJCOInstance(), assemblyEvidence == null ? null : assemblyEvidence.getJCOInstance(), assemblyEvidenceType == null ? null : assemblyEvidenceType.getJCOInstance());
-            JCObject objGetStore = (JCObject)retObjectGetStore;
-            return new IsolatedStorageFile(objGetStore);
+            return new IsolatedStorageFile(retObjectGetStore);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStore != null ? retObjectGetStore.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStore != null ? retObjectGetStore.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -744,10 +734,9 @@ public class IsolatedStorageFile extends system.io.isolatedstorage.IsolatedStora
         java.lang.Object retObjectGetStore = null;
         try {
             retObjectGetStore = classType.Invoke("GetStore", scope == null ? null : scope.getJCOInstance(), applicationEvidenceType == null ? null : applicationEvidenceType.getJCOInstance());
-            JCObject objGetStore = (JCObject)retObjectGetStore;
-            return new IsolatedStorageFile(objGetStore);
+            return new IsolatedStorageFile(retObjectGetStore);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStore != null ? retObjectGetStore.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStore != null ? retObjectGetStore.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -790,10 +779,9 @@ public class IsolatedStorageFile extends system.io.isolatedstorage.IsolatedStora
         java.lang.Object retObjectGetStore = null;
         try {
             retObjectGetStore = classType.Invoke("GetStore", scope == null ? null : scope.getJCOInstance(), domainEvidenceType == null ? null : domainEvidenceType.getJCOInstance(), assemblyEvidenceType == null ? null : assemblyEvidenceType.getJCOInstance());
-            JCObject objGetStore = (JCObject)retObjectGetStore;
-            return new IsolatedStorageFile(objGetStore);
+            return new IsolatedStorageFile(retObjectGetStore);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStore != null ? retObjectGetStore.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStore != null ? retObjectGetStore.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -832,10 +820,9 @@ public class IsolatedStorageFile extends system.io.isolatedstorage.IsolatedStora
         java.lang.Object retObjectGetUserStoreForApplication = null;
         try {
             retObjectGetUserStoreForApplication = classType.Invoke("GetUserStoreForApplication");
-            JCObject objGetUserStoreForApplication = (JCObject)retObjectGetUserStoreForApplication;
-            return new IsolatedStorageFile(objGetUserStoreForApplication);
+            return new IsolatedStorageFile(retObjectGetUserStoreForApplication);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUserStoreForApplication != null ? retObjectGetUserStoreForApplication.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUserStoreForApplication != null ? retObjectGetUserStoreForApplication.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -875,10 +862,9 @@ public class IsolatedStorageFile extends system.io.isolatedstorage.IsolatedStora
         java.lang.Object retObjectGetUserStoreForAssembly = null;
         try {
             retObjectGetUserStoreForAssembly = classType.Invoke("GetUserStoreForAssembly");
-            JCObject objGetUserStoreForAssembly = (JCObject)retObjectGetUserStoreForAssembly;
-            return new IsolatedStorageFile(objGetUserStoreForAssembly);
+            return new IsolatedStorageFile(retObjectGetUserStoreForAssembly);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUserStoreForAssembly != null ? retObjectGetUserStoreForAssembly.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUserStoreForAssembly != null ? retObjectGetUserStoreForAssembly.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -918,10 +904,9 @@ public class IsolatedStorageFile extends system.io.isolatedstorage.IsolatedStora
         java.lang.Object retObjectGetUserStoreForDomain = null;
         try {
             retObjectGetUserStoreForDomain = classType.Invoke("GetUserStoreForDomain");
-            JCObject objGetUserStoreForDomain = (JCObject)retObjectGetUserStoreForDomain;
-            return new IsolatedStorageFile(objGetUserStoreForDomain);
+            return new IsolatedStorageFile(retObjectGetUserStoreForDomain);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUserStoreForDomain != null ? retObjectGetUserStoreForDomain.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUserStoreForDomain != null ? retObjectGetUserStoreForDomain.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -941,10 +926,9 @@ public class IsolatedStorageFile extends system.io.isolatedstorage.IsolatedStora
         java.lang.Object retObjectGetUserStoreForSite = null;
         try {
             retObjectGetUserStoreForSite = classType.Invoke("GetUserStoreForSite");
-            JCObject objGetUserStoreForSite = (JCObject)retObjectGetUserStoreForSite;
-            return new IsolatedStorageFile(objGetUserStoreForSite);
+            return new IsolatedStorageFile(retObjectGetUserStoreForSite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUserStoreForSite != null ? retObjectGetUserStoreForSite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUserStoreForSite != null ? retObjectGetUserStoreForSite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -979,10 +963,9 @@ public class IsolatedStorageFile extends system.io.isolatedstorage.IsolatedStora
         java.lang.Object retObjectCreateFile = null;
         try {
             retObjectCreateFile = classInstance.Invoke("CreateFile", path);
-            JCObject objCreateFile = (JCObject)retObjectCreateFile;
-            return new IsolatedStorageFileStream(objCreateFile);
+            return new IsolatedStorageFileStream(retObjectCreateFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFile != null ? retObjectCreateFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFile != null ? retObjectCreateFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1020,10 +1003,9 @@ public class IsolatedStorageFile extends system.io.isolatedstorage.IsolatedStora
         java.lang.Object retObjectOpenFile = null;
         try {
             retObjectOpenFile = classInstance.Invoke("OpenFile", path, mode == null ? null : mode.getJCOInstance());
-            JCObject objOpenFile = (JCObject)retObjectOpenFile;
-            return new IsolatedStorageFileStream(objOpenFile);
+            return new IsolatedStorageFileStream(retObjectOpenFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenFile != null ? retObjectOpenFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenFile != null ? retObjectOpenFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1060,10 +1042,9 @@ public class IsolatedStorageFile extends system.io.isolatedstorage.IsolatedStora
         java.lang.Object retObjectOpenFile = null;
         try {
             retObjectOpenFile = classInstance.Invoke("OpenFile", path, mode == null ? null : mode.getJCOInstance(), access == null ? null : access.getJCOInstance());
-            JCObject objOpenFile = (JCObject)retObjectOpenFile;
-            return new IsolatedStorageFileStream(objOpenFile);
+            return new IsolatedStorageFileStream(retObjectOpenFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenFile != null ? retObjectOpenFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenFile != null ? retObjectOpenFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1101,10 +1082,9 @@ public class IsolatedStorageFile extends system.io.isolatedstorage.IsolatedStora
         java.lang.Object retObjectOpenFile = null;
         try {
             retObjectOpenFile = classInstance.Invoke("OpenFile", path, mode == null ? null : mode.getJCOInstance(), access == null ? null : access.getJCOInstance(), share == null ? null : share.getJCOInstance());
-            JCObject objOpenFile = (JCObject)retObjectOpenFile;
-            return new IsolatedStorageFileStream(objOpenFile);
+            return new IsolatedStorageFileStream(retObjectOpenFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenFile != null ? retObjectOpenFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenFile != null ? retObjectOpenFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

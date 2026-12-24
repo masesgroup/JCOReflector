@@ -335,10 +335,9 @@ public class RawSecurityDescriptor extends system.security.accesscontrol.Generic
         java.lang.Object retObjectDiscretionaryAcl = null;
         try {
             retObjectDiscretionaryAcl = classInstance.Get("DiscretionaryAcl");
-            JCObject val = (JCObject)retObjectDiscretionaryAcl;
-            return new RawAcl(val);
+            return new RawAcl(retObjectDiscretionaryAcl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDiscretionaryAcl != null ? retObjectDiscretionaryAcl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDiscretionaryAcl != null ? retObjectDiscretionaryAcl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -374,10 +373,9 @@ public class RawSecurityDescriptor extends system.security.accesscontrol.Generic
         java.lang.Object retObjectSystemAcl = null;
         try {
             retObjectSystemAcl = classInstance.Get("SystemAcl");
-            JCObject val = (JCObject)retObjectSystemAcl;
-            return new RawAcl(val);
+            return new RawAcl(retObjectSystemAcl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSystemAcl != null ? retObjectSystemAcl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSystemAcl != null ? retObjectSystemAcl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

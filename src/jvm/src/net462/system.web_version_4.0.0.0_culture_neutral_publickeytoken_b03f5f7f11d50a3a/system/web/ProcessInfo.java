@@ -376,10 +376,9 @@ public class ProcessInfo extends NetObject  {
         java.lang.Object retObjectStartTime = null;
         try {
             retObjectStartTime = classInstance.Get("StartTime");
-            JCObject val = (JCObject)retObjectStartTime;
-            return new DateTime(val);
+            return new DateTime(retObjectStartTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStartTime != null ? retObjectStartTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStartTime != null ? retObjectStartTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -398,10 +397,9 @@ public class ProcessInfo extends NetObject  {
         java.lang.Object retObjectAge = null;
         try {
             retObjectAge = classInstance.Get("Age");
-            JCObject val = (JCObject)retObjectAge;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectAge);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAge != null ? retObjectAge.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAge != null ? retObjectAge.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -420,10 +418,9 @@ public class ProcessInfo extends NetObject  {
         java.lang.Object retObjectShutdownReason = null;
         try {
             retObjectShutdownReason = classInstance.Get("ShutdownReason");
-            JCObject val = (JCObject)retObjectShutdownReason;
-            return new ProcessShutdownReason(val);
+            return new ProcessShutdownReason(retObjectShutdownReason);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectShutdownReason != null ? retObjectShutdownReason.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectShutdownReason != null ? retObjectShutdownReason.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -442,10 +439,9 @@ public class ProcessInfo extends NetObject  {
         java.lang.Object retObjectStatus = null;
         try {
             retObjectStatus = classInstance.Get("Status");
-            JCObject val = (JCObject)retObjectStatus;
-            return new ProcessStatus(val);
+            return new ProcessStatus(retObjectStatus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStatus != null ? retObjectStatus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStatus != null ? retObjectStatus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

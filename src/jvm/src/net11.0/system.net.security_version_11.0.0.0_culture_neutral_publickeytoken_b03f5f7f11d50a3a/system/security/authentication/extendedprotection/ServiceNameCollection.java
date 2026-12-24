@@ -247,10 +247,9 @@ public class ServiceNameCollection extends system.collections.ReadOnlyCollection
         java.lang.Object retObjectMerge = null;
         try {
             retObjectMerge = classInstance.Invoke("Merge", serviceNames == null ? null : serviceNames.getJCOInstance());
-            JCObject objMerge = (JCObject)retObjectMerge;
-            return new ServiceNameCollection(objMerge);
+            return new ServiceNameCollection(retObjectMerge);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMerge != null ? retObjectMerge.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMerge != null ? retObjectMerge.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -283,10 +282,9 @@ public class ServiceNameCollection extends system.collections.ReadOnlyCollection
         java.lang.Object retObjectMerge = null;
         try {
             retObjectMerge = classInstance.Invoke("Merge", serviceName);
-            JCObject objMerge = (JCObject)retObjectMerge;
-            return new ServiceNameCollection(objMerge);
+            return new ServiceNameCollection(retObjectMerge);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMerge != null ? retObjectMerge.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMerge != null ? retObjectMerge.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

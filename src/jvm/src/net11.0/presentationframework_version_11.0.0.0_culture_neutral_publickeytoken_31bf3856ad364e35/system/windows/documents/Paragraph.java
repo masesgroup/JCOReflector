@@ -600,10 +600,9 @@ public class Paragraph extends system.windows.documents.Block  {
         java.lang.Object retObjectInlines = null;
         try {
             retObjectInlines = classInstance.Get("Inlines");
-            JCObject val = (JCObject)retObjectInlines;
-            return new InlineCollection(val);
+            return new InlineCollection(retObjectInlines);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInlines != null ? retObjectInlines.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInlines != null ? retObjectInlines.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -630,10 +629,9 @@ public class Paragraph extends system.windows.documents.Block  {
         java.lang.Object retObjectTextDecorations = null;
         try {
             retObjectTextDecorations = classInstance.Get("TextDecorations");
-            JCObject val = (JCObject)retObjectTextDecorations;
-            return new TextDecorationCollection(val);
+            return new TextDecorationCollection(retObjectTextDecorations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextDecorations != null ? retObjectTextDecorations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextDecorations != null ? retObjectTextDecorations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -254,10 +254,9 @@ public class ValueTask extends system.ValueType  {
         java.lang.Object retObjectConfigureAwait = null;
         try {
             retObjectConfigureAwait = classInstance.Invoke("ConfigureAwait", continueOnCapturedContext);
-            JCObject objConfigureAwait = (JCObject)retObjectConfigureAwait;
-            return new ConfiguredValueTaskAwaitable(objConfigureAwait);
+            return new ConfiguredValueTaskAwaitable(retObjectConfigureAwait);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConfigureAwait != null ? retObjectConfigureAwait.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConfigureAwait != null ? retObjectConfigureAwait.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -276,10 +275,9 @@ public class ValueTask extends system.ValueType  {
         java.lang.Object retObjectGetAwaiter = null;
         try {
             retObjectGetAwaiter = classInstance.Invoke("GetAwaiter");
-            JCObject objGetAwaiter = (JCObject)retObjectGetAwaiter;
-            return new ValueTaskAwaiter(objGetAwaiter);
+            return new ValueTaskAwaiter(retObjectGetAwaiter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetAwaiter != null ? retObjectGetAwaiter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetAwaiter != null ? retObjectGetAwaiter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -310,10 +308,9 @@ public class ValueTask extends system.ValueType  {
         java.lang.Object retObjectAsTask = null;
         try {
             retObjectAsTask = classInstance.Invoke("AsTask");
-            JCObject objAsTask = (JCObject)retObjectAsTask;
-            return new Task(objAsTask);
+            return new Task(retObjectAsTask);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsTask != null ? retObjectAsTask.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsTask != null ? retObjectAsTask.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -339,10 +336,9 @@ public class ValueTask extends system.ValueType  {
         java.lang.Object retObjectFromCanceled = null;
         try {
             retObjectFromCanceled = classType.Invoke("FromCanceled", cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objFromCanceled = (JCObject)retObjectFromCanceled;
-            return new ValueTask(objFromCanceled);
+            return new ValueTask(retObjectFromCanceled);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromCanceled != null ? retObjectFromCanceled.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromCanceled != null ? retObjectFromCanceled.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -371,10 +367,9 @@ public class ValueTask extends system.ValueType  {
         java.lang.Object retObjectFromException = null;
         try {
             retObjectFromException = classType.Invoke("FromException", exception == null ? null : exception.getJCOInstance());
-            JCObject objFromException = (JCObject)retObjectFromException;
-            return new ValueTask(objFromException);
+            return new ValueTask(retObjectFromException);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromException != null ? retObjectFromException.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromException != null ? retObjectFromException.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -400,10 +395,9 @@ public class ValueTask extends system.ValueType  {
         java.lang.Object retObjectPreserve = null;
         try {
             retObjectPreserve = classInstance.Invoke("Preserve");
-            JCObject objPreserve = (JCObject)retObjectPreserve;
-            return new ValueTask(objPreserve);
+            return new ValueTask(retObjectPreserve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreserve != null ? retObjectPreserve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreserve != null ? retObjectPreserve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -424,10 +418,9 @@ public class ValueTask extends system.ValueType  {
         java.lang.Object retObjectFromResult = null;
         try {
             retObjectFromResult = classType.Invoke("FromResult", result == null ? null : ((IJCOBridgeReflected)result).getJCOInstance());
-            JCObject objFromResult = (JCObject)retObjectFromResult;
-            return new ValueTask_1(objFromResult);
+            return new ValueTask_1(retObjectFromResult);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFromResult != null ? retObjectFromResult.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFromResult != null ? retObjectFromResult.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -570,10 +563,9 @@ public class ValueTask extends system.ValueType  {
         java.lang.Object retObjectCompletedTask = null;
         try {
             retObjectCompletedTask = classType.Get("CompletedTask");
-            JCObject val = (JCObject)retObjectCompletedTask;
-            return new ValueTask(val);
+            return new ValueTask(retObjectCompletedTask);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompletedTask != null ? retObjectCompletedTask.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompletedTask != null ? retObjectCompletedTask.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

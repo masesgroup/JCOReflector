@@ -222,10 +222,9 @@ public class CacheControlHeaderValue extends NetObject  {
         java.lang.Object retObjectParse = null;
         try {
             retObjectParse = classType.Invoke("Parse", input);
-            JCObject objParse = (JCObject)retObjectParse;
-            return new CacheControlHeaderValue(objParse);
+            return new CacheControlHeaderValue(retObjectParse);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParse != null ? retObjectParse.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -604,10 +603,9 @@ public class CacheControlHeaderValue extends NetObject  {
         java.lang.Object retObjectExtensions = null;
         try {
             retObjectExtensions = classInstance.Get("Extensions");
-            JCObject val = (JCObject)retObjectExtensions;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectExtensions);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExtensions != null ? retObjectExtensions.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExtensions != null ? retObjectExtensions.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -627,10 +625,9 @@ public class CacheControlHeaderValue extends NetObject  {
         java.lang.Object retObjectNoCacheHeaders = null;
         try {
             retObjectNoCacheHeaders = classInstance.Get("NoCacheHeaders");
-            JCObject val = (JCObject)retObjectNoCacheHeaders;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectNoCacheHeaders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNoCacheHeaders != null ? retObjectNoCacheHeaders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNoCacheHeaders != null ? retObjectNoCacheHeaders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -650,10 +647,9 @@ public class CacheControlHeaderValue extends NetObject  {
         java.lang.Object retObjectPrivateHeaders = null;
         try {
             retObjectPrivateHeaders = classInstance.Get("PrivateHeaders");
-            JCObject val = (JCObject)retObjectPrivateHeaders;
-            return new ICollection_1Implementation(val);
+            return new ICollection_1Implementation(retObjectPrivateHeaders);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrivateHeaders != null ? retObjectPrivateHeaders.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrivateHeaders != null ? retObjectPrivateHeaders.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -672,10 +668,9 @@ public class CacheControlHeaderValue extends NetObject  {
         java.lang.Object retObjectMaxAge = null;
         try {
             retObjectMaxAge = classInstance.Get("MaxAge");
-            JCObject val = (JCObject)retObjectMaxAge;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectMaxAge);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaxAge != null ? retObjectMaxAge.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaxAge != null ? retObjectMaxAge.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -711,10 +706,9 @@ public class CacheControlHeaderValue extends NetObject  {
         java.lang.Object retObjectMaxStaleLimit = null;
         try {
             retObjectMaxStaleLimit = classInstance.Get("MaxStaleLimit");
-            JCObject val = (JCObject)retObjectMaxStaleLimit;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectMaxStaleLimit);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMaxStaleLimit != null ? retObjectMaxStaleLimit.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMaxStaleLimit != null ? retObjectMaxStaleLimit.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -750,10 +744,9 @@ public class CacheControlHeaderValue extends NetObject  {
         java.lang.Object retObjectMinFresh = null;
         try {
             retObjectMinFresh = classInstance.Get("MinFresh");
-            JCObject val = (JCObject)retObjectMinFresh;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectMinFresh);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMinFresh != null ? retObjectMinFresh.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMinFresh != null ? retObjectMinFresh.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -789,10 +782,9 @@ public class CacheControlHeaderValue extends NetObject  {
         java.lang.Object retObjectSharedMaxAge = null;
         try {
             retObjectSharedMaxAge = classInstance.Get("SharedMaxAge");
-            JCObject val = (JCObject)retObjectSharedMaxAge;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectSharedMaxAge);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSharedMaxAge != null ? retObjectSharedMaxAge.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSharedMaxAge != null ? retObjectSharedMaxAge.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

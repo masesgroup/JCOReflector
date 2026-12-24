@@ -227,10 +227,9 @@ public class ZipFileCreationOptions extends NetObject  {
         java.lang.Object retObjectCompressionLevel = null;
         try {
             retObjectCompressionLevel = classInstance.Get("CompressionLevel");
-            JCObject val = (JCObject)retObjectCompressionLevel;
-            return new CompressionLevel(val);
+            return new CompressionLevel(retObjectCompressionLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompressionLevel != null ? retObjectCompressionLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompressionLevel != null ? retObjectCompressionLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -266,10 +265,9 @@ public class ZipFileCreationOptions extends NetObject  {
         java.lang.Object retObjectEncryptionMethod = null;
         try {
             retObjectEncryptionMethod = classInstance.Get("EncryptionMethod");
-            JCObject val = (JCObject)retObjectEncryptionMethod;
-            return new ZipEncryptionMethod(val);
+            return new ZipEncryptionMethod(retObjectEncryptionMethod);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEncryptionMethod != null ? retObjectEncryptionMethod.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEncryptionMethod != null ? retObjectEncryptionMethod.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -305,10 +303,9 @@ public class ZipFileCreationOptions extends NetObject  {
         java.lang.Object retObjectPassword = null;
         try {
             retObjectPassword = classInstance.Get("Password");
-            JCObject val = (JCObject)retObjectPassword;
-            return new ReadOnlyMemory_1(val);
+            return new ReadOnlyMemory_1(retObjectPassword);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPassword != null ? retObjectPassword.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPassword != null ? retObjectPassword.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -344,10 +341,9 @@ public class ZipFileCreationOptions extends NetObject  {
         java.lang.Object retObjectEntryNameEncoding = null;
         try {
             retObjectEntryNameEncoding = classInstance.Get("EntryNameEncoding");
-            JCObject val = (JCObject)retObjectEntryNameEncoding;
-            return new Encoding(val);
+            return new Encoding(retObjectEntryNameEncoding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEntryNameEncoding != null ? retObjectEntryNameEncoding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEntryNameEncoding != null ? retObjectEntryNameEncoding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -162,10 +162,9 @@ public class IDuplexPipeImplementation extends NetObject implements IDuplexPipe 
         java.lang.Object retObjectInput = null;
         try {
             retObjectInput = classInstance.Get("Input");
-            JCObject val = (JCObject)retObjectInput;
-            return new PipeReader(val);
+            return new PipeReader(retObjectInput);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInput != null ? retObjectInput.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInput != null ? retObjectInput.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -184,10 +183,9 @@ public class IDuplexPipeImplementation extends NetObject implements IDuplexPipe 
         java.lang.Object retObjectOutput = null;
         try {
             retObjectOutput = classInstance.Get("Output");
-            JCObject val = (JCObject)retObjectOutput;
-            return new PipeWriter(val);
+            return new PipeWriter(retObjectOutput);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOutput != null ? retObjectOutput.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOutput != null ? retObjectOutput.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

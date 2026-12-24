@@ -167,10 +167,9 @@ public class IWorkflowUpdateableInstanceManagementImplementation extends NetObje
         java.lang.Object retObjectBeginAbandon = null;
         try {
             retObjectBeginAbandon = classInstance.Invoke("BeginAbandon", instanceId == null ? null : instanceId.getJCOInstance(), reason, callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginAbandon = (JCObject)retObjectBeginAbandon;
-            return new IAsyncResultImplementation(objBeginAbandon);
+            return new IAsyncResultImplementation(retObjectBeginAbandon);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginAbandon != null ? retObjectBeginAbandon.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginAbandon != null ? retObjectBeginAbandon.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -192,10 +191,9 @@ public class IWorkflowUpdateableInstanceManagementImplementation extends NetObje
         java.lang.Object retObjectBeginCancel = null;
         try {
             retObjectBeginCancel = classInstance.Invoke("BeginCancel", instanceId == null ? null : instanceId.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginCancel = (JCObject)retObjectBeginCancel;
-            return new IAsyncResultImplementation(objBeginCancel);
+            return new IAsyncResultImplementation(retObjectBeginCancel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginCancel != null ? retObjectBeginCancel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginCancel != null ? retObjectBeginCancel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -217,10 +215,9 @@ public class IWorkflowUpdateableInstanceManagementImplementation extends NetObje
         java.lang.Object retObjectBeginRun = null;
         try {
             retObjectBeginRun = classInstance.Invoke("BeginRun", instanceId == null ? null : instanceId.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginRun = (JCObject)retObjectBeginRun;
-            return new IAsyncResultImplementation(objBeginRun);
+            return new IAsyncResultImplementation(retObjectBeginRun);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginRun != null ? retObjectBeginRun.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginRun != null ? retObjectBeginRun.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -243,10 +240,9 @@ public class IWorkflowUpdateableInstanceManagementImplementation extends NetObje
         java.lang.Object retObjectBeginSuspend = null;
         try {
             retObjectBeginSuspend = classInstance.Invoke("BeginSuspend", instanceId == null ? null : instanceId.getJCOInstance(), reason, callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginSuspend = (JCObject)retObjectBeginSuspend;
-            return new IAsyncResultImplementation(objBeginSuspend);
+            return new IAsyncResultImplementation(retObjectBeginSuspend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginSuspend != null ? retObjectBeginSuspend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginSuspend != null ? retObjectBeginSuspend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -269,10 +265,9 @@ public class IWorkflowUpdateableInstanceManagementImplementation extends NetObje
         java.lang.Object retObjectBeginTerminate = null;
         try {
             retObjectBeginTerminate = classInstance.Invoke("BeginTerminate", instanceId == null ? null : instanceId.getJCOInstance(), reason, callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginTerminate = (JCObject)retObjectBeginTerminate;
-            return new IAsyncResultImplementation(objBeginTerminate);
+            return new IAsyncResultImplementation(retObjectBeginTerminate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginTerminate != null ? retObjectBeginTerminate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginTerminate != null ? retObjectBeginTerminate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -294,10 +289,9 @@ public class IWorkflowUpdateableInstanceManagementImplementation extends NetObje
         java.lang.Object retObjectBeginTransactedCancel = null;
         try {
             retObjectBeginTransactedCancel = classInstance.Invoke("BeginTransactedCancel", instanceId == null ? null : instanceId.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginTransactedCancel = (JCObject)retObjectBeginTransactedCancel;
-            return new IAsyncResultImplementation(objBeginTransactedCancel);
+            return new IAsyncResultImplementation(retObjectBeginTransactedCancel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginTransactedCancel != null ? retObjectBeginTransactedCancel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginTransactedCancel != null ? retObjectBeginTransactedCancel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -319,10 +313,9 @@ public class IWorkflowUpdateableInstanceManagementImplementation extends NetObje
         java.lang.Object retObjectBeginTransactedRun = null;
         try {
             retObjectBeginTransactedRun = classInstance.Invoke("BeginTransactedRun", instanceId == null ? null : instanceId.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginTransactedRun = (JCObject)retObjectBeginTransactedRun;
-            return new IAsyncResultImplementation(objBeginTransactedRun);
+            return new IAsyncResultImplementation(retObjectBeginTransactedRun);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginTransactedRun != null ? retObjectBeginTransactedRun.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginTransactedRun != null ? retObjectBeginTransactedRun.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -345,10 +338,9 @@ public class IWorkflowUpdateableInstanceManagementImplementation extends NetObje
         java.lang.Object retObjectBeginTransactedSuspend = null;
         try {
             retObjectBeginTransactedSuspend = classInstance.Invoke("BeginTransactedSuspend", instanceId == null ? null : instanceId.getJCOInstance(), reason, callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginTransactedSuspend = (JCObject)retObjectBeginTransactedSuspend;
-            return new IAsyncResultImplementation(objBeginTransactedSuspend);
+            return new IAsyncResultImplementation(retObjectBeginTransactedSuspend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginTransactedSuspend != null ? retObjectBeginTransactedSuspend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginTransactedSuspend != null ? retObjectBeginTransactedSuspend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -371,10 +363,9 @@ public class IWorkflowUpdateableInstanceManagementImplementation extends NetObje
         java.lang.Object retObjectBeginTransactedTerminate = null;
         try {
             retObjectBeginTransactedTerminate = classInstance.Invoke("BeginTransactedTerminate", instanceId == null ? null : instanceId.getJCOInstance(), reason, callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginTransactedTerminate = (JCObject)retObjectBeginTransactedTerminate;
-            return new IAsyncResultImplementation(objBeginTransactedTerminate);
+            return new IAsyncResultImplementation(retObjectBeginTransactedTerminate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginTransactedTerminate != null ? retObjectBeginTransactedTerminate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginTransactedTerminate != null ? retObjectBeginTransactedTerminate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -396,10 +387,9 @@ public class IWorkflowUpdateableInstanceManagementImplementation extends NetObje
         java.lang.Object retObjectBeginTransactedUnsuspend = null;
         try {
             retObjectBeginTransactedUnsuspend = classInstance.Invoke("BeginTransactedUnsuspend", instanceId == null ? null : instanceId.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginTransactedUnsuspend = (JCObject)retObjectBeginTransactedUnsuspend;
-            return new IAsyncResultImplementation(objBeginTransactedUnsuspend);
+            return new IAsyncResultImplementation(retObjectBeginTransactedUnsuspend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginTransactedUnsuspend != null ? retObjectBeginTransactedUnsuspend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginTransactedUnsuspend != null ? retObjectBeginTransactedUnsuspend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -422,10 +412,9 @@ public class IWorkflowUpdateableInstanceManagementImplementation extends NetObje
         java.lang.Object retObjectBeginTransactedUpdate = null;
         try {
             retObjectBeginTransactedUpdate = classInstance.Invoke("BeginTransactedUpdate", instanceId == null ? null : instanceId.getJCOInstance(), updatedDefinitionIdentity == null ? null : updatedDefinitionIdentity.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginTransactedUpdate = (JCObject)retObjectBeginTransactedUpdate;
-            return new IAsyncResultImplementation(objBeginTransactedUpdate);
+            return new IAsyncResultImplementation(retObjectBeginTransactedUpdate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginTransactedUpdate != null ? retObjectBeginTransactedUpdate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginTransactedUpdate != null ? retObjectBeginTransactedUpdate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -447,10 +436,9 @@ public class IWorkflowUpdateableInstanceManagementImplementation extends NetObje
         java.lang.Object retObjectBeginUnsuspend = null;
         try {
             retObjectBeginUnsuspend = classInstance.Invoke("BeginUnsuspend", instanceId == null ? null : instanceId.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginUnsuspend = (JCObject)retObjectBeginUnsuspend;
-            return new IAsyncResultImplementation(objBeginUnsuspend);
+            return new IAsyncResultImplementation(retObjectBeginUnsuspend);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginUnsuspend != null ? retObjectBeginUnsuspend.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginUnsuspend != null ? retObjectBeginUnsuspend.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -473,10 +461,9 @@ public class IWorkflowUpdateableInstanceManagementImplementation extends NetObje
         java.lang.Object retObjectBeginUpdate = null;
         try {
             retObjectBeginUpdate = classInstance.Invoke("BeginUpdate", instanceId == null ? null : instanceId.getJCOInstance(), updatedDefinitionIdentity == null ? null : updatedDefinitionIdentity.getJCOInstance(), callback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginUpdate = (JCObject)retObjectBeginUpdate;
-            return new IAsyncResultImplementation(objBeginUpdate);
+            return new IAsyncResultImplementation(retObjectBeginUpdate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginUpdate != null ? retObjectBeginUpdate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginUpdate != null ? retObjectBeginUpdate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

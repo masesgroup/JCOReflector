@@ -161,10 +161,9 @@ public class IDispatchMessageFormatterImplementation extends NetObject implement
         java.lang.Object retObjectSerializeReply = null;
         try {
             retObjectSerializeReply = classInstance.Invoke("SerializeReply", messageVersion == null ? null : messageVersion.getJCOInstance(), toObjectFromArray(parameters), result == null ? null : result.getJCOInstance());
-            JCObject objSerializeReply = (JCObject)retObjectSerializeReply;
-            return new Message(objSerializeReply);
+            return new Message(retObjectSerializeReply);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSerializeReply != null ? retObjectSerializeReply.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSerializeReply != null ? retObjectSerializeReply.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

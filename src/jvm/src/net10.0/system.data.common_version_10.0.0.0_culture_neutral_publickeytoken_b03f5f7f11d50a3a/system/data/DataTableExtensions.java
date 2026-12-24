@@ -194,10 +194,9 @@ public class DataTableExtensions extends NetObject  {
         java.lang.Object retObjectCopyToDataTable = null;
         try {
             retObjectCopyToDataTable = classType.Invoke("CopyToDataTable", source == null ? null : source.getJCOInstance());
-            JCObject objCopyToDataTable = (JCObject)retObjectCopyToDataTable;
-            return new DataTable(objCopyToDataTable);
+            return new DataTable(retObjectCopyToDataTable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCopyToDataTable != null ? retObjectCopyToDataTable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCopyToDataTable != null ? retObjectCopyToDataTable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -231,10 +230,9 @@ public class DataTableExtensions extends NetObject  {
         java.lang.Object retObjectAsDataView = null;
         try {
             retObjectAsDataView = classType.Invoke("AsDataView", table == null ? null : table.getJCOInstance());
-            JCObject objAsDataView = (JCObject)retObjectAsDataView;
-            return new DataView(objAsDataView);
+            return new DataView(retObjectAsDataView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsDataView != null ? retObjectAsDataView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsDataView != null ? retObjectAsDataView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -269,10 +267,9 @@ public class DataTableExtensions extends NetObject  {
         java.lang.Object retObjectAsDataView = null;
         try {
             retObjectAsDataView = classType.Invoke("AsDataView", source == null ? null : source.getJCOInstance());
-            JCObject objAsDataView = (JCObject)retObjectAsDataView;
-            return new DataView(objAsDataView);
+            return new DataView(retObjectAsDataView);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsDataView != null ? retObjectAsDataView.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsDataView != null ? retObjectAsDataView.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -301,10 +298,9 @@ public class DataTableExtensions extends NetObject  {
         java.lang.Object retObjectAsEnumerable = null;
         try {
             retObjectAsEnumerable = classType.Invoke("AsEnumerable", source == null ? null : source.getJCOInstance());
-            JCObject objAsEnumerable = (JCObject)retObjectAsEnumerable;
-            return new EnumerableRowCollection_1(objAsEnumerable);
+            return new EnumerableRowCollection_1(retObjectAsEnumerable);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAsEnumerable != null ? retObjectAsEnumerable.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAsEnumerable != null ? retObjectAsEnumerable.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

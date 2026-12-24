@@ -452,10 +452,9 @@ public class EventLogEntry extends system.componentmodel.Component  {
         java.lang.Object retObjectTimeGenerated = null;
         try {
             retObjectTimeGenerated = classInstance.Get("TimeGenerated");
-            JCObject val = (JCObject)retObjectTimeGenerated;
-            return new DateTime(val);
+            return new DateTime(retObjectTimeGenerated);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTimeGenerated != null ? retObjectTimeGenerated.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTimeGenerated != null ? retObjectTimeGenerated.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -485,10 +484,9 @@ public class EventLogEntry extends system.componentmodel.Component  {
         java.lang.Object retObjectTimeWritten = null;
         try {
             retObjectTimeWritten = classInstance.Get("TimeWritten");
-            JCObject val = (JCObject)retObjectTimeWritten;
-            return new DateTime(val);
+            return new DateTime(retObjectTimeWritten);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTimeWritten != null ? retObjectTimeWritten.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTimeWritten != null ? retObjectTimeWritten.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -507,10 +505,9 @@ public class EventLogEntry extends system.componentmodel.Component  {
         java.lang.Object retObjectEntryType = null;
         try {
             retObjectEntryType = classInstance.Get("EntryType");
-            JCObject val = (JCObject)retObjectEntryType;
-            return new EventLogEntryType(val);
+            return new EventLogEntryType(retObjectEntryType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEntryType != null ? retObjectEntryType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEntryType != null ? retObjectEntryType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -203,10 +203,9 @@ public class VisualBasic extends NetObject  {
         java.lang.Object retObjectGetSettings = null;
         try {
             retObjectGetSettings = classType.Invoke("GetSettings", target == null ? null : target.getJCOInstance());
-            JCObject objGetSettings = (JCObject)retObjectGetSettings;
-            return new VisualBasicSettings(objGetSettings);
+            return new VisualBasicSettings(retObjectGetSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSettings != null ? retObjectGetSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSettings != null ? retObjectGetSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

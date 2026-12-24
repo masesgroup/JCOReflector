@@ -191,10 +191,9 @@ public class ContractClassAttribute extends system.Attribute  {
         java.lang.Object retObjectTypeContainingContracts = null;
         try {
             retObjectTypeContainingContracts = classInstance.Get("TypeContainingContracts");
-            JCObject val = (JCObject)retObjectTypeContainingContracts;
-            return new NetType(val);
+            return new NetType(retObjectTypeContainingContracts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTypeContainingContracts != null ? retObjectTypeContainingContracts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTypeContainingContracts != null ? retObjectTypeContainingContracts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

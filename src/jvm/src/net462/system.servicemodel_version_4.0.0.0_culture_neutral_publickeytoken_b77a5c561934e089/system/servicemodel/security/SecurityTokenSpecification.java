@@ -206,10 +206,9 @@ public class SecurityTokenSpecification extends NetObject  {
         java.lang.Object retObjectSecurityTokenPolicies = null;
         try {
             retObjectSecurityTokenPolicies = classInstance.Get("SecurityTokenPolicies");
-            JCObject val = (JCObject)retObjectSecurityTokenPolicies;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectSecurityTokenPolicies);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurityTokenPolicies != null ? retObjectSecurityTokenPolicies.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurityTokenPolicies != null ? retObjectSecurityTokenPolicies.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -228,10 +227,9 @@ public class SecurityTokenSpecification extends NetObject  {
         java.lang.Object retObjectSecurityToken = null;
         try {
             retObjectSecurityToken = classInstance.Get("SecurityToken");
-            JCObject val = (JCObject)retObjectSecurityToken;
-            return new SecurityToken(val);
+            return new SecurityToken(retObjectSecurityToken);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurityToken != null ? retObjectSecurityToken.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurityToken != null ? retObjectSecurityToken.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

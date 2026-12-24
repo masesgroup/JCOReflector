@@ -308,10 +308,9 @@ public class ScrollableControl extends system.windows.forms.Control  {
         java.lang.Object retObjectAutoScrollPosition = null;
         try {
             retObjectAutoScrollPosition = classInstance.Get("AutoScrollPosition");
-            JCObject val = (JCObject)retObjectAutoScrollPosition;
-            return new Point(val);
+            return new Point(retObjectAutoScrollPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoScrollPosition != null ? retObjectAutoScrollPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoScrollPosition != null ? retObjectAutoScrollPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -363,10 +362,9 @@ public class ScrollableControl extends system.windows.forms.Control  {
         java.lang.Object retObjectAutoScrollMargin = null;
         try {
             retObjectAutoScrollMargin = classInstance.Get("AutoScrollMargin");
-            JCObject val = (JCObject)retObjectAutoScrollMargin;
-            return new Size(val);
+            return new Size(retObjectAutoScrollMargin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoScrollMargin != null ? retObjectAutoScrollMargin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoScrollMargin != null ? retObjectAutoScrollMargin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -412,10 +410,9 @@ public class ScrollableControl extends system.windows.forms.Control  {
         java.lang.Object retObjectAutoScrollMinSize = null;
         try {
             retObjectAutoScrollMinSize = classInstance.Get("AutoScrollMinSize");
-            JCObject val = (JCObject)retObjectAutoScrollMinSize;
-            return new Size(val);
+            return new Size(retObjectAutoScrollMinSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAutoScrollMinSize != null ? retObjectAutoScrollMinSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAutoScrollMinSize != null ? retObjectAutoScrollMinSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -460,10 +457,9 @@ public class ScrollableControl extends system.windows.forms.Control  {
         java.lang.Object retObjectHorizontalScroll = null;
         try {
             retObjectHorizontalScroll = classInstance.Get("HorizontalScroll");
-            JCObject val = (JCObject)retObjectHorizontalScroll;
-            return new HScrollProperties(val);
+            return new HScrollProperties(retObjectHorizontalScroll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHorizontalScroll != null ? retObjectHorizontalScroll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHorizontalScroll != null ? retObjectHorizontalScroll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -482,10 +478,9 @@ public class ScrollableControl extends system.windows.forms.Control  {
         java.lang.Object retObjectVerticalScroll = null;
         try {
             retObjectVerticalScroll = classInstance.Get("VerticalScroll");
-            JCObject val = (JCObject)retObjectVerticalScroll;
-            return new VScrollProperties(val);
+            return new VScrollProperties(retObjectVerticalScroll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectVerticalScroll != null ? retObjectVerticalScroll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectVerticalScroll != null ? retObjectVerticalScroll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -204,10 +204,9 @@ public class PublicKeyInfo extends NetObject  {
         java.lang.Object retObjectAlgorithm = null;
         try {
             retObjectAlgorithm = classInstance.Get("Algorithm");
-            JCObject val = (JCObject)retObjectAlgorithm;
-            return new AlgorithmIdentifier(val);
+            return new AlgorithmIdentifier(retObjectAlgorithm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAlgorithm != null ? retObjectAlgorithm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAlgorithm != null ? retObjectAlgorithm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

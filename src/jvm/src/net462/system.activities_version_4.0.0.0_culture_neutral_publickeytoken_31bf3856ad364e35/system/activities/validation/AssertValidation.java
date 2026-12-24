@@ -187,10 +187,9 @@ public class AssertValidation extends system.activities.NativeActivity  {
         java.lang.Object retObjectAssertion = null;
         try {
             retObjectAssertion = classInstance.Get("Assertion");
-            JCObject val = (JCObject)retObjectAssertion;
-            return new InArgument_1(val);
+            return new InArgument_1(retObjectAssertion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAssertion != null ? retObjectAssertion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAssertion != null ? retObjectAssertion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -226,10 +225,9 @@ public class AssertValidation extends system.activities.NativeActivity  {
         java.lang.Object retObjectIsWarning = null;
         try {
             retObjectIsWarning = classInstance.Get("IsWarning");
-            JCObject val = (JCObject)retObjectIsWarning;
-            return new InArgument_1(val);
+            return new InArgument_1(retObjectIsWarning);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIsWarning != null ? retObjectIsWarning.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsWarning != null ? retObjectIsWarning.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -265,10 +263,9 @@ public class AssertValidation extends system.activities.NativeActivity  {
         java.lang.Object retObjectMessage = null;
         try {
             retObjectMessage = classInstance.Get("Message");
-            JCObject val = (JCObject)retObjectMessage;
-            return new InArgument_1(val);
+            return new InArgument_1(retObjectMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMessage != null ? retObjectMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMessage != null ? retObjectMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -304,10 +301,9 @@ public class AssertValidation extends system.activities.NativeActivity  {
         java.lang.Object retObjectPropertyName = null;
         try {
             retObjectPropertyName = classInstance.Get("PropertyName");
-            JCObject val = (JCObject)retObjectPropertyName;
-            return new InArgument_1(val);
+            return new InArgument_1(retObjectPropertyName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPropertyName != null ? retObjectPropertyName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPropertyName != null ? retObjectPropertyName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

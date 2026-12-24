@@ -173,10 +173,9 @@ public class SettingsProvider extends system.configuration.provider.ProviderBase
         java.lang.Object retObjectGetPropertyValues = null;
         try {
             retObjectGetPropertyValues = classInstance.Invoke("GetPropertyValues", context == null ? null : context.getJCOInstance(), collection == null ? null : collection.getJCOInstance());
-            JCObject objGetPropertyValues = (JCObject)retObjectGetPropertyValues;
-            return new SettingsPropertyValueCollection(objGetPropertyValues);
+            return new SettingsPropertyValueCollection(retObjectGetPropertyValues);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPropertyValues != null ? retObjectGetPropertyValues.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPropertyValues != null ? retObjectGetPropertyValues.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

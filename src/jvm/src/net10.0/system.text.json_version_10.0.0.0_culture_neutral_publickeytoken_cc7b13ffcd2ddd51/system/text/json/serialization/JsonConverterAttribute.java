@@ -189,10 +189,9 @@ public class JsonConverterAttribute extends system.text.json.serialization.JsonA
         java.lang.Object retObjectCreateConverter = null;
         try {
             retObjectCreateConverter = classInstance.Invoke("CreateConverter", typeToConvert == null ? null : typeToConvert.getJCOInstance());
-            JCObject objCreateConverter = (JCObject)retObjectCreateConverter;
-            return new JsonConverter(objCreateConverter);
+            return new JsonConverter(retObjectCreateConverter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateConverter != null ? retObjectCreateConverter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateConverter != null ? retObjectCreateConverter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -215,10 +214,9 @@ public class JsonConverterAttribute extends system.text.json.serialization.JsonA
         java.lang.Object retObjectConverterType = null;
         try {
             retObjectConverterType = classInstance.Get("ConverterType");
-            JCObject val = (JCObject)retObjectConverterType;
-            return new NetType(val);
+            return new NetType(retObjectConverterType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConverterType != null ? retObjectConverterType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConverterType != null ? retObjectConverterType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

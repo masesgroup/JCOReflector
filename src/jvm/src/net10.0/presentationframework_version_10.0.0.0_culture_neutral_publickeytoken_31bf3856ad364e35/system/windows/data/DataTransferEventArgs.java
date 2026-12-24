@@ -176,10 +176,9 @@ public class DataTransferEventArgs extends system.windows.RoutedEventArgs  {
         java.lang.Object retObjectTargetObject = null;
         try {
             retObjectTargetObject = classInstance.Get("TargetObject");
-            JCObject val = (JCObject)retObjectTargetObject;
-            return new DependencyObject(val);
+            return new DependencyObject(retObjectTargetObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTargetObject != null ? retObjectTargetObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTargetObject != null ? retObjectTargetObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -198,10 +197,9 @@ public class DataTransferEventArgs extends system.windows.RoutedEventArgs  {
         java.lang.Object retObjectProperty = null;
         try {
             retObjectProperty = classInstance.Get("Property");
-            JCObject val = (JCObject)retObjectProperty;
-            return new DependencyProperty(val);
+            return new DependencyProperty(retObjectProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProperty != null ? retObjectProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProperty != null ? retObjectProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

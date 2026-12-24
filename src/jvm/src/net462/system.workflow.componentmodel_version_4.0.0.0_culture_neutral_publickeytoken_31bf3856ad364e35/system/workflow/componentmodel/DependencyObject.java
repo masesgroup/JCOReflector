@@ -267,10 +267,9 @@ public class DependencyObject extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetValue = null;
         try {
             retObjectGetValue = classInstance.Invoke("GetValue", dependencyProperty == null ? null : dependencyProperty.getJCOInstance());
-            JCObject objGetValue = (JCObject)retObjectGetValue;
-            return new NetObject(objGetValue);
+            return new NetObject(retObjectGetValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValue != null ? retObjectGetValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValue != null ? retObjectGetValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -300,10 +299,9 @@ public class DependencyObject extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetValueBase = null;
         try {
             retObjectGetValueBase = classInstance.Invoke("GetValueBase", dependencyProperty == null ? null : dependencyProperty.getJCOInstance());
-            JCObject objGetValueBase = (JCObject)retObjectGetValueBase;
-            return new NetObject(objGetValueBase);
+            return new NetObject(retObjectGetValueBase);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValueBase != null ? retObjectGetValueBase.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValueBase != null ? retObjectGetValueBase.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -324,10 +322,9 @@ public class DependencyObject extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetBinding = null;
         try {
             retObjectGetBinding = classInstance.Invoke("GetBinding", dependencyProperty == null ? null : dependencyProperty.getJCOInstance());
-            JCObject objGetBinding = (JCObject)retObjectGetBinding;
-            return new ActivityBind(objGetBinding);
+            return new ActivityBind(retObjectGetBinding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBinding != null ? retObjectGetBinding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBinding != null ? retObjectGetBinding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -543,10 +540,9 @@ public class DependencyObject extends NetObject implements AutoCloseable {
         java.lang.Object retObjectUserData = null;
         try {
             retObjectUserData = classInstance.Get("UserData");
-            JCObject val = (JCObject)retObjectUserData;
-            return new IDictionaryImplementation(val);
+            return new IDictionaryImplementation(retObjectUserData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUserData != null ? retObjectUserData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUserData != null ? retObjectUserData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -576,10 +572,9 @@ public class DependencyObject extends NetObject implements AutoCloseable {
         java.lang.Object retObjectSite = null;
         try {
             retObjectSite = classInstance.Get("Site");
-            JCObject val = (JCObject)retObjectSite;
-            return new ISiteImplementation(val);
+            return new ISiteImplementation(retObjectSite);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSite != null ? retObjectSite.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSite != null ? retObjectSite.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

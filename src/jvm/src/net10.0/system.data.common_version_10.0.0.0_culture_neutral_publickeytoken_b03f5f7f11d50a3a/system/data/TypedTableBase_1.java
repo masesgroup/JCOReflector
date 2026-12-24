@@ -175,10 +175,9 @@ public class TypedTableBase_1<T extends IJCOBridgeReflected> extends system.data
         java.lang.Object retObjectCast = null;
         try {
             retObjectCast = classInstance.Invoke("Cast");
-            JCObject objCast = (JCObject)retObjectCast;
-            return new EnumerableRowCollection_1(objCast);
+            return new EnumerableRowCollection_1(retObjectCast);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCast != null ? retObjectCast.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCast != null ? retObjectCast.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

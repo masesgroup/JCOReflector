@@ -162,10 +162,9 @@ public class IResourceServiceImplementation extends NetObject implements IResour
         java.lang.Object retObjectGetResourceReader = null;
         try {
             retObjectGetResourceReader = classInstance.Invoke("GetResourceReader", info == null ? null : info.getJCOInstance());
-            JCObject objGetResourceReader = (JCObject)retObjectGetResourceReader;
-            return new IResourceReaderImplementation(objGetResourceReader);
+            return new IResourceReaderImplementation(retObjectGetResourceReader);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetResourceReader != null ? retObjectGetResourceReader.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetResourceReader != null ? retObjectGetResourceReader.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -185,10 +184,9 @@ public class IResourceServiceImplementation extends NetObject implements IResour
         java.lang.Object retObjectGetResourceWriter = null;
         try {
             retObjectGetResourceWriter = classInstance.Invoke("GetResourceWriter", info == null ? null : info.getJCOInstance());
-            JCObject objGetResourceWriter = (JCObject)retObjectGetResourceWriter;
-            return new IResourceWriterImplementation(objGetResourceWriter);
+            return new IResourceWriterImplementation(retObjectGetResourceWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetResourceWriter != null ? retObjectGetResourceWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetResourceWriter != null ? retObjectGetResourceWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

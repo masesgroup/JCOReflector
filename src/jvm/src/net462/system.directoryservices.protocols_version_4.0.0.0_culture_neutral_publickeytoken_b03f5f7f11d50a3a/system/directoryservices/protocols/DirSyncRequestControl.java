@@ -436,10 +436,9 @@ public class DirSyncRequestControl extends system.directoryservices.protocols.Di
         java.lang.Object retObjectOption = null;
         try {
             retObjectOption = classInstance.Get("Option");
-            JCObject val = (JCObject)retObjectOption;
-            return new DirectorySynchronizationOptions(val);
+            return new DirectorySynchronizationOptions(retObjectOption);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOption != null ? retObjectOption.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOption != null ? retObjectOption.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

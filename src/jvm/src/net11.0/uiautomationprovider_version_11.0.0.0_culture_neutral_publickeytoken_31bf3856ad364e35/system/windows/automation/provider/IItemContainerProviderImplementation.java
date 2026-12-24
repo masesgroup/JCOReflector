@@ -161,10 +161,9 @@ public class IItemContainerProviderImplementation extends NetObject implements I
         java.lang.Object retObjectFindItemByProperty = null;
         try {
             retObjectFindItemByProperty = classInstance.Invoke("FindItemByProperty", startAfter == null ? null : startAfter.getJCOInstance(), propertyId, value == null ? null : value.getJCOInstance());
-            JCObject objFindItemByProperty = (JCObject)retObjectFindItemByProperty;
-            return new IRawElementProviderSimpleImplementation(objFindItemByProperty);
+            return new IRawElementProviderSimpleImplementation(retObjectFindItemByProperty);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindItemByProperty != null ? retObjectFindItemByProperty.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindItemByProperty != null ? retObjectFindItemByProperty.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

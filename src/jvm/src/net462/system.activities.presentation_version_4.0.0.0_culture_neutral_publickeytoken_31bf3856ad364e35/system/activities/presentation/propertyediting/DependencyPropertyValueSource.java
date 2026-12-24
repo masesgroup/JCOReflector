@@ -385,10 +385,9 @@ public class DependencyPropertyValueSource extends system.activities.presentatio
         java.lang.Object retObjectCustomMarkupExtension = null;
         try {
             retObjectCustomMarkupExtension = classType.Get("CustomMarkupExtension");
-            JCObject val = (JCObject)retObjectCustomMarkupExtension;
-            return new DependencyPropertyValueSource(val);
+            return new DependencyPropertyValueSource(retObjectCustomMarkupExtension);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCustomMarkupExtension != null ? retObjectCustomMarkupExtension.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCustomMarkupExtension != null ? retObjectCustomMarkupExtension.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -407,10 +406,9 @@ public class DependencyPropertyValueSource extends system.activities.presentatio
         java.lang.Object retObjectDataBound = null;
         try {
             retObjectDataBound = classType.Get("DataBound");
-            JCObject val = (JCObject)retObjectDataBound;
-            return new DependencyPropertyValueSource(val);
+            return new DependencyPropertyValueSource(retObjectDataBound);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDataBound != null ? retObjectDataBound.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDataBound != null ? retObjectDataBound.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -429,10 +427,9 @@ public class DependencyPropertyValueSource extends system.activities.presentatio
         java.lang.Object retObjectDefaultValue = null;
         try {
             retObjectDefaultValue = classType.Get("DefaultValue");
-            JCObject val = (JCObject)retObjectDefaultValue;
-            return new DependencyPropertyValueSource(val);
+            return new DependencyPropertyValueSource(retObjectDefaultValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultValue != null ? retObjectDefaultValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultValue != null ? retObjectDefaultValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -451,10 +448,9 @@ public class DependencyPropertyValueSource extends system.activities.presentatio
         java.lang.Object retObjectInherited = null;
         try {
             retObjectInherited = classType.Get("Inherited");
-            JCObject val = (JCObject)retObjectInherited;
-            return new DependencyPropertyValueSource(val);
+            return new DependencyPropertyValueSource(retObjectInherited);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInherited != null ? retObjectInherited.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInherited != null ? retObjectInherited.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -473,10 +469,9 @@ public class DependencyPropertyValueSource extends system.activities.presentatio
         java.lang.Object retObjectLocal = null;
         try {
             retObjectLocal = classType.Get("Local");
-            JCObject val = (JCObject)retObjectLocal;
-            return new DependencyPropertyValueSource(val);
+            return new DependencyPropertyValueSource(retObjectLocal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocal != null ? retObjectLocal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocal != null ? retObjectLocal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -495,10 +490,9 @@ public class DependencyPropertyValueSource extends system.activities.presentatio
         java.lang.Object retObjectLocalDynamicResource = null;
         try {
             retObjectLocalDynamicResource = classType.Get("LocalDynamicResource");
-            JCObject val = (JCObject)retObjectLocalDynamicResource;
-            return new DependencyPropertyValueSource(val);
+            return new DependencyPropertyValueSource(retObjectLocalDynamicResource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocalDynamicResource != null ? retObjectLocalDynamicResource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocalDynamicResource != null ? retObjectLocalDynamicResource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -517,10 +511,9 @@ public class DependencyPropertyValueSource extends system.activities.presentatio
         java.lang.Object retObjectLocalStaticResource = null;
         try {
             retObjectLocalStaticResource = classType.Get("LocalStaticResource");
-            JCObject val = (JCObject)retObjectLocalStaticResource;
-            return new DependencyPropertyValueSource(val);
+            return new DependencyPropertyValueSource(retObjectLocalStaticResource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocalStaticResource != null ? retObjectLocalStaticResource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocalStaticResource != null ? retObjectLocalStaticResource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -539,10 +532,9 @@ public class DependencyPropertyValueSource extends system.activities.presentatio
         java.lang.Object retObjectSystemResource = null;
         try {
             retObjectSystemResource = classType.Get("SystemResource");
-            JCObject val = (JCObject)retObjectSystemResource;
-            return new DependencyPropertyValueSource(val);
+            return new DependencyPropertyValueSource(retObjectSystemResource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSystemResource != null ? retObjectSystemResource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSystemResource != null ? retObjectSystemResource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -561,10 +553,9 @@ public class DependencyPropertyValueSource extends system.activities.presentatio
         java.lang.Object retObjectTemplateBinding = null;
         try {
             retObjectTemplateBinding = classType.Get("TemplateBinding");
-            JCObject val = (JCObject)retObjectTemplateBinding;
-            return new DependencyPropertyValueSource(val);
+            return new DependencyPropertyValueSource(retObjectTemplateBinding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTemplateBinding != null ? retObjectTemplateBinding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTemplateBinding != null ? retObjectTemplateBinding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

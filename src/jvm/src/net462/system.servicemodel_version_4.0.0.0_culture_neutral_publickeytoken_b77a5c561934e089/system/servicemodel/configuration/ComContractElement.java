@@ -315,10 +315,9 @@ public class ComContractElement extends system.configuration.ConfigurationElemen
         java.lang.Object retObjectExposedMethods = null;
         try {
             retObjectExposedMethods = classInstance.Get("ExposedMethods");
-            JCObject val = (JCObject)retObjectExposedMethods;
-            return new ComMethodElementCollection(val);
+            return new ComMethodElementCollection(retObjectExposedMethods);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExposedMethods != null ? retObjectExposedMethods.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExposedMethods != null ? retObjectExposedMethods.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -354,10 +353,9 @@ public class ComContractElement extends system.configuration.ConfigurationElemen
         java.lang.Object retObjectPersistableTypes = null;
         try {
             retObjectPersistableTypes = classInstance.Get("PersistableTypes");
-            JCObject val = (JCObject)retObjectPersistableTypes;
-            return new ComPersistableTypeElementCollection(val);
+            return new ComPersistableTypeElementCollection(retObjectPersistableTypes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPersistableTypes != null ? retObjectPersistableTypes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPersistableTypes != null ? retObjectPersistableTypes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -393,10 +391,9 @@ public class ComContractElement extends system.configuration.ConfigurationElemen
         java.lang.Object retObjectUserDefinedTypes = null;
         try {
             retObjectUserDefinedTypes = classInstance.Get("UserDefinedTypes");
-            JCObject val = (JCObject)retObjectUserDefinedTypes;
-            return new ComUdtElementCollection(val);
+            return new ComUdtElementCollection(retObjectUserDefinedTypes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUserDefinedTypes != null ? retObjectUserDefinedTypes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUserDefinedTypes != null ? retObjectUserDefinedTypes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

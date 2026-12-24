@@ -302,10 +302,9 @@ public class TemplateGroup extends NetObject  {
         java.lang.Object retObjectGroupStyle = null;
         try {
             retObjectGroupStyle = classInstance.Get("GroupStyle");
-            JCObject val = (JCObject)retObjectGroupStyle;
-            return new Style(val);
+            return new Style(retObjectGroupStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGroupStyle != null ? retObjectGroupStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGroupStyle != null ? retObjectGroupStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -240,10 +240,9 @@ public class RegisterAssembly extends microsoft.build.tasks.AppDomainIsolatedTas
         java.lang.Object retObjectResolveRef = null;
         try {
             retObjectResolveRef = classInstance.Invoke("ResolveRef", assemblyToResolve == null ? null : assemblyToResolve.getJCOInstance());
-            JCObject objResolveRef = (JCObject)retObjectResolveRef;
-            return new NetObject(objResolveRef);
+            return new NetObject(retObjectResolveRef);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolveRef != null ? retObjectResolveRef.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolveRef != null ? retObjectResolveRef.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -328,10 +327,9 @@ public class RegisterAssembly extends microsoft.build.tasks.AppDomainIsolatedTas
         java.lang.Object retObjectAssemblyListFile = null;
         try {
             retObjectAssemblyListFile = classInstance.Get("AssemblyListFile");
-            JCObject val = (JCObject)retObjectAssemblyListFile;
-            return new ITaskItemImplementation(val);
+            return new ITaskItemImplementation(retObjectAssemblyListFile);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAssemblyListFile != null ? retObjectAssemblyListFile.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAssemblyListFile != null ? retObjectAssemblyListFile.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

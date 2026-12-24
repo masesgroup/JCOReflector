@@ -184,10 +184,9 @@ public class ActivityValidationServices extends NetObject  {
         java.lang.Object retObjectResolve = null;
         try {
             retObjectResolve = classType.Invoke("Resolve", root == null ? null : root.getJCOInstance(), id);
-            JCObject objResolve = (JCObject)retObjectResolve;
-            return new Activity(objResolve);
+            return new Activity(retObjectResolve);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResolve != null ? retObjectResolve.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -219,10 +218,9 @@ public class ActivityValidationServices extends NetObject  {
         java.lang.Object retObjectValidate = null;
         try {
             retObjectValidate = classType.Invoke("Validate", toValidate == null ? null : toValidate.getJCOInstance());
-            JCObject objValidate = (JCObject)retObjectValidate;
-            return new ValidationResults(objValidate);
+            return new ValidationResults(retObjectValidate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidate != null ? retObjectValidate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidate != null ? retObjectValidate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -253,10 +251,9 @@ public class ActivityValidationServices extends NetObject  {
         java.lang.Object retObjectValidate = null;
         try {
             retObjectValidate = classType.Invoke("Validate", toValidate == null ? null : toValidate.getJCOInstance(), settings == null ? null : settings.getJCOInstance());
-            JCObject objValidate = (JCObject)retObjectValidate;
-            return new ValidationResults(objValidate);
+            return new ValidationResults(retObjectValidate);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidate != null ? retObjectValidate.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidate != null ? retObjectValidate.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

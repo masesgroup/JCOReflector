@@ -314,10 +314,9 @@ public class TcpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectBeginConnect = null;
         try {
             retObjectBeginConnect = classInstance.Invoke("BeginConnect", address == null ? null : address.getJCOInstance(), port, requestCallback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginConnect = (JCObject)retObjectBeginConnect;
-            return new IAsyncResultImplementation(objBeginConnect);
+            return new IAsyncResultImplementation(retObjectBeginConnect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginConnect != null ? retObjectBeginConnect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginConnect != null ? retObjectBeginConnect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -349,10 +348,9 @@ public class TcpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectBeginConnect = null;
         try {
             retObjectBeginConnect = classInstance.Invoke("BeginConnect", toObjectFromArray(addresses), port, requestCallback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginConnect = (JCObject)retObjectBeginConnect;
-            return new IAsyncResultImplementation(objBeginConnect);
+            return new IAsyncResultImplementation(retObjectBeginConnect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginConnect != null ? retObjectBeginConnect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginConnect != null ? retObjectBeginConnect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -388,10 +386,9 @@ public class TcpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectBeginConnect = null;
         try {
             retObjectBeginConnect = classInstance.Invoke("BeginConnect", host, port, requestCallback, state == null ? null : state.getJCOInstance());
-            JCObject objBeginConnect = (JCObject)retObjectBeginConnect;
-            return new IAsyncResultImplementation(objBeginConnect);
+            return new IAsyncResultImplementation(retObjectBeginConnect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBeginConnect != null ? retObjectBeginConnect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBeginConnect != null ? retObjectBeginConnect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -424,10 +421,9 @@ public class TcpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGetStream = null;
         try {
             retObjectGetStream = classInstance.Invoke("GetStream");
-            JCObject objGetStream = (JCObject)retObjectGetStream;
-            return new NetworkStream(objGetStream);
+            return new NetworkStream(retObjectGetStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStream != null ? retObjectGetStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStream != null ? retObjectGetStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -458,10 +454,9 @@ public class TcpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectConnectAsync = null;
         try {
             retObjectConnectAsync = classInstance.Invoke("ConnectAsync", address == null ? null : address.getJCOInstance(), port);
-            JCObject objConnectAsync = (JCObject)retObjectConnectAsync;
-            return new Task(objConnectAsync);
+            return new Task(retObjectConnectAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnectAsync != null ? retObjectConnectAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnectAsync != null ? retObjectConnectAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -494,10 +489,9 @@ public class TcpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectConnectAsync = null;
         try {
             retObjectConnectAsync = classInstance.Invoke("ConnectAsync", toObjectFromArray(addresses), port);
-            JCObject objConnectAsync = (JCObject)retObjectConnectAsync;
-            return new Task(objConnectAsync);
+            return new Task(retObjectConnectAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnectAsync != null ? retObjectConnectAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnectAsync != null ? retObjectConnectAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -528,10 +522,9 @@ public class TcpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectConnectAsync = null;
         try {
             retObjectConnectAsync = classInstance.Invoke("ConnectAsync", remoteEP == null ? null : remoteEP.getJCOInstance());
-            JCObject objConnectAsync = (JCObject)retObjectConnectAsync;
-            return new Task(objConnectAsync);
+            return new Task(retObjectConnectAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnectAsync != null ? retObjectConnectAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnectAsync != null ? retObjectConnectAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -566,10 +559,9 @@ public class TcpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectConnectAsync = null;
         try {
             retObjectConnectAsync = classInstance.Invoke("ConnectAsync", host, port);
-            JCObject objConnectAsync = (JCObject)retObjectConnectAsync;
-            return new Task(objConnectAsync);
+            return new Task(retObjectConnectAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnectAsync != null ? retObjectConnectAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnectAsync != null ? retObjectConnectAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -602,10 +594,9 @@ public class TcpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectConnectAsync = null;
         try {
             retObjectConnectAsync = classInstance.Invoke("ConnectAsync", address == null ? null : address.getJCOInstance(), port, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objConnectAsync = (JCObject)retObjectConnectAsync;
-            return new ValueTask(objConnectAsync);
+            return new ValueTask(retObjectConnectAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnectAsync != null ? retObjectConnectAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnectAsync != null ? retObjectConnectAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -637,10 +628,9 @@ public class TcpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectConnectAsync = null;
         try {
             retObjectConnectAsync = classInstance.Invoke("ConnectAsync", toObjectFromArray(addresses), port, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objConnectAsync = (JCObject)retObjectConnectAsync;
-            return new ValueTask(objConnectAsync);
+            return new ValueTask(retObjectConnectAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnectAsync != null ? retObjectConnectAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnectAsync != null ? retObjectConnectAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -677,10 +667,9 @@ public class TcpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectConnectAsync = null;
         try {
             retObjectConnectAsync = classInstance.Invoke("ConnectAsync", remoteEP == null ? null : remoteEP.getJCOInstance(), cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objConnectAsync = (JCObject)retObjectConnectAsync;
-            return new ValueTask(objConnectAsync);
+            return new ValueTask(retObjectConnectAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnectAsync != null ? retObjectConnectAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnectAsync != null ? retObjectConnectAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -716,10 +705,9 @@ public class TcpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectConnectAsync = null;
         try {
             retObjectConnectAsync = classInstance.Invoke("ConnectAsync", host, port, cancellationToken == null ? null : cancellationToken.getJCOInstance());
-            JCObject objConnectAsync = (JCObject)retObjectConnectAsync;
-            return new ValueTask(objConnectAsync);
+            return new ValueTask(retObjectConnectAsync);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConnectAsync != null ? retObjectConnectAsync.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConnectAsync != null ? retObjectConnectAsync.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1543,10 +1531,9 @@ public class TcpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectLingerState = null;
         try {
             retObjectLingerState = classInstance.Get("LingerState");
-            JCObject val = (JCObject)retObjectLingerState;
-            return new LingerOption(val);
+            return new LingerOption(retObjectLingerState);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLingerState != null ? retObjectLingerState.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLingerState != null ? retObjectLingerState.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1595,10 +1582,9 @@ public class TcpClient extends NetObject implements AutoCloseable {
         java.lang.Object retObjectClient = null;
         try {
             retObjectClient = classInstance.Get("Client");
-            JCObject val = (JCObject)retObjectClient;
-            return new Socket(val);
+            return new Socket(retObjectClient);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClient != null ? retObjectClient.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClient != null ? retObjectClient.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

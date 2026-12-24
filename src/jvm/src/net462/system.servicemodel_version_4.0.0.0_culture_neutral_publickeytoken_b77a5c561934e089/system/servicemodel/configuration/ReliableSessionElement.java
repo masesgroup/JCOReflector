@@ -723,10 +723,9 @@ public class ReliableSessionElement extends system.servicemodel.configuration.Bi
         java.lang.Object retObjectReliableMessagingVersion = null;
         try {
             retObjectReliableMessagingVersion = classInstance.Get("ReliableMessagingVersion");
-            JCObject val = (JCObject)retObjectReliableMessagingVersion;
-            return new ReliableMessagingVersion(val);
+            return new ReliableMessagingVersion(retObjectReliableMessagingVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReliableMessagingVersion != null ? retObjectReliableMessagingVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReliableMessagingVersion != null ? retObjectReliableMessagingVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -797,10 +796,9 @@ public class ReliableSessionElement extends system.servicemodel.configuration.Bi
         java.lang.Object retObjectAcknowledgementInterval = null;
         try {
             retObjectAcknowledgementInterval = classInstance.Get("AcknowledgementInterval");
-            JCObject val = (JCObject)retObjectAcknowledgementInterval;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectAcknowledgementInterval);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAcknowledgementInterval != null ? retObjectAcknowledgementInterval.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAcknowledgementInterval != null ? retObjectAcknowledgementInterval.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -871,10 +869,9 @@ public class ReliableSessionElement extends system.servicemodel.configuration.Bi
         java.lang.Object retObjectInactivityTimeout = null;
         try {
             retObjectInactivityTimeout = classInstance.Get("InactivityTimeout");
-            JCObject val = (JCObject)retObjectInactivityTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectInactivityTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInactivityTimeout != null ? retObjectInactivityTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInactivityTimeout != null ? retObjectInactivityTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

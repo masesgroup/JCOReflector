@@ -181,10 +181,9 @@ public class UserNamePasswordValidator extends NetObject  {
         java.lang.Object retObjectCreateMembershipProviderValidator = null;
         try {
             retObjectCreateMembershipProviderValidator = classType.Invoke("CreateMembershipProviderValidator", provider == null ? null : provider.getJCOInstance());
-            JCObject objCreateMembershipProviderValidator = (JCObject)retObjectCreateMembershipProviderValidator;
-            return new UserNamePasswordValidator(objCreateMembershipProviderValidator);
+            return new UserNamePasswordValidator(retObjectCreateMembershipProviderValidator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateMembershipProviderValidator != null ? retObjectCreateMembershipProviderValidator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMembershipProviderValidator != null ? retObjectCreateMembershipProviderValidator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -225,10 +224,9 @@ public class UserNamePasswordValidator extends NetObject  {
         java.lang.Object retObjectNone = null;
         try {
             retObjectNone = classType.Get("None");
-            JCObject val = (JCObject)retObjectNone;
-            return new UserNamePasswordValidator(val);
+            return new UserNamePasswordValidator(retObjectNone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNone != null ? retObjectNone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNone != null ? retObjectNone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

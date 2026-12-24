@@ -260,10 +260,9 @@ public class SeekableXPathNavigator extends system.xml.xpath.XPathNavigator  {
         java.lang.Object retObjectComparePosition = null;
         try {
             retObjectComparePosition = classInstance.Invoke("ComparePosition", firstPosition, secondPosition);
-            JCObject objComparePosition = (JCObject)retObjectComparePosition;
-            return new XmlNodeOrder(objComparePosition);
+            return new XmlNodeOrder(retObjectComparePosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectComparePosition != null ? retObjectComparePosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectComparePosition != null ? retObjectComparePosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -283,10 +282,9 @@ public class SeekableXPathNavigator extends system.xml.xpath.XPathNavigator  {
         java.lang.Object retObjectGetNodeType = null;
         try {
             retObjectGetNodeType = classInstance.Invoke("GetNodeType", nodePosition);
-            JCObject objGetNodeType = (JCObject)retObjectGetNodeType;
-            return new XPathNodeType(objGetNodeType);
+            return new XPathNodeType(retObjectGetNodeType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNodeType != null ? retObjectGetNodeType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNodeType != null ? retObjectGetNodeType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

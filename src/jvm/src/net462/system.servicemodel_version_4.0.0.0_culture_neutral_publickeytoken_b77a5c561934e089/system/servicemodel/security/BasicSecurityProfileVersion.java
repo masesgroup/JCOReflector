@@ -172,10 +172,9 @@ public class BasicSecurityProfileVersion extends NetObject  {
         java.lang.Object retObjectBasicSecurityProfile10 = null;
         try {
             retObjectBasicSecurityProfile10 = classType.Get("BasicSecurityProfile10");
-            JCObject val = (JCObject)retObjectBasicSecurityProfile10;
-            return new BasicSecurityProfileVersion(val);
+            return new BasicSecurityProfileVersion(retObjectBasicSecurityProfile10);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBasicSecurityProfile10 != null ? retObjectBasicSecurityProfile10.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBasicSecurityProfile10 != null ? retObjectBasicSecurityProfile10.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

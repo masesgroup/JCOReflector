@@ -39,7 +39,6 @@ import org.mases.jcobridge.netreflection.*;
 // Import section
 import system.data.IDataRecord;
 import system.data.IDataRecordImplementation;
-import system.Single;
 import system.data.common.DbDataReader;
 import system.data.common.DbDataRecord;
 import system.data.IDataReader;

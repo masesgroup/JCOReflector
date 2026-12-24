@@ -200,10 +200,9 @@ public class EventRoute extends NetObject  {
         java.lang.Object retObjectPeekBranchNode = null;
         try {
             retObjectPeekBranchNode = classInstance.Invoke("PeekBranchNode");
-            JCObject objPeekBranchNode = (JCObject)retObjectPeekBranchNode;
-            return new NetObject(objPeekBranchNode);
+            return new NetObject(retObjectPeekBranchNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPeekBranchNode != null ? retObjectPeekBranchNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPeekBranchNode != null ? retObjectPeekBranchNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -228,10 +227,9 @@ public class EventRoute extends NetObject  {
         java.lang.Object retObjectPeekBranchSource = null;
         try {
             retObjectPeekBranchSource = classInstance.Invoke("PeekBranchSource");
-            JCObject objPeekBranchSource = (JCObject)retObjectPeekBranchSource;
-            return new NetObject(objPeekBranchSource);
+            return new NetObject(retObjectPeekBranchSource);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPeekBranchSource != null ? retObjectPeekBranchSource.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPeekBranchSource != null ? retObjectPeekBranchSource.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -256,10 +254,9 @@ public class EventRoute extends NetObject  {
         java.lang.Object retObjectPopBranchNode = null;
         try {
             retObjectPopBranchNode = classInstance.Invoke("PopBranchNode");
-            JCObject objPopBranchNode = (JCObject)retObjectPopBranchNode;
-            return new NetObject(objPopBranchNode);
+            return new NetObject(retObjectPopBranchNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPopBranchNode != null ? retObjectPopBranchNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPopBranchNode != null ? retObjectPopBranchNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

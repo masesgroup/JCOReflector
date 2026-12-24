@@ -245,10 +245,9 @@ public class ServiceTimeoutsElement extends system.servicemodel.configuration.Be
         java.lang.Object retObjectTransactionTimeout = null;
         try {
             retObjectTransactionTimeout = classInstance.Get("TransactionTimeout");
-            JCObject val = (JCObject)retObjectTransactionTimeout;
-            return new TimeSpan(val);
+            return new TimeSpan(retObjectTransactionTimeout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransactionTimeout != null ? retObjectTransactionTimeout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransactionTimeout != null ? retObjectTransactionTimeout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

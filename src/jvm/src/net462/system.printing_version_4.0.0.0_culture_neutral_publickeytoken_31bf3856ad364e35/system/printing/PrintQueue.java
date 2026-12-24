@@ -514,10 +514,9 @@ public class PrintQueue extends system.printing.PrintSystemObject  {
         java.lang.Object retObjectGetPrintCapabilitiesAsXml = null;
         try {
             retObjectGetPrintCapabilitiesAsXml = classInstance.Invoke("GetPrintCapabilitiesAsXml");
-            JCObject objGetPrintCapabilitiesAsXml = (JCObject)retObjectGetPrintCapabilitiesAsXml;
-            return new MemoryStream(objGetPrintCapabilitiesAsXml);
+            return new MemoryStream(retObjectGetPrintCapabilitiesAsXml);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPrintCapabilitiesAsXml != null ? retObjectGetPrintCapabilitiesAsXml.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPrintCapabilitiesAsXml != null ? retObjectGetPrintCapabilitiesAsXml.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -550,10 +549,9 @@ public class PrintQueue extends system.printing.PrintSystemObject  {
         java.lang.Object retObjectGetPrintCapabilitiesAsXml = null;
         try {
             retObjectGetPrintCapabilitiesAsXml = classInstance.Invoke("GetPrintCapabilitiesAsXml", printTicket == null ? null : printTicket.getJCOInstance());
-            JCObject objGetPrintCapabilitiesAsXml = (JCObject)retObjectGetPrintCapabilitiesAsXml;
-            return new MemoryStream(objGetPrintCapabilitiesAsXml);
+            return new MemoryStream(retObjectGetPrintCapabilitiesAsXml);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPrintCapabilitiesAsXml != null ? retObjectGetPrintCapabilitiesAsXml.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPrintCapabilitiesAsXml != null ? retObjectGetPrintCapabilitiesAsXml.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -588,10 +586,9 @@ public class PrintQueue extends system.printing.PrintSystemObject  {
         java.lang.Object retObjectGetPrintCapabilities = null;
         try {
             retObjectGetPrintCapabilities = classInstance.Invoke("GetPrintCapabilities");
-            JCObject objGetPrintCapabilities = (JCObject)retObjectGetPrintCapabilities;
-            return new PrintCapabilities(objGetPrintCapabilities);
+            return new PrintCapabilities(retObjectGetPrintCapabilities);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPrintCapabilities != null ? retObjectGetPrintCapabilities.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPrintCapabilities != null ? retObjectGetPrintCapabilities.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -629,10 +626,9 @@ public class PrintQueue extends system.printing.PrintSystemObject  {
         java.lang.Object retObjectGetPrintCapabilities = null;
         try {
             retObjectGetPrintCapabilities = classInstance.Invoke("GetPrintCapabilities", printTicket == null ? null : printTicket.getJCOInstance());
-            JCObject objGetPrintCapabilities = (JCObject)retObjectGetPrintCapabilities;
-            return new PrintCapabilities(objGetPrintCapabilities);
+            return new PrintCapabilities(retObjectGetPrintCapabilities);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPrintCapabilities != null ? retObjectGetPrintCapabilities.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPrintCapabilities != null ? retObjectGetPrintCapabilities.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -666,10 +662,9 @@ public class PrintQueue extends system.printing.PrintSystemObject  {
         java.lang.Object retObjectGetPrintJobInfoCollection = null;
         try {
             retObjectGetPrintJobInfoCollection = classInstance.Invoke("GetPrintJobInfoCollection");
-            JCObject objGetPrintJobInfoCollection = (JCObject)retObjectGetPrintJobInfoCollection;
-            return new PrintJobInfoCollection(objGetPrintJobInfoCollection);
+            return new PrintJobInfoCollection(retObjectGetPrintJobInfoCollection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPrintJobInfoCollection != null ? retObjectGetPrintJobInfoCollection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPrintJobInfoCollection != null ? retObjectGetPrintJobInfoCollection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -707,10 +702,9 @@ public class PrintQueue extends system.printing.PrintSystemObject  {
         java.lang.Object retObjectAddJob = null;
         try {
             retObjectAddJob = classInstance.Invoke("AddJob");
-            JCObject objAddJob = (JCObject)retObjectAddJob;
-            return new PrintSystemJobInfo(objAddJob);
+            return new PrintSystemJobInfo(retObjectAddJob);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddJob != null ? retObjectAddJob.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddJob != null ? retObjectAddJob.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -750,10 +744,9 @@ public class PrintQueue extends system.printing.PrintSystemObject  {
         java.lang.Object retObjectAddJob = null;
         try {
             retObjectAddJob = classInstance.Invoke("AddJob", jobName);
-            JCObject objAddJob = (JCObject)retObjectAddJob;
-            return new PrintSystemJobInfo(objAddJob);
+            return new PrintSystemJobInfo(retObjectAddJob);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddJob != null ? retObjectAddJob.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddJob != null ? retObjectAddJob.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -794,10 +787,9 @@ public class PrintQueue extends system.printing.PrintSystemObject  {
         java.lang.Object retObjectAddJob = null;
         try {
             retObjectAddJob = classInstance.Invoke("AddJob", jobName, printTicket == null ? null : printTicket.getJCOInstance());
-            JCObject objAddJob = (JCObject)retObjectAddJob;
-            return new PrintSystemJobInfo(objAddJob);
+            return new PrintSystemJobInfo(retObjectAddJob);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddJob != null ? retObjectAddJob.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddJob != null ? retObjectAddJob.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -850,10 +842,9 @@ public class PrintQueue extends system.printing.PrintSystemObject  {
         java.lang.Object retObjectAddJob = null;
         try {
             retObjectAddJob = classInstance.Invoke("AddJob", jobName, documentPath, fastCopy);
-            JCObject objAddJob = (JCObject)retObjectAddJob;
-            return new PrintSystemJobInfo(objAddJob);
+            return new PrintSystemJobInfo(retObjectAddJob);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddJob != null ? retObjectAddJob.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddJob != null ? retObjectAddJob.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -907,10 +898,9 @@ public class PrintQueue extends system.printing.PrintSystemObject  {
         java.lang.Object retObjectAddJob = null;
         try {
             retObjectAddJob = classInstance.Invoke("AddJob", jobName, documentPath, fastCopy, printTicket == null ? null : printTicket.getJCOInstance());
-            JCObject objAddJob = (JCObject)retObjectAddJob;
-            return new PrintSystemJobInfo(objAddJob);
+            return new PrintSystemJobInfo(retObjectAddJob);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddJob != null ? retObjectAddJob.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddJob != null ? retObjectAddJob.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -943,10 +933,9 @@ public class PrintQueue extends system.printing.PrintSystemObject  {
         java.lang.Object retObjectGetJob = null;
         try {
             retObjectGetJob = classInstance.Invoke("GetJob", jobId);
-            JCObject objGetJob = (JCObject)retObjectGetJob;
-            return new PrintSystemJobInfo(objGetJob);
+            return new PrintSystemJobInfo(retObjectGetJob);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetJob != null ? retObjectGetJob.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetJob != null ? retObjectGetJob.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -980,10 +969,9 @@ public class PrintQueue extends system.printing.PrintSystemObject  {
         java.lang.Object retObjectMergeAndValidatePrintTicket = null;
         try {
             retObjectMergeAndValidatePrintTicket = classInstance.Invoke("MergeAndValidatePrintTicket", basePrintTicket == null ? null : basePrintTicket.getJCOInstance(), deltaPrintTicket == null ? null : deltaPrintTicket.getJCOInstance());
-            JCObject objMergeAndValidatePrintTicket = (JCObject)retObjectMergeAndValidatePrintTicket;
-            return new ValidationResult(objMergeAndValidatePrintTicket);
+            return new ValidationResult(retObjectMergeAndValidatePrintTicket);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMergeAndValidatePrintTicket != null ? retObjectMergeAndValidatePrintTicket.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMergeAndValidatePrintTicket != null ? retObjectMergeAndValidatePrintTicket.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1018,10 +1006,9 @@ public class PrintQueue extends system.printing.PrintSystemObject  {
         java.lang.Object retObjectMergeAndValidatePrintTicket = null;
         try {
             retObjectMergeAndValidatePrintTicket = classInstance.Invoke("MergeAndValidatePrintTicket", basePrintTicket == null ? null : basePrintTicket.getJCOInstance(), deltaPrintTicket == null ? null : deltaPrintTicket.getJCOInstance(), scope == null ? null : scope.getJCOInstance());
-            JCObject objMergeAndValidatePrintTicket = (JCObject)retObjectMergeAndValidatePrintTicket;
-            return new ValidationResult(objMergeAndValidatePrintTicket);
+            return new ValidationResult(retObjectMergeAndValidatePrintTicket);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMergeAndValidatePrintTicket != null ? retObjectMergeAndValidatePrintTicket.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMergeAndValidatePrintTicket != null ? retObjectMergeAndValidatePrintTicket.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1061,10 +1048,9 @@ public class PrintQueue extends system.printing.PrintSystemObject  {
         java.lang.Object retObjectCreateXpsDocumentWriter = null;
         try {
             retObjectCreateXpsDocumentWriter = classType.Invoke("CreateXpsDocumentWriter", width.getJCRefOut(), height.getJCRefOut());
-            JCObject objCreateXpsDocumentWriter = (JCObject)retObjectCreateXpsDocumentWriter;
-            return new XpsDocumentWriter(objCreateXpsDocumentWriter);
+            return new XpsDocumentWriter(retObjectCreateXpsDocumentWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateXpsDocumentWriter != null ? retObjectCreateXpsDocumentWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateXpsDocumentWriter != null ? retObjectCreateXpsDocumentWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1097,10 +1083,9 @@ public class PrintQueue extends system.printing.PrintSystemObject  {
         java.lang.Object retObjectCreateXpsDocumentWriter = null;
         try {
             retObjectCreateXpsDocumentWriter = classType.Invoke("CreateXpsDocumentWriter", documentImageableArea.getJCRefOut());
-            JCObject objCreateXpsDocumentWriter = (JCObject)retObjectCreateXpsDocumentWriter;
-            return new XpsDocumentWriter(objCreateXpsDocumentWriter);
+            return new XpsDocumentWriter(retObjectCreateXpsDocumentWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateXpsDocumentWriter != null ? retObjectCreateXpsDocumentWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateXpsDocumentWriter != null ? retObjectCreateXpsDocumentWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1135,10 +1120,9 @@ public class PrintQueue extends system.printing.PrintSystemObject  {
         java.lang.Object retObjectCreateXpsDocumentWriter = null;
         try {
             retObjectCreateXpsDocumentWriter = classType.Invoke("CreateXpsDocumentWriter", documentImageableArea.getJCRefOut(), pageRangeSelection.getJCRefOut(), pageRange.getJCRefOut());
-            JCObject objCreateXpsDocumentWriter = (JCObject)retObjectCreateXpsDocumentWriter;
-            return new XpsDocumentWriter(objCreateXpsDocumentWriter);
+            return new XpsDocumentWriter(retObjectCreateXpsDocumentWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateXpsDocumentWriter != null ? retObjectCreateXpsDocumentWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateXpsDocumentWriter != null ? retObjectCreateXpsDocumentWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1160,10 +1144,9 @@ public class PrintQueue extends system.printing.PrintSystemObject  {
         java.lang.Object retObjectCreateXpsDocumentWriter = null;
         try {
             retObjectCreateXpsDocumentWriter = classType.Invoke("CreateXpsDocumentWriter", printQueue == null ? null : printQueue.getJCOInstance());
-            JCObject objCreateXpsDocumentWriter = (JCObject)retObjectCreateXpsDocumentWriter;
-            return new XpsDocumentWriter(objCreateXpsDocumentWriter);
+            return new XpsDocumentWriter(retObjectCreateXpsDocumentWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateXpsDocumentWriter != null ? retObjectCreateXpsDocumentWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateXpsDocumentWriter != null ? retObjectCreateXpsDocumentWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1203,10 +1186,9 @@ public class PrintQueue extends system.printing.PrintSystemObject  {
         java.lang.Object retObjectCreateXpsDocumentWriter = null;
         try {
             retObjectCreateXpsDocumentWriter = classType.Invoke("CreateXpsDocumentWriter", jobDescription, documentImageableArea.getJCRefOut());
-            JCObject objCreateXpsDocumentWriter = (JCObject)retObjectCreateXpsDocumentWriter;
-            return new XpsDocumentWriter(objCreateXpsDocumentWriter);
+            return new XpsDocumentWriter(retObjectCreateXpsDocumentWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateXpsDocumentWriter != null ? retObjectCreateXpsDocumentWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateXpsDocumentWriter != null ? retObjectCreateXpsDocumentWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1248,10 +1230,9 @@ public class PrintQueue extends system.printing.PrintSystemObject  {
         java.lang.Object retObjectCreateXpsDocumentWriter = null;
         try {
             retObjectCreateXpsDocumentWriter = classType.Invoke("CreateXpsDocumentWriter", jobDescription, documentImageableArea.getJCRefOut(), pageRangeSelection.getJCRefOut(), pageRange.getJCRefOut());
-            JCObject objCreateXpsDocumentWriter = (JCObject)retObjectCreateXpsDocumentWriter;
-            return new XpsDocumentWriter(objCreateXpsDocumentWriter);
+            return new XpsDocumentWriter(retObjectCreateXpsDocumentWriter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateXpsDocumentWriter != null ? retObjectCreateXpsDocumentWriter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateXpsDocumentWriter != null ? retObjectCreateXpsDocumentWriter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3430,10 +3411,9 @@ public class PrintQueue extends system.printing.PrintSystemObject  {
         java.lang.Object retObjectQueueDriver = null;
         try {
             retObjectQueueDriver = classInstance.Get("QueueDriver");
-            JCObject val = (JCObject)retObjectQueueDriver;
-            return new PrintDriver(val);
+            return new PrintDriver(retObjectQueueDriver);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectQueueDriver != null ? retObjectQueueDriver.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectQueueDriver != null ? retObjectQueueDriver.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3498,10 +3478,9 @@ public class PrintQueue extends system.printing.PrintSystemObject  {
         java.lang.Object retObjectCurrentJobSettings = null;
         try {
             retObjectCurrentJobSettings = classInstance.Get("CurrentJobSettings");
-            JCObject val = (JCObject)retObjectCurrentJobSettings;
-            return new PrintJobSettings(val);
+            return new PrintJobSettings(retObjectCurrentJobSettings);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentJobSettings != null ? retObjectCurrentJobSettings.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentJobSettings != null ? retObjectCurrentJobSettings.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3534,10 +3513,9 @@ public class PrintQueue extends system.printing.PrintSystemObject  {
         java.lang.Object retObjectQueuePort = null;
         try {
             retObjectQueuePort = classInstance.Get("QueuePort");
-            JCObject val = (JCObject)retObjectQueuePort;
-            return new PrintPort(val);
+            return new PrintPort(retObjectQueuePort);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectQueuePort != null ? retObjectQueuePort.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectQueuePort != null ? retObjectQueuePort.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3597,10 +3575,9 @@ public class PrintQueue extends system.printing.PrintSystemObject  {
         java.lang.Object retObjectQueuePrintProcessor = null;
         try {
             retObjectQueuePrintProcessor = classInstance.Get("QueuePrintProcessor");
-            JCObject val = (JCObject)retObjectQueuePrintProcessor;
-            return new PrintProcessor(val);
+            return new PrintProcessor(retObjectQueuePrintProcessor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectQueuePrintProcessor != null ? retObjectQueuePrintProcessor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectQueuePrintProcessor != null ? retObjectQueuePrintProcessor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3660,10 +3637,9 @@ public class PrintQueue extends system.printing.PrintSystemObject  {
         java.lang.Object retObjectQueueAttributes = null;
         try {
             retObjectQueueAttributes = classInstance.Get("QueueAttributes");
-            JCObject val = (JCObject)retObjectQueueAttributes;
-            return new PrintQueueAttributes(val);
+            return new PrintQueueAttributes(retObjectQueueAttributes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectQueueAttributes != null ? retObjectQueueAttributes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectQueueAttributes != null ? retObjectQueueAttributes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3696,10 +3672,9 @@ public class PrintQueue extends system.printing.PrintSystemObject  {
         java.lang.Object retObjectQueueStatus = null;
         try {
             retObjectQueueStatus = classInstance.Get("QueueStatus");
-            JCObject val = (JCObject)retObjectQueueStatus;
-            return new PrintQueueStatus(val);
+            return new PrintQueueStatus(retObjectQueueStatus);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectQueueStatus != null ? retObjectQueueStatus.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectQueueStatus != null ? retObjectQueueStatus.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3732,10 +3707,9 @@ public class PrintQueue extends system.printing.PrintSystemObject  {
         java.lang.Object retObjectHostingPrintServer = null;
         try {
             retObjectHostingPrintServer = classInstance.Get("HostingPrintServer");
-            JCObject val = (JCObject)retObjectHostingPrintServer;
-            return new PrintServer(val);
+            return new PrintServer(retObjectHostingPrintServer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHostingPrintServer != null ? retObjectHostingPrintServer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHostingPrintServer != null ? retObjectHostingPrintServer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3802,10 +3776,9 @@ public class PrintQueue extends system.printing.PrintSystemObject  {
         java.lang.Object retObjectDefaultPrintTicket = null;
         try {
             retObjectDefaultPrintTicket = classInstance.Get("DefaultPrintTicket");
-            JCObject val = (JCObject)retObjectDefaultPrintTicket;
-            return new PrintTicket(val);
+            return new PrintTicket(retObjectDefaultPrintTicket);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefaultPrintTicket != null ? retObjectDefaultPrintTicket.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefaultPrintTicket != null ? retObjectDefaultPrintTicket.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3876,10 +3849,9 @@ public class PrintQueue extends system.printing.PrintSystemObject  {
         java.lang.Object retObjectUserPrintTicket = null;
         try {
             retObjectUserPrintTicket = classInstance.Get("UserPrintTicket");
-            JCObject val = (JCObject)retObjectUserPrintTicket;
-            return new PrintTicket(val);
+            return new PrintTicket(retObjectUserPrintTicket);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUserPrintTicket != null ? retObjectUserPrintTicket.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUserPrintTicket != null ? retObjectUserPrintTicket.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

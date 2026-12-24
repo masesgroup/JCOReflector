@@ -214,10 +214,9 @@ public class OptionsValidationException extends NetException {
         java.lang.Object retObjectFailures = null;
         try {
             retObjectFailures = classInstance.Get("Failures");
-            JCObject val = (JCObject)retObjectFailures;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectFailures);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFailures != null ? retObjectFailures.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFailures != null ? retObjectFailures.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -257,10 +256,9 @@ public class OptionsValidationException extends NetException {
         java.lang.Object retObjectOptionsType = null;
         try {
             retObjectOptionsType = classInstance.Get("OptionsType");
-            JCObject val = (JCObject)retObjectOptionsType;
-            return new NetType(val);
+            return new NetType(retObjectOptionsType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOptionsType != null ? retObjectOptionsType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOptionsType != null ? retObjectOptionsType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

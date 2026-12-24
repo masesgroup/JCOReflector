@@ -206,10 +206,9 @@ public class ModuleExtensions extends NetObject  {
         java.lang.Object retObjectGetModuleVersionId = null;
         try {
             retObjectGetModuleVersionId = classType.Invoke("GetModuleVersionId", module == null ? null : module.getJCOInstance());
-            JCObject objGetModuleVersionId = (JCObject)retObjectGetModuleVersionId;
-            return new Guid(objGetModuleVersionId);
+            return new Guid(retObjectGetModuleVersionId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetModuleVersionId != null ? retObjectGetModuleVersionId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetModuleVersionId != null ? retObjectGetModuleVersionId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -890,10 +890,9 @@ public class NetTcpBindingElement extends system.servicemodel.configuration.Stan
         java.lang.Object retObjectSecurity = null;
         try {
             retObjectSecurity = classInstance.Get("Security");
-            JCObject val = (JCObject)retObjectSecurity;
-            return new NetTcpSecurityElement(val);
+            return new NetTcpSecurityElement(retObjectSecurity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurity != null ? retObjectSecurity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurity != null ? retObjectSecurity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -929,10 +928,9 @@ public class NetTcpBindingElement extends system.servicemodel.configuration.Stan
         java.lang.Object retObjectReliableSession = null;
         try {
             retObjectReliableSession = classInstance.Get("ReliableSession");
-            JCObject val = (JCObject)retObjectReliableSession;
-            return new StandardBindingOptionalReliableSessionElement(val);
+            return new StandardBindingOptionalReliableSessionElement(retObjectReliableSession);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReliableSession != null ? retObjectReliableSession.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReliableSession != null ? retObjectReliableSession.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -968,10 +966,9 @@ public class NetTcpBindingElement extends system.servicemodel.configuration.Stan
         java.lang.Object retObjectReaderQuotas = null;
         try {
             retObjectReaderQuotas = classInstance.Get("ReaderQuotas");
-            JCObject val = (JCObject)retObjectReaderQuotas;
-            return new XmlDictionaryReaderQuotasElement(val);
+            return new XmlDictionaryReaderQuotasElement(retObjectReaderQuotas);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReaderQuotas != null ? retObjectReaderQuotas.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReaderQuotas != null ? retObjectReaderQuotas.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1007,10 +1004,9 @@ public class NetTcpBindingElement extends system.servicemodel.configuration.Stan
         java.lang.Object retObjectHostNameComparisonMode = null;
         try {
             retObjectHostNameComparisonMode = classInstance.Get("HostNameComparisonMode");
-            JCObject val = (JCObject)retObjectHostNameComparisonMode;
-            return new HostNameComparisonMode(val);
+            return new HostNameComparisonMode(retObjectHostNameComparisonMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHostNameComparisonMode != null ? retObjectHostNameComparisonMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHostNameComparisonMode != null ? retObjectHostNameComparisonMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1081,10 +1077,9 @@ public class NetTcpBindingElement extends system.servicemodel.configuration.Stan
         java.lang.Object retObjectTransactionProtocol = null;
         try {
             retObjectTransactionProtocol = classInstance.Get("TransactionProtocol");
-            JCObject val = (JCObject)retObjectTransactionProtocol;
-            return new TransactionProtocol(val);
+            return new TransactionProtocol(retObjectTransactionProtocol);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransactionProtocol != null ? retObjectTransactionProtocol.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransactionProtocol != null ? retObjectTransactionProtocol.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1155,10 +1150,9 @@ public class NetTcpBindingElement extends system.servicemodel.configuration.Stan
         java.lang.Object retObjectTransferMode = null;
         try {
             retObjectTransferMode = classInstance.Get("TransferMode");
-            JCObject val = (JCObject)retObjectTransferMode;
-            return new TransferMode(val);
+            return new TransferMode(retObjectTransferMode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransferMode != null ? retObjectTransferMode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransferMode != null ? retObjectTransferMode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

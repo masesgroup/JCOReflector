@@ -269,10 +269,9 @@ public class XmlNodeEventArgs extends system.EventArgs  {
         java.lang.Object retObjectObjectBeingDeserialized = null;
         try {
             retObjectObjectBeingDeserialized = classInstance.Get("ObjectBeingDeserialized");
-            JCObject val = (JCObject)retObjectObjectBeingDeserialized;
-            return new NetObject(val);
+            return new NetObject(retObjectObjectBeingDeserialized);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectObjectBeingDeserialized != null ? retObjectObjectBeingDeserialized.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectObjectBeingDeserialized != null ? retObjectObjectBeingDeserialized.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -375,10 +374,9 @@ public class XmlNodeEventArgs extends system.EventArgs  {
         java.lang.Object retObjectNodeType = null;
         try {
             retObjectNodeType = classInstance.Get("NodeType");
-            JCObject val = (JCObject)retObjectNodeType;
-            return new XmlNodeType(val);
+            return new XmlNodeType(retObjectNodeType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNodeType != null ? retObjectNodeType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNodeType != null ? retObjectNodeType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

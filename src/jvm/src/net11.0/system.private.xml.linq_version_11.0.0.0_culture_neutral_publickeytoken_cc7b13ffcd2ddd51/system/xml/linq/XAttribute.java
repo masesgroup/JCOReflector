@@ -307,10 +307,9 @@ public class XAttribute extends system.xml.linq.XObject  {
         java.lang.Object retObjectEmptySequence = null;
         try {
             retObjectEmptySequence = classType.Get("EmptySequence");
-            JCObject val = (JCObject)retObjectEmptySequence;
-            return new IEnumerable_1Implementation(val);
+            return new IEnumerable_1Implementation(retObjectEmptySequence);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEmptySequence != null ? retObjectEmptySequence.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEmptySequence != null ? retObjectEmptySequence.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -374,10 +373,9 @@ public class XAttribute extends system.xml.linq.XObject  {
         java.lang.Object retObjectNextAttribute = null;
         try {
             retObjectNextAttribute = classInstance.Get("NextAttribute");
-            JCObject val = (JCObject)retObjectNextAttribute;
-            return new XAttribute(val);
+            return new XAttribute(retObjectNextAttribute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNextAttribute != null ? retObjectNextAttribute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNextAttribute != null ? retObjectNextAttribute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -396,10 +394,9 @@ public class XAttribute extends system.xml.linq.XObject  {
         java.lang.Object retObjectPreviousAttribute = null;
         try {
             retObjectPreviousAttribute = classInstance.Get("PreviousAttribute");
-            JCObject val = (JCObject)retObjectPreviousAttribute;
-            return new XAttribute(val);
+            return new XAttribute(retObjectPreviousAttribute);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreviousAttribute != null ? retObjectPreviousAttribute.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreviousAttribute != null ? retObjectPreviousAttribute.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -418,10 +415,9 @@ public class XAttribute extends system.xml.linq.XObject  {
         java.lang.Object retObjectName = null;
         try {
             retObjectName = classInstance.Get("Name");
-            JCObject val = (JCObject)retObjectName;
-            return new XName(val);
+            return new XName(retObjectName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectName != null ? retObjectName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectName != null ? retObjectName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

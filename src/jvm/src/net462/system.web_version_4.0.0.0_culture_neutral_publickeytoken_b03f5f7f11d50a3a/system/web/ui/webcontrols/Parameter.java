@@ -316,10 +316,9 @@ public class Parameter extends NetObject  {
         java.lang.Object retObjectConvertTypeCodeToDbType = null;
         try {
             retObjectConvertTypeCodeToDbType = classType.Invoke("ConvertTypeCodeToDbType", typeCode == null ? null : typeCode.getJCOInstance());
-            JCObject objConvertTypeCodeToDbType = (JCObject)retObjectConvertTypeCodeToDbType;
-            return new DbType(objConvertTypeCodeToDbType);
+            return new DbType(retObjectConvertTypeCodeToDbType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConvertTypeCodeToDbType != null ? retObjectConvertTypeCodeToDbType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConvertTypeCodeToDbType != null ? retObjectConvertTypeCodeToDbType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -346,10 +345,9 @@ public class Parameter extends NetObject  {
         java.lang.Object retObjectGetDatabaseType = null;
         try {
             retObjectGetDatabaseType = classInstance.Invoke("GetDatabaseType");
-            JCObject objGetDatabaseType = (JCObject)retObjectGetDatabaseType;
-            return new DbType(objGetDatabaseType);
+            return new DbType(retObjectGetDatabaseType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDatabaseType != null ? retObjectGetDatabaseType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDatabaseType != null ? retObjectGetDatabaseType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -369,10 +367,9 @@ public class Parameter extends NetObject  {
         java.lang.Object retObjectConvertDbTypeToTypeCode = null;
         try {
             retObjectConvertDbTypeToTypeCode = classType.Invoke("ConvertDbTypeToTypeCode", dbType == null ? null : dbType.getJCOInstance());
-            JCObject objConvertDbTypeToTypeCode = (JCObject)retObjectConvertDbTypeToTypeCode;
-            return new TypeCode(objConvertDbTypeToTypeCode);
+            return new TypeCode(retObjectConvertDbTypeToTypeCode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConvertDbTypeToTypeCode != null ? retObjectConvertDbTypeToTypeCode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConvertDbTypeToTypeCode != null ? retObjectConvertDbTypeToTypeCode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -591,10 +588,9 @@ public class Parameter extends NetObject  {
         java.lang.Object retObjectDbType = null;
         try {
             retObjectDbType = classInstance.Get("DbType");
-            JCObject val = (JCObject)retObjectDbType;
-            return new DbType(val);
+            return new DbType(retObjectDbType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDbType != null ? retObjectDbType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDbType != null ? retObjectDbType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -647,10 +643,9 @@ public class Parameter extends NetObject  {
         java.lang.Object retObjectDirection = null;
         try {
             retObjectDirection = classInstance.Get("Direction");
-            JCObject val = (JCObject)retObjectDirection;
-            return new ParameterDirection(val);
+            return new ParameterDirection(retObjectDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDirection != null ? retObjectDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDirection != null ? retObjectDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -813,10 +808,9 @@ public class Parameter extends NetObject  {
         java.lang.Object retObjectType = null;
         try {
             retObjectType = classInstance.Get("Type");
-            JCObject val = (JCObject)retObjectType;
-            return new TypeCode(val);
+            return new TypeCode(retObjectType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectType != null ? retObjectType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectType != null ? retObjectType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

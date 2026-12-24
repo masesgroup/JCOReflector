@@ -247,10 +247,9 @@ public class X509ClientCertificateCredentialsElement extends system.configuratio
         java.lang.Object retObjectStoreLocation = null;
         try {
             retObjectStoreLocation = classInstance.Get("StoreLocation");
-            JCObject val = (JCObject)retObjectStoreLocation;
-            return new StoreLocation(val);
+            return new StoreLocation(retObjectStoreLocation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStoreLocation != null ? retObjectStoreLocation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStoreLocation != null ? retObjectStoreLocation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -321,10 +320,9 @@ public class X509ClientCertificateCredentialsElement extends system.configuratio
         java.lang.Object retObjectStoreName = null;
         try {
             retObjectStoreName = classInstance.Get("StoreName");
-            JCObject val = (JCObject)retObjectStoreName;
-            return new StoreName(val);
+            return new StoreName(retObjectStoreName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStoreName != null ? retObjectStoreName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStoreName != null ? retObjectStoreName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -395,10 +393,9 @@ public class X509ClientCertificateCredentialsElement extends system.configuratio
         java.lang.Object retObjectX509FindType = null;
         try {
             retObjectX509FindType = classInstance.Get("X509FindType");
-            JCObject val = (JCObject)retObjectX509FindType;
-            return new X509FindType(val);
+            return new X509FindType(retObjectX509FindType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectX509FindType != null ? retObjectX509FindType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectX509FindType != null ? retObjectX509FindType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

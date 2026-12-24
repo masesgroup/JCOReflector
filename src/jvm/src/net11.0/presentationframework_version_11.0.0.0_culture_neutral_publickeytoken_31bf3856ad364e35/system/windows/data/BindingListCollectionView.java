@@ -361,10 +361,9 @@ public class BindingListCollectionView extends system.windows.data.CollectionVie
         java.lang.Object retObjectAddNew = null;
         try {
             retObjectAddNew = classInstance.Invoke("AddNew");
-            JCObject objAddNew = (JCObject)retObjectAddNew;
-            return new NetObject(objAddNew);
+            return new NetObject(retObjectAddNew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddNew != null ? retObjectAddNew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddNew != null ? retObjectAddNew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -388,10 +387,9 @@ public class BindingListCollectionView extends system.windows.data.CollectionVie
         java.lang.Object retObjectGetItemAt = null;
         try {
             retObjectGetItemAt = classInstance.Invoke("GetItemAt", index);
-            JCObject objGetItemAt = (JCObject)retObjectGetItemAt;
-            return new NetObject(objGetItemAt);
+            return new NetObject(retObjectGetItemAt);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetItemAt != null ? retObjectGetItemAt.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetItemAt != null ? retObjectGetItemAt.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -911,10 +909,9 @@ public class BindingListCollectionView extends system.windows.data.CollectionVie
         java.lang.Object retObjectLiveFilteringProperties = null;
         try {
             retObjectLiveFilteringProperties = classInstance.Get("LiveFilteringProperties");
-            JCObject val = (JCObject)retObjectLiveFilteringProperties;
-            return new ObservableCollection_1(val);
+            return new ObservableCollection_1(retObjectLiveFilteringProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLiveFilteringProperties != null ? retObjectLiveFilteringProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLiveFilteringProperties != null ? retObjectLiveFilteringProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -943,10 +940,9 @@ public class BindingListCollectionView extends system.windows.data.CollectionVie
         java.lang.Object retObjectLiveGroupingProperties = null;
         try {
             retObjectLiveGroupingProperties = classInstance.Get("LiveGroupingProperties");
-            JCObject val = (JCObject)retObjectLiveGroupingProperties;
-            return new ObservableCollection_1(val);
+            return new ObservableCollection_1(retObjectLiveGroupingProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLiveGroupingProperties != null ? retObjectLiveGroupingProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLiveGroupingProperties != null ? retObjectLiveGroupingProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -965,10 +961,9 @@ public class BindingListCollectionView extends system.windows.data.CollectionVie
         java.lang.Object retObjectLiveSortingProperties = null;
         try {
             retObjectLiveSortingProperties = classInstance.Get("LiveSortingProperties");
-            JCObject val = (JCObject)retObjectLiveSortingProperties;
-            return new ObservableCollection_1(val);
+            return new ObservableCollection_1(retObjectLiveSortingProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLiveSortingProperties != null ? retObjectLiveSortingProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLiveSortingProperties != null ? retObjectLiveSortingProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1000,10 +995,9 @@ public class BindingListCollectionView extends system.windows.data.CollectionVie
         java.lang.Object retObjectItemProperties = null;
         try {
             retObjectItemProperties = classInstance.Get("ItemProperties");
-            JCObject val = (JCObject)retObjectItemProperties;
-            return new ReadOnlyCollection_1(val);
+            return new ReadOnlyCollection_1(retObjectItemProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectItemProperties != null ? retObjectItemProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectItemProperties != null ? retObjectItemProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1022,10 +1016,9 @@ public class BindingListCollectionView extends system.windows.data.CollectionVie
         java.lang.Object retObjectNewItemPlaceholderPosition = null;
         try {
             retObjectNewItemPlaceholderPosition = classInstance.Get("NewItemPlaceholderPosition");
-            JCObject val = (JCObject)retObjectNewItemPlaceholderPosition;
-            return new NewItemPlaceholderPosition(val);
+            return new NewItemPlaceholderPosition(retObjectNewItemPlaceholderPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNewItemPlaceholderPosition != null ? retObjectNewItemPlaceholderPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNewItemPlaceholderPosition != null ? retObjectNewItemPlaceholderPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1074,10 +1067,9 @@ public class BindingListCollectionView extends system.windows.data.CollectionVie
         java.lang.Object retObjectIsLiveFiltering = null;
         try {
             retObjectIsLiveFiltering = classInstance.Get("IsLiveFiltering");
-            JCObject val = (JCObject)retObjectIsLiveFiltering;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectIsLiveFiltering);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIsLiveFiltering != null ? retObjectIsLiveFiltering.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsLiveFiltering != null ? retObjectIsLiveFiltering.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1121,10 +1113,9 @@ public class BindingListCollectionView extends system.windows.data.CollectionVie
         java.lang.Object retObjectIsLiveGrouping = null;
         try {
             retObjectIsLiveGrouping = classInstance.Get("IsLiveGrouping");
-            JCObject val = (JCObject)retObjectIsLiveGrouping;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectIsLiveGrouping);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIsLiveGrouping != null ? retObjectIsLiveGrouping.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsLiveGrouping != null ? retObjectIsLiveGrouping.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1170,10 +1161,9 @@ public class BindingListCollectionView extends system.windows.data.CollectionVie
         java.lang.Object retObjectIsLiveSorting = null;
         try {
             retObjectIsLiveSorting = classInstance.Get("IsLiveSorting");
-            JCObject val = (JCObject)retObjectIsLiveSorting;
-            return new Nullable_1(val);
+            return new Nullable_1(retObjectIsLiveSorting);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIsLiveSorting != null ? retObjectIsLiveSorting.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIsLiveSorting != null ? retObjectIsLiveSorting.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1217,10 +1207,9 @@ public class BindingListCollectionView extends system.windows.data.CollectionVie
         java.lang.Object retObjectCurrentAddItem = null;
         try {
             retObjectCurrentAddItem = classInstance.Get("CurrentAddItem");
-            JCObject val = (JCObject)retObjectCurrentAddItem;
-            return new NetObject(val);
+            return new NetObject(retObjectCurrentAddItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentAddItem != null ? retObjectCurrentAddItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentAddItem != null ? retObjectCurrentAddItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1239,10 +1228,9 @@ public class BindingListCollectionView extends system.windows.data.CollectionVie
         java.lang.Object retObjectCurrentEditItem = null;
         try {
             retObjectCurrentEditItem = classInstance.Get("CurrentEditItem");
-            JCObject val = (JCObject)retObjectCurrentEditItem;
-            return new NetObject(val);
+            return new NetObject(retObjectCurrentEditItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentEditItem != null ? retObjectCurrentEditItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentEditItem != null ? retObjectCurrentEditItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

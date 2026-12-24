@@ -174,10 +174,9 @@ public class DynamicMetaObjectBinder extends system.runtime.compilerservices.Cal
         java.lang.Object retObjectBind = null;
         try {
             retObjectBind = classInstance.Invoke("Bind", target == null ? null : target.getJCOInstance(), toObjectFromArray(args));
-            JCObject objBind = (JCObject)retObjectBind;
-            return new DynamicMetaObject(objBind);
+            return new DynamicMetaObject(retObjectBind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBind != null ? retObjectBind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBind != null ? retObjectBind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -207,10 +206,9 @@ public class DynamicMetaObjectBinder extends system.runtime.compilerservices.Cal
         java.lang.Object retObjectDefer = null;
         try {
             retObjectDefer = classInstance.Invoke("Defer", target == null ? null : target.getJCOInstance(), toObjectFromArray(args));
-            JCObject objDefer = (JCObject)retObjectDefer;
-            return new DynamicMetaObject(objDefer);
+            return new DynamicMetaObject(retObjectDefer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefer != null ? retObjectDefer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefer != null ? retObjectDefer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -239,10 +237,9 @@ public class DynamicMetaObjectBinder extends system.runtime.compilerservices.Cal
         java.lang.Object retObjectDefer = null;
         try {
             retObjectDefer = classInstance.Invoke("Defer", (java.lang.Object)toObjectFromArray(args));
-            JCObject objDefer = (JCObject)retObjectDefer;
-            return new DynamicMetaObject(objDefer);
+            return new DynamicMetaObject(retObjectDefer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDefer != null ? retObjectDefer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDefer != null ? retObjectDefer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -274,10 +271,9 @@ public class DynamicMetaObjectBinder extends system.runtime.compilerservices.Cal
         java.lang.Object retObjectBind = null;
         try {
             retObjectBind = classInstance.Invoke("Bind", toObjectFromArray(args), parameters == null ? null : parameters.getJCOInstance(), returnLabel == null ? null : returnLabel.getJCOInstance());
-            JCObject objBind = (JCObject)retObjectBind;
-            return new Expression(objBind);
+            return new Expression(retObjectBind);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBind != null ? retObjectBind.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBind != null ? retObjectBind.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -302,10 +298,9 @@ public class DynamicMetaObjectBinder extends system.runtime.compilerservices.Cal
         java.lang.Object retObjectGetUpdateExpression = null;
         try {
             retObjectGetUpdateExpression = classInstance.Invoke("GetUpdateExpression", type == null ? null : type.getJCOInstance());
-            JCObject objGetUpdateExpression = (JCObject)retObjectGetUpdateExpression;
-            return new Expression(objGetUpdateExpression);
+            return new Expression(retObjectGetUpdateExpression);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetUpdateExpression != null ? retObjectGetUpdateExpression.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetUpdateExpression != null ? retObjectGetUpdateExpression.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -328,10 +323,9 @@ public class DynamicMetaObjectBinder extends system.runtime.compilerservices.Cal
         java.lang.Object retObjectReturnType = null;
         try {
             retObjectReturnType = classInstance.Get("ReturnType");
-            JCObject val = (JCObject)retObjectReturnType;
-            return new NetType(val);
+            return new NetType(retObjectReturnType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectReturnType != null ? retObjectReturnType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectReturnType != null ? retObjectReturnType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

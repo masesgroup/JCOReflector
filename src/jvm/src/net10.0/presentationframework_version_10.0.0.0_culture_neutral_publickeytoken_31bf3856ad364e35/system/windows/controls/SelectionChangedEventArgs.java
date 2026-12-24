@@ -205,10 +205,9 @@ public class SelectionChangedEventArgs extends system.windows.RoutedEventArgs  {
         java.lang.Object retObjectAddedItems = null;
         try {
             retObjectAddedItems = classInstance.Get("AddedItems");
-            JCObject val = (JCObject)retObjectAddedItems;
-            return new IListImplementation(val);
+            return new IListImplementation(retObjectAddedItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddedItems != null ? retObjectAddedItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddedItems != null ? retObjectAddedItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -227,10 +226,9 @@ public class SelectionChangedEventArgs extends system.windows.RoutedEventArgs  {
         java.lang.Object retObjectRemovedItems = null;
         try {
             retObjectRemovedItems = classInstance.Get("RemovedItems");
-            JCObject val = (JCObject)retObjectRemovedItems;
-            return new IListImplementation(val);
+            return new IListImplementation(retObjectRemovedItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemovedItems != null ? retObjectRemovedItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemovedItems != null ? retObjectRemovedItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

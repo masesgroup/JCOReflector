@@ -337,10 +337,9 @@ public class TextRunProperties extends NetObject  {
         java.lang.Object retObjectCultureInfo = null;
         try {
             retObjectCultureInfo = classInstance.Get("CultureInfo");
-            JCObject val = (JCObject)retObjectCultureInfo;
-            return new CultureInfo(val);
+            return new CultureInfo(retObjectCultureInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCultureInfo != null ? retObjectCultureInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCultureInfo != null ? retObjectCultureInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -359,10 +358,9 @@ public class TextRunProperties extends NetObject  {
         java.lang.Object retObjectBaselineAlignment = null;
         try {
             retObjectBaselineAlignment = classInstance.Get("BaselineAlignment");
-            JCObject val = (JCObject)retObjectBaselineAlignment;
-            return new BaselineAlignment(val);
+            return new BaselineAlignment(retObjectBaselineAlignment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBaselineAlignment != null ? retObjectBaselineAlignment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBaselineAlignment != null ? retObjectBaselineAlignment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -381,10 +379,9 @@ public class TextRunProperties extends NetObject  {
         java.lang.Object retObjectBackgroundBrush = null;
         try {
             retObjectBackgroundBrush = classInstance.Get("BackgroundBrush");
-            JCObject val = (JCObject)retObjectBackgroundBrush;
-            return new Brush(val);
+            return new Brush(retObjectBackgroundBrush);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBackgroundBrush != null ? retObjectBackgroundBrush.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBackgroundBrush != null ? retObjectBackgroundBrush.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -403,10 +400,9 @@ public class TextRunProperties extends NetObject  {
         java.lang.Object retObjectForegroundBrush = null;
         try {
             retObjectForegroundBrush = classInstance.Get("ForegroundBrush");
-            JCObject val = (JCObject)retObjectForegroundBrush;
-            return new Brush(val);
+            return new Brush(retObjectForegroundBrush);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForegroundBrush != null ? retObjectForegroundBrush.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForegroundBrush != null ? retObjectForegroundBrush.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -425,10 +421,9 @@ public class TextRunProperties extends NetObject  {
         java.lang.Object retObjectNumberSubstitution = null;
         try {
             retObjectNumberSubstitution = classInstance.Get("NumberSubstitution");
-            JCObject val = (JCObject)retObjectNumberSubstitution;
-            return new NumberSubstitution(val);
+            return new NumberSubstitution(retObjectNumberSubstitution);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNumberSubstitution != null ? retObjectNumberSubstitution.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNumberSubstitution != null ? retObjectNumberSubstitution.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -447,10 +442,9 @@ public class TextRunProperties extends NetObject  {
         java.lang.Object retObjectTextEffects = null;
         try {
             retObjectTextEffects = classInstance.Get("TextEffects");
-            JCObject val = (JCObject)retObjectTextEffects;
-            return new TextEffectCollection(val);
+            return new TextEffectCollection(retObjectTextEffects);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextEffects != null ? retObjectTextEffects.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextEffects != null ? retObjectTextEffects.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -469,10 +463,9 @@ public class TextRunProperties extends NetObject  {
         java.lang.Object retObjectTypographyProperties = null;
         try {
             retObjectTypographyProperties = classInstance.Get("TypographyProperties");
-            JCObject val = (JCObject)retObjectTypographyProperties;
-            return new TextRunTypographyProperties(val);
+            return new TextRunTypographyProperties(retObjectTypographyProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTypographyProperties != null ? retObjectTypographyProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTypographyProperties != null ? retObjectTypographyProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -491,10 +484,9 @@ public class TextRunProperties extends NetObject  {
         java.lang.Object retObjectTypeface = null;
         try {
             retObjectTypeface = classInstance.Get("Typeface");
-            JCObject val = (JCObject)retObjectTypeface;
-            return new Typeface(val);
+            return new Typeface(retObjectTypeface);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTypeface != null ? retObjectTypeface.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTypeface != null ? retObjectTypeface.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -513,10 +505,9 @@ public class TextRunProperties extends NetObject  {
         java.lang.Object retObjectTextDecorations = null;
         try {
             retObjectTextDecorations = classInstance.Get("TextDecorations");
-            JCObject val = (JCObject)retObjectTextDecorations;
-            return new TextDecorationCollection(val);
+            return new TextDecorationCollection(retObjectTextDecorations);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextDecorations != null ? retObjectTextDecorations.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextDecorations != null ? retObjectTextDecorations.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -350,10 +350,9 @@ public class IGridItemProviderImplementation extends NetObject implements IGridI
         java.lang.Object retObjectContainingGrid = null;
         try {
             retObjectContainingGrid = classInstance.Get("ContainingGrid");
-            JCObject val = (JCObject)retObjectContainingGrid;
-            return new IRawElementProviderSimpleImplementation(val);
+            return new IRawElementProviderSimpleImplementation(retObjectContainingGrid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContainingGrid != null ? retObjectContainingGrid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContainingGrid != null ? retObjectContainingGrid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -352,10 +352,9 @@ public class VBArrayPrototype extends microsoft.jscript.JSObject  {
         java.lang.Object retObjecttoArray = null;
         try {
             retObjecttoArray = classType.Invoke("toArray", thisob == null ? null : thisob.getJCOInstance(), engine == null ? null : engine.getJCOInstance());
-            JCObject objtoArray = (JCObject)retObjecttoArray;
-            return new ArrayObject(objtoArray);
+            return new ArrayObject(retObjecttoArray);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjecttoArray != null ? retObjecttoArray.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjecttoArray != null ? retObjecttoArray.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -386,10 +385,9 @@ public class VBArrayPrototype extends microsoft.jscript.JSObject  {
         java.lang.Object retObjectgetItem = null;
         try {
             retObjectgetItem = classType.Invoke("getItem", thisob == null ? null : thisob.getJCOInstance(), toObjectFromArray(args));
-            JCObject objgetItem = (JCObject)retObjectgetItem;
-            return new NetObject(objgetItem);
+            return new NetObject(retObjectgetItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectgetItem != null ? retObjectgetItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectgetItem != null ? retObjectgetItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -412,10 +410,9 @@ public class VBArrayPrototype extends microsoft.jscript.JSObject  {
         java.lang.Object retObjectconstructor = null;
         try {
             retObjectconstructor = classType.Get("constructor");
-            JCObject val = (JCObject)retObjectconstructor;
-            return new VBArrayConstructor(val);
+            return new VBArrayConstructor(retObjectconstructor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectconstructor != null ? retObjectconstructor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectconstructor != null ? retObjectconstructor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

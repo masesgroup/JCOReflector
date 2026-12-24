@@ -216,10 +216,9 @@ public class BufferManager extends NetObject  {
         java.lang.Object retObjectCreateBufferManager = null;
         try {
             retObjectCreateBufferManager = classType.Invoke("CreateBufferManager", maxBufferPoolSize, maxBufferSize);
-            JCObject objCreateBufferManager = (JCObject)retObjectCreateBufferManager;
-            return new BufferManager(objCreateBufferManager);
+            return new BufferManager(retObjectCreateBufferManager);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateBufferManager != null ? retObjectCreateBufferManager.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateBufferManager != null ? retObjectCreateBufferManager.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

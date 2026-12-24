@@ -248,10 +248,9 @@ public class WhileActivity extends system.workflow.componentmodel.CompositeActiv
         java.lang.Object retObjectDynamicActivity = null;
         try {
             retObjectDynamicActivity = classInstance.Get("DynamicActivity");
-            JCObject val = (JCObject)retObjectDynamicActivity;
-            return new Activity(val);
+            return new Activity(retObjectDynamicActivity);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDynamicActivity != null ? retObjectDynamicActivity.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDynamicActivity != null ? retObjectDynamicActivity.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -281,10 +280,9 @@ public class WhileActivity extends system.workflow.componentmodel.CompositeActiv
         java.lang.Object retObjectCondition = null;
         try {
             retObjectCondition = classInstance.Get("Condition");
-            JCObject val = (JCObject)retObjectCondition;
-            return new ActivityCondition(val);
+            return new ActivityCondition(retObjectCondition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCondition != null ? retObjectCondition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCondition != null ? retObjectCondition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

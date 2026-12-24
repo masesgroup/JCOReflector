@@ -515,10 +515,9 @@ public class StickyNoteControl extends system.windows.controls.Control  {
         java.lang.Object retObjectAnchorInfo = null;
         try {
             retObjectAnchorInfo = classInstance.Get("AnchorInfo");
-            JCObject val = (JCObject)retObjectAnchorInfo;
-            return new IAnchorInfoImplementation(val);
+            return new IAnchorInfoImplementation(retObjectAnchorInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAnchorInfo != null ? retObjectAnchorInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAnchorInfo != null ? retObjectAnchorInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -545,10 +544,9 @@ public class StickyNoteControl extends system.windows.controls.Control  {
         java.lang.Object retObjectStickyNoteType = null;
         try {
             retObjectStickyNoteType = classInstance.Get("StickyNoteType");
-            JCObject val = (JCObject)retObjectStickyNoteType;
-            return new StickyNoteType(val);
+            return new StickyNoteType(retObjectStickyNoteType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStickyNoteType != null ? retObjectStickyNoteType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStickyNoteType != null ? retObjectStickyNoteType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -575,10 +573,9 @@ public class StickyNoteControl extends system.windows.controls.Control  {
         java.lang.Object retObjectCaptionFontStretch = null;
         try {
             retObjectCaptionFontStretch = classInstance.Get("CaptionFontStretch");
-            JCObject val = (JCObject)retObjectCaptionFontStretch;
-            return new FontStretch(val);
+            return new FontStretch(retObjectCaptionFontStretch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCaptionFontStretch != null ? retObjectCaptionFontStretch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCaptionFontStretch != null ? retObjectCaptionFontStretch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -630,10 +627,9 @@ public class StickyNoteControl extends system.windows.controls.Control  {
         java.lang.Object retObjectCaptionFontStyle = null;
         try {
             retObjectCaptionFontStyle = classInstance.Get("CaptionFontStyle");
-            JCObject val = (JCObject)retObjectCaptionFontStyle;
-            return new FontStyle(val);
+            return new FontStyle(retObjectCaptionFontStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCaptionFontStyle != null ? retObjectCaptionFontStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCaptionFontStyle != null ? retObjectCaptionFontStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -685,10 +681,9 @@ public class StickyNoteControl extends system.windows.controls.Control  {
         java.lang.Object retObjectCaptionFontWeight = null;
         try {
             retObjectCaptionFontWeight = classInstance.Get("CaptionFontWeight");
-            JCObject val = (JCObject)retObjectCaptionFontWeight;
-            return new FontWeight(val);
+            return new FontWeight(retObjectCaptionFontWeight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCaptionFontWeight != null ? retObjectCaptionFontWeight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCaptionFontWeight != null ? retObjectCaptionFontWeight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -740,10 +735,9 @@ public class StickyNoteControl extends system.windows.controls.Control  {
         java.lang.Object retObjectCaptionFontFamily = null;
         try {
             retObjectCaptionFontFamily = classInstance.Get("CaptionFontFamily");
-            JCObject val = (JCObject)retObjectCaptionFontFamily;
-            return new FontFamily(val);
+            return new FontFamily(retObjectCaptionFontFamily);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCaptionFontFamily != null ? retObjectCaptionFontFamily.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCaptionFontFamily != null ? retObjectCaptionFontFamily.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

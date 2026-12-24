@@ -498,10 +498,9 @@ public class MLKem extends NetObject implements AutoCloseable {
         java.lang.Object retObjectGenerateKey = null;
         try {
             retObjectGenerateKey = classType.Invoke("GenerateKey", algorithm == null ? null : algorithm.getJCOInstance());
-            JCObject objGenerateKey = (JCObject)retObjectGenerateKey;
-            return new MLKem(objGenerateKey);
+            return new MLKem(retObjectGenerateKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGenerateKey != null ? retObjectGenerateKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGenerateKey != null ? retObjectGenerateKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -534,10 +533,9 @@ public class MLKem extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportDecapsulationKey = null;
         try {
             retObjectImportDecapsulationKey = classType.Invoke("ImportDecapsulationKey", algorithm == null ? null : algorithm.getJCOInstance(), source);
-            JCObject objImportDecapsulationKey = (JCObject)retObjectImportDecapsulationKey;
-            return new MLKem(objImportDecapsulationKey);
+            return new MLKem(retObjectImportDecapsulationKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportDecapsulationKey != null ? retObjectImportDecapsulationKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportDecapsulationKey != null ? retObjectImportDecapsulationKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -570,10 +568,9 @@ public class MLKem extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportDecapsulationKey = null;
         try {
             retObjectImportDecapsulationKey = classType.Invoke("ImportDecapsulationKey", dupParam0 == null ? null : dupParam0.getJCOInstance(), dupParam1.getJCRefOut());
-            JCObject objImportDecapsulationKey = (JCObject)retObjectImportDecapsulationKey;
-            return new MLKem(objImportDecapsulationKey);
+            return new MLKem(retObjectImportDecapsulationKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportDecapsulationKey != null ? retObjectImportDecapsulationKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportDecapsulationKey != null ? retObjectImportDecapsulationKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -606,10 +603,9 @@ public class MLKem extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportEncapsulationKey = null;
         try {
             retObjectImportEncapsulationKey = classType.Invoke("ImportEncapsulationKey", algorithm == null ? null : algorithm.getJCOInstance(), source);
-            JCObject objImportEncapsulationKey = (JCObject)retObjectImportEncapsulationKey;
-            return new MLKem(objImportEncapsulationKey);
+            return new MLKem(retObjectImportEncapsulationKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportEncapsulationKey != null ? retObjectImportEncapsulationKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportEncapsulationKey != null ? retObjectImportEncapsulationKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -642,10 +638,9 @@ public class MLKem extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportEncapsulationKey = null;
         try {
             retObjectImportEncapsulationKey = classType.Invoke("ImportEncapsulationKey", dupParam0 == null ? null : dupParam0.getJCOInstance(), dupParam1.getJCRefOut());
-            JCObject objImportEncapsulationKey = (JCObject)retObjectImportEncapsulationKey;
-            return new MLKem(objImportEncapsulationKey);
+            return new MLKem(retObjectImportEncapsulationKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportEncapsulationKey != null ? retObjectImportEncapsulationKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportEncapsulationKey != null ? retObjectImportEncapsulationKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -678,10 +673,9 @@ public class MLKem extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportEncryptedPkcs8PrivateKey = null;
         try {
             retObjectImportEncryptedPkcs8PrivateKey = classType.Invoke("ImportEncryptedPkcs8PrivateKey", password, source);
-            JCObject objImportEncryptedPkcs8PrivateKey = (JCObject)retObjectImportEncryptedPkcs8PrivateKey;
-            return new MLKem(objImportEncryptedPkcs8PrivateKey);
+            return new MLKem(retObjectImportEncryptedPkcs8PrivateKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportEncryptedPkcs8PrivateKey != null ? retObjectImportEncryptedPkcs8PrivateKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportEncryptedPkcs8PrivateKey != null ? retObjectImportEncryptedPkcs8PrivateKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -714,10 +708,9 @@ public class MLKem extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportEncryptedPkcs8PrivateKey = null;
         try {
             retObjectImportEncryptedPkcs8PrivateKey = classType.Invoke("ImportEncryptedPkcs8PrivateKey", dupParam0, dupParam1.getJCRefOut());
-            JCObject objImportEncryptedPkcs8PrivateKey = (JCObject)retObjectImportEncryptedPkcs8PrivateKey;
-            return new MLKem(objImportEncryptedPkcs8PrivateKey);
+            return new MLKem(retObjectImportEncryptedPkcs8PrivateKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportEncryptedPkcs8PrivateKey != null ? retObjectImportEncryptedPkcs8PrivateKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportEncryptedPkcs8PrivateKey != null ? retObjectImportEncryptedPkcs8PrivateKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -751,10 +744,9 @@ public class MLKem extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportFromEncryptedPem = null;
         try {
             retObjectImportFromEncryptedPem = classType.Invoke("ImportFromEncryptedPem", source, passwordBytes);
-            JCObject objImportFromEncryptedPem = (JCObject)retObjectImportFromEncryptedPem;
-            return new MLKem(objImportFromEncryptedPem);
+            return new MLKem(retObjectImportFromEncryptedPem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportFromEncryptedPem != null ? retObjectImportFromEncryptedPem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportFromEncryptedPem != null ? retObjectImportFromEncryptedPem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -788,10 +780,9 @@ public class MLKem extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportFromEncryptedPem = null;
         try {
             retObjectImportFromEncryptedPem = classType.Invoke("ImportFromEncryptedPem", dupParam0, dupParam1.getJCRefOut());
-            JCObject objImportFromEncryptedPem = (JCObject)retObjectImportFromEncryptedPem;
-            return new MLKem(objImportFromEncryptedPem);
+            return new MLKem(retObjectImportFromEncryptedPem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportFromEncryptedPem != null ? retObjectImportFromEncryptedPem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportFromEncryptedPem != null ? retObjectImportFromEncryptedPem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -825,10 +816,9 @@ public class MLKem extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportFromEncryptedPem = null;
         try {
             retObjectImportFromEncryptedPem = classType.Invoke("ImportFromEncryptedPem", source, password);
-            JCObject objImportFromEncryptedPem = (JCObject)retObjectImportFromEncryptedPem;
-            return new MLKem(objImportFromEncryptedPem);
+            return new MLKem(retObjectImportFromEncryptedPem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportFromEncryptedPem != null ? retObjectImportFromEncryptedPem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportFromEncryptedPem != null ? retObjectImportFromEncryptedPem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -861,10 +851,9 @@ public class MLKem extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportFromPem = null;
         try {
             retObjectImportFromPem = classType.Invoke("ImportFromPem", source);
-            JCObject objImportFromPem = (JCObject)retObjectImportFromPem;
-            return new MLKem(objImportFromPem);
+            return new MLKem(retObjectImportFromPem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportFromPem != null ? retObjectImportFromPem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportFromPem != null ? retObjectImportFromPem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -896,10 +885,9 @@ public class MLKem extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportPkcs8PrivateKey = null;
         try {
             retObjectImportPkcs8PrivateKey = classType.Invoke("ImportPkcs8PrivateKey", (java.lang.Object)source);
-            JCObject objImportPkcs8PrivateKey = (JCObject)retObjectImportPkcs8PrivateKey;
-            return new MLKem(objImportPkcs8PrivateKey);
+            return new MLKem(retObjectImportPkcs8PrivateKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportPkcs8PrivateKey != null ? retObjectImportPkcs8PrivateKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportPkcs8PrivateKey != null ? retObjectImportPkcs8PrivateKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -931,10 +919,9 @@ public class MLKem extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportPkcs8PrivateKey = null;
         try {
             retObjectImportPkcs8PrivateKey = classType.Invoke("ImportPkcs8PrivateKey", (java.lang.Object)dupParam0.getJCRefOut());
-            JCObject objImportPkcs8PrivateKey = (JCObject)retObjectImportPkcs8PrivateKey;
-            return new MLKem(objImportPkcs8PrivateKey);
+            return new MLKem(retObjectImportPkcs8PrivateKey);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportPkcs8PrivateKey != null ? retObjectImportPkcs8PrivateKey.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportPkcs8PrivateKey != null ? retObjectImportPkcs8PrivateKey.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -967,10 +954,9 @@ public class MLKem extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportPrivateSeed = null;
         try {
             retObjectImportPrivateSeed = classType.Invoke("ImportPrivateSeed", algorithm == null ? null : algorithm.getJCOInstance(), source);
-            JCObject objImportPrivateSeed = (JCObject)retObjectImportPrivateSeed;
-            return new MLKem(objImportPrivateSeed);
+            return new MLKem(retObjectImportPrivateSeed);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportPrivateSeed != null ? retObjectImportPrivateSeed.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportPrivateSeed != null ? retObjectImportPrivateSeed.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1003,10 +989,9 @@ public class MLKem extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportPrivateSeed = null;
         try {
             retObjectImportPrivateSeed = classType.Invoke("ImportPrivateSeed", dupParam0 == null ? null : dupParam0.getJCOInstance(), dupParam1.getJCRefOut());
-            JCObject objImportPrivateSeed = (JCObject)retObjectImportPrivateSeed;
-            return new MLKem(objImportPrivateSeed);
+            return new MLKem(retObjectImportPrivateSeed);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportPrivateSeed != null ? retObjectImportPrivateSeed.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportPrivateSeed != null ? retObjectImportPrivateSeed.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1038,10 +1023,9 @@ public class MLKem extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportSubjectPublicKeyInfo = null;
         try {
             retObjectImportSubjectPublicKeyInfo = classType.Invoke("ImportSubjectPublicKeyInfo", (java.lang.Object)source);
-            JCObject objImportSubjectPublicKeyInfo = (JCObject)retObjectImportSubjectPublicKeyInfo;
-            return new MLKem(objImportSubjectPublicKeyInfo);
+            return new MLKem(retObjectImportSubjectPublicKeyInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportSubjectPublicKeyInfo != null ? retObjectImportSubjectPublicKeyInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportSubjectPublicKeyInfo != null ? retObjectImportSubjectPublicKeyInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1073,10 +1057,9 @@ public class MLKem extends NetObject implements AutoCloseable {
         java.lang.Object retObjectImportSubjectPublicKeyInfo = null;
         try {
             retObjectImportSubjectPublicKeyInfo = classType.Invoke("ImportSubjectPublicKeyInfo", (java.lang.Object)dupParam0.getJCRefOut());
-            JCObject objImportSubjectPublicKeyInfo = (JCObject)retObjectImportSubjectPublicKeyInfo;
-            return new MLKem(objImportSubjectPublicKeyInfo);
+            return new MLKem(retObjectImportSubjectPublicKeyInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImportSubjectPublicKeyInfo != null ? retObjectImportSubjectPublicKeyInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImportSubjectPublicKeyInfo != null ? retObjectImportSubjectPublicKeyInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1278,10 +1261,9 @@ public class MLKem extends NetObject implements AutoCloseable {
         java.lang.Object retObjectAlgorithm = null;
         try {
             retObjectAlgorithm = classInstance.Get("Algorithm");
-            JCObject val = (JCObject)retObjectAlgorithm;
-            return new MLKemAlgorithm(val);
+            return new MLKemAlgorithm(retObjectAlgorithm);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAlgorithm != null ? retObjectAlgorithm.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAlgorithm != null ? retObjectAlgorithm.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

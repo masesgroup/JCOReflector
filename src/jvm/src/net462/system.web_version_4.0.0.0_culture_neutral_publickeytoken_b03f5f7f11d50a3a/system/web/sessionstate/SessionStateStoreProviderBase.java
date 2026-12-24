@@ -197,10 +197,9 @@ public class SessionStateStoreProviderBase extends system.configuration.provider
         java.lang.Object retObjectCreateNewStoreData = null;
         try {
             retObjectCreateNewStoreData = classInstance.Invoke("CreateNewStoreData", context == null ? null : context.getJCOInstance(), timeout);
-            JCObject objCreateNewStoreData = (JCObject)retObjectCreateNewStoreData;
-            return new SessionStateStoreData(objCreateNewStoreData);
+            return new SessionStateStoreData(retObjectCreateNewStoreData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateNewStoreData != null ? retObjectCreateNewStoreData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateNewStoreData != null ? retObjectCreateNewStoreData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -225,10 +224,9 @@ public class SessionStateStoreProviderBase extends system.configuration.provider
         java.lang.Object retObjectGetItem = null;
         try {
             retObjectGetItem = classInstance.Invoke("GetItem", context == null ? null : context.getJCOInstance(), id, locked.getJCRefOut(), lockAge.getJCRefOut(), lockId.getJCRefOut(), actions.getJCRefOut());
-            JCObject objGetItem = (JCObject)retObjectGetItem;
-            return new SessionStateStoreData(objGetItem);
+            return new SessionStateStoreData(retObjectGetItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetItem != null ? retObjectGetItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetItem != null ? retObjectGetItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -253,10 +251,9 @@ public class SessionStateStoreProviderBase extends system.configuration.provider
         java.lang.Object retObjectGetItemExclusive = null;
         try {
             retObjectGetItemExclusive = classInstance.Invoke("GetItemExclusive", context == null ? null : context.getJCOInstance(), id, locked.getJCRefOut(), lockAge.getJCRefOut(), lockId.getJCRefOut(), actions.getJCRefOut());
-            JCObject objGetItemExclusive = (JCObject)retObjectGetItemExclusive;
-            return new SessionStateStoreData(objGetItemExclusive);
+            return new SessionStateStoreData(retObjectGetItemExclusive);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetItemExclusive != null ? retObjectGetItemExclusive.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetItemExclusive != null ? retObjectGetItemExclusive.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

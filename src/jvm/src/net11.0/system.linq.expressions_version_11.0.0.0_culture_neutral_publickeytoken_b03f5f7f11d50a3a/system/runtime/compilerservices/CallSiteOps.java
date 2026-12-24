@@ -216,10 +216,9 @@ public class CallSiteOps extends NetObject  {
         java.lang.Object retObjectCreateMatchmaker = null;
         try {
             retObjectCreateMatchmaker = classType.Invoke("CreateMatchmaker", site == null ? null : site.getJCOInstance());
-            JCObject objCreateMatchmaker = (JCObject)retObjectCreateMatchmaker;
-            return new CallSite_1(objCreateMatchmaker);
+            return new CallSite_1(retObjectCreateMatchmaker);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateMatchmaker != null ? retObjectCreateMatchmaker.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateMatchmaker != null ? retObjectCreateMatchmaker.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -251,10 +250,9 @@ public class CallSiteOps extends NetObject  {
         java.lang.Object retObjectGetRuleCache = null;
         try {
             retObjectGetRuleCache = classType.Invoke("GetRuleCache", site == null ? null : site.getJCOInstance());
-            JCObject objGetRuleCache = (JCObject)retObjectGetRuleCache;
-            return new RuleCache_1(objGetRuleCache);
+            return new RuleCache_1(retObjectGetRuleCache);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetRuleCache != null ? retObjectGetRuleCache.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetRuleCache != null ? retObjectGetRuleCache.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -189,10 +189,9 @@ public class DispatchContext extends NetObject  {
         java.lang.Object retObjectResponseMessage = null;
         try {
             retObjectResponseMessage = classInstance.Get("ResponseMessage");
-            JCObject val = (JCObject)retObjectResponseMessage;
-            return new RequestSecurityTokenResponse(val);
+            return new RequestSecurityTokenResponse(retObjectResponseMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectResponseMessage != null ? retObjectResponseMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectResponseMessage != null ? retObjectResponseMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -228,10 +227,9 @@ public class DispatchContext extends NetObject  {
         java.lang.Object retObjectRequestMessage = null;
         try {
             retObjectRequestMessage = classInstance.Get("RequestMessage");
-            JCObject val = (JCObject)retObjectRequestMessage;
-            return new WSTrustMessage(val);
+            return new WSTrustMessage(retObjectRequestMessage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRequestMessage != null ? retObjectRequestMessage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRequestMessage != null ? retObjectRequestMessage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -267,10 +265,9 @@ public class DispatchContext extends NetObject  {
         java.lang.Object retObjectSecurityTokenService = null;
         try {
             retObjectSecurityTokenService = classInstance.Get("SecurityTokenService");
-            JCObject val = (JCObject)retObjectSecurityTokenService;
-            return new SecurityTokenService(val);
+            return new SecurityTokenService(retObjectSecurityTokenService);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecurityTokenService != null ? retObjectSecurityTokenService.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecurityTokenService != null ? retObjectSecurityTokenService.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -306,10 +303,9 @@ public class DispatchContext extends NetObject  {
         java.lang.Object retObjectPrincipal = null;
         try {
             retObjectPrincipal = classInstance.Get("Principal");
-            JCObject val = (JCObject)retObjectPrincipal;
-            return new ClaimsPrincipal(val);
+            return new ClaimsPrincipal(retObjectPrincipal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPrincipal != null ? retObjectPrincipal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPrincipal != null ? retObjectPrincipal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

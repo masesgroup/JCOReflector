@@ -372,10 +372,9 @@ public class Interop extends system.activities.NativeActivity  {
         java.lang.Object retObjectActivityProperties = null;
         try {
             retObjectActivityProperties = classInstance.Get("ActivityProperties");
-            JCObject val = (JCObject)retObjectActivityProperties;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectActivityProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivityProperties != null ? retObjectActivityProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivityProperties != null ? retObjectActivityProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -396,10 +395,9 @@ public class Interop extends system.activities.NativeActivity  {
         java.lang.Object retObjectActivityMetaProperties = null;
         try {
             retObjectActivityMetaProperties = classInstance.Get("ActivityMetaProperties");
-            JCObject val = (JCObject)retObjectActivityMetaProperties;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectActivityMetaProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivityMetaProperties != null ? retObjectActivityMetaProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivityMetaProperties != null ? retObjectActivityMetaProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -418,10 +416,9 @@ public class Interop extends system.activities.NativeActivity  {
         java.lang.Object retObjectActivityType = null;
         try {
             retObjectActivityType = classInstance.Get("ActivityType");
-            JCObject val = (JCObject)retObjectActivityType;
-            return new NetType(val);
+            return new NetType(retObjectActivityType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectActivityType != null ? retObjectActivityType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectActivityType != null ? retObjectActivityType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

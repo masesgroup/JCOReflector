@@ -175,10 +175,9 @@ public class WebManagementEvent extends system.web.management.WebBaseEvent  {
         java.lang.Object retObjectProcessInformation = null;
         try {
             retObjectProcessInformation = classInstance.Get("ProcessInformation");
-            JCObject val = (JCObject)retObjectProcessInformation;
-            return new WebProcessInformation(val);
+            return new WebProcessInformation(retObjectProcessInformation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectProcessInformation != null ? retObjectProcessInformation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectProcessInformation != null ? retObjectProcessInformation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

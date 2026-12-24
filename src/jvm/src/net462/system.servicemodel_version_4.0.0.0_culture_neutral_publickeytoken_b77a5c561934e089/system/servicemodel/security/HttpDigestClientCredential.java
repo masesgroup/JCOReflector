@@ -175,10 +175,9 @@ public class HttpDigestClientCredential extends NetObject  {
         java.lang.Object retObjectClientCredential = null;
         try {
             retObjectClientCredential = classInstance.Get("ClientCredential");
-            JCObject val = (JCObject)retObjectClientCredential;
-            return new NetworkCredential(val);
+            return new NetworkCredential(retObjectClientCredential);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientCredential != null ? retObjectClientCredential.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientCredential != null ? retObjectClientCredential.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -230,10 +229,9 @@ public class HttpDigestClientCredential extends NetObject  {
         java.lang.Object retObjectAllowedImpersonationLevel = null;
         try {
             retObjectAllowedImpersonationLevel = classInstance.Get("AllowedImpersonationLevel");
-            JCObject val = (JCObject)retObjectAllowedImpersonationLevel;
-            return new TokenImpersonationLevel(val);
+            return new TokenImpersonationLevel(retObjectAllowedImpersonationLevel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAllowedImpersonationLevel != null ? retObjectAllowedImpersonationLevel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAllowedImpersonationLevel != null ? retObjectAllowedImpersonationLevel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

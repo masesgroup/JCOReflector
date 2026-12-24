@@ -159,10 +159,9 @@ public class IReferenceServiceImplementation extends NetObject implements IRefer
         java.lang.Object retObjectGetComponent = null;
         try {
             retObjectGetComponent = classInstance.Invoke("GetComponent", reference == null ? null : reference.getJCOInstance());
-            JCObject objGetComponent = (JCObject)retObjectGetComponent;
-            return new IComponentImplementation(objGetComponent);
+            return new IComponentImplementation(retObjectGetComponent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetComponent != null ? retObjectGetComponent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetComponent != null ? retObjectGetComponent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -182,10 +181,9 @@ public class IReferenceServiceImplementation extends NetObject implements IRefer
         java.lang.Object retObjectGetReference = null;
         try {
             retObjectGetReference = classInstance.Invoke("GetReference", name);
-            JCObject objGetReference = (JCObject)retObjectGetReference;
-            return new NetObject(objGetReference);
+            return new NetObject(retObjectGetReference);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetReference != null ? retObjectGetReference.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetReference != null ? retObjectGetReference.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

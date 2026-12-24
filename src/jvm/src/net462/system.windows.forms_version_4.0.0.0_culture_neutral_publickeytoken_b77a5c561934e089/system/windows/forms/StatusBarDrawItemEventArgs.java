@@ -226,10 +226,9 @@ public class StatusBarDrawItemEventArgs extends system.windows.forms.DrawItemEve
         java.lang.Object retObjectPanel = null;
         try {
             retObjectPanel = classInstance.Get("Panel");
-            JCObject val = (JCObject)retObjectPanel;
-            return new StatusBarPanel(val);
+            return new StatusBarPanel(retObjectPanel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPanel != null ? retObjectPanel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPanel != null ? retObjectPanel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

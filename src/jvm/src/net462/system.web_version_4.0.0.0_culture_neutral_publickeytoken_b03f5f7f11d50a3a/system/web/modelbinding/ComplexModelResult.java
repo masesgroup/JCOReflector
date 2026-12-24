@@ -193,10 +193,9 @@ public class ComplexModelResult extends NetObject  {
         java.lang.Object retObjectModel = null;
         try {
             retObjectModel = classInstance.Get("Model");
-            JCObject val = (JCObject)retObjectModel;
-            return new NetObject(val);
+            return new NetObject(retObjectModel);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectModel != null ? retObjectModel.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectModel != null ? retObjectModel.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -232,10 +231,9 @@ public class ComplexModelResult extends NetObject  {
         java.lang.Object retObjectValidationNode = null;
         try {
             retObjectValidationNode = classInstance.Get("ValidationNode");
-            JCObject val = (JCObject)retObjectValidationNode;
-            return new ModelValidationNode(val);
+            return new ModelValidationNode(retObjectValidationNode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectValidationNode != null ? retObjectValidationNode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectValidationNode != null ? retObjectValidationNode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

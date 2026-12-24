@@ -232,10 +232,9 @@ public class MetadataSizes extends NetObject  {
         java.lang.Object retObjectExternalRowCounts = null;
         try {
             retObjectExternalRowCounts = classInstance.Get("ExternalRowCounts");
-            JCObject val = (JCObject)retObjectExternalRowCounts;
-            return new ImmutableArray_1(val);
+            return new ImmutableArray_1(retObjectExternalRowCounts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExternalRowCounts != null ? retObjectExternalRowCounts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExternalRowCounts != null ? retObjectExternalRowCounts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -254,10 +253,9 @@ public class MetadataSizes extends NetObject  {
         java.lang.Object retObjectHeapSizes = null;
         try {
             retObjectHeapSizes = classInstance.Get("HeapSizes");
-            JCObject val = (JCObject)retObjectHeapSizes;
-            return new ImmutableArray_1(val);
+            return new ImmutableArray_1(retObjectHeapSizes);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHeapSizes != null ? retObjectHeapSizes.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHeapSizes != null ? retObjectHeapSizes.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -276,10 +274,9 @@ public class MetadataSizes extends NetObject  {
         java.lang.Object retObjectRowCounts = null;
         try {
             retObjectRowCounts = classInstance.Get("RowCounts");
-            JCObject val = (JCObject)retObjectRowCounts;
-            return new ImmutableArray_1(val);
+            return new ImmutableArray_1(retObjectRowCounts);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRowCounts != null ? retObjectRowCounts.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRowCounts != null ? retObjectRowCounts.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

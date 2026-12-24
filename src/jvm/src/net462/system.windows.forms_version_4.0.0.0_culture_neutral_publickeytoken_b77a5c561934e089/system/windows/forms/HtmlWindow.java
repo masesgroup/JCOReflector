@@ -229,10 +229,9 @@ public class HtmlWindow extends NetObject  {
         java.lang.Object retObjectOpen = null;
         try {
             retObjectOpen = classInstance.Invoke("Open", urlString, target, windowOptions, replaceEntry);
-            JCObject objOpen = (JCObject)retObjectOpen;
-            return new HtmlWindow(objOpen);
+            return new HtmlWindow(retObjectOpen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -255,10 +254,9 @@ public class HtmlWindow extends NetObject  {
         java.lang.Object retObjectOpen = null;
         try {
             retObjectOpen = classInstance.Invoke("Open", url == null ? null : url.getJCOInstance(), target, windowOptions, replaceEntry);
-            JCObject objOpen = (JCObject)retObjectOpen;
-            return new HtmlWindow(objOpen);
+            return new HtmlWindow(retObjectOpen);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpen != null ? retObjectOpen.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -279,10 +277,9 @@ public class HtmlWindow extends NetObject  {
         java.lang.Object retObjectOpenNew = null;
         try {
             retObjectOpenNew = classInstance.Invoke("OpenNew", urlString, windowOptions);
-            JCObject objOpenNew = (JCObject)retObjectOpenNew;
-            return new HtmlWindow(objOpenNew);
+            return new HtmlWindow(retObjectOpenNew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenNew != null ? retObjectOpenNew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenNew != null ? retObjectOpenNew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -303,10 +300,9 @@ public class HtmlWindow extends NetObject  {
         java.lang.Object retObjectOpenNew = null;
         try {
             retObjectOpenNew = classInstance.Invoke("OpenNew", url == null ? null : url.getJCOInstance(), windowOptions);
-            JCObject objOpenNew = (JCObject)retObjectOpenNew;
-            return new HtmlWindow(objOpenNew);
+            return new HtmlWindow(retObjectOpenNew);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpenNew != null ? retObjectOpenNew.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpenNew != null ? retObjectOpenNew.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -598,10 +594,9 @@ public class HtmlWindow extends NetObject  {
         java.lang.Object retObjectPosition = null;
         try {
             retObjectPosition = classInstance.Get("Position");
-            JCObject val = (JCObject)retObjectPosition;
-            return new Point(val);
+            return new Point(retObjectPosition);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPosition != null ? retObjectPosition.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPosition != null ? retObjectPosition.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -620,10 +615,9 @@ public class HtmlWindow extends NetObject  {
         java.lang.Object retObjectSize = null;
         try {
             retObjectSize = classInstance.Get("Size");
-            JCObject val = (JCObject)retObjectSize;
-            return new Size(val);
+            return new Size(retObjectSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSize != null ? retObjectSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSize != null ? retObjectSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -659,10 +653,9 @@ public class HtmlWindow extends NetObject  {
         java.lang.Object retObjectDomWindow = null;
         try {
             retObjectDomWindow = classInstance.Get("DomWindow");
-            JCObject val = (JCObject)retObjectDomWindow;
-            return new NetObject(val);
+            return new NetObject(retObjectDomWindow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDomWindow != null ? retObjectDomWindow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDomWindow != null ? retObjectDomWindow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -772,10 +765,9 @@ public class HtmlWindow extends NetObject  {
         java.lang.Object retObjectUrl = null;
         try {
             retObjectUrl = classInstance.Get("Url");
-            JCObject val = (JCObject)retObjectUrl;
-            return new Uri(val);
+            return new Uri(retObjectUrl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUrl != null ? retObjectUrl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUrl != null ? retObjectUrl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -794,10 +786,9 @@ public class HtmlWindow extends NetObject  {
         java.lang.Object retObjectDocument = null;
         try {
             retObjectDocument = classInstance.Get("Document");
-            JCObject val = (JCObject)retObjectDocument;
-            return new HtmlDocument(val);
+            return new HtmlDocument(retObjectDocument);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDocument != null ? retObjectDocument.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDocument != null ? retObjectDocument.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -816,10 +807,9 @@ public class HtmlWindow extends NetObject  {
         java.lang.Object retObjectWindowFrameElement = null;
         try {
             retObjectWindowFrameElement = classInstance.Get("WindowFrameElement");
-            JCObject val = (JCObject)retObjectWindowFrameElement;
-            return new HtmlElement(val);
+            return new HtmlElement(retObjectWindowFrameElement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWindowFrameElement != null ? retObjectWindowFrameElement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWindowFrameElement != null ? retObjectWindowFrameElement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -838,10 +828,9 @@ public class HtmlWindow extends NetObject  {
         java.lang.Object retObjectHistory = null;
         try {
             retObjectHistory = classInstance.Get("History");
-            JCObject val = (JCObject)retObjectHistory;
-            return new HtmlHistory(val);
+            return new HtmlHistory(retObjectHistory);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectHistory != null ? retObjectHistory.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectHistory != null ? retObjectHistory.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -860,10 +849,9 @@ public class HtmlWindow extends NetObject  {
         java.lang.Object retObjectOpener = null;
         try {
             retObjectOpener = classInstance.Get("Opener");
-            JCObject val = (JCObject)retObjectOpener;
-            return new HtmlWindow(val);
+            return new HtmlWindow(retObjectOpener);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpener != null ? retObjectOpener.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpener != null ? retObjectOpener.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -882,10 +870,9 @@ public class HtmlWindow extends NetObject  {
         java.lang.Object retObjectParent = null;
         try {
             retObjectParent = classInstance.Get("Parent");
-            JCObject val = (JCObject)retObjectParent;
-            return new HtmlWindow(val);
+            return new HtmlWindow(retObjectParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParent != null ? retObjectParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -904,10 +891,9 @@ public class HtmlWindow extends NetObject  {
         java.lang.Object retObjectFrames = null;
         try {
             retObjectFrames = classInstance.Get("Frames");
-            JCObject val = (JCObject)retObjectFrames;
-            return new HtmlWindowCollection(val);
+            return new HtmlWindowCollection(retObjectFrames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFrames != null ? retObjectFrames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFrames != null ? retObjectFrames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

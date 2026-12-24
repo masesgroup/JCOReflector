@@ -237,10 +237,9 @@ public class ArgIterator extends system.ValueType  {
         java.lang.Object retObjectGetNextArgType = null;
         try {
             retObjectGetNextArgType = classInstance.Invoke("GetNextArgType");
-            JCObject objGetNextArgType = (JCObject)retObjectGetNextArgType;
-            return new RuntimeTypeHandle(objGetNextArgType);
+            return new RuntimeTypeHandle(retObjectGetNextArgType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNextArgType != null ? retObjectGetNextArgType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNextArgType != null ? retObjectGetNextArgType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -259,10 +258,9 @@ public class ArgIterator extends system.ValueType  {
         java.lang.Object retObjectGetNextArg = null;
         try {
             retObjectGetNextArg = classInstance.Invoke("GetNextArg");
-            JCObject objGetNextArg = (JCObject)retObjectGetNextArg;
-            return new TypedReference(objGetNextArg);
+            return new TypedReference(retObjectGetNextArg);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNextArg != null ? retObjectGetNextArg.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNextArg != null ? retObjectGetNextArg.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -283,10 +281,9 @@ public class ArgIterator extends system.ValueType  {
         java.lang.Object retObjectGetNextArg = null;
         try {
             retObjectGetNextArg = classInstance.Invoke("GetNextArg", rth == null ? null : rth.getJCOInstance());
-            JCObject objGetNextArg = (JCObject)retObjectGetNextArg;
-            return new TypedReference(objGetNextArg);
+            return new TypedReference(retObjectGetNextArg);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetNextArg != null ? retObjectGetNextArg.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetNextArg != null ? retObjectGetNextArg.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

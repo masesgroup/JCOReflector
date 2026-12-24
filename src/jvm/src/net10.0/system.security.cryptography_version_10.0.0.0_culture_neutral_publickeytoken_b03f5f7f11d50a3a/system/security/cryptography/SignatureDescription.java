@@ -231,10 +231,9 @@ public class SignatureDescription extends NetObject  {
         java.lang.Object retObjectCreateDeformatter = null;
         try {
             retObjectCreateDeformatter = classInstance.Invoke("CreateDeformatter", key == null ? null : key.getJCOInstance());
-            JCObject objCreateDeformatter = (JCObject)retObjectCreateDeformatter;
-            return new AsymmetricSignatureDeformatter(objCreateDeformatter);
+            return new AsymmetricSignatureDeformatter(retObjectCreateDeformatter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDeformatter != null ? retObjectCreateDeformatter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDeformatter != null ? retObjectCreateDeformatter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -268,10 +267,9 @@ public class SignatureDescription extends NetObject  {
         java.lang.Object retObjectCreateFormatter = null;
         try {
             retObjectCreateFormatter = classInstance.Invoke("CreateFormatter", key == null ? null : key.getJCOInstance());
-            JCObject objCreateFormatter = (JCObject)retObjectCreateFormatter;
-            return new AsymmetricSignatureFormatter(objCreateFormatter);
+            return new AsymmetricSignatureFormatter(retObjectCreateFormatter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateFormatter != null ? retObjectCreateFormatter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateFormatter != null ? retObjectCreateFormatter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -304,10 +302,9 @@ public class SignatureDescription extends NetObject  {
         java.lang.Object retObjectCreateDigest = null;
         try {
             retObjectCreateDigest = classInstance.Invoke("CreateDigest");
-            JCObject objCreateDigest = (JCObject)retObjectCreateDigest;
-            return new HashAlgorithm(objCreateDigest);
+            return new HashAlgorithm(retObjectCreateDigest);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateDigest != null ? retObjectCreateDigest.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateDigest != null ? retObjectCreateDigest.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

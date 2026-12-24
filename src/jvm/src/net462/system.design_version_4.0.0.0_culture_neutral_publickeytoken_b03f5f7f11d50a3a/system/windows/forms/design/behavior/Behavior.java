@@ -372,10 +372,9 @@ public class Behavior extends NetObject  {
         java.lang.Object retObjectFindCommand = null;
         try {
             retObjectFindCommand = classInstance.Invoke("FindCommand", commandId == null ? null : commandId.getJCOInstance());
-            JCObject objFindCommand = (JCObject)retObjectFindCommand;
-            return new MenuCommand(objFindCommand);
+            return new MenuCommand(retObjectFindCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindCommand != null ? retObjectFindCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindCommand != null ? retObjectFindCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -577,10 +576,9 @@ public class Behavior extends NetObject  {
         java.lang.Object retObjectCursor = null;
         try {
             retObjectCursor = classInstance.Get("Cursor");
-            JCObject val = (JCObject)retObjectCursor;
-            return new Cursor(val);
+            return new Cursor(retObjectCursor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCursor != null ? retObjectCursor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCursor != null ? retObjectCursor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -354,10 +354,9 @@ public class HttpRequestWrapper extends system.web.HttpRequestBase  {
         java.lang.Object retObjectGetBufferedInputStream = null;
         try {
             retObjectGetBufferedInputStream = classInstance.Invoke("GetBufferedInputStream");
-            JCObject objGetBufferedInputStream = (JCObject)retObjectGetBufferedInputStream;
-            return new Stream(objGetBufferedInputStream);
+            return new Stream(retObjectGetBufferedInputStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBufferedInputStream != null ? retObjectGetBufferedInputStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBufferedInputStream != null ? retObjectGetBufferedInputStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -389,10 +388,9 @@ public class HttpRequestWrapper extends system.web.HttpRequestBase  {
         java.lang.Object retObjectGetBufferlessInputStream = null;
         try {
             retObjectGetBufferlessInputStream = classInstance.Invoke("GetBufferlessInputStream");
-            JCObject objGetBufferlessInputStream = (JCObject)retObjectGetBufferlessInputStream;
-            return new Stream(objGetBufferlessInputStream);
+            return new Stream(retObjectGetBufferlessInputStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBufferlessInputStream != null ? retObjectGetBufferlessInputStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBufferlessInputStream != null ? retObjectGetBufferlessInputStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -425,10 +423,9 @@ public class HttpRequestWrapper extends system.web.HttpRequestBase  {
         java.lang.Object retObjectGetBufferlessInputStream = null;
         try {
             retObjectGetBufferlessInputStream = classInstance.Invoke("GetBufferlessInputStream", disableMaxRequestLength);
-            JCObject objGetBufferlessInputStream = (JCObject)retObjectGetBufferlessInputStream;
-            return new Stream(objGetBufferlessInputStream);
+            return new Stream(retObjectGetBufferlessInputStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetBufferlessInputStream != null ? retObjectGetBufferlessInputStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetBufferlessInputStream != null ? retObjectGetBufferlessInputStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

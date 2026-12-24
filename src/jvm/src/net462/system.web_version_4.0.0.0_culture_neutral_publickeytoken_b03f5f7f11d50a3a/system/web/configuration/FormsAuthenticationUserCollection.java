@@ -235,10 +235,9 @@ public class FormsAuthenticationUserCollection extends system.configuration.Conf
         java.lang.Object retObjectGet = null;
         try {
             retObjectGet = classInstance.Invoke("Get", index);
-            JCObject objGet = (JCObject)retObjectGet;
-            return new FormsAuthenticationUser(objGet);
+            return new FormsAuthenticationUser(retObjectGet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -265,10 +264,9 @@ public class FormsAuthenticationUserCollection extends system.configuration.Conf
         java.lang.Object retObjectGet = null;
         try {
             retObjectGet = classInstance.Invoke("Get", name);
-            JCObject objGet = (JCObject)retObjectGet;
-            return new FormsAuthenticationUser(objGet);
+            return new FormsAuthenticationUser(retObjectGet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

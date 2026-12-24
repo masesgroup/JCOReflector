@@ -337,10 +337,9 @@ public class ListItem extends system.windows.documents.TextElement  {
         java.lang.Object retObjectBlocks = null;
         try {
             retObjectBlocks = classInstance.Get("Blocks");
-            JCObject val = (JCObject)retObjectBlocks;
-            return new BlockCollection(val);
+            return new BlockCollection(retObjectBlocks);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBlocks != null ? retObjectBlocks.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBlocks != null ? retObjectBlocks.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -359,10 +358,9 @@ public class ListItem extends system.windows.documents.TextElement  {
         java.lang.Object retObjectList = null;
         try {
             retObjectList = classInstance.Get("List");
-            JCObject val = (JCObject)retObjectList;
-            return new List(val);
+            return new List(retObjectList);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectList != null ? retObjectList.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectList != null ? retObjectList.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -388,10 +386,9 @@ public class ListItem extends system.windows.documents.TextElement  {
         java.lang.Object retObjectNextListItem = null;
         try {
             retObjectNextListItem = classInstance.Get("NextListItem");
-            JCObject val = (JCObject)retObjectNextListItem;
-            return new ListItem(val);
+            return new ListItem(retObjectNextListItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNextListItem != null ? retObjectNextListItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNextListItem != null ? retObjectNextListItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -417,10 +414,9 @@ public class ListItem extends system.windows.documents.TextElement  {
         java.lang.Object retObjectPreviousListItem = null;
         try {
             retObjectPreviousListItem = classInstance.Get("PreviousListItem");
-            JCObject val = (JCObject)retObjectPreviousListItem;
-            return new ListItem(val);
+            return new ListItem(retObjectPreviousListItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPreviousListItem != null ? retObjectPreviousListItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPreviousListItem != null ? retObjectPreviousListItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -449,10 +445,9 @@ public class ListItem extends system.windows.documents.TextElement  {
         java.lang.Object retObjectSiblingListItems = null;
         try {
             retObjectSiblingListItems = classInstance.Get("SiblingListItems");
-            JCObject val = (JCObject)retObjectSiblingListItems;
-            return new ListItemCollection(val);
+            return new ListItemCollection(retObjectSiblingListItems);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSiblingListItems != null ? retObjectSiblingListItems.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSiblingListItems != null ? retObjectSiblingListItems.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -479,10 +474,9 @@ public class ListItem extends system.windows.documents.TextElement  {
         java.lang.Object retObjectFlowDirection = null;
         try {
             retObjectFlowDirection = classInstance.Get("FlowDirection");
-            JCObject val = (JCObject)retObjectFlowDirection;
-            return new FlowDirection(val);
+            return new FlowDirection(retObjectFlowDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlowDirection != null ? retObjectFlowDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlowDirection != null ? retObjectFlowDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -534,10 +528,9 @@ public class ListItem extends system.windows.documents.TextElement  {
         java.lang.Object retObjectLineStackingStrategy = null;
         try {
             retObjectLineStackingStrategy = classInstance.Get("LineStackingStrategy");
-            JCObject val = (JCObject)retObjectLineStackingStrategy;
-            return new LineStackingStrategy(val);
+            return new LineStackingStrategy(retObjectLineStackingStrategy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLineStackingStrategy != null ? retObjectLineStackingStrategy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLineStackingStrategy != null ? retObjectLineStackingStrategy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -589,10 +582,9 @@ public class ListItem extends system.windows.documents.TextElement  {
         java.lang.Object retObjectBorderBrush = null;
         try {
             retObjectBorderBrush = classInstance.Get("BorderBrush");
-            JCObject val = (JCObject)retObjectBorderBrush;
-            return new Brush(val);
+            return new Brush(retObjectBorderBrush);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBorderBrush != null ? retObjectBorderBrush.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBorderBrush != null ? retObjectBorderBrush.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -644,10 +636,9 @@ public class ListItem extends system.windows.documents.TextElement  {
         java.lang.Object retObjectTextAlignment = null;
         try {
             retObjectTextAlignment = classInstance.Get("TextAlignment");
-            JCObject val = (JCObject)retObjectTextAlignment;
-            return new TextAlignment(val);
+            return new TextAlignment(retObjectTextAlignment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextAlignment != null ? retObjectTextAlignment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextAlignment != null ? retObjectTextAlignment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -699,10 +690,9 @@ public class ListItem extends system.windows.documents.TextElement  {
         java.lang.Object retObjectBorderThickness = null;
         try {
             retObjectBorderThickness = classInstance.Get("BorderThickness");
-            JCObject val = (JCObject)retObjectBorderThickness;
-            return new Thickness(val);
+            return new Thickness(retObjectBorderThickness);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBorderThickness != null ? retObjectBorderThickness.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBorderThickness != null ? retObjectBorderThickness.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -754,10 +744,9 @@ public class ListItem extends system.windows.documents.TextElement  {
         java.lang.Object retObjectMargin = null;
         try {
             retObjectMargin = classInstance.Get("Margin");
-            JCObject val = (JCObject)retObjectMargin;
-            return new Thickness(val);
+            return new Thickness(retObjectMargin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMargin != null ? retObjectMargin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMargin != null ? retObjectMargin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -809,10 +798,9 @@ public class ListItem extends system.windows.documents.TextElement  {
         java.lang.Object retObjectPadding = null;
         try {
             retObjectPadding = classInstance.Get("Padding");
-            JCObject val = (JCObject)retObjectPadding;
-            return new Thickness(val);
+            return new Thickness(retObjectPadding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

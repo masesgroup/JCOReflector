@@ -406,10 +406,9 @@ public class PermissionSet extends NetObjectEnumerable  {
         java.lang.Object retObjectAddPermission = null;
         try {
             retObjectAddPermission = classInstance.Invoke("AddPermission", perm == null ? null : perm.getJCOInstance());
-            JCObject objAddPermission = (JCObject)retObjectAddPermission;
-            return new IPermissionImplementation(objAddPermission);
+            return new IPermissionImplementation(retObjectAddPermission);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddPermission != null ? retObjectAddPermission.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddPermission != null ? retObjectAddPermission.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -442,10 +441,9 @@ public class PermissionSet extends NetObjectEnumerable  {
         java.lang.Object retObjectGetPermission = null;
         try {
             retObjectGetPermission = classInstance.Invoke("GetPermission", permClass == null ? null : permClass.getJCOInstance());
-            JCObject objGetPermission = (JCObject)retObjectGetPermission;
-            return new IPermissionImplementation(objGetPermission);
+            return new IPermissionImplementation(retObjectGetPermission);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPermission != null ? retObjectGetPermission.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPermission != null ? retObjectGetPermission.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -478,10 +476,9 @@ public class PermissionSet extends NetObjectEnumerable  {
         java.lang.Object retObjectRemovePermission = null;
         try {
             retObjectRemovePermission = classInstance.Invoke("RemovePermission", permClass == null ? null : permClass.getJCOInstance());
-            JCObject objRemovePermission = (JCObject)retObjectRemovePermission;
-            return new IPermissionImplementation(objRemovePermission);
+            return new IPermissionImplementation(retObjectRemovePermission);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRemovePermission != null ? retObjectRemovePermission.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRemovePermission != null ? retObjectRemovePermission.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -513,10 +510,9 @@ public class PermissionSet extends NetObjectEnumerable  {
         java.lang.Object retObjectSetPermission = null;
         try {
             retObjectSetPermission = classInstance.Invoke("SetPermission", perm == null ? null : perm.getJCOInstance());
-            JCObject objSetPermission = (JCObject)retObjectSetPermission;
-            return new IPermissionImplementation(objSetPermission);
+            return new IPermissionImplementation(retObjectSetPermission);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSetPermission != null ? retObjectSetPermission.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSetPermission != null ? retObjectSetPermission.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -535,10 +531,9 @@ public class PermissionSet extends NetObjectEnumerable  {
         java.lang.Object retObjectCopy = null;
         try {
             retObjectCopy = classInstance.Invoke("Copy");
-            JCObject objCopy = (JCObject)retObjectCopy;
-            return new PermissionSet(objCopy);
+            return new PermissionSet(retObjectCopy);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCopy != null ? retObjectCopy.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCopy != null ? retObjectCopy.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -571,10 +566,9 @@ public class PermissionSet extends NetObjectEnumerable  {
         java.lang.Object retObjectIntersect = null;
         try {
             retObjectIntersect = classInstance.Invoke("Intersect", other == null ? null : other.getJCOInstance());
-            JCObject objIntersect = (JCObject)retObjectIntersect;
-            return new PermissionSet(objIntersect);
+            return new PermissionSet(retObjectIntersect);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIntersect != null ? retObjectIntersect.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIntersect != null ? retObjectIntersect.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -607,10 +601,9 @@ public class PermissionSet extends NetObjectEnumerable  {
         java.lang.Object retObjectUnion = null;
         try {
             retObjectUnion = classInstance.Invoke("Union", other == null ? null : other.getJCOInstance());
-            JCObject objUnion = (JCObject)retObjectUnion;
-            return new PermissionSet(objUnion);
+            return new PermissionSet(retObjectUnion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUnion != null ? retObjectUnion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUnion != null ? retObjectUnion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -641,10 +634,9 @@ public class PermissionSet extends NetObjectEnumerable  {
         java.lang.Object retObjectToXml = null;
         try {
             retObjectToXml = classInstance.Invoke("ToXml");
-            JCObject objToXml = (JCObject)retObjectToXml;
-            return new SecurityElement(objToXml);
+            return new SecurityElement(retObjectToXml);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectToXml != null ? retObjectToXml.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectToXml != null ? retObjectToXml.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -927,10 +919,9 @@ public class PermissionSet extends NetObjectEnumerable  {
         java.lang.Object retObjectSyncRoot = null;
         try {
             retObjectSyncRoot = classInstance.Get("SyncRoot");
-            JCObject val = (JCObject)retObjectSyncRoot;
-            return new NetObject(val);
+            return new NetObject(retObjectSyncRoot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSyncRoot != null ? retObjectSyncRoot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSyncRoot != null ? retObjectSyncRoot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

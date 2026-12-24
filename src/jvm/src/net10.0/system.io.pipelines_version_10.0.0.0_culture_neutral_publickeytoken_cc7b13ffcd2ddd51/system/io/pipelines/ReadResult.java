@@ -236,10 +236,9 @@ public class ReadResult extends system.ValueType  {
         java.lang.Object retObjectBuffer = null;
         try {
             retObjectBuffer = classInstance.Get("Buffer");
-            JCObject val = (JCObject)retObjectBuffer;
-            return new ReadOnlySequence_1(val);
+            return new ReadOnlySequence_1(retObjectBuffer);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBuffer != null ? retObjectBuffer.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBuffer != null ? retObjectBuffer.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

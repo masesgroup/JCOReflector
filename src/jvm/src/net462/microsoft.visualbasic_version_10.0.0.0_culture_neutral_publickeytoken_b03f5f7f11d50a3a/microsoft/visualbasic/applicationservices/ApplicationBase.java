@@ -285,10 +285,9 @@ public class ApplicationBase extends NetObject  {
         java.lang.Object retObjectInfo = null;
         try {
             retObjectInfo = classInstance.Get("Info");
-            JCObject val = (JCObject)retObjectInfo;
-            return new AssemblyInfo(val);
+            return new AssemblyInfo(retObjectInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectInfo != null ? retObjectInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectInfo != null ? retObjectInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -324,10 +323,9 @@ public class ApplicationBase extends NetObject  {
         java.lang.Object retObjectLog = null;
         try {
             retObjectLog = classInstance.Get("Log");
-            JCObject val = (JCObject)retObjectLog;
-            return new Log(val);
+            return new Log(retObjectLog);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLog != null ? retObjectLog.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLog != null ? retObjectLog.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -357,10 +355,9 @@ public class ApplicationBase extends NetObject  {
         java.lang.Object retObjectCulture = null;
         try {
             retObjectCulture = classInstance.Get("Culture");
-            JCObject val = (JCObject)retObjectCulture;
-            return new CultureInfo(val);
+            return new CultureInfo(retObjectCulture);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCulture != null ? retObjectCulture.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCulture != null ? retObjectCulture.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -388,10 +385,9 @@ public class ApplicationBase extends NetObject  {
         java.lang.Object retObjectUICulture = null;
         try {
             retObjectUICulture = classInstance.Get("UICulture");
-            JCObject val = (JCObject)retObjectUICulture;
-            return new CultureInfo(val);
+            return new CultureInfo(retObjectUICulture);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUICulture != null ? retObjectUICulture.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUICulture != null ? retObjectUICulture.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

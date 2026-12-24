@@ -581,10 +581,9 @@ public class ContextMenu extends system.windows.controls.primitives.MenuBase  {
         java.lang.Object retObjectPlacement = null;
         try {
             retObjectPlacement = classInstance.Get("Placement");
-            JCObject val = (JCObject)retObjectPlacement;
-            return new PlacementMode(val);
+            return new PlacementMode(retObjectPlacement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPlacement != null ? retObjectPlacement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPlacement != null ? retObjectPlacement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -636,10 +635,9 @@ public class ContextMenu extends system.windows.controls.primitives.MenuBase  {
         java.lang.Object retObjectPlacementRectangle = null;
         try {
             retObjectPlacementRectangle = classInstance.Get("PlacementRectangle");
-            JCObject val = (JCObject)retObjectPlacementRectangle;
-            return new Rect(val);
+            return new Rect(retObjectPlacementRectangle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPlacementRectangle != null ? retObjectPlacementRectangle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPlacementRectangle != null ? retObjectPlacementRectangle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -691,10 +689,9 @@ public class ContextMenu extends system.windows.controls.primitives.MenuBase  {
         java.lang.Object retObjectPlacementTarget = null;
         try {
             retObjectPlacementTarget = classInstance.Get("PlacementTarget");
-            JCObject val = (JCObject)retObjectPlacementTarget;
-            return new UIElement(val);
+            return new UIElement(retObjectPlacementTarget);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPlacementTarget != null ? retObjectPlacementTarget.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPlacementTarget != null ? retObjectPlacementTarget.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -302,10 +302,9 @@ public class RightsManagementException extends NetException {
         java.lang.Object retObjectFailureCode = null;
         try {
             retObjectFailureCode = classInstance.Get("FailureCode");
-            JCObject val = (JCObject)retObjectFailureCode;
-            return new RightsManagementFailureCode(val);
+            return new RightsManagementFailureCode(retObjectFailureCode);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFailureCode != null ? retObjectFailureCode.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFailureCode != null ? retObjectFailureCode.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

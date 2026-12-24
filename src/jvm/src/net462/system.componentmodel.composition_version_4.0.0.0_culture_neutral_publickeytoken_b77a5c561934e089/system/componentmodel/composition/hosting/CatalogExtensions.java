@@ -182,10 +182,9 @@ public class CatalogExtensions extends NetObject  {
         java.lang.Object retObjectCreateCompositionService = null;
         try {
             retObjectCreateCompositionService = classType.Invoke("CreateCompositionService", composablePartCatalog == null ? null : composablePartCatalog.getJCOInstance());
-            JCObject objCreateCompositionService = (JCObject)retObjectCreateCompositionService;
-            return new CompositionService(objCreateCompositionService);
+            return new CompositionService(retObjectCreateCompositionService);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateCompositionService != null ? retObjectCreateCompositionService.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateCompositionService != null ? retObjectCreateCompositionService.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

@@ -396,10 +396,9 @@ public class DesignerActionMethodItem extends system.componentmodel.design.Desig
         java.lang.Object retObjectRelatedComponent = null;
         try {
             retObjectRelatedComponent = classInstance.Get("RelatedComponent");
-            JCObject val = (JCObject)retObjectRelatedComponent;
-            return new IComponentImplementation(val);
+            return new IComponentImplementation(retObjectRelatedComponent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRelatedComponent != null ? retObjectRelatedComponent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRelatedComponent != null ? retObjectRelatedComponent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

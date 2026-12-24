@@ -193,10 +193,9 @@ public class RegistryProxy extends NetObject  {
         java.lang.Object retObjectGetValue = null;
         try {
             retObjectGetValue = classInstance.Invoke("GetValue", keyName, valueName, defaultValue == null ? null : defaultValue.getJCOInstance());
-            JCObject objGetValue = (JCObject)retObjectGetValue;
-            return new NetObject(objGetValue);
+            return new NetObject(retObjectGetValue);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetValue != null ? retObjectGetValue.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetValue != null ? retObjectGetValue.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -285,10 +284,9 @@ public class RegistryProxy extends NetObject  {
         java.lang.Object retObjectClassesRoot = null;
         try {
             retObjectClassesRoot = classInstance.Get("ClassesRoot");
-            JCObject val = (JCObject)retObjectClassesRoot;
-            return new RegistryKey(val);
+            return new RegistryKey(retObjectClassesRoot);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClassesRoot != null ? retObjectClassesRoot.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClassesRoot != null ? retObjectClassesRoot.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -307,10 +305,9 @@ public class RegistryProxy extends NetObject  {
         java.lang.Object retObjectCurrentConfig = null;
         try {
             retObjectCurrentConfig = classInstance.Get("CurrentConfig");
-            JCObject val = (JCObject)retObjectCurrentConfig;
-            return new RegistryKey(val);
+            return new RegistryKey(retObjectCurrentConfig);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentConfig != null ? retObjectCurrentConfig.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentConfig != null ? retObjectCurrentConfig.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -329,10 +326,9 @@ public class RegistryProxy extends NetObject  {
         java.lang.Object retObjectCurrentUser = null;
         try {
             retObjectCurrentUser = classInstance.Get("CurrentUser");
-            JCObject val = (JCObject)retObjectCurrentUser;
-            return new RegistryKey(val);
+            return new RegistryKey(retObjectCurrentUser);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCurrentUser != null ? retObjectCurrentUser.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCurrentUser != null ? retObjectCurrentUser.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -351,10 +347,9 @@ public class RegistryProxy extends NetObject  {
         java.lang.Object retObjectLocalMachine = null;
         try {
             retObjectLocalMachine = classInstance.Get("LocalMachine");
-            JCObject val = (JCObject)retObjectLocalMachine;
-            return new RegistryKey(val);
+            return new RegistryKey(retObjectLocalMachine);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLocalMachine != null ? retObjectLocalMachine.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLocalMachine != null ? retObjectLocalMachine.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -373,10 +368,9 @@ public class RegistryProxy extends NetObject  {
         java.lang.Object retObjectPerformanceData = null;
         try {
             retObjectPerformanceData = classInstance.Get("PerformanceData");
-            JCObject val = (JCObject)retObjectPerformanceData;
-            return new RegistryKey(val);
+            return new RegistryKey(retObjectPerformanceData);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPerformanceData != null ? retObjectPerformanceData.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPerformanceData != null ? retObjectPerformanceData.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -395,10 +389,9 @@ public class RegistryProxy extends NetObject  {
         java.lang.Object retObjectUsers = null;
         try {
             retObjectUsers = classInstance.Get("Users");
-            JCObject val = (JCObject)retObjectUsers;
-            return new RegistryKey(val);
+            return new RegistryKey(retObjectUsers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectUsers != null ? retObjectUsers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectUsers != null ? retObjectUsers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

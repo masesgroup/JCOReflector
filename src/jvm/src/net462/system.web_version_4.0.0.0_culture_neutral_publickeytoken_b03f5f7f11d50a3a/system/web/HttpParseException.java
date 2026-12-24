@@ -373,10 +373,9 @@ public class HttpParseException extends system.web.HttpException {
         java.lang.Object retObjectParserErrors = null;
         try {
             retObjectParserErrors = classInstance.Get("ParserErrors");
-            JCObject val = (JCObject)retObjectParserErrors;
-            return new ParserErrorCollection(val);
+            return new ParserErrorCollection(retObjectParserErrors);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectParserErrors != null ? retObjectParserErrors.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectParserErrors != null ? retObjectParserErrors.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

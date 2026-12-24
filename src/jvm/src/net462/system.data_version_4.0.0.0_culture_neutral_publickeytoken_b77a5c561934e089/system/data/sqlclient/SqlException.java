@@ -416,10 +416,9 @@ public class SqlException extends system.data.common.DbException {
         java.lang.Object retObjectErrors = null;
         try {
             retObjectErrors = classInstance.Get("Errors");
-            JCObject val = (JCObject)retObjectErrors;
-            return new SqlErrorCollection(val);
+            return new SqlErrorCollection(retObjectErrors);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectErrors != null ? retObjectErrors.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectErrors != null ? retObjectErrors.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -438,10 +437,9 @@ public class SqlException extends system.data.common.DbException {
         java.lang.Object retObjectClientConnectionId = null;
         try {
             retObjectClientConnectionId = classInstance.Get("ClientConnectionId");
-            JCObject val = (JCObject)retObjectClientConnectionId;
-            return new Guid(val);
+            return new Guid(retObjectClientConnectionId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClientConnectionId != null ? retObjectClientConnectionId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClientConnectionId != null ? retObjectClientConnectionId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

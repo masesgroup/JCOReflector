@@ -342,10 +342,9 @@ public class AlgorithmIdentifier extends NetObject  {
         java.lang.Object retObjectOid = null;
         try {
             retObjectOid = classInstance.Get("Oid");
-            JCObject val = (JCObject)retObjectOid;
-            return new Oid(val);
+            return new Oid(retObjectOid);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOid != null ? retObjectOid.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOid != null ? retObjectOid.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

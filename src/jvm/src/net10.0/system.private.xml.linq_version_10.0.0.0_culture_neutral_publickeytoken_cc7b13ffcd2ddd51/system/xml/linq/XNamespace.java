@@ -183,10 +183,9 @@ public class XNamespace extends NetObject  {
         java.lang.Object retObjectGetName = null;
         try {
             retObjectGetName = classInstance.Invoke("GetName", localName);
-            JCObject objGetName = (JCObject)retObjectGetName;
-            return new XName(objGetName);
+            return new XName(retObjectGetName);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetName != null ? retObjectGetName.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetName != null ? retObjectGetName.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -217,10 +216,9 @@ public class XNamespace extends NetObject  {
         java.lang.Object retObjectGet = null;
         try {
             retObjectGet = classType.Invoke("Get", namespaceName);
-            JCObject objGet = (JCObject)retObjectGet;
-            return new XNamespace(objGet);
+            return new XNamespace(retObjectGet);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGet != null ? retObjectGet.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -268,10 +266,9 @@ public class XNamespace extends NetObject  {
         java.lang.Object retObjectNone = null;
         try {
             retObjectNone = classType.Get("None");
-            JCObject val = (JCObject)retObjectNone;
-            return new XNamespace(val);
+            return new XNamespace(retObjectNone);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNone != null ? retObjectNone.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNone != null ? retObjectNone.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -294,10 +291,9 @@ public class XNamespace extends NetObject  {
         java.lang.Object retObjectXml = null;
         try {
             retObjectXml = classType.Get("Xml");
-            JCObject val = (JCObject)retObjectXml;
-            return new XNamespace(val);
+            return new XNamespace(retObjectXml);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXml != null ? retObjectXml.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXml != null ? retObjectXml.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -320,10 +316,9 @@ public class XNamespace extends NetObject  {
         java.lang.Object retObjectXmlns = null;
         try {
             retObjectXmlns = classType.Get("Xmlns");
-            JCObject val = (JCObject)retObjectXmlns;
-            return new XNamespace(val);
+            return new XNamespace(retObjectXmlns);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXmlns != null ? retObjectXmlns.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXmlns != null ? retObjectXmlns.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

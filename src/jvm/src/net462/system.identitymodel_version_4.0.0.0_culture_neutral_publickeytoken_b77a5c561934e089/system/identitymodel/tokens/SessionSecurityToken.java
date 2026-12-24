@@ -568,10 +568,9 @@ public class SessionSecurityToken extends system.identitymodel.tokens.SecurityTo
         java.lang.Object retObjectKeyEffectiveTime = null;
         try {
             retObjectKeyEffectiveTime = classInstance.Get("KeyEffectiveTime");
-            JCObject val = (JCObject)retObjectKeyEffectiveTime;
-            return new DateTime(val);
+            return new DateTime(retObjectKeyEffectiveTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyEffectiveTime != null ? retObjectKeyEffectiveTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyEffectiveTime != null ? retObjectKeyEffectiveTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -590,10 +589,9 @@ public class SessionSecurityToken extends system.identitymodel.tokens.SecurityTo
         java.lang.Object retObjectKeyExpirationTime = null;
         try {
             retObjectKeyExpirationTime = classInstance.Get("KeyExpirationTime");
-            JCObject val = (JCObject)retObjectKeyExpirationTime;
-            return new DateTime(val);
+            return new DateTime(retObjectKeyExpirationTime);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyExpirationTime != null ? retObjectKeyExpirationTime.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyExpirationTime != null ? retObjectKeyExpirationTime.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -612,10 +610,9 @@ public class SessionSecurityToken extends system.identitymodel.tokens.SecurityTo
         java.lang.Object retObjectClaimsPrincipal = null;
         try {
             retObjectClaimsPrincipal = classInstance.Get("ClaimsPrincipal");
-            JCObject val = (JCObject)retObjectClaimsPrincipal;
-            return new ClaimsPrincipal(val);
+            return new ClaimsPrincipal(retObjectClaimsPrincipal);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectClaimsPrincipal != null ? retObjectClaimsPrincipal.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectClaimsPrincipal != null ? retObjectClaimsPrincipal.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -676,10 +673,9 @@ public class SessionSecurityToken extends system.identitymodel.tokens.SecurityTo
         java.lang.Object retObjectSecureConversationVersion = null;
         try {
             retObjectSecureConversationVersion = classInstance.Get("SecureConversationVersion");
-            JCObject val = (JCObject)retObjectSecureConversationVersion;
-            return new Uri(val);
+            return new Uri(retObjectSecureConversationVersion);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSecureConversationVersion != null ? retObjectSecureConversationVersion.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSecureConversationVersion != null ? retObjectSecureConversationVersion.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -698,10 +694,9 @@ public class SessionSecurityToken extends system.identitymodel.tokens.SecurityTo
         java.lang.Object retObjectContextId = null;
         try {
             retObjectContextId = classInstance.Get("ContextId");
-            JCObject val = (JCObject)retObjectContextId;
-            return new UniqueId(val);
+            return new UniqueId(retObjectContextId);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContextId != null ? retObjectContextId.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContextId != null ? retObjectContextId.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -720,10 +715,9 @@ public class SessionSecurityToken extends system.identitymodel.tokens.SecurityTo
         java.lang.Object retObjectKeyGeneration = null;
         try {
             retObjectKeyGeneration = classInstance.Get("KeyGeneration");
-            JCObject val = (JCObject)retObjectKeyGeneration;
-            return new UniqueId(val);
+            return new UniqueId(retObjectKeyGeneration);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectKeyGeneration != null ? retObjectKeyGeneration.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectKeyGeneration != null ? retObjectKeyGeneration.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

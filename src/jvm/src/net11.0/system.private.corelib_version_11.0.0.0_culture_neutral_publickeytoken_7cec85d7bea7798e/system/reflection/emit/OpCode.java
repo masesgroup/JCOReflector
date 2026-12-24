@@ -342,10 +342,9 @@ public class OpCode extends system.ValueType  {
         java.lang.Object retObjectFlowControl = null;
         try {
             retObjectFlowControl = classInstance.Get("FlowControl");
-            JCObject val = (JCObject)retObjectFlowControl;
-            return new FlowControl(val);
+            return new FlowControl(retObjectFlowControl);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFlowControl != null ? retObjectFlowControl.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFlowControl != null ? retObjectFlowControl.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -364,10 +363,9 @@ public class OpCode extends system.ValueType  {
         java.lang.Object retObjectOpCodeType = null;
         try {
             retObjectOpCodeType = classInstance.Get("OpCodeType");
-            JCObject val = (JCObject)retObjectOpCodeType;
-            return new OpCodeType(val);
+            return new OpCodeType(retObjectOpCodeType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOpCodeType != null ? retObjectOpCodeType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOpCodeType != null ? retObjectOpCodeType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -386,10 +384,9 @@ public class OpCode extends system.ValueType  {
         java.lang.Object retObjectOperandType = null;
         try {
             retObjectOperandType = classInstance.Get("OperandType");
-            JCObject val = (JCObject)retObjectOperandType;
-            return new OperandType(val);
+            return new OperandType(retObjectOperandType);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOperandType != null ? retObjectOperandType.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOperandType != null ? retObjectOperandType.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -408,10 +405,9 @@ public class OpCode extends system.ValueType  {
         java.lang.Object retObjectStackBehaviourPop = null;
         try {
             retObjectStackBehaviourPop = classInstance.Get("StackBehaviourPop");
-            JCObject val = (JCObject)retObjectStackBehaviourPop;
-            return new StackBehaviour(val);
+            return new StackBehaviour(retObjectStackBehaviourPop);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStackBehaviourPop != null ? retObjectStackBehaviourPop.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStackBehaviourPop != null ? retObjectStackBehaviourPop.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -430,10 +426,9 @@ public class OpCode extends system.ValueType  {
         java.lang.Object retObjectStackBehaviourPush = null;
         try {
             retObjectStackBehaviourPush = classInstance.Get("StackBehaviourPush");
-            JCObject val = (JCObject)retObjectStackBehaviourPush;
-            return new StackBehaviour(val);
+            return new StackBehaviour(retObjectStackBehaviourPush);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStackBehaviourPush != null ? retObjectStackBehaviourPush.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStackBehaviourPush != null ? retObjectStackBehaviourPush.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

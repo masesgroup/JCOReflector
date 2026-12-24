@@ -659,10 +659,9 @@ public class FamilyTypeface extends NetObject  {
         java.lang.Object retObjectAdjustedFaceNames = null;
         try {
             retObjectAdjustedFaceNames = classInstance.Get("AdjustedFaceNames");
-            JCObject val = (JCObject)retObjectAdjustedFaceNames;
-            return new IDictionary_2Implementation(val);
+            return new IDictionary_2Implementation(retObjectAdjustedFaceNames);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAdjustedFaceNames != null ? retObjectAdjustedFaceNames.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAdjustedFaceNames != null ? retObjectAdjustedFaceNames.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -727,10 +726,9 @@ public class FamilyTypeface extends NetObject  {
         java.lang.Object retObjectStretch = null;
         try {
             retObjectStretch = classInstance.Get("Stretch");
-            JCObject val = (JCObject)retObjectStretch;
-            return new FontStretch(val);
+            return new FontStretch(retObjectStretch);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStretch != null ? retObjectStretch.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStretch != null ? retObjectStretch.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -774,10 +772,9 @@ public class FamilyTypeface extends NetObject  {
         java.lang.Object retObjectStyle = null;
         try {
             retObjectStyle = classInstance.Get("Style");
-            JCObject val = (JCObject)retObjectStyle;
-            return new FontStyle(val);
+            return new FontStyle(retObjectStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectStyle != null ? retObjectStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectStyle != null ? retObjectStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -821,10 +818,9 @@ public class FamilyTypeface extends NetObject  {
         java.lang.Object retObjectWeight = null;
         try {
             retObjectWeight = classInstance.Get("Weight");
-            JCObject val = (JCObject)retObjectWeight;
-            return new FontWeight(val);
+            return new FontWeight(retObjectWeight);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectWeight != null ? retObjectWeight.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectWeight != null ? retObjectWeight.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -868,10 +864,9 @@ public class FamilyTypeface extends NetObject  {
         java.lang.Object retObjectDeviceFontCharacterMetrics = null;
         try {
             retObjectDeviceFontCharacterMetrics = classInstance.Get("DeviceFontCharacterMetrics");
-            JCObject val = (JCObject)retObjectDeviceFontCharacterMetrics;
-            return new CharacterMetricsDictionary(val);
+            return new CharacterMetricsDictionary(retObjectDeviceFontCharacterMetrics);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDeviceFontCharacterMetrics != null ? retObjectDeviceFontCharacterMetrics.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDeviceFontCharacterMetrics != null ? retObjectDeviceFontCharacterMetrics.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

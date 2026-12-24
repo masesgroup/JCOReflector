@@ -268,10 +268,9 @@ public class WebPartsSection extends system.configuration.ConfigurationSection  
         java.lang.Object retObjectTransformers = null;
         try {
             retObjectTransformers = classInstance.Get("Transformers");
-            JCObject val = (JCObject)retObjectTransformers;
-            return new TransformerInfoCollection(val);
+            return new TransformerInfoCollection(retObjectTransformers);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTransformers != null ? retObjectTransformers.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTransformers != null ? retObjectTransformers.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -303,10 +302,9 @@ public class WebPartsSection extends system.configuration.ConfigurationSection  
         java.lang.Object retObjectPersonalization = null;
         try {
             retObjectPersonalization = classInstance.Get("Personalization");
-            JCObject val = (JCObject)retObjectPersonalization;
-            return new WebPartsPersonalization(val);
+            return new WebPartsPersonalization(retObjectPersonalization);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPersonalization != null ? retObjectPersonalization.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPersonalization != null ? retObjectPersonalization.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

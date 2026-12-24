@@ -496,10 +496,9 @@ public class Operators extends NetObject  {
         java.lang.Object retObjectAddObject = null;
         try {
             retObjectAddObject = classType.Invoke("AddObject", Left == null ? null : Left.getJCOInstance(), Right == null ? null : Right.getJCOInstance());
-            JCObject objAddObject = (JCObject)retObjectAddObject;
-            return new NetObject(objAddObject);
+            return new NetObject(retObjectAddObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAddObject != null ? retObjectAddObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAddObject != null ? retObjectAddObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -536,10 +535,9 @@ public class Operators extends NetObject  {
         java.lang.Object retObjectAndObject = null;
         try {
             retObjectAndObject = classType.Invoke("AndObject", Left == null ? null : Left.getJCOInstance(), Right == null ? null : Right.getJCOInstance());
-            JCObject objAndObject = (JCObject)retObjectAndObject;
-            return new NetObject(objAndObject);
+            return new NetObject(retObjectAndObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAndObject != null ? retObjectAndObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAndObject != null ? retObjectAndObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -579,10 +577,9 @@ public class Operators extends NetObject  {
         java.lang.Object retObjectCompareObjectEqual = null;
         try {
             retObjectCompareObjectEqual = classType.Invoke("CompareObjectEqual", Left == null ? null : Left.getJCOInstance(), Right == null ? null : Right.getJCOInstance(), TextCompare);
-            JCObject objCompareObjectEqual = (JCObject)retObjectCompareObjectEqual;
-            return new NetObject(objCompareObjectEqual);
+            return new NetObject(retObjectCompareObjectEqual);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompareObjectEqual != null ? retObjectCompareObjectEqual.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompareObjectEqual != null ? retObjectCompareObjectEqual.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -622,10 +619,9 @@ public class Operators extends NetObject  {
         java.lang.Object retObjectCompareObjectGreater = null;
         try {
             retObjectCompareObjectGreater = classType.Invoke("CompareObjectGreater", Left == null ? null : Left.getJCOInstance(), Right == null ? null : Right.getJCOInstance(), TextCompare);
-            JCObject objCompareObjectGreater = (JCObject)retObjectCompareObjectGreater;
-            return new NetObject(objCompareObjectGreater);
+            return new NetObject(retObjectCompareObjectGreater);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompareObjectGreater != null ? retObjectCompareObjectGreater.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompareObjectGreater != null ? retObjectCompareObjectGreater.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -665,10 +661,9 @@ public class Operators extends NetObject  {
         java.lang.Object retObjectCompareObjectGreaterEqual = null;
         try {
             retObjectCompareObjectGreaterEqual = classType.Invoke("CompareObjectGreaterEqual", Left == null ? null : Left.getJCOInstance(), Right == null ? null : Right.getJCOInstance(), TextCompare);
-            JCObject objCompareObjectGreaterEqual = (JCObject)retObjectCompareObjectGreaterEqual;
-            return new NetObject(objCompareObjectGreaterEqual);
+            return new NetObject(retObjectCompareObjectGreaterEqual);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompareObjectGreaterEqual != null ? retObjectCompareObjectGreaterEqual.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompareObjectGreaterEqual != null ? retObjectCompareObjectGreaterEqual.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -708,10 +703,9 @@ public class Operators extends NetObject  {
         java.lang.Object retObjectCompareObjectLess = null;
         try {
             retObjectCompareObjectLess = classType.Invoke("CompareObjectLess", Left == null ? null : Left.getJCOInstance(), Right == null ? null : Right.getJCOInstance(), TextCompare);
-            JCObject objCompareObjectLess = (JCObject)retObjectCompareObjectLess;
-            return new NetObject(objCompareObjectLess);
+            return new NetObject(retObjectCompareObjectLess);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompareObjectLess != null ? retObjectCompareObjectLess.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompareObjectLess != null ? retObjectCompareObjectLess.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -751,10 +745,9 @@ public class Operators extends NetObject  {
         java.lang.Object retObjectCompareObjectLessEqual = null;
         try {
             retObjectCompareObjectLessEqual = classType.Invoke("CompareObjectLessEqual", Left == null ? null : Left.getJCOInstance(), Right == null ? null : Right.getJCOInstance(), TextCompare);
-            JCObject objCompareObjectLessEqual = (JCObject)retObjectCompareObjectLessEqual;
-            return new NetObject(objCompareObjectLessEqual);
+            return new NetObject(retObjectCompareObjectLessEqual);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompareObjectLessEqual != null ? retObjectCompareObjectLessEqual.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompareObjectLessEqual != null ? retObjectCompareObjectLessEqual.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -794,10 +787,9 @@ public class Operators extends NetObject  {
         java.lang.Object retObjectCompareObjectNotEqual = null;
         try {
             retObjectCompareObjectNotEqual = classType.Invoke("CompareObjectNotEqual", Left == null ? null : Left.getJCOInstance(), Right == null ? null : Right.getJCOInstance(), TextCompare);
-            JCObject objCompareObjectNotEqual = (JCObject)retObjectCompareObjectNotEqual;
-            return new NetObject(objCompareObjectNotEqual);
+            return new NetObject(retObjectCompareObjectNotEqual);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCompareObjectNotEqual != null ? retObjectCompareObjectNotEqual.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCompareObjectNotEqual != null ? retObjectCompareObjectNotEqual.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -832,10 +824,9 @@ public class Operators extends NetObject  {
         java.lang.Object retObjectConcatenateObject = null;
         try {
             retObjectConcatenateObject = classType.Invoke("ConcatenateObject", Left == null ? null : Left.getJCOInstance(), Right == null ? null : Right.getJCOInstance());
-            JCObject objConcatenateObject = (JCObject)retObjectConcatenateObject;
-            return new NetObject(objConcatenateObject);
+            return new NetObject(retObjectConcatenateObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectConcatenateObject != null ? retObjectConcatenateObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectConcatenateObject != null ? retObjectConcatenateObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -873,10 +864,9 @@ public class Operators extends NetObject  {
         java.lang.Object retObjectDivideObject = null;
         try {
             retObjectDivideObject = classType.Invoke("DivideObject", Left == null ? null : Left.getJCOInstance(), Right == null ? null : Right.getJCOInstance());
-            JCObject objDivideObject = (JCObject)retObjectDivideObject;
-            return new NetObject(objDivideObject);
+            return new NetObject(retObjectDivideObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDivideObject != null ? retObjectDivideObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDivideObject != null ? retObjectDivideObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -913,10 +903,9 @@ public class Operators extends NetObject  {
         java.lang.Object retObjectExponentObject = null;
         try {
             retObjectExponentObject = classType.Invoke("ExponentObject", Left == null ? null : Left.getJCOInstance(), Right == null ? null : Right.getJCOInstance());
-            JCObject objExponentObject = (JCObject)retObjectExponentObject;
-            return new NetObject(objExponentObject);
+            return new NetObject(retObjectExponentObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectExponentObject != null ? retObjectExponentObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectExponentObject != null ? retObjectExponentObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -951,10 +940,9 @@ public class Operators extends NetObject  {
         java.lang.Object retObjectFallbackInvokeUserDefinedOperator = null;
         try {
             retObjectFallbackInvokeUserDefinedOperator = classType.Invoke("FallbackInvokeUserDefinedOperator", vbOp == null ? null : vbOp.getJCOInstance(), toObjectFromArray(arguments));
-            JCObject objFallbackInvokeUserDefinedOperator = (JCObject)retObjectFallbackInvokeUserDefinedOperator;
-            return new NetObject(objFallbackInvokeUserDefinedOperator);
+            return new NetObject(retObjectFallbackInvokeUserDefinedOperator);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFallbackInvokeUserDefinedOperator != null ? retObjectFallbackInvokeUserDefinedOperator.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFallbackInvokeUserDefinedOperator != null ? retObjectFallbackInvokeUserDefinedOperator.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -991,10 +979,9 @@ public class Operators extends NetObject  {
         java.lang.Object retObjectIntDivideObject = null;
         try {
             retObjectIntDivideObject = classType.Invoke("IntDivideObject", Left == null ? null : Left.getJCOInstance(), Right == null ? null : Right.getJCOInstance());
-            JCObject objIntDivideObject = (JCObject)retObjectIntDivideObject;
-            return new NetObject(objIntDivideObject);
+            return new NetObject(retObjectIntDivideObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectIntDivideObject != null ? retObjectIntDivideObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectIntDivideObject != null ? retObjectIntDivideObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1030,10 +1017,9 @@ public class Operators extends NetObject  {
         java.lang.Object retObjectLeftShiftObject = null;
         try {
             retObjectLeftShiftObject = classType.Invoke("LeftShiftObject", Operand == null ? null : Operand.getJCOInstance(), Amount == null ? null : Amount.getJCOInstance());
-            JCObject objLeftShiftObject = (JCObject)retObjectLeftShiftObject;
-            return new NetObject(objLeftShiftObject);
+            return new NetObject(retObjectLeftShiftObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectLeftShiftObject != null ? retObjectLeftShiftObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectLeftShiftObject != null ? retObjectLeftShiftObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1071,10 +1057,9 @@ public class Operators extends NetObject  {
         java.lang.Object retObjectModObject = null;
         try {
             retObjectModObject = classType.Invoke("ModObject", Left == null ? null : Left.getJCOInstance(), Right == null ? null : Right.getJCOInstance());
-            JCObject objModObject = (JCObject)retObjectModObject;
-            return new NetObject(objModObject);
+            return new NetObject(retObjectModObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectModObject != null ? retObjectModObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectModObject != null ? retObjectModObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1111,10 +1096,9 @@ public class Operators extends NetObject  {
         java.lang.Object retObjectMultiplyObject = null;
         try {
             retObjectMultiplyObject = classType.Invoke("MultiplyObject", Left == null ? null : Left.getJCOInstance(), Right == null ? null : Right.getJCOInstance());
-            JCObject objMultiplyObject = (JCObject)retObjectMultiplyObject;
-            return new NetObject(objMultiplyObject);
+            return new NetObject(retObjectMultiplyObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMultiplyObject != null ? retObjectMultiplyObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMultiplyObject != null ? retObjectMultiplyObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1149,10 +1133,9 @@ public class Operators extends NetObject  {
         java.lang.Object retObjectNegateObject = null;
         try {
             retObjectNegateObject = classType.Invoke("NegateObject", Operand == null ? null : Operand.getJCOInstance());
-            JCObject objNegateObject = (JCObject)retObjectNegateObject;
-            return new NetObject(objNegateObject);
+            return new NetObject(retObjectNegateObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNegateObject != null ? retObjectNegateObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNegateObject != null ? retObjectNegateObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1188,10 +1171,9 @@ public class Operators extends NetObject  {
         java.lang.Object retObjectNotObject = null;
         try {
             retObjectNotObject = classType.Invoke("NotObject", Operand == null ? null : Operand.getJCOInstance());
-            JCObject objNotObject = (JCObject)retObjectNotObject;
-            return new NetObject(objNotObject);
+            return new NetObject(retObjectNotObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectNotObject != null ? retObjectNotObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectNotObject != null ? retObjectNotObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1228,10 +1210,9 @@ public class Operators extends NetObject  {
         java.lang.Object retObjectOrObject = null;
         try {
             retObjectOrObject = classType.Invoke("OrObject", Left == null ? null : Left.getJCOInstance(), Right == null ? null : Right.getJCOInstance());
-            JCObject objOrObject = (JCObject)retObjectOrObject;
-            return new NetObject(objOrObject);
+            return new NetObject(retObjectOrObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOrObject != null ? retObjectOrObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOrObject != null ? retObjectOrObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1267,10 +1248,9 @@ public class Operators extends NetObject  {
         java.lang.Object retObjectPlusObject = null;
         try {
             retObjectPlusObject = classType.Invoke("PlusObject", Operand == null ? null : Operand.getJCOInstance());
-            JCObject objPlusObject = (JCObject)retObjectPlusObject;
-            return new NetObject(objPlusObject);
+            return new NetObject(retObjectPlusObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPlusObject != null ? retObjectPlusObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPlusObject != null ? retObjectPlusObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1306,10 +1286,9 @@ public class Operators extends NetObject  {
         java.lang.Object retObjectRightShiftObject = null;
         try {
             retObjectRightShiftObject = classType.Invoke("RightShiftObject", Operand == null ? null : Operand.getJCOInstance(), Amount == null ? null : Amount.getJCOInstance());
-            JCObject objRightShiftObject = (JCObject)retObjectRightShiftObject;
-            return new NetObject(objRightShiftObject);
+            return new NetObject(retObjectRightShiftObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRightShiftObject != null ? retObjectRightShiftObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRightShiftObject != null ? retObjectRightShiftObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1346,10 +1325,9 @@ public class Operators extends NetObject  {
         java.lang.Object retObjectSubtractObject = null;
         try {
             retObjectSubtractObject = classType.Invoke("SubtractObject", Left == null ? null : Left.getJCOInstance(), Right == null ? null : Right.getJCOInstance());
-            JCObject objSubtractObject = (JCObject)retObjectSubtractObject;
-            return new NetObject(objSubtractObject);
+            return new NetObject(retObjectSubtractObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSubtractObject != null ? retObjectSubtractObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSubtractObject != null ? retObjectSubtractObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1386,10 +1364,9 @@ public class Operators extends NetObject  {
         java.lang.Object retObjectXorObject = null;
         try {
             retObjectXorObject = classType.Invoke("XorObject", Left == null ? null : Left.getJCOInstance(), Right == null ? null : Right.getJCOInstance());
-            JCObject objXorObject = (JCObject)retObjectXorObject;
-            return new NetObject(objXorObject);
+            return new NetObject(retObjectXorObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectXorObject != null ? retObjectXorObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectXorObject != null ? retObjectXorObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

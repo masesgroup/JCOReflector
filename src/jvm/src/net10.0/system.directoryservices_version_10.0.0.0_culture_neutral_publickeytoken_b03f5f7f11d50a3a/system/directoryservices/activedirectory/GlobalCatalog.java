@@ -223,10 +223,9 @@ public class GlobalCatalog extends system.directoryservices.activedirectory.Doma
         java.lang.Object retObjectDisableGlobalCatalog = null;
         try {
             retObjectDisableGlobalCatalog = classInstance.Invoke("DisableGlobalCatalog");
-            JCObject objDisableGlobalCatalog = (JCObject)retObjectDisableGlobalCatalog;
-            return new DomainController(objDisableGlobalCatalog);
+            return new DomainController(retObjectDisableGlobalCatalog);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisableGlobalCatalog != null ? retObjectDisableGlobalCatalog.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisableGlobalCatalog != null ? retObjectDisableGlobalCatalog.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -253,10 +252,9 @@ public class GlobalCatalog extends system.directoryservices.activedirectory.Doma
         java.lang.Object retObjectEnableGlobalCatalog = null;
         try {
             retObjectEnableGlobalCatalog = classInstance.Invoke("EnableGlobalCatalog");
-            JCObject objEnableGlobalCatalog = (JCObject)retObjectEnableGlobalCatalog;
-            return new GlobalCatalog(objEnableGlobalCatalog);
+            return new GlobalCatalog(retObjectEnableGlobalCatalog);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEnableGlobalCatalog != null ? retObjectEnableGlobalCatalog.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEnableGlobalCatalog != null ? retObjectEnableGlobalCatalog.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -299,10 +297,9 @@ public class GlobalCatalog extends system.directoryservices.activedirectory.Doma
         java.lang.Object retObjectFindOne = null;
         try {
             retObjectFindOne = classType.Invoke("FindOne", context == null ? null : context.getJCOInstance(), flag == null ? null : flag.getJCOInstance());
-            JCObject objFindOne = (JCObject)retObjectFindOne;
-            return new GlobalCatalog(objFindOne);
+            return new GlobalCatalog(retObjectFindOne);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindOne != null ? retObjectFindOne.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindOne != null ? retObjectFindOne.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -346,10 +343,9 @@ public class GlobalCatalog extends system.directoryservices.activedirectory.Doma
         java.lang.Object retObjectFindOne = null;
         try {
             retObjectFindOne = classType.Invoke("FindOne", context == null ? null : context.getJCOInstance(), siteName, flag == null ? null : flag.getJCOInstance());
-            JCObject objFindOne = (JCObject)retObjectFindOne;
-            return new GlobalCatalog(objFindOne);
+            return new GlobalCatalog(retObjectFindOne);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindOne != null ? retObjectFindOne.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindOne != null ? retObjectFindOne.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -392,10 +388,9 @@ public class GlobalCatalog extends system.directoryservices.activedirectory.Doma
         java.lang.Object retObjectFindOne = null;
         try {
             retObjectFindOne = classType.Invoke("FindOne", context == null ? null : context.getJCOInstance(), siteName);
-            JCObject objFindOne = (JCObject)retObjectFindOne;
-            return new GlobalCatalog(objFindOne);
+            return new GlobalCatalog(retObjectFindOne);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindOne != null ? retObjectFindOne.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindOne != null ? retObjectFindOne.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -437,10 +432,9 @@ public class GlobalCatalog extends system.directoryservices.activedirectory.Doma
         java.lang.Object retObjectFindOne = null;
         try {
             retObjectFindOne = classType.Invoke("FindOne", context == null ? null : context.getJCOInstance());
-            JCObject objFindOne = (JCObject)retObjectFindOne;
-            return new GlobalCatalog(objFindOne);
+            return new GlobalCatalog(retObjectFindOne);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindOne != null ? retObjectFindOne.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindOne != null ? retObjectFindOne.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -482,10 +476,9 @@ public class GlobalCatalog extends system.directoryservices.activedirectory.Doma
         java.lang.Object retObjectGetGlobalCatalog = null;
         try {
             retObjectGetGlobalCatalog = classType.Invoke("GetGlobalCatalog", context == null ? null : context.getJCOInstance());
-            JCObject objGetGlobalCatalog = (JCObject)retObjectGetGlobalCatalog;
-            return new GlobalCatalog(objGetGlobalCatalog);
+            return new GlobalCatalog(retObjectGetGlobalCatalog);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetGlobalCatalog != null ? retObjectGetGlobalCatalog.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetGlobalCatalog != null ? retObjectGetGlobalCatalog.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -521,10 +514,9 @@ public class GlobalCatalog extends system.directoryservices.activedirectory.Doma
         java.lang.Object retObjectFindAll = null;
         try {
             retObjectFindAll = classType.Invoke("FindAll", context == null ? null : context.getJCOInstance(), siteName);
-            JCObject objFindAll = (JCObject)retObjectFindAll;
-            return new GlobalCatalogCollection(objFindAll);
+            return new GlobalCatalogCollection(retObjectFindAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindAll != null ? retObjectFindAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindAll != null ? retObjectFindAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -559,10 +551,9 @@ public class GlobalCatalog extends system.directoryservices.activedirectory.Doma
         java.lang.Object retObjectFindAll = null;
         try {
             retObjectFindAll = classType.Invoke("FindAll", context == null ? null : context.getJCOInstance());
-            JCObject objFindAll = (JCObject)retObjectFindAll;
-            return new GlobalCatalogCollection(objFindAll);
+            return new GlobalCatalogCollection(retObjectFindAll);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindAll != null ? retObjectFindAll.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindAll != null ? retObjectFindAll.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -598,10 +589,9 @@ public class GlobalCatalog extends system.directoryservices.activedirectory.Doma
         java.lang.Object retObjectFindAllProperties = null;
         try {
             retObjectFindAllProperties = classInstance.Invoke("FindAllProperties");
-            JCObject objFindAllProperties = (JCObject)retObjectFindAllProperties;
-            return new ReadOnlyActiveDirectorySchemaPropertyCollection(objFindAllProperties);
+            return new ReadOnlyActiveDirectorySchemaPropertyCollection(retObjectFindAllProperties);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFindAllProperties != null ? retObjectFindAllProperties.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFindAllProperties != null ? retObjectFindAllProperties.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -633,10 +623,9 @@ public class GlobalCatalog extends system.directoryservices.activedirectory.Doma
         java.lang.Object retObjectGetDirectorySearcher = null;
         try {
             retObjectGetDirectorySearcher = classInstance.Invoke("GetDirectorySearcher");
-            JCObject objGetDirectorySearcher = (JCObject)retObjectGetDirectorySearcher;
-            return new DirectorySearcher(objGetDirectorySearcher);
+            return new DirectorySearcher(retObjectGetDirectorySearcher);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetDirectorySearcher != null ? retObjectGetDirectorySearcher.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetDirectorySearcher != null ? retObjectGetDirectorySearcher.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

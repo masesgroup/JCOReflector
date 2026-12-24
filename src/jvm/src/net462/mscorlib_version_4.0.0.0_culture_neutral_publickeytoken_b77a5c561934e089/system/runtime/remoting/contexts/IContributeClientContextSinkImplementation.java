@@ -159,10 +159,9 @@ public class IContributeClientContextSinkImplementation extends NetObject implem
         java.lang.Object retObjectGetClientContextSink = null;
         try {
             retObjectGetClientContextSink = classInstance.Invoke("GetClientContextSink", nextSink == null ? null : nextSink.getJCOInstance());
-            JCObject objGetClientContextSink = (JCObject)retObjectGetClientContextSink;
-            return new IMessageSinkImplementation(objGetClientContextSink);
+            return new IMessageSinkImplementation(retObjectGetClientContextSink);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetClientContextSink != null ? retObjectGetClientContextSink.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetClientContextSink != null ? retObjectGetClientContextSink.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

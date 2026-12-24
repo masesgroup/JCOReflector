@@ -210,10 +210,9 @@ public class WsdlExporter extends system.servicemodel.description.MetadataExport
         java.lang.Object retObjectGetGeneratedMetadata = null;
         try {
             retObjectGetGeneratedMetadata = classInstance.Invoke("GetGeneratedMetadata");
-            JCObject objGetGeneratedMetadata = (JCObject)retObjectGetGeneratedMetadata;
-            return new MetadataSet(objGetGeneratedMetadata);
+            return new MetadataSet(retObjectGetGeneratedMetadata);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetGeneratedMetadata != null ? retObjectGetGeneratedMetadata.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetGeneratedMetadata != null ? retObjectGetGeneratedMetadata.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -343,10 +342,9 @@ public class WsdlExporter extends system.servicemodel.description.MetadataExport
         java.lang.Object retObjectGeneratedWsdlDocuments = null;
         try {
             retObjectGeneratedWsdlDocuments = classInstance.Get("GeneratedWsdlDocuments");
-            JCObject val = (JCObject)retObjectGeneratedWsdlDocuments;
-            return new ServiceDescriptionCollection(val);
+            return new ServiceDescriptionCollection(retObjectGeneratedWsdlDocuments);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeneratedWsdlDocuments != null ? retObjectGeneratedWsdlDocuments.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeneratedWsdlDocuments != null ? retObjectGeneratedWsdlDocuments.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -365,10 +363,9 @@ public class WsdlExporter extends system.servicemodel.description.MetadataExport
         java.lang.Object retObjectGeneratedXmlSchemas = null;
         try {
             retObjectGeneratedXmlSchemas = classInstance.Get("GeneratedXmlSchemas");
-            JCObject val = (JCObject)retObjectGeneratedXmlSchemas;
-            return new XmlSchemaSet(val);
+            return new XmlSchemaSet(retObjectGeneratedXmlSchemas);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGeneratedXmlSchemas != null ? retObjectGeneratedXmlSchemas.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGeneratedXmlSchemas != null ? retObjectGeneratedXmlSchemas.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

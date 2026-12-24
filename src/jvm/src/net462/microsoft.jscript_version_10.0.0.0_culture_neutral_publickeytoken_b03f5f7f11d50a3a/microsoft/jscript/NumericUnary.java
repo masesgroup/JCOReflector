@@ -201,10 +201,9 @@ public class NumericUnary extends microsoft.jscript.UnaryOp  {
         java.lang.Object retObjectEvaluateUnary = null;
         try {
             retObjectEvaluateUnary = classInstance.Invoke("EvaluateUnary", v == null ? null : v.getJCOInstance());
-            JCObject objEvaluateUnary = (JCObject)retObjectEvaluateUnary;
-            return new NetObject(objEvaluateUnary);
+            return new NetObject(retObjectEvaluateUnary);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectEvaluateUnary != null ? retObjectEvaluateUnary.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectEvaluateUnary != null ? retObjectEvaluateUnary.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

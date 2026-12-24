@@ -215,10 +215,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectGetPreferredSize = null;
         try {
             retObjectGetPreferredSize = classInstance.Invoke("GetPreferredSize", constrainingSize == null ? null : constrainingSize.getJCOInstance());
-            JCObject objGetPreferredSize = (JCObject)retObjectGetPreferredSize;
-            return new Size(objGetPreferredSize);
+            return new Size(retObjectGetPreferredSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetPreferredSize != null ? retObjectGetPreferredSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetPreferredSize != null ? retObjectGetPreferredSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -247,10 +246,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectDoDragDrop = null;
         try {
             retObjectDoDragDrop = classInstance.Invoke("DoDragDrop", data == null ? null : data.getJCOInstance(), allowedEffects == null ? null : allowedEffects.getJCOInstance(), dragImage == null ? null : dragImage.getJCOInstance(), cursorOffset == null ? null : cursorOffset.getJCOInstance(), useDefaultDragImage);
-            JCObject objDoDragDrop = (JCObject)retObjectDoDragDrop;
-            return new DragDropEffects(objDoDragDrop);
+            return new DragDropEffects(retObjectDoDragDrop);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDoDragDrop != null ? retObjectDoDragDrop.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDoDragDrop != null ? retObjectDoDragDrop.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -276,10 +274,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectDoDragDrop = null;
         try {
             retObjectDoDragDrop = classInstance.Invoke("DoDragDrop", data == null ? null : data.getJCOInstance(), allowedEffects == null ? null : allowedEffects.getJCOInstance());
-            JCObject objDoDragDrop = (JCObject)retObjectDoDragDrop;
-            return new DragDropEffects(objDoDragDrop);
+            return new DragDropEffects(retObjectDoDragDrop);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDoDragDrop != null ? retObjectDoDragDrop.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDoDragDrop != null ? retObjectDoDragDrop.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -298,10 +295,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectGetCurrentParent = null;
         try {
             retObjectGetCurrentParent = classInstance.Invoke("GetCurrentParent");
-            JCObject objGetCurrentParent = (JCObject)retObjectGetCurrentParent;
-            return new ToolStrip(objGetCurrentParent);
+            return new ToolStrip(retObjectGetCurrentParent);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetCurrentParent != null ? retObjectGetCurrentParent.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetCurrentParent != null ? retObjectGetCurrentParent.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1518,10 +1514,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectBackColor = null;
         try {
             retObjectBackColor = classInstance.Get("BackColor");
-            JCObject val = (JCObject)retObjectBackColor;
-            return new Color(val);
+            return new Color(retObjectBackColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBackColor != null ? retObjectBackColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBackColor != null ? retObjectBackColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1575,10 +1570,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectForeColor = null;
         try {
             retObjectForeColor = classInstance.Get("ForeColor");
-            JCObject val = (JCObject)retObjectForeColor;
-            return new Color(val);
+            return new Color(retObjectForeColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectForeColor != null ? retObjectForeColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectForeColor != null ? retObjectForeColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1624,10 +1618,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectImageTransparentColor = null;
         try {
             retObjectImageTransparentColor = classInstance.Get("ImageTransparentColor");
-            JCObject val = (JCObject)retObjectImageTransparentColor;
-            return new Color(val);
+            return new Color(retObjectImageTransparentColor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImageTransparentColor != null ? retObjectImageTransparentColor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImageTransparentColor != null ? retObjectImageTransparentColor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1677,10 +1670,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectImageAlign = null;
         try {
             retObjectImageAlign = classInstance.Get("ImageAlign");
-            JCObject val = (JCObject)retObjectImageAlign;
-            return new ContentAlignment(val);
+            return new ContentAlignment(retObjectImageAlign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImageAlign != null ? retObjectImageAlign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImageAlign != null ? retObjectImageAlign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1726,10 +1718,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectTextAlign = null;
         try {
             retObjectTextAlign = classInstance.Get("TextAlign");
-            JCObject val = (JCObject)retObjectTextAlign;
-            return new ContentAlignment(val);
+            return new ContentAlignment(retObjectTextAlign);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextAlign != null ? retObjectTextAlign.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextAlign != null ? retObjectTextAlign.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1786,10 +1777,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectFont = null;
         try {
             retObjectFont = classInstance.Get("Font");
-            JCObject val = (JCObject)retObjectFont;
-            return new Font(val);
+            return new Font(retObjectFont);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectFont != null ? retObjectFont.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectFont != null ? retObjectFont.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1845,10 +1835,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectBackgroundImage = null;
         try {
             retObjectBackgroundImage = classInstance.Get("BackgroundImage");
-            JCObject val = (JCObject)retObjectBackgroundImage;
-            return new Image(val);
+            return new Image(retObjectBackgroundImage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBackgroundImage != null ? retObjectBackgroundImage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBackgroundImage != null ? retObjectBackgroundImage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1909,10 +1898,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectImage = null;
         try {
             retObjectImage = classInstance.Get("Image");
-            JCObject val = (JCObject)retObjectImage;
-            return new Image(val);
+            return new Image(retObjectImage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImage != null ? retObjectImage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImage != null ? retObjectImage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1966,10 +1954,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectBounds = null;
         try {
             retObjectBounds = classInstance.Get("Bounds");
-            JCObject val = (JCObject)retObjectBounds;
-            return new Rectangle(val);
+            return new Rectangle(retObjectBounds);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBounds != null ? retObjectBounds.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBounds != null ? retObjectBounds.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -1992,10 +1979,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectContentRectangle = null;
         try {
             retObjectContentRectangle = classInstance.Get("ContentRectangle");
-            JCObject val = (JCObject)retObjectContentRectangle;
-            return new Rectangle(val);
+            return new Rectangle(retObjectContentRectangle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectContentRectangle != null ? retObjectContentRectangle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectContentRectangle != null ? retObjectContentRectangle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2014,10 +2000,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectSize = null;
         try {
             retObjectSize = classInstance.Get("Size");
-            JCObject val = (JCObject)retObjectSize;
-            return new Size(val);
+            return new Size(retObjectSize);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectSize != null ? retObjectSize.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectSize != null ? retObjectSize.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2059,10 +2044,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectCommandParameter = null;
         try {
             retObjectCommandParameter = classInstance.Get("CommandParameter");
-            JCObject val = (JCObject)retObjectCommandParameter;
-            return new NetObject(val);
+            return new NetObject(retObjectCommandParameter);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCommandParameter != null ? retObjectCommandParameter.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCommandParameter != null ? retObjectCommandParameter.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2107,10 +2091,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectTag = null;
         try {
             retObjectTag = classInstance.Get("Tag");
-            JCObject val = (JCObject)retObjectTag;
-            return new NetObject(val);
+            return new NetObject(retObjectTag);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTag != null ? retObjectTag.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTag != null ? retObjectTag.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2554,10 +2537,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectAccessibilityObject = null;
         try {
             retObjectAccessibilityObject = classInstance.Get("AccessibilityObject");
-            JCObject val = (JCObject)retObjectAccessibilityObject;
-            return new AccessibleObject(val);
+            return new AccessibleObject(retObjectAccessibilityObject);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAccessibilityObject != null ? retObjectAccessibilityObject.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAccessibilityObject != null ? retObjectAccessibilityObject.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2585,10 +2567,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectAccessibleRole = null;
         try {
             retObjectAccessibleRole = classInstance.Get("AccessibleRole");
-            JCObject val = (JCObject)retObjectAccessibleRole;
-            return new AccessibleRole(val);
+            return new AccessibleRole(retObjectAccessibleRole);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAccessibleRole != null ? retObjectAccessibleRole.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAccessibleRole != null ? retObjectAccessibleRole.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2645,10 +2626,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectAnchor = null;
         try {
             retObjectAnchor = classInstance.Get("Anchor");
-            JCObject val = (JCObject)retObjectAnchor;
-            return new AnchorStyles(val);
+            return new AnchorStyles(retObjectAnchor);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAnchor != null ? retObjectAnchor.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAnchor != null ? retObjectAnchor.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2703,10 +2683,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectDock = null;
         try {
             retObjectDock = classInstance.Get("Dock");
-            JCObject val = (JCObject)retObjectDock;
-            return new DockStyle(val);
+            return new DockStyle(retObjectDock);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDock != null ? retObjectDock.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDock != null ? retObjectDock.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2762,10 +2741,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectBackgroundImageLayout = null;
         try {
             retObjectBackgroundImageLayout = classInstance.Get("BackgroundImageLayout");
-            JCObject val = (JCObject)retObjectBackgroundImageLayout;
-            return new ImageLayout(val);
+            return new ImageLayout(retObjectBackgroundImageLayout);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectBackgroundImageLayout != null ? retObjectBackgroundImageLayout.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectBackgroundImageLayout != null ? retObjectBackgroundImageLayout.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2823,10 +2801,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectMergeAction = null;
         try {
             retObjectMergeAction = classInstance.Get("MergeAction");
-            JCObject val = (JCObject)retObjectMergeAction;
-            return new MergeAction(val);
+            return new MergeAction(retObjectMergeAction);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMergeAction != null ? retObjectMergeAction.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMergeAction != null ? retObjectMergeAction.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2883,10 +2860,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectMargin = null;
         try {
             retObjectMargin = classInstance.Get("Margin");
-            JCObject val = (JCObject)retObjectMargin;
-            return new Padding(val);
+            return new Padding(retObjectMargin);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectMargin != null ? retObjectMargin.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectMargin != null ? retObjectMargin.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -2941,10 +2917,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectPadding = null;
         try {
             retObjectPadding = classInstance.Get("Padding");
-            JCObject val = (JCObject)retObjectPadding;
-            return new Padding(val);
+            return new Padding(retObjectPadding);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPadding != null ? retObjectPadding.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3000,10 +2975,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectRightToLeft = null;
         try {
             retObjectRightToLeft = classInstance.Get("RightToLeft");
-            JCObject val = (JCObject)retObjectRightToLeft;
-            return new RightToLeft(val);
+            return new RightToLeft(retObjectRightToLeft);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectRightToLeft != null ? retObjectRightToLeft.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectRightToLeft != null ? retObjectRightToLeft.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3052,10 +3026,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectTextImageRelation = null;
         try {
             retObjectTextImageRelation = classInstance.Get("TextImageRelation");
-            JCObject val = (JCObject)retObjectTextImageRelation;
-            return new TextImageRelation(val);
+            return new TextImageRelation(retObjectTextImageRelation);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextImageRelation != null ? retObjectTextImageRelation.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextImageRelation != null ? retObjectTextImageRelation.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3101,10 +3074,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectOwner = null;
         try {
             retObjectOwner = classInstance.Get("Owner");
-            JCObject val = (JCObject)retObjectOwner;
-            return new ToolStrip(val);
+            return new ToolStrip(retObjectOwner);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOwner != null ? retObjectOwner.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOwner != null ? retObjectOwner.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3158,10 +3130,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectOwnerItem = null;
         try {
             retObjectOwnerItem = classInstance.Get("OwnerItem");
-            JCObject val = (JCObject)retObjectOwnerItem;
-            return new ToolStripItem(val);
+            return new ToolStripItem(retObjectOwnerItem);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOwnerItem != null ? retObjectOwnerItem.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOwnerItem != null ? retObjectOwnerItem.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3180,10 +3151,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectAlignment = null;
         try {
             retObjectAlignment = classInstance.Get("Alignment");
-            JCObject val = (JCObject)retObjectAlignment;
-            return new ToolStripItemAlignment(val);
+            return new ToolStripItemAlignment(retObjectAlignment);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectAlignment != null ? retObjectAlignment.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectAlignment != null ? retObjectAlignment.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3230,10 +3200,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectDisplayStyle = null;
         try {
             retObjectDisplayStyle = classInstance.Get("DisplayStyle");
-            JCObject val = (JCObject)retObjectDisplayStyle;
-            return new ToolStripItemDisplayStyle(val);
+            return new ToolStripItemDisplayStyle(retObjectDisplayStyle);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectDisplayStyle != null ? retObjectDisplayStyle.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectDisplayStyle != null ? retObjectDisplayStyle.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3279,10 +3248,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectImageScaling = null;
         try {
             retObjectImageScaling = classInstance.Get("ImageScaling");
-            JCObject val = (JCObject)retObjectImageScaling;
-            return new ToolStripItemImageScaling(val);
+            return new ToolStripItemImageScaling(retObjectImageScaling);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectImageScaling != null ? retObjectImageScaling.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectImageScaling != null ? retObjectImageScaling.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3328,10 +3296,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectOverflow = null;
         try {
             retObjectOverflow = classInstance.Get("Overflow");
-            JCObject val = (JCObject)retObjectOverflow;
-            return new ToolStripItemOverflow(val);
+            return new ToolStripItemOverflow(retObjectOverflow);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectOverflow != null ? retObjectOverflow.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectOverflow != null ? retObjectOverflow.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3378,10 +3345,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectPlacement = null;
         try {
             retObjectPlacement = classInstance.Get("Placement");
-            JCObject val = (JCObject)retObjectPlacement;
-            return new ToolStripItemPlacement(val);
+            return new ToolStripItemPlacement(retObjectPlacement);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectPlacement != null ? retObjectPlacement.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectPlacement != null ? retObjectPlacement.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3409,10 +3375,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectTextDirection = null;
         try {
             retObjectTextDirection = classInstance.Get("TextDirection");
-            JCObject val = (JCObject)retObjectTextDirection;
-            return new ToolStripTextDirection(val);
+            return new ToolStripTextDirection(retObjectTextDirection);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectTextDirection != null ? retObjectTextDirection.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectTextDirection != null ? retObjectTextDirection.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -3461,10 +3426,9 @@ public class ToolStripItem extends system.windows.forms.BindableComponent  {
         java.lang.Object retObjectCommand = null;
         try {
             retObjectCommand = classInstance.Get("Command");
-            JCObject val = (JCObject)retObjectCommand;
-            return new ICommandImplementation(val);
+            return new ICommandImplementation(retObjectCommand);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCommand != null ? retObjectCommand.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCommand != null ? retObjectCommand.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

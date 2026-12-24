@@ -253,10 +253,9 @@ public class StorageInfo extends NetObject  {
         java.lang.Object retObjectCreateSubStorage = null;
         try {
             retObjectCreateSubStorage = classInstance.Invoke("CreateSubStorage", name);
-            JCObject objCreateSubStorage = (JCObject)retObjectCreateSubStorage;
-            return new StorageInfo(objCreateSubStorage);
+            return new StorageInfo(retObjectCreateSubStorage);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateSubStorage != null ? retObjectCreateSubStorage.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateSubStorage != null ? retObjectCreateSubStorage.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -285,10 +284,9 @@ public class StorageInfo extends NetObject  {
         java.lang.Object retObjectGetSubStorageInfo = null;
         try {
             retObjectGetSubStorageInfo = classInstance.Invoke("GetSubStorageInfo", name);
-            JCObject objGetSubStorageInfo = (JCObject)retObjectGetSubStorageInfo;
-            return new StorageInfo(objGetSubStorageInfo);
+            return new StorageInfo(retObjectGetSubStorageInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetSubStorageInfo != null ? retObjectGetSubStorageInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetSubStorageInfo != null ? retObjectGetSubStorageInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -371,10 +369,9 @@ public class StorageInfo extends NetObject  {
         java.lang.Object retObjectCreateStream = null;
         try {
             retObjectCreateStream = classInstance.Invoke("CreateStream", name, compressionOption == null ? null : compressionOption.getJCOInstance(), encryptionOption == null ? null : encryptionOption.getJCOInstance());
-            JCObject objCreateStream = (JCObject)retObjectCreateStream;
-            return new StreamInfo(objCreateStream);
+            return new StreamInfo(retObjectCreateStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateStream != null ? retObjectCreateStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateStream != null ? retObjectCreateStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -412,10 +409,9 @@ public class StorageInfo extends NetObject  {
         java.lang.Object retObjectCreateStream = null;
         try {
             retObjectCreateStream = classInstance.Invoke("CreateStream", name);
-            JCObject objCreateStream = (JCObject)retObjectCreateStream;
-            return new StreamInfo(objCreateStream);
+            return new StreamInfo(retObjectCreateStream);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectCreateStream != null ? retObjectCreateStream.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectCreateStream != null ? retObjectCreateStream.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }
@@ -447,10 +443,9 @@ public class StorageInfo extends NetObject  {
         java.lang.Object retObjectGetStreamInfo = null;
         try {
             retObjectGetStreamInfo = classInstance.Invoke("GetStreamInfo", name);
-            JCObject objGetStreamInfo = (JCObject)retObjectGetStreamInfo;
-            return new StreamInfo(objGetStreamInfo);
+            return new StreamInfo(retObjectGetStreamInfo);
         } catch (java.lang.ClassCastException cce) {
-            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to cast %s into JCObject", retObjectGetStreamInfo != null ? retObjectGetStreamInfo.getClass() : "null"), cce);
+            throw new java.lang.IllegalStateException(java.lang.String.format("Failed to handle the returned value of type %s", retObjectGetStreamInfo != null ? retObjectGetStreamInfo.getClass() : "null"), cce);
         } catch (JCNativeException jcne) {
             throw translateException(jcne);
         }

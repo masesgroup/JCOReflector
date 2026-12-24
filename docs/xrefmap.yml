@@ -3861,6 +3861,19 @@ references:
   isSpec: "True"
   fullName: MASES.JCOReflector.Engine.ReflectorEventArgs.ForceRebuild
   nameWithType: ReflectorEventArgs.ForceRebuild
+- uid: MASES.JCOReflector.Engine.ReflectorEventArgs.InterfaceListeners
+  name: InterfaceListeners
+  href: api/MASES.JCOReflector.Engine.ReflectorEventArgs.html#MASES_JCOReflector_Engine_ReflectorEventArgs_InterfaceListeners
+  commentId: P:MASES.JCOReflector.Engine.ReflectorEventArgs.InterfaceListeners
+  fullName: MASES.JCOReflector.Engine.ReflectorEventArgs.InterfaceListeners
+  nameWithType: ReflectorEventArgs.InterfaceListeners
+- uid: MASES.JCOReflector.Engine.ReflectorEventArgs.InterfaceListeners*
+  name: InterfaceListeners
+  href: api/MASES.JCOReflector.Engine.ReflectorEventArgs.html#MASES_JCOReflector_Engine_ReflectorEventArgs_InterfaceListeners_
+  commentId: Overload:MASES.JCOReflector.Engine.ReflectorEventArgs.InterfaceListeners
+  isSpec: "True"
+  fullName: MASES.JCOReflector.Engine.ReflectorEventArgs.InterfaceListeners
+  nameWithType: ReflectorEventArgs.InterfaceListeners
 - uid: MASES.JCOReflector.Engine.ReflectorEventArgs.UseParallelBuild
   name: UseParallelBuild
   href: api/MASES.JCOReflector.Engine.ReflectorEventArgs.html#MASES_JCOReflector_Engine_ReflectorEventArgs_UseParallelBuild
@@ -4190,3 +4203,132 @@ references:
   commentId: T:MASES.JCOReflector.GUI.MainWindow.appendToConsoleDelegate
   fullName: MASES.JCOReflector.GUI.MainWindow.appendToConsoleDelegate
   nameWithType: MainWindow.appendToConsoleDelegate
+- uid: MASES.JCOReflector.Proxy
+  name: MASES.JCOReflector.Proxy
+  href: api/MASES.JCOReflector.Proxy.html
+  commentId: N:MASES.JCOReflector.Proxy
+  fullName: MASES.JCOReflector.Proxy
+  nameWithType: MASES.JCOReflector.Proxy
+- uid: MASES.JCOReflector.Proxy.JCOReflectorProxy
+  name: JCOReflectorProxy
+  href: api/MASES.JCOReflector.Proxy.JCOReflectorProxy.html
+  commentId: T:MASES.JCOReflector.Proxy.JCOReflectorProxy
+  fullName: MASES.JCOReflector.Proxy.JCOReflectorProxy
+  nameWithType: JCOReflectorProxy
+- uid: MASES.JCOReflector.Proxy.JCOReflectorProxy.CreateInterfaceProxy(System.Int64,System.String,MASES.JCOReflector.Proxy.JavaInterfaceHandler)
+  name: CreateInterfaceProxy(long, string, JavaInterfaceHandler)
+  href: api/MASES.JCOReflector.Proxy.JCOReflectorProxy.html#MASES_JCOReflector_Proxy_JCOReflectorProxy_CreateInterfaceProxy_System_Int64_System_String_MASES_JCOReflector_Proxy_JavaInterfaceHandler_
+  commentId: M:MASES.JCOReflector.Proxy.JCOReflectorProxy.CreateInterfaceProxy(System.Int64,System.String,MASES.JCOReflector.Proxy.JavaInterfaceHandler)
+  name.vb: CreateInterfaceProxy(Long, String, JavaInterfaceHandler)
+  fullName: MASES.JCOReflector.Proxy.JCOReflectorProxy.CreateInterfaceProxy(long, string, MASES.JCOReflector.Proxy.JavaInterfaceHandler)
+  fullName.vb: MASES.JCOReflector.Proxy.JCOReflectorProxy.CreateInterfaceProxy(Long, String, MASES.JCOReflector.Proxy.JavaInterfaceHandler)
+  nameWithType: JCOReflectorProxy.CreateInterfaceProxy(long, string, JavaInterfaceHandler)
+  nameWithType.vb: JCOReflectorProxy.CreateInterfaceProxy(Long, String, JavaInterfaceHandler)
+- uid: MASES.JCOReflector.Proxy.JCOReflectorProxy.CreateInterfaceProxy*
+  name: CreateInterfaceProxy
+  href: api/MASES.JCOReflector.Proxy.JCOReflectorProxy.html#MASES_JCOReflector_Proxy_JCOReflectorProxy_CreateInterfaceProxy_
+  commentId: Overload:MASES.JCOReflector.Proxy.JCOReflectorProxy.CreateInterfaceProxy
+  isSpec: "True"
+  fullName: MASES.JCOReflector.Proxy.JCOReflectorProxy.CreateInterfaceProxy
+  nameWithType: JCOReflectorProxy.CreateInterfaceProxy
+- uid: MASES.JCOReflector.Proxy.JCOReflectorProxy.ReleaseInterfaceProxy(System.Int64)
+  name: ReleaseInterfaceProxy(long)
+  href: api/MASES.JCOReflector.Proxy.JCOReflectorProxy.html#MASES_JCOReflector_Proxy_JCOReflectorProxy_ReleaseInterfaceProxy_System_Int64_
+  commentId: M:MASES.JCOReflector.Proxy.JCOReflectorProxy.ReleaseInterfaceProxy(System.Int64)
+  name.vb: ReleaseInterfaceProxy(Long)
+  fullName: MASES.JCOReflector.Proxy.JCOReflectorProxy.ReleaseInterfaceProxy(long)
+  fullName.vb: MASES.JCOReflector.Proxy.JCOReflectorProxy.ReleaseInterfaceProxy(Long)
+  nameWithType: JCOReflectorProxy.ReleaseInterfaceProxy(long)
+  nameWithType.vb: JCOReflectorProxy.ReleaseInterfaceProxy(Long)
+- uid: MASES.JCOReflector.Proxy.JCOReflectorProxy.ReleaseInterfaceProxy*
+  name: ReleaseInterfaceProxy
+  href: api/MASES.JCOReflector.Proxy.JCOReflectorProxy.html#MASES_JCOReflector_Proxy_JCOReflectorProxy_ReleaseInterfaceProxy_
+  commentId: Overload:MASES.JCOReflector.Proxy.JCOReflectorProxy.ReleaseInterfaceProxy
+  isSpec: "True"
+  fullName: MASES.JCOReflector.Proxy.JCOReflectorProxy.ReleaseInterfaceProxy
+  nameWithType: JCOReflectorProxy.ReleaseInterfaceProxy
+- uid: MASES.JCOReflector.Proxy.JCOReflectorProxy.SetException(System.String)
+  name: SetException(string)
+  href: api/MASES.JCOReflector.Proxy.JCOReflectorProxy.html#MASES_JCOReflector_Proxy_JCOReflectorProxy_SetException_System_String_
+  commentId: M:MASES.JCOReflector.Proxy.JCOReflectorProxy.SetException(System.String)
+  name.vb: SetException(String)
+  fullName: MASES.JCOReflector.Proxy.JCOReflectorProxy.SetException(string)
+  fullName.vb: MASES.JCOReflector.Proxy.JCOReflectorProxy.SetException(String)
+  nameWithType: JCOReflectorProxy.SetException(string)
+  nameWithType.vb: JCOReflectorProxy.SetException(String)
+- uid: MASES.JCOReflector.Proxy.JCOReflectorProxy.SetException*
+  name: SetException
+  href: api/MASES.JCOReflector.Proxy.JCOReflectorProxy.html#MASES_JCOReflector_Proxy_JCOReflectorProxy_SetException_
+  commentId: Overload:MASES.JCOReflector.Proxy.JCOReflectorProxy.SetException
+  isSpec: "True"
+  fullName: MASES.JCOReflector.Proxy.JCOReflectorProxy.SetException
+  nameWithType: JCOReflectorProxy.SetException
+- uid: MASES.JCOReflector.Proxy.JCOReflectorProxy.SetReturnValue(System.Object)
+  name: SetReturnValue(object)
+  href: api/MASES.JCOReflector.Proxy.JCOReflectorProxy.html#MASES_JCOReflector_Proxy_JCOReflectorProxy_SetReturnValue_System_Object_
+  commentId: M:MASES.JCOReflector.Proxy.JCOReflectorProxy.SetReturnValue(System.Object)
+  name.vb: SetReturnValue(Object)
+  fullName: MASES.JCOReflector.Proxy.JCOReflectorProxy.SetReturnValue(object)
+  fullName.vb: MASES.JCOReflector.Proxy.JCOReflectorProxy.SetReturnValue(Object)
+  nameWithType: JCOReflectorProxy.SetReturnValue(object)
+  nameWithType.vb: JCOReflectorProxy.SetReturnValue(Object)
+- uid: MASES.JCOReflector.Proxy.JCOReflectorProxy.SetReturnValue*
+  name: SetReturnValue
+  href: api/MASES.JCOReflector.Proxy.JCOReflectorProxy.html#MASES_JCOReflector_Proxy_JCOReflectorProxy_SetReturnValue_
+  commentId: Overload:MASES.JCOReflector.Proxy.JCOReflectorProxy.SetReturnValue
+  isSpec: "True"
+  fullName: MASES.JCOReflector.Proxy.JCOReflectorProxy.SetReturnValue
+  nameWithType: JCOReflectorProxy.SetReturnValue
+- uid: MASES.JCOReflector.Proxy.JavaImplementationException
+  name: JavaImplementationException
+  href: api/MASES.JCOReflector.Proxy.JavaImplementationException.html
+  commentId: T:MASES.JCOReflector.Proxy.JavaImplementationException
+  fullName: MASES.JCOReflector.Proxy.JavaImplementationException
+  nameWithType: JavaImplementationException
+- uid: MASES.JCOReflector.Proxy.JavaImplementationException.#ctor(System.String)
+  name: JavaImplementationException(string)
+  href: api/MASES.JCOReflector.Proxy.JavaImplementationException.html#MASES_JCOReflector_Proxy_JavaImplementationException__ctor_System_String_
+  commentId: M:MASES.JCOReflector.Proxy.JavaImplementationException.#ctor(System.String)
+  name.vb: New(String)
+  fullName: MASES.JCOReflector.Proxy.JavaImplementationException.JavaImplementationException(string)
+  fullName.vb: MASES.JCOReflector.Proxy.JavaImplementationException.New(String)
+  nameWithType: JavaImplementationException.JavaImplementationException(string)
+  nameWithType.vb: JavaImplementationException.New(String)
+- uid: MASES.JCOReflector.Proxy.JavaImplementationException.#ctor*
+  name: JavaImplementationException
+  href: api/MASES.JCOReflector.Proxy.JavaImplementationException.html#MASES_JCOReflector_Proxy_JavaImplementationException__ctor_
+  commentId: Overload:MASES.JCOReflector.Proxy.JavaImplementationException.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: MASES.JCOReflector.Proxy.JavaImplementationException.JavaImplementationException
+  fullName.vb: MASES.JCOReflector.Proxy.JavaImplementationException.New
+  nameWithType: JavaImplementationException.JavaImplementationException
+  nameWithType.vb: JavaImplementationException.New
+- uid: MASES.JCOReflector.Proxy.JavaInnerInterfaceProxy
+  name: JavaInnerInterfaceProxy
+  href: api/MASES.JCOReflector.Proxy.JavaInnerInterfaceProxy.html
+  commentId: T:MASES.JCOReflector.Proxy.JavaInnerInterfaceProxy
+  fullName: MASES.JCOReflector.Proxy.JavaInnerInterfaceProxy
+  nameWithType: JavaInnerInterfaceProxy
+- uid: MASES.JCOReflector.Proxy.JavaInnerInterfaceProxy.Invoke(System.Reflection.MethodInfo,System.Object[])
+  name: Invoke(MethodInfo, object[])
+  href: api/MASES.JCOReflector.Proxy.JavaInnerInterfaceProxy.html#MASES_JCOReflector_Proxy_JavaInnerInterfaceProxy_Invoke_System_Reflection_MethodInfo_System_Object___
+  commentId: M:MASES.JCOReflector.Proxy.JavaInnerInterfaceProxy.Invoke(System.Reflection.MethodInfo,System.Object[])
+  name.vb: Invoke(MethodInfo, Object())
+  fullName: MASES.JCOReflector.Proxy.JavaInnerInterfaceProxy.Invoke(System.Reflection.MethodInfo, object[])
+  fullName.vb: MASES.JCOReflector.Proxy.JavaInnerInterfaceProxy.Invoke(System.Reflection.MethodInfo, Object())
+  nameWithType: JavaInnerInterfaceProxy.Invoke(MethodInfo, object[])
+  nameWithType.vb: JavaInnerInterfaceProxy.Invoke(MethodInfo, Object())
+- uid: MASES.JCOReflector.Proxy.JavaInnerInterfaceProxy.Invoke*
+  name: Invoke
+  href: api/MASES.JCOReflector.Proxy.JavaInnerInterfaceProxy.html#MASES_JCOReflector_Proxy_JavaInnerInterfaceProxy_Invoke_
+  commentId: Overload:MASES.JCOReflector.Proxy.JavaInnerInterfaceProxy.Invoke
+  isSpec: "True"
+  fullName: MASES.JCOReflector.Proxy.JavaInnerInterfaceProxy.Invoke
+  nameWithType: JavaInnerInterfaceProxy.Invoke
+- uid: MASES.JCOReflector.Proxy.JavaInterfaceHandler
+  name: JavaInterfaceHandler
+  href: api/MASES.JCOReflector.Proxy.JavaInterfaceHandler.html
+  commentId: T:MASES.JCOReflector.Proxy.JavaInterfaceHandler
+  fullName: MASES.JCOReflector.Proxy.JavaInterfaceHandler
+  nameWithType: JavaInterfaceHandler

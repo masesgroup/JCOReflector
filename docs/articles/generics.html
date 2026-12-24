@@ -114,15 +114,49 @@
 <li><strong><code>ref struct</code> types</strong> (<code>Span&lt;T&gt;</code>, <code>ReadOnlySpan&lt;T&gt;</code>, and similar). These wrap a native pointer or stack reference that cannot be boxed, cannot cross the bridge as an object, and have no JVM equivalent. The type itself, and any member that uses it as a parameter or return type, is skipped entirely.</li>
 <li><strong>&quot;Generic math&quot; interfaces</strong> (<code>System.Numerics.INumber&lt;TSelf&gt;</code> and the whole family: <code>IBinaryInteger</code>, <code>IFloatingPointIeee754</code>, the <code>I*Operators</code> interfaces, plus <code>IParsable</code>/<code>ISpanParsable</code>/<code>IUtf8SpanParsable</code>). These rely on C# <strong>static abstract interface members</strong>, a language feature with no Java counterpart at all — a Java interface can never declare a static abstract member. Their operator interfaces are also bound to <code>TResult = bool</code>, which can never satisfy the <code>IJCOBridgeReflected</code> bound. The whole family is excluded: in practice every generic interface of <code>System.Numerics</code>, plus <code>IParsable</code>, <code>ISpanParsable</code> and <code>IUtf8SpanParsable</code>, is matched by pattern.</li>
 <li><strong>Method-level type parameters with no construction point.</strong> A class-level type parameter (e.g. the <code>T</code> in <code>List&lt;T&gt;</code>) can be resolved at runtime because the anonymous-subclass trick captures its <code>Class&lt;?&gt;</code> when the instance is built. A type parameter that belongs to a single <strong>method</strong> instead (e.g. <code>Array.Empty&lt;T&gt;()</code>, <code>MemoryMarshal.GetArrayDataReference&lt;T&gt;(T[])</code>) has no such capture point — there is no moment where the caller supplies a <code>Class&lt;T&gt;</code> — so these members are skipped rather than emitting code that cannot compile.</li>
-<li><strong>A generic class-level parameter used from a <code>static</code> member.</strong> In .NET, each closed generic instantiation (<code>Foo&lt;int&gt;</code>, <code>Foo&lt;string&gt;</code>) has its own independent static state, so a static member can reference the class's own type parameter. In Java there is exactly one shared class per raw type regardless of how many parameterizations exist, so a static context can never see a class-level type parameter. Such members are skipped.</li>
+<li><strong>A generic class-level parameter used from a <code>static</code> member.</strong> In .NET, each closed generic instantiation (<code>Foo&lt;int&gt;</code>, <code>Foo&lt;string&gt;</code>) has its own independent static state, so a static member can reference the class's own type parameter. In Java there is exactly one shared class per raw type regardless of how many parameterizations exist, so a static context can never see a class-level type parameter. Such members are skipped, except the factories described in <a href="#static-factories-of-generic-types">Static factories of generic types</a>.</li>
 <li><strong>Genuine erasure collisions.</strong> Some pairs of distinct .NET members become identical once Java erasure removes their type arguments — two overloads (<code>Task.WhenAny(IEnumerable&lt;Task&gt;)</code> vs <code>WhenAny&lt;TResult&gt;(IEnumerable&lt;Task&lt;TResult&gt;&gt;)</code>), an array parameter next to a <code>params T[]</code> (<code>ImmutableArray&lt;T&gt;.AddRange</code>), or an inherited member whose erased signature collides with one from a base type or interface. Where a rename keeps both members usable (see <a href="#renaming-to-avoid-erasure-collisions">Renaming</a> below) that is preferred; where no rename is possible without misrepresenting the API (e.g. two overloads whose only difference disappears entirely under erasure), the losing member is skipped.</li>
 </ul>
+<h2 id="static-factories-of-generic-types">Static factories of generic types</h2>
+<p>A static method is reflected even if it uses the class-level type parameter when all of these are true:</p>
+<ul>
+<li>it is not itself a generic method;</li>
+<li>it returns the class which declares it;</li>
+<li>all its parameters are delegates.</li>
+</ul>
+<p><code>Comparer&lt;T&gt;.Create(Comparison&lt;T&gt;)</code> is an example. The generated method takes the class of each type argument explicitly. When a delegate parameter is typed with the same type arguments, a second overload reads them from the delegate:</p>
+<pre><code class="lang-java">Comparison_1&lt;system.Int32&gt; descending = new Comparison_1&lt;system.Int32&gt;() {
+    @Override
+    public int Invoke(system.Int32 x, system.Int32 y) {
+        return java.lang.Integer.compare(y.getValue(), x.getValue());
+    }
+};
+
+Comparer_1&lt;system.Int32&gt; explicit = Comparer_1.Create(system.Int32.class, descending);
+Comparer_1&lt;system.Int32&gt; inferred = Comparer_1.Create(descending);
+</code></pre>
+<p>The second overload needs a delegate whose class fixes the type arguments, as the anonymous subclass above does: otherwise it throws <code>IllegalArgumentException</code>. <code>EqualityComparer&lt;T&gt;.Create</code> has only the explicit overload, because its <code>Func</code> parameters are raw, and it exists only for the frameworks which declare it (.NET 8 or later).</p>
+<p><code>Comparer_1</code> does not declare <code>IComparer_1</code>. To pass it where an <code>IComparer_1</code> is expected, wrap its .NET object:</p>
+<pre><code class="lang-java">list.Sort(new IComparer_1Implementation&lt;system.Int32&gt;(explicit.getJCOInstance()));
+</code></pre>
+<h2 id="implementing-generic-interfaces">Implementing generic interfaces</h2>
+<p>A generic interface which has a listener can be implemented in Java, as <code>IComparer&lt;T&gt;</code> through <code>IComparer_1Listener&lt;T&gt;</code>. The listener reads its type arguments from the subclass, like the generic classes and delegates, and it can be passed where the interface is expected:</p>
+<pre><code class="lang-java">try (IComparer_1Listener&lt;system.Int32&gt; comparer = new IComparer_1Listener&lt;system.Int32&gt;() {
+    @Override
+    public int Compare(system.Int32 x, system.Int32 y) {
+        return java.lang.Integer.compare(y.getValue(), x.getValue());
+    }
+}) {
+    list.Sort(comparer);
+}
+</code></pre>
+<p>See <a href="usage.html#implementing-net-interfaces-in-java">Implementing .NET interfaces in Java</a> for the available listeners and their limits.</p>
 <h2 id="bound-limitations">Bound limitations</h2>
 <p>Every type parameter is declared as <code>&lt;T extends IJCOBridgeReflected&gt;</code>. This is necessary for the generated code to marshal <code>T</code> across the bridge, but it means a type parameter <strong>cannot</strong> be filled with:</p>
 <ul>
 <li>a plain Java type: <code>java.lang.String</code>, or a Java primitive (<code>int</code>, <code>boolean</code>, ...). These are the types onto which <code>System.String</code> and the native-mapped .NET primitives are mapped, and none of them implements <code>IJCOBridgeReflected</code>, so using one as a type argument is a compile-time error.</li>
 </ul>
-<p>A reflected class is always a valid type argument, so the native-mapped .NET primitives can be used through their wrapper classes. The wrappers of the primitives mapped onto Java types are hand-written classes (<code>system.Boolean</code>, <code>system.Byte</code>, <code>system.Double</code>, <code>system.Float</code>, <code>system.Int16</code>, <code>system.Int32</code> and <code>system.Int64</code>), and a .NET value type that has no Java equivalent, such as <code>UInt32</code>, is generated like any other class. For example <code>List_1&lt;system.Int32&gt;</code> and <code>Dictionary_2&lt;UInt32, UInt32&gt;</code> are valid, and the CLR compares the keys by value, not by wrapper (see the <a href="#example-native-types-with-generics">native types example</a> below). <code>System.String</code> is mapped onto <code>java.lang.String</code> and has no wrapper class, so it cannot be a type argument.</p>
+<p>A reflected class is always a valid type argument, so the native-mapped .NET primitives can be used through their wrapper classes. The wrappers of the primitives mapped onto Java types are hand-written classes (<code>system.Boolean</code>, <code>system.Byte</code>, <code>system.Char</code>, <code>system.Double</code>, <code>system.Int16</code>, <code>system.Int32</code>, <code>system.Int64</code> and <code>system.Single</code>), and a .NET value type that has no Java equivalent, such as <code>UInt32</code>, is generated like any other class. For example <code>List_1&lt;system.Int32&gt;</code> and <code>Dictionary_2&lt;UInt32, UInt32&gt;</code> are valid, and the CLR compares the keys by value, not by wrapper (see the <a href="#example-native-types-with-generics">native types example</a> below). <code>System.String</code> is mapped onto <code>java.lang.String</code>: as a type argument use <code>org.mases.jcobridge.netreflection.NetString</code> (see <a href="usage.html#native-types">Native types</a>).</p>
 <p>When a .NET type fixes one of its own base type's parameters to such a type — the most common real-world case is <code>KeyedCollection&lt;string, TItem&gt;</code>, i.e. any &quot;keyed by name&quot; collection — the affected <code>extends</code>/<code>implements</code> reference is generated <strong>raw</strong> (unparameterized) instead of failing to compile. This is the same trade-off already accepted elsewhere (see below): the class remains usable, but loses compile-time type-safety on that specific reference. The same rule applies to the type arguments of a generic type used in a member signature, see <a href="#constructed-generic-types-in-member-signatures">Constructed generic types in member signatures</a>.</p>
 <h2 id="constructed-generic-types-in-member-signatures">Constructed generic types in member signatures</h2>
 <p>A member signature can mention a generic type built from the type parameters in scope, or from reflected classes: <code>List&lt;T&gt;.AddRange(IEnumerable&lt;T&gt;)</code>, <code>List&lt;T&gt;.GetRange</code> (which returns <code>List&lt;T&gt;</code>), <code>IDictionary&lt;TKey,TValue&gt;.Keys</code> (an <code>ICollection&lt;TKey&gt;</code>), the <code>ConcurrentDictionary&lt;TKey,TValue&gt;</code> constructor taking an <code>IEnumerable&lt;KeyValuePair&lt;TKey,TValue&gt;&gt;</code>, or <code>Assembly.DefinedTypes</code> (an <code>IEnumerable&lt;TypeInfo&gt;</code>). The generated Java signature keeps the type arguments, recursively, for example <code>IEnumerable_1&lt;KeyValuePair_2&lt;TKey, TValue&gt;&gt;</code>, instead of the raw <code>IEnumerable_1</code>. This applies to:</p>
@@ -160,7 +194,7 @@
 <p>An instance member that has a <code>ref</code> or <code>out</code> parameter of a class-level type parameter is therefore reflected normally. For example, <code>Dictionary&lt;TKey,TValue&gt;.TryGetValue</code> is generated as <code>TryGetValue(TKey key, JCORefOut&lt;TValue&gt; value)</code>.</p>
 <p>Generics affect <code>ref</code> and <code>out</code> parameters only through the general limits described above:</p>
 <ul>
-<li>A <strong>static</strong> member that uses a class-level type parameter, including as a <code>ref</code> or <code>out</code> parameter, is not reflected.</li>
+<li>A <strong>static</strong> member that uses a class-level type parameter, including as a <code>ref</code> or <code>out</code> parameter, is not reflected, unless it is one of the <a href="#static-factories-of-generic-types">static factories</a>.</li>
 <li>A method whose return type is a <strong>method-level</strong> type parameter is not reflected, even if it has <code>ref</code> parameters. For example, the generic <code>Interlocked.CompareExchange&lt;T&gt;(ref T, T, T)</code> and <code>Interlocked.Exchange&lt;T&gt;(ref T, T)</code> are skipped, and only the <code>object</code> overloads, taking a <code>JCORefOut&lt;NetObject&gt;</code>, are generated.</li>
 <li>Two overloads that differ only by what is inside a <code>JCORefOut&lt;...&gt;</code> have the same signature after Java erasure, because <code>JCORefOut&lt;T&gt;</code> and <code>JCORefOut&lt;NetObject&gt;</code> both erase to <code>JCORefOut</code>. Only the first one is generated.</li>
 </ul>
@@ -172,18 +206,26 @@
 (gs/new-generic super type-args impls)
 </code></pre>
 <ul>
-<li><code>super</code> is the generated generic class to instantiate (for example <code>List_1</code> or <code>Comparison_1</code>).</li>
+<li><code>super</code> is the generated generic class to instantiate (for example <code>List_1</code>, <code>Comparison_1</code> or <code>IComparer_1Listener</code>).</li>
 <li><code>type-args</code> is a vector of classes, one per type parameter (for example <code>[system.Object]</code>). Each one must satisfy the <code>IJCOBridgeReflected</code> bound, so the <a href="#bound-limitations">bound limitations</a> apply unchanged.</li>
 <li><code>impls</code> is an optional map from a method name to the Clojure function that implements it, for example <code>{&quot;Invoke&quot; (fn [x y] 0)}</code>. It is meant for delegates and for classes whose virtual methods must be overridden from Clojure.</li>
 </ul>
 <p>The return value is an instance of a public, no-argument subclass of <code>super</code>, whose <code>Signature</code> attribute is <code>Super&lt;TypeArg1, ...&gt;</code>.</p>
+<h3 id="the-new-generic-with-function">The <code>new-generic-with</code> function</h3>
+<pre><code class="lang-clojure">(gs/new-generic-with super type-args ctor-types ctor-args)
+</code></pre>
+<p>It creates the subclass for a constructor which takes arguments: <code>ctor-types</code> is the vector of the parameter classes, which must be reference types, and <code>ctor-args</code> the vector of the values. For example, a dictionary with a custom comparer:</p>
+<pre><code class="lang-clojure">(gs/new-generic-with Dictionary_2 [NetString system.Int32] [IEqualityComparer_1] [comparer])
+</code></pre>
+<p>It does not override methods.</p>
+<p>A listener of a non-generic interface has no type argument to record: <code>proxy</code> is enough, as in <code>(proxy [IDisposableListener] [] (Dispose [] nil))</code>.</p>
 <h3 id="how-it-works">How it works</h3>
 <p>The helper builds the subclass bytecode with the ASM copy that ships inside Clojure (<code>clojure.asm</code>), so no extra dependency is needed:</p>
 <ul>
-<li>The class has a public no-argument constructor that calls the superclass constructor, and a public field <code>impl</code> that holds a Clojure function.</li>
+<li>The class has a public constructor that passes its arguments, none for <code>new-generic</code>, to the superclass constructor, and a public field <code>impl</code> that holds a Clojure function.</li>
 <li>For every method named in <code>impls</code>, the helper looks up the overridable method in the superclass hierarchy (public or protected, not static, not final, bridge and synthetic methods skipped) and overrides it. The override boxes the arguments, calls <code>impl</code> with the method name and the argument array, and converts the result back to the declared return type: <code>void</code> discards it, <code>boolean</code> and <code>char</code> are unboxed, the other primitives go through <code>java.lang.Number</code>, and reference types are cast.</li>
 <li>The Clojure function receives the <strong>boxed</strong> arguments of the method, so a <code>Comparison&lt;T&gt;</code> delegate receives two objects and must return a number that is converted to <code>int</code>.</li>
-<li>Generated classes are cached per combination of superclass, type arguments and overridden method names, so repeated calls with the same shape reuse one class.</li>
+<li>Generated classes are cached per combination of superclass, type arguments, overridden method names and constructor parameter types, so repeated calls with the same shape reuse one class.</li>
 <li><strong>Generic classes and generic delegates need nothing different.</strong> <code>NetObject</code> (generic classes) and <code>NetGenericHelper</code> (generic delegates, which extend <code>JCDelegate</code> instead) both read the type arguments from <code>getGenericSuperclass()</code> of the instance's class. The generated <code>Signature</code> is therefore all they require, whichever base class is involved.</li>
 <li><strong>The generated class is defined in the same package and class loader as the superclass</strong>, and is named <code>&lt;package of super&gt;.DynamicGeneratedN</code> (for example <code>system.collections.generic.DynamicGenerated1</code>). This is required: when an instance crosses the bridge, JCOBridge resolves the class by name to read its generic signature and decide which .NET type to allocate. A class that lives only in a private class loader cannot be resolved and the call fails with an exception whose message is just the generated class name. On Java 9 and later the class is defined with <code>MethodHandles.Lookup.defineClass</code>; a reflective fallback on <code>ClassLoader.defineClass</code> exists for Java 8.</li>
 </ul>
@@ -242,6 +284,10 @@
 </ul>
 <p><code>SyndicationElementExtensionCollection.Add</code>, <code>ImmutableArray&lt;T&gt;.AddRange</code>, <code>Sse41.Extract</code> and <code>TryFormat</code> are genuine Java erasure collisions between distinct .NET overloads or members (an array next to a <code>params T[]</code>, or an inherited explicit-interface member next to a real public one). They cannot be fixed without misrepresenting the .NET API and are expected to stay, unless a better approach turns up.</p>
 <p>A whole-type entry (one without a member list) also stops the type itself from being exported as its own file. Skipping only its members would leave the type's <code>Implementation</code> class generated anyway, still missing members inherited from non-excluded interfaces such as <code>IComparable</code> or <code>IFormattable</code>.</p>
+<h3 id="returned-generic-objects">Returned generic objects</h3>
+<p>An object returned by a member, for example the list returned by <code>List&lt;T&gt;.GetRange</code>, does not receive the classes of the type arguments. Its members which have to build a <code>T</code>, such as <code>ToArray</code>, fail. The static factories above set them.</p>
+<h3 id="interfaces-without-a-listener">Interfaces without a listener</h3>
+<p>A Java class which only implements a generated interface has no .NET object, so it cannot be passed to .NET. Interfaces are implemented through their <a href="#implementing-generic-interfaces">listeners</a>, and not every interface can have one: <code>IEnumerable&lt;T&gt;</code>, for example, is not supported yet.</p>
 <h3 id="root-causes-still-open">Root causes still open</h3>
 <ul>
 <li><strong><code>ICollection&lt;T&gt;.Add</code> and <code>ICollection&lt;T&gt;.Remove</code>.</strong> Resolving constructed type arguments recursively is now done for member signatures (see <a href="#constructed-generic-types-in-member-signatures">Constructed generic types in member signatures</a>), and it does not remove the need for these entries. They appear to hide a Java erasure collision between a member of the derived interface and one inherited from <code>ICollection&lt;KeyValuePair&lt;TKey,TValue&gt;&gt;</code>: <code>IDictionary&lt;TKey,TValue&gt;.Remove(TKey)</code> and <code>ICollection&lt;T&gt;.Remove(T)</code> both erase to <code>Remove(IJCOBridgeReflected)</code>. The collision is not detected today, because the inherited interface exposes the substituted parameter (<code>KeyValuePair&lt;TKey,TValue&gt;</code>) rather than a type parameter, and the rename logic described in <a href="#renaming-to-avoid-erasure-collisions">Renaming</a> is applied to classes only. <code>ISet&lt;T&gt;.Add</code> adds a different return type to the same signature.</li>

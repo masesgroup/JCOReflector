@@ -107,6 +107,78 @@ namespace MASES.JCOReflector.Engine
             return CheckExportingAvoidanceMap(fullname, method.Name);
         }
 
+        // A static, non generic method of a generic class which returns that same class and takes only
+        // delegates, as Comparer<T>.Create(Comparison<T>)
+        static bool IsGenericFactory(Type type, MethodInfo method)
+        {
+            if (!EnableGenerics || !type.IsGenericTypeDefinition || method.IsGenericMethod) return false;
+            var returnType = method.ReturnType;
+            if (!returnType.IsGenericType || returnType.GetGenericTypeDefinition() != type) return false;
+            if (!returnType.GetGenericArguments().SequenceEqual(type.GetGenericArguments())) return false;
+            var parameters = method.GetParameters();
+            return parameters.Length != 0 && parameters.All(p => typeof(Delegate).IsAssignableFrom(p.ParameterType));
+        }
+
+        static string ExportGenericFactory(Type type, MethodInfo method, IList<Type> imports)
+        {
+            var typeParameters = type.GetGenericArguments();
+            var bounds = string.Join(", ", typeParameters.Select(t => $"{t.Name} extends IJCOBridgeReflected"));
+            var arguments = string.Join(", ", typeParameters.Select(t => t.Name));
+            var className = type.GetJavaClassName(type.Assembly);
+
+            var inputParams = new StringBuilder();
+            foreach (var typeParameter in typeParameters)
+            {
+                inputParams.Append(string.Format(Const.Parameters.INPUT_PARAMETER, $"java.lang.Class<{typeParameter.Name}>", "typeArgument" + typeParameter.Name));
+            }
+            var execParams = new StringBuilder();
+            var delegateParams = new StringBuilder();
+            // the parameter whose Java instance knows the classes of the type arguments of the class
+            string inferenceSource = null;
+
+            foreach (var parameter in method.GetParameters())
+            {
+                bool isPrimitive, isManaged, isSpecial, isArray;
+                string defaultPrimitiveValue;
+                var paramType = ConvertType(imports, parameter.ParameterType, out isPrimitive, out defaultPrimitiveValue, out isManaged, out isSpecial, out isArray);
+                if (!isManaged) return string.Empty;
+                paramType = paramType.Split('`')[0];
+                if (IsResolvableConstructedGeneric(parameter.ParameterType))
+                {
+                    paramType = ResolveGenericTypeName(parameter.ParameterType, imports);
+                }
+                var paramName = ReplaceSinglekeyword(parameter.Name);
+                inputParams.Append(string.Format(Const.Parameters.INPUT_PARAMETER, paramType, paramName));
+                delegateParams.Append(string.Format(Const.Parameters.INPUT_PARAMETER, paramType, paramName));
+                if (inferenceSource == null && parameter.ParameterType.IsGenericType
+                    && parameter.ParameterType.GetGenericArguments().SequenceEqual(typeParameters))
+                {
+                    inferenceSource = paramName;
+                }
+                execParams.Append(string.Format(Const.Parameters.INVOKE_PARAMETER_NONPRIMITIVE, string.Empty, paramName));
+            }
+
+            var exceptions = method.ExceptionStringBuilder(imports);
+            Func<StringBuilder, string, string> fill = (parameterList, classes) =>
+                Const.Templates.GetTemplate(Const.Templates.ReflectorClassGenericFactoryMethodTemplate)
+                               .Replace(Const.Methods.METHOD_MODIFIER_KEYWORD, $"{Const.SpecialNames.STATIC_KEYWORD}<{bounds}> ")
+                               .Replace(Const.Methods.METHOD_JAVA_NAME, method.Name)
+                               .Replace(Const.Methods.METHOD_NAME, method.Name)
+                               .Replace(Const.Methods.METHOD_RETURN_TYPE, $"{className}<{arguments}>")
+                               .Replace(Const.Methods.METHOD_PARAMETERS, parameterList.ToString(0, parameterList.Length - 2))
+                               .Replace(Const.Methods.METHOD_TYPE_ARGUMENTS, classes)
+                               .Replace(Const.Methods.METHOD_INVOKE_PARAMETERS, execParams.ToString())
+                               .Replace(Const.Exceptions.THROWABLE_TEMPLATE, exceptions);
+
+            var explicitClasses = string.Join(", ", typeParameters.Select(t => "typeArgument" + t.Name));
+            var code = fill(inputParams, $"new java.lang.Class<?>[] {{ {explicitClasses} }}");
+            if (inferenceSource != null)
+            {
+                code += fill(delegateParams, $"org.mases.jcobridge.netreflection.NetGenericHelper.resolveTypeArguments({inferenceSource}.getClass())");
+            }
+            return code;
+        }
+
         static string ExportMethods(this Type type, IList<Type> imports, IList<Type> implementableInterfaces, bool withInheritance, string destFolder, string assemblyname, out string returnEnumeratorType, out string returnInterfaceSection)
         {
             bool isInterface = false;
@@ -241,7 +313,17 @@ namespace MASES.JCOReflector.Engine
 
                     if (item.IsStatic && referencesClassLevelGenericParameter)
                     {
-                        // Not representable in Java: a static context cannot see the class's own type parameter.
+                        // A static context cannot see the class's own type parameter: factories are emitted
+                        // with an explicit Class<T> argument, the other members are skipped.
+                        if (!isInterface && IsGenericFactory(type, item))
+                        {
+                            var factory = ExportGenericFactory(type, item, imports);
+                            if (!string.IsNullOrEmpty(factory))
+                            {
+                                methodBuilder.AppendLine(CompleteMemberJavadoc(factory, type));
+                                Interlocked.Increment(ref implementedMethods);
+                            }
+                        }
                         continue;
                     }
 

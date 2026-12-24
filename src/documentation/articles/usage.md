@@ -385,6 +385,80 @@ This is the `pom.xml` of the project:
 > [!NOTE]
 > Maven warns about the system path inside the project directory: it is expected. Add `jcobridge/`, `runtime/` and `JCOReflector.log` to the files ignored by the version control.
 
+## Native types
+
+Members which use a native .NET type take and return the Java type directly: the bridge converts the value.
+
+| .NET type | C# name | Java type | Wrapper class |
+|---|---|---|---|
+| `System.Boolean` | `bool` | `boolean` | `system.Boolean` |
+| `System.Byte` | `byte` | `byte` | `system.Byte` |
+| `System.Char` | `char` | `char` | `system.Char` |
+| `System.Int16` | `short` | `short` | `system.Int16` |
+| `System.Int32` | `int` | `int` | `system.Int32` |
+| `System.Int64` | `long` | `long` | `system.Int64` |
+| `System.Single` | `float` | `float` | `system.Single` |
+| `System.Double` | `double` | `double` | `system.Double` |
+| `System.String` | `string` | `java.lang.String` | `org.mases.jcobridge.netreflection.NetString` |
+
+`System.Byte` is unsigned, the Java `byte` is signed: `(byte) 200` is 200 in .NET, but reads as -56 in Java. Use `java.lang.Byte.toUnsignedInt(value)` to get 200.
+
+`System.Single` and `float` are the same .NET type: `float` is the C# name of `System.Single`. The wrapper is named after the .NET type, so use `system.Single`. `system.Float` is deprecated and its constructor throws an exception, because .NET has no `System.Float`.
+
+### Wrapper classes
+
+Java does not allow primitives where a reflected object is needed, for example as a type argument of a generic type, and it has no user-defined implicit conversions. Create the wrapper with `valueOf` and read the value with `getValue`:
+
+```java
+List_1<system.Int32> numbers = new List_1<system.Int32>() {};
+numbers.Add(system.Int32.valueOf(5));
+int first = numbers.ToArray()[0].getValue();
+
+Dictionary_2<NetString, system.Single> map = new Dictionary_2<NetString, system.Single>() {};
+map.Add(NetString.valueOf("one"), system.Single.valueOf(1.0f));
+```
+
+A wrapper created with `valueOf` holds the Java value, not a .NET object: `Equals` and `CompareTo` with a value of the same type are computed in Java (`NetString` has no local `CompareTo`), and members such as `ToString(String format)` are not available.
+
+### Casting returned values
+
+A member declared to return `System.Object` returns a `NetObject`. Use the `cast` method of the wrapper to get the value:
+
+```java
+Queue queue = new Queue();
+queue.Enqueue(system.Int32.valueOf(5));
+queue.Enqueue(NetString.valueOf("abc"));
+
+int number = system.Int32.cast(queue.Dequeue()).getValue();
+java.lang.String text = NetString.cast(queue.Dequeue()).getValue();
+```
+
+`GetType` on a `NetObject` which holds a Java value returns the .NET type of the table above, for example `System.Int32` for a `java.lang.Integer`.
+
+> [!NOTE]
+> `system.Boolean`, `system.Byte` and `system.Double` have the same simple name of classes in `java.lang`: with `import system.*;` write their full name.
+
+## Implementing .NET interfaces in Java
+
+For some interfaces the reflected library has a listener: an abstract class named as the interface plus `Listener`. Implement its methods and pass the instance where the interface is expected.
+
+```java
+try (IComparer_1Listener<system.Int32> descending = new IComparer_1Listener<system.Int32>() {
+    @Override
+    public int Compare(system.Int32 x, system.Int32 y) {
+        return java.lang.Integer.compare(y.getValue(), x.getValue());
+    }
+}) {
+    list.Sort(descending);
+}
+```
+
+A generic listener has to be written with the anonymous subclass syntax, or as a named subclass, which fixes the type arguments. An exception thrown in Java reaches the .NET caller. `close` releases the .NET proxy held by the library: do not call it while you still need the listener, for example the comparer of a dictionary.
+
+The listeners generated in the published libraries are `IComparer<T>`, `IEqualityComparer<T>` and `IDisposable`.
+
+When you reflect your own libraries, list the CLR names of the interfaces in the `InterfaceListeners` property of the job. A name which cannot be honoured stops the generation. In this version an interface cannot have inherited members, properties, events or generic methods, and its members can use only its type arguments, primitive types and strings: `IEnumerable<T>` is therefore not supported yet.
+
 ## Reflecting assemblies with the JCOReflector tool
 
 The published artifacts are produced by the reflection tool, and the same tool can reflect other assemblies or other framework versions.

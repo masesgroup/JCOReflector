@@ -1,13 +1,15 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio 15
-VisualStudioVersion = 15.0.26124.0
+# Visual Studio Version 18
+VisualStudioVersion = 18.12.12405.243 stable
 MinimumVisualStudioVersion = 15.0.26124.0
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JCOReflectorGUI", "GUI\JCOReflectorGUI.csproj", "{764D8D23-781A-44B2-A89F-2F8C51B600EE}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JCOReflectorCLI", "CLI\JCOReflectorCLI.csproj", "{1304B948-7B1A-4B55-B737-E039EA7C29B7}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JCOReflectorEngine", "engine\JCOReflectorEngine.csproj", "{026DD657-CE80-41F6-97DD-A5E22755DAEE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JCOReflector.InterfaceProxy", "InterfaceProxy\JCOReflector.InterfaceProxy.csproj", "{57077320-DC02-AEE5-D0F3-F6D5E6E83B79}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -17,9 +19,6 @@ Global
 		Release|Any CPU = Release|Any CPU
 		Release|x64 = Release|x64
 		Release|x86 = Release|x86
-	EndGlobalSection
-	GlobalSection(SolutionProperties) = preSolution
-		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
 		{764D8D23-781A-44B2-A89F-2F8C51B600EE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
@@ -58,5 +57,23 @@ Global
 		{026DD657-CE80-41F6-97DD-A5E22755DAEE}.Release|x64.Build.0 = Release|Any CPU
 		{026DD657-CE80-41F6-97DD-A5E22755DAEE}.Release|x86.ActiveCfg = Release|Any CPU
 		{026DD657-CE80-41F6-97DD-A5E22755DAEE}.Release|x86.Build.0 = Release|Any CPU
+		{57077320-DC02-AEE5-D0F3-F6D5E6E83B79}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57077320-DC02-AEE5-D0F3-F6D5E6E83B79}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57077320-DC02-AEE5-D0F3-F6D5E6E83B79}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{57077320-DC02-AEE5-D0F3-F6D5E6E83B79}.Debug|x64.Build.0 = Debug|Any CPU
+		{57077320-DC02-AEE5-D0F3-F6D5E6E83B79}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{57077320-DC02-AEE5-D0F3-F6D5E6E83B79}.Debug|x86.Build.0 = Debug|Any CPU
+		{57077320-DC02-AEE5-D0F3-F6D5E6E83B79}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{57077320-DC02-AEE5-D0F3-F6D5E6E83B79}.Release|Any CPU.Build.0 = Release|Any CPU
+		{57077320-DC02-AEE5-D0F3-F6D5E6E83B79}.Release|x64.ActiveCfg = Release|Any CPU
+		{57077320-DC02-AEE5-D0F3-F6D5E6E83B79}.Release|x64.Build.0 = Release|Any CPU
+		{57077320-DC02-AEE5-D0F3-F6D5E6E83B79}.Release|x86.ActiveCfg = Release|Any CPU
+		{57077320-DC02-AEE5-D0F3-F6D5E6E83B79}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {053F6155-DCFE-42CE-A40B-CF0DBC92133B}
 	EndGlobalSection
 EndGlobal

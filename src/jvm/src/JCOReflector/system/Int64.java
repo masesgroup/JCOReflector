@@ -37,15 +37,15 @@ public class Int64 extends NetObject  {
     /**
      * Fully assembly qualified name: mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
      */
-    public static final String assemblyFullName = "mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089";
+    public static final java.lang.String assemblyFullName = "mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089";
     /**
      * Assembly name: mscorlib
      */
-    public static final String assemblyShortName = "mscorlib";
+    public static final java.lang.String assemblyShortName = "mscorlib";
     /**
      * Qualified class name: System.Int64
      */
-    public static final String className = "System.Int64";
+    public static final java.lang.String className = "System.Int64";
     static JCOBridge bridge = JCOBridgeInstance.getInstance(assemblyFullName);
     /**
      * The type managed from JCOBridge. See {@link JCType}
@@ -56,7 +56,7 @@ public class Int64 extends NetObject  {
 
     static JCType createType() {
         try {
-            String classToCreate = className + ", "
+            java.lang.String classToCreate = className + ", "
                     + (JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
             if (JCOReflector.getDebug())
                 JCOReflector.writeLog("Creating %s", classToCreate);
@@ -71,7 +71,7 @@ public class Int64 extends NetObject  {
         }
     }
 
-    void addReference(String ref) throws Throwable {
+    void addReference(java.lang.String ref) throws Throwable {
         try {
             bridge.AddReference(ref);
         } catch (JCNativeException jcne) {
@@ -83,24 +83,38 @@ public class Int64 extends NetObject  {
         super(instance);
         if (instance instanceof JCObject) {
             classInstance = (JCObject) instance;
-        } else
-            throw new Exception("Cannot manage object, it is not a JCObject");
+        } else if (!(instance instanceof java.lang.Long))
+            throw new Exception("Cannot manage object, it is not a JCObject or a java.lang.Long");
     }
 
-    public String getJCOAssemblyName() {
+    /**
+     * Wraps a Java value: the bridge converts it to {@code System} type when it is passed to .NET.
+     */
+    public static Int64 valueOf(long value) throws Throwable {
+        return new Int64(java.lang.Long.valueOf(value));
+    }
+
+    public long getValue() {
+        java.lang.Object value = getJCOInstance();
+        if (value instanceof java.lang.Long)
+            return (java.lang.Long) value;
+        throw new UnsupportedOperationException("The instance does not hold a Java value.");
+    }
+
+    public java.lang.String getJCOAssemblyName() {
         return assemblyFullName;
     }
 
-    public String getJCOClassName() {
+    public java.lang.String getJCOClassName() {
         return className;
     }
 
-    public String getJCOObjectName() {
+    public java.lang.String getJCOObjectName() {
         return className + ", " + (JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
     }
 
     public java.lang.Object getJCOInstance() {
-        return classInstance;
+        return super.getJCOInstance();
     }
 
     public void setJCOInstance(JCObject instance) {
@@ -118,8 +132,11 @@ public class Int64 extends NetObject  {
      * @throws java.lang.Throwable in case of error during cast operation
      */
     public static Int64 cast(IJCOBridgeReflected from) throws Throwable {
-        NetType.AssertCast(classType, from);
-        return new Int64(from.getJCOInstance());
+        java.lang.Object value = from.getJCOInstance();
+        // a Java value, for example held by a NetObject, has no .NET object to check
+        if (!(value instanceof java.lang.Long))
+            NetType.AssertCast(classType, from);
+        return new Int64(value);
     }
 
     // Constructors section
@@ -127,8 +144,9 @@ public class Int64 extends NetObject  {
     // Methods section
     
     public boolean Equals(long obj) throws Throwable {
-        if (classInstance == null)
-            throw new UnsupportedOperationException("classInstance is null.");
+        if (classInstance == null) {
+            return getValue() == obj;
+        }
         try {
             return (boolean)classInstance.Invoke("Equals", obj);
         } catch (JCNativeException jcne) {
@@ -167,8 +185,9 @@ public class Int64 extends NetObject  {
     }
 
     public int CompareTo(long value) throws Throwable {
-        if (classInstance == null)
-            throw new UnsupportedOperationException("classInstance is null.");
+        if (classInstance == null) {
+            return java.lang.Long.compare(getValue(), value);
+        }
         try {
             return (int)classInstance.Invoke("CompareTo", value);
         } catch (JCNativeException jcne) {

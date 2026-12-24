@@ -820,6 +820,76 @@
       "Summary": null
     },
     {
+      "type": "ManagedReference",
+      "source_relative_path": "api/MASES.JCOReflector.Proxy.JCOReflectorProxy.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MASES.JCOReflector.Proxy.JCOReflectorProxy.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "MASES.JCOReflector.Proxy.JCOReflectorProxy",
+      "Summary": "<p sourcefile=\"api/MASES.JCOReflector.Proxy.JCOReflectorProxy.yml\" sourcestartlinenumber=\"1\">Implements any public interface forwarding its members to a <xref href=\"MASES.JCOReflector.Proxy.JavaInterfaceHandler\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/MASES.JCOReflector.Proxy.JavaImplementationException.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MASES.JCOReflector.Proxy.JavaImplementationException.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "MASES.JCOReflector.Proxy.JavaImplementationException",
+      "Summary": "<p sourcefile=\"api/MASES.JCOReflector.Proxy.JavaImplementationException.yml\" sourcestartlinenumber=\"1\">Thrown to the .NET caller when the Java implementation of a member fails.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/MASES.JCOReflector.Proxy.JavaInnerInterfaceProxy.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MASES.JCOReflector.Proxy.JavaInnerInterfaceProxy.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "MASES.JCOReflector.Proxy.JavaInnerInterfaceProxy",
+      "Summary": "<p sourcefile=\"api/MASES.JCOReflector.Proxy.JavaInnerInterfaceProxy.yml\" sourcestartlinenumber=\"1\">Implements any public interface forwarding its members to a <xref href=\"MASES.JCOReflector.Proxy.JavaInterfaceHandler\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/MASES.JCOReflector.Proxy.JavaInterfaceHandler.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MASES.JCOReflector.Proxy.JavaInterfaceHandler.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "MASES.JCOReflector.Proxy.JavaInterfaceHandler",
+      "Summary": "<p sourcefile=\"api/MASES.JCOReflector.Proxy.JavaInterfaceHandler.yml\" sourcestartlinenumber=\"1\">The single entry point of the Java side: the method signature selects what to run.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/MASES.JCOReflector.Proxy.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MASES.JCOReflector.Proxy.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "MASES.JCOReflector.Proxy",
+      "Summary": null
+    },
+    {
       "type": "Conceptual",
       "source_relative_path": "api/index.md",
       "output": {

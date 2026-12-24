@@ -75,7 +75,18 @@ public class NetObject implements IJCOBridgeReflected {
     }
 
     // --- COLD-PATH AND HOT-PATH MANAGEMENT FOR CLR GENERICS ---
-    private static final java.util.concurrent.ConcurrentHashMap<Class<?>, String> clrGenericNameCache = new java.util.concurrent.ConcurrentHashMap<>();
+    private static final java.util.concurrent.ConcurrentHashMap<Class<?>, GenericInfo> clrGenericCache = new java.util.concurrent.ConcurrentHashMap<>();
+
+    // what is learnt from a generic subclass: every instance of it needs both values
+    private static final class GenericInfo {
+        final String clrName;
+        final Class<?>[] argumentClasses;
+
+        GenericInfo(String clrName, Class<?>[] argumentClasses) {
+            this.clrName = clrName;
+            this.argumentClasses = argumentClasses;
+        }
+    }
 
     /**
      * The concrete classes resolved for each generic type argument, captured once in
@@ -128,9 +139,9 @@ public class NetObject implements IJCOBridgeReflected {
         Class<?> currentClass = getClass();
         
         // Check the cache to see if this anonymous class has already been analyzed
-        String fullGenericClrName = clrGenericNameCache.get(currentClass);
+        GenericInfo info = clrGenericCache.get(currentClass);
         
-        if (fullGenericClrName == null) {
+        if (info == null) {
             java.lang.reflect.Type superclass = currentClass.getGenericSuperclass();
             
             if (superclass instanceof java.lang.reflect.ParameterizedType) {
@@ -160,11 +171,9 @@ public class NetObject implements IJCOBridgeReflected {
                     }
                 }
                 clrGenericsSpec.append("]");
-                this.genericArgumentClasses = resolvedClasses; // cache for later "new T(...)" replacements
-                
                 // Compose the final name (e.g., "System.Collections.Generic.List`1[System.String]")
-                fullGenericClrName = genericJCOClassName + clrGenericsSpec.toString();
-                clrGenericNameCache.put(currentClass, fullGenericClrName);
+                info = new GenericInfo(genericJCOClassName + clrGenericsSpec.toString(), resolvedClasses);
+                clrGenericCache.put(currentClass, info);
             } else {
                 throw new IllegalArgumentException(
                     "JCOReflector Error: Generic instances require the anonymous class curly braces syntax {}.\n" +
@@ -173,14 +182,52 @@ public class NetObject implements IJCOBridgeReflected {
             }
         }
         
+        this.genericArgumentClasses = info.argumentClasses; // for later "new T(...)" replacements
+        
         // Get the concrete type dynamically from the bridge and invoke NewObject correctly
         try {
             
-            JCType concreteType = JCOBridgeInstance.getInstance(getJCOAssemblyName()).GetType(fullGenericClrName);
+            JCType concreteType = JCOBridgeInstance.getInstance(getJCOAssemblyName()).GetType(info.clrName);
             return (JCObject) concreteType.NewObject(constructorArgs);
         } catch (JCNativeException e) {
             throw translateException(e);
         }
+    }
+
+    /**
+     * Invokes a static method on a closed generic type. Used by the generated factories.
+     *
+     * @param genericClassName the full name of the .NET generic type
+     * @param assemblyFullName the full name of its assembly
+     * @param assemblyShortName the short name of its assembly
+     * @param typeArguments the reflected classes of the type arguments
+     * @param method the name of the static method
+     * @param args the arguments of the method
+     * @return the value returned by the bridge
+     * @throws Throwable if a type argument is not a reflected class, or if the call fails
+     */
+    protected static java.lang.Object invokeOnClosedType(java.lang.String genericClassName, java.lang.String assemblyFullName,
+            java.lang.String assemblyShortName, Class<?>[] typeArguments, java.lang.String method, java.lang.Object... args) throws Throwable {
+        StringBuilder name = new StringBuilder(genericClassName).append('[');
+        for (int i = 0; i < typeArguments.length; i++) {
+            if (i > 0) name.append(", ");
+            name.append((java.lang.String) typeArguments[i].getField("className").get(null));
+        }
+        name.append("], ").append(JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName);
+        try {
+            return JCOBridgeInstance.getInstance(assemblyFullName).GetType(name.toString()).Invoke(method, args);
+        } catch (JCNativeException e) {
+            throw translateException(e);
+        }
+    }
+
+    /**
+     * Sets the classes of the type arguments of an instance created from a .NET object.
+     *
+     * @param typeArguments the reflected classes of the type arguments
+     */
+    protected void setGenericArgumentClasses(Class<?>... typeArguments) {
+        this.genericArgumentClasses = typeArguments.clone();
     }
 
     /**
@@ -201,8 +248,7 @@ public class NetObject implements IJCOBridgeReflected {
      */
     public NetObject(Object instance) {
         if (instance instanceof IJCOBridgeReflected) {
-            if (((IJCOBridgeReflected) instance).getJCOInstance() instanceof JCObject)
-                classInstance = (JCObject) ((IJCOBridgeReflected) instance).getJCOInstance();
+            classInstance = ((IJCOBridgeReflected) instance).getJCOInstance();
         } else {
             classInstance = instance;
         }
@@ -372,7 +418,26 @@ public class NetObject implements IJCOBridgeReflected {
         if (classInstance instanceof JCObject || classInstance instanceof IJCOBridgeReflected) {
             return new NetType(classInstance);
         }
+        // a Java value has no .NET object to ask: its class tells which type the bridge creates
+        java.lang.String clrName = clrNameOf(classInstance);
+        if (clrName != null) {
+            return new NetType(bridge.GetType(clrName + ", "
+                    + (JCOReflector.getUseFullAssemblyName() ? assemblyFullName : assemblyShortName)));
+        }
         return new NetType(getJCOType());
+    }
+
+    private static java.lang.String clrNameOf(java.lang.Object value) {
+        if (value instanceof java.lang.Boolean) return "System.Boolean";
+        if (value instanceof java.lang.Byte) return "System.Byte";
+        if (value instanceof java.lang.Character) return "System.Char";
+        if (value instanceof java.lang.Short) return "System.Int16";
+        if (value instanceof java.lang.Integer) return "System.Int32";
+        if (value instanceof java.lang.Long) return "System.Int64";
+        if (value instanceof java.lang.Float) return "System.Single";
+        if (value instanceof java.lang.Double) return "System.Double";
+        if (value instanceof java.lang.String) return "System.String";
+        return null;
     }
 
     boolean IsAssignableFrom(IJCOBridgeReflected second) throws Throwable {

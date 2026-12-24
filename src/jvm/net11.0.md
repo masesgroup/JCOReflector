@@ -313,29 +313,29 @@ Parsed assemblies are:
 > * PresentationUI, Version=11.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35
 > * System.DirectoryServices, Version=11.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a
 
-> * Analyzed Types = 28848
+> * Analyzed Types = 28852
 >   * Enumerators = 26
 >   * Delegates = 419
 >   * Classes
 >     * Constructors = 7370
->     * Methods = 41200
+>     * Methods = 41075
 >     * Properties = 20206
 >     * Events = 1839
-> * Implemented Types = 8119
+> * Implemented Types = 8118
 >   * Enumerators = 25
 >   * Delegates = 415
 >   * Enums = 1306
 >     * Flags = 279
 >   * Interfaces = 484
->   * Classes = 5889
+>   * Classes = 5888
 >     * Exceptions = 242
 >     * Constructors = 6539
->     * Methods = 29782
->       * Duplicated Methods = 1194
+>     * Methods = 29678
+>       * Duplicated Methods = 1200
 >     * Properties = 19541
 >     * Events = 1832
-> * Discarded Types = 20724
->   * Non Public = 20606
+> * Discarded Types = 20729
+>   * Non Public = 20610
 >   * Generic = 40
 >   * Internals = 26
 

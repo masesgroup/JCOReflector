@@ -481,6 +481,13 @@ public class JCOReflector {
     }
 
     /**
+     * @return the folder where the runtime was prepared, without a trailing separator, or null
+     */
+    public static String getRTFolder() {
+        return JCOReflectorRuntime.getRTFolder();
+    }
+
+    /**
      * Invoke this method to initialize JCOBridge runtime from the folder previously
      * prepared (see the prepare command-line options).
      * <p>

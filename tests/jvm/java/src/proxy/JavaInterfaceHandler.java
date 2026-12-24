@@ -37,7 +37,8 @@ public abstract class JavaInterfaceHandler extends JCDelegate implements IJCEven
 	static final JCType proxyType = createProxyType();
     static final java.util.concurrent.atomic.AtomicLong indexes = new java.util.concurrent.atomic.AtomicLong(0L);
 
-    long myIndex = indexes.incrementAndGet();
+    // one handler can create more proxies, each with its own index
+    private final java.util.List<java.lang.Long> myIndexes = new java.util.ArrayList<>();
 
     private static JCOBridge load() {
         try {
@@ -59,25 +60,37 @@ public abstract class JavaInterfaceHandler extends JCDelegate implements IJCEven
     }
 
     protected JavaInterfaceHandler() {
-        super("MASES.JCOReflector.Proxy.JCOReflectorProxy, " + ASSEMBLY);
+        super("MASES.JCOReflector.Proxy.JavaInterfaceHandler, " + ASSEMBLY);
     }
 
     /** Returns the .NET object which implements the interface and calls this instance. */
     public JCObject createProxy(java.lang.String interfaceTypeName) throws Throwable {
-        return (JCObject)proxyType.Invoke("CreateInterfaceProxy", myIndex, interfaceTypeName, this);
+        long index = indexes.incrementAndGet();
+        JCObject proxy = (JCObject) proxyType.Invoke("CreateInterfaceProxy", index, interfaceTypeName, this);
+        myIndexes.add(index);
+        return proxy;
     }
 
     public void release() throws Throwable {
-        proxyType.Invoke("ReleaseInterfaceProxy", myIndex);
+        for (java.lang.Long index : myIndexes) {
+            proxyType.Invoke("ReleaseInterfaceProxy", index.longValue());
+        }
+        myIndexes.clear();
     }
 
     @Override
-    public void close() throws Throwable {
-        release();
+    public void close() throws Exception {
+        try {
+            release();
+        } catch (Exception e) {
+            throw e;
+        } catch (Throwable e) {
+            throw new IllegalStateException(e);
+        }
     }
 
-    /** Runs the method of the interface with the given name. */
-    protected abstract java.lang.Object invoke(java.lang.String method, java.lang.Object[] args) throws Throwable;
+    /** Runs the method of the interface with the given signature, as "Int32 Compare(T, T)". */
+    protected abstract java.lang.Object invoke(java.lang.String signature, java.lang.Object[] args) throws Throwable;
 
     public final java.lang.Object EventRaised(java.lang.Object... argsFromJCOBridge) {
         return DelegateInvoked(argsFromJCOBridge);
@@ -87,8 +100,8 @@ public abstract class JavaInterfaceHandler extends JCDelegate implements IJCEven
         try {
             return invoke((java.lang.String) argsFromJCOBridge[0], toArray(argsFromJCOBridge[1]));
         } catch (Throwable e) {
-            JCOReflector.writeLog("%s", e.toString());
-            return null;
+            // experiment: does the bridge carry a Java exception back to .NET?
+            throw new RuntimeException(e.toString(), e);
         }
     }
 

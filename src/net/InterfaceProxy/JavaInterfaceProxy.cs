@@ -30,8 +30,8 @@ using MASES.JCOBridge.C2JBridge;
 
 namespace MASES.JCOReflector.Proxy
 {
-    /// <summary>The single entry point of the Java side: the method name selects what to run.</summary>
-    public delegate object JavaInterfaceHandler(string methodName, object[] args);
+    /// <summary>The single entry point of the Java side: the method signature selects what to run.</summary>
+    public delegate object JavaInterfaceHandler(string signature, object[] args);
 
     /// <summary>Implements any public interface forwarding its members to a <see cref="JavaInterfaceHandler"/>.</summary>
     public class JCOReflectorProxy
@@ -80,6 +80,19 @@ namespace MASES.JCOReflector.Proxy
 
         JavaInterfaceHandler _handler;
 
+        static readonly ConcurrentDictionary<MethodInfo, string> _signatures = new();
+
+        // The signature of the generic definition, "Int32 Compare(T, T)": the one the generator sees
+        static string SignatureOf(MethodInfo targetMethod) => _signatures.GetOrAdd(targetMethod, method =>
+        {
+            var type = method.DeclaringType;
+            if (type.IsGenericType)
+            {
+                method = type.GetGenericTypeDefinition().GetMethods().Single(m => m.MetadataToken == method.MetadataToken);
+            }
+            return method.ToString();
+        });
+
         internal void SetHandler(JavaInterfaceHandler handler)
         {
             _handler = handler;
@@ -87,7 +100,7 @@ namespace MASES.JCOReflector.Proxy
 
         protected override object Invoke(MethodInfo targetMethod, object[] args)
         {
-            var result = _handler(targetMethod.Name, args ?? Array.Empty<object>());
+            var result = _handler(SignatureOf(targetMethod), args ?? Array.Empty<object>());
             var returnType = targetMethod.ReturnType;
             if (returnType == typeof(void)) return null;
             if (result == null)

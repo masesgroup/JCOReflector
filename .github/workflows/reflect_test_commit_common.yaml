@@ -530,7 +530,7 @@ jobs:
         run: |
           cd ./tests/jvm/scala
           mkdir output
-          ..\..\..\bin\scala-${{ env.SCALARELEASE }}\bin\scalac -toolcp "../../../bin/${{ matrix.framework }}/*;${{ env.RT_DIR }}/*" -d ./output ./src/main/scala/generics/* ./src/main/scala/hierarchy/* ./src/main/scala/mscorlib/* ./src/main/scala/nettest/* ./src/main/scala/refout/*
+          ..\..\..\bin\scala-${{ env.SCALARELEASE }}\bin\scalac -toolcp "../../../bin/${{ matrix.framework }}/*;${{ env.RT_DIR }}/*" -d ./output ./src/main/scala/generics/* ./src/main/scala/hierarchy/* ./src/main/scala/mscorlib/* ./src/main/scala/nettest/* ./src/main/scala/proxy/* ./src/main/scala/refout/*
 
       - name: Run Scala tests
         env:
@@ -999,7 +999,7 @@ jobs:
         run: |
           source "$HOME/.sdkman/bin/sdkman-init.sh"
           mkdir ./tests/jvm/scala/output
-          scalac -cp "./bin/${{ matrix.framework }}/*:${{ env.RT_DIR }}/*" -d ./tests/jvm/scala/output ./tests/jvm/scala/src/main/scala/generics/* ./tests/jvm/scala/src/main/scala/hierarchy/* ./tests/jvm/scala/src/main/scala/mscorlib/* ./tests/jvm/scala/src/main/scala/nettest/* ./tests/jvm/scala/src/main/scala/refout/*
+          scalac -cp "./bin/${{ matrix.framework }}/*:${{ env.RT_DIR }}/*" -d ./tests/jvm/scala/output ./tests/jvm/scala/src/main/scala/generics/* ./tests/jvm/scala/src/main/scala/hierarchy/* ./tests/jvm/scala/src/main/scala/mscorlib/* ./tests/jvm/scala/src/main/scala/nettest/* ./tests/jvm/scala/src/main/scala/proxy/* ./tests/jvm/scala/src/main/scala/refout/*
         
       - name: Run Scala tests
         env:
@@ -1090,6 +1090,7 @@ jobs:
             ./tests/jvm/kotlin/src/main/kotlin/hierarchy/* \
             ./tests/jvm/kotlin/src/main/kotlin/mscorlib/* \
             ./tests/jvm/kotlin/src/main/kotlin/nettest/* \
+            ./tests/jvm/kotlin/src/main/kotlin/proxy/* \
             ./tests/jvm/kotlin/src/main/kotlin/refout/*
       
       - name: Run Kotlin tests
@@ -1409,7 +1410,7 @@ jobs:
         continue-on-error: ${{ inputs.ForceExecution == true }}
         run: |
           mkdir ./tests/jvm/scala/output
-          ${{ env.SCALA_BIN }}/scalac -cp "./bin/${{ matrix.framework }}/*:${{ env.RT_DIR }}/*" -d ./tests/jvm/scala/output ./tests/jvm/scala/src/main/scala/generics/* ./tests/jvm/scala/src/main/scala/hierarchy/* ./tests/jvm/scala/src/main/scala/mscorlib/* ./tests/jvm/scala/src/main/scala/nettest/* ./tests/jvm/scala/src/main/scala/refout/*
+          ${{ env.SCALA_BIN }}/scalac -cp "./bin/${{ matrix.framework }}/*:${{ env.RT_DIR }}/*" -d ./tests/jvm/scala/output ./tests/jvm/scala/src/main/scala/generics/* ./tests/jvm/scala/src/main/scala/hierarchy/* ./tests/jvm/scala/src/main/scala/mscorlib/* ./tests/jvm/scala/src/main/scala/nettest/* ./tests/jvm/scala/src/main/scala/proxy/* ./tests/jvm/scala/src/main/scala/refout/*
 
       - name: Run Scala tests
         env:
@@ -1506,6 +1507,7 @@ jobs:
             ./tests/jvm/kotlin/src/main/kotlin/hierarchy/* \
             ./tests/jvm/kotlin/src/main/kotlin/mscorlib/* \
             ./tests/jvm/kotlin/src/main/kotlin/nettest/* \
+            ./tests/jvm/kotlin/src/main/kotlin/proxy/* \
             ./tests/jvm/kotlin/src/main/kotlin/refout/*
 
       - name: Run Kotlin tests

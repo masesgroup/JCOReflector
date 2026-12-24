@@ -62,6 +62,23 @@ The second overload needs a delegate whose class fixes the type arguments, as th
 list.Sort(new IComparer_1Implementation<system.Int32>(explicit.getJCOInstance()));
 ```
 
+## Implementing generic interfaces
+
+A generic interface which has a listener can be implemented in Java, as `IComparer<T>` through `IComparer_1Listener<T>`. The listener reads its type arguments from the subclass, like the generic classes and delegates, and it can be passed where the interface is expected:
+
+```java
+try (IComparer_1Listener<system.Int32> comparer = new IComparer_1Listener<system.Int32>() {
+    @Override
+    public int Compare(system.Int32 x, system.Int32 y) {
+        return java.lang.Integer.compare(y.getValue(), x.getValue());
+    }
+}) {
+    list.Sort(comparer);
+}
+```
+
+See [Implementing .NET interfaces in Java](usage.md#implementing-net-interfaces-in-java) for the available listeners and their limits.
+
 ## Bound limitations
 
 Every type parameter is declared as `<T extends IJCOBridgeReflected>`. This is necessary for the generated code to marshal `T` across the bridge, but it means a type parameter **cannot** be filled with:
@@ -135,20 +152,36 @@ To fill that gap, the Clojure tests ship a small helper namespace, `generics.Gen
 (gs/new-generic super type-args impls)
 ```
 
-- `super` is the generated generic class to instantiate (for example `List_1` or `Comparison_1`).
+- `super` is the generated generic class to instantiate (for example `List_1`, `Comparison_1` or `IComparer_1Listener`).
 - `type-args` is a vector of classes, one per type parameter (for example `[system.Object]`). Each one must satisfy the `IJCOBridgeReflected` bound, so the [bound limitations](#bound-limitations) apply unchanged.
 - `impls` is an optional map from a method name to the Clojure function that implements it, for example `{"Invoke" (fn [x y] 0)}`. It is meant for delegates and for classes whose virtual methods must be overridden from Clojure.
 
 The return value is an instance of a public, no-argument subclass of `super`, whose `Signature` attribute is `Super<TypeArg1, ...>`.
 
+### The `new-generic-with` function
+
+```clojure
+(gs/new-generic-with super type-args ctor-types ctor-args)
+```
+
+It creates the subclass for a constructor which takes arguments: `ctor-types` is the vector of the parameter classes, which must be reference types, and `ctor-args` the vector of the values. For example, a dictionary with a custom comparer:
+
+```clojure
+(gs/new-generic-with Dictionary_2 [NetString system.Int32] [IEqualityComparer_1] [comparer])
+```
+
+It does not override methods.
+
+A listener of a non-generic interface has no type argument to record: `proxy` is enough, as in `(proxy [IDisposableListener] [] (Dispose [] nil))`.
+
 ### How it works
 
 The helper builds the subclass bytecode with the ASM copy that ships inside Clojure (`clojure.asm`), so no extra dependency is needed:
 
-- The class has a public no-argument constructor that calls the superclass constructor, and a public field `impl` that holds a Clojure function.
+- The class has a public constructor that passes its arguments, none for `new-generic`, to the superclass constructor, and a public field `impl` that holds a Clojure function.
 - For every method named in `impls`, the helper looks up the overridable method in the superclass hierarchy (public or protected, not static, not final, bridge and synthetic methods skipped) and overrides it. The override boxes the arguments, calls `impl` with the method name and the argument array, and converts the result back to the declared return type: `void` discards it, `boolean` and `char` are unboxed, the other primitives go through `java.lang.Number`, and reference types are cast.
 - The Clojure function receives the **boxed** arguments of the method, so a `Comparison<T>` delegate receives two objects and must return a number that is converted to `int`.
-- Generated classes are cached per combination of superclass, type arguments and overridden method names, so repeated calls with the same shape reuse one class.
+- Generated classes are cached per combination of superclass, type arguments, overridden method names and constructor parameter types, so repeated calls with the same shape reuse one class.
 - **Generic classes and generic delegates need nothing different.** `NetObject` (generic classes) and `NetGenericHelper` (generic delegates, which extend `JCDelegate` instead) both read the type arguments from `getGenericSuperclass()` of the instance's class. The generated `Signature` is therefore all they require, whichever base class is involved.
 - **The generated class is defined in the same package and class loader as the superclass**, and is named `<package of super>.DynamicGeneratedN` (for example `system.collections.generic.DynamicGenerated1`). This is required: when an instance crosses the bridge, JCOBridge resolves the class by name to read its generic signature and decide which .NET type to allocate. A class that lives only in a private class loader cannot be resolved and the call fails with an exception whose message is just the generated class name. On Java 9 and later the class is defined with `MethodHandles.Lookup.defineClass`; a reflective fallback on `ClassLoader.defineClass` exists for Java 8.
 
@@ -220,9 +253,9 @@ A whole-type entry (one without a member list) also stops the type itself from b
 
 An object returned by a member, for example the list returned by `List<T>.GetRange`, does not receive the classes of the type arguments. Its members which have to build a `T`, such as `ToArray`, fail. The static factories above set them.
 
-### Interfaces cannot be implemented in Java
+### Interfaces without a listener
 
-A Java class which implements a generated interface has no .NET object, so it cannot be passed to .NET. Only delegates call back into Java. See [issue #496](https://github.com/masesgroup/JCOReflector/issues/496).
+A Java class which only implements a generated interface has no .NET object, so it cannot be passed to .NET. Interfaces are implemented through their [listeners](#implementing-generic-interfaces), and not every interface can have one: `IEnumerable<T>`, for example, is not supported yet.
 
 ### Root causes still open
 

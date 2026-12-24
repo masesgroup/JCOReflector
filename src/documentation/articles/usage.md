@@ -438,6 +438,27 @@ java.lang.String text = NetString.cast(queue.Dequeue()).getValue();
 > [!NOTE]
 > `system.Boolean`, `system.Byte` and `system.Double` have the same simple name of classes in `java.lang`: with `import system.*;` write their full name.
 
+## Implementing .NET interfaces in Java
+
+For some interfaces the reflected library has a listener: an abstract class named as the interface plus `Listener`. Implement its methods and pass the instance where the interface is expected.
+
+```java
+try (IComparer_1Listener<system.Int32> descending = new IComparer_1Listener<system.Int32>() {
+    @Override
+    public int Compare(system.Int32 x, system.Int32 y) {
+        return java.lang.Integer.compare(y.getValue(), x.getValue());
+    }
+}) {
+    list.Sort(descending);
+}
+```
+
+A generic listener has to be written with the anonymous subclass syntax, or as a named subclass, which fixes the type arguments. An exception thrown in Java reaches the .NET caller. `close` releases the .NET proxy held by the library: do not call it while you still need the listener, for example the comparer of a dictionary.
+
+The listeners generated in the published libraries are `IComparer<T>`, `IEqualityComparer<T>` and `IDisposable`.
+
+When you reflect your own libraries, list the CLR names of the interfaces in the `InterfaceListeners` property of the job. A name which cannot be honoured stops the generation. In this version an interface cannot have inherited members, properties, events or generic methods, and its members can use only its type arguments, primitive types and strings: `IEnumerable<T>` is therefore not supported yet.
+
 ## Reflecting assemblies with the JCOReflector tool
 
 The published artifacts are produced by the reflection tool, and the same tool can reflect other assemblies or other framework versions.

@@ -18,7 +18,8 @@
 # -----------------------------------------------------------------------------
 
 # --- proxy -------------------------------------------------------------------
-[java] proxy.InterfaceListenerComparer -preparedefaultrtandrun
+proxy.InterfaceListenerComparer -preparedefaultrtandrun
+proxy.InterfaceListenerOthers -preparedefaultrtandrun
 [java] proxy.InterfaceProxyPrototype -preparedefaultrtandrun
 
 # --- generics ----------------------------------------------------------------
